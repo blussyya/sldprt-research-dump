@@ -1,0 +1,12 @@
+fit of face 13093 row v=0 (support 0) max distance to exact contact 8.76e-9 m at u 0.5335 | fit error 7.03e-9
+fit of face 13093 row v=1 (support 1) max distance to exact contact 3.72e-8 m at u 0.0195 | fit error 7.03e-9
+fit of face 13171 row v=0 (support 0) max distance to exact contact 9.78e-9 m at u 0.2940 | fit error 8.40e-9
+fit of face 13171 row v=1 (support 1) max distance to exact contact 1.68e-8 m at u 0.1030 | fit error 8.40e-9
+edge 11178 (face 13093, on support 0): fit error 8.50e-9 | max distance to exact contact 9.05e-9 | vertices to exact contact 4.3e-7 6.9e-8 tol 0.0000035 vertex tol 0.0000039381901921507836 0.00002525851940273701
+edge 11180 (face 13093, on support 1): fit error 8.96e-9 | max distance to exact contact 4.87e-8 | vertices to exact contact 7.1e-8 7.1e-9 tol 0.00000175 vertex tol 0.00002525851940273701 0.0000032218532526801156
+edge 11196 (face 13171, on support 0): fit error 9.67e-9 | max distance to exact contact 1.31e-8 | vertices to exact contact 6.1e-8 9.4e-9 tol 0.0000035 vertex tol 0.0000035604890848777784 0.0000035093009256139666
+edge 11197 (face 13171, on support 1): fit error 9.85e-9 | max distance to exact contact 1.22e-8 | vertices to exact contact 5.8e-9 1.1e-9 tol 0.00000175 vertex tol 0.0000020233283773499556 0.0000017501078975614545
+
+real	4m11.548s
+user	3m31.749s
+sys	0m1.225s

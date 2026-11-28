@@ -1,0 +1,13 @@
+
+edge 6075 2D u at ends -2.6973834947692418e-17 -2.6973834947692418e-17 u range 0 1 v range 0.007337931111983218 0.008945287450798589 other fin on cylinder
+  asRead    end to vertex 6150 1.591e-4 (vertex tol 4.821e-5) foot 1.575e-4 | to other fin: in range 4.05e-6 past range 1.02e-4
+  uSnapped  end to vertex 6150 4.559e-5 (vertex tol 4.821e-5) foot 4.559e-5 | to other fin: in range 4.05e-6 past range 4.04e-6
+  noTwist   end to vertex 6150 1.591e-4 (vertex tol 4.821e-5) foot 1.575e-4 | to other fin: in range 4.05e-6 past range 1.02e-4
+  fit error as read 1.575e-4 ; with the 2D u snapped to 0 7.591e-9
+
+edge 6080 2D u at ends 0.9999999999999938 0.9999999999999938 u range 0 1 v range 0.007337931111983218 0.008945287450798589 other fin on plane
+  asRead    end to vertex 6150 1.006e-16 (vertex tol 4.821e-5) foot 8.674e-17 | to other fin: in range 2.68e-6 past range 6.28e-6
+  uSnapped  end to vertex 6150 2.115e-16 (vertex tol 4.821e-5) foot 6.059e-17 | to other fin: in range 2.68e-6 past range 6.28e-6
+  noTwist   end to vertex 6150 3.138e-16 (vertex tol 4.821e-5) foot 3.138e-16 | to other fin: in range 2.68e-6 past range 6.28e-6
+
+cylinder fin of 6075: nearest approach to vertex 6150 4.599e-5

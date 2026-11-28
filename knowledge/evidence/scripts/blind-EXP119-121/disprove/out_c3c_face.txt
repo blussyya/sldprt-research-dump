@@ -1,0 +1,15 @@
+(A) exact SP_CURVE fins: sense agrees 92 disagrees 88 unclear 10 e.g. 11382/13803(bspline) 907/2336(offset) 11387/3101(bspline) 11251/13484(bspline) 11657/2841(bspline) 1073/2406(bspline) 1073/2918(bspline) 9542/3095(plane) 1431/3095(plane) 1431/2406(bspline)
+(B) section fin next to a contact fin on the same blend face: does the reader's sense put the shared vertex at the contact's v?
+   blend 8118 face 8020 agree(8036~7408) agree(8033~7408)
+   blend 15483 face 13093 REVERSED(11179~11178) REVERSED(11179~11180)
+   blend 15498 face 13121 REVERSED(11541~10973) REVERSED(11541~11184)
+   blend 15492 face 14137 agree(11179~10972) agree(11541~10972)
+   blend 15058 face 14852 REVERSED(11859~11860) REVERSED(11861~11860)
+   blend 4163 face 2591 agree(1538~1021) agree(1538~1219)
+   blend 4178 face 2611 agree(1208~1201) agree(1208~1204)
+   blend 4172 face 3343 REVERSED(1538~1539) REVERSED(1208~1539)
+   agree 8 reversed 8
+
+real	0m4.468s
+user	0m3.698s
+sys	0m0.183s

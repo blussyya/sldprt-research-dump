@@ -1,0 +1,115 @@
+load failures 5 10582557_9271K109_Torsion Spring.SLDPRT | 34a1cacb_91202A226_Zinc-Plated Steel Split Lock Washer.Sldprt | 8ac95686_separadores.SLDPRT | 9e494ca4_91169A160_Steel Split Lock Washer.SLDPRT | d7b58324_small_motor.rev1.SLDPRT
+edges 2127 skipped (blend) 59 errors 0 evaluated 2068 files with such edges 26
+trim-to-vertex match by stored points agrees with sense rule: 2068 of 2068
+surfaces {"bspline":925,"plane":427,"cylinder":297,"offset:bspline":34,"torus":58,"swept":9,"cone":95,"offset:swept":4,"spun":219}
+
+[2a] ends with main projection > 1e-8 and trim end <= 1e-8: 1
+   f0b9a118_Standoff_M3x0.5_37 mm_Male to F edge 152 end 0 dMain 4.492e-4 dTrim 7.373e-19 arc main->trim 7.840e-3
+[2a'] ends with main projection > 1e-8 and trim end nearer than the projection (any distance): 22
+   82981f2a_head_back.sldprt edge 836 end 0 dMain 3.688e-7 dTrim 3.688e-7 tol 1.869e-6 arc 0.000e+0
+   82981f2a_head_back.sldprt edge 833 end 0 dMain 1.270e-8 dTrim 1.270e-8 tol 2.288e-6 arc 9.391e-17
+   82981f2a_head_back.sldprt edge 406 end 0 dMain 4.424e-8 dTrim 4.424e-8 tol 2.294e-6 arc 1.877e-13
+   82981f2a_head_back.sldprt edge 414 end 1 dMain 1.952e-8 dTrim 1.952e-8 tol 2.270e-6 arc 2.986e-13
+   f666f342_head_face.sldprt edge 11382 end 0 dMain 2.500e-7 dTrim 2.500e-7 tol 1.905e-6 arc 0.000e+0
+   f666f342_head_face.sldprt edge 11003 end 0 dMain 2.062e-7 dTrim 2.062e-7 tol 4.017e-5 arc 2.000e-14
+   f666f342_head_face.sldprt edge 11003 end 1 dMain 1.286e-7 dTrim 1.286e-7 tol 1.998e-5 arc 0.000e+0
+   f666f342_head_face.sldprt edge 11396 end 0 dMain 5.175e-8 dTrim 5.175e-8 tol 1.582e-6 arc 0.000e+0
+   f666f342_head_face.sldprt edge 11399 end 1 dMain 5.731e-8 dTrim 5.731e-8 tol 2.000e-5 arc 6.832e-13
+   f666f342_head_face.sldprt edge 11034 end 1 dMain 2.868e-7 dTrim 2.868e-7 tol 2.027e-5 arc 0.000e+0
+   f666f342_head_face.sldprt edge 11037 end 0 dMain 2.868e-7 dTrim 2.868e-7 tol 2.027e-5 arc 0.000e+0
+   f666f342_head_face.sldprt edge 11040 end 0 dMain 7.254e-8 dTrim 7.254e-8 tol 2.106e-5 arc 0.000e+0
+   f666f342_head_face.sldprt edge 11534 end 0 dMain 1.038e-6 dTrim 1.038e-6 tol 1.999e-5 arc 4.415e-15
+   f666f342_head_face.sldprt edge 1421 end 0 dMain 7.069e-8 dTrim 7.069e-8 tol 2.655e-6 arc 2.356e-12
+   f666f342_head_face.sldprt edge 1421 end 1 dMain 5.512e-8 dTrim 5.512e-8 tol 2.000e-5 arc 7.640e-15
+   f666f342_head_face.sldprt edge 11183 end 0 dMain 7.239e-8 dTrim 7.239e-8 tol 4.952e-5 arc 0.000e+0
+   f666f342_head_face.sldprt edge 11193 end 1 dMain 7.448e-6 dTrim 7.448e-6 tol 3.788e-5 arc 4.073e-14
+   f666f342_head_face.sldprt edge 1217 end 1 dMain 1.913e-8 dTrim 1.913e-8 tol 1.769e-6 arc 3.227e-13
+   f666f342_head_face.sldprt edge 11191 end 0 dMain 2.598e-6 dTrim 2.598e-6 tol 5.439e-5 arc 2.229e-15
+   f666f342_head_face.sldprt edge 11191 end 1 dMain 1.347e-5 dTrim 1.347e-5 tol 4.952e-5 arc 0.000e+0
+   0739c559_[HEAD-COVR-MIL1-COMN-00] Facema edge 6080 end 1 dMain 6.280e-6 dTrim 6.280e-6 tol 4.821e-5 arc 0.000e+0
+   f0b9a118_Standoff_M3x0.5_37 mm_Male to F edge 152 end 0 dMain 4.492e-4 dTrim 7.373e-19 tol 1.024e-6 arc 7.840e-3
+[2a''] ends where both miss by more than 1e-8: 239 (edges 170); over the vertex tolerance (projection): 1
+   0739c559_[HEAD-COVR-MIL1-COMN-00] Facema edge 6075 end 1 offset:bspline dMain 1.575e-4 dTrim 1.591e-4 tol 4.821e-5
+   f666f342_head_face.sldprt edge 11193 end 0 offset:bspline dMain 2.476e-5 dTrim 2.476e-5 tol 4.952e-5
+   f666f342_head_face.sldprt edge 11192 end 0 bspline dMain 2.452e-5 dTrim 2.452e-5 tol 4.952e-5
+   f666f342_head_face.sldprt edge 1217 end 0 offset:bspline dMain 2.452e-5 dTrim 2.452e-5 tol 4.952e-5
+   f666f342_head_face.sldprt edge 11275 end 1 bspline dMain 1.827e-5 dTrim 1.827e-5 tol 2.016e-5
+   f666f342_head_face.sldprt edge 11191 end 1 bspline dMain 1.347e-5 dTrim 1.347e-5 tol 4.952e-5
+   82981f2a_head_back.sldprt edge 392 end 0 offset:bspline dMain 8.713e-6 dTrim 8.713e-6 tol 1.998e-5
+   82981f2a_head_back.sldprt edge 808 end 0 offset:bspline dMain 8.712e-6 dTrim 8.712e-6 tol 1.998e-5
+
+[2b] ends with trim end further than main's projection: 1018 ends on 881 edges
+   by more than 1e-12: 129 ends on 123 edges
+   by more than 1e-10: 76 ends on 72 edges
+   by more than 1e-9: 34 ends on 34 edges
+   by more than 1e-8: 14 ends on 14 edges
+   by more than 1e-7: 8 ends on 8 edges
+   by more than 0.000001: 3 ends on 3 edges
+   trim end over 1e-8 while projection within it: 6 ends on 6 edges; of these trim over the vertex tolerance: 0
+   largest dTrim-dMain:
+     82981f2a_head_back.sldprt edge 391 end 1 dMain 4.129e-7 dTrim 1.648e-5 tol 1.998e-5
+     f666f342_head_face.sldprt edge 1219 end 1 dMain 6.945e-8 dTrim 2.396e-6 tol 2.526e-5
+     0739c559_[HEAD-COVR-MIL1-COMN-00] Facema edge 6075 end 1 dMain 1.575e-4 dTrim 1.591e-4 tol 4.821e-5
+     f666f342_head_face.sldprt edge 11252 end 1 dMain 2.917e-6 dTrim 3.602e-6 tol 5.671e-5
+     f666f342_head_face.sldprt edge 1356 end 1 dMain 2.917e-6 dTrim 3.602e-6 tol 5.671e-5
+     f666f342_head_face.sldprt edge 1228 end 1 dMain 4.906e-9 dTrim 5.164e-7 tol 1.999e-5
+
+[3] ends with a seeded result: 4136; seeded passed a seed: 4136
+   seeded distance > main distance: 0; parameter changed: 47; distance reduced: 47
+    moved nearer: 82981f2a_head_back.sldprt edge 836 end 0 dMain 3.688e-7 dSeed 3.688e-7 arc seed->trim 0.000e+0 chord 7.758e-18 arc main->trim 0.000e+0
+    moved nearer: 82981f2a_head_back.sldprt edge 833 end 0 dMain 1.270e-8 dSeed 1.270e-8 arc seed->trim 0.000e+0 chord 0.000e+0 arc main->trim 9.391e-17
+    moved nearer: 82981f2a_head_back.sldprt edge 833 end 1 dMain 6.948e-8 dSeed 6.948e-8 arc seed->trim 2.357e-12 chord 2.357e-12 arc main->trim 2.357e-12
+    moved nearer: 82981f2a_head_back.sldprt edge 424 end 0 dMain 1.599e-8 dSeed 1.599e-8 arc seed->trim 1.163e-14 chord 5.601e-15 arc main->trim 1.167e-14
+    moved nearer: 82981f2a_head_back.sldprt edge 808 end 1 dMain 6.467e-8 dSeed 6.467e-8 arc seed->trim 1.650e-11 chord 1.650e-11 arc main->trim 1.650e-11
+    moved nearer: 82981f2a_head_back.sldprt edge 391 end 1 dMain 4.129e-7 dSeed 4.129e-7 arc seed->trim 1.647e-5 chord 1.647e-5 arc main->trim 1.647e-5
+    moved nearer: 82981f2a_head_back.sldprt edge 392 end 1 dMain 6.467e-8 dSeed 6.467e-8 arc seed->trim 1.650e-11 chord 1.650e-11 arc main->trim 1.650e-11
+    moved nearer: f666f342_head_face.sldprt edge 907 end 0 dMain 7.254e-8 dSeed 7.254e-8 arc seed->trim 2.914e-11 chord 2.914e-11 arc main->trim 2.914e-11
+    moved nearer: f666f342_head_face.sldprt edge 907 end 1 dMain 2.697e-7 dSeed 2.697e-7 arc seed->trim 9.912e-10 chord 9.912e-10 arc main->trim 9.912e-10
+    moved nearer: f666f342_head_face.sldprt edge 1073 end 0 dMain 1.388e-17 dSeed 0.000e+0 arc seed->trim 0.000e+0 chord 0.000e+0 arc main->trim 0.000e+0
+    moved nearer: f666f342_head_face.sldprt edge 9542 end 0 dMain 2.500e-7 dSeed 2.500e-7 arc seed->trim 1.771e-11 chord 1.771e-11 arc main->trim 1.771e-11
+    moved nearer: f666f342_head_face.sldprt edge 898 end 1 dMain 2.868e-7 dSeed 2.868e-7 arc seed->trim 3.832e-11 chord 3.832e-11 arc main->trim 3.832e-11
+    moved nearer: f666f342_head_face.sldprt edge 901 end 0 dMain 2.868e-7 dSeed 2.868e-7 arc seed->trim 3.832e-11 chord 3.832e-11 arc main->trim 3.832e-11
+    moved nearer: f666f342_head_face.sldprt edge 901 end 1 dMain 1.084e-7 dSeed 1.084e-7 arc seed->trim 1.637e-12 chord 1.636e-12 arc main->trim 1.637e-12
+    moved nearer: f666f342_head_face.sldprt edge 11003 end 0 dMain 2.062e-7 dSeed 2.062e-7 arc seed->trim 2.082e-14 chord 9.942e-15 arc main->trim 2.000e-14
+    moved nearer: f666f342_head_face.sldprt edge 11396 end 0 dMain 5.175e-8 dSeed 5.175e-8 arc seed->trim 0.000e+0 chord 0.000e+0 arc main->trim 0.000e+0
+    moved nearer: f666f342_head_face.sldprt edge 11034 end 0 dMain 2.816e-7 dSeed 2.816e-7 arc seed->trim 8.456e-12 chord 8.456e-12 arc main->trim 8.459e-12
+    moved nearer: f666f342_head_face.sldprt edge 11034 end 1 dMain 2.868e-7 dSeed 2.868e-7 arc seed->trim 0.000e+0 chord 3.354e-16 arc main->trim 0.000e+0
+    moved nearer: f666f342_head_face.sldprt edge 11037 end 0 dMain 2.868e-7 dSeed 2.868e-7 arc seed->trim 0.000e+0 chord 3.354e-16 arc main->trim 0.000e+0
+    moved nearer: f666f342_head_face.sldprt edge 11040 end 0 dMain 7.254e-8 dSeed 7.254e-8 arc seed->trim 0.000e+0 chord 2.428e-16 arc main->trim 0.000e+0
+    moved nearer: f666f342_head_face.sldprt edge 11534 end 0 dMain 1.038e-6 dSeed 1.038e-6 arc seed->trim 0.000e+0 chord 1.388e-17 arc main->trim 4.415e-15
+    moved nearer: f666f342_head_face.sldprt edge 11535 end 0 dMain 8.604e-7 dSeed 8.604e-7 arc seed->trim 2.859e-7 chord 2.859e-7 arc main->trim 2.859e-7
+    moved nearer: f666f342_head_face.sldprt edge 1358 end 0 dMain 3.980e-8 dSeed 3.980e-8 arc seed->trim 9.450e-13 chord 9.449e-13 arc main->trim 9.449e-13
+    moved nearer: f666f342_head_face.sldprt edge 1376 end 0 dMain 8.189e-8 dSeed 8.189e-8 arc seed->trim 4.739e-12 chord 4.739e-12 arc main->trim 4.739e-12
+    moved nearer: f666f342_head_face.sldprt edge 10972 end 1 dMain 6.944e-8 dSeed 6.944e-8 arc seed->trim 0.000e+0 chord 3.721e-16 arc main->trim 0.000e+0
+    moved nearer: f666f342_head_face.sldprt edge 11183 end 0 dMain 7.239e-8 dSeed 7.239e-8 arc seed->trim 0.000e+0 chord 4.060e-16 arc main->trim 0.000e+0
+    moved nearer: f666f342_head_face.sldprt edge 11193 end 0 dMain 2.476e-5 dSeed 2.476e-5 arc seed->trim 7.947e-8 chord 7.947e-8 arc main->trim 7.947e-8
+    moved nearer: f666f342_head_face.sldprt edge 1221 end 0 dMain 3.327e-8 dSeed 3.327e-8 arc seed->trim 1.943e-13 chord 1.937e-13 arc main->trim 1.943e-13
+    moved nearer: f666f342_head_face.sldprt edge 1221 end 1 dMain 9.157e-9 dSeed 9.157e-9 arc seed->trim 1.471e-9 chord 1.471e-9 arc main->trim 1.471e-9
+    moved nearer: f666f342_head_face.sldprt edge 1203 end 0 dMain 3.043e-14 dSeed 3.038e-14 arc seed->trim 1.098e-8 chord 1.098e-8 arc main->trim 1.098e-8
+    moved nearer: f666f342_head_face.sldprt edge 1203 end 1 dMain 7.448e-6 dSeed 7.448e-6 arc seed->trim 8.967e-9 chord 8.967e-9 arc main->trim 8.968e-9
+    moved nearer: f666f342_head_face.sldprt edge 1532 end 1 dMain 1.180e-8 dSeed 1.180e-8 arc seed->trim 0.000e+0 chord 4.180e-17 arc main->trim 0.000e+0
+    moved nearer: f666f342_head_face.sldprt edge 1229 end 1 dMain 9.764e-9 dSeed 9.764e-9 arc seed->trim 3.810e-8 chord 3.810e-8 arc main->trim 3.810e-8
+    moved nearer: f666f342_head_face.sldprt edge 7204 end 0 dMain 2.697e-7 dSeed 2.697e-7 arc seed->trim 9.912e-10 chord 9.912e-10 arc main->trim 9.912e-10
+    moved nearer: f666f342_head_face.sldprt edge 7204 end 1 dMain 2.062e-7 dSeed 2.062e-7 arc seed->trim 2.468e-11 chord 2.468e-11 arc main->trim 2.468e-11
+    moved nearer: f666f342_head_face.sldprt edge 7211 end 0 dMain 2.062e-7 dSeed 2.062e-7 arc seed->trim 2.468e-11 chord 2.468e-11 arc main->trim 2.468e-11
+    moved nearer: f666f342_head_face.sldprt edge 1217 end 1 dMain 1.913e-8 dSeed 1.913e-8 arc seed->trim 3.228e-13 chord 3.221e-13 arc main->trim 3.227e-13
+    moved nearer: f666f342_head_face.sldprt edge 1228 end 0 dMain 4.806e-7 dSeed 4.806e-7 arc seed->trim 3.280e-10 chord 3.280e-10 arc main->trim 3.280e-10
+    moved nearer: f666f342_head_face.sldprt edge 10973 end 0 dMain 6.944e-8 dSeed 6.944e-8 arc seed->trim 0.000e+0 chord 3.721e-16 arc main->trim 0.000e+0
+    moved nearer: f666f342_head_face.sldprt edge 11191 end 0 dMain 2.598e-6 dSeed 2.598e-6 arc seed->trim 2.205e-15 chord 1.552e-17 arc main->trim 2.229e-15
+    moved nearer: 0739c559_[HEAD-COVR-MIL1-COMN-00] Facema edge 7840 end 1 dMain 9.140e-16 dSeed 9.106e-16 arc seed->trim 1.045e-14 chord 8.822e-15 arc main->trim 1.044e-14
+    moved nearer: 0739c559_[HEAD-COVR-MIL1-COMN-00] Facema edge 6080 end 1 dMain 6.280e-6 dSeed 6.280e-6 arc seed->trim 0.000e+0 chord 5.764e-17 arc main->trim 0.000e+0
+    moved nearer: 0739c559_[HEAD-COVR-MIL1-COMN-00] Facema edge 7948 end 0 dMain 1.890e-15 dSeed 1.887e-15 arc seed->trim 1.041e-14 chord 8.518e-15 arc main->trim 1.039e-14
+    moved nearer: 5f8e9db3_-弹簧压棒弹簧-1-V3-V02.SLDPRT edge 6 end 1 dMain 3.080e-6 dSeed 3.080e-6 arc seed->trim 6.785e-10 chord 6.785e-10 arc main->trim 6.785e-10
+    moved nearer: 5f8e9db3_-弹簧压棒弹簧-1-V3-V02.SLDPRT edge 272 end 1 dMain 3.024e-7 dSeed 1.300e-9 arc seed->trim 3.024e-7 chord 3.024e-7 arc main->trim 2.518e-3
+    moved nearer: a4ecc6f5_PP-2074-08.SLDPRT edge 18434 end 1 dMain 3.815e-11 dSeed 3.815e-11 arc seed->trim 3.865e-10 chord 3.865e-10 arc main->trim 3.865e-10
+    moved nearer: f0b9a118_Standoff_M3x0.5_37 mm_Male to F edge 152 end 0 dMain 4.492e-4 dSeed 7.373e-19 arc seed->trim 0.000e+0 chord 0.000e+0 arc main->trim 7.840e-3
+   seeded foot away from its trim end (arc > 2(dSeed+dTrim)+1e-9 and arc > 1.5 chord): 0
+   main foot away from its trim end (same test): 2
+     5f8e9db3_-弹簧压棒弹簧-1-V3-V02.SLDPRT edge 272 end 1 plane tMain 0 tTrim 1 dMain 3.024e-7 dTrim 3.024e-7 arc 2.518e-3 chord 0.000e+0
+     f0b9a118_Standoff_M3x0.5_37 mm_Male to F edge 152 end 0 bspline tMain 0.031642376113992544 tTrim 0.10339988054274761 dMain 4.492e-4 dTrim 7.373e-19 arc 7.840e-3 chord 4.492e-4
+   arc/chord seeded (where chord>1e-12): n 221 median 1.0000000017657222 max 1.0003766703677826
+
+[3'] ends the seed moved nearer by more than 1e-12 m: 2
+    5f8e9db3_-弹簧压棒弹簧-1-V3-V02.SLDPRT edge 272 end 1 dMain 3.024e-7 dSeed 1.300e-9
+    f0b9a118_Standoff_M3x0.5_37 mm_Male to F edge 152 end 0 dMain 4.492e-4 dSeed 7.373e-19
+   seeded ends still over the vertex/edge tolerance: 87 0739c559_[HE 6075 end 1 1.575e-4; a4ecc6f5_PP- 34659 end 0 1.243e-13; a4ecc6f5_PP- 34657 end 1 1.243e-13; a4ecc6f5_PP- 34610 end 1 9.824e-13; a4ecc6f5_PP- 33955 end 0 1.243e-13; a4ecc6f5_PP- 34000 end 0 9.797e-13; a4ecc6f5_PP- 33998 end 1 9.494e-13; a4ecc6f5_PP- 4792 end 1 9.788e-13; a4ecc6f5_PP- 4794 end 0 9.803e-13; a4ecc6f5_PP- 4880 end 1 9.783e-13; a4ecc6f5_PP- 4882 end 0 9.802e-13; a4ecc6f5_PP- 7333 end 1 9.761e-13; a4ecc6f5_PP- 7335 end 0 9.790e-13; a4ecc6f5_PP- 6675 end 1 9.762e-13; a4ecc6f5_PP- 6677 end 0 9.762e-13; a4ecc6f5_PP- 6017 end 1 9.753e-13; a4ecc6f5_PP- 6019 end 0 9.776e-13; a4ecc6f5_PP- 5368 end 1 9.789e-13; a4ecc6f5_PP- 20314 end 0 9.789e-13; a4ecc6f5_PP- 20312 end 1 9.777e-13; a4ecc6f5_PP- 20886 end 1 9.773e-13; a4ecc6f5_PP- 19650 end 1 9.786e-13; a4ecc6f5_PP- 19652 end 0 9.798e-13; a4ecc6f5_PP- 19740 end 0 9.779e-13; a4ecc6f5_PP- 18705 end 1 9.490e-13; a4ecc6f5_PP- 18707 end 0 9.822e-13; a4ecc6f5_PP- 18791 end 0 1.243e-13; a4ecc6f5_PP- 18789 end 1 1.243e-13; a4ecc6f5_PP- 18744 end 0 9.819e-13; a4ecc6f5_PP- 18580 end 0 1.243e-13; a4ecc6f5_PP- 18578 end 1 1.243e-13; a4ecc6f5_PP- 18840 end 1 9.829e-13; a4ecc6f5_PP- 18842 end 0 9.511e-13; a4ecc6f5_PP- 18936 end 0 1.243e-13; a4ecc6f5_PP- 18934 end 1 1.243e-13; a4ecc6f5_PP- 19180 end 1 9.485e-13; a4ecc6f5_PP- 19296 end 1 1.243e-13; a4ecc6f5_PP- 19298 end 0 1.243e-13; a4ecc6f5_PP- 19345 end 0 9.520e-13; a4ecc6f5_PP- 19343 end 1 9.807e-13; a4ecc6f5_PP- 20888 end 0 9.785e-13; a4ecc6f5_PP- 19425 end 0 9.837e-13; a4ecc6f5_PP- 5370 end 0 9.790e-13; a4ecc6f5_PP- 20601 end 0 9.776e-13; a4ecc6f5_PP- 20599 end 1 9.786e-13; a4ecc6f5_PP- 33906 end 1 9.847e-13; a4ecc6f5_PP- 33908 end 0 9.524e-13; a4ecc6f5_PP- 20027 end 0 9.785e-13; a4ecc6f5_PP- 34125 end 1 1.243e-13; a4ecc6f5_PP- 34315 end 0 1.243e-13; a4ecc6f5_PP- 34313 end 1 1.243e-13; a4ecc6f5_PP- 34360 end 0 9.830e-13; a4ecc6f5_PP- 34358 end 1 9.503e-13; a4ecc6f5_PP- 19738 end 1 9.777e-13; a4ecc6f5_PP- 33777 end 1 1.243e-13; a4ecc6f5_PP- 33779 end 0 1.243e-13; a4ecc6f5_PP- 33730 end 1 9.796e-13; a4ecc6f5_PP- 33824 end 1 9.498e-13; a4ecc6f5_PP- 33826 end 0 9.846e-13; a4ecc6f5_PP- 33953 end 1 1.243e-13; a4ecc6f5_PP- 33732 end 0 9.520e-13; a4ecc6f5_PP- 20025 end 1 9.785e-13; a4ecc6f5_PP- 19231 end 0 1.243e-13; a4ecc6f5_PP- 19102 end 1 9.807e-13; a4ecc6f5_PP- 19104 end 0 9.520e-13; a4ecc6f5_PP- 19063 end 1 9.481e-13; a4ecc6f5_PP- 19065 end 0 9.815e-13; a4ecc6f5_PP- 18981 end 1 9.811e-13; a4ecc6f5_PP- 18983 end 0 9.493e-13; a4ecc6f5_PP- 18627 end 0 9.507e-13; a4ecc6f5_PP- 18625 end 1 9.811e-13; a4ecc6f5_PP- 18742 end 1 9.500e-13; a4ecc6f5_PP- 18517 end 1 9.482e-13; a4ecc6f5_PP- 34530 end 0 9.842e-13; a4ecc6f5_PP- 34528 end 1 9.471e-13; a4ecc6f5_PP- 34481 end 1 1.243e-13; a4ecc6f5_PP- 34483 end 0 1.243e-13; a4ecc6f5_PP- 34436 end 0 9.464e-13; a4ecc6f5_PP- 34434 end 1 9.791e-13; a4ecc6f5_PP- 34704 end 0 9.835e-13; a4ecc6f5_PP- 34702 end 1 9.467e-13; a4ecc6f5_PP- 34266 end 1 9.796e-13; a4ecc6f5_PP- 34268 end 0 9.490e-13; a4ecc6f5_PP- 34127 end 0 1.243e-13; a4ecc6f5_PP- 34078 end 1 9.833e-13; a4ecc6f5_PP- 34080 end 0 9.520e-13; a4ecc6f5_PP- 34172 end 0 9.846e-13

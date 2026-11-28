@@ -1,0 +1,42 @@
+edge 6075 v [ 6091, 6150 ] sameSense true tol 0.00001 tolerant true
+edge curve trimmed { t0: 1.0000000000389864, t1: 0.7870462687740439, basisSense: -1 } spcurve {"c2deg":1,"n":2,"range":[0.7870462687740439,1.0000000000389864],"rational":false,"surface":{"type":"offset","node":6329,"sense":-1,"d":-0.0048259999999999996,"basis":{"type":"bspline","node":6328,"sense":-1,"du":2,"dv":3,"nu":3,"nv":6,"urange":[0,1],"vrange":[0.007337931111983218,0.008945287450798589],"rational":true,"uP":false,"vP":false,"uC":false,"vC":false}}}
+fin 0 face 6288 sameSense true trimmed { t0: 1.0000000000389864, t1: 0.7870462687740439, basisSense: -1 } spcurve {"c2deg":1,"n":2,"range":[0.7870462687740439,1.0000000000389864],"rational":false,"surface":{"type":"offset","node":6329,"sense":-1,"d":-0.0048259999999999996,"basis":{"type":"bspline","node":6328,"sense":-1,"du":2,"dv":3,"nu":3,"nv":6,"urange":[0,1],"vrange":[0.007337931111983218,0.008945287450798589],"rational":true,"uP":false,"vP":false,"uC":false,"vC":false}}}
+fin 1 face 6272 sameSense false trimmed { t0: 1, t1: 0, basisSense: -1 } spcurve {"c2deg":2,"n":5,"range":[0,1],"rational":false,"surface":{"type":"cylinder","node":6326,"sense":1}}
+face 6272 surface {"type":"cylinder","node":6326,"sense":1} sameSense true is SP_CURVE surface? false
+face 6288 surface {"type":"offset","node":6329,"sense":-1,"d":-0.0048259999999999996,"basis":{"type":"bspline","node":6328,"sense":-1,"du":2,"dv":3,"nu":3,"nv":6,"urange":[0,1],"vrange":[0.007337931111983218,0.008945287450798589],"rational":true,"uP":false,"vP":false,"uC":false,"vC":false}} sameSense true is SP_CURVE surface? true
+vertex 6091 [ 0.100591892648283, -0.07619999999999996, -0.02518604986904226 ] tol 0.00001
+vertex 6150 [ 0.09846354066367571, -0.07641574214062524, -0.025423608028183893 ] tol 0.00004821178821178821
+basis NURBS raw: u_knots [ 0, 1 ] mult [ 3, 3 ] 
+ v_knots [
+  0.007337931111983218,
+  0.007827126519448765,
+  0.008945287450798589,
+  null
+] mult [ 4, 2, 4, 0 ] 
+ degrees 2 3 n 3 6 rational true periodic false false closed false false form  u_periodic,v_periodic,u_degree,v_degree,n_u_vertices,n_v_vertices,u_knot_type,v_knot_type,n_u_knots,n_v_knots,rational,u_closed,v_closed,surface_form,vertex_dim,bspline_vertices,u_knot_mult,v_knot_mult,u_knots,v_knots
+OFFSET_SURF raw values {"node_id":6329,"attributes_groups":0,"owner":8658,"next":8673,"previous":6243,"geometric_owner":10082,"sense":"-","check":"V","true_offset":false,"surface":6243,"offset":-0.0048259999999999996,"scale":null}
+B_SURFACE raw values {"node_id":6328,"attributes_groups":0,"owner":8,"next":6256,"previous":6239,"geometric_owner":6257,"sense":"-","nurbs":6258,"data":6259}
+2D curve range 0.7870462687740439 1.0000000000389864 start uv [ -2.6973834947692418e-17, 0.007040355111262308 ] end uv [ -2.6973834947692418e-17, 0.008945287451147331 ]
+basis range u 0 1 v 0.007337931111983218 0.008945287450798589 ; 2D curve outside the range for t in 0.7870462687740439 1.0000000000389864 max past: u 2.6973834947692424e-17 v 0.00029757600072090936
+trim end t 1.0000000000389864 uv [ -2.6973834947692418e-17, 0.008945287451147331 ]
+trim end t 0.7870462687740439 uv [ -2.6973834947692418e-17, 0.007040355111262308 ]
+vertex 6091 curveProject t 1.000000000000004 d 3.417e-17 uv [ -2.6973834947692418e-17, 0.008945287450798622 ]
+vertex 6150 curveProject t 0.7911241486131839 d 1.575e-4 uv [ -2.697383494769242e-17, 0.007076832918613232 ]
+offset d -0.0048259999999999996 basis sense -1 offset along natural normal by 0.0048259999999999996
+ t 0.893523 at clamped uv 0.000000 0.007993 kappa_u 96.02 (radius 10.415 mm) kappa_v -59.44 principal 116.28 -219.44 1 - d*kappa_u 0.5366 1 - d*k1 0.4389 1 - d*k2 2.0590
+ t 0.787046 at clamped uv 0.000000 0.007338 kappa_u 100.24 (radius 9.976 mm) kappa_v -36.19 principal 131.88 -181.25 1 - d*kappa_u 0.5163 1 - d*k1 0.3636 1 - d*k2 1.8747
+ t 1.000000 at clamped uv 0.000000 0.008945 kappa_u 93.74 (radius 10.668 mm) kappa_v -42.95 principal 107.07 -208.77 1 - d*kappa_u 0.5476 1 - d*k1 0.4833 1 - d*k2 2.0075
+ t 1.000000 at clamped uv 0.000000 0.008945 kappa_u 93.74 (radius 10.668 mm) kappa_v -42.95 principal 107.07 -208.77 1 - d*kappa_u 0.5476 1 - d*k1 0.4833 1 - d*k2 2.0075
+fit error 1.575e-4 t0 1 t1 0
+C( 0.7870462687740439 ) to vertex 6091 2.087e-3
+C( 0.7870462687740439 ) to vertex 6150 1.591e-4
+C( 1.0000000000389864 ) to vertex 6091 3.103e-13
+C( 1.0000000000389864 ) to vertex 6150 2.152e-3
+ fin face 6288 C( 0.7870462687740439 ) to vertex 6091 2.087e-3
+ fin face 6288 C( 0.7870462687740439 ) to vertex 6150 1.591e-4
+ fin face 6288 C( 1.0000000000389864 ) to vertex 6091 3.103e-13
+ fin face 6288 C( 1.0000000000389864 ) to vertex 6150 2.152e-3
+ fin face 6272 C( 0 ) to vertex 6091 3.273e-17
+ fin face 6272 C( 0 ) to vertex 6150 2.152e-3
+ fin face 6272 C( 1 ) to vertex 6091 2.150e-3
+ fin face 6272 C( 1 ) to vertex 6150 4.599e-5

@@ -1,0 +1,8 @@
+f666f342_head_face.sldprt exact SP_CURVE fins measured 180 of them trimmed 180 | trimmed point_1 at the edge first vertex 90 second 90
+   reader: curve*fin                  right 92 wrong 88
+   curve*fin*basis sense              right 180 wrong 0
+   fin*basis sense                    right 180 wrong 0
+   parm order (trimmed only) * fin    right 180 wrong 0
+   curve*fin*parm order               right 180 wrong 0
+   trimmed fins: reader rule          right 92 wrong 88
+   plain SP_CURVE fins: reader rule   right 180 wrong 0

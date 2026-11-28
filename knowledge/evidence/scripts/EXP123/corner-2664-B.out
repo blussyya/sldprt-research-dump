@@ -1,0 +1,9 @@
+check: converter offset against ext(no twist) at (-0.5, v0-0.001): 0.000e+0
+basis u 0..1, v 149.50606631090787..204.11438930674214
+chart 0 (u in, v out, u 0.0262, v 149.498710): converter's extension 1.430e-17, with the cross-derivative 1.430e-17
+chart 1 (u in, v in, u 0.2884, v 149.511367): converter's extension 9.941e-17, with the cross-derivative 9.941e-17
+chart 2 (u in, v in, u 0.4996, v 149.520908): converter's extension 4.076e-17, with the cross-derivative 4.076e-17
+chart 3 (u in, v in, u 0.7503, v 149.530082): converter's extension 5.562e-17, with the cross-derivative 5.562e-17
+chart 4 (u in, v in, u 0.9391, v 149.534657): converter's extension 1.900e-17, with the cross-derivative 1.900e-17
+chart 5 (u out, v in, u 1.1859, v 149.572227): converter's extension 2.797e-17, with the cross-derivative 2.797e-17
+chart 6 (u out, v in, u 3.1516, v 149.738154): converter's extension 7.758e-18, with the cross-derivative 7.758e-18

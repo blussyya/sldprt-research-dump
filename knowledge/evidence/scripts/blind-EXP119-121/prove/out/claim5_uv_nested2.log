@@ -1,0 +1,25 @@
+controls {"trimmed":{"n":190,"max":1.3452873016308138e-13,"over1e8":0,"overTol":0,"swappedBetter":0,"byType":{"plane":{"n":16,"max":6.293006791785826e-17},"bspline":{"n":100,"max":1.2127296198115683e-13},"cylinder":{"n":2,"max":1.3452873016308138e-13},"offset":{"n":56,"max":2.319922048901638e-15},"torus":{"n":12,"max":7.949501638480627e-18},"swept":{"n":4,"max":1.3877787807814457e-17}}}} {"blend":4008,"fracMaxErr":1.6464052343678759e-12,"pipeMax":1.5612511283791264e-17,"knownOffset1e6":9.99999999995579e-7,"contactR":[-1.5178830414797062e-18,-7.15573433840433e-18],"circleArc":{"got":0.017999999999979824,"want":0.018,"err":2.0174834025610267e-14,"estErr":1.874997430465856e-8}}
+points per kind on blends: see SUMMARY
+V blend 8118 nested true n 8 ms 33278 counts from support 1 vErr 3.90e-9 (5.58e-12 m) mid 0 midErr 0.00e+0 pipe 8.7e-15
+V blend 4172 nested true n 5 ms 20372 counts from support 1 vErr 5.65e-12 (1.48e-14 m) mid 0 midErr 0.00e+0 pipe 1.0e-15
+V blend 4163 nested true n 14 ms 46060 counts from support 1 vErr 6.01e-11 (1.56e-13 m) mid 4 midErr 7.17e-12 pipe 2.9e-17
+V blend 15058 nested true n 8 ms 28323 counts from support 1 vErr 1.56e-9 (2.31e-12 m) mid 0 midErr 0.00e+0 pipe 8.7e-15
+V blend 15483 nested true n 14 ms 48198 counts from support 1 vErr 5.53e-11 (1.44e-13 m) mid 4 midErr 9.57e-12 pipe 3.7e-17
+U blend 8118 r 0.001 n 8 spine intersection nested true ms 6812 slope 1.0021494 |slope|-1 2.149e-3 resid 4.18e-9 s span 3.157e-3 s err 2.1e-7
+U blend 4172 r 0.002 n 5 spine intersection nested true ms 1444 slope 1.0012174 |slope|-1 1.217e-3 resid 4.96e-12 s span 1.314e-3 s err 3.3e-11
+U blend 4163 ERROR deadline
+U blend 15058 r 0.001 n 8 spine intersection nested true ms 10637 slope 1.0021494 |slope|-1 2.149e-3 resid 4.18e-9 s span 3.157e-3 s err 2.1e-7
+U blend 15483 ERROR deadline
+SUMMARY SP_CURVEs 294 of them untrimmed 0 skipNested false blends in run 5 blends with points 62 done 5 errors 0 skipped (time) 0
+v: max |v - frac| over blends (best support): 3.900283422619832e-9 in metres 5.57616598209019e-12
+v: blends counting from support 0: 0 from support 1: 5 support-1 blends: 4163,4172,8118,15058,15483
+v: points with 0.02<v<0.98: 8 max err there 9.570344516873774e-12
+blends where neither support fits within 1e-6: []
+pipe residual max 8.676002624663504e-15 in-plane max 7.102543501117308e-11 contact radius max 9.048100810260529e-15
+u: blends tested 3 skipped (time) 0 |slope|-1 range 0.0012173652815103964 0.0021494144122684578 max residual 4.182189389289118e-9
+errors: [[4163,"deadline"],[15483,"deadline"]]
+foot fails 0
+
+real	6m17.045s
+user	5m0.719s
+sys	0m2.439s

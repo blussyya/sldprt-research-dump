@@ -1,0 +1,9 @@
+B_SURFACEs 1253 with an extended interval different from the original 172
+SP_CURVEs on B-surfaces (or their offsets) that run past the knot range 52 ; inside the recorded extended interval 50 ; outside it 2
+  outside: f666f342 e1073 u 0.000e+0..1.000e+0 v 1.000e+0..1.000e+0 ext u -0.9791137333228072,1 v -0.01,1 knots u -0.9791137333228072,1 v -0.01,1
+  outside: f666f342 e11280 u 0.000e+0..1.000e+0 v 1.000e+0..1.000e+0 ext u -0.9791137333228072,1 v -0.01,1 knots u -0.9791137333228072,1 v -0.01,1
+curves outside in one parameter and by rounding (<1e-12) in the other at the same point: 3
+   0739c559 edge 6075 offset image moves 1.211e-4 when snapped; past range u 2.70e-17 v 2.98e-4
+   f666f342 edge 1073 bspline image moves 2.861e-17 when snapped; past range u 5.49e-6 v 4.44e-16
+   f666f342 edge 11280 bspline image moves 2.861e-17 when snapped; past range u 5.49e-6 v 4.44e-16
+time 129s

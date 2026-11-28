@@ -1,0 +1,26 @@
+offset 6329 d -0.0048259999999999996 along natural normal by 0.0048259999999999996 basis 6328 v range 0.007337931111983218 0.008945287450798589 u range 0 1
+control: variants inside the knot range agree to 0.00e+0
+
+edge 6081 tolerant true tol 0.00001 v [ 6091, 6088 ] vtol [ 0.00001, 0.00001 ] 2D uv [ '0.0000000', '0.0089453' ] -> [ '1.0000000', '0.0089453' ] v span 0.0089453 0.0089453 past range by 0.000e+0 6.765e-17 other spcurve on cylinder
+conv   v6091: end 4.72e-17 foot 3.94e-17 v6088: end 6.52e-17 foot 4.60e-17 | to other fin: in range max 0.00e+0, past range max 1.68e-6
+notw   v6091: end 5.24e-17 foot 4.39e-17 v6088: end 6.52e-17 foot 4.60e-17 | to other fin: in range max 0.00e+0, past range max 1.68e-6
+poly   v6091: end 1.43e-16 foot 6.55e-17 v6088: end 9.32e-17 foot 2.08e-17 | to other fin: in range max 0.00e+0, past range max 1.68e-6
+c2     v6091: end 1.92e-12 foot 1.27e-12 v6088: end 8.66e-13 foot 4.93e-14 | to other fin: in range max 0.00e+0, past range max 1.68e-6
+clamp  v6091: end 3.40e-17 foot 1.39e-17 v6088: end 1.02e-16 foot 4.60e-17 | to other fin: in range max 0.00e+0, past range max 1.68e-6
+flip   v6091: end 9.65e-3 foot 9.65e-3 v6088: end 9.65e-3 foot 9.65e-3 | to other fin: in range max 0.00e+0, past range max 9.65e-3
+
+edge 6075 tolerant true tol 0.00001 v [ 6091, 6150 ] vtol [ 0.00001, 0.00004821178821178821 ] 2D uv [ '-0.0000000', '0.0070404' ] -> [ '-0.0000000', '0.0089453' ] v span 0.0070404 0.0089453 past range by 2.976e-4 3.487e-13 other spcurve on cylinder
+conv   v6091: end 3.10e-13 foot 2.86e-17 v6150: end 1.59e-4 foot 1.57e-4 | to other fin: in range max 4.05e-6, past range max 1.02e-4
+notw   v6091: end 3.10e-13 foot 2.86e-17 v6150: end 1.59e-4 foot 1.57e-4 | to other fin: in range max 4.05e-6, past range max 1.02e-4
+poly   v6091: end 5.21e-13 foot 7.08e-17 v6150: end 8.26e-5 foot 5.09e-5 | to other fin: in range max 4.05e-6, past range max 6.48e-5
+c2     v6091: end 2.39e-12 foot 5.45e-13 v6150: end 8.68e-5 foot 5.27e-5 | to other fin: in range max 4.05e-6, past range max 6.80e-5
+clamp  v6091: end 3.40e-17 foot 3.40e-17 v6150: end 2.26e-4 foot 2.26e-4 | to other fin: in range max 4.05e-6, past range max 4.10e-6
+flip   v6091: end 9.65e-3 foot 9.65e-3 v6150: end 9.67e-3 foot 9.67e-3 | to other fin: in range max 9.65e-3, past range max 9.65e-3
+
+edge 6080 tolerant true tol 0.00001 v [ 6088, 6150 ] vtol [ 0.00001, 0.00004821178821178821 ] 2D uv [ '1.0000000', '0.0089453' ] -> [ '1.0000000', '0.0071220' ] v span 0.0071220 0.0089453 past range by 2.160e-4 0.000e+0 other spcurve on plane
+conv   v6088: end 8.73e-17 foot 5.47e-17 v6150: end 1.01e-16 foot 8.67e-17 | to other fin: in range max 2.68e-6, past range max 6.28e-6
+notw   v6088: end 8.73e-17 foot 5.47e-17 v6150: end 3.14e-16 foot 3.14e-16 | to other fin: in range max 2.68e-6, past range max 6.28e-6
+poly   v6088: end 8.73e-17 foot 5.47e-17 v6150: end 7.38e-6 foot 7.38e-6 | to other fin: in range max 2.68e-6, past range max 3.67e-7
+c2     v6088: end 8.73e-17 foot 5.47e-17 v6150: end 7.63e-6 foot 7.63e-6 | to other fin: in range max 2.68e-6, past range max 3.62e-7
+clamp  v6088: end 8.73e-17 foot 5.47e-17 v6150: end 2.13e-4 foot 2.13e-4 | to other fin: in range max 2.68e-6, past range max 3.52e-7
+flip   v6088: end 9.65e-3 foot 9.65e-3 v6150: end 9.65e-3 foot 9.65e-3 | to other fin: in range max 9.65e-3, past range max 9.65e-3

@@ -1,0 +1,64 @@
+--- a/src/geom/eval.js	2026-11-26 15:19:42.308152392 +0000
++++ b/src/geom/eval.js	2026-11-26 20:15:37.919259255 +0000
+@@ -145,24 +145,31 @@
+   }
+ }
+ /* Parameter of the point on curve c closest to p, and the distance. For periodic curves the
+- * parameter is in [0, 2π). Bounded curves are searched over their own range. */
+-function curveProject(c,p){
+-  if(c.type==='trimmed'){const r=curveProject(c.basis,p);return r;}
++ * parameter is in [0, 2π). Bounded curves are searched over their own range. `seed`, a parameter
++ * near the answer (a trim's stored one), optionally starts a second Newton. */
++function curveProject(c,p,seed){
++  if(c.type==='trimmed'){const r=curveProject(c.basis,p,seed);return r;}
+   if(c.type==='line'){const t=dot(sub(p,c.p),c.d);return {t,d:dist(p,curvePoint(c,t))};}
+   if(c.type==='circle'){const {x,y}=frame(c.n,c.x),q=sub(p,c.c);let t=Math.atan2(dot(q,y),dot(q,x));if(t<0)t+=TAU;return {t,d:dist(p,curvePoint(c,t))};}
+   // ellipse, B-spline and curves on surfaces: dense sampling, then Newton on (C(t)-p)·C'(t) = 0
+   const [a,b]=curveRange(c),N=c.type==='bspline'?Math.max(64,c.ctrl.length*16):c.type==='spcurve'?Math.max(64,c.c2.ctrl.length*16):256;
+   let best={t:a,d:Infinity};
+   for(let i=0;i<=N;i++){const t=a+(b-a)*i/N,d=dist(p,curvePoint(c,t));if(d<best.d)best={t,d};}
+-  let t=best.t;
+-  for(let it=0;it<50;it++){
+-    const h=(b-a)*1e-7,C=curvePoint(c,t),D=curveTangent(c,t),D2=mul(sub(curveTangent(c,Math.min(b,t+h)),curveTangent(c,Math.max(a,t-h))),1/(Math.min(b,t+h)-Math.max(a,t-h)));
+-    const f=dot(sub(C,p),D),fp=dot(D,D)+dot(sub(C,p),D2);if(!fp)break;
+-    let nt=t-f/fp;if(c.type==='ellipse'){nt=((nt%TAU)+TAU)%TAU;}else nt=Math.min(b,Math.max(a,nt));
+-    if(Math.abs(nt-t)<1e-15*(1+Math.abs(t))){t=nt;break;}t=nt;
+-  }
+-  const d=dist(p,curvePoint(c,t));
+-  return d<=best.d?{t,d}:best;
++  const newton=t=>{
++    for(let it=0;it<50;it++){
++      const h=(b-a)*1e-7,C=curvePoint(c,t),D=curveTangent(c,t),D2=mul(sub(curveTangent(c,Math.min(b,t+h)),curveTangent(c,Math.max(a,t-h))),1/(Math.min(b,t+h)-Math.max(a,t-h)));
++      const f=dot(sub(C,p),D),fp=dot(D,D)+dot(sub(C,p),D2);if(!fp)break;
++      let nt=t-f/fp;if(c.type==='ellipse'){nt=((nt%TAU)+TAU)%TAU;}else nt=Math.min(b,Math.max(a,nt));
++      if(Math.abs(nt-t)<1e-15*(1+Math.abs(t))){t=nt;break;}t=nt;
++    }
++    return {t,d:dist(p,curvePoint(c,t))};
++  };
++  let r=newton(best.t);if(best.d<r.d)r=best;
++  // On a curve that comes back near p, the nearest sample can be on the wrong turn: f0b9a118's
++  // thread edge 152 has 4.5 samples per coil, and Newton from the nearest settled a coil early,
++  // 4.49e-4 m from the vertex the trim puts it on (EXP-122). The seed starts Newton on the right one.
++  if(seed!==undefined&&seed>=a&&seed<=b){const q=newton(seed);if(q.d<r.d)r=q;}
++  return r;
+ }
+ 
+ /* ---------------- surfaces: evaluation ---------------- */
+--- a/src/brep/fit.js	2026-11-26 17:43:54.111243838 +0000
++++ b/src/brep/fit.js	2026-11-26 20:15:37.919765620 +0000
+@@ -395,7 +395,14 @@
+ /* SP_CURVE: the surface's image of its 2D B-spline. On a plane the image is itself a B-spline. */
+ function spcurveEdge(e,c,p0,p1,tol,vtol){
+   const S=c.surface;
+-  let ta=p0?G.curveProject(c,p0).t:G.curveRange(c)[0],tb=p1?G.curveProject(c,p1).t:G.curveRange(c)[1];
++  // The file's trim (parm_1, parm_2, on the edge's curve or a fin over the same 2D curve) seeds each
++  // end's projection, the trim end nearer a vertex for that vertex. The trim alone isn't used: on
++  // 170 of 2,127 trimmed SP_CURVE edges in the online sample its ends are further from the vertices
++  // than the projection's, though within tolerance (EXP-122).
++  let s0,s1;const trim=[e.curve,...(e.pcurves||[]).map(pc=>pc.curve)].find(k=>k&&k.type==='trimmed'&&k.basis.c2===c.c2);
++  if(trim&&p0&&p1){const a=G.curvePoint(c,trim.t0),b=G.curvePoint(c,trim.t1);
++    if(dist(a,p0)+dist(b,p1)<=dist(a,p1)+dist(b,p0)){s0=trim.t0;s1=trim.t1;}else{s0=trim.t1;s1=trim.t0;}}
++  let ta=p0?G.curveProject(c,p0,s0).t:G.curveRange(c)[0],tb=p1?G.curveProject(c,p1,s1).t:G.curveRange(c)[1];
+   // a projection at a degenerate tip (a blend's u=0 station, where the v parameter is free until
+   // the Newton settles) can return the same parameter for both end vertices; the 2D curve's own
+   // range, oriented by which 3D end is nearer, is then the only usable one

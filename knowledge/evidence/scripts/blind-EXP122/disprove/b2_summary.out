@@ -1,0 +1,47 @@
+load failures 5 10582557_927 34a1cacb_912 8ac95686_sep 9e494ca4_911 d7b58324_sma
+
+== edge curves that are trimmed SP_CURVEs, two different vertices: 2127 (parts 26); not evaluable 59 [surfaceEval: blend], errors 0, measured 2068
+   of which tolerant (e.curve is a fin curve) 1979
+   control: dense-profile minimum distance: median 2.71e-17 ends over 1e-8: 237 of 4136
+   ends with projection > 1e-8 and trim end <= 1e-8: 1 on edges f0b9a118:152
+      f0b9a118 edge 152 edge end 0 surf bspline  proj 4.49e-4 trim 7.37e-19 dense min 1.04e-18 seed 7.37e-19
+   ends with projection > 1e-8 and trim end > 1e-8 but 10x nearer: 0
+   ends where curveProject is >1e-9 worse than the dense profile: 3
+      5f8e9db3 edge 6 edge end 0 surf bspline  n 2 proj 3.02e-7 t 0.000000 dense 1.32e-10 t 0.999880 trim 3.02e-7 t 0 seed 3.02e-7 t 0.000000
+      5f8e9db3 edge 272 edge end 1 surf plane  n 17 proj 3.02e-7 t 0.000000 dense 1.30e-9 t 0.999886 trim 3.02e-7 t 1 seed 1.30e-9 t 0.999886
+      f0b9a118 edge 152 edge end 0 surf bspline  n 2 proj 4.49e-4 t 0.031642 dense 1.04e-18 t 0.103400 trim 7.37e-19 t 0.10339988054274761 seed 7.37e-19 t 0.103400
+   ends with projection > 1e-8 (any trim): 240 on 171 curves
+   ends where the trim end is further than the projection: 383 on 345 curves; trim > 1e-8 there: 32 ends on 31 curves; trim beyond max(edge, vertex) tolerance: 47
+     trim distance there (over 1e-8): min 1.10e-8 median 2.70e-7 max 1.59e-4
+     beyond tol: 0739c559 edge 6075 edge end 1 trim 1.59e-4 proj 1.57e-4 tol 4.82e-5
+     beyond tol: a4ecc6f5 edge 34610 edge end 1 trim 9.85e-13 proj 9.82e-13 tol 0.00e+0
+     beyond tol: a4ecc6f5 edge 34000 edge end 0 trim 9.84e-13 proj 9.80e-13 tol 0.00e+0
+     beyond tol: a4ecc6f5 edge 33998 edge end 1 trim 9.52e-13 proj 9.49e-13 tol 0.00e+0
+     beyond tol: a4ecc6f5 edge 4792 edge end 1 trim 9.80e-13 proj 9.79e-13 tol 0.00e+0
+     beyond tol: a4ecc6f5 edge 4880 edge end 1 trim 9.81e-13 proj 9.78e-13 tol 0.00e+0
+     beyond tol: a4ecc6f5 edge 7333 edge end 1 trim 9.79e-13 proj 9.76e-13 tol 0.00e+0
+     beyond tol: a4ecc6f5 edge 6675 edge end 1 trim 9.81e-13 proj 9.76e-13 tol 0.00e+0
+     beyond tol: a4ecc6f5 edge 6677 edge end 0 trim 9.81e-13 proj 9.76e-13 tol 0.00e+0
+     beyond tol: a4ecc6f5 edge 6017 edge end 1 trim 9.80e-13 proj 9.75e-13 tol 0.00e+0
+   ends where the seed changes the foot (|dt| > 1e-9): 2 on 2 curves
+      5f8e9db3 edge 272 edge end 1 surf plane proj t 0.000000000 3.02e-7 -> seed t 0.999885776 1.30e-9 trim t 1 3.02e-7 |seed-trim| dt 1.14e-4
+      f0b9a118 edge 152 edge end 0 surf bspline proj t 0.031642376 4.49e-4 -> seed t 0.103399881 7.37e-19 trim t 0.10339988054274761 7.37e-19 |seed-trim| dt 0.00e+0
+   ends with two feet within 1e-7 m at parameters > 1e-6 apart: 0
+
+== fin curves that are trimmed SP_CURVEs, two different vertices: 2026 (parts 24); not evaluable 57 [surfaceEval: blend], errors 0, measured 1969
+   control: dense-profile minimum distance: median 2.03e-17 ends over 1e-8: 211 of 3938
+   ends with projection > 1e-8 and trim end <= 1e-8: 1 on edges f0b9a118:146
+      f0b9a118 edge 146 fin1 end 0 surf bspline  proj 4.49e-4 trim 1.65e-17 dense min 1.65e-17 seed 4.02e-18
+   ends with projection > 1e-8 and trim end > 1e-8 but 10x nearer: 0
+   ends where curveProject is >1e-9 worse than the dense profile: 1
+      f0b9a118 edge 146 fin1 end 0 surf bspline  n 2 proj 4.49e-4 t 0.887648 dense 1.65e-17 t 0.959406 trim 1.65e-17 t 0.9594058181147018 seed 4.02e-18 t 0.959406
+   ends with projection > 1e-8 (any trim): 212 on 150 curves
+   ends where the trim end is further than the projection: 247 on 212 curves; trim > 1e-8 there: 35 ends on 34 curves; trim beyond max(edge, vertex) tolerance: 0
+     trim distance there (over 1e-8): min 1.10e-8 median 2.70e-7 max 4.60e-5
+   ends where the seed changes the foot (|dt| > 1e-9): 1 on 1 curves
+      f0b9a118 edge 146 fin1 end 0 surf bspline proj t 0.887648283 4.49e-4 -> seed t 0.959405818 4.02e-18 trim t 0.9594058181147018 1.65e-17 |seed-trim| dt 1.11e-16
+   ends with two feet within 1e-7 m at parameters > 1e-6 apart: 2
+      2f121983 edge 26 fin0 end 0 surf plane n 65 range 0.0000..1.0000 feet 0.000000@3.70e-31 1.000000@1.67e-16 | proj 0.000000 seed 0.000000 trim 0
+      2f121983 edge 26 fin1 end 0 surf cylinder n 2 range 0.0000..1.0000 feet 1.000000@3.12e-17 0.000000@2.17e-16 | proj 1.000000 seed 1.000000 trim 1
+
+parts measured 26

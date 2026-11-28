@@ -1,0 +1,50 @@
+controls {"trimmed":{"n":190,"max":1.3452873016308138e-13,"over1e8":0,"overTol":0,"swappedBetter":0,"byType":{"plane":{"n":16,"max":6.293006791785826e-17},"bspline":{"n":100,"max":1.2127296198115683e-13},"cylinder":{"n":2,"max":1.3452873016308138e-13},"offset":{"n":56,"max":2.319922048901638e-15},"torus":{"n":12,"max":7.949501638480627e-18},"swept":{"n":4,"max":1.3877787807814457e-17}}}} {"blend":4008,"fracMaxErr":1.6464052343678759e-12,"pipeMax":1.5612511283791264e-17,"knownOffset1e6":9.99999999995579e-7,"contactR":[-1.5178830414797062e-18,-7.15573433840433e-18],"circleArc":{"got":0.017999999999979824,"want":0.018,"err":2.0174834025610267e-14,"estErr":1.874997430465856e-8}}
+points per kind on blends: see SUMMARY
+V blend 8060 nested false n 2 ms 470 counts from support 0 vErr 1.79e-10 (2.54e-13 m) mid 0 midErr 0.00e+0 pipe 8.4e-15
+V blend 8063 nested false n 2 ms 23 counts from support 0 vErr 1.54e-10 (2.66e-13 m) mid 0 midErr 0.00e+0 pipe 6.2e-15
+V blend 4076 nested false n 2 ms 543 counts from support 1 vErr 1.08e-12 (4.35e-15 m) mid 0 midErr 0.00e+0 pipe 2.3e-17
+V blend 4079 nested false n 2 ms 311 counts from support 0 vErr 2.52e-12 (1.00e-14 m) mid 0 midErr 0.00e+0 pipe 2.2e-17
+V blend 4413 nested false n 2 ms 194 counts from support 1 vErr 3.03e-13 (1.64e-16 m) mid 0 midErr 0.00e+0 pipe 2.5e-17
+V blend 4407 nested false n 2 ms 340 counts from support 0 vErr 2.48e-12 (1.33e-15 m) mid 0 midErr 0.00e+0 pipe 2.4e-17
+V blend 4404 nested false n 2 ms 426 counts from support 1 vErr 5.80e-14 (3.19e-17 m) mid 0 midErr 0.00e+0 pipe 1.7e-17
+V blend 4398 nested false n 2 ms 656 counts from support 1 vErr 2.21e-12 (1.21e-15 m) mid 0 midErr 0.00e+0 pipe 1.9e-17
+V blend 4004 nested false n 2 ms 521 counts from support 0 vErr 6.54e-12 (1.32e-14 m) mid 0 midErr 0.00e+0 pipe 3.0e-17
+V blend 4008 nested false n 2 ms 25 counts from support 0 vErr 1.70e-12 (3.43e-15 m) mid 0 midErr 0.00e+0 pipe 1.0e-17
+V blend 15727 nested false n 2 ms 785 counts from support 0 vErr 3.16e-13 (1.70e-16 m) mid 0 midErr 0.00e+0 pipe 1.8e-17
+V blend 15733 nested false n 2 ms 478 counts from support 1 vErr 7.90e-13 (4.28e-16 m) mid 0 midErr 0.00e+0 pipe 5.2e-17
+V blend 15071 nested false n 2 ms 183 counts from support 0 vErr 1.79e-10 (2.54e-13 m) mid 0 midErr 0.00e+0 pipe 8.4e-15
+V blend 15074 nested false n 2 ms 58 counts from support 0 vErr 1.54e-10 (2.66e-13 m) mid 0 midErr 0.00e+0 pipe 6.2e-15
+V blend 15736 nested false n 2 ms 227 counts from support 0 vErr 1.05e-12 (4.10e-16 m) mid 0 midErr 0.00e+0 pipe 3.1e-18
+V blend 15739 nested false n 2 ms 200 counts from support 1 vErr 3.73e-14 (1.46e-17 m) mid 0 midErr 0.00e+0 pipe 1.4e-17
+V blend 15718 nested false n 2 ms 554 counts from support 1 vErr 8.05e-13 (4.41e-16 m) mid 0 midErr 0.00e+0 pipe 9.1e-18
+V blend 15724 nested false n 2 ms 412 counts from support 1 vErr 4.84e-14 (2.66e-17 m) mid 0 midErr 0.00e+0 pipe 2.3e-17
+V blend 15328 nested false n 2 ms 265 counts from support 0 vErr 4.79e-12 (9.65e-15 m) mid 0 midErr 0.00e+0 pipe 1.4e-17
+V blend 15324 nested false n 2 ms 389 counts from support 0 vErr 1.94e-11 (3.92e-14 m) mid 0 midErr 0.00e+0 pipe 1.7e-17
+V blend 15396 nested false n 2 ms 596 counts from support 1 vErr 1.45e-13 (5.83e-16 m) mid 0 midErr 0.00e+0 pipe 3.5e-17
+V blend 15432 nested false n 2 ms 404 counts from support 1 vErr 1.90e-11 (7.71e-14 m) mid 0 midErr 0.00e+0 pipe 3.8e-17
+V blend 15399 nested false n 2 ms 170 counts from support 0 vErr 3.20e-11 (1.27e-13 m) mid 0 midErr 0.00e+0 pipe 6.5e-18
+V blend 15460 nested false n 2 ms 393 counts from support 1 vErr 2.39e-13 (1.88e-16 m) mid 0 midErr 0.00e+0 pipe 2.0e-17
+V blend 15463 nested false n 4 ms 559 counts from support 0 vErr 1.14e-11 (8.92e-15 m) mid 0 midErr 0.00e+0 pipe 2.0e-17
+V blend 4112 nested false n 2 ms 202 counts from support 1 vErr 5.30e-12 (2.15e-14 m) mid 0 midErr 0.00e+0 pipe 3.0e-17
+V blend 15469 nested false n 2 ms 332 counts from support 1 vErr 2.76e-12 (2.17e-15 m) mid 0 midErr 0.00e+0 pipe 3.5e-17
+V blend 4146 nested false n 2 ms 596 counts from support 0 vErr 2.04e-13 (1.61e-16 m) mid 1 midErr 1.63e-13 pipe 2.7e-17
+V blend 15466 nested false n 2 ms 411 counts from support 0 vErr 3.07e-13 (2.42e-16 m) mid 1 midErr 3.07e-13 pipe 4.2e-17
+V blend 4149 nested false n 2 ms 384 counts from support 1 vErr 3.89e-13 (3.06e-16 m) mid 0 midErr 0.00e+0 pipe 8.1e-17
+V blend 4143 nested false n 4 ms 331 counts from support 0 vErr 3.80e-12 (2.97e-15 m) mid 0 midErr 0.00e+0 pipe 2.5e-17
+V blend 15319 nested false n 2 ms 33 counts from support 0 vErr 6.22e-15 (1.46e-17 m) mid 0 midErr 0.00e+0 pipe 1.7e-17
+V blend 15310 nested false n 4 ms 79 counts from support 0 vErr 6.15e-13 (1.45e-15 m) mid 0 midErr 0.00e+0 pipe 8.7e-18
+V blend 15314 nested false n 2 ms 33 counts from support 0 vErr 1.11e-13 (2.62e-16 m) mid 0 midErr 0.00e+0 pipe 7.8e-18
+V blend 4140 nested false n 2 ms 513 counts from support 1 vErr 1.52e-13 (1.19e-16 m) mid 0 midErr 0.00e+0 pipe 1.2e-17
+V blend 3994 nested false n 2 ms 33 counts from support 0 vErr 3.74e-14 (8.80e-17 m) mid 0 midErr 0.00e+0 pipe 6.5e-18
+V blend 3990 nested false n 4 ms 48 counts from support 0 vErr 6.04e-13 (1.42e-15 m) mid 0 midErr 0.00e+0 pipe 6.5e-18
+V blend 3999 nested false n 2 ms 63 counts from support 0 vErr 3.33e-16 (7.85e-19 m) mid 0 midErr 0.00e+0 pipe 8.9e-18
+V blend 4419 nested false n 2 ms 182 counts from support 1 vErr 7.58e-14 (2.96e-17 m) mid 0 midErr 0.00e+0 pipe 3.3e-17
+V blend 4416 nested false n 2 ms 232 counts from support 0 vErr 1.02e-11 (4.01e-15 m) mid 0 midErr 0.00e+0 pipe 8.6e-18
+V blend 8118 nested true n 8 ms 25134 counts from support 1 vErr 3.90e-9 (5.58e-12 m) mid 0 midErr 0.00e+0 pipe 8.7e-15
+V blend 4172 nested true n 5 ms 14375 counts from support 1 vErr 5.65e-12 (1.48e-14 m) mid 0 midErr 0.00e+0 pipe 1.0e-15
+V blend 4163 nested true n 14 ms 36354 counts from support 1 vErr 6.01e-11 (1.56e-13 m) mid 4 midErr 7.17e-12 pipe 2.9e-17
+V blend 4178 nested true n 7 ms 96319 counts from support 0 vErr 3.73e-12 (9.75e-15 m) mid 2 midErr 3.73e-12 pipe 9.7e-17
+
+real	9m50.020s
+user	8m27.308s
+sys	0m3.402s

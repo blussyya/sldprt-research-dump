@@ -1,0 +1,20 @@
+blend15483: blend15483{E r=0.002,0.002 sup offset15507(d=-0.0035 of bspline15506[42x39 ku -88.4790..66.0167 kv -45.7324..47.5587]) & blend15482{R r=0,0 sup offset15921(d=-0.002 of bspline15923[42x39 ku -88.4790..66.0167 kv -45.7324..47.5587]) & bspline15500[3x96 ku 0.0000..1.0100 kv 0.0023..0.8616] spine intersection16795(offset15481(d=-0.002 of bspline15923[42x39 ku -88.4790..66.0167 kv -45.7324..47.5587]) x bspline15500[3x96 ku 0.0000..1.0100 kv 0.0023..0.8616])} spine intersection16794(offset15478(d=-0.0015 of bspline15506[42x39 ku -88.4790..66.0167 kv -45.7324..47.5587]) x blend15480{R r=-0.002,0.002 sup bspline15923[42x39 ku -88.4790..66.0167 kv -45.7324..47.5587] & offset15479(d=-0.002 of bspline15500[3x96 ku 0.0000..1.0100 kv 0.0023..0.8616]) spine intersection16795(offset15481(d=-0.002 of bspline15923[42x39 ku -88.4790..66.0167 kv -45.7324..47.5587]) x bspline15500[3x96 ku 0.0000..1.0100 kv 0.0023..0.8616])})}
+spine fit error 9.314839524449703e-10 ctrl 213 range [ 0, 1 ]
+spine length m 0.11917486699653292
+face 13093 sameSense true loops 1
+  edge 11178 sense true same true 2D 0.00688,1.0000 -> 0.11341,1.0000 surf blend15483 v 12312@t=0.2182(s=0.02600,pipe 5.0e-11) 12063@t=0.0241(s=0.00288,pipe 1.2e-12) fins 13093+,13150-
+  edge 11179 sense true same true 2D 0.00688,-0.0000 -> 0.00688,1.0000 surf blend15483 v 12063@t=0.0241(s=0.00288,pipe 1.2e-12) 12059@t=0.0241(s=0.00287,pipe 3.5e-8) fins 13093+,14137-
+  edge 11180 sense true same true 2D 0.11341,0.0000 -> 0.00688,0.0000 surf blend15483 v 12059@t=0.0241(s=0.00287,pipe 3.5e-8) 12056@t=0.2548(s=0.03037,pipe 6.7e-9) fins 13093+,12743-
+  edge 11172 sense false same true inter blend15483 x blendBound15440 chart 2 v 12058@t=0.2316(s=0.02760,pipe 1.4e-10) 12056@t=0.2548(s=0.03037,pipe 6.7e-9) fins 
+  edge 11177 sense false same true 2D 1.00000,2.4422 -> 1.00000,1.4435 surf bspline15361 v 12313@t=0.2181(s=0.02599,pipe 9.8e-11) 12058@t=0.2316(s=0.02760,pipe 1.4e-10) fins 13085+,13093-
+  edge 11615 sense false same true inter blendBound15439 x blend15483 chart 16 v 12312@t=0.2182(s=0.02600,pipe 5.0e-11) 12313@t=0.2181(s=0.02599,pipe 9.8e-11) fins 
+face 13171 sameSense true loops 1
+  edge 11195 sense true same true inter plane15999 x blend15483 chart 7 v 12340@t=0.7117(s=0.08482,pipe 5.0e-11) 12066@t=0.7077(s=0.08434,pipe 8.6e-12) fins 
+  edge 11196 sense true same true 2D 0.00688,1.0000 -> 0.11341,1.0000 surf blend15483 v 12066@t=0.7077(s=0.08434,pipe 8.6e-12) 12317@t=0.3259(s=0.03884,pipe 2.8e-12) fins 13171+,13157-
+  edge 11621 sense false same true inter blendBound15441 x blend15483 chart 16 v 12315@t=0.3259(s=0.03884,pipe 4.9e-11) 12317@t=0.3259(s=0.03884,pipe 2.8e-12) fins 
+  edge 11618 sense false same true 2D 1.00000,2.7436 -> 1.00000,1.7364 surf bspline15362 v 12067@t=0.3113(s=0.03710,pipe 8.4e-13) 12315@t=0.3259(s=0.03884,pipe 4.9e-11) fins 14341+,13171-
+  edge 11174 sense false same true inter blend15483 x blendBound15440 chart 4 v 12068@t=0.2847(s=0.03393,pipe 8.8e-10) 12067@t=0.3113(s=0.03710,pipe 8.4e-13) fins 
+  edge 11197 sense true same true 2D 0.11341,0.0000 -> 0.00688,0.0000 surf blend15483 v 12068@t=0.2847(s=0.03393,pipe 8.8e-10) 12338@t=0.7035(s=0.08385,pipe 6.1e-11) fins 13171+,12743-
+  edge 11654 sense false same true inter blend15483 x blend15352 chart 6 v 12340@t=0.7117(s=0.08482,pipe 5.0e-11) 12338@t=0.7035(s=0.08385,pipe 6.1e-11) fins 
+spine chart points 9 start L end L
+chart polyline length 0.11888985183340076

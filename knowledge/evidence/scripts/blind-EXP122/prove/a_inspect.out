@@ -1,0 +1,43 @@
+load ms 261 faces 33 edges 70
+edge 152 v [ 161, 157 ] sameSense true tol 0.0000010237769995820028 curve type trimmed
+basisSense 1 t0 0.10339988054274761 t1 1 p0 [
+  0.0011521285514034642,
+  -0.00048487091172904457,
+  -0.005999999999999999
+] p1 [
+  -0.0009575860671070261,
+  0.0008034481464802182,
+  -0.0003973900332306085
+]
+basis spcurve surface bspline 191 c2 deg 1 nctrl 2 range [ 0, 1 ] sptol null
+surf du dv 1 2 n 2 169 ku range 0 1 kv 0 0.9921045194697301
+vertex 161 [
+  0.0011521285514034646,
+  -0.0004848709117290439,
+  -0.005999999999999999
+] tol 0.0000010237769995844942
+vertex 157 [
+  -0.000957578438928909,
+  0.0008034572377394673,
+  -0.00039739213371732334
+] tol 0.0000010356654993730644
+fin face 169 curve trimmed [
+  0.10339988054274761,
+  1,
+  'spcurve',
+  'bspline',
+  'same c2 as edge',
+  true,
+  'same curve obj',
+  true
+] sameSense true
+fin face 27 curve trimmed [
+  1,
+  0,
+  'spcurve',
+  'cylinder',
+  'same c2 as edge',
+  false,
+  'same curve obj',
+  false
+] sameSense false

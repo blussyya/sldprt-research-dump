@@ -1,0 +1,39 @@
+control {"onBlend":1.6479873021779667e-17,"frac04":0.4000000000069854,"moved1e8":1.0000000010782634e-8}
+fit face 13093 {"uRange":[0.018085816931002904,0.33201103348765804],"error":7.031950303732631e-9,"cpuS":123.558385,"nu":29,"v0RowToSupport0Contact":3.0898260455634393e-10,"v1RowToSupport1Contact":5.789780120524255e-12,"midPipe":1.4854054748367207e-10}
+fit face 13171 {"uRange":[0.20817363624916668,0.7216051493126419],"error":8.401947333615961e-9,"cpuS":1.27357,"nu":35,"v0RowToSupport0Contact":1.2805404618459715e-10,"v1RowToSupport1Contact":1.8704233650749397e-12,"midPipe":5.4584906473281736e-11}
+stand-in spines [{"blend":15483,"maxToExactSpine":3.3003890746826224e-10},{"blend":15482,"maxToExactSpine":1.9832295844482815e-12}]
+edge 11178 face 13093 contact v2d=1.000000 | old:fitA fit 2.44e-3 true 1.50e-3 (pipe 3.2e-4 nbr 1.5e-3 cont 6.6e-4 ends 0.0e+0 frac -0.000..1.000) | new:fitA fit 8.50e-9 true 4.32e-7 (pipe 7.8e-9 nbr 7.9e-9 cont 8.9e-9 ends 4.3e-7 frac -0.000..0.000) | old:own fit 2.44e-3 true 1.50e-3 (pipe 3.2e-4 nbr 1.5e-3 cont 6.6e-4 ends 0.0e+0 frac -0.000..1.000) | new:own fit 8.50e-9 true 4.32e-7 (pipe 7.8e-9 nbr 7.9e-9 cont 8.9e-9 ends 4.3e-7 frac -0.000..0.000)
+   claim3 {"v2d":1,"toFitV0":[4.3193430194726004e-7,7.071396968714725e-8],"toFitV1":[0.00243000571094307,0.0024353252028337267],"toSupport0Contact":[4.2908741657910354e-7,6.928681328607529e-8],"toSupport1Contact":[0.002430024088819725,0.00243532625383476],"fracAtVertices":[-0.00016432328579224742,-0.000026462740437747684]}
+edge 11179 face 13093 section  | old:fitA fit 5.27e-9 true 1.64e-6 (pipe 4.8e-9 nbr 7.1e-8 cont 0.0e+0 ends 1.6e-6 frac 0.000..1.000) | new:fitA fit 5.27e-9 true 1.64e-6 (pipe 4.8e-9 nbr 7.1e-8 cont 0.0e+0 ends 1.6e-6 frac 0.000..1.000) | old:own fit 5.27e-9 true 1.64e-6 (pipe 4.8e-9 nbr 7.1e-8 cont 0.0e+0 ends 1.6e-6 frac 0.000..1.000) | new:own fit 5.27e-9 true 1.64e-6 (pipe 4.8e-9 nbr 7.1e-8 cont 0.0e+0 ends 1.6e-6 frac 0.000..1.000)
+edge 11180 face 13093 contact v2d=0.000000 | old:fitA fit 2.44e-3 true 1.50e-3 (pipe 2.6e-4 nbr 1.5e-3 cont 5.1e-4 ends 1.6e-17 frac -0.000..1.000) | new:fitA fit 8.96e-9 true 5.15e-8 (pipe 6.9e-9 nbr 8.0e-9 cont 4.9e-8 ends 5.2e-8 frac 1.000..1.000) | old:own fit 2.44e-3 true 1.50e-3 (pipe 2.6e-4 nbr 1.5e-3 cont 5.1e-4 ends 1.6e-17 frac -0.000..1.000) | new:own fit 8.96e-9 true 5.15e-8 (pipe 6.9e-9 nbr 8.0e-9 cont 4.9e-8 ends 5.2e-8 frac 1.000..1.000)
+   claim3 {"v2d":0,"toFitV0":[0.002435277196979524,0.0024275551639432774],"toFitV1":[5.1516008540473776e-8,7.153737631665902e-9],"toSupport0Contact":[0.002435279762053114,0.0024276059608428434],"toSupport1Contact":[7.052256283404881e-8,7.1138933786127365e-9],"fracAtVertices":[1.0000141229120838,0.9999993581365855]}
+edge 11196 face 13171 contact v2d=1.000000 | old:fitA fit 4.18e-2 true 2.02e-3 (pipe 7.3e-4 nbr 2.0e-3 cont 1.2e-3 ends 0.0e+0 frac -0.000..1.201) | new:fitA fit 4.08e-2 true 1.11e-3 (pipe 9.2e-4 nbr 1.0e-3 cont 1.1e-3 ends 1.4e-17 frac -0.000..0.330) | old:own fit 2.43e-3 true 1.50e-3 (pipe 6.7e-5 nbr 1.5e-3 cont 1.1e-4 ends 1.4e-17 frac -0.000..1.000) | new:own fit 9.67e-9 true 5.88e-8 (pipe 7.7e-9 nbr 7.6e-9 cont 1.0e-8 ends 5.9e-8 frac -0.000..0.000)
+   claim3 {"v2d":1,"toFitV0":[5.880497059550971e-8,6.648580841494485e-9],"toFitV1":[0.002432414962840694,0.0024231256446190204],"toSupport0Contact":[6.050237203625499e-8,9.438556413987457e-9],"toSupport1Contact":[0.002432432084001507,0.002423249373657976],"fracAtVertices":[0.00002313876482849848,-0.0000036258397048994695]}
+edge 11197 face 13171 contact v2d=0.000000 | old:fitA fit 4.13e-2 true 1.50e-3 (pipe 9.6e-4 nbr 1.5e-3 cont 1.3e-3 ends 0.0e+0 frac -0.000..1.110) | new:fitA fit 4.21e-2 true 1.10e-3 (pipe 3.8e-4 nbr 1.0e-3 cont 1.1e-3 ends 7.9e-18 frac 1.000..1.364) | old:own fit 2.43e-3 true 1.50e-3 (pipe 5.1e-5 nbr 1.5e-3 cont 8.6e-5 ends 7.9e-18 frac -0.000..1.000) | new:own fit 9.85e-9 true 9.36e-9 (pipe 5.3e-9 nbr 8.7e-9 cont 9.4e-9 ends 0.0e+0 frac 1.000..1.000)
+   claim3 {"v2d":0,"toFitV0":[0.002425721618111293,0.00243233537053439],"toFitV1":[2.3020365443685306e-9,2.3835422578465502e-9],"toSupport0Contact":[0.0024258000936039316,0.0024323494810510196],"toSupport1Contact":[5.775336098900344e-9,1.0747165732270946e-9],"fracAtVertices":[0.9999999879156575,0.999999988202013]}
+claim5 u on 15483 slope 1.0019115 resid 2.52e-5
+  edge 11179 s 0.0000000 u 0.0068759 u-s 6.8759e-3 v -0.00003 frac 1.00003
+  edge 11180 s 0.0000004 u 0.0068762 u-s 6.8759e-3 v 0.00000 frac 1.00000
+  edge 11179 s 0.0000027 u 0.0068786 u-s 6.8759e-3 v 1.00003 frac -0.00003
+  edge 11178 s 0.0000027 u 0.0068786 u-s 6.8759e-3 v 1.00000 frac 0.00000
+  edge 11177 s 0.0231148 u 0.0300248 u-s 6.9100e-3 v 0.70277 frac 0.29723
+  edge 11178 s 0.0231293 u 0.0300393 u-s 6.9100e-3 v 1.00000 frac -0.00000
+  edge 11177 s 0.0247302 u 0.0316433 u-s 6.9131e-3 v 0.22861 frac 0.77139
+  edge 11180 s 0.0274962 u 0.0344102 u-s 6.9140e-3 v 0.00000 frac 1.00000
+  edge 11197 s 0.0310547 u 0.0379725 u-s 6.9178e-3 v 0.00000 frac 1.00000
+  edge 11618 s 0.0342279 u 0.0411742 u-s 6.9464e-3 v 0.26076 frac 0.73924
+  edge 11618 s 0.0359641 u 0.0429325 u-s 6.9684e-3 v 0.74947 frac 0.25053
+  edge 11196 s 0.0359672 u 0.0429356 u-s 6.9685e-3 v 1.00000 frac -0.00000
+  edge 11197 s 0.0809706 u 0.0879968 u-s 7.0263e-3 v 0.00000 frac 1.00000
+  edge 11196 s 0.0814667 u 0.0884932 u-s 7.0265e-3 v 1.00000 frac 0.00000
+  local du/ds 11178 -> 11177 1.001474 over 2.311e-2 m
+  local du/ds 11178 -> 11177 1.001947 over 1.601e-3 m
+  local du/ds 11177 -> 11180 1.000334 over 2.766e-3 m
+  local du/ds 11180 -> 11197 1.001069 over 3.559e-3 m
+  local du/ds 11197 -> 11618 1.008987 over 3.173e-3 m
+  local du/ds 11618 -> 11618 1.012699 over 1.736e-3 m
+  local du/ds 11196 -> 11197 1.001285 over 4.500e-2 m
+
+real	8m57.163s
+user	10m22.325s
+sys	0m8.545s

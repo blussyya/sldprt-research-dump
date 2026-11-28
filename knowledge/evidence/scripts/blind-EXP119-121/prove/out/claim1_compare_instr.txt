@@ -1,0 +1,5 @@
+spine ctrl 213 213 max knot diff 3.3306690738754696e-16 max ctrl diff (m) 8.831770080096235e-17 curve distance a->b 6.973502068242161e-17 b->a 6.992893892674703e-17
+spine15480 ctrl 703 703 max knot diff 1.0547118733938987e-15 max ctrl diff (m) 1.94676342337715e-16 curve distance a->b 6.97835507626153e-17 b->a 8.359585453755746e-17
+spine15482 ctrl 703 703 max knot diff 1.0547118733938987e-15 max ctrl diff (m) 1.94676342337715e-16 curve distance a->b 6.97835507626153e-17 b->a 8.359585453755746e-17
+control: spine vs itself 4.163336342344337e-17 vs itself moved 1e-12 m in z 1.0000021714821816e-12 (<= 1e-12, = 1e-12 where the tangent is normal to z)
+times: a 275890.322399 ms wall undefined s cpu; b 54484.95246 ms wall undefined s cpu; errors 9.314839520136812e-10 9.314839524449703e-10

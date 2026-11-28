@@ -1,0 +1,26 @@
+edge 152 v [ 161, 157 ] sameSense true tol 0.0000010237769995820028 tolerant true
+curve {"type":"trimmed","node":223,"t0":0.10339988054274761,"t1":1,"p0":[0.0011521285514034642,-0.00048487091172904457,-0.005999999999999999],"p1":[-0.0009575860671070261,0.0008034481464802182,-0.0003973900332306085],"basisSense":1,"basis":{"type":"spcurve","node":222,"surface":"bspline","surfNode":191,"nctrl":2,"deg":1,"range":[0,1],"closed":false,"periodic":false,"tol":null}}
+fin face 169 sameSense true {"type":"trimmed","node":223,"t0":0.10339988054274761,"t1":1,"p0":[0.0011521285514034642,-0.00048487091172904457,-0.005999999999999999],"p1":[-0.0009575860671070261,0.0008034481464802182,-0.0003973900332306085],"basisSense":1,"basis":{"type":"spcurve","node":222,"surface":"bspline","surfNode":191,"nctrl":2,"deg":1,"range":[0,1],"closed":false,"periodic":false,"tol":null}} same c2 as edge? true
+fin face 27 sameSense false {"type":"trimmed","node":108,"t0":1,"t1":0,"p0":[-0.0009575860670563345,0.0008034481465406347,-0.00039739003324465883],"p1":[0.0011521285514034649,-0.0004848709117290432,-0.005999999999999999],"basisSense":-1,"basis":{"type":"spcurve","node":109,"surface":"cylinder","surfNode":30,"nctrl":401,"deg":2,"range":[0,1],"closed":false,"periodic":false,"tol":null}} same c2 as edge? false
+vertex 161 [
+  0.0011521285514034646,
+  -0.0004848709117290439,
+  -0.005999999999999999
+] tol 0.0000010237769995844942
+vertex 157 [
+  -0.000957578438928909,
+  0.0008034572377394673,
+  -0.00039739213371732334
+] tol 0.0000010356654993730644
+t0 0.10339988054274761 C(t)= 0.001152129,-0.000484871,-0.006000000 |C-stored| 5.421e-20 |C-v0| 7.373e-19 |C-v1| 6.124e-3
+t1 1 C(t)= -0.000957586,0.000803448,-0.000397390 |C-stored| 0.000e+0 |C-v0| 6.124e-3 |C-v1| 1.205e-8
+curveProject v0 t 0.031642376113992544 d 4.492e-4
+  local minima (dense 20000 + golden): t=0.103399881 d=4.117e-18; t=0.175156423 d=4.492e-4; t=0.031642376 d=4.492e-4; t=0.246912162 d=8.984e-4; t=0.318667262 d=1.348e-3; t=0.390421887 d=1.797e-3
+curveProject v1 t 0.9999998921502898 d 1.397e-9
+  local minima (dense 20000 + golden): t=0.999999892 d=1.397e-9; t=0.928242653 d=4.492e-4; t=0.856486597 d=8.984e-4; t=0.784731566 d=1.348e-3; t=0.712977399 d=1.797e-3; t=0.641223930 d=2.246e-3
+curveProject samples N 64 range 0 1
+main fit (/home/user/solidworks-converters) error 4.492e-4 t0 0 t1 1 start-v0 0.000e+0 end-v1 0.000e+0
+  fitted curve length 1.061918e-1
+  face 169 bspline max |dist| of fit to face surface 5.497e-9
+  face 27 cylinder max |dist| of fit to face surface 4.206e-9
+SP_CURVE length over the trim 9.795916e-2

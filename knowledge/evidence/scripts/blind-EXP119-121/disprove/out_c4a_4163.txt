@@ -1,0 +1,12 @@
+edge 1192 tol 0.00001 blend 4163 E r 0.002 (spine fit ms 79244) 2D 0.03002,0.29723 -> 0.03164,0.77139
+   fins: face 2591 spcurve on blend4163 (blend-ish); face 2585 spcurve on bspline4041 (exact)
+   vertices: s 0.025989 / 0.027605 delta s 1.62e-3 m; phi 0.7028 / 0.2286 ; pipe 9.8e-11 / 1.4e-10 ; section angle 1.306 rad
+   fit from fin face 2585 (bspline4041): fit error 3.87e-9 | 201 pts: to fin surface max 4.05e-9 , to blend pipe max 9.82e-7 , phi range 0.229..0.703 | ends to vertices 0.0e+0 0.0e+0
+edge 1232 tol 0.00001 blend 4163 E r 0.002 (spine fit ms 0) 2D 0.04117,0.73924 -> 0.04293,0.25053
+   fins: face 2647 spcurve on blend4163 (blend-ish); face 3491 spcurve on bspline4042 (exact)
+   vertices: s 0.037102 / 0.038839 delta s 1.74e-3 m; phi 0.2608 / 0.7495 ; pipe 8.4e-13 / 4.9e-11 ; section angle 1.302 rad
+   fit from fin face 3491 (bspline4042): fit error 3.95e-9 | 201 pts: to fin surface max 4.14e-9 , to blend pipe max 9.54e-7 , phi range 0.261..0.749 | ends to vertices 0.0e+0 0.0e+0
+
+real	3m57.764s
+user	3m22.185s
+sys	0m1.069s

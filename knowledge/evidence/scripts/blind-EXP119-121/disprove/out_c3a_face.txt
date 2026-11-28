@@ -1,0 +1,175 @@
+edge 7408 fin face 8020 blend 8118 contact v=1.0000 vertex on support [0,0] -> support at v=0: 1  d(v0)|d(v1): 2.9e-14/1.2e-3 | 4.2e-15/8.7e-4
+edge 8033 fin face 8022 blend 8060 section vertex on support [0,1] -> support at v=0: 0  d(v0)|d(v1): 4.2e-15/8.5e-4 | 8.6e-4/5.0e-8
+edge 8033 fin face 8020 blend 8118 section vertex on support [0,1] -> support at v=0: 1  d(v0)|d(v1): 4.2e-15/8.7e-4 | 8.6e-4/5.0e-8
+edge 8036 fin face 8024 blend 8063 section vertex on support [1,0] -> support at v=0: 0  d(v0)|d(v1): 1.2e-3/6.1e-8 | 2.9e-14/1.1e-3
+edge 8036 fin face 8020 blend 8118 section vertex on support [1,0] -> support at v=0: 1  d(v0)|d(v1): 1.2e-3/7.4e-8 | 2.9e-14/1.2e-3
+edge 1538 fin face 3343 blend 4172 section vertex on support [0,1] -> support at v=0: 0  d(v0)|d(v1): 2.9e-17/1.9e-3 | 1.5e-3/4.2e-8
+edge 1538 fin face 2591 blend 4163 section vertex on support [1,0] -> support at v=0: 1  d(v0)|d(v1): 1.9e-3/2.9e-17 | 5.1e-8/1.5e-3
+edge 1219 fin face 2591 blend 4163 contact v=0.0000 vertex on support [1,1] -> support at v=0: 1  d(v0)|d(v1): 1.9e-3/1.2e-12 | 1.9e-3/2.9e-17
+edge 1201 fin face 2611 blend 4178 contact v=0.0000 vertex on support [0,0] -> support at v=0: 0  d(v0)|d(v1): 8.6e-8/1.9e-3 | 4.6e-14/1.9e-3
+edge 1619 fin face 3520 blend 4076 section vertex on support [1,0] -> support at v=0: 1  d(v0)|d(v1): 3.1e-3/4.6e-14 | 0.0e+0/2.6e-3
+edge 1619 fin face 3514 blend 4073 section vertex on support ["none",0] -> support at v=0: 0  d(v0)|d(v1): 3.1e-3/NaN | 0.0e+0/NaN
+edge 1612 fin face 3485 blend 4080 section vertex on support ["none",1] -> support at v=0: null  d(v0)|d(v1): NaN/3.0e-3 | NaN/1.3e-18
+edge 1612 fin face 3480 blend 4079 section vertex on support [1,0] -> support at v=0: 0  d(v0)|d(v1): 3.0e-3/1.2e-12 | 1.3e-18/2.5e-3
+edge 1192 fin face 2591 blend 4163 other v 0.297..0.771 vertex on support ["none","none"] -> support at v=0: null  d(v0)|d(v1): 1.3e-3/1.5e-4 | 5.5e-4/9.5e-4
+edge 1206 fin face 2611 blend 4178 other v 0.287..0.739 vertex on support ["none","none"] -> support at v=0: null  d(v0)|d(v1): 8.8e-4/6.2e-4 | 1.4e-4/1.4e-3
+edge 1618 fin face 3514 blend 4073 section vertex on support ["none",0] -> support at v=0: null  d(v0)|d(v1): 3.2e-3/NaN | 1.3e-18/NaN
+edge 1476 fin face 3116 blend 4413 section vertex on support [1,0] -> support at v=0: 1  d(v0)|d(v1): 3.7e-4/6.9e-18 | 1.7e-8/3.7e-4
+edge 1476 fin face 3317 blend 4407 section vertex on support [0,1] -> support at v=0: 0  d(v0)|d(v1): 6.9e-18/3.7e-4 | 3.7e-4/1.9e-8
+edge 1365 fin face 2877 blend 4404 section vertex on support [0,1] -> support at v=0: 1  d(v0)|d(v1): 4.4e-17/3.8e-4 | 3.8e-4/4.1e-8
+edge 1365 fin face 2902 blend 4398 section vertex on support [1,0] -> support at v=0: 1  d(v0)|d(v1): 3.7e-4/4.4e-17 | 4.0e-8/3.8e-4
+edge 1065 fin face 2396 blend 4004 section vertex on support [0,1] -> support at v=0: 0  d(v0)|d(v1): 3.9e-9/1.2e-3 | 1.2e-3/3.3e-9
+edge 1065 fin face 2531 blend 4008 section vertex on support [0,1] -> support at v=0: 0  d(v0)|d(v1): 3.9e-9/1.2e-3 | 1.2e-3/3.3e-9
+edge 11530 fin face 14101 blend 15727 section vertex on support [1,0] -> support at v=0: 1  d(v0)|d(v1): 3.7e-4/6.9e-18 | 1.9e-8/3.7e-4
+edge 11530 fin face 13820 blend 15733 section vertex on support [0,1] -> support at v=0: 0  d(v0)|d(v1): 6.9e-18/3.7e-4 | 3.7e-4/1.7e-8
+edge 11861 fin face 14852 blend 15058 section vertex on support [1,0] -> support at v=0: 0  d(v0)|d(v1): 8.7e-4/4.2e-15 | 5.0e-8/8.6e-4
+edge 11861 fin face 14857 blend 15071 section vertex on support [1,0] -> support at v=0: 1  d(v0)|d(v1): 8.5e-4/4.2e-15 | 5.0e-8/8.6e-4
+edge 11859 fin face 14852 blend 15058 section vertex on support [0,1] -> support at v=0: 0  d(v0)|d(v1): 7.4e-8/1.2e-3 | 1.2e-3/2.9e-14
+edge 11859 fin face 14862 blend 15074 section vertex on support [0,1] -> support at v=0: 1  d(v0)|d(v1): 6.1e-8/1.2e-3 | 1.1e-3/2.9e-14
+edge 11860 fin face 14852 blend 15058 contact v=0.0000 vertex on support [1,1] -> support at v=0: 1  d(v0)|d(v1): 1.2e-3/2.9e-14 | 8.7e-4/4.2e-15
+edge 11862 fin face 14852 blend 15058 other v 0.994..1.000 vertex on support [0,0] -> support at v=0: null  d(v0)|d(v1): 5.0e-8/8.6e-4 | 7.4e-8/1.2e-3
+edge 11525 fin face 14087 blend 15736 section vertex on support [0,1] -> support at v=0: 1  d(v0)|d(v1): 3.3e-8/2.2e-4 | 2.2e-4/1.7e-17
+edge 11525 fin face 13834 blend 15739 section vertex on support [1,0] -> support at v=0: 0  d(v0)|d(v1): 2.2e-4/3.4e-8 | 1.7e-17/2.2e-4
+edge 11272 fin face 13526 blend 15718 section vertex on support [0,1] -> support at v=0: 0  d(v0)|d(v1): 4.4e-17/3.7e-4 | 3.8e-4/4.0e-8
+edge 11272 fin face 13491 blend 15724 section vertex on support [1,0] -> support at v=0: 0  d(v0)|d(v1): 3.8e-4/4.4e-17 | 4.1e-8/3.8e-4
+edge 11166 fin face 14364 blend 15363 section vertex on support [1,"none"] -> support at v=0: null  d(v0)|d(v1): NaN/1.7e-18 | NaN/2.5e-3
+edge 11786 fin face 14689 blend 15193 section vertex on support [1,"none"] -> support at v=0: 1  d(v0)|d(v1): NaN/0.0e+0 | NaN/7.7e-4
+edge 11786 fin face 14701 blend 15203 section vertex on support [1,"none"] -> support at v=0: null  d(v0)|d(v1): NaN/0.0e+0 | NaN/7.7e-4
+edge 11143 fin face 13011 blend 15328 section vertex on support [1,0] -> support at v=0: 1  d(v0)|d(v1): 1.2e-3/3.9e-9 | 3.3e-9/1.2e-3
+edge 11143 fin face 12828 blend 15324 section vertex on support [1,0] -> support at v=0: 1  d(v0)|d(v1): 1.2e-3/3.9e-9 | 3.3e-9/1.2e-3
+edge 11179 fin face 13093 blend 15483 section vertex on support [0,1] -> support at v=0: 0  d(v0)|d(v1): 2.9e-17/1.9e-3 | 1.5e-3/5.1e-8
+edge 11179 fin face 14137 blend 15492 section vertex on support [1,0] -> support at v=0: 1  d(v0)|d(v1): 1.9e-3/2.9e-17 | 4.2e-8/1.5e-3
+edge 11180 fin face 13093 blend 15483 contact v=0.0000 vertex on support [1,1] -> support at v=0: 1  d(v0)|d(v1): 1.5e-3/5.1e-8 | 1.5e-3/7.1e-9
+edge 10972 fin face 14137 blend 15492 contact v=1.0000 vertex on support [0,0] -> support at v=0: 1  d(v0)|d(v1): 4.2e-8/1.5e-3 | 6.9e-8/1.5e-3
+edge 11167 fin face 13121 blend 15498 other v 0.261..0.713 vertex on support ["none","none"] -> support at v=0: null  d(v0)|d(v1): 6.2e-4/8.8e-4 | 1.4e-3/1.4e-4
+edge 11177 fin face 13093 blend 15483 other v 0.229..0.703 vertex on support ["none","none"] -> support at v=0: null  d(v0)|d(v1): 1.5e-4/1.3e-3 | 9.5e-4/5.5e-4
+edge 11618 fin face 13171 blend 15483 other v 0.261..0.749 vertex on support ["none","none"] -> support at v=0: null  d(v0)|d(v1): 8.8e-4/6.2e-4 | 1.1e-4/1.4e-3
+edge 11630 fin face 14372 blend 15393 section vertex on support ["none",1] -> support at v=0: null  d(v0)|d(v1): NaN/3.1e-3 | NaN/0.0e+0
+edge 11630 fin face 14380 blend 15396 section vertex on support [0,1] -> support at v=0: 0  d(v0)|d(v1): 4.6e-14/3.1e-3 | 2.6e-3/0.0e+0
+edge 11168 fin face 14372 blend 15393 section vertex on support ["none",1] -> support at v=0: 1  d(v0)|d(v1): NaN/3.2e-3 | NaN/1.3e-18
+edge 11679 fin face 3508 blend 4043 section vertex on support ["none",0] -> support at v=0: null  d(v0)|d(v1): 1.5e-3/NaN | 1.5e-12/NaN
+edge 11679 fin face 14364 blend 15363 section vertex on support ["none",1] -> support at v=0: 0  d(v0)|d(v1): NaN/1.5e-3 | NaN/1.5e-12
+edge 11622 fin face 14349 blend 15429 section vertex on support ["none",0] -> support at v=0: null  d(v0)|d(v1): 3.1e-3/NaN | 8.7e-19/NaN
+edge 11622 fin face 14357 blend 15432 section vertex on support [0,1] -> support at v=0: 0  d(v0)|d(v1): 7.5e-16/3.1e-3 | 2.5e-3/8.7e-19
+edge 11619 fin face 14349 blend 15429 section vertex on support ["none",0] -> support at v=0: 1  d(v0)|d(v1): 3.2e-3/NaN | 0.0e+0/NaN
+edge 11616 fin face 14333 blend 15400 section vertex on support ["none",0] -> support at v=0: null  d(v0)|d(v1): 3.1e-3/NaN | 8.7e-19/NaN
+edge 11613 fin face 14326 blend 15399 section vertex on support [0,1] -> support at v=0: 1  d(v0)|d(v1): 1.2e-12/3.0e-3 | 2.5e-3/1.3e-18
+edge 11613 fin face 14333 blend 15400 section vertex on support ["none",0] -> support at v=0: 1  d(v0)|d(v1): 3.0e-3/NaN | 1.3e-18/NaN
+edge 11170 fin face 13077 blend 15364 section vertex on support ["none",0] -> support at v=0: null  d(v0)|d(v1): 2.2e-3/NaN | 0.0e+0/NaN
+edge 11196 fin face 13171 blend 15483 contact v=1.0000 vertex on support [0,0] -> support at v=0: 1  d(v0)|d(v1): 2.0e-14/1.9e-3 | 7.5e-16/1.9e-3
+edge 11178 fin face 13093 blend 15483 contact v=1.0000 vertex on support [0,0] -> support at v=0: 1  d(v0)|d(v1): 1.2e-12/1.9e-3 | 2.9e-17/1.9e-3
+edge 11199 fin face 13178 blend 15460 section vertex on support [0,1] -> support at v=0: 0  d(v0)|d(v1): 3.3e-8/5.0e-4 | 5.0e-4/0.0e+0
+edge 11199 fin face 14145 blend 15463 section vertex on support [0,1] -> support at v=0: 1  d(v0)|d(v1): 4.0e-8/5.0e-4 | 5.0e-4/0.0e+0
+edge 1539 fin face 3343 blend 4172 contact v=0.0000 vertex on support [1,1] -> support at v=0: 1  d(v0)|d(v1): 1.5e-3/4.2e-8 | 1.5e-3/6.9e-8
+edge 1204 fin face 2611 blend 4178 contact v=1.0000 vertex on support [1,"none"] -> support at v=0: null  d(v0)|d(v1): 1.5e-3/6.9e-8 | 1.5e-3/2.6e-6
+edge 1021 fin face 2591 blend 4163 contact v=1.0000 vertex on support [0,0] -> support at v=0: 1  d(v0)|d(v1): 5.1e-8/1.5e-3 | 7.1e-9/1.5e-3
+edge 1023 fin face 2647 blend 4163 contact v=1.0000 vertex on support [0,0] -> support at v=0: 1  d(v0)|d(v1): 3.7e-10/1.5e-3 | 1.1e-10/1.5e-3
+edge 1223 fin face 2647 blend 4163 contact v=0.0000 vertex on support [1,1] -> support at v=0: 1  d(v0)|d(v1): 1.9e-3/2.0e-14 | 1.9e-3/7.5e-16
+edge 1615 fin face 3503 blend 4112 section vertex on support [1,0] -> support at v=0: 1  d(v0)|d(v1): 3.1e-3/7.5e-16 | 8.7e-19/2.5e-3
+edge 1615 fin face 3497 blend 4109 section vertex on support ["none",1] -> support at v=0: 0  d(v0)|d(v1): NaN/3.1e-3 | NaN/8.7e-19
+edge 1614 fin face 3497 blend 4109 section vertex on support ["none",1] -> support at v=0: null  d(v0)|d(v1): NaN/3.2e-3 | NaN/0.0e+0
+edge 1190 fin face 3485 blend 4080 section vertex on support ["none",1] -> support at v=0: 0  d(v0)|d(v1): NaN/3.1e-3 | NaN/8.7e-19
+edge 1616 fin face 3508 blend 4043 section vertex on support [0,"none"] -> support at v=0: 1  d(v0)|d(v1): 1.7e-18/NaN | 2.5e-3/NaN
+edge 11543 fin face 14145 blend 15463 section vertex on support [0,"none"] -> support at v=0: 1  d(v0)|d(v1): 4.3e-17/5.0e-4 | 5.0e-4/2.6e-6
+edge 11543 fin face 14153 blend 15469 section vertex on support [1,"none"] -> support at v=0: null  d(v0)|d(v1): 5.0e-4/4.3e-17 | 2.6e-6/5.0e-4
+edge 11686 fin face 2617 blend 4146 section vertex on support ["none",0] -> support at v=0: null  d(v0)|d(v1): 2.1e-4/9.0e-5 | 1.6e-17/5.0e-4
+edge 11686 fin face 13129 blend 15466 section vertex on support ["none",1] -> support at v=0: 1  d(v0)|d(v1): 9.0e-5/2.1e-4 | 5.0e-4/2.8e-17
+edge 1541 fin face 3355 blend 4149 section vertex on support [0,"none"] -> support at v=0: 1  d(v0)|d(v1): 4.3e-17/5.0e-4 | 5.0e-4/2.6e-6
+edge 1541 fin face 3349 blend 4143 section vertex on support [1,"none"] -> support at v=0: null  d(v0)|d(v1): 5.0e-4/4.3e-17 | 2.6e-6/5.0e-4
+edge 1232 fin face 2647 blend 4163 other v 0.251..0.739 vertex on support ["none","none"] -> support at v=0: null  d(v0)|d(v1): 6.2e-4/8.8e-4 | 1.4e-3/1.1e-4
+edge 1189 fin face 2579 blend 4044 section vertex on support ["none",1] -> support at v=0: null  d(v0)|d(v1): NaN/2.2e-3 | NaN/5.4e-19
+edge 1613 fin face 2579 blend 4044 section vertex on support ["none",1] -> support at v=0: 1  d(v0)|d(v1): NaN/2.2e-3 | NaN/0.0e+0
+edge 7204 fin face 8020 blend 8118 other v 0.000..0.006 vertex on support [1,1] -> support at v=0: null  d(v0)|d(v1): 8.6e-4/5.0e-8 | 1.2e-3/7.4e-8
+edge 1714 fin face 3743 blend 3883 section vertex on support [0,"none"] -> support at v=0: 0  d(v0)|d(v1): 0.0e+0/NaN | 7.7e-4/NaN
+edge 1714 fin face 3735 blend 3873 section vertex on support [0,"none"] -> support at v=0: null  d(v0)|d(v1): 0.0e+0/NaN | 7.7e-4/NaN
+edge 11137 fin face 13004 blend 15319 section vertex on support [1,0] -> support at v=0: 1  d(v0)|d(v1): 1.5e-3/2.1e-17 | 6.9e-18/1.5e-3
+edge 11137 fin face 12814 blend 15310 section vertex on support [1,0] -> support at v=0: 1  d(v0)|d(v1): 1.5e-3/2.1e-17 | 6.9e-18/1.5e-3
+edge 11067 fin face 12814 blend 15310 section vertex on support [1,0] -> support at v=0: 1  d(v0)|d(v1): 1.5e-3/8.1e-9 | 1.4e-17/1.5e-3
+edge 11067 fin face 13018 blend 15314 section vertex on support [1,0] -> support at v=0: 1  d(v0)|d(v1): 1.5e-3/7.4e-9 | 1.4e-17/1.5e-3
+edge 1540 fin face 3349 blend 4143 section vertex on support [1,0] -> support at v=0: 0  d(v0)|d(v1): 5.0e-4/4.0e-8 | 0.0e+0/5.0e-4
+edge 1540 fin face 2652 blend 4140 section vertex on support [1,0] -> support at v=0: 1  d(v0)|d(v1): 5.0e-4/3.3e-8 | 0.0e+0/5.0e-4
+edge 1208 fin face 2611 blend 4178 section vertex on support [0,1] -> support at v=0: 0  d(v0)|d(v1): 8.6e-8/1.9e-3 | 1.5e-3/6.9e-8
+edge 1208 fin face 3343 blend 4172 section vertex on support [0,1] -> support at v=0: 0  d(v0)|d(v1): 1.2e-8/1.9e-3 | 1.5e-3/6.9e-8
+edge 10973 fin face 13121 blend 15498 contact v=0.0000 vertex on support [0,"none"] -> support at v=0: null  d(v0)|d(v1): 6.9e-8/1.5e-3 | 2.6e-6/1.5e-3
+edge 11184 fin face 13121 blend 15498 contact v=1.0000 vertex on support [1,1] -> support at v=0: 0  d(v0)|d(v1): 1.9e-3/8.6e-8 | 1.9e-3/4.6e-14
+edge 11175 fin face 13077 blend 15364 section vertex on support ["none",0] -> support at v=0: 0  d(v0)|d(v1): 2.2e-3/NaN | 5.4e-19/NaN
+edge 11541 fin face 14137 blend 15492 section vertex on support [1,0] -> support at v=0: 1  d(v0)|d(v1): 1.9e-3/1.2e-8 | 6.9e-8/1.5e-3
+edge 11541 fin face 13121 blend 15498 section vertex on support [1,0] -> support at v=0: 1  d(v0)|d(v1): 1.9e-3/8.6e-8 | 6.9e-8/1.5e-3
+edge 11197 fin face 13171 blend 15483 contact v=0.0000 vertex on support [1,1] -> support at v=0: 1  d(v0)|d(v1): 1.5e-3/3.7e-10 | 1.5e-3/1.1e-10
+edge 1171 fin face 2536 blend 3994 section vertex on support [0,1] -> support at v=0: 0  d(v0)|d(v1): 7.4e-9/1.5e-3 | 1.5e-3/1.4e-17
+edge 1171 fin face 2386 blend 3990 section vertex on support [0,1] -> support at v=0: 0  d(v0)|d(v1): 8.1e-9/1.5e-3 | 1.5e-3/1.4e-17
+edge 1063 fin face 2386 blend 3990 section vertex on support [0,1] -> support at v=0: 0  d(v0)|d(v1): 2.1e-17/1.5e-3 | 1.5e-3/6.9e-18
+edge 1063 fin face 2526 blend 3999 section vertex on support [0,1] -> support at v=0: 0  d(v0)|d(v1): 2.1e-17/1.5e-3 | 1.5e-3/6.9e-18
+edge 1478 fin face 3126 blend 4419 section vertex on support [0,1] -> support at v=0: 1  d(v0)|d(v1): 3.4e-8/2.2e-4 | 2.2e-4/1.7e-17
+edge 1478 fin face 3307 blend 4416 section vertex on support [1,0] -> support at v=0: 0  d(v0)|d(v1): 2.2e-4/3.3e-8 | 1.7e-17/2.2e-4
+
+per blend: support index at Parasolid v=0 (from each fin)
+blend 8118 type E range 0.001,0.001 senses 1,1 spineSense 1 supports cylinder4692 & blend8058 -> v=0 at support [1,1,1,null]
+blend 8060 type R range 0.001,-0.001 senses 1,1 spineSense -1 supports cylinder4692 & offset4601 -> v=0 at support [0]
+blend 8063 type R range 0.001,-0.001 senses 1,1 spineSense -1 supports cylinder4692 & offset4601 -> v=0 at support [0]
+blend 4172 type E range 0.002,0.002 senses 1,1 spineSense 1 supports offset4187 & blend4171 -> v=0 at support [0,1,0]
+blend 4163 type E range 0.002,0.002 senses 1,1 spineSense 1 supports blend4162 & offset4187 -> v=0 at support [1,1,null,1,1,1,null]
+blend 4178 type E range -0.002,0.002 senses 1,1 spineSense -1 supports offset4185 & blend4177 -> v=0 at support [0,null,null,0]
+blend 4076 type R range -0.0025,0.0025 senses -1,1 spineSense 1 supports cylinder4129 & offset4185 -> v=0 at support [1]
+blend 4073 type R range -0.0025,0.0025 senses -1,1 spineSense -1 supports cylinder4129 & blend4178 -> v=0 at support [0,null]
+blend 4080 type R range 0.0025,-0.0025 senses 1,-1 spineSense -1 supports blend4163 & cylinder4664 -> v=0 at support [null,0]
+blend 4079 type R range -0.0025,-0.0025 senses -1,1 spineSense -1 supports cylinder4664 & offset4187 -> v=0 at support [0]
+blend 4413 type R range 0.0003,0.0003 senses 1,1 spineSense 1 supports offset4601 & swept4642 -> v=0 at support [1]
+blend 4407 type R range 0.0003,-0.0003 senses 1,1 spineSense -1 supports swept4642 & offset4600 -> v=0 at support [0]
+blend 4404 type R range 0.0003,-0.0003 senses 1,1 spineSense 1 supports swept4644 & bspline4603 -> v=0 at support [1]
+blend 4398 type R range 0.0003,0.0003 senses 1,1 spineSense 1 supports bspline4602 & swept4644 -> v=0 at support [1]
+blend 4004 type R range 0.0015,-0.0015 senses 1,1 spineSense -1 supports bspline4605 & offset4600 -> v=0 at support [0]
+blend 4008 type R range 0.0015,-0.0015 senses 1,1 spineSense -1 supports plane4592 & offset4600 -> v=0 at support [0]
+blend 15727 type R range -0.0003,0.0003 senses -1,-1 spineSense -1 supports offset15920 & swept15962 -> v=0 at support [1]
+blend 15733 type R range 0.0003,0.0003 senses -1,-1 spineSense 1 supports swept15962 & offset15921 -> v=0 at support [0]
+blend 15058 type E range 0.001,0.001 senses 1,1 spineSense 1 supports blend15070 & cylinder16012 -> v=0 at support [0,0,1,null]
+blend 15071 type R range -0.001,0.001 senses -1,1 spineSense -1 supports offset15921 & cylinder16012 -> v=0 at support [1]
+blend 15074 type R range -0.001,0.001 senses -1,1 spineSense -1 supports offset15921 & cylinder16012 -> v=0 at support [1]
+blend 15736 type R range -0.0003,0.0003 senses -1,-1 spineSense -1 supports offset15920 & swept15964 -> v=0 at support [1]
+blend 15739 type R range 0.0003,0.0003 senses -1,-1 spineSense 1 supports swept15964 & offset15921 -> v=0 at support [0]
+blend 15718 type R range 0.0003,0.0003 senses -1,-1 spineSense 1 supports swept15964 & bspline15922 -> v=0 at support [0]
+blend 15724 type R range -0.0003,0.0003 senses -1,-1 spineSense 1 supports bspline15923 & swept15964 -> v=0 at support [0]
+blend 15363 type E range 0.0025,0.0025 senses 1,1 spineSense 1 supports blend15498 & blend15386 -> v=0 at support [null,0]
+blend 15193 type R range 0.001,-0.001 senses 1,1 spineSense -1 supports blend15324 & plane15236 -> v=0 at support [1]
+blend 15203 type R range 0.001,-0.001 senses 1,1 spineSense -1 supports blend15328 & plane15236 -> v=0 at support [null]
+blend 15328 type R range -0.0015,0.0015 senses -1,1 spineSense -1 supports offset15920 & plane15912 -> v=0 at support [1]
+blend 15324 type R range -0.0015,0.0015 senses -1,-1 spineSense -1 supports offset15920 & bspline15925 -> v=0 at support [1]
+blend 15483 type E range 0.002,0.002 senses -1,1 spineSense 1 supports offset15507 & blend15482 -> v=0 at support [0,1,null,null,1,1,1]
+blend 15492 type E range 0.002,0.002 senses 1,-1 spineSense 1 supports blend15491 & offset15507 -> v=0 at support [1,1,1]
+blend 15498 type E range 0.002,-0.002 senses 1,-1 spineSense -1 supports blend15497 & offset15505 -> v=0 at support [null,null,0,1]
+blend 15393 type R range 0.0025,-0.0025 senses 1,-1 spineSense -1 supports blend15498 & cylinder15449 -> v=0 at support [null,1]
+blend 15396 type R range 0.0025,-0.0025 senses -1,-1 spineSense 1 supports offset15505 & cylinder15449 -> v=0 at support [0]
+blend 4043 type E range 0.0025,0.0025 senses 1,1 spineSense 1 supports blend4066 & blend4178 -> v=0 at support [null,1]
+blend 15429 type R range -0.0025,0.0025 senses -1,1 spineSense -1 supports cylinder15984 & blend15483 -> v=0 at support [null,1]
+blend 15432 type R range -0.0025,-0.0025 senses -1,-1 spineSense 1 supports offset15507 & cylinder15984 -> v=0 at support [0]
+blend 15400 type R range -0.0025,0.0025 senses -1,1 spineSense -1 supports cylinder15984 & blend15483 -> v=0 at support [null,1]
+blend 15399 type R range -0.0025,-0.0025 senses -1,-1 spineSense -1 supports offset15507 & cylinder15984 -> v=0 at support [1]
+blend 15364 type E range 0.0025,0.0025 senses 1,1 spineSense 1 supports blend15422 & blend15483 -> v=0 at support [null,0]
+blend 15460 type R range -0.0005,-0.0005 senses -1,1 spineSense 1 supports offset15978 & bspline15503 -> v=0 at support [0]
+blend 15463 type R range 0.0005,-0.0005 senses -1,1 spineSense -1 supports offset15976 & bspline15503 -> v=0 at support [1,1]
+blend 4112 type R range -0.0025,-0.0025 senses -1,1 spineSense 1 supports cylinder4664 & offset4187 -> v=0 at support [1]
+blend 4109 type R range 0.0025,-0.0025 senses 1,-1 spineSense -1 supports blend4163 & cylinder4664 -> v=0 at support [0,null]
+blend 15469 type R range -0.0005,0.0005 senses 1,-1 spineSense 1 supports bspline15502 & offset15976 -> v=0 at support [null]
+blend 4146 type R range 0.0005,-0.0005 senses 1,-1 spineSense -1 supports offset4656 & bspline4182 -> v=0 at support [null]
+blend 15466 type R range -0.0005,0.0005 senses 1,-1 spineSense -1 supports bspline15502 & offset15976 -> v=0 at support [1]
+blend 4149 type R range 0.0005,-0.0005 senses 1,-1 spineSense 1 supports offset4656 & bspline4182 -> v=0 at support [1]
+blend 4143 type R range -0.0005,0.0005 senses -1,1 spineSense -1 supports bspline4183 & offset4656 -> v=0 at support [null,0]
+blend 4044 type E range 0.0025,0.0025 senses 1,1 spineSense 1 supports blend4163 & blend4102 -> v=0 at support [null,1]
+blend 3883 type R range -0.001,0.001 senses 1,1 spineSense -1 supports plane3916 & blend4008 -> v=0 at support [0]
+blend 3873 type R range -0.001,0.001 senses 1,1 spineSense -1 supports plane3916 & blend4004 -> v=0 at support [null]
+blend 15319 type R range -0.0015,0.0015 senses -1,-1 spineSense -1 supports offset15927 & bspline15925 -> v=0 at support [1]
+blend 15310 type R range -0.0015,0.0015 senses -1,-1 spineSense -1 supports offset15927 & bspline15924 -> v=0 at support [1,1]
+blend 15314 type R range -0.0015,0.0015 senses -1,1 spineSense -1 supports offset15927 & bspline15926 -> v=0 at support [1]
+blend 4140 type R range -0.0005,-0.0005 senses -1,1 spineSense 1 supports bspline4183 & offset4658 -> v=0 at support [1]
+blend 3994 type R range 0.0015,-0.0015 senses -1,1 spineSense -1 supports bspline4606 & offset4607 -> v=0 at support [0]
+blend 3990 type R range 0.0015,-0.0015 senses 1,1 spineSense -1 supports bspline4604 & offset4607 -> v=0 at support [0,0]
+blend 3999 type R range 0.0015,-0.0015 senses 1,1 spineSense -1 supports bspline4605 & offset4607 -> v=0 at support [0]
+blend 4419 type R range 0.0003,0.0003 senses 1,1 spineSense 1 supports offset4601 & swept4644 -> v=0 at support [1]
+blend 4416 type R range 0.0003,-0.0003 senses 1,1 spineSense -1 supports swept4644 & offset4600 -> v=0 at support [0]
+
+blends with one answer 54 with conflicting answers 4
+tally of v=0 support by (type, range signs, senses): {"type E r0 1 r1 1 senses 1,1":{"0":2,"1":4},"type R r0 1 r1 -1 senses 1,1":{"0":8,"1":2},"type E r0 -1 r1 1 senses 1,1":{"0":1,"1":0},"type R r0 -1 r1 1 senses -1,1":{"0":2,"1":7},"type R r0 1 r1 -1 senses 1,-1":{"0":2,"1":2},"type R r0 -1 r1 -1 senses -1,1":{"0":2,"1":2},"type R r0 1 r1 1 senses 1,1":{"0":0,"1":3},"type R r0 -1 r1 1 senses -1,-1":{"0":1,"1":5},"type R r0 1 r1 1 senses -1,-1":{"0":3,"1":0},"type E r0 1 r1 1 senses 1,-1":{"0":0,"1":1},"type R r0 1 r1 -1 senses -1,-1":{"0":1,"1":0},"type R r0 -1 r1 -1 senses -1,-1":{"0":1,"1":1},"type R r0 1 r1 -1 senses -1,1":{"0":1,"1":1},"type R r0 -1 r1 1 senses 1,-1":{"0":0,"1":1},"type R r0 -1 r1 1 senses 1,1":{"0":1,"1":0}}
+
+real	0m42.467s
+user	0m48.339s
+sys	0m0.607s

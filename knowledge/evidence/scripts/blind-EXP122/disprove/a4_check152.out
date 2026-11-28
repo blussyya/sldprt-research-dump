@@ -1,0 +1,4 @@
+edge 152 SP_CURVE surface bspline deg 1 2 rational true ; other fin face 27 cylinder n 401
+control: own NURBS evaluator vs eval.js, max 1.76e-18
+main reported error 4.492e-4 | fit spans SP_CURVE t 0.103399881 .. 0.999999892 (trim 0.10339988054274761 .. 1) | exact->fit max 4.494e-4 at t 0.2998 | fit->exact max 4.521e-4 | fit->other fin max 4.521e-4 | other fin->fit max 7.603e-5
+seed reported error 9.946e-9 | fit spans SP_CURVE t 0.103399881 .. 0.999999892 (trim 0.10339988054274761 .. 1) | exact->fit max 8.704e-9 at t 0.9839 | fit->exact max 9.177e-9 | fit->other fin max 4.095e-7 | other fin->fit max 4.097e-7

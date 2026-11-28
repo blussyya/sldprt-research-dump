@@ -1,0 +1,5 @@
+edge 272 surface plane trim 0.500229268539368 1 2D range [ 0, 1 ] 2D start-end gap (3D) 0.000e+0 vertices [ 332, 43 ] tol [ 0.0000150006339950615, 0.00001530245194282985 ]
+[main] edgeCurve t0 0.5002292685450891 t1 0 error 0; returned range [0.000000, 0.500229] vs trim [0.500229, 1.000000]: midpoint 0.2501 OUTSIDE the trim; ends to vertices 1.268e-9, 3.024e-7
+[seed] edgeCurve t0 0.5002292685450891 t1 0.9998857762757861 error 0; returned range [0.500229, 0.999886] vs trim [0.500229, 1.000000]: midpoint 0.7501 inside the trim; ends to vertices 1.268e-9, 1.300e-9
+part A edge 152: grid of 64 samples over 13.9 turns; nearest samples to v161: t=0.0313 d=4.513e-4, t=0.1719 d=5.785e-4, t=0.1094 d=6.376e-4 ; trim start 0.10339988054274761
+edge 272: main's half [0, parm_1] vs the trim half [parm_1, 1]: largest distance from one to the other 5.659e-4 m

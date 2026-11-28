@@ -1,0 +1,18 @@
+total 3D length of basis 0.109262225746227
+end 0 vertex 161 tol 1.024e-6
+  projection t=0.031642376113992544 d=4.4921e-4
+  trim       t=0.10339988054274761 d=7.3734e-19  (stored point_1 to vertex 7.818e-19, stored point to curve(trim) 5.421e-20)
+  arc length between projection and trim 7.8402e-3 m
+end 1 vertex 157 tol 1.036e-6
+  projection t=0.9999998921502898 d=1.3968e-9
+  trim       t=1 d=1.2052e-8  (stored point_2 to vertex 1.205e-8, stored point to curve(trim) 0.000e+0)
+  arc length between projection and trim 1.1971e-8 m
+local minima of |C(t)-vertex1| over the basis (t, d):
+   1.000000 1.2052e-8
+   0.928245 4.4921e-4
+   0.856485 8.9842e-4
+   0.784730 1.3476e-3
+   0.712975 1.7968e-3
+   0.641225 2.2460e-3
+curveProject grid N 64
+c2 ctrl [[1,0,0],[1,0.9921045194697301,0]] knots [0,0,1,1]

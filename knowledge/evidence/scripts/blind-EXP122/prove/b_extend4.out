@@ -1,0 +1,24 @@
+[control] own exact derivatives vs converter in range (point m, derivatives /1e3): 1.993e-17
+[control] own "no twist" vs converter at stored u: 0.000e+0  own "twist" vs converter at u=0: 5.193e-17
+inside the v range (all four agree there): offset fin to cylinder fin, max over the in-range points of 41: 3.852e-6
+cylinder fin end to v6150: 4.599e-5  v6150 tolerance 4.821e-5  edge tolerance 0.00001
+
+extension | end to v6150 | end to cylinder fin end | past-v0 stretch to cylinder fin (max of 21) | closest approach to v6150
+  tangent, no twist (converter as stored, u=-2.7e-17) | 1.591e-4 | 1.211e-4 | 1.021e-4 | 1.575e-4
+  tangent with twist (converter, u in range) | 4.559e-5 | 9.853e-7 | 4.099e-6 | 4.559e-5
+  polynomial continuation of the first v span | 8.257e-5 | 6.482e-5 | 6.482e-5 | 5.090e-5
+  2nd-order Taylor at v0 | 8.662e-5 | 6.958e-5 | 6.958e-5 | 5.116e-5
+
+end-point spread as the offset distance changes (u radius at v0 4.99e-3 m):
+  d=0.0000  no-twist vs twist 0.000e+0  polynomial vs twist 5.660e-6
+  d=0.0010  no-twist vs twist 2.510e-5  polynomial vs twist 1.027e-5
+  d=0.0020  no-twist vs twist 5.019e-5  polynomial vs twist 2.434e-5
+  d=0.0030  no-twist vs twist 7.529e-5  polynomial vs twist 3.863e-5
+  d=0.0040  no-twist vs twist 1.004e-4  polynomial vs twist 5.297e-5
+  d=0.0045  no-twist vs twist 1.129e-4  polynomial vs twist 6.015e-5
+  d=0.0048  no-twist vs twist 1.205e-4  polynomial vs twist 6.445e-5
+  d=0.0048  no-twist vs twist 1.211e-4  polynomial vs twist 6.483e-5
+  d=0.0049  no-twist vs twist 1.230e-4  polynomial vs twist 6.589e-5
+  d=0.0050  no-twist vs twist 1.255e-4  polynomial vs twist 6.733e-5
+  d=0.0060  no-twist vs twist 1.506e-4  polynomial vs twist 8.169e-5
+  d=0.0080  no-twist vs twist 2.008e-4  polynomial vs twist 1.104e-4

@@ -1,0 +1,5 @@
+15500 as stored : plain Newton null, old 282 new 86 of 4000
+control: u knots /1000 : plain Newton null, old 0 new 0 of 4000
+control: u knots x1000 : plain Newton null, old 2140 new 492 of 4000
+surfaceInverse on the 4000 calls: old ms 3088 new ms 1004 ratio 3.08 | max distance between the two feet 4.49e-16 m
+old failures: 282 | final foot inside knot range 282 at/past edge 0 | seed outside range 72 | |p - foot| min/median/max 4.2e-18 1.9e-11 5.2e-4

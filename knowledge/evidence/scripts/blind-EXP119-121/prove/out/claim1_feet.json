@@ -1,0 +1,68 @@
+{
+ "15500": {
+  "ctrl": [
+   3,
+   96
+  ],
+  "uRange": [
+   0,
+   1.01
+  ],
+  "vRange": [
+   0.002294113709343312,
+   0.8616215241744524
+  ],
+  "metresPerUnitU": 0.001499999999999998,
+  "metresPerUnitV": 0.10179590335728743,
+  "old": {
+   "cpuS": 9.117375,
+   "plain": 3000,
+   "plainNull": 445,
+   "nullWithLastSpatialStepUnder1e14": 445,
+   "gridSearches": 445,
+   "maxDistToKnownFoot": 4.402234667233967e-17
+  },
+  "new": {
+   "cpuS": 0.081231,
+   "plain": 3000,
+   "plainNull": 0,
+   "nullWithLastSpatialStepUnder1e14": 0,
+   "gridSearches": 0,
+   "maxDistToKnownFoot": 5.566171889705965e-17
+  },
+  "maxOldVsNew": 5.816499618511643e-17
+ },
+ "15923": {
+  "ctrl": [
+   42,
+   39
+  ],
+  "uRange": [
+   -88.4790184368548,
+   66.01665945517341
+  ],
+  "vRange": [
+   -45.73236474058392,
+   47.55867375828174
+  ],
+  "metresPerUnitU": 0.0009744701605879524,
+  "metresPerUnitV": 0.0009568116684715775,
+  "old": {
+   "cpuS": 3.23239,
+   "plain": 3000,
+   "plainNull": 21,
+   "nullWithLastSpatialStepUnder1e14": 21,
+   "gridSearches": 21,
+   "maxDistToKnownFoot": 7.473417450352272e-17
+  },
+  "new": {
+   "cpuS": 0.100202,
+   "plain": 3000,
+   "plainNull": 0,
+   "nullWithLastSpatialStepUnder1e14": 0,
+   "gridSearches": 0,
+   "maxDistToKnownFoot": 1.0020937631108465e-16
+  },
+  "maxOldVsNew": 1.1949462321924152e-16
+ }
+}

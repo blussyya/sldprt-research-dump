@@ -1,0 +1,36 @@
+
+=== edge 6 v [ 198, 467 ] sameSense true tolerant true edge tol 0.000015 vertex tols [ 0.0000153024495570267, 0.000020632072417902853 ] |v0-v1| 7.197e-4
+edge trimmed t0 0 t1 0.3584804334822545 basisSense 1 spcurve bspline n 2 range 0 1 |C(a)-C(b)| 0.000e+0 length 2.493962e-3
+   vertex 198 proj t 0.000000000 d 3.024e-7 |C(a)-v| 3.024e-7 |C(b)-v| 3.024e-7
+   vertex 467 proj t 0.358480704 d 3.080e-6 |C(a)-v| 7.195e-4 |C(b)-v| 7.195e-4
+   trim span length 8.938547e-4
+fin0 face 447 ss true trimmed t0 0 t1 0.3584804334822545 basisSense 1 spcurve bspline n 2 range 0 1 |C(a)-C(b)| 0.000e+0 length 2.493962e-3
+   vertex 198 proj t 0.000000000 d 3.024e-7 |C(a)-v| 3.024e-7 |C(b)-v| 3.024e-7
+   vertex 467 proj t 0.358480704 d 3.080e-6 |C(a)-v| 7.195e-4 |C(b)-v| 7.195e-4
+   trim span length 8.938547e-4
+fin1 face 452 ss false trimmed t0 0.641174639742899 t1 1 basisSense 1 spcurve plane n 17 range 0 1 |C(a)-C(b)| 0.000e+0 length 2.517508e-3
+   vertex 198 proj t 0.000113972 d 1.231e-9 |C(a)-v| 3.024e-7 |C(b)-v| 3.024e-7
+   vertex 467 proj t 0.641174640 d 3.080e-6 |C(a)-v| 7.195e-4 |C(b)-v| 7.195e-4
+   trim span length 9.022431e-4
+main fit error 7.920e-9 fitted length 8.938545e-4 max dist to face surfaces 7.961e-9 start -0.0018386,0.0000006,0.0018385 end -0.0023060,0.0003067,0.0022874
+seed fit error 7.920e-9 fitted length 8.938545e-4 max dist to face surfaces 7.961e-9 start -0.0018386,0.0000006,0.0018385 end -0.0023060,0.0003067,0.0022874
+ vertex 198 at -0.001838541,0.000000302,0.001838523 other edges 142:trim(intersection) 175:trim(line)
+ vertex 467 at -0.002307483,0.000309078,0.002288700 other edges 462:trim(intersection) 458:trim(ellipse)
+
+=== edge 272 v [ 332, 43 ] sameSense true tolerant true edge tol 0.000015 vertex tols [ 0.0000150006339950615, 0.00001530245194282985 ] |v0-v1| 8.000e-4
+edge trimmed t0 0.500229268539368 t1 1 basisSense 1 spcurve plane n 17 range 0 1 |C(a)-C(b)| 0.000e+0 length 2.517508e-3
+   vertex 332 proj t 0.500229269 d 1.268e-9 |C(a)-v| 8.000e-4 |C(b)-v| 8.000e-4
+   vertex 43 proj t 0.000000000 d 3.024e-7 |C(a)-v| 3.024e-7 |C(b)-v| 3.024e-7
+   trim span length 1.258282e-3
+fin0 face 48 ss true trimmed t0 0.500229268539368 t1 1 basisSense 1 spcurve plane n 17 range 0 1 |C(a)-C(b)| 0.000e+0 length 2.517508e-3
+   vertex 332 proj t 0.500229269 d 1.268e-9 |C(a)-v| 8.000e-4 |C(b)-v| 8.000e-4
+   vertex 43 proj t 0.000000000 d 3.024e-7 |C(a)-v| 3.024e-7 |C(b)-v| 3.024e-7
+   trim span length 1.258282e-3
+fin1 face 447 ss false trimmed t0 0 t1 0.499759309120424 basisSense 1 spcurve bspline n 2 range 0 1 |C(a)-C(b)| 0.000e+0 length 2.493962e-3
+   vertex 332 proj t 0.499759308 d 1.455e-18 |C(a)-v| 8.000e-4 |C(b)-v| 8.000e-4
+   vertex 43 proj t 0.000120342 d 1.324e-10 |C(a)-v| 3.024e-7 |C(b)-v| 3.024e-7
+   trim span length 1.246376e-3
+main fit error 0.000e+0 fitted length 2.517508e-3 max dist to face surfaces 6.197e-6 start 0.0019155,0.0300000,0.0028091 end 0.0014648,0.0300006,0.0021482
+seed fit error 0.000e+0 fitted length 2.517508e-3 max dist to face surfaces 6.197e-6 start 0.0019155,0.0300000,0.0028091 end 0.0014648,0.0300003,0.0021482
+ vertex 332 at 0.001915537,0.030000000,0.002809135 other edges 298:trim(line) 281:trim(intersection)
+ vertex 43 at 0.001464822,0.030000302,0.002148185 other edges 298:trim(line) 281:trim(intersection)

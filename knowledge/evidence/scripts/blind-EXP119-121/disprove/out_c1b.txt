@@ -1,0 +1,12 @@
+15500 as is: calls 4000 old null 282 new null 86 both null 86 | max |foot new - foot old| (both settled) 3.06e-16 | max |foot new - old grid foot| where old null 2.51e-16 | ms: old newton 59 new newton 85 old grid fallback 2184
+control, u x1000: calls 4000 old null 2140 new null 492 both null 492 | max |foot new - foot old| (both settled) 2.36e-16 | max |foot new - old grid foot| where old null 3.34e-16 | ms: old newton 79 new newton 38 old grid fallback 16882
+one old failure, u -0.000008478176079157849 v 0.586467641402612
+0: |p-S| 1.613e-3 su 8.84e-2 sv -1.31e-2 step m 1.61e-3
+1: |p-S| 4.409e-5 su -1.94e-2 sv -1.66e-4 step m 3.52e-5
+2: |p-S| 2.650e-5 su -1.48e-6 sv 9.56e-8 step m 1.17e-8
+3: |p-S| 2.650e-5 su -9.41e-10 sv 1.81e-11 step m 2.59e-12
+4: |p-S| 2.650e-5 su -1.76e-13 sv 4.44e-15 step m 5.94e-16
+5: |p-S| 2.650e-5 su -1.95e-15 sv -1.30e-17 step m 3.32e-18
+27: |p-S| 2.650e-5 su -2.63e-15 sv -7.36e-17 step m 9.66e-18
+28: |p-S| 2.650e-5 su 2.95e-15 sv 8.63e-17 step m 1.13e-17
+29: |p-S| 2.650e-5 su -1.95e-15 sv -1.30e-17 step m 3.32e-18

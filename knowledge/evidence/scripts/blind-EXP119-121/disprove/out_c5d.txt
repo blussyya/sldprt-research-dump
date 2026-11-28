@@ -1,0 +1,10 @@
+out_c5c1_face.txt      spine sense                  holds on 60 fails on 0  | no vote 2
+out_c5c1_face.txt      control: range[0] > 0        holds on 36 fails on 24 (e.g. 8063 8060 4080 4076 4407 4416) | no vote 2
+out_c5c1_face.txt      control: support-0 sense +   holds on 31 fails on 29 (e.g. 8063 8060 4080 4178 4076 4407) | no vote 2
+out_c5c1_face.txt      control: type E              holds on 44 fails on 16 (e.g. 4178 4076 4404 4413 4419 15724) | no vote 2
+out_c5c1_face.txt      control: always 0            holds on 36 fails on 24 (e.g. 8118 4172 4163 4044 4076 4404) | no vote 2
+out_c5c1_82981f2a.txt  spine sense                  holds on 6 fails on 0  | no vote 4
+out_c5c1_82981f2a.txt  control: range[0] > 0        holds on 3 fails on 3 (e.g. 3406 3410 3413) | no vote 4
+out_c5c1_82981f2a.txt  control: support-0 sense +   holds on 1 fails on 5 (e.g. 3402 3406 3416 3410 3419) | no vote 4
+out_c5c1_82981f2a.txt  control: type E              holds on 3 fails on 3 (e.g. 3402 3410 3413) | no vote 4
+out_c5c1_82981f2a.txt  control: always 0            holds on 3 fails on 3 (e.g. 3402 3410 3413) | no vote 4

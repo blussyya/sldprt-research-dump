@@ -1,0 +1,5 @@
+case u 1.623e-1 v 0.0023 |p-S| 7.82e-4 min step 7.76e-4 last step 7.76e-4 clamp hits 30
+case u 7.995e-3 v 0.0023 |p-S| 7.46e-4 min step 2.33e-4 last step 7.46e-4 clamp hits 30
+case u 3.784e-2 v 0.0023 |p-S| 3.31e-3 min step 6.91e-6 last step 3.31e-3 clamp hits 30
+case u 5.444e-2 v 0.0023 |p-S| 3.85e-3 min step 5.42e-4 last step 3.85e-3 clamp hits 30
+still null after ab2214a: 86 {"clamped at a knot edge, min step >1e-12":81,"clamped at a knot edge, min step 1e-14..1e-12":5}

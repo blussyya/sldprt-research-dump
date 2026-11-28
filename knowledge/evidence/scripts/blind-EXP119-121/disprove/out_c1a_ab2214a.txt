@@ -1,0 +1,11 @@
+blend 15483 spine surf blend 15480 its spine 16795 bspline 15500 3x96
+|Su| m/unit 1.50e-3 .. 1.50e-3  |Sv| 9.37e-2 .. 2.13e-1
+spineOf(15480) ms 67119 error 9.842294637053324e-12 ctrl 703
+spineOf(15483) ms 3806 error 9.314839524449703e-10 ctrl 213
+  feet on bspline15500 calls 65481 seeded 65477 ms 55130
+  feet on offset15481(bspline15923) calls 65481 seeded 65477 ms 7812
+  feet on offset15478(bspline15506) calls 21286 seeded 21282 ms 2502
+
+real	1m11.971s
+user	1m3.787s
+sys	0m0.421s

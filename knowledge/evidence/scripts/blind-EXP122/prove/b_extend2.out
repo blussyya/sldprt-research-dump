@@ -1,0 +1,21 @@
+2D control points (u, v): [[-2.6973834947692418e-17,0.007040355111262308],[-2.6973834947692418e-17,0.008945287451147331]]
+cylinder fin end (parm_1) to v6150 4.599e-5
+u=-2.6973834947692418e-17: basis du=[-8.5183e-4,-5.1269e-4,3.0761e-3]  offset end to v6150 1.591e-4, to cylinder fin end 1.211e-4
+u=0: basis du=[-9.4184e-4,-6.0876e-4,3.0700e-3]  offset end to v6150 4.559e-5, to cylinder fin end 9.853e-7
+u=1e-17: basis du=[-9.4184e-4,-6.0876e-4,3.0700e-3]  offset end to v6150 4.559e-5, to cylinder fin end 9.853e-7
+u=1e-12: basis du=[-9.4184e-4,-6.0876e-4,3.0700e-3]  offset end to v6150 4.559e-5, to cylinder fin end 9.853e-7
+snapped vs stored, in-range points: max 1.919e-13 m
+[main Fit.edgeCurve, stored u] error 1.575e-4; projection of v6150 d 1.575e-4 t 0.7911241486131839; curve end to v6150 1.591e-4, to cylinder fin end 1.211e-4; fit end to v6150 3.180e-17
+[main Fit.edgeCurve, u snapped to 0] error 7.591e-9; projection of v6150 d 4.559e-5 t 0.7870462687740439; curve end to v6150 4.559e-5, to cylinder fin end 9.853e-7; fit end to v6150 4.559e-5
+distance from the offset fin to the cylinder fin along the edge (edge tolerance 0.00001):
+  t 0.78705 v 0.0070404 past v0  stored u 1.021e-4  snapped u 9.853e-7
+  t 0.80834 v 0.0072308 past v0  stored u 3.929e-5  snapped u 1.821e-6
+  t 0.82964 v 0.0074213          stored u 3.496e-6  snapped u 3.496e-6
+  t 0.85093 v 0.0076118          stored u 1.846e-6  snapped u 1.846e-6
+  t 0.87223 v 0.0078023          stored u 2.468e-7  snapped u 2.468e-7
+  t 0.89352 v 0.0079928          stored u 1.422e-7  snapped u 1.422e-7
+  t 0.91482 v 0.0081833          stored u 6.554e-7  snapped u 6.554e-7
+  t 0.93611 v 0.0083738          stored u 1.395e-6  snapped u 1.395e-6
+  t 0.95741 v 0.0085643          stored u 1.580e-6  snapped u 1.580e-6
+  t 0.97870 v 0.0087548          stored u 8.491e-7  snapped u 8.491e-7
+  t 1.00000 v 0.0089453          stored u 3.103e-13  snapped u 3.648e-13

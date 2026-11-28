@@ -1,0 +1,32 @@
+edge 11180 blend 15483 r 0.002 spine L 0.119175 | blend fin face 13093 + 4 knots 0.000000..1.000000 deg 1 n 2 | exact fin face 12743 - offset15921 40 knots 0.010804..0.863191 deg 2 n 37 | same knots false | vertices at exact-fin t 0.010804 0.230655
+   t 0.010804 u 0.1122609 s 0.0028752 u-s 1.0939e-1 v 0.00000 phi 1.00000
+   t 0.065767 u 0.1064054 s 0.0097143 u-s 9.6691e-2 v 0.00000 phi 1.00000
+   t 0.120729 u 0.1005499 s 0.0165936 u-s 8.3956e-2 v 0.00000 phi 1.00000
+   t 0.175692 u 0.0946944 s 0.0234766 u-s 7.1218e-2 v 0.00000 phi 1.00000
+   t 0.230655 u 0.0888390 s 0.0303706 u-s 5.8468e-2 v 0.00000 phi 1.00000
+   u = a + k s : k -0.854170 a 1.1475e-1 max residual 5.64e-5 m | v = a + k phi : k 0.0000 a 0.0000 res 0.00e+0 | X on pipe max 3.2e-8
+edge 11197 blend 15483 r 0.002 spine L 0.119175 | blend fin face 13171 + 4 knots 0.000000..1.000000 deg 1 n 2 | exact fin face 12743 - offset15921 40 knots 0.010804..0.863191 deg 2 n 37 | same knots false | vertices at exact-fin t 0.259145 0.658871
+   t 0.259145 u 0.0858038 s 0.0339292 u-s 5.1875e-2 v 0.00000 phi 1.00000
+   t 0.359076 u 0.0751575 s 0.0465289 u-s 2.8629e-2 v 0.00000 phi 1.00000
+   t 0.459008 u 0.0645112 s 0.0589800 u-s 5.5312e-3 v 0.00000 phi 1.00000
+   t 0.558939 u 0.0538649 s 0.0714942 u-s -1.7629e-2 v 0.00000 phi 1.00000
+   t 0.658871 u 0.0432186 s 0.0838450 u-s -4.0626e-2 v 0.00000 phi 1.00000
+   u = a + k s : k -0.853606 a 1.1484e-1 max residual 8.56e-5 m | v = a + k phi : k 0.0000 a 0.0000 res 0.00e+0 | X on pipe max 6.9e-8
+edge 11178 blend 15483 r 0.002 spine L 0.119175 | blend fin face 13093 + 4 knots 0.000000..1.000000 deg 1 n 2 | exact fin face 13150 - offset15507 26 knots 0.000000..1.000000 deg 2 n 23 | same knots false | vertices at exact-fin t 0.780900 0.999979
+   t 0.780900 u 0.0900717 s 0.0260038 u-s 6.4068e-2 v 1.00000 phi 0.00033
+   t 0.835670 u 0.0959066 s 0.0202588 u-s 7.5648e-2 v 1.00000 phi 0.00037
+   t 0.890440 u 0.1017415 s 0.0145334 u-s 8.7208e-2 v 1.00000 phi 0.00005
+   t 0.945210 u 0.1075764 s 0.0090187 u-s 9.8558e-2 v 1.00000 phi 0.00026
+   t 0.999979 u 0.1134113 s 0.0028772 u-s 1.1053e-1 v 1.00000 phi 0.00000
+   u = a + k s : k -1.022302 a 1.1664e-1 max residual 2.86e-4 m | v = a + k phi : k 0.0000 a 1.0000 res 0.00e+0 | X on pipe max 5.2e-10
+edge 11196 blend 15483 r 0.002 spine L 0.119175 | blend fin face 13171 + 4 knots 0.000000..1.000000 deg 1 n 2 | exact fin face 13157 - offset15507 26 knots 0.000000..1.000000 deg 2 n 23 | same knots false | vertices at exact-fin t 0.237146 0.659332
+   t 0.237146 u 0.0321430 s 0.0843412 u-s -5.2198e-2 v 1.00000 phi 0.00005
+   t 0.342693 u 0.0433873 s 0.0730668 u-s -2.9679e-2 v 1.00000 phi 0.00019
+   t 0.448239 u 0.0546317 s 0.0617226 u-s -7.0909e-3 v 1.00000 phi 0.00011
+   t 0.553785 u 0.0658761 s 0.0503214 u-s 1.5555e-2 v 1.00000 phi 0.00003
+   t 0.659332 u 0.0771204 s 0.0388416 u-s 3.8279e-2 v 1.00000 phi 0.00001
+   u = a + k s : k -0.988322 a 1.1562e-1 max residual 2.48e-4 m | v = a + k phi : k 0.0000 a 1.0000 res 0.00e+0 | X on pipe max 4.1e-10
+
+real	3m15.184s
+user	2m46.882s
+sys	0m1.126s
