@@ -1934,3 +1934,25 @@ Converter 32426cb and 31a5f28. Left: three blend-to-blend diagonal edges (3.8e-6
 blend surfaces at 1.03e-4 m, six intersection edges at 1e-8 to 1.2e-7 m. Not blind-checked.
 
 Evidence: [2026-11-26_v0.5-EXP121.md](evidence/2026-11-26_v0.5-EXP121.md).
+
+## EXP-122 — NQ-067's two SP_CURVE vertices far off their curves
+
+Both are converter errors. `f0b9a118` edge 152: the end projection on a thread (4.5 samples per
+coil) settled a coil early, 4.49e-4 m off; the file's trim puts the vertex on the curve to 7e-19 m.
+Seeding the projection with the trim, and letting the trim decide at a closed curve's seam: 9.95e-9 m,
+and the spring's closed plane edge 272 is fitted on its own half (it was 5.66e-4 m off, reported as
+0). Converter d5667a7, sweep: only `f0b9a118` changed. `0739c559` edge 6075: its 2D u of -2.7e-17
+made the B-surface extension a corner and dropped the cross-derivative; fixed by EXP-123. First
+written up as "depends on Parasolid's unknown extension"; the blind prove agent found the rounding,
+and that SURFACE_DATA's `extended_vint` records the extension. Blind-checked.
+
+Evidence: [2026-11-26_v0.5-EXP122.md](evidence/2026-11-26_v0.5-EXP122.md).
+
+## EXP-124 — A fin's sense leaves out its trimmed basis sense
+
+A reader error found by a blind agent: `pcurves[].sameSense` multiplies the fin's and its curve's
+senses but not the trimmed basis's, which the edge's own curve includes. 1,355 of the online
+sample's 4,138 fins are on a '-' basis, and 466 give a tolerant edge its sense, all SP_CURVEs, whose
+fit and STEP output don't use it. No output changes; the fix waits for its sweep.
+
+Evidence: [2026-11-29_v0.5-EXP124.md](evidence/2026-11-29_v0.5-EXP124.md).
