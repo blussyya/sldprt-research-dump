@@ -1,0 +1,53 @@
+edge 1371 on support 4589 (offset side A) converter reported 7.682267300962998e-9 fromFin null
+ fitted -> exact: max 3.911e-9 at sample 837 of 1000 (dT 5.2599e-4) | over 1e-8: 0
+   i=0 dT=2.999e-3 d=2.39e-10
+   i=50 dT=2.869e-3 d=2.28e-10
+   i=100 dT=2.736e-3 d=1.88e-10
+   i=150 dT=2.600e-3 d=5.61e-12
+   i=200 dT=2.461e-3 d=3.33e-11
+   i=250 dT=2.320e-3 d=9.16e-14
+   i=300 dT=2.176e-3 d=2.01e-11
+   i=350 dT=2.030e-3 d=5.00e-11
+   i=400 dT=1.882e-3 d=5.01e-11
+   i=450 dT=1.733e-3 d=2.29e-11
+   i=500 dT=1.581e-3 d=1.37e-13
+   i=550 dT=1.428e-3 d=2.34e-11
+   i=600 dT=1.273e-3 d=5.72e-11
+   i=650 dT=1.118e-3 d=1.27e-10
+   i=700 dT=9.606e-4 d=2.10e-10
+   i=750 dT=8.027e-4 d=1.71e-11
+   i=800 dT=6.439e-4 d=1.36e-9
+   i=850 dT=4.845e-4 d=2.05e-9
+   i=900 dT=3.246e-4 d=2.38e-10
+   i=950 dT=1.645e-4 d=6.08e-12
+   i=1000 dT=4.245e-6 d=5.30e-13
+ vertex 2018 tol 0.00005670951449354258 : vertex -> exact contact 3.664e-5 | fitted end -> vertex 3.652e-5 | fitted end -> exact 2.386e-10 | dT 3.0002e-3
+ vertex 2017 tol 0.000020157565981838704 : vertex -> exact contact 8.698e-6 | fitted end -> vertex 1.154e-5 | fitted end -> exact 5.299e-13 | dT 2.6476e-5
+ exact -> fitted (stations along the chord between the ends): max 3.668e-9 at 850 of 1000
+edge 1364 on support 4590 (offset side B) converter reported 8.713875295243435e-9 fromFin null
+ fitted -> exact: max 1.028e-8 at sample 999 of 1000 (dT 2.9977e-3) | over 1e-8: 1
+   i=0 dT=4.620e-6 d=3.58e-12
+   i=50 dT=1.645e-4 d=1.44e-11
+   i=100 dT=3.248e-4 d=3.45e-10
+   i=150 dT=4.847e-4 d=3.04e-9
+   i=200 dT=6.441e-4 d=1.46e-9
+   i=250 dT=8.030e-4 d=2.38e-11
+   i=300 dT=9.610e-4 d=2.34e-10
+   i=350 dT=1.118e-3 d=1.38e-10
+   i=400 dT=1.274e-3 d=6.02e-11
+   i=450 dT=1.429e-3 d=2.36e-11
+   i=500 dT=1.582e-3 d=1.65e-13
+   i=550 dT=1.733e-3 d=2.31e-11
+   i=600 dT=1.883e-3 d=5.02e-11
+   i=650 dT=2.031e-3 d=5.01e-11
+   i=700 dT=2.177e-3 d=2.02e-11
+   i=750 dT=2.321e-3 d=3.63e-13
+   i=800 dT=2.462e-3 d=4.66e-11
+   i=850 dT=2.601e-3 d=1.39e-10
+   i=900 dT=2.737e-3 d=4.63e-10
+   i=950 dT=2.870e-3 d=8.81e-10
+   i=1000 dT=3.000e-3 d=1.45e-10
+ vertex 2017 tol 0.000020157565981838704 : vertex -> exact contact 9.386e-6 | fitted end -> vertex 1.143e-5 | fitted end -> exact 3.580e-12 | dT 2.1824e-5
+ vertex 2018 tol 0.00005670951449354258 : vertex -> exact contact 3.053e-5 | fitted end -> vertex 3.053e-5 | fitted end -> exact 1.454e-10 | dT 3.0003e-3
+ exact -> fitted (stations along the chord between the ends): max 1.023e-8 at 999 of 1000
+edge 1371 on support 4589 (offset side A) converter reported 7.514981045673736e-9 fromFin null

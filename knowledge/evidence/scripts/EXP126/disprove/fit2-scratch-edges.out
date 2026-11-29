@@ -1,0 +1,20 @@
+fit2-scratch.json edge 11178 faces 13093,13150 reference: exact contact on offset15507 | converter reported 6.4397668843234586e-9 fromFin null
+ fitted -> exact: max 6.451e-9 at sample 14 of 600 | over 1e-8: 0 | profile 0:3.03e-10 60:4.83e-9 120:6.77e-10 180:5.37e-10 240:4.95e-9 300:1.63e-11 360:5.68e-11 420:6.72e-10 480:3.33e-10 540:7.14e-10 600:1.68e-10
+ vertex 12312 tol 3.94e-6 : vertex -> exact 4.288e-7 | fitted end -> vertex 4.291e-7 | fitted end -> exact 3.030e-10 | end vs vertex foot along the curve 1.775e-12
+ vertex 12063 tol 2.53e-5 : vertex -> exact 6.945e-8 | fitted end -> vertex 6.929e-8 | fitted end -> exact 1.677e-10 | end vs vertex foot along the curve 1.566e-12
+ exact -> fitted: 599 points, max 6.451e-9 at 14
+fit2-scratch.json edge 11184 faces 13114,13121 reference: exact contact on offset15505 | converter reported 9.806908813612859e-9 fromFin null
+ fitted -> exact: max 9.727e-9 at sample 434 of 600 | over 1e-8: 0 | profile 0:3.71e-12 60:1.17e-9 120:3.99e-9 180:9.06e-10 240:5.87e-9 300:1.86e-9 360:1.89e-10 420:1.61e-9 480:1.73e-9 540:2.19e-9 600:3.33e-11
+ vertex 12262 tol 3.79e-5 : vertex -> exact 6.738e-6 | fitted end -> vertex 6.738e-6 | fitted end -> exact 3.714e-12 | end vs vertex foot along the curve 1.995e-12
+ vertex 12323 tol 3.59e-6 : vertex -> exact 8.600e-8 | fitted end -> vertex 8.603e-8 | fitted end -> exact 3.329e-11 | end vs vertex foot along the curve 4.317e-13
+ exact -> fitted: 599 points, max 9.864e-9 at 442
+fit2-scratch.json edge 1204 faces 2611,2253 reference: exact crease | converter reported 9.773015307252732e-9 fromFin null
+ fitted -> exact: max 9.815e-9 at sample 136 of 600 | over 1e-8: 0 | profile 0:4.71e-14 60:3.33e-9 120:8.78e-10 180:1.15e-9 240:2.61e-9 300:4.26e-10 360:5.43e-10 420:3.42e-10 480:1.57e-9 540:1.44e-9 600:2.95e-12
+ vertex 1934 tol 3.05e-5 : vertex -> exact 6.944e-8 | fitted end -> vertex 6.944e-8 | fitted end -> exact 4.713e-14 | end vs vertex foot along the curve 1.180e-13
+ vertex 1756 tol 6.17e-6 : vertex -> exact 2.672e-6 | fitted end -> vertex 2.672e-6 | fitted end -> exact 2.946e-12 | end vs vertex foot along the curve 6.363e-12
+ exact -> fitted: 599 points, max 9.815e-9 at 112
+fit2-scratch.json edge 1539 faces 3343,2253 reference: exact crease | converter reported 3.917873270390025e-12 fromFin null
+ fitted -> exact: max 3.634e-12 at sample 1 of 600 | over 1e-8: 0 | profile 0:3.58e-12 60:1.96e-12 120:1.63e-13 180:2.50e-14 240:1.73e-14 300:9.35e-15 360:1.83e-14 420:1.36e-14 480:3.95e-14 540:1.10e-14 600:3.37e-14
+ vertex 1757 tol 2.53e-5 : vertex -> exact 4.885e-8 | fitted end -> vertex 4.885e-8 | fitted end -> exact 3.583e-12 | end vs vertex foot along the curve 2.170e-13
+ vertex 1934 tol 3.05e-5 : vertex -> exact 6.944e-8 | fitted end -> vertex 6.944e-8 | fitted end -> exact 3.370e-14 | end vs vertex foot along the curve 8.537e-14
+ exact -> fitted: 599 points, max 3.634e-12 at 1

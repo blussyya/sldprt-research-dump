@@ -1,0 +1,7 @@
+face 2664 reported 6.645066950287626e-8 | vertex stations (m from T): 2017:2.6060e-5 2018:3.0039e-3
+ face spans fitted u 0.007941 .. 0.972239
+ (1) radial: max 9.655e-9 at u 0.96452 v 1.000 ( 9009 points)
+ (2) row v=0 -> exact contact 0 : max 3.809e-7 (beyond the contact) at u 0.97224 dT 3.0015e-3 arc angle 3.37e-2 | over 1e-8: 137 of 2001
+ (2) row v=1 -> exact contact 1 : max 1.824e-7 (short of the contact) at u 0.96597 dT 2.9818e-3 arc angle 3.33e-2 | over 1e-8: 144 of 2001
+ (3) exact contact 0 -> fitted surface: max 7.256e-8 at fitted u 0.96595 v 0.0000 dT 2.9875e-3 | over 1e-8: 70 of 2001
+ (3) exact contact 1 -> fitted surface: max 1.829e-7 at fitted u 0.96572 v 1.0000 dT 2.9811e-3 | over 1e-8: 129 of 2001

@@ -1,0 +1,85 @@
+parsed+built in 0.686 s; faces 732 edges 1810
+
+FACE 2664 sameSense false loops 1 edges 1364,1371
+blend4584 type=R range=0.002,0.002 senses=1,1 start=null end=null
+  S0: bspline4590 du2 dv3 3x14 u[0,1] v[149.50606631090787,204.11438930674214] rational=true sense=1 closed=false/false per=false/false
+  S1: bspline4589 du2 dv3 3x12 u[0,1] v[0.8629748195338341,0.9968201132618832] rational=true sense=1 closed=false/false per=false/false
+  spine: intersection5689 chart=7 start=T end=L chordal=0.0001409620397144612
+    A: offset4583 d=0.002 sense=1 of bspline4589 du2 dv3 3x12 u[0,1] v[0.8629748195338341,0.9968201132618832] rational=true sense=1 closed=false/false per=false/false
+    B: offset4582 d=0.002 sense=1 of bspline4590 du2 dv3 3x14 u[0,1] v[149.50606631090787,204.11438930674214] rational=true sense=1 closed=false/false per=false/false
+
+FACE 13194 sameSense false loops 1 edges 11204,11205
+blend15904 type=R range=0.002,0.002 senses=-1,-1 start=null end=null
+  S0: bspline15909 du2 dv3 3x12 u[0,1] v[0.8629748195338341,0.9968201132618832] rational=true sense=-1 closed=false/false per=false/false
+  S1: bspline15910 du2 dv3 3x14 u[0,1] v[149.50606631090787,204.11438930674214] rational=true sense=-1 closed=false/false per=false/false
+  spine: intersection17190 chart=7 start=T end=L chordal=0.0001409620397144612
+    A: offset15902 d=0.002 sense=-1 of bspline15910 du2 dv3 3x14 u[0,1] v[149.50606631090787,204.11438930674214] rational=true sense=-1 closed=false/false per=false/false
+    B: offset15903 d=0.002 sense=-1 of bspline15909 du2 dv3 3x12 u[0,1] v[0.8629748195338341,0.9968201132618832] rational=true sense=-1 closed=false/false per=false/false
+
+FACE 13171 sameSense true loops 1 edges 11195,11196,11621,11618,11174,11197,11654
+blend15483 type=E range=0.002,0.002 senses=-1,1 start=null end=null
+  S0: offset15507 d=-0.0035 sense=-1 of bspline15506 du5 dv5 42x39 u[-88.4790184368548,66.01665945517341] v[-45.73236474058392,47.55867375828174] rational=false sense=-1 closed=false/false per=false/false
+  S1: blend15482 type=R range=0,0 senses=-1,-1 start=null end=null
+    S0: offset15921 d=-0.002 sense=-1 of bspline15923 du5 dv5 42x39 u[-88.4790184368548,66.01665945517341] v[-45.73236474058392,47.55867375828174] rational=false sense=-1 closed=false/false per=false/false
+    S1: bspline15500 du1 dv3 3x96 u[0,1.01] v[0.002294113709343312,0.8616215241744524] rational=false sense=-1 closed=false/false per=false/false
+    spine: intersection16795 chart=11 start=L end=L chordal=0.00566326051970087
+      A: offset15481 d=-0.002 sense=-1 of bspline15923 du5 dv5 42x39 u[-88.4790184368548,66.01665945517341] v[-45.73236474058392,47.55867375828174] rational=false sense=-1 closed=false/false per=false/false
+      B: bspline15500 du1 dv3 3x96 u[0,1.01] v[0.002294113709343312,0.8616215241744524] rational=false sense=-1 closed=false/false per=false/false
+  spine: intersection16794 chart=9 start=L end=L chordal=0.0034308388106859705
+    A: offset15478 d=-0.0015 sense=-1 of bspline15506 du5 dv5 42x39 u[-88.4790184368548,66.01665945517341] v[-45.73236474058392,47.55867375828174] rational=false sense=-1 closed=false/false per=false/false
+    B: blend15480 type=R range=-0.002,0.002 senses=-1,-1 start=null end=null
+      S0: bspline15923 du5 dv5 42x39 u[-88.4790184368548,66.01665945517341] v[-45.73236474058392,47.55867375828174] rational=false sense=-1 closed=false/false per=false/false
+      S1: offset15479 d=-0.002 sense=-1 of bspline15500 du1 dv3 3x96 u[0,1.01] v[0.002294113709343312,0.8616215241744524] rational=false sense=-1 closed=false/false per=false/false
+      spine: intersection16795 chart=11 start=L end=L chordal=0.00566326051970087
+        A: offset15481 d=-0.002 sense=-1 of bspline15923 du5 dv5 42x39 u[-88.4790184368548,66.01665945517341] v[-45.73236474058392,47.55867375828174] rational=false sense=-1 closed=false/false per=false/false
+        B: bspline15500 du1 dv3 3x96 u[0,1.01] v[0.002294113709343312,0.8616215241744524] rational=false sense=-1 closed=false/false per=false/false
+
+FACE 13093 sameSense true loops 1 edges 11178,11179,11180,11172,11177,11615
+blend15483 type=E range=0.002,0.002 senses=-1,1 start=null end=null
+  S0: offset15507 d=-0.0035 sense=-1 of bspline15506 du5 dv5 42x39 u[-88.4790184368548,66.01665945517341] v[-45.73236474058392,47.55867375828174] rational=false sense=-1 closed=false/false per=false/false
+  S1: blend15482 type=R range=0,0 senses=-1,-1 start=null end=null
+    S0: offset15921 d=-0.002 sense=-1 of bspline15923 du5 dv5 42x39 u[-88.4790184368548,66.01665945517341] v[-45.73236474058392,47.55867375828174] rational=false sense=-1 closed=false/false per=false/false
+    S1: bspline15500 du1 dv3 3x96 u[0,1.01] v[0.002294113709343312,0.8616215241744524] rational=false sense=-1 closed=false/false per=false/false
+    spine: intersection16795 chart=11 start=L end=L chordal=0.00566326051970087
+      A: offset15481 d=-0.002 sense=-1 of bspline15923 du5 dv5 42x39 u[-88.4790184368548,66.01665945517341] v[-45.73236474058392,47.55867375828174] rational=false sense=-1 closed=false/false per=false/false
+      B: bspline15500 du1 dv3 3x96 u[0,1.01] v[0.002294113709343312,0.8616215241744524] rational=false sense=-1 closed=false/false per=false/false
+  spine: intersection16794 chart=9 start=L end=L chordal=0.0034308388106859705
+    A: offset15478 d=-0.0015 sense=-1 of bspline15506 du5 dv5 42x39 u[-88.4790184368548,66.01665945517341] v[-45.73236474058392,47.55867375828174] rational=false sense=-1 closed=false/false per=false/false
+    B: blend15480 type=R range=-0.002,0.002 senses=-1,-1 start=null end=null
+      S0: bspline15923 du5 dv5 42x39 u[-88.4790184368548,66.01665945517341] v[-45.73236474058392,47.55867375828174] rational=false sense=-1 closed=false/false per=false/false
+      S1: offset15479 d=-0.002 sense=-1 of bspline15500 du1 dv3 3x96 u[0,1.01] v[0.002294113709343312,0.8616215241744524] rational=false sense=-1 closed=false/false per=false/false
+      spine: intersection16795 chart=11 start=L end=L chordal=0.00566326051970087
+        A: offset15481 d=-0.002 sense=-1 of bspline15923 du5 dv5 42x39 u[-88.4790184368548,66.01665945517341] v[-45.73236474058392,47.55867375828174] rational=false sense=-1 closed=false/false per=false/false
+        B: bspline15500 du1 dv3 3x96 u[0,1.01] v[0.002294113709343312,0.8616215241744524] rational=false sense=-1 closed=false/false per=false/false
+
+EDGE 1371 v [ 2018, 2017 ] tol null sameSense true tolerant false
+ curve: trimmed of intersection5704 chart=6 start=L end=T chordal=0.000028251550221871504
+    A: blendBound4587
+    B: bspline4589 du2 dv3 3x12 u[0,1] v[0.8629748195338341,0.9968201132618832] rational=true sense=1 closed=false/false per=false/false
+ vertex 2018 [ 0.0554844326602806, 0.02738639759300553, 0.02832931672170589 ] tol 0.00005670951449354258
+ vertex 2017 [ 0.05586668433092971, 0.026924274375073567, 0.028424104287994252 ] tol 0.000020157565981838704
+ faces: [ '2664:blend4584', '2907:bspline4589' ]
+
+EDGE 11196 v [ 12066, 12317 ] tol 0.0000035 sameSense true tolerant true
+ curve: trimmed of spcurve16789 on blend15483 c2 deg1 n2
+ pcurve face 13171 trimmed of spcurve16789 on blend15483 c2 deg1 n2
+ pcurve face 13157 trimmed of spcurve16808 on offset15507 c2 deg2 n23
+ vertex 12066 [ -0.024500003849305754, -0.011102335131351254, 0.005119863906014528 ] tol 0.0000035604890848777784
+ vertex 12317 [ -0.05890684998188352, 0.010787194240395946, -0.0020177558739587556 ] tol 0.0000035093009256139666
+ faces: [ '13157:offset15507', '13171:blend15483' ]
+
+EDGE 11197 v [ 12068, 12338 ] tol 0.00000175 sameSense true tolerant true
+ curve: trimmed of spcurve16787 on blend15483 c2 deg1 n2
+ pcurve face 13171 trimmed of spcurve16787 on blend15483 c2 deg1 n2
+ pcurve face 12743 trimmed of spcurve16833 on offset15921 c2 deg2 n37
+ vertex 12068 [ -0.061951006850249096, 0.015107358779954979, -0.0013622454209118646 ] tol 0.0000020233283773499556
+ vertex 12338 [ -0.025333978030309637, -0.012558766786847027, 0.006945460035432674 ] tol 0.0000017501078975614545
+ faces: [ '12743:offset15921', '13171:blend15483' ]
+
+EDGE 11180 v [ 12059, 12056 ] tol 0.00000175 sameSense true tolerant true
+ curve: trimmed of spcurve16787 on blend15483 c2 deg1 n2
+ pcurve face 13093 trimmed of spcurve16787 on blend15483 c2 deg1 n2
+ pcurve face 12743 trimmed of spcurve16833 on offset15921 c2 deg2 n37
+ vertex 12059 [ -0.06444744708312977, 0.044995517027363915, -0.0071971779736238195 ] tol 0.00002525851940273701
+ vertex 12056 [ -0.0627513025712246, 0.018421156178950536, -0.0022005466716992646 ] tol 0.0000032218532526801156
+ faces: [ '12743:offset15921', '13093:blend15483' ]

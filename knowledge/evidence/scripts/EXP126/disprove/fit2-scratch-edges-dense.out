@@ -1,0 +1,8 @@
+ fitted -> exact: max 9.910e-9 at sample 2168 of 3000 | over 1e-8: 0 | profile 0:3.71e-12 300:1.17e-9 600:3.99e-9 900:9.06e-10 1200:5.87e-9 1500:1.86e-9 1800:1.89e-10 2100:1.61e-9 2400:1.73e-9 2700:2.19e-9 3000:3.33e-11
+ vertex 12262 tol 3.79e-5 : vertex -> exact 6.738e-6 | fitted end -> vertex 6.738e-6 | fitted end -> exact 3.714e-12 | end vs vertex foot along the curve 1.995e-12
+ vertex 12323 tol 3.59e-6 : vertex -> exact 8.600e-8 | fitted end -> vertex 8.603e-8 | fitted end -> exact 3.329e-11 | end vs vertex foot along the curve 4.317e-13
+ exact -> fitted: 2999 points, max 9.906e-9 at 2211
+ fitted -> exact: max 9.832e-9 at sample 679 of 3000 | over 1e-8: 0 | profile 0:4.71e-14 300:3.33e-9 600:8.78e-10 900:1.15e-9 1200:2.61e-9 1500:4.26e-10 1800:5.43e-10 2100:3.42e-10 2400:1.57e-9 2700:1.44e-9 3000:2.95e-12
+ vertex 1934 tol 3.05e-5 : vertex -> exact 6.944e-8 | fitted end -> vertex 6.944e-8 | fitted end -> exact 4.713e-14 | end vs vertex foot along the curve 1.180e-13
+ vertex 1756 tol 6.17e-6 : vertex -> exact 2.672e-6 | fitted end -> vertex 2.672e-6 | fitted end -> exact 2.946e-12 | end vs vertex foot along the curve 6.363e-12
+ exact -> fitted: 2999 points, max 9.832e-9 at 561

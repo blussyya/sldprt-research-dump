@@ -1,0 +1,147 @@
+face 2664 reported 0.00010341754860233084 | vertex stations (m from T): 2017:2.6060e-5 2018:3.0039e-3
+ face spans fitted u 0.008211 .. 0.972239
+ (1) radial: max 4.484e-5 at u 0.48058 v 0.500 ( 707 points)
+ (2) row v=0 -> exact contact 1 : max 2.527e-5 (beyond the contact) at u 0.48540 dT 2.3045e-5 arc angle 3.18e-4 | over 1e-8: 55 of 201
+     u=0.0082 dT=2.606e-5 arc=3.60e-4 d=9.17e-9
+     u=0.0564 dT=1.859e-4 arc=2.56e-3 d=2.90e-8
+     u=0.1046 dT=3.454e-4 arc=4.76e-3 d=4.63e-9
+     u=0.1528 dT=5.046e-4 arc=6.93e-3 d=2.17e-9
+     u=0.2010 dT=6.632e-4 arc=9.01e-3 d=-6.02e-10
+     u=0.2492 dT=8.213e-4 arc=1.11e-2 d=-8.56e-13
+     u=0.2974 dT=9.784e-4 arc=1.31e-2 d=-1.17e-14
+     u=0.3456 dT=1.135e-3 arc=1.50e-2 d=-4.71e-15
+     u=0.3938 dT=1.290e-3 arc=1.70e-2 d=-2.27e-15
+     u=0.4420 dT=2.333e-5 arc=3.22e-4 d=2.32e-5
+     u=0.4902 dT=3.012e-3 arc=3.54e-2 d=-1.69e-5
+     u=0.5384 dT=3.012e-3 arc=3.56e-2 d=-1.49e-5
+     u=0.5866 dT=1.895e-3 arc=2.40e-2 d=-1.22e-14
+     u=0.6348 dT=2.042e-3 arc=2.56e-2 d=-1.34e-14
+     u=0.6830 dT=2.187e-3 arc=2.70e-2 d=-1.70e-13
+     u=0.7312 dT=2.329e-3 arc=2.84e-2 d=-1.15e-13
+     u=0.7794 dT=2.469e-3 arc=2.96e-2 d=3.97e-13
+     u=0.8276 dT=2.607e-3 arc=3.08e-2 d=1.43e-11
+     u=0.8758 dT=2.742e-3 arc=3.18e-2 d=7.10e-12
+     u=0.9240 dT=2.874e-3 arc=3.26e-2 d=-5.40e-10
+     u=0.9722 dT=3.001e-3 arc=3.37e-2 d=3.81e-7
+ (2) row v=1 -> exact contact 0 : max 2.524e-5 (beyond the contact) at u 0.48058 dT 2.5292e-5 arc angle 3.49e-4 | over 1e-8: 55 of 201
+     u=0.0082 dT=2.606e-5 arc=3.60e-4 d=-9.20e-9
+     u=0.0564 dT=1.859e-4 arc=2.56e-3 d=-2.91e-8
+     u=0.1046 dT=3.454e-4 arc=4.76e-3 d=-6.08e-9
+     u=0.1528 dT=5.046e-4 arc=6.93e-3 d=1.98e-9
+     u=0.2010 dT=6.632e-4 arc=9.01e-3 d=-3.75e-10
+     u=0.2492 dT=8.213e-4 arc=1.11e-2 d=-5.08e-13
+     u=0.2974 dT=9.784e-4 arc=1.31e-2 d=-7.69e-15
+     u=0.3456 dT=1.135e-3 arc=1.50e-2 d=-3.54e-15
+     u=0.3938 dT=1.290e-3 arc=1.70e-2 d=-2.22e-15
+     u=0.4420 dT=2.537e-5 arc=3.50e-4 d=2.34e-5
+     u=0.4902 dT=3.000e-3 arc=3.34e-2 d=-1.62e-5
+     u=0.5384 dT=3.000e-3 arc=3.34e-2 d=-1.40e-5
+     u=0.5866 dT=1.895e-3 arc=2.40e-2 d=-1.03e-14
+     u=0.6348 dT=2.042e-3 arc=2.56e-2 d=-1.20e-14
+     u=0.6830 dT=2.187e-3 arc=2.70e-2 d=-1.68e-13
+     u=0.7312 dT=2.329e-3 arc=2.84e-2 d=-1.83e-13
+     u=0.7794 dT=2.469e-3 arc=2.96e-2 d=1.49e-12
+     u=0.8276 dT=2.607e-3 arc=3.08e-2 d=5.97e-11
+     u=0.8758 dT=2.742e-3 arc=3.18e-2 d=2.16e-11
+     u=0.9240 dT=2.874e-3 arc=3.26e-2 d=-1.41e-9
+     u=0.9722 dT=3.004e-3 arc=3.41e-2 d=-1.27e-7
+ (3) exact contact 0 -> fitted surface: max 2.601e-4 at fitted u 0.87869 v 0.0000 dT 1.5713e-3 | over 1e-8: 11 of 201
+ (3) exact contact 1 -> fitted surface: max 3.032e-4 at fitted u 0.49970 v 0.7185 dT 1.5713e-3 | over 1e-8: 28 of 201
+face 2664 reported 0.00010341754860233084 | vertex stations (m from T): 2017:2.6060e-5 2018:3.0039e-3
+ face spans fitted u 0.008211 .. 0.972239
+ (1) radial: max 4.484e-5 at u 0.48058 v 0.500 ( 707 points)
+ (2) row v=0 -> exact contact 1 : max 2.527e-5 (beyond the contact) at u 0.48540 dT 2.3045e-5 arc angle 3.18e-4 | over 1e-8: 55 of 201
+     u=0.0082 dT=2.606e-5 arc=3.60e-4 d=9.17e-9
+     u=0.0564 dT=1.859e-4 arc=2.56e-3 d=2.90e-8
+     u=0.1046 dT=3.454e-4 arc=4.76e-3 d=4.63e-9
+     u=0.1528 dT=5.046e-4 arc=6.93e-3 d=2.17e-9
+     u=0.2010 dT=6.632e-4 arc=9.01e-3 d=-6.02e-10
+     u=0.2492 dT=8.213e-4 arc=1.11e-2 d=-8.56e-13
+     u=0.2974 dT=9.784e-4 arc=1.31e-2 d=-1.17e-14
+     u=0.3456 dT=1.135e-3 arc=1.50e-2 d=-4.71e-15
+     u=0.3938 dT=1.290e-3 arc=1.70e-2 d=-2.27e-15
+     u=0.4420 dT=2.333e-5 arc=3.22e-4 d=2.32e-5
+     u=0.4902 dT=3.012e-3 arc=3.54e-2 d=-1.69e-5
+     u=0.5384 dT=3.012e-3 arc=3.56e-2 d=-1.49e-5
+     u=0.5866 dT=1.895e-3 arc=2.40e-2 d=-1.22e-14
+     u=0.6348 dT=2.042e-3 arc=2.56e-2 d=-1.34e-14
+     u=0.6830 dT=2.187e-3 arc=2.70e-2 d=-1.70e-13
+     u=0.7312 dT=2.329e-3 arc=2.84e-2 d=-1.15e-13
+     u=0.7794 dT=2.469e-3 arc=2.96e-2 d=3.97e-13
+     u=0.8276 dT=2.607e-3 arc=3.08e-2 d=1.43e-11
+     u=0.8758 dT=2.742e-3 arc=3.18e-2 d=7.10e-12
+     u=0.9240 dT=2.874e-3 arc=3.26e-2 d=-5.40e-10
+     u=0.9722 dT=3.001e-3 arc=3.37e-2 d=3.81e-7
+ (2) row v=1 -> exact contact 0 : max 2.524e-5 (beyond the contact) at u 0.48058 dT 2.5292e-5 arc angle 3.49e-4 | over 1e-8: 55 of 201
+     u=0.0082 dT=2.606e-5 arc=3.60e-4 d=-9.20e-9
+     u=0.0564 dT=1.859e-4 arc=2.56e-3 d=-2.91e-8
+     u=0.1046 dT=3.454e-4 arc=4.76e-3 d=-6.08e-9
+     u=0.1528 dT=5.046e-4 arc=6.93e-3 d=1.98e-9
+     u=0.2010 dT=6.632e-4 arc=9.01e-3 d=-3.75e-10
+     u=0.2492 dT=8.213e-4 arc=1.11e-2 d=-5.08e-13
+     u=0.2974 dT=9.784e-4 arc=1.31e-2 d=-7.69e-15
+     u=0.3456 dT=1.135e-3 arc=1.50e-2 d=-3.54e-15
+     u=0.3938 dT=1.290e-3 arc=1.70e-2 d=-2.22e-15
+     u=0.4420 dT=2.537e-5 arc=3.50e-4 d=2.34e-5
+     u=0.4902 dT=3.000e-3 arc=3.34e-2 d=-1.62e-5
+     u=0.5384 dT=3.000e-3 arc=3.34e-2 d=-1.40e-5
+     u=0.5866 dT=1.895e-3 arc=2.40e-2 d=-1.03e-14
+     u=0.6348 dT=2.042e-3 arc=2.56e-2 d=-1.20e-14
+     u=0.6830 dT=2.187e-3 arc=2.70e-2 d=-1.68e-13
+     u=0.7312 dT=2.329e-3 arc=2.84e-2 d=-1.83e-13
+     u=0.7794 dT=2.469e-3 arc=2.96e-2 d=1.49e-12
+     u=0.8276 dT=2.607e-3 arc=3.08e-2 d=5.97e-11
+     u=0.8758 dT=2.742e-3 arc=3.18e-2 d=2.16e-11
+     u=0.9240 dT=2.874e-3 arc=3.26e-2 d=-1.41e-9
+     u=0.9722 dT=3.004e-3 arc=3.41e-2 d=-1.27e-7
+ (3) exact contact 0 -> fitted surface: max 2.601e-4 at fitted u 0.87869 v 0.0000 dT 1.5713e-3 | over 1e-8: 11 of 201
+ (3) exact contact 1 -> fitted surface: max 3.032e-4 at fitted u 0.49970 v 0.7185 dT 1.5713e-3 | over 1e-8: 28 of 201
+face 2664 reported 6.645066950287626e-8 | vertex stations (m from T): 2017:2.6060e-5 2018:3.0039e-3
+ face spans fitted u 0.007941 .. 0.972239
+ (1) radial: max 5.940e-9 at u 0.97224 v 0.000 ( 707 points)
+ (2) row v=0 -> exact contact 0 : max 3.809e-7 (beyond the contact) at u 0.97224 dT 3.0015e-3 arc angle 3.37e-2 | over 1e-8: 15 of 201
+     u=0.0079 dT=2.607e-5 arc=3.60e-4 d=8.72e-8
+     u=0.0562 dT=1.850e-4 arc=2.55e-3 d=7.55e-10
+     u=0.1044 dT=3.445e-4 arc=4.74e-3 d=3.16e-9
+     u=0.1526 dT=5.038e-4 arc=6.92e-3 d=-1.54e-8
+     u=0.2008 dT=6.625e-4 arc=9.00e-3 d=4.07e-9
+     u=0.2490 dT=8.206e-4 arc=1.10e-2 d=1.25e-10
+     u=0.2972 dT=9.778e-4 arc=1.31e-2 d=-6.36e-10
+     u=0.3454 dT=1.134e-3 arc=1.50e-2 d=3.26e-10
+     u=0.3937 dT=1.289e-3 arc=1.69e-2 d=-9.77e-11
+     u=0.4419 dT=1.443e-3 arc=1.88e-2 d=1.03e-11
+     u=0.4901 dT=1.595e-3 arc=2.06e-2 d=1.97e-11
+     u=0.5383 dT=1.746e-3 arc=2.23e-2 d=-5.29e-11
+     u=0.5865 dT=1.895e-3 arc=2.40e-2 d=-6.42e-11
+     u=0.6347 dT=2.042e-3 arc=2.56e-2 d=-3.54e-12
+     u=0.6829 dT=2.186e-3 arc=2.70e-2 d=4.40e-12
+     u=0.7312 dT=2.329e-3 arc=2.84e-2 d=-2.50e-12
+     u=0.7794 dT=2.469e-3 arc=2.96e-2 d=3.47e-13
+     u=0.8276 dT=2.607e-3 arc=3.08e-2 d=1.42e-11
+     u=0.8758 dT=2.742e-3 arc=3.18e-2 d=6.87e-12
+     u=0.9240 dT=2.874e-3 arc=3.26e-2 d=-5.36e-10
+     u=0.9722 dT=3.001e-3 arc=3.37e-2 d=3.81e-7
+ (2) row v=1 -> exact contact 1 : max 1.333e-7 (short of the contact) at u 0.96742 dT 2.9870e-3 arc angle 3.33e-2 | over 1e-8: 14 of 201
+     u=0.0079 dT=2.605e-5 arc=3.60e-4 d=-9.13e-8
+     u=0.0562 dT=1.850e-4 arc=2.55e-3 d=-2.13e-9
+     u=0.1044 dT=3.445e-4 arc=4.74e-3 d=3.97e-9
+     u=0.1526 dT=5.038e-4 arc=6.92e-3 d=-1.14e-8
+     u=0.2008 dT=6.625e-4 arc=9.00e-3 d=2.71e-9
+     u=0.2490 dT=8.206e-4 arc=1.10e-2 d=8.31e-11
+     u=0.2972 dT=9.778e-4 arc=1.31e-2 d=-4.22e-10
+     u=0.3454 dT=1.134e-3 arc=1.50e-2 d=2.26e-10
+     u=0.3937 dT=1.289e-3 arc=1.69e-2 d=-7.04e-11
+     u=0.4419 dT=1.443e-3 arc=1.88e-2 d=7.76e-12
+     u=0.4901 dT=1.595e-3 arc=2.06e-2 d=1.90e-11
+     u=0.5383 dT=1.746e-3 arc=2.23e-2 d=-5.27e-11
+     u=0.5865 dT=1.895e-3 arc=2.40e-2 d=-6.44e-11
+     u=0.6347 dT=2.042e-3 arc=2.56e-2 d=-3.26e-12
+     u=0.6829 dT=2.186e-3 arc=2.70e-2 d=4.67e-12
+     u=0.7312 dT=2.329e-3 arc=2.84e-2 d=-1.20e-12
+     u=0.7794 dT=2.469e-3 arc=2.96e-2 d=1.88e-12
+     u=0.8276 dT=2.607e-3 arc=3.08e-2 d=5.97e-11
+     u=0.8758 dT=2.742e-3 arc=3.18e-2 d=2.09e-11
+     u=0.9240 dT=2.874e-3 arc=3.26e-2 d=-1.40e-9
+     u=0.9722 dT=3.004e-3 arc=3.41e-2 d=-1.27e-7
+ (3) exact contact 0 -> fitted surface: max 6.846e-8 at fitted u 0.96657 v 0.0000 dT 2.9891e-3 | over 1e-8: 8 of 201
+ (3) exact contact 1 -> fitted surface: max 1.222e-7 at fitted u 0.96354 v 1.0000 dT 2.9770e-3 | over 1e-8: 13 of 201
