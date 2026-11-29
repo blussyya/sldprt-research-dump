@@ -1960,7 +1960,9 @@ clamped steps and rounding-level increases; that made blend 15483's fits 3.5 tim
 2664's spine 7.4e-7 m, and was narrowed. (2) Past a corner of its range a B-surface is extended
 with the cross-derivative term, S + Su a + Sv b + Suv a b; Parasolid's own spine chart points lie on
 that to 1e-16 m, and were 6.1e-6 m off without it. It also fixes `0739c559` edge 6075 (1.57e-4 to
-7.6e-9 m). Sweep pending. Left: the contacts near 13194's spine end, 1.2e-7 to 2.6e-7 m.
+7.6e-9 m). Not committed: the sweep of the narrowed version makes a head_face edge 1.57e-3 m (main
+9.76e-5 m) and head_face 6,774 s (main 3,177 s); being looked for. Left: the contacts near 13194's
+spine end, 1.2e-7 to 2.6e-7 m.
 
 Evidence: [2026-11-27_v0.5-EXP123.md](evidence/2026-11-27_v0.5-EXP123.md).
 

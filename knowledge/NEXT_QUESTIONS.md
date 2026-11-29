@@ -80,7 +80,7 @@ research history; its old `Active` and `Ready` labels are not the current priori
 | NQ-075 | Find where the display's ids part from the native node ids in `f666f342` (0, −1, +1) and head_back 2013 (0 to −44); check offset 82 of the legacy tail as the face id in every pre-2014 file. |
 | NQ-076 | Decode Parasolid's blend u (v's start is the spine sense, EXP-121), then map head_face's three diagonal blend-to-blend edges. |
 | NQ-078 | Answered by EXP-125 (11180 is 9.65e-9 m; the rows are inside the bar; contact edges inherited the row's error, fix pending its sweep). Left: a row check inside `blendSurface`, and other blends' contact edges. |
-| NQ-077 | The two blend surfaces are 1.03e-7 m with EXP-123 (sweep pending); left: their contacts near the spine's end (1.2e-7 to 2.6e-7 m), the spine's 6.6e-8 m, six intersection edges at 1e-8 to 1.2e-7 m, and the 1.83e-5 m edge gap. |
+| NQ-077 | The two blend surfaces are 1.03e-7 m with EXP-123 (not committed: its sweep makes a head_face edge 1.57e-3 m, being looked for); left: their contacts near the spine's end (1.2e-7 to 2.6e-7 m), the spine's 6.6e-8 m, six intersection edges at 1e-8 to 1.2e-7 m, and the 1.83e-5 m edge gap. |
 
 | Blocked on a discriminating file or SolidWorks save | Needed input |
 |---|---|
@@ -1777,7 +1777,8 @@ support, from blends with many SP_CURVE edges; then map those three edges exactl
 **Status 2026-11-29 (EXP-123)**: the two blend surfaces were the converter's plain foot diverging on
 supports that curve at 0.5 mm under a 2 mm ball, and a missing cross-derivative term past a corner
 of a B-surface's range. With both fixed (the away step only inside the knot range) faces 2664 and
-13194 fit to 1.03e-7 m (sweep pending). Left over the bar on these two faces: the contacts at
+13194 fit to 1.03e-7 m. Not committed: the sweep makes a head_face edge 1.57e-3 m, against
+9.76e-5 m on main, and is being looked for. Left over the bar on these two faces: the contacts at
 spine t 0.68 to 0.70, near the end, 1.2e-7 to 2.6e-7 m off the radius at a support's range edge
 (lead: take the contact at the (u, v) of the ball centre's foot on the support's offset), and the
 spine's own 6.6e-8 m, where the supports are 0.04 to 2 degrees from tangent. The intersection
