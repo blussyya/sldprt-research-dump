@@ -89,8 +89,10 @@ for(let i=0;i<=np;i++){const t=res.t0+(res.t1-res.t0)*i/np,X=G.curvePoint(res.cu
   if(i%(np/20)===0)console.log(`  ${(i/np).toFixed(2)} to the exact contact ${d.toExponential(2)} | to the fitted-spine reference ${norm(w).toExponential(2)} (along the edge ${along.toExponential(2)}, across ${across.toExponential(2)})${x.angle!==undefined?' | crease angle '+x.angle.toFixed(2)+' deg':''}`);}
 console.log(`edge ${eid}: max distance to the exact contact ${W.d.toExponential(3)} m at ${(W.i/np).toFixed(3)}; to the fitted-spine reference ${W2.d.toExponential(3)} m at ${(W2.i/np).toFixed(3)} (along ${W2.along.toExponential(2)}, across ${W2.across.toExponential(2)})`);
 console.log(`  solver residual up to ${maxRes.toExponential(2)} m, foot tangency residual up to ${maxTan.toExponential(2)} m${minAngle<Infinity?', smallest angle between the crease surfaces '+minAngle.toFixed(2)+' deg':''}`);
-uv=null;for(const [j,p] of P.entries()){const T=unit(G.curveTangent(res.curve,j?res.t1:res.t0)),x=k?exact1(p,T):exact0(p,T);
-  console.log(`  control: vertex ${j} to the exact contact ${dist(p,x.Q).toExponential(2)} m (vertex tolerance ${fo.vertexTolerance[j]})`);}
+// each vertex's solve is seeded from the solution at the fitted edge's end next to it: started from
+// a grid point instead, the solver at 11178's vertex 1 (the start of the spine) converged 3.8 mm away
+for(const [j,p] of P.entries()){uv=null;const te=j?res.t1:res.t0,T=unit(G.curveTangent(res.curve,te)),E=G.curvePoint(res.curve,te),xe=k?exact1(E,T):exact0(E,T),x=k?exact1(p,T):exact0(p,T);
+  console.log(`  control: vertex ${j} to the exact contact ${dist(p,x.Q).toExponential(2)} m (vertex tolerance ${fo.vertexTolerance[j]}); the edge's end ${dist(E,p).toExponential(2)} m from the vertex, ${dist(E,xe.Q).toExponential(2)} m from the exact contact`);}
 
 if(process.env.ROWS){for(const v of [0,1]){
   const mid=G.surfaceEval(R.surface,0.5,v).p,dS0=Math.abs(seedFoot(S0,mid).d),dCr=dist(mid,creaseAt(mid,unit(cross(seedFoot(SA,mid).n,seedFoot(SB,mid).n))).Y),kk=dS0<=dCr?0:1;
