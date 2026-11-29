@@ -1,0 +1,29 @@
+blend 15483 r 0.002 | support 0 offset 15507 d -0.0035 | spine offset offset 15478 d -0.0015 | crease: blend 15482 range [ 0, 0 ] = offset 15481 d -0.002 basis 15923 and bspline 15500
+the converter's crease fit against the crease solved directly, 101 points: up to 9.06e-12 m
+edge 11196 vertices from support 0 2.00e-14 from the crease 2.43e-3 -> support 0 | edge tol 0.0000035
+converter /tmp/claude-0/-home-user/07cc0b43-8431-53bf-9c6e-c1eac6d58a3f/scratchpad/conv-next3 | face fit 8.402e-9 edge fit 9.670e-9 60.4 s
+  0.00 to the exact contact 1.69e-9 | to the fitted-spine reference 1.70e-9 (along the edge 5.45e-11, across 1.70e-9)
+  0.05 to the exact contact 2.15e-9 | to the fitted-spine reference 2.15e-9 (along the edge 1.17e-11, across 2.15e-9)
+  0.10 to the exact contact 2.83e-9 | to the fitted-spine reference 2.79e-9 (along the edge 1.25e-11, across 2.79e-9)
+  0.15 to the exact contact 2.78e-9 | to the fitted-spine reference 2.83e-9 (along the edge 2.11e-10, across 2.83e-9)
+  0.20 to the exact contact 3.02e-9 | to the fitted-spine reference 2.64e-9 (along the edge 2.99e-10, across 2.62e-9)
+  0.25 to the exact contact 1.51e-9 | to the fitted-spine reference 1.53e-9 (along the edge 2.18e-10, across 1.51e-9)
+  0.30 to the exact contact 2.59e-9 | to the fitted-spine reference 2.53e-9 (along the edge 1.49e-10, across 2.52e-9)
+  0.35 to the exact contact 9.56e-11 | to the fitted-spine reference 1.40e-10 (along the edge 5.13e-11, across 1.30e-10)
+  0.40 to the exact contact 2.95e-9 | to the fitted-spine reference 2.91e-9 (along the edge 1.51e-11, across 2.91e-9)
+  0.45 to the exact contact 2.25e-9 | to the fitted-spine reference 1.97e-9 (along the edge 1.41e-11, across 1.97e-9)
+  0.50 to the exact contact 2.33e-9 | to the fitted-spine reference 2.33e-9 (along the edge 1.12e-10, across 2.33e-9)
+  0.55 to the exact contact 3.16e-9 | to the fitted-spine reference 3.18e-9 (along the edge 2.70e-10, across 3.17e-9)
+  0.60 to the exact contact 1.73e-11 | to the fitted-spine reference 2.75e-10 (along the edge 2.73e-10, across 3.27e-11)
+  0.65 to the exact contact 3.70e-9 | to the fitted-spine reference 3.72e-9 (along the edge 3.11e-10, across 3.71e-9)
+  0.70 to the exact contact 3.88e-9 | to the fitted-spine reference 3.92e-9 (along the edge 8.29e-10, across 3.84e-9)
+  0.75 to the exact contact 2.82e-9 | to the fitted-spine reference 2.82e-9 (along the edge 7.75e-12, across 2.82e-9)
+  0.80 to the exact contact 6.49e-9 | to the fitted-spine reference 6.49e-9 (along the edge 4.40e-11, across 6.49e-9)
+  0.85 to the exact contact 9.67e-9 | to the fitted-spine reference 9.74e-9 (along the edge 1.38e-9, across 9.64e-9)
+  0.90 to the exact contact 9.12e-9 | to the fitted-spine reference 9.19e-9 (along the edge 1.18e-9, across 9.11e-9)
+  0.95 to the exact contact 1.14e-8 | to the fitted-spine reference 1.14e-8 (along the edge 6.82e-11, across 1.14e-8)
+  1.00 to the exact contact 9.30e-9 | to the fitted-spine reference 9.44e-9 (along the edge 1.27e-10, across 9.44e-9)
+edge 11196: max distance to the exact contact 1.283e-8 m at 0.990; to the fitted-spine reference 1.307e-8 m at 0.990 (along 5.03e-10, across 1.31e-8)
+  solver residual up to 3.81e-17 m, foot tangency residual up to 3.02e-11 m
+  control: vertex 0 to the exact contact 6.05e-8 m (vertex tolerance 0.0000035604890848777784); the edge's end 5.88e-8 m from the vertex, 1.69e-9 m from the exact contact
+  control: vertex 1 to the exact contact 9.30e-9 m (vertex tolerance 0.0000035093009256139666); the edge's end 1.40e-17 m from the vertex, 9.30e-9 m from the exact contact
