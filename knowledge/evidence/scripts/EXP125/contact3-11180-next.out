@@ -1,0 +1,28 @@
+blend 15483 r 0.002 | support 0 offset 15507 d -0.0035 | spine offset offset 15478 d -0.0015 | crease: blend 15482 range [ 0, 0 ] = offset 15481 d -0.002 basis 15923 and bspline 15500
+edge 11180 vertices from support 0 1.50e-3 from the crease 5.10e-8 -> support 1 | edge tol 0.00000175
+converter /tmp/claude-0/-home-user/07cc0b43-8431-53bf-9c6e-c1eac6d58a3f/scratchpad/conv-next | face fit 7.032e-9 edge fit 8.957e-9 406.8 s
+  0.00 to the exact contact 1.14e-9 | to the fitted-spine reference 4.87e-8 (along the edge 4.87e-8, across 1.14e-9) | crease angle 90.00 deg
+  0.05 to the exact contact 2.28e-9 | to the fitted-spine reference 2.28e-9 (along the edge 1.97e-11, across 2.28e-9) | crease angle 90.00 deg
+  0.10 to the exact contact 2.06e-9 | to the fitted-spine reference 2.06e-9 (along the edge 6.30e-11, across 2.06e-9) | crease angle 90.00 deg
+  0.15 to the exact contact 1.59e-9 | to the fitted-spine reference 1.59e-9 (along the edge 3.24e-11, across 1.59e-9) | crease angle 90.00 deg
+  0.20 to the exact contact 1.92e-9 | to the fitted-spine reference 2.15e-9 (along the edge 9.77e-10, across 1.92e-9) | crease angle 90.00 deg
+  0.25 to the exact contact 2.24e-9 | to the fitted-spine reference 3.12e-9 (along the edge 2.17e-9, across 2.25e-9) | crease angle 90.00 deg
+  0.30 to the exact contact 6.49e-10 | to the fitted-spine reference 7.18e-10 (along the edge 3.07e-10, across 6.49e-10) | crease angle 90.00 deg
+  0.35 to the exact contact 1.49e-9 | to the fitted-spine reference 1.49e-9 (along the edge 5.53e-11, across 1.49e-9) | crease angle 90.00 deg
+  0.40 to the exact contact 2.62e-9 | to the fitted-spine reference 2.63e-9 (along the edge 3.06e-10, across 2.61e-9) | crease angle 90.00 deg
+  0.45 to the exact contact 3.00e-9 | to the fitted-spine reference 3.01e-9 (along the edge 1.73e-10, across 3.00e-9) | crease angle 90.00 deg
+  0.50 to the exact contact 2.85e-9 | to the fitted-spine reference 2.86e-9 (along the edge 2.52e-10, across 2.85e-9) | crease angle 90.00 deg
+  0.55 to the exact contact 6.81e-9 | to the fitted-spine reference 7.42e-9 (along the edge 2.95e-9, across 6.81e-9) | crease angle 90.00 deg
+  0.60 to the exact contact 3.36e-9 | to the fitted-spine reference 3.37e-9 (along the edge 2.87e-10, across 3.36e-9) | crease angle 90.00 deg
+  0.65 to the exact contact 8.21e-9 | to the fitted-spine reference 8.21e-9 (along the edge 3.41e-10, across 8.20e-9) | crease angle 90.00 deg
+  0.70 to the exact contact 8.06e-9 | to the fitted-spine reference 8.07e-9 (along the edge 2.42e-10, across 8.06e-9) | crease angle 90.00 deg
+  0.75 to the exact contact 4.19e-9 | to the fitted-spine reference 4.42e-9 (along the edge 1.42e-9, across 4.19e-9) | crease angle 90.00 deg
+  0.80 to the exact contact 1.47e-9 | to the fitted-spine reference 1.87e-9 (along the edge 1.16e-9, across 1.47e-9) | crease angle 90.00 deg
+  0.85 to the exact contact 4.32e-9 | to the fitted-spine reference 5.87e-9 (along the edge 3.98e-9, across 4.32e-9) | crease angle 90.00 deg
+  0.90 to the exact contact 2.71e-9 | to the fitted-spine reference 2.74e-9 (along the edge 3.97e-10, across 2.71e-9) | crease angle 90.00 deg
+  0.95 to the exact contact 1.51e-9 | to the fitted-spine reference 1.63e-9 (along the edge 6.01e-10, across 1.51e-9) | crease angle 90.00 deg
+  1.00 to the exact contact 7.10e-9 | to the fitted-spine reference 7.11e-9 (along the edge 5.11e-10, across 7.10e-9) | crease angle 90.00 deg
+edge 11180: max distance to the exact contact 9.652e-9 m at 0.665; to the fitted-spine reference 4.869e-8 m at 0.000 (along 4.87e-8, across 1.14e-9)
+  solver residual up to 5.66e-17 m, foot tangency residual up to 5.19e-16 m, smallest angle between the crease surfaces 90.00 deg
+  control: vertex 0 to the exact contact 5.10e-8 m (vertex tolerance 0.00002525851940273701)
+  control: vertex 1 to the exact contact 7.10e-9 m (vertex tolerance 0.0000032218532526801156)
