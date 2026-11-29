@@ -1,5 +1,21 @@
 # Research Handoff
 
+## Checkpoint — 2026-11-29, EXP-119 to EXP-126 (head_face's fits)
+
+New here? Read [START_HERE.md](START_HERE.md) first.
+
+head_face (`f666f342`) resolves in 51 minutes with surfaces at 6.65e-8 m, the spine of blend faces
+2664 and 13194, down from 1.03e-4 m. The two faces were the converter's plain B-surface foot
+diverging under a 2 mm ball on supports that curve at 0.5 mm, a missing cross-derivative term past
+a B-surface's corner, and feet next to the range edge that stopped short of a foot (EXP-123,
+EXP-126, converter ddbfd8f; sweep: nothing worse, `0739c559` 1.57e-4 to 9.91e-9 m). Its curves are
+still 9.76e-5 m on three diagonal SP_CURVEs (NQ-076). Pending: EXP-125 (re-anchored contact edges
+fitted to the exact contact, 1.28e-8 to 9.3e-9 m on 11196) and EXP-124 (a fin's sense with its
+trimmed basis's), with their sweep and the blind checks of EXP-123, 125 and 126 running.
+
+Evidence: [EXP-123](evidence/2026-11-27_v0.5-EXP123.md), [EXP-124](evidence/2026-11-29_v0.5-EXP124.md),
+[EXP-125](evidence/2026-11-29_v0.5-EXP125.md), [EXP-126](evidence/2026-11-29_v0.5-EXP126.md).
+
 ## Checkpoint — 2026-11-26, EXP-118 (head_face's display holes)
 
 New here? Read [START_HERE.md](START_HERE.md) first.

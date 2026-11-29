@@ -108,26 +108,32 @@ These come from the user and override any habit that conflicts with them.
   const resolved=P.resolve(M);                // fits intersections and blends
   ```
 
-## Where things stand (2026-11-26)
+## Where things stand (2026-11-29)
 
 - 135 of the 136 real online-sample parts resolve. The other 5 of the 141 files, in `not-a-part/`,
   aren't SolidWorks files (4 are STEP text, 1 undecodable). `2f121983` still stops. `f666f342`
-  (head_face) resolves since EXP-119, in about 45 minutes. head_back (`82981f2a`) takes about 14.
-- 130 resolve with every fit within 1e-8 m. Since EXP-103 the fitter checks 8 more points per
-  interval and counts a pinned end's gap to its vertex. Over the bar:
-  - `f0b9a118`: 4.49e-4 m, edge 152. A converter error, the end projection a coil early on a
-    thread (EXP-122); the fix, seeding it with the file's trim, waits for its sweep.
-  - `0739c559`: 1.57e-4 m, edge 6075. A converter error, a u of -2.7e-17 taken as outside the
-    B-surface (EXP-122, corrected); the fix waits for its sweep.
-  - `f666f342` (head_face): 9.76e-5 m on three blend-to-blend diagonal SP_CURVEs (NQ-076) and
-    1.03e-4 m on two blend surfaces, after EXP-121 fixed shared blends, the contact side and the
-    diagonal edges that have an exact fin. These three refuse exact STEP.
-  - `3c4752f1`: 2.53e-8 m, two plane × blend edges where the blend touches the plane.
+  (head_face) resolves since EXP-119, in about 51 minutes. head_back (`82981f2a`) takes about 15.
+- 132 resolve with every fit within 1e-8 m (`scripts/EXP126/sweep-next6.txt`, converter ddbfd8f).
+  Over the bar:
+  - `f666f342` (head_face): curves 9.76e-5 m on three blend-to-blend diagonal SP_CURVEs (NQ-076);
+    surfaces 6.65e-8 m, the spine of blend faces 2664 and 13194, where the supports are 0.04 to 2
+    degrees from tangent (NQ-077). The two faces were 1.03e-4 m until EXP-123 and EXP-126 fixed
+    the plain B-surface foot. These refuse exact STEP.
+  - `3c4752f1`: 2.53e-8 m, two plane × blend edges where the blend touches the plane; the curves
+    are right, the number scores the undetermined 30 nm next to a touching vertex (EXP-120).
   - `82981f2a`: surfaces 1.54e-8 m, four blends whose spines run to a T limit. Within a few tenths
     of a micron of the T point the exact spine can't be found to 1e-8 m, so the number isn't a
     measured accuracy either way (NQ-065).
+- 2026-11-27 to 29, converter ddbfd8f: a B-surface past a corner of its range now carries the
+  cross-derivative term (Parasolid's chart points lie on it to 1e-16 m), and the plain foot no
+  longer diverges on a support that curves tighter than the ball, nor stops short of a foot next
+  to the range edge (EXP-123, EXP-126). `0739c559` 1.57e-4 to 9.91e-9 m; `f0b9a118` was fixed by
+  EXP-122's trim-seeded projection (d5667a7).
+- Waiting on a sweep and blind checks: EXP-125, contact edges on a fitted blend fitted to the
+  exact contact instead of the fit's boundary row (head_face 11196 and 11197 were 1.28e-8 and
+  1.19e-8 m), and EXP-124, a fin's sense with its trimmed basis's sense (no output changes).
 - The converter's `main` has all of this (`dev` is merged and deleted; work goes straight to
-  `main` now). The tests pass: 86, 2 skipped (2026-11-26, 31a5f28).
+  `main` now). The tests pass: 86, 2 skipped (2026-11-29, ddbfd8f).
 - Every experiment through EXP-112 has had its blind prove and disprove checks, and the format
   pages carry the results. The checks of 2026-11-23 corrected EXP-099 (994 records without an
   id block, not 56), EXP-105 (its 1e-9 m bar was below float32 rounding) and EXP-110 (+128 isn't
@@ -169,14 +175,16 @@ Part files first; assemblies and drawings wait until these are done (the user's 
 1. ~~`3c4752f1`'s two plane × blend edges~~: the curves are right; the over-bar number is the
    check scoring the undetermined 30 nm next to a touching vertex (EXP-120, folded into NQ-065).
 2. ~~NQ-067~~: both are converter errors, a wrong-coil projection and a rounded u (EXP-122).
-   Fixes pending their sweeps.
+   Fixed (d5667a7, ddbfd8f).
 3. NQ-065: accuracy within about 1 µm of a T limit (head_back's four blends). It needs the nested
    spines fitted much tighter than 1e-10 m.
 4. `2f121983`: a blend spine on two offset swept surfaces. The foot jumps near the start. It now
    stops with "no foot ... settled (8.7e-4 m off its normal)"; whether that's the same jump isn't
    checked.
 5. ~~NQ-069~~: head_face resolves (EXP-119). Left over the bar: NQ-076 (Parasolid's blend u and
-   three diagonal edges), NQ-077 (two blend surfaces at 1.03e-4 m and six intersection edges).
+   three diagonal edges), NQ-077 (the spine of faces 2664 and 13194 at 6.6e-8 m, six intersection
+   edges, a 1.83e-5 m edge gap). First: commit EXP-125 and EXP-124 once their sweep and blind
+   checks are in.
 6. Vertices 0.1 to 1 mm off thread and degree-1 surfaces, inside the knot range, in 5 parts
    (`d799e9a3`, `073482d3`, `0d68d32d`, `db8a97e2`, `f0b9a118`).
 7. NQ-070: partly answered by EXP-119 (the spring 50 to 8 s); `3c4752f1`, `0d68d32d`, `d799e9a3`
