@@ -1,0 +1,39 @@
+surface 4589: deg 2x3 rational true | mine vs converter: point 0.00e+0 m, tangents 2.05e-14 rel | my Su,Sv vs differences 2.03e-6 rel, Suv 2.12e-7 rel
+surface 4590: deg 2x3 rational true | mine vs converter: point 0.00e+0 m, tangents 2.30e-15 rel | my Su,Sv vs differences 2.51e-8 rel, Suv 8.31e-8 rel
+surface 15909: deg 2x3 rational true | mine vs converter: point 0.00e+0 m, tangents 4.05e-14 rel | my Su,Sv vs differences 1.01e-6 rel, Suv 2.83e-7 rel
+surface 15910: deg 2x3 rational true | mine vs converter: point 0.00e+0 m, tangents 2.27e-15 rel | my Su,Sv vs differences 2.58e-8 rel, Suv 1.51e-7 rel
+surface 15506: deg 5x5 rational false | mine vs converter: point 0.00e+0 m, tangents 1.17e-14 rel | my Su,Sv vs differences 4.36e-10 rel, Suv 1.09e-8 rel
+surface 15923: deg 5x5 rational false | mine vs converter: point 0.00e+0 m, tangents 1.46e-14 rel | my Su,Sv vs differences 4.54e-10 rel, Suv 1.13e-8 rel
+surface 15500: deg 1x3 rational false | mine vs converter: point 0.00e+0 m, tangents 7.43e-15 rel | my Su,Sv vs differences 1.18e-8 rel, Suv 4.11e-7 rel
+faces on 4589: 2907 | 3 vertices, 0 further than their tolerance; worst d/tol 0.009
+   vertex 2018 d 5.30e-7 tol 5.67e-5 out 2
+   vertex 2041 d 4.29e-8 tol 2.00e-5 out 2
+   vertex 2017 d 3.26e-9 tol 2.02e-5 out 1
+faces on 4590: 2872 | 4 vertices, 0 further than their tolerance; worst d/tol 0.022
+   vertex 2017 d 3.40e-13 tol 2.02e-5 out 2
+   vertex 2156 d 4.55e-7 tol 2.06e-5 out 1
+   vertex 2018 d 4.38e-7 tol 5.67e-5 out 0
+   vertex 2157 d 1.36e-17 tol 2.00e-5 out 0
+faces on 15909: 13533 | 3 vertices, 0 further than their tolerance; worst d/tol 0.009
+   vertex 12093 d 5.30e-7 tol 5.67e-5 out 2
+   vertex 12171 d 4.29e-8 tol 2.00e-5 out 2
+   vertex 12092 d 3.26e-9 tol 2.02e-5 out 1
+faces on 15910: 13484 | 4 vertices, 0 further than their tolerance; worst d/tol 0.022
+   vertex 12092 d 3.40e-13 tol 2.02e-5 out 2
+   vertex 2156 d 4.55e-7 tol 2.06e-5 out 1
+   vertex 2157 d 1.36e-17 tol 2.00e-5 out 0
+   vertex 12093 d 4.38e-7 tol 5.67e-5 out 0
+faces on 15923: 13787 | 13 vertices, 0 further than their tolerance; worst d/tol 0.015
+   vertex 12333 d 3.47e-18 tol 1.00e-8 out 0
+   vertex 2155 d 1.83e-11 tol 2.27e-6 out 0
+   vertex 2156 d 2.14e-7 tol 2.06e-5 out 0
+   vertex 12092 d 1.73e-13 tol 2.02e-5 out 0
+   vertex 12171 d 5.34e-8 tol 2.00e-5 out 0
+   vertex 12158 d 4.11e-8 tol 2.65e-6 out 0
+   vertex 12081 d 3.88e-18 tol 1.00e-8 out 0
+   vertex 12084 d 1.59e-17 tol 1.00e-8 out 0
+   vertex 12086 d 5.48e-9 tol 1.55e-6 out 0
+   vertex 12170 d 5.48e-9 tol 1.51e-6 out 0
+   vertex 12159 d 2.16e-8 tol 1.58e-6 out 0
+   vertex 12330 d 4.23e-15 tol 1.00e-8 out 0
+   vertex 12329 d 2.45e-18 tol 1.00e-8 out 0

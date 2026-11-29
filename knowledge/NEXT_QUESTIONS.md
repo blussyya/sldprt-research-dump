@@ -79,8 +79,8 @@ research history; its old `Active` and `Ready` labels are not the current priori
 | NQ-074 | Name the low 16 bits of bounds word +100 (they group faces by feature) and find how the cone cosine is computed. |
 | NQ-075 | Find where the display's ids part from the native node ids in `f666f342` (0, −1, +1) and head_back 2013 (0 to −44); check offset 82 of the legacy tail as the face id in every pre-2014 file. |
 | NQ-076 | Decode Parasolid's blend u (v's start is the spine sense, EXP-121), then map head_face's three diagonal blend-to-blend edges. |
-| NQ-078 | Answered by EXP-125 (11180 is 9.65e-9 m; the rows are inside the bar; contact edges inherited the row's error, fix pending its sweep). Left: a row check inside `blendSurface`, and other blends' contact edges. |
-| NQ-077 | The two blend surfaces are 6.65e-8 m, their spine's error, with EXP-123 and EXP-126 (converter ddbfd8f); left: the spine's 6.6e-8 m, six intersection edges at 1e-8 to 1.2e-7 m, and the 1.83e-5 m edge gap. |
+| NQ-078 | Answered by EXP-125 (11180 is 9.65e-9 m; blend 15483's rows are inside the bar; contact edges inherited the row's error, fixed in e67a7d4). The row check inside `blendSurface` is now EXP-127: faces 2664 and 13194's rows are 1.8e-7 m off along the arc (EXP-126's blind check). |
+| NQ-077 | The two blend surfaces report 6.65e-8 m with EXP-123 and EXP-126 (converter ddbfd8f); radially they are 9.8e-9 m, but their rows slide along the arc by 1.8e-7 m (EXP-127), and the 6.65e-8 m is the spine near its T limit, outside the face; left: six intersection edges at 1e-8 to 1.2e-7 m, and the 1.83e-5 m edge gap. |
 
 | Blocked on a discriminating file or SolidWorks save | Needed input |
 |---|---|
@@ -1778,7 +1778,11 @@ support, from blends with many SP_CURVE edges; then map those three edges exactl
 version's 1.57e-3 m edge (1371) and the contacts at spine t 0.68 to 0.70 were one error, plain feet
 next to the support's range edge that stopped short of a foot; following them on with the free
 Newton, faces 2664 and 13194 fit to 6.645e-8 m, their spine's error. Sweep: nothing worse. Left
-over the bar: the spine's 6.6e-8 m, the six intersection edges and the edge gap.
+over the bar: the spine's 6.6e-8 m, the six intersection edges and the edge gap. (Corrected
+2026-11-29 by the blind check: radially the faces are within 9.8e-9 m; their boundary rows slide
+along the arc by 1.8e-7 m inside the face, which the converter's radial check can't see, EXP-127;
+the 6.645e-8 m is the spine fit's error within about 2 µm of its T limit, outside the face, and
+over the face the spine is within 1e-9 m.)
 
 **Status 2026-11-29 (EXP-123)**: the two blend surfaces were the converter's plain foot diverging on
 supports that curve at 0.5 mm under a 2 mm ball, and a missing cross-derivative term past a corner
@@ -1816,8 +1820,9 @@ solved without the blend's spine: edge 11180 is 9.65e-9 m (the 4.87e-8 m was the
 reference sliding along the contact at the edge's first point); the four boundary rows are 8.7e-9
 to 9.6e-9 m, inside the bar; edges 11196 and 11197 are 1.28e-8 and 1.19e-8 m, because a re-anchored
 contact edge was fitted to the row and inherited the row's error. Fitting the exact contact instead:
-9.30e-9 and 7.27e-9 m (change pending its sweep and a blind check). Left: whether `blendSurface`
-should check its rows against the contact itself, and other blends' contact edges.
+9.30e-9 and 7.43e-9 m (converter e67a7d4; both blind agents hold it; 7.27e-9 was at 201 points).
+Left: whether `blendSurface` should check its rows against the contact itself: on faces 2664 and
+13194 the rows are 1.8e-7 m off (EXP-127).
 
 **Status**: Open. `blendSurface` measures a fit by the distance from the pipe round its spine. Its
 comment says the boundary rows must lie on the supports and should be checked too, and no check

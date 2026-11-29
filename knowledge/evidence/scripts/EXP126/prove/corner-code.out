@@ -1,0 +1,37 @@
+(u,v)=(-0.300,0.8530) [corner] ddbfd8f vs bilinear 0.00e+0 m (tangents 0.00e+0), vs plane 1.07e-5 | d5667a7 vs bilinear 1.07e-5, vs plane 0.00e+0 (tangents 0.00e+0)
+(u,v)=(-2.000,0.8430) [corner] ddbfd8f vs bilinear 0.00e+0 m (tangents 0.00e+0), vs plane 1.43e-4 | d5667a7 vs bilinear 1.43e-4, vs plane 0.00e+0 (tangents 0.00e+0)
+(u,v)=(2.500,1.0468) [corner] ddbfd8f vs bilinear 0.00e+0 m (tangents 0.00e+0), vs plane 1.27e-4 | d5667a7 vs bilinear 1.27e-4, vs plane 0.00e+0 (tangents 0.00e+0)
+(u,v)=(-1.000,0.9130) [edge] ddbfd8f vs bilinear 0.00e+0 m (tangents 2.18e-15), vs plane 0.00e+0 | d5667a7 vs bilinear 0.00e+0, vs plane 0.00e+0 (tangents 2.18e-15)
+(u,v)=(0.300,0.8130) [edge] ddbfd8f vs bilinear 0.00e+0 m (tangents 2.17e-19), vs plane 0.00e+0 | d5667a7 vs bilinear 0.00e+0, vs plane 0.00e+0 (tangents 2.17e-19)
+
+face 13194 spine 17190: offset 15902 of 15910
+  chart0 bilinear: u 0.02622 v 149.498710 [edge] 8.50e-18
+  chart0 plane   : u 0.02622 v 149.498710 [edge] 0.00e+0
+  chart1 bilinear: u 0.28844 v 149.511367 [in] 2.86e-17
+  chart1 plane   : u 0.28844 v 149.511367 [in] 3.27e-17
+  chart2 bilinear: u 0.49964 v 149.520908 [in] 2.96e-17
+  chart2 plane   : u 0.49964 v 149.520908 [in] 3.12e-17
+  chart3 bilinear: u 0.75032 v 149.530082 [in] 1.39e-17
+  chart3 plane   : u 0.75032 v 149.530082 [in] 1.04e-17
+  chart4 bilinear: u 0.93911 v 149.534657 [in] 1.99e-17
+  chart4 plane   : u 0.93911 v 149.534657 [in] 1.10e-17
+  chart5 bilinear: u 1.18588 v 149.572227 [edge] 2.80e-17
+  chart5 plane   : u 1.18588 v 149.572227 [edge] 2.64e-17
+  chart6 bilinear: u 3.15161 v 149.738154 [edge] 7.76e-18
+  chart6 plane   : u 3.15161 v 149.738154 [edge] 7.76e-18
+
+face 13194 spine 17190: offset 15903 of 15909
+  chart0 bilinear: u 0.97361 v 0.862835 [edge] 1.70e-17
+  chart0 plane   : u 0.97361 v 0.862835 [edge] 2.50e-17
+  chart1 bilinear: u 0.70928 v 0.863079 [in] 2.08e-17
+  chart1 plane   : u 0.70928 v 0.863079 [in] 9.81e-18
+  chart2 bilinear: u 0.49597 v 0.863267 [in] 4.91e-18
+  chart2 plane   : u 0.49597 v 0.863267 [in] 1.90e-17
+  chart3 bilinear: u 0.24232 v 0.863446 [in] 3.27e-17
+  chart3 plane   : u 0.24232 v 0.863446 [in] 1.90e-17
+  chart4 bilinear: u 0.05108 v 0.863534 [in] 1.43e-17
+  chart4 plane   : u 0.05108 v 0.863534 [in] 1.04e-17
+  chart5 bilinear: u -0.23573 v 0.863304 [edge] 1.55e-17
+  chart5 plane   : u -0.23573 v 0.863304 [edge] 2.11e-17 | u -0.22823 v 0.862858 [corner] 7.10e-8 | u -0.22872 v 0.862975 [corner] 6.66e-6
+  chart6 bilinear: u -2.24683 v 0.864350 [edge] 4.77e-17
+  chart6 plane   : u -2.24683 v 0.864350 [edge] 5.11e-17 | u -2.19583 v 0.859955 [corner] 6.13e-6 | u -2.20082 v 0.862975 [edge] 6.64e-5

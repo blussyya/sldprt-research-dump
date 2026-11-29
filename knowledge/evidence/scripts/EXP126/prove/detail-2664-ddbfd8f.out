@@ -1,0 +1,49 @@
+face 2664 (prove126-ddbfd8f), u window [0.9, 1] with 401 sections
+  vertex 2017 (edge 1364): nearest section t 0.0000 = u 0.0000, |V - c| - r 5.70e-8 m
+  vertex 2018 (edge 1364): nearest section t 0.7120 = u 0.9834, |V - c| - r 8.85e-10 m
+  vertex 2018 (edge 1371): nearest section t 0.7120 = u 0.9834, |V - c| - r 8.85e-10 m
+  vertex 2017 (edge 1371): nearest section t 0.0000 = u 0.0000, |V - c| - r 5.70e-8 m
+max radial |d| 9.76e-9 m at u 0.96500 v 1 (41 v per section; 0 samples whose spine solve did not converge, left out)
+  u 0.9000 t 0.6516: arc 3.222e-2 rad (6.44e-5 m) | radial 2.43e-10 | row v=0 to contact 1.55e-10 | row v=1 to contact 4.30e-10
+  u 0.9025 t 0.6534: arc 3.226e-2 rad (6.45e-5 m) | radial 2.06e-10 | row v=0 to contact 1.36e-10 | row v=1 to contact 3.75e-10
+  u 0.9050 t 0.6552: arc 3.231e-2 rad (6.46e-5 m) | radial 9.13e-11 | row v=0 to contact 6.24e-11 | row v=1 to contact 1.71e-10
+  u 0.9075 t 0.6570: arc 3.235e-2 rad (6.47e-5 m) | radial 1.13e-10 | row v=0 to contact 8.03e-11 | row v=1 to contact 2.18e-10
+  u 0.9100 t 0.6589: arc 3.240e-2 rad (6.48e-5 m) | radial 3.66e-10 | row v=0 to contact 2.70e-10 | row v=1 to contact 7.27e-10
+  u 0.9125 t 0.6607: arc 3.244e-2 rad (6.49e-5 m) | radial 5.83e-10 | row v=0 to contact 4.47e-10 | row v=1 to contact 1.20e-9
+  u 0.9150 t 0.6625: arc 3.249e-2 rad (6.50e-5 m) | radial 6.92e-10 | row v=0 to contact 5.54e-10 | row v=1 to contact 1.47e-9
+  u 0.9175 t 0.6643: arc 3.253e-2 rad (6.51e-5 m) | radial 6.34e-10 | row v=0 to contact 5.30e-10 | row v=1 to contact 1.40e-9
+  u 0.9200 t 0.6661: arc 3.257e-2 rad (6.51e-5 m) | radial 3.63e-10 | row v=0 to contact 3.18e-10 | row v=1 to contact 8.35e-10
+  u 0.9225 t 0.6679: arc 3.261e-2 rad (6.52e-5 m) | radial 1.52e-10 | row v=0 to contact 1.40e-10 | row v=1 to contact 3.66e-10
+  u 0.9250 t 0.6697: arc 3.266e-2 rad (6.53e-5 m) | radial 8.37e-10 | row v=0 to contact 8.12e-10 | row v=1 to contact 2.11e-9
+  u 0.9275 t 0.6715: arc 3.270e-2 rad (6.54e-5 m) | radial 1.45e-9 | row v=0 to contact 1.49e-9 | row v=1 to contact 3.85e-9
+  u 0.9300 t 0.6733: arc 3.274e-2 rad (6.55e-5 m) | radial 1.79e-9 | row v=0 to contact 1.95e-9 | row v=1 to contact 5.01e-9
+  u 0.9325 t 0.6751: arc 3.278e-2 rad (6.56e-5 m) | radial 1.70e-9 | row v=0 to contact 1.97e-9 | row v=1 to contact 5.04e-9
+  u 0.9350 t 0.6770: arc 3.282e-2 rad (6.56e-5 m) | radial 1.07e-9 | row v=0 to contact 1.32e-9 | row v=1 to contact 3.38e-9
+  u 0.9375 t 0.6788: arc 3.286e-2 rad (6.57e-5 m) | radial 1.92e-16 | row v=0 to contact 1.50e-15 | row v=1 to contact 1.52e-15
+  u 0.9400 t 0.6806: arc 3.290e-2 rad (6.58e-5 m) | radial 8.98e-10 | row v=0 to contact 1.29e-9 | row v=1 to contact 3.28e-9
+  u 0.9425 t 0.6824: arc 3.294e-2 rad (6.59e-5 m) | radial 1.08e-9 | row v=0 to contact 1.69e-9 | row v=1 to contact 4.27e-9
+  u 0.9450 t 0.6842: arc 3.298e-2 rad (6.60e-5 m) | radial 1.95e-10 | row v=0 to contact 3.36e-10 | row v=1 to contact 8.46e-10
+  u 0.9475 t 0.6860: arc 3.302e-2 rad (6.60e-5 m) | radial 1.60e-9 | row v=0 to contact 3.05e-9 | row v=1 to contact 7.67e-9
+  u 0.9500 t 0.6878: arc 3.306e-2 rad (6.61e-5 m) | radial 2.49e-9 | row v=0 to contact 5.33e-9 | row v=1 to contact 1.34e-8
+  u 0.9525 t 0.6896: arc 3.310e-2 rad (6.62e-5 m) | radial 8.82e-10 | row v=0 to contact 2.15e-9 | row v=1 to contact 5.40e-9
+  u 0.9550 t 0.6914: arc 3.314e-2 rad (6.63e-5 m) | radial 3.25e-9 | row v=0 to contact 9.34e-9 | row v=1 to contact 2.34e-8
+  u 0.9575 t 0.6932: arc 3.317e-2 rad (6.63e-5 m) | radial 5.53e-9 | row v=0 to contact 1.92e-8 | row v=1 to contact 4.82e-8
+  u 0.9600 t 0.6951: arc 3.321e-2 rad (6.64e-5 m) | radial 2.57e-9 | row v=0 to contact 1.11e-8 | row v=1 to contact 2.78e-8
+  u 0.9625 t 0.6969: arc 3.325e-2 rad (6.65e-5 m) | radial 5.29e-9 | row v=0 to contact 2.84e-8 | row v=1 to contact 7.13e-8
+  u 0.9650 t 0.6987: arc 3.328e-2 rad (6.66e-5 m) | radial 9.76e-9 | row v=0 to contact 6.92e-8 | row v=1 to contact 1.74e-7
+  u 0.9675 t 0.7005: arc 3.332e-2 rad (6.66e-5 m) | radial 3.90e-9 | row v=0 to contact 5.07e-8 | row v=1 to contact 1.28e-7
+  u 0.9700 t 0.7023: arc 3.336e-2 rad (6.67e-5 m) | radial 2.58e-9 | row v=0 to contact 9.18e-8 | row v=1 to contact 4.12e-8
+  u 0.9725 t 0.7041: arc 3.405e-2 rad (6.81e-5 m) | radial 6.07e-9 | row v=0 to contact 4.09e-7 | row v=1 to contact 1.34e-7
+  u 0.9750 t 0.7059: arc 3.521e-2 rad (7.04e-5 m) | radial 3.72e-9 | row v=0 to contact 3.98e-7 | row v=1 to contact 8.04e-8
+  u 0.9775 t 0.7077: arc 3.660e-2 rad (7.32e-5 m) | radial 1.91e-9 | row v=0 to contact 4.40e-7 | row v=1 to contact 2.41e-8
+  u 0.9800 t 0.7095: arc 3.814e-2 rad (7.63e-5 m) | radial 1.44e-9 | row v=0 to contact 1.42e-6 | row v=1 to contact 6.66e-8
+  u 0.9825 t 0.7113: arc 3.892e-2 rad (7.78e-5 m) | radial 8.32e-10 | row v=0 to contact 5.09e-7 | row v=1 to contact 9.42e-8
+  u 0.9850 t 0.7132: arc 3.950e-2 rad (7.90e-5 m) | radial 2.23e-10 | row v=0 to contact 1.13e-7 | row v=1 to contact 2.60e-8
+  u 0.9875 t 0.7150: arc 4.009e-2 rad (8.02e-5 m) | radial 6.55e-10 | row v=0 to contact 3.02e-7 | row v=1 to contact 7.09e-8
+  u 0.9900 t 0.7168: arc 4.069e-2 rad (8.14e-5 m) | radial 4.74e-10 | row v=0 to contact 2.00e-7 | row v=1 to contact 4.77e-8
+  u 0.9925 t 0.7186: arc 4.130e-2 rad (8.26e-5 m) | radial 7.86e-11 | row v=0 to contact 3.04e-8 | row v=1 to contact 7.40e-9
+  u 0.9950 t 0.7204: arc 4.191e-2 rad (8.38e-5 m) | radial 6.59e-10 | row v=0 to contact 2.34e-7 | row v=1 to contact 5.82e-8
+  u 0.9975 t 0.7222: arc 4.253e-2 rad (8.51e-5 m) | radial 8.17e-10 | row v=0 to contact 2.69e-7 | row v=1 to contact 6.80e-8
+  u 1.0000 t 0.7240: arc 4.316e-2 rad (8.63e-5 m) | radial 3.59e-16 | row v=0 to contact 9.11e-13 | row v=1 to contact 1.02e-12
+converter contact on support 0 (bspline 4590, u[0,1] v[149.5061,204.1144]): worst at t 0.6154: point at (u 0.86189, v 149.53305) 0.00e+0 m off the support, c - p off the normal by 3.53e-14 m; the true foot is at (u 0.86189, v 149.53305)
+converter contact on support 1 (bspline 4589, u[0,1] v[0.8630,0.9968]): worst at t 0.1991: point at (u 0.70534, v 0.86308) 6.94e-18 m off the support, c - p off the normal by 3.70e-14 m; the true foot is at (u 0.70534, v 0.86308)

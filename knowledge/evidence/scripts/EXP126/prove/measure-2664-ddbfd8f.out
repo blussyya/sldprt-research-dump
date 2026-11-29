@@ -1,0 +1,18 @@
+face 2664 (prove126-ddbfd8f), corner model bilinear: r 0.002, offsets 4583 (sign 1) and 4582 (sign 1); support 0 = B, support 1 = A
+converter reported: surface error 6.65e-8, spine error 6.65e-8, uRange 0.000000,0.724013
+control: exact spine solved through each of the 7 chart points lands on it within 4.18e-16 m
+control: 12 points built exactly r from the exact spine read |d| <= 1.82e-17 m; built r + 1e-7 read 1e-7 within 1.94e-17 m; built 5e-8 off the spine read 5e-8 within 3.58e-17 m
+control: contact-curve distance of the exact contacts at chart2 3.40e-17 m, of points built 1e-7 off them along the normal: 1e-7 within 2.07e-17 m; patch projection of points built 1e-7 off the fitted patch: 1e-7 within 1.69e-17 m
+
+1. fitted spine vs exact spine: 6000 samples over [0,1] (2000 extra in the first 3%): max 1.21e-7 m at t 0.00022 (solver residual there 8.37e-12); over the face's [0.0000,0.7240] max 1.21e-7 m at t 0.00022; 29 samples over 1e-8 m; worst solver residual 3.36e-11
+   max by t band: [0,0.001] 1.21e-7  [0.001,0.01] 1.89e-11  [0.01,0.03] 2.45e-10  [0.03,0.2] 8.60e-11  [0.2,0.5] 1.56e-12  [0.5,0.724] 5.76e-10  [0.724,0.9] 9.27e-10  [0.9,1] 8.18e-11
+
+2. fitted patch -> exact pipe (801 x 21 samples): max radial |d| 9.76e-9 m (signed -9.76e-9) at u 0.9650 v 1; sections over 1e-8 m: 0 of 801; worst solver residual 3.36e-11
+   furthest past the contact-to-contact arc: 5.14e-7 m of arc at u 0.97375 v 0; radial and past-arc together: max 5.14e-7 m at u 0.97375 v 0
+   section by section |surface error - fitted spine error at that t|: max 9.76e-9 m
+   worst sections (surface / fitted spine there): u 0.9650: 9.76e-9 / 3.63e-12; u 0.9637: 8.64e-9 / 2.09e-12; u 0.9663: 8.01e-9 / 1.09e-11; u 0.9725: 6.07e-9 / 5.10e-11; u 0.9738: 5.68e-9 / 5.04e-11; u 0.9575: 5.53e-9 / 2.99e-13
+   boundary row v=0 to support-0's exact contact curve: max 1.42e-6 m at u 0.98; v=1 to support 1's: 1.74e-7 m at u 0.965
+
+3. exact blend -> fitted patch (401 exact sections x 7 arc points, contacts included): max 1.51e-6 m at u 0.98 arc fraction 0; exact contacts alone: max 1.51e-6 m at u 0.98 (support 0)
+4. converter contact(b, 0) at 41 of its spine points: furthest from my foot of the same point 5.90e-11 m; c - p off the support normal by up to 3.54e-14 m; |c - p| - r up to 1.68e-11 m
+4. converter contact(b, 1) at 41 of its spine points: furthest from my foot of the same point 7.63e-11 m; c - p off the support normal by up to 3.69e-14 m; |c - p| - r up to 1.68e-11 m

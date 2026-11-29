@@ -1,0 +1,52 @@
+
+=== face 2664 blend 4584, spine intersection 5689: 7 chart points
+ offset 4583 (d 0.002, sense 1) of bspline 4589 (sense 1) range u[0,1] v[0.8629748195338341,0.9968201132618832]
+   sign along natural normal: + (chart3 at 7.76e-18 m; the other sign 3.56e-3 m)
+   chart0    foot u 0.973608 v 0.862835 past range a 0.00e+0 b -1.39e-4 (past an edge) | bilinear 1.43e-17 m | plane 6.94e-18 m
+   chart1    foot u 0.709275 v 0.863079 past range a 0.00e+0 b 0.00e+0 (inside) | bilinear 8.50e-18 m | plane 8.50e-18 m
+   chart2    foot u 0.495966 v 0.863267 past range a 0.00e+0 b 0.00e+0 (inside) | bilinear 1.43e-17 m | plane 1.43e-17 m
+   chart3    foot u 0.242323 v 0.863446 past range a 0.00e+0 b 0.00e+0 (inside) | bilinear 7.76e-18 m | plane 7.76e-18 m
+   chart4    foot u 0.051080 v 0.863534 past range a 0.00e+0 b 0.00e+0 (inside) | bilinear 7.76e-18 m | plane 7.76e-18 m
+   chart5    foot u -0.235732 v 0.863304 past range a -2.36e-1 b 0.00e+0 (past an edge) | bilinear 3.47e-18 m | plane 7.10e-8 m
+   chart6    foot u -2.246827 v 0.864350 past range a -2.25e+0 b 0.00e+0 (past an edge) | bilinear 7.76e-18 m | plane 6.13e-6 m
+   start T   foot u 0.991274 v 0.862819 past range a 0.00e+0 b -1.56e-4 (past an edge) | bilinear 1.68e-11 m | plane 1.68e-11 m
+   end L     foot u -2.246827 v 0.864350 past range a -2.25e+0 b 0.00e+0 (past an edge) | bilinear 7.76e-18 m | plane 6.13e-6 m
+   control: 20 points built exactly 0.002 m off inside the range: worst 2.50e-17 m
+ offset 4582 (d 0.002, sense 1) of bspline 4590 (sense 1) range u[0,1] v[149.50606631090787,204.11438930674214]
+   sign along natural normal: + (chart3 at 1.10e-17 m; the other sign 3.60e-3 m)
+   chart0    foot u 0.026218 v 149.498710 past range a 0.00e+0 b -7.36e-3 (past an edge) | bilinear 0.00e+0 m | plane 0.00e+0 m
+   chart1    foot u 0.288444 v 149.511367 past range a 0.00e+0 b 0.00e+0 (inside) | bilinear 2.86e-17 m | plane 2.86e-17 m
+   chart2    foot u 0.499635 v 149.520908 past range a 0.00e+0 b 0.00e+0 (inside) | bilinear 2.19e-17 m | plane 2.19e-17 m
+   chart3    foot u 0.750318 v 149.530082 past range a 0.00e+0 b 0.00e+0 (inside) | bilinear 1.10e-17 m | plane 1.10e-17 m
+   chart4    foot u 0.939108 v 149.534657 past range a 0.00e+0 b 0.00e+0 (inside) | bilinear 7.76e-18 m | plane 1.10e-17 m
+   chart5    foot u 1.185876 v 149.572227 past range a 1.86e-1 b 0.00e+0 (past an edge) | bilinear 2.64e-17 m | plane 2.64e-17 m
+   chart6    foot u 3.151614 v 149.738154 past range a 2.15e+0 b 0.00e+0 (past an edge) | bilinear 7.76e-18 m | plane 7.76e-18 m
+   start T   foot u 0.008672 v 149.497915 past range a 0.00e+0 b -8.15e-3 (past an edge) | bilinear 1.68e-11 m | plane 1.68e-11 m
+   end L     foot u 3.151614 v 149.738154 past range a 2.15e+0 b 0.00e+0 (past an edge) | bilinear 7.76e-18 m | plane 7.76e-18 m
+   control: 20 points built exactly 0.002 m off inside the range: worst 1.25e-17 m
+
+=== face 13194 blend 15904, spine intersection 17190: 7 chart points
+ offset 15902 (d 0.002, sense -1) of bspline 15910 (sense -1) range u[0,1] v[149.50606631090787,204.11438930674214]
+   sign along natural normal: - (chart3 at 1.10e-17 m; the other sign 3.60e-3 m)
+   chart0    foot u 0.026218 v 149.498710 past range a 0.00e+0 b -7.36e-3 (past an edge) | bilinear 0.00e+0 m | plane 0.00e+0 m
+   chart1    foot u 0.288444 v 149.511367 past range a 0.00e+0 b 0.00e+0 (inside) | bilinear 2.86e-17 m | plane 2.86e-17 m
+   chart2    foot u 0.499635 v 149.520908 past range a 0.00e+0 b 0.00e+0 (inside) | bilinear 2.19e-17 m | plane 2.19e-17 m
+   chart3    foot u 0.750318 v 149.530082 past range a 0.00e+0 b 0.00e+0 (inside) | bilinear 1.10e-17 m | plane 1.10e-17 m
+   chart4    foot u 0.939108 v 149.534657 past range a 0.00e+0 b 0.00e+0 (inside) | bilinear 7.76e-18 m | plane 1.10e-17 m
+   chart5    foot u 1.185876 v 149.572227 past range a 1.86e-1 b 0.00e+0 (past an edge) | bilinear 2.64e-17 m | plane 2.64e-17 m
+   chart6    foot u 3.151614 v 149.738154 past range a 2.15e+0 b 0.00e+0 (past an edge) | bilinear 7.76e-18 m | plane 7.76e-18 m
+   start T   foot u 0.008672 v 149.497915 past range a 0.00e+0 b -8.15e-3 (past an edge) | bilinear 1.68e-11 m | plane 1.68e-11 m
+   end L     foot u 3.151614 v 149.738154 past range a 2.15e+0 b 0.00e+0 (past an edge) | bilinear 7.76e-18 m | plane 7.76e-18 m
+   control: 20 points built exactly 0.002 m off inside the range: worst 1.25e-17 m
+ offset 15903 (d 0.002, sense -1) of bspline 15909 (sense -1) range u[0,1] v[0.8629748195338341,0.9968201132618832]
+   sign along natural normal: - (chart3 at 7.76e-18 m; the other sign 3.56e-3 m)
+   chart0    foot u 0.973608 v 0.862835 past range a 0.00e+0 b -1.39e-4 (past an edge) | bilinear 1.43e-17 m | plane 6.94e-18 m
+   chart1    foot u 0.709275 v 0.863079 past range a 0.00e+0 b 0.00e+0 (inside) | bilinear 8.50e-18 m | plane 8.50e-18 m
+   chart2    foot u 0.495966 v 0.863267 past range a 0.00e+0 b 0.00e+0 (inside) | bilinear 1.43e-17 m | plane 1.43e-17 m
+   chart3    foot u 0.242323 v 0.863446 past range a 0.00e+0 b 0.00e+0 (inside) | bilinear 7.76e-18 m | plane 7.76e-18 m
+   chart4    foot u 0.051080 v 0.863534 past range a 0.00e+0 b 0.00e+0 (inside) | bilinear 7.76e-18 m | plane 7.76e-18 m
+   chart5    foot u -0.235732 v 0.863304 past range a -2.36e-1 b 0.00e+0 (past an edge) | bilinear 3.47e-18 m | plane 7.10e-8 m
+   chart6    foot u -2.246827 v 0.864350 past range a -2.25e+0 b 0.00e+0 (past an edge) | bilinear 7.76e-18 m | plane 6.13e-6 m
+   start T   foot u 0.991274 v 0.862819 past range a 0.00e+0 b -1.56e-4 (past an edge) | bilinear 1.68e-11 m | plane 1.68e-11 m
+   end L     foot u -2.246827 v 0.864350 past range a -2.25e+0 b 0.00e+0 (past an edge) | bilinear 7.76e-18 m | plane 6.13e-6 m
+   control: 20 points built exactly 0.002 m off inside the range: worst 2.50e-17 m

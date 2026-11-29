@@ -1970,7 +1970,8 @@ Evidence: [2026-11-27_v0.5-EXP123.md](evidence/2026-11-27_v0.5-EXP123.md).
 A reader error found by a blind agent: `pcurves[].sameSense` multiplies the fin's and its curve's
 senses but not the trimmed basis's, which the edge's own curve includes. 1,355 of the online
 sample's 4,138 fins are on a '-' basis, and 466 give a tolerant edge its sense, all SP_CURVEs, whose
-fit and STEP output don't use it. No output changes; the fix waits for its sweep.
+fit and STEP output don't use it. Against the geometry, 1,255 of 3,885 checkable fins were wrong
+on main and none with the fix. Sweep: no part's numbers change. Converter 7c6e777.
 
 Evidence: [2026-11-29_v0.5-EXP124.md](evidence/2026-11-29_v0.5-EXP124.md).
 
@@ -1981,8 +1982,9 @@ B-surface and a crease): edge 11180 is 9.65e-9 m from the crease it lies on; the
 agent's 4.87e-8 m was its reference sliding along the contact. The fitted blend's boundary rows are
 8.7e-9 to 9.6e-9 m from the contact, inside the bar. Edges 11196 and 11197 were 1.28e-8 and 1.19e-8 m
 off while reporting 9.7e-9 and 9.8e-9: a re-anchored contact edge was fitted to the row and inherited
-its error. Fitted to the exact contact instead: 9.30e-9 and 7.27e-9 m. Change pending its sweep and
-a blind check.
+its error. Fitted to the exact contact instead: 9.30e-9 and 7.43e-9 m (7.27e-9 at 201 points,
+corrected by the blind check). Both blind agents hold it; the disprove agent also found 11184
+3.59e-8 to 9.91e-9 m. Sweep: nothing worse. Converter e67a7d4.
 
 Evidence: [2026-11-29_v0.5-EXP125.md](evidence/2026-11-29_v0.5-EXP125.md).
 
@@ -1994,8 +1996,13 @@ overshoot past it, are clamped, get no away step, and end inside the range short
 1.9 degrees from tangent; the fit made 101,711 foot calls in 954 s. `surfaceInverse` now follows a
 B-surface foot more than 1e-9 m from the normal on with the free Newton, as it already did for a foot
 on the range edge, keeping the result if it is a foot and nearer. Edge 1371 7.68e-9 m in 59 s; faces
-2664 and 13194 to their spine's 6.645e-8 m, 44 to 47 s (main 1.03e-4 m); `npm test` passes. Sweep:
-nothing worse; head_face 3,045 s (main 3,177 s), `0739c559` 9.91e-9 m. Committed with EXP-123 as
-converter ddbfd8f.
+2664 and 13194 report 6.645e-8 m in 44 to 47 s (main 1.03e-4 m); `npm test` passes. Sweep: nothing
+worse; head_face 3,045 s (main 3,177 s), `0739c559` 9.91e-9 m. Committed with EXP-123 as converter
+ddbfd8f. Blind check: edge 1371, 11180 and EXP-125 hold. Two claims failed and are corrected: the
+two faces are within 9.8e-9 m radially, but their boundary rows slide along the arc by 1.8e-7 m
+inside the face (the converter checks only the radial distance; EXP-127), and the 6.645e-8 m is
+the spine fit's error near its T limit, outside the face; and no chart point lies past a corner,
+so EXP-123's evidence for the corner rule was the old foot landing on a fold (comment fixed,
+converter 1065122).
 
 Evidence: [2026-11-29_v0.5-EXP126.md](evidence/2026-11-29_v0.5-EXP126.md).

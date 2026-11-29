@@ -1,0 +1,175 @@
+read+build 0.7 s; faces 732 edges 1810
+
+=== face 2664 sameSense false surface: blend#4584 sense1 type R range 0.002,0.002 senses 1,1 spineSense -1
+  S0: bspline#4590 sense1 deg 2x3 ctrl 3x14 rational true u[0,1] v[149.50606631090787,204.11438930674214] closed false,false per false,false
+  S1: bspline#4589 sense1 deg 2x3 ctrl 3x12 rational true u[0,1] v[0.8629748195338341,0.9968201132618832] closed false,false per false,false
+  spine: intersection#5689 chart 7 pts, chordalError 0.0001409620397144612, start {"type":"T","p":[0.05739956420339965,0.026890377648307522,0.029708377816379687],"hvec":[[0.05739956420339965,0.026890377648307522,0.029708377816379687],[0.05738712904936262,0.026940424930344462,0.029723858830317005]]}, end {"type":"L","p":[0.05429265373258804,0.02944522648073601,0.02868005057475945],"hvec":[[0.05429265373258804,0.02944522648073601,0.02868005057475945]]}
+    A: offset#4583 sense1 d=0.002 of bspline#4589 sense1 deg 2x3 ctrl 3x12 rational true u[0,1] v[0.8629748195338341,0.9968201132618832] closed false,false per false,false
+    B: offset#4582 sense1 d=0.002 of bspline#4590 sense1 deg 2x3 ctrl 3x14 rational true u[0,1] v[149.50606631090787,204.11438930674214] closed false,false per false,false
+  start null end null
+  edge 1364 sense false v [2017,2018] tol null tolerant false curve: trimmed#5707 basis intersection#5706
+     pcurves 
+  edge 1371 sense false v [2018,2017] tol null tolerant false curve: trimmed#5705 basis intersection#5704
+     pcurves 
+
+=== face 13194 sameSense false surface: blend#15904 sense1 type R range 0.002,0.002 senses -1,-1 spineSense -1
+  S0: bspline#15909 sense-1 deg 2x3 ctrl 3x12 rational true u[0,1] v[0.8629748195338341,0.9968201132618832] closed false,false per false,false
+  S1: bspline#15910 sense-1 deg 2x3 ctrl 3x14 rational true u[0,1] v[149.50606631090787,204.11438930674214] closed false,false per false,false
+  spine: intersection#17190 chart 7 pts, chordalError 0.0001409620397144612, start {"type":"T","p":[-0.05739956420339965,0.026890377648307522,0.029708377816379687],"hvec":[[-0.05739956420339965,0.026890377648307522,0.029708377816379687],[-0.05738712904936262,0.026940424930344462,0.029723858830317005]]}, end {"type":"L","p":[-0.05429265373258804,0.02944522648073601,0.02868005057475945],"hvec":[[-0.05429265373258804,0.02944522648073601,0.02868005057475945]]}
+    A: offset#15902 sense-1 d=0.002 of bspline#15910 sense-1 deg 2x3 ctrl 3x14 rational true u[0,1] v[149.50606631090787,204.11438930674214] closed false,false per false,false
+    B: offset#15903 sense-1 d=0.002 of bspline#15909 sense-1 deg 2x3 ctrl 3x12 rational true u[0,1] v[0.8629748195338341,0.9968201132618832] closed false,false per false,false
+  start null end null
+  edge 11204 sense true v [12092,12093] tol null tolerant false curve: trimmed#17208 basis intersection#17207
+     pcurves 
+  edge 11205 sense true v [12093,12092] tol null tolerant false curve: trimmed#17206 basis intersection#17205
+     pcurves 
+
+=== face 13171 sameSense true surface: blend#15483 sense1 type E range 0.002,0.002 senses -1,1 spineSense 1
+  S0: offset#15507 sense-1 d=-0.0035 of bspline#15506 sense-1 deg 5x5 ctrl 42x39 rational false u[-88.4790184368548,66.01665945517341] v[-45.73236474058392,47.55867375828174] closed false,false per false,false
+  S1: blend#15482 sense1 type R range 0,0 senses -1,-1 spineSense -1
+    S0: offset#15921 sense-1 d=-0.002 of bspline#15923 sense-1 deg 5x5 ctrl 42x39 rational false u[-88.4790184368548,66.01665945517341] v[-45.73236474058392,47.55867375828174] closed false,false per false,false
+    S1: bspline#15500 sense-1 deg 1x3 ctrl 3x96 rational false u[0,1.01] v[0.002294113709343312,0.8616215241744524] closed false,false per false,false
+    spine: intersection#16795 chart 11 pts, chordalError 0.00566326051970087, start {"type":"L","p":[0.011638292232868084,-0.01406148330154144,0.007574257740535844],"hvec":[[0.011638292232868084,-0.01406148330154144,0.007574257740535844]]}, end {"type":"L","p":[-0.06355225415462015,0.05739481915596245,-0.008813514117883243],"hvec":[[-0.06355225415462015,0.05739481915596245,-0.008813514117883243]]}
+      A: offset#15481 sense-1 d=-0.002 of bspline#15923 sense-1 deg 5x5 ctrl 42x39 rational false u[-88.4790184368548,66.01665945517341] v[-45.73236474058392,47.55867375828174] closed false,false per false,false
+      B: bspline#15500 sense-1 deg 1x3 ctrl 3x96 rational false u[0,1.01] v[0.002294113709343312,0.8616215241744524] closed false,false per false,false
+    start null end null
+  spine: intersection#16794 chart 9 pts, chordalError 0.0034308388106859705, start {"type":"L","p":[-0.06474871453529596,0.04760925076236216,-0.009502515142018905],"hvec":[[-0.06474871453529596,0.04760925076236216,-0.009502515142018905]]}, end {"type":"L","p":[0.0099223717739964,-0.014514889895455348,0.005598791688821237],"hvec":[[0.0099223717739964,-0.014514889895455348,0.005598791688821237]]}
+    A: offset#15478 sense-1 d=-0.0015 of bspline#15506 sense-1 deg 5x5 ctrl 42x39 rational false u[-88.4790184368548,66.01665945517341] v[-45.73236474058392,47.55867375828174] closed false,false per false,false
+    B: blend#15480 sense1 type R range -0.002,0.002 senses -1,-1 spineSense -1
+      S0: bspline#15923 sense-1 deg 5x5 ctrl 42x39 rational false u[-88.4790184368548,66.01665945517341] v[-45.73236474058392,47.55867375828174] closed false,false per false,false
+      S1: offset#15479 sense-1 d=-0.002 of bspline#15500 sense-1 deg 1x3 ctrl 3x96 rational false u[0,1.01] v[0.002294113709343312,0.8616215241744524] closed false,false per false,false
+      spine: intersection#16795 chart 11 pts, chordalError 0.00566326051970087, start {"type":"L","p":[0.011638292232868084,-0.01406148330154144,0.007574257740535844],"hvec":[[0.011638292232868084,-0.01406148330154144,0.007574257740535844]]}, end {"type":"L","p":[-0.06355225415462015,0.05739481915596245,-0.008813514117883243],"hvec":[[-0.06355225415462015,0.05739481915596245,-0.008813514117883243]]}
+        A: offset#15481 sense-1 d=-0.002 of bspline#15923 sense-1 deg 5x5 ctrl 42x39 rational false u[-88.4790184368548,66.01665945517341] v[-45.73236474058392,47.55867375828174] closed false,false per false,false
+        B: bspline#15500 sense-1 deg 1x3 ctrl 3x96 rational false u[0,1.01] v[0.002294113709343312,0.8616215241744524] closed false,false per false,false
+      start null end null
+  start null end null
+  edge 11195 sense true v [12340,12066] tol null tolerant false curve: trimmed#17371 basis intersection#17370
+     pcurves 
+  edge 11196 sense true v [12066,12317] tol 0.0000035 tolerant true curve: trimmed#16583 basis spcurve#16789 on blend#15483
+     pcurves face 13171 trimmed#16583; face 13157 trimmed#16584
+  edge 11621 sense false v [12315,12317] tol null tolerant false curve: trimmed#16697 basis intersection#16696
+     pcurves 
+  edge 11618 sense false v [12067,12315] tol 0.00001 tolerant true curve: trimmed#16634 basis spcurve#16633 on bspline#15362
+     pcurves face 14341 trimmed#16634; face 13171 trimmed#16636
+  edge 11174 sense false v [12068,12067] tol null tolerant false curve: trimmed#16648 basis intersection#16647
+     pcurves 
+  edge 11197 sense true v [12068,12338] tol 0.00000175 tolerant true curve: trimmed#16698 basis spcurve#16787 on blend#15483
+     pcurves face 13171 trimmed#16698; face 12743 trimmed#16699
+  edge 11654 sense false v [12340,12338] tol null tolerant false curve: trimmed#16572 basis intersection#16571
+     pcurves 
+
+=== face 13093 sameSense true surface: blend#15483 sense1 type E range 0.002,0.002 senses -1,1 spineSense 1
+  S0: offset#15507 sense-1 d=-0.0035 of bspline#15506 sense-1 deg 5x5 ctrl 42x39 rational false u[-88.4790184368548,66.01665945517341] v[-45.73236474058392,47.55867375828174] closed false,false per false,false
+  S1: blend#15482 sense1 type R range 0,0 senses -1,-1 spineSense -1
+    S0: offset#15921 sense-1 d=-0.002 of bspline#15923 sense-1 deg 5x5 ctrl 42x39 rational false u[-88.4790184368548,66.01665945517341] v[-45.73236474058392,47.55867375828174] closed false,false per false,false
+    S1: bspline#15500 sense-1 deg 1x3 ctrl 3x96 rational false u[0,1.01] v[0.002294113709343312,0.8616215241744524] closed false,false per false,false
+    spine: intersection#16795 chart 11 pts, chordalError 0.00566326051970087, start {"type":"L","p":[0.011638292232868084,-0.01406148330154144,0.007574257740535844],"hvec":[[0.011638292232868084,-0.01406148330154144,0.007574257740535844]]}, end {"type":"L","p":[-0.06355225415462015,0.05739481915596245,-0.008813514117883243],"hvec":[[-0.06355225415462015,0.05739481915596245,-0.008813514117883243]]}
+      A: offset#15481 sense-1 d=-0.002 of bspline#15923 sense-1 deg 5x5 ctrl 42x39 rational false u[-88.4790184368548,66.01665945517341] v[-45.73236474058392,47.55867375828174] closed false,false per false,false
+      B: bspline#15500 sense-1 deg 1x3 ctrl 3x96 rational false u[0,1.01] v[0.002294113709343312,0.8616215241744524] closed false,false per false,false
+    start null end null
+  spine: intersection#16794 chart 9 pts, chordalError 0.0034308388106859705, start {"type":"L","p":[-0.06474871453529596,0.04760925076236216,-0.009502515142018905],"hvec":[[-0.06474871453529596,0.04760925076236216,-0.009502515142018905]]}, end {"type":"L","p":[0.0099223717739964,-0.014514889895455348,0.005598791688821237],"hvec":[[0.0099223717739964,-0.014514889895455348,0.005598791688821237]]}
+    A: offset#15478 sense-1 d=-0.0015 of bspline#15506 sense-1 deg 5x5 ctrl 42x39 rational false u[-88.4790184368548,66.01665945517341] v[-45.73236474058392,47.55867375828174] closed false,false per false,false
+    B: blend#15480 sense1 type R range -0.002,0.002 senses -1,-1 spineSense -1
+      S0: bspline#15923 sense-1 deg 5x5 ctrl 42x39 rational false u[-88.4790184368548,66.01665945517341] v[-45.73236474058392,47.55867375828174] closed false,false per false,false
+      S1: offset#15479 sense-1 d=-0.002 of bspline#15500 sense-1 deg 1x3 ctrl 3x96 rational false u[0,1.01] v[0.002294113709343312,0.8616215241744524] closed false,false per false,false
+      spine: intersection#16795 chart 11 pts, chordalError 0.00566326051970087, start {"type":"L","p":[0.011638292232868084,-0.01406148330154144,0.007574257740535844],"hvec":[[0.011638292232868084,-0.01406148330154144,0.007574257740535844]]}, end {"type":"L","p":[-0.06355225415462015,0.05739481915596245,-0.008813514117883243],"hvec":[[-0.06355225415462015,0.05739481915596245,-0.008813514117883243]]}
+        A: offset#15481 sense-1 d=-0.002 of bspline#15923 sense-1 deg 5x5 ctrl 42x39 rational false u[-88.4790184368548,66.01665945517341] v[-45.73236474058392,47.55867375828174] closed false,false per false,false
+        B: bspline#15500 sense-1 deg 1x3 ctrl 3x96 rational false u[0,1.01] v[0.002294113709343312,0.8616215241744524] closed false,false per false,false
+      start null end null
+  start null end null
+  edge 11178 sense true v [12312,12063] tol 0.0000035 tolerant true curve: trimmed#16700 basis spcurve#16789 on blend#15483
+     pcurves face 13093 trimmed#16700; face 13150 trimmed#16701
+  edge 11179 sense true v [12063,12059] tol 0.0000035 tolerant true curve: trimmed#16797 basis spcurve#16796 on blend#15483
+     pcurves face 13093 trimmed#16797; face 14137 trimmed#16799
+  edge 11180 sense true v [12059,12056] tol 0.00000175 tolerant true curve: trimmed#16788 basis spcurve#16787 on blend#15483
+     pcurves face 13093 trimmed#16788; face 12743 trimmed#16834
+  edge 11172 sense false v [12058,12056] tol null tolerant false curve: trimmed#16646 basis intersection#16645
+     pcurves 
+  edge 11177 sense false v [12313,12058] tol 0.00001 tolerant true curve: trimmed#16614 basis spcurve#16613 on bspline#15361
+     pcurves face 13085 trimmed#16614; face 13093 trimmed#16616
+  edge 11615 sense false v [12312,12313] tol null tolerant false curve: trimmed#16695 basis intersection#16694
+     pcurves 
+
+=== edge 1371 v [ 2018, 2017 ] vertex pts [
+  '{"id":2018,"p":[0.0554844326602806,0.02738639759300553,0.02832931672170589],"tolerance":0.00005670951449354258}',
+  '{"id":2017,"p":[0.05586668433092971,0.026924274375073567,0.028424104287994252],"tolerance":0.000020157565981838704}'
+] 
+  curve trimmed#5705 [0,0.0006492326834559354] basisSense 1 of intersection#5704 chart 6 pts, chordalError 0.000028251550221871504, start {"type":"L","p":[0.05550911776075754,0.0273989615688381,0.028305511304332835],"hvec":[[0.05550911776075754,0.0273989615688381,0.028305511304332835]]}, end {"type":"T","p":[0.05587107360477596,0.026932533527369264,0.028419215541180157],"hvec":[[0.05587107360477596,0.026932533527369264,0.028419215541180157],[0.05586905496910964,0.026942843289613858,0.028421766192136995]]}
+    A: blendBound#4587 boundary 0 of blend#4584
+    B: bspline#4589 sense1 deg 2x3 ctrl 3x12 rational true u[0,1] v[0.8629748195338341,0.9968201132618832] closed false,false per false,false
+  faces [ 2664, 2907 ]
+
+=== edge 11196 v [ 12066, 12317 ] vertex pts [
+  '{"id":12066,"p":[-0.024500003849305754,-0.011102335131351254,0.005119863906014528],"tolerance":0.0000035604890848777784}',
+  '{"id":12317,"p":[-0.05890684998188352,0.010787194240395946,-0.0020177558739587556],"tolerance":0.0000035093009256139666}'
+] 
+  curve trimmed#16583 [0.7660837209112181,0.3384525837328228] basisSense -1 of spcurve#16789 tol null c2 deg 1 n 2 on blend#15483 sense1 type E range 0.002,0.002 senses -1,1 spineSense 1
+      S0: offset#15507 sense-1 d=-0.0035 of bspline#15506 sense-1 deg 5x5 ctrl 42x39 rational false u[-88.4790184368548,66.01665945517341] v[-45.73236474058392,47.55867375828174] closed false,false per false,false
+      S1: blend#15482 sense1 type R range 0,0 senses -1,-1 spineSense -1
+        S0: offset#15921 sense-1 d=-0.002 of bspline#15923 sense-1 deg 5x5 ctrl 42x39 rational false u[-88.4790184368548,66.01665945517341] v[-45.73236474058392,47.55867375828174] closed false,false per false,false
+        S1: bspline#15500 sense-1 deg 1x3 ctrl 3x96 rational false u[0,1.01] v[0.002294113709343312,0.8616215241744524] closed false,false per false,false
+        spine: intersection#16795 chart 11 pts, chordalError 0.00566326051970087, start {"type":"L","p":[0.011638292232868084,-0.01406148330154144,0.007574257740535844],"hvec":[[0.011638292232868084,-0.01406148330154144,0.007574257740535844]]}, end {"type":"L","p":[-0.06355225415462015,0.05739481915596245,-0.008813514117883243],"hvec":[[-0.06355225415462015,0.05739481915596245,-0.008813514117883243]]}
+          A: offset#15481 sense-1 d=-0.002 of bspline#15923 sense-1 deg 5x5 ctrl 42x39 rational false u[-88.4790184368548,66.01665945517341] v[-45.73236474058392,47.55867375828174] closed false,false per false,false
+          B: bspline#15500 sense-1 deg 1x3 ctrl 3x96 rational false u[0,1.01] v[0.002294113709343312,0.8616215241744524] closed false,false per false,false
+        start null end null
+      spine: intersection#16794 chart 9 pts, chordalError 0.0034308388106859705, start {"type":"L","p":[-0.06474871453529596,0.04760925076236216,-0.009502515142018905],"hvec":[[-0.06474871453529596,0.04760925076236216,-0.009502515142018905]]}, end {"type":"L","p":[0.0099223717739964,-0.014514889895455348,0.005598791688821237],"hvec":[[0.0099223717739964,-0.014514889895455348,0.005598791688821237]]}
+        A: offset#15478 sense-1 d=-0.0015 of bspline#15506 sense-1 deg 5x5 ctrl 42x39 rational false u[-88.4790184368548,66.01665945517341] v[-45.73236474058392,47.55867375828174] closed false,false per false,false
+        B: blend#15480 sense1 type R range -0.002,0.002 senses -1,-1 spineSense -1
+          S0: bspline#15923 sense-1 deg 5x5 ctrl 42x39 rational false u[-88.4790184368548,66.01665945517341] v[-45.73236474058392,47.55867375828174] closed false,false per false,false
+          S1: offset#15479 sense-1 d=-0.002 of bspline#15500 sense-1 deg 1x3 ctrl 3x96 rational false u[0,1.01] v[0.002294113709343312,0.8616215241744524] closed false,false per false,false
+          spine: intersection#16795 chart 11 pts, chordalError 0.00566326051970087, start {"type":"L","p":[0.011638292232868084,-0.01406148330154144,0.007574257740535844],"hvec":[[0.011638292232868084,-0.01406148330154144,0.007574257740535844]]}, end {"type":"L","p":[-0.06355225415462015,0.05739481915596245,-0.008813514117883243],"hvec":[[-0.06355225415462015,0.05739481915596245,-0.008813514117883243]]}
+            A: offset#15481 sense-1 d=-0.002 of bspline#15923 sense-1 deg 5x5 ctrl 42x39 rational false u[-88.4790184368548,66.01665945517341] v[-45.73236474058392,47.55867375828174] closed false,false per false,false
+            B: bspline#15500 sense-1 deg 1x3 ctrl 3x96 rational false u[0,1.01] v[0.002294113709343312,0.8616215241744524] closed false,false per false,false
+          start null end null
+      start null end null
+  faces [ 13157, 13171 ]
+
+=== edge 11197 v [ 12068, 12338 ] vertex pts [
+  '{"id":12068,"p":[-0.061951006850249096,0.015107358779954979,-0.0013622454209118646],"tolerance":0.0000020233283773499556}',
+  '{"id":12338,"p":[-0.025333978030309637,-0.012558766786847027,0.006945460035432674],"tolerance":0.0000017501078975614545}'
+] 
+  curve trimmed#16698 [0.7081134778805153,0.2385593391165502] basisSense -1 of spcurve#16787 tol null c2 deg 1 n 2 on blend#15483 sense1 type E range 0.002,0.002 senses -1,1 spineSense 1
+      S0: offset#15507 sense-1 d=-0.0035 of bspline#15506 sense-1 deg 5x5 ctrl 42x39 rational false u[-88.4790184368548,66.01665945517341] v[-45.73236474058392,47.55867375828174] closed false,false per false,false
+      S1: blend#15482 sense1 type R range 0,0 senses -1,-1 spineSense -1
+        S0: offset#15921 sense-1 d=-0.002 of bspline#15923 sense-1 deg 5x5 ctrl 42x39 rational false u[-88.4790184368548,66.01665945517341] v[-45.73236474058392,47.55867375828174] closed false,false per false,false
+        S1: bspline#15500 sense-1 deg 1x3 ctrl 3x96 rational false u[0,1.01] v[0.002294113709343312,0.8616215241744524] closed false,false per false,false
+        spine: intersection#16795 chart 11 pts, chordalError 0.00566326051970087, start {"type":"L","p":[0.011638292232868084,-0.01406148330154144,0.007574257740535844],"hvec":[[0.011638292232868084,-0.01406148330154144,0.007574257740535844]]}, end {"type":"L","p":[-0.06355225415462015,0.05739481915596245,-0.008813514117883243],"hvec":[[-0.06355225415462015,0.05739481915596245,-0.008813514117883243]]}
+          A: offset#15481 sense-1 d=-0.002 of bspline#15923 sense-1 deg 5x5 ctrl 42x39 rational false u[-88.4790184368548,66.01665945517341] v[-45.73236474058392,47.55867375828174] closed false,false per false,false
+          B: bspline#15500 sense-1 deg 1x3 ctrl 3x96 rational false u[0,1.01] v[0.002294113709343312,0.8616215241744524] closed false,false per false,false
+        start null end null
+      spine: intersection#16794 chart 9 pts, chordalError 0.0034308388106859705, start {"type":"L","p":[-0.06474871453529596,0.04760925076236216,-0.009502515142018905],"hvec":[[-0.06474871453529596,0.04760925076236216,-0.009502515142018905]]}, end {"type":"L","p":[0.0099223717739964,-0.014514889895455348,0.005598791688821237],"hvec":[[0.0099223717739964,-0.014514889895455348,0.005598791688821237]]}
+        A: offset#15478 sense-1 d=-0.0015 of bspline#15506 sense-1 deg 5x5 ctrl 42x39 rational false u[-88.4790184368548,66.01665945517341] v[-45.73236474058392,47.55867375828174] closed false,false per false,false
+        B: blend#15480 sense1 type R range -0.002,0.002 senses -1,-1 spineSense -1
+          S0: bspline#15923 sense-1 deg 5x5 ctrl 42x39 rational false u[-88.4790184368548,66.01665945517341] v[-45.73236474058392,47.55867375828174] closed false,false per false,false
+          S1: offset#15479 sense-1 d=-0.002 of bspline#15500 sense-1 deg 1x3 ctrl 3x96 rational false u[0,1.01] v[0.002294113709343312,0.8616215241744524] closed false,false per false,false
+          spine: intersection#16795 chart 11 pts, chordalError 0.00566326051970087, start {"type":"L","p":[0.011638292232868084,-0.01406148330154144,0.007574257740535844],"hvec":[[0.011638292232868084,-0.01406148330154144,0.007574257740535844]]}, end {"type":"L","p":[-0.06355225415462015,0.05739481915596245,-0.008813514117883243],"hvec":[[-0.06355225415462015,0.05739481915596245,-0.008813514117883243]]}
+            A: offset#15481 sense-1 d=-0.002 of bspline#15923 sense-1 deg 5x5 ctrl 42x39 rational false u[-88.4790184368548,66.01665945517341] v[-45.73236474058392,47.55867375828174] closed false,false per false,false
+            B: bspline#15500 sense-1 deg 1x3 ctrl 3x96 rational false u[0,1.01] v[0.002294113709343312,0.8616215241744524] closed false,false per false,false
+          start null end null
+      start null end null
+  faces [ 12743, 13171 ]
+
+=== edge 11180 v [ 12059, 12056 ] vertex pts [
+  '{"id":12059,"p":[-0.06444744708312977,0.044995517027363915,-0.0071971779736238195],"tolerance":0.00002525851940273701}',
+  '{"id":12056,"p":[-0.0627513025712246,0.018421156178950536,-0.0022005466716992646],"tolerance":0.0000032218532526801156}'
+] 
+  curve trimmed#16788 [1,0.7415515067036731] basisSense -1 of spcurve#16787 tol null c2 deg 1 n 2 on blend#15483 sense1 type E range 0.002,0.002 senses -1,1 spineSense 1
+      S0: offset#15507 sense-1 d=-0.0035 of bspline#15506 sense-1 deg 5x5 ctrl 42x39 rational false u[-88.4790184368548,66.01665945517341] v[-45.73236474058392,47.55867375828174] closed false,false per false,false
+      S1: blend#15482 sense1 type R range 0,0 senses -1,-1 spineSense -1
+        S0: offset#15921 sense-1 d=-0.002 of bspline#15923 sense-1 deg 5x5 ctrl 42x39 rational false u[-88.4790184368548,66.01665945517341] v[-45.73236474058392,47.55867375828174] closed false,false per false,false
+        S1: bspline#15500 sense-1 deg 1x3 ctrl 3x96 rational false u[0,1.01] v[0.002294113709343312,0.8616215241744524] closed false,false per false,false
+        spine: intersection#16795 chart 11 pts, chordalError 0.00566326051970087, start {"type":"L","p":[0.011638292232868084,-0.01406148330154144,0.007574257740535844],"hvec":[[0.011638292232868084,-0.01406148330154144,0.007574257740535844]]}, end {"type":"L","p":[-0.06355225415462015,0.05739481915596245,-0.008813514117883243],"hvec":[[-0.06355225415462015,0.05739481915596245,-0.008813514117883243]]}
+          A: offset#15481 sense-1 d=-0.002 of bspline#15923 sense-1 deg 5x5 ctrl 42x39 rational false u[-88.4790184368548,66.01665945517341] v[-45.73236474058392,47.55867375828174] closed false,false per false,false
+          B: bspline#15500 sense-1 deg 1x3 ctrl 3x96 rational false u[0,1.01] v[0.002294113709343312,0.8616215241744524] closed false,false per false,false
+        start null end null
+      spine: intersection#16794 chart 9 pts, chordalError 0.0034308388106859705, start {"type":"L","p":[-0.06474871453529596,0.04760925076236216,-0.009502515142018905],"hvec":[[-0.06474871453529596,0.04760925076236216,-0.009502515142018905]]}, end {"type":"L","p":[0.0099223717739964,-0.014514889895455348,0.005598791688821237],"hvec":[[0.0099223717739964,-0.014514889895455348,0.005598791688821237]]}
+        A: offset#15478 sense-1 d=-0.0015 of bspline#15506 sense-1 deg 5x5 ctrl 42x39 rational false u[-88.4790184368548,66.01665945517341] v[-45.73236474058392,47.55867375828174] closed false,false per false,false
+        B: blend#15480 sense1 type R range -0.002,0.002 senses -1,-1 spineSense -1
+          S0: bspline#15923 sense-1 deg 5x5 ctrl 42x39 rational false u[-88.4790184368548,66.01665945517341] v[-45.73236474058392,47.55867375828174] closed false,false per false,false
+          S1: offset#15479 sense-1 d=-0.002 of bspline#15500 sense-1 deg 1x3 ctrl 3x96 rational false u[0,1.01] v[0.002294113709343312,0.8616215241744524] closed false,false per false,false
+          spine: intersection#16795 chart 11 pts, chordalError 0.00566326051970087, start {"type":"L","p":[0.011638292232868084,-0.01406148330154144,0.007574257740535844],"hvec":[[0.011638292232868084,-0.01406148330154144,0.007574257740535844]]}, end {"type":"L","p":[-0.06355225415462015,0.05739481915596245,-0.008813514117883243],"hvec":[[-0.06355225415462015,0.05739481915596245,-0.008813514117883243]]}
+            A: offset#15481 sense-1 d=-0.002 of bspline#15923 sense-1 deg 5x5 ctrl 42x39 rational false u[-88.4790184368548,66.01665945517341] v[-45.73236474058392,47.55867375828174] closed false,false per false,false
+            B: bspline#15500 sense-1 deg 1x3 ctrl 3x96 rational false u[0,1.01] v[0.002294113709343312,0.8616215241744524] closed false,false per false,false
+          start null end null
+      start null end null
+  faces [ 12743, 13093 ]
