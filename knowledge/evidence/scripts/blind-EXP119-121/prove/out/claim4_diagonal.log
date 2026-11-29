@@ -1,0 +1,25 @@
+SP_CURVE edges on blends 52 by reanchor branch {"section":40,"none":4,"contact":8}
+edge 1192 blend 4163 nested true branch none uSpan 1.62e-3 vSpan 4.74e-1 uv ends 0.03002,0.29723 -> 0.03164,0.77139 tol 0.00001 fins 2591:spcurve/blend4163(blendish)(own) 2585:spcurve/bspline4041
+edge 1206 blend 4178 nested true branch none uSpan 1.55e-3 vSpan 4.52e-1 uv ends 0.00696,0.73889 -> 0.00850,0.28700 tol 0.0000035 fins 2611:spcurve/blend4178(blendish)(own) 2573:spcurve/bspline4040
+edge 11862 blend 15058 nested true branch none uSpan 3.16e-3 vSpan 5.77e-3 uv ends 0.00553,1.00000 -> 0.00237,0.99423 tol 0.00001998001998001998 fins 14852:spcurve/blend15058(blendish)(own) 12628:spcurve/offset15920
+edge 11272 blend 15718 nested false branch section uSpan 3.42e-6 vSpan 1.00e+0 uv ends -0.00000,-0.00353 -> -0.00000,0.99980 tol 0.0000015 fins 13526:spcurve/blend15718(blendish)(own) 13491:spcurve/blend15724(blendish)
+edge 1232 blend 4163 nested true branch none uSpan 1.76e-3 vSpan 4.89e-1 uv ends 0.04117,0.73924 -> 0.04293,0.25053 tol 0.00001 fins 2647:spcurve/blend4163(blendish)(own) 3491:spcurve/bspline4042
+edge 11067 blend 15310 nested false branch section uSpan 1.03e-4 vSpan 1.00e+0 uv ends 0.01765,0.00000 -> 0.01776,1.00000 tol 0.0000066 fins 12814:spcurve/blend15310(blendish)(own) 13018:spcurve/blend15314(blendish)
+edge 1171 blend 3994 nested false branch section uSpan 1.03e-4 vSpan 1.00e+0 uv ends 0.06719,0.00027 -> 0.06729,1.00000 tol 0.0000066 fins 2536:spcurve/blend3994(blendish)(own) 2386:spcurve/blend3990(blendish)
+"none" edges with an exact SP_CURVE fin: 1192,1206,11862,1232 | without: 
+fin fit edge 1192 {"face":2585,"surf":"bspline4041","fitError":3.87435642691751e-9,"ms":11140,"toFinCurve":3.8642767099688205e-9,"toFinSurface":2.168373732819322e-9,"blendPipe":8.801833768709577e-7,"endsToVertices":[0,0],"control_moved1e8":{"toFinCurve":1.2012280552103247e-8,"toFinSurface":1.16034546946741e-8,"blendPipe":null}}
+fin fit edge 1206 {"face":2573,"surf":"bspline4040","fitError":7.433404243370848e-9,"ms":18764,"toFinCurve":7.411755000908214e-9,"toFinSurface":3.648462455681911e-9,"blendPipe":9.804671429955447e-8,"endsToVertices":[0,0]}
+fin fit edge 11862 {"face":12628,"surf":"offset15920","fitError":1.369922813784091e-11,"ms":27375,"toFinCurve":1.376478996498167e-11,"toFinSurface":1.3256535969370128e-13,"blendPipe":8.716308008563725e-7,"endsToVertices":[2.6971393810585e-7,2.0616380679786843e-7]}
+fin fit edge 1232 {"face":3491,"surf":"bspline4042","fitError":3.9450105216478485e-9,"ms":13255,"toFinCurve":3.9410961483714745e-9,"toFinSurface":3.2892618493062015e-9,"blendPipe":8.370393805934642e-7,"endsToVertices":[0,0]}
+ends edge 11272 blend 15718 frac 0.00010,1.00176 pipe 5.0e-12,4.2e-8 spine gap 3.833e-6 chord 4.754e-4 diagonal false
+ends edge 11067 blend 15310 frac 1.00027,-0.00000 pipe 8.2e-9,-2.2e-19 spine gap -1.031e-4 chord 2.122e-3 diagonal true
+ends edge 1171 blend 3994 frac 0.00027,1.00000 pipe -7.3e-9,2.4e-18 spine gap -1.034e-4 chord 2.122e-3 diagonal true
+ends edge 1192 blend 4163 frac 0.70277,0.22861 pipe 1.1e-16,3.5e-16 spine gap 1.615e-3 chord 1.999e-3 diagonal true
+ends edge 1206 blend 4178 frac 0.73889,0.28700 pipe -5.2e-18,-5.1e-15 spine gap 1.548e-3 chord 1.926e-3 diagonal true
+ends edge 11862 blend 15058 frac 0.00555,-0.00134 pipe 2.1e-8,-6.4e-8 spine gap 3.155e-3 chord 3.014e-3 diagonal true
+ends edge 1232 blend 4163 frac 0.26076,0.74947 pipe -2.1e-17,1.3e-15 spine gap 1.736e-3 chord 2.077e-3 diagonal true
+done
+
+real	2m40.789s
+user	3m2.640s
+sys	0m2.037s
