@@ -1,0 +1,42 @@
+--- conv-next/src/geom/eval.js	2026-11-29 00:32:53.407037059 +0000
++++ conv-next2/src/geom/eval.js	2026-11-29 04:13:03.318019356 +0000
+@@ -324,9 +324,11 @@
+     const r=sub(p,e.p),lam=1e-12*(dot(e.du,e.du)+dot(e.dv,e.dv)),a=dot(e.du,e.du)+lam,b=dot(e.du,e.dv),c=dot(e.dv,e.dv)+lam,det=a*c-b*b;if(!det)break;
+     const x=dot(r,e.du),y=dot(r,e.dv),du=(c*x-b*y)/det,dv=(a*y-b*x)/det;
+     let nu2=keepIn(u0,u1,u+du,wrapsU(s)),nv2=keepIn(v0,v1,v+dv,wrapsV(s));
+-    if(Math.abs(du)<1e-16&&Math.abs(dv)<1e-16){u=nu2;v=nv2;e=bsplineSurface(s,u,v);break;}
++    // settled: the parameter step, or the point's move on the unclamped step under 1e-14 m, as in
++    // bsplineNewton (without it the step jitters by rounding and every call ran all 60 steps)
++    if((Math.abs(du)<1e-16&&Math.abs(dv)<1e-16)||norm(add(mul(e.du,du),mul(e.dv,dv)))<1e-14){u=nu2;v=nv2;e=bsplineSurface(s,u,v);break;}
+     let e2=bsplineSurface(s,nu2,nv2);
+-    if(dist(p,e2.p)>norm(r)){const q=awayStep(s,p,u,v,r,x,y,a,b,c,du,dv);nu2=q.u;nv2=q.v;e2=q.e;}
++    if(dist(p,e2.p)>norm(r)+1e-14){const q=awayStep(s,p,u,v,r,x,y,a,b,c,du,dv);nu2=q.u;nv2=q.v;e2=q.e;}
+     u=nu2;v=nv2;e=e2;}
+   const n=unit(cross(e.du,e.dv)),r=sub(p,e.p),d=norm(r);
+   return {u,v,d,signed:d===0?0:Math.sign(dot(r,n))*d,n};
+@@ -334,12 +336,14 @@
+ /* A Gauss-Newton foot step that moved away from p. Gauss-Newton leaves out the curvature term, and
+  * where p is further off a surface than its radius of curvature, on the convex side, each step
+  * overshoots by about distance/radius and the foot diverges to the parameter edge. On f666f342 a
+- * 2 mm blend rolls over supports that curve at 1 mm: its contact feet ended 0.3 mm off, and two
++ * 2 mm blend rolls over supports that curve at 0.5 mm: its contact feet ended 0.3 mm off, and two
+  * blend faces fitted to 1.03e-4 m (EXP-123). Instead: a Newton step with the curvature term
+  * (second derivatives differenced from the exact first ones, as for an offset's foot), if its
+  * Hessian is positive and it gets nearer; otherwise the minimum of the parabola along the
+  * Gauss-Newton step. Steps that get nearer are left alone, so feet that converged before don't
+- * change. */
++ * change. "Moved away" means by more than 1e-14 m: below that it is rounding at a settled foot, or a
++ * slide along a direction the distance doesn't depend on, and on f666f342 the away step taken
++ * there doubled the time of the face fits (EXP-123). */
+ function awayStep(s,p,u,v,r,x,y,a,b,c,du,dv){
+   const nu=s.ctrl.length,nv=s.ctrl[0].length,u0=s.ku[s.du],u1=s.ku[nu],v0=s.kv[s.dv],v1=s.kv[nv],hu=1e-6*(u1-u0),hv=1e-6*(v1-v0);
+   const U1=bsplineSurface(s,u+hu,v),U0=bsplineSurface(s,u-hu,v),V1=bsplineSurface(s,u,v+hv),V0=bsplineSurface(s,u,v-hv);
+@@ -385,7 +389,7 @@
+     if(norm(add(mul(e.du,su),mul(e.dv,sv)))<1e-14)return {u:nu2,v:nv2};
+     let e2=bsplineSurface(s,nu2,nv2);
+     // a plain step that moved away (see awayStep)
+-    if(!free&&dist(p,e2.p)>norm(r)){const q=awayStep(s,p,u,v,r,x,y,a,b,c,su,sv);e2=q.e;u=q.u;v=q.v;}else{u=nu2;v=nv2;}
++    if(!free&&dist(p,e2.p)>norm(r)+1e-14){const q=awayStep(s,p,u,v,r,x,y,a,b,c,su,sv);e2=q.e;u=q.u;v=q.v;}else{u=nu2;v=nv2;}
+     e=e2;
+   }
+   // at a knot-range edge the curvature jumps (polynomial inside, flat extension outside) and the
