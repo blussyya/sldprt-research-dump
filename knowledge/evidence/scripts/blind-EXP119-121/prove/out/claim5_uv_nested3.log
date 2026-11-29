@@ -1,0 +1,27 @@
+controls {"trimmed":{"n":190,"max":1.3452873016308138e-13,"over1e8":0,"overTol":0,"swappedBetter":0,"byType":{"plane":{"n":16,"max":6.293006791785826e-17},"bspline":{"n":100,"max":1.2127296198115683e-13},"cylinder":{"n":2,"max":1.3452873016308138e-13},"offset":{"n":56,"max":2.319922048901638e-15},"torus":{"n":12,"max":7.949501638480627e-18},"swept":{"n":4,"max":1.3877787807814457e-17}}}} {"blend":4008,"fracMaxErr":1.6464052343678759e-12,"pipeMax":1.5612511283791264e-17,"knownOffset1e6":9.99999999995579e-7,"contactR":[-1.5178830414797062e-18,-7.15573433840433e-18],"circleArc":{"got":0.017999999999979824,"want":0.018,"err":2.0174834025610267e-14,"estErr":1.874997430465856e-8}}
+points per kind on blends: see SUMMARY
+V blend 4073 nested true n 4 ms 35001 ERROR deadline
+V blend 4080 nested true n 4 ms 35001 ERROR deadline
+V blend 15363 nested true n 4 ms 35001 ERROR deadline
+V blend 15492 nested true n 5 ms 5986 counts from support 1 vErr 4.29e-12 (1.13e-14 m) mid 0 midErr 0.00e+0 pipe 1.0e-15
+V blend 15498 nested true n 7 ms 30251 counts from support 0 vErr 2.58e-12 (6.76e-15 m) mid 2 midErr 2.25e-12 pipe 1.2e-16
+V blend 15393 nested true n 4 ms 35001 ERROR deadline
+V blend 4043 nested true n 4 ms 35001 ERROR deadline
+V blend 15429 nested true n 4 ms 35001 ERROR deadline
+V blend 15400 nested true n 4 ms 35001 ERROR deadline
+V blend 15364 nested true n 4 ms 35001 ERROR deadline
+V blend 4109 nested true n 4 ms 35001 ERROR deadline
+V blend 4044 nested true n 4 ms 35001 ERROR deadline
+SUMMARY SP_CURVEs 294 of them untrimmed 0 skipNested false blends in run 12 blends with points 62 done 12 errors 10 skipped (time) 0
+v: max |v - frac| over blends (best support): 4.289013588731905e-12 in metres 1.1267595836416067e-14
+v: blends counting from support 0: 1 from support 1: 1 support-1 blends: 15492
+v: points with 0.02<v<0.98: 2 max err there 2.2535306953841427e-12
+blends where neither support fits within 1e-6: []
+pipe residual max 1.0221858082193336e-15 in-plane max 3.308486497587912e-11 contact radius max 4.85722573273506e-17
+u: blends tested 0 skipped (time) 2 |slope|-1 range Infinity -Infinity max residual -Infinity
+errors: [[4043,"deadline"],[4044,"deadline"],[4073,"deadline"],[4080,"deadline"],[4109,"deadline"],[15363,"deadline"],[15364,"deadline"],[15393,"deadline"],[15400,"deadline"],[15429,"deadline"]]
+foot fails 0
+
+real	6m27.624s
+user	6m24.176s
+sys	0m3.010s

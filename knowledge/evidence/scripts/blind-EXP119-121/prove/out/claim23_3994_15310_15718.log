@@ -1,0 +1,13 @@
+control {"onBlend":-4.336808689942018e-19,"frac04":0.3999999999999983,"moved1e8":9.999999997121686e-9}
+fit face 2536 {"uRange":[0.17395432721456483,0.9189846401869823],"error":9.545356923065448e-9,"cpuS":0.953417,"nu":45,"v0RowToSupport0Contact":1.8516237689799863e-10,"v1RowToSupport1Contact":3.950781342698778e-10,"midPipe":2.5179127120973643e-10}
+edge 1171 face 2536 section  | old:own fit 9.76e-5 true 3.27e-6 (pipe 2.4e-8 nbr 3.3e-6 cont 0.0e+0 ends 3.1e-6 frac 0.000..1.008) | new:own fit 9.76e-5 true 3.27e-6 (pipe 2.4e-8 nbr 3.3e-6 cont 0.0e+0 ends 3.1e-6 frac 0.000..1.008)
+control {"onBlend":3.686287386450715e-18,"frac04":0.3999999999991095,"moved1e8":1.0000000002759538e-8}
+fit face 12814 {"uRange":[0.2168157679113572,0.8621465707776846],"error":8.88929814371435e-9,"cpuS":1.792509,"nu":68,"v0RowToSupport0Contact":6.444752232658267e-11,"v1RowToSupport1Contact":1.2793889593980736e-11,"midPipe":3.223148636009865e-11}
+edge 11067 face 12814 section  | old:own fit 8.60e-5 true 2.52e-6 (pipe 8.2e-9 nbr 2.5e-6 cont 0.0e+0 ends 0.0e+0 frac -0.003..1.000) | new:own fit 8.60e-5 true 2.52e-6 (pipe 8.2e-9 nbr 2.5e-6 cont 0.0e+0 ends 0.0e+0 frac -0.003..1.000)
+control {"onBlend":8.565197162635485e-18,"frac04":0.40000000000029057,"moved1e8":1.000000001370998e-8}
+fit face 13526 {"uRange":[0.3101359856098287,0.8183928086870248],"error":8.03077618028716e-9,"cpuS":2.128829,"nu":27,"v0RowToSupport0Contact":4.465224566016013e-11,"v1RowToSupport1Contact":6.636029453766961e-11,"midPipe":4.5651640725053594e-11}
+edge 11272 face 13526 section  | old:own fit 3.76e-6 true 2.07e-7 (pipe 4.2e-8 nbr 1.2e-7 cont 0.0e+0 ends 2.1e-7 frac 0.000..1.002) | new:own fit 3.76e-6 true 2.07e-7 (pipe 4.2e-8 nbr 1.2e-7 cont 0.0e+0 ends 2.1e-7 frac 0.000..1.002)
+
+real	0m9.967s
+user	0m12.628s
+sys	0m0.624s

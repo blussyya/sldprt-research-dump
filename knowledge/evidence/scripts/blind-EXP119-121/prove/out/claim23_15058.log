@@ -1,0 +1,22 @@
+control {"onBlend":5.904131350487063e-15,"frac04":0.3999999993159237,"moved1e8":1.0000009347498062e-8}
+fit face 14852 {"uRange":[0.14578731467205783,0.8831949960688422],"error":4.832790220961336e-9,"cpuS":9.90013,"nu":20,"v0RowToSupport0Contact":1.613812916464392e-10,"v1RowToSupport1Contact":9.129542988482482e-12,"midPipe":2.314446594445241e-12}
+stand-in spines [{"blend":15058,"maxToExactSpine":9.589906250141857e-12},{"blend":15070,"maxToExactSpine":1.2765700680179675e-12}]
+edge 11859 face 14852 section  | old:own fit 8.52e-9 true 1.92e-6 (pipe 1.2e-8 nbr 1.1e-8 cont 0.0e+0 ends 1.9e-6 frac 0.000..1.000) | new:own fit 8.52e-9 true 1.92e-6 (pipe 1.2e-8 nbr 1.1e-8 cont 0.0e+0 ends 1.9e-6 frac 0.000..1.000)
+edge 11860 face 14852 contact v2d=0.000000 | old:own fit 1.41e-3 true 1.04e-3 (pipe 4.1e-4 nbr 1.0e-3 cont 7.8e-4 ends 0.0e+0 frac -0.000..1.000) | new:own fit 2.62e-9 true 1.95e-8 (pipe 1.4e-9 nbr 1.4e-9 cont 2.7e-9 ends 2.0e-8 frac 1.000..1.000)
+   claim3 {"v2d":0,"toFitV0":[0.0014138323770689332,0.0011828318659284816],"toFitV1":[2.6210632639379208e-9,1.9504980688445684e-8],"toSupport0Contact":[0.0015219518171239721,0.001309305546320516],"toSupport1Contact":[1.0826512012228423e-9,1.9343045416532437e-8],"fracAtVertices":[1.0000006259428562,1.0000135507285157]}
+edge 11861 face 14852 section  | old:own fit 3.45e-9 true 3.68e-6 (pipe 4.9e-9 nbr 1.4e-8 cont 0.0e+0 ends 3.7e-6 frac 0.004..1.000) | new:own fit 3.45e-9 true 3.68e-6 (pipe 4.9e-9 nbr 1.4e-8 cont 0.0e+0 ends 3.7e-6 frac 0.004..1.000)
+edge 11862 face 14852 diagonal  | old:own fit 2.73e-3 true 1.39e-3 (pipe 8.2e-4 nbr 1.4e-3 cont 0.0e+0 ends 0.0e+0 frac -0.048..1.625) | new:own fit 2.73e-3 true 1.39e-3 (pipe 8.2e-4 nbr 1.4e-3 cont 0.0e+0 ends 0.0e+0 frac -0.048..1.625)
+claim5 u on 15058 slope 1.0021482 resid 4.16e-9
+  edge 11862 s 0.0000000 u 0.0023717 u-s 2.3717e-3 v 0.99423 frac 0.00577
+  edge 11861 s 0.0000003 u 0.0023721 u-s 2.3717e-3 v 0.99467 frac 0.00533
+  edge 11861 s 0.0000055 u 0.0023773 u-s 2.3718e-3 v 0.00000 frac 1.00000
+  edge 11860 s 0.0000055 u 0.0023773 u-s 2.3718e-3 v 0.00000 frac 1.00000
+  edge 11859 s 0.0031550 u 0.0055335 u-s 2.3785e-3 v 1.00000 frac 0.00000
+  edge 11862 s 0.0031553 u 0.0055338 u-s 2.3785e-3 v 1.00000 frac 0.00000
+  edge 11859 s 0.0031567 u 0.0055352 u-s 2.3785e-3 v 0.00000 frac 1.00000
+  edge 11860 s 0.0031567 u 0.0055352 u-s 2.3785e-3 v 0.00000 frac 1.00000
+  local du/ds 11860 -> 11859 1.002150 over 3.149e-3 m
+
+real	1m55.601s
+user	2m19.430s
+sys	0m1.322s

@@ -1,0 +1,12 @@
+control {"onBlend":-1.3335686721571705e-17,"frac04":0.39999999999607655,"moved1e8":9.999999988231228e-9}
+fit face 13178 {"uRange":[0.09144929453296922,0.9245089427889046],"error":7.51989532037263e-9,"cpuS":6.839268,"nu":94,"v0RowToSupport0Contact":2.6879885359820996e-10,"v1RowToSupport1Contact":5.556051394429254e-11,"midPipe":1.3448885950208267e-10}
+fit face 13186 {"uRange":[0.09146461703103642,0.9245086423477661],"error":7.522268589488582e-9,"cpuS":0.766135,"nu":94,"v0RowToSupport0Contact":2.653244637731454e-10,"v1RowToSupport1Contact":5.531635067180777e-11,"midPipe":1.327609054592102e-10}
+edge 11199 face 13178 section  | old:fitA fit 2.66e-9 true 1.97e-6 (pipe 2.4e-9 nbr 1.0e-7 cont 0.0e+0 ends 2.0e-6 frac 0.003..1.000) | new:fitA fit 2.66e-9 true 1.97e-6 (pipe 2.4e-9 nbr 1.0e-7 cont 0.0e+0 ends 2.0e-6 frac 0.003..1.000) | old:own fit 2.66e-9 true 1.97e-6 (pipe 2.4e-9 nbr 1.0e-7 cont 0.0e+0 ends 2.0e-6 frac 0.003..1.000) | new:own fit 2.66e-9 true 1.97e-6 (pipe 2.4e-9 nbr 1.0e-7 cont 0.0e+0 ends 2.0e-6 frac 0.003..1.000)
+control {"onBlend":-2.2551405187698492e-17,"frac04":0.39999999998204344,"moved1e8":9.999999967848228e-9}
+fit face 2396 {"uRange":[0.13452511611358298,1],"error":9.93804724039489e-9,"cpuS":5.307541,"nu":77,"v0RowToSupport0Contact":1.9367994936029848e-10,"v1RowToSupport1Contact":2.826134716091471e-10,"midPipe":2.2874587337143315e-10}
+fit face 2391 {"uRange":[0.13452511611358287,1],"error":9.938047241045411e-9,"cpuS":0.732162,"nu":77,"v0RowToSupport0Contact":1.9367991407897376e-10,"v1RowToSupport1Contact":2.825675754023072e-10,"midPipe":2.287458774914014e-10}
+edge 1065 face 2396 section  | old:fitA fit 6.26e-9 true 1.01e-7 (pipe 6.0e-9 nbr 1.3e-8 cont 0.0e+0 ends 1.0e-7 frac 0.000..0.999) | new:fitA fit 6.26e-9 true 1.01e-7 (pipe 6.0e-9 nbr 1.3e-8 cont 0.0e+0 ends 1.0e-7 frac 0.000..0.999) | old:own fit 6.26e-9 true 1.01e-7 (pipe 6.0e-9 nbr 1.3e-8 cont 0.0e+0 ends 1.0e-7 frac 0.000..0.999) | new:own fit 6.26e-9 true 1.01e-7 (pipe 6.0e-9 nbr 1.3e-8 cont 0.0e+0 ends 1.0e-7 frac 0.000..0.999)
+
+real	0m22.438s
+user	0m28.148s
+sys	0m0.601s

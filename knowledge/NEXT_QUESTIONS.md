@@ -78,7 +78,8 @@ research history; its old `Active` and `Ready` labels are not the current priori
 | NQ-071 remainder | Find where the 190 faces of the 140-byte layout keep their IDs, if anywhere; the 2025/2026 layout is read (EXP-116). |
 | NQ-074 | Name the low 16 bits of bounds word +100 (they group faces by feature) and find how the cone cosine is computed. |
 | NQ-075 | Find where the display's ids part from the native node ids in `f666f342` (0, −1, +1) and head_back 2013 (0 to −44); check offset 82 of the legacy tail as the face id in every pre-2014 file. |
-| NQ-076 | Decode Parasolid's blend u (and which support v starts from), then map head_face's three diagonal blend-to-blend edges. |
+| NQ-076 | Decode Parasolid's blend u (v's start is the spine sense, EXP-121), then map head_face's three diagonal blend-to-blend edges. |
+| NQ-078 | Check a blend fit's boundary rows against the exact contact, and settle edge 11180 (8.3e-9 against 4.9e-8 m). |
 | NQ-077 | Explain head_face's two blend surfaces at 1.03e-4 m, six intersection edges at 1e-8 to 1.2e-7 m, and the 1.83e-5 m edge gap. |
 
 | Blocked on a discriminating file or SolidWorks save | Needed input |
@@ -1748,6 +1749,13 @@ would need a geometry check for the shift. Two 2011 files match no edge within �
 
 ## NQ-076 — Parasolid's (u, v) on a rolling-ball blend, and the diagonal edges that need it
 
+**Status 2026-11-29 (EXP-121's blind check)**: v answered. v = 0 is at support 1 when the blend's
+spine sense is '+' and at support 0 when it is '-' (66 of 66 blends by the disprove agent, 45 of 45 in
+`scripts/EXP121/vsense.out`). For u, fitted per blend u = a + k s with k 1.0012 to 1.0087 and a not 0
+(6.9e-3 against s = 2.9e-3 at face 13093's start), and not linear (2.5e-5 m residual on 15483). The
+trims of SP_CURVE fins give exact (u, s) pairs to test candidates on. Still open: what u is, then
+the three edges.
+
 **Status**: Open. An SP_CURVE on a rolling-ball blend is a 2D curve in Parasolid's own blend
 (u, v). Measured on 57 edges of head_face and head_back (EXP-121): v is the angle across the
 section as a fraction, from one support, the same support for every edge of a blend (15 blends
@@ -1784,3 +1792,27 @@ evaluated off its end. Then see whether the intersection edges are touching ends
 **Evidence**: [EXP-121](evidence/2026-11-26_v0.5-EXP121.md), [EXP-119](evidence/2026-11-26_v0.5-EXP119.md).
 
 **Date raised**: 2026-11-26.
+
+## NQ-078 — A blend fit's boundary rows and its contact edges against the exact contact
+
+**Status**: Open. `blendSurface` measures a fit by the distance from the pipe round its spine. Its
+comment says the boundary rows must lie on the supports and should be checked too, and no check
+follows. Along a contact the pipe and the support are tangent, so a boundary row that has slipped
+sideways shows in neither distance. EXP-121's blind agents measured head_face's contact edges on
+blend 15483 against the exact contact (`scripts/blind-EXP119-121/`):
+
+| edge | converter's fit error | prove agent, own exact evaluator | disprove agent, converter's fitted spine and contact |
+|---|---:|---:|---:|
+| 11178 | 8.50e-9 m | 8.98e-9 m | 9.05e-9 m |
+| 11180 | 8.96e-9 m | 8.28e-9 m | 4.87e-8 m |
+| 11196 | 9.67e-9 m | 1.28e-8 m | 1.31e-8 m |
+| 11197 | 9.85e-9 m | 1.19e-8 m | 1.22e-8 m |
+
+Where they disagree, near the start of face 13093's range, the prove agent found the fitted-spine
+reference reading 4.9e-8 m against 1.1e-9 m from its own. So either the converter's spine of 15483
+is about 5e-8 m off there (and its blend surface with it) or one of the two references is. Measure
+that first, with a third method. Then add the boundary-row check and see what else it catches.
+
+**Evidence**: [EXP-121](evidence/2026-11-26_v0.5-EXP121.md), "Blind check".
+
+**Date raised**: 2026-11-29.
