@@ -1,0 +1,47 @@
+/tmp/claude-0/-home-user/07cc0b43-8431-53bf-9c6e-c1eac6d58a3f/scratchpad/conv-127: face 2664 fit error 1.091e-7, 113 sections, 63.7 s; fit covers spine t 0.000000..0.724013, the face's vertices at 0.000000..0.704014
+row v = 0: worst inside the face 1.066e-7 at u 0.0005 t 0.000202; in the margins 7.060e-8 at u 0.9805; 6 of 2001 over 1e-8 (2 inside); radial worst 7.29e-11
+row v = 0 across the contact curve, inside the face: worst 4.930e-9 at u 0.2120 t 0.153491, 0 over 1e-8; with spine t under 0.0005 (left out): worst 6.742e-8
+  u 0.000 t 0.000006 row to contact 1.01e-7 across 3.18e-11 radial 1.95e-11
+  u 0.050 t 0.036201 row to contact 2.72e-10 across 1.54e-11 radial 3.60e-14
+  u 0.100 t 0.072401 row to contact 4.51e-10 across 4.38e-10 radial 1.97e-12
+  u 0.150 t 0.108602 row to contact 3.52e-9 across 3.52e-9 radial 1.41e-12
+  u 0.200 t 0.144802 row to contact 3.76e-9 across 3.75e-9 radial 8.08e-12
+  u 0.250 t 0.181003 row to contact 1.23e-10 across 5.08e-16 radial 7.87e-13
+  u 0.300 t 0.217204 row to contact 5.33e-10 across 5.31e-10 radial 2.99e-11
+  u 0.350 t 0.253404 row to contact 2.98e-10 across 2.94e-10 radial 5.37e-11
+  u 0.400 t 0.289605 row to contact 1.48e-10 across 1.12e-10 radial 5.71e-11
+  u 0.450 t 0.325806 row to contact 4.23e-11 across 3.29e-11 radial 2.44e-11
+  u 0.500 t 0.362006 row to contact 1.54e-10 across 2.00e-16 radial 3.82e-13
+  u 0.550 t 0.398207 row to contact 2.61e-11 across 2.32e-11 radial 2.31e-11
+  u 0.600 t 0.434408 row to contact 1.44e-10 across 6.86e-11 radial 6.81e-11
+  u 0.650 t 0.470608 row to contact 1.24e-10 across 2.11e-11 radial 2.01e-11
+  u 0.700 t 0.506809 row to contact 8.62e-11 across 9.11e-12 radial 7.63e-12
+  u 0.750 t 0.543009 row to contact 5.62e-11 across 2.78e-16 radial 2.39e-15
+  u 0.800 t 0.579210 row to contact 1.25e-10 across 4.44e-12 radial 4.29e-12
+  u 0.850 t 0.615411 row to contact 2.41e-11 across 5.87e-13 radial 2.55e-13
+  u 0.900 t 0.651611 row to contact 1.04e-10 across 6.20e-14 radial 2.02e-14
+  u 0.950 t 0.687812 row to contact 4.61e-11 across 3.56e-13 radial 8.33e-16
+  u 1.000 t 0.724013 (margin) row to contact 4.41e-11 across 1.35e-17 radial 1.90e-14
+row v = 1: worst inside the face 1.015e-7 at u 0 t 0.000006; in the margins 4.186e-9 at u 0.9725; 6 of 2001 over 1e-8 (6 inside); radial worst 7.26e-11
+row v = 1 across the contact curve, inside the face: worst 8.654e-9 at u 0.9695 t 0.701977, 0 over 1e-8; with spine t under 0.0005 (left out): worst 6.419e-8
+  u 0.000 t 0.000006 row to contact 1.02e-7 across 3.15e-11 radial 1.41e-11
+  u 0.050 t 0.036201 row to contact 2.76e-10 across 2.47e-11 radial 8.50e-15
+  u 0.100 t 0.072401 row to contact 3.13e-10 across 2.98e-10 radial 1.96e-12
+  u 0.150 t 0.108602 row to contact 2.37e-9 across 2.37e-9 radial 1.28e-12
+  u 0.200 t 0.144802 row to contact 2.94e-9 across 2.94e-9 radial 7.29e-12
+  u 0.250 t 0.181003 row to contact 1.32e-10 across 5.51e-16 radial 7.87e-13
+  u 0.300 t 0.217204 row to contact 4.18e-10 across 4.14e-10 radial 2.98e-11
+  u 0.350 t 0.253404 row to contact 2.37e-10 across 2.32e-10 radial 5.38e-11
+  u 0.400 t 0.289605 row to contact 1.34e-10 across 9.44e-11 radial 5.71e-11
+  u 0.450 t 0.325806 row to contact 4.00e-11 across 3.02e-11 radial 2.44e-11
+  u 0.500 t 0.362006 row to contact 1.54e-10 across 4.86e-18 radial 3.82e-13
+  u 0.550 t 0.398207 row to contact 2.60e-11 across 2.32e-11 radial 2.31e-11
+  u 0.600 t 0.434408 row to contact 1.44e-10 across 6.87e-11 radial 6.82e-11
+  u 0.650 t 0.470608 row to contact 1.24e-10 across 2.11e-11 radial 2.01e-11
+  u 0.700 t 0.506809 row to contact 8.62e-11 across 9.12e-12 radial 7.63e-12
+  u 0.750 t 0.543009 row to contact 5.62e-11 across 3.58e-17 radial 2.37e-15
+  u 0.800 t 0.579210 row to contact 1.25e-10 across 4.45e-12 radial 4.29e-12
+  u 0.850 t 0.615411 row to contact 2.41e-11 across 5.88e-13 radial 2.55e-13
+  u 0.900 t 0.651611 row to contact 9.22e-11 across 5.90e-14 radial 9.18e-15
+  u 0.950 t 0.687812 row to contact 1.20e-11 across 3.64e-12 radial 4.54e-13
+  u 1.000 t 0.724013 (margin) row to contact 1.12e-10 across 1.99e-18 radial 2.04e-14
