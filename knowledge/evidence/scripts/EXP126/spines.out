@@ -1,0 +1,37 @@
+face 2664 supports [ 'bspline', 'bspline' ] spine surfaces [ 'offset d 0.002 basis bspline', 'offset d 0.002 basis bspline' ]
+   49 intersection; offset:none + cylinder:none
+   45 intersection; offset:none + plane:none
+   45 intersection; cylinder:none + offset:none
+   41 intersection; plane:none + offset:none
+   28 intersection; plane:none + blend:none
+   27 spine ellipse
+   20 intersection; offset:none + blend:none
+   19 intersection; bspline:offset + cylinder:none
+   19 intersection; cylinder:none + bspline:offset
+   17 intersection; plane:none + bspline:offset
+   17 intersection; bspline:offset + plane:none
+   13 intersection; offset:none + torus:none
+   13 intersection; cylinder:none + blend:none
+    9 intersection; blend:none + plane:none
+    8 intersection; cylinder:none + cylinder:none
+    8 intersection; blend:none + offset:none
+    8 intersection; bspline:offset + offset:none
+    8 intersection; offset:none + bspline:offset
+    7 intersection; blend:none + cylinder:none
+    6 intersection; swept:offset + offset:none
+    6 intersection; offset:none + swept:offset
+    6 intersection; swept:offset + cylinder:none
+    6 intersection; swept:offset + plane:none
+    4 intersection; offset:none + offset:none
+    4 intersection; bspline:offset + bspline:offset
+    4 intersection; plane:none + cone:none
+    4 intersection; blend:none + blend:none
+    4 intersection; bspline:offset + swept:offset
+    4 intersection; swept:offset + bspline:offset
+    4 intersection; swept:offset + swept:offset
+    2 intersection; cone:none + offset:none
+    2 intersection; cone:none + cylinder:none
+    2 intersection; plane:none + swept:offset
+    2 intersection; cylinder:none + swept:offset
+    1 intersection; torus:none + offset:none
+    1 intersection; plane:none + torus:none
