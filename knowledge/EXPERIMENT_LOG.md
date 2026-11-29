@@ -1960,9 +1960,8 @@ clamped steps and rounding-level increases; that made blend 15483's fits 3.5 tim
 2664's spine 7.4e-7 m, and was narrowed. (2) Past a corner of its range a B-surface is extended
 with the cross-derivative term, S + Su a + Sv b + Suv a b; Parasolid's own spine chart points lie on
 that to 1e-16 m, and were 6.1e-6 m off without it. It also fixes `0739c559` edge 6075 (1.57e-4 to
-7.6e-9 m). Not committed: the sweep of the narrowed version makes a head_face edge 1.57e-3 m (main
-9.76e-5 m) and head_face 6,774 s (main 3,177 s); being looked for. Left: the contacts near 13194's
-spine end, 1.2e-7 to 2.6e-7 m.
+7.6e-9 m). The sweep of the narrowed version made a head_face edge 1.57e-3 m (main 9.76e-5 m) and
+head_face 6,774 s (main 3,177 s): EXP-126. Committed with it as converter ddbfd8f.
 
 Evidence: [2026-11-27_v0.5-EXP123.md](evidence/2026-11-27_v0.5-EXP123.md).
 
@@ -1995,7 +1994,8 @@ overshoot past it, are clamped, get no away step, and end inside the range short
 1.9 degrees from tangent; the fit made 101,711 foot calls in 954 s. `surfaceInverse` now follows a
 B-surface foot more than 1e-9 m from the normal on with the free Newton, as it already did for a foot
 on the range edge, keeping the result if it is a foot and nearer. Edge 1371 7.68e-9 m in 59 s; faces
-2664 and 13194 to their spine's 6.645e-8 m, 44 to 47 s (main 1.03e-4 m); `npm test` passes. Sweep
-running.
+2664 and 13194 to their spine's 6.645e-8 m, 44 to 47 s (main 1.03e-4 m); `npm test` passes. Sweep:
+nothing worse; head_face 3,045 s (main 3,177 s), `0739c559` 9.91e-9 m. Committed with EXP-123 as
+converter ddbfd8f.
 
 Evidence: [2026-11-29_v0.5-EXP126.md](evidence/2026-11-29_v0.5-EXP126.md).
