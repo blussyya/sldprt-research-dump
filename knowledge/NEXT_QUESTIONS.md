@@ -79,8 +79,8 @@ research history; its old `Active` and `Ready` labels are not the current priori
 | NQ-074 | Name the low 16 bits of bounds word +100 (they group faces by feature) and find how the cone cosine is computed. |
 | NQ-075 | Find where the display's ids part from the native node ids in `f666f342` (0, −1, +1) and head_back 2013 (0 to −44); check offset 82 of the legacy tail as the face id in every pre-2014 file. |
 | NQ-076 | Decode Parasolid's blend u (v's start is the spine sense, EXP-121), then map head_face's three diagonal blend-to-blend edges. |
-| NQ-078 | Check a blend fit's boundary rows against the exact contact, and settle edge 11180 (8.3e-9 against 4.9e-8 m). |
-| NQ-077 | Explain head_face's two blend surfaces at 1.03e-4 m, six intersection edges at 1e-8 to 1.2e-7 m, and the 1.83e-5 m edge gap. |
+| NQ-078 | Answered by EXP-125 (11180 is 9.65e-9 m; the rows are inside the bar; contact edges inherited the row's error, fix pending its sweep). Left: a row check inside `blendSurface`, and other blends' contact edges. |
+| NQ-077 | The two blend surfaces are 1.03e-7 m with EXP-123 (sweep pending); left: their contacts near the spine's end (1.2e-7 to 2.6e-7 m), the spine's 6.6e-8 m, six intersection edges at 1e-8 to 1.2e-7 m, and the 1.83e-5 m edge gap. |
 
 | Blocked on a discriminating file or SolidWorks save | Needed input |
 |---|---|
@@ -1774,6 +1774,15 @@ support, from blends with many SP_CURVE edges; then map those three edges exactl
 
 ## NQ-077 — head_face's other fits over the bar
 
+**Status 2026-11-29 (EXP-123)**: the two blend surfaces were the converter's plain foot diverging on
+supports that curve at 0.5 mm under a 2 mm ball, and a missing cross-derivative term past a corner
+of a B-surface's range. With both fixed (the away step only inside the knot range) faces 2664 and
+13194 fit to 1.03e-7 m (sweep pending). Left over the bar on these two faces: the contacts at
+spine t 0.68 to 0.70, near the end, 1.2e-7 to 2.6e-7 m off the radius at a support's range edge
+(lead: take the contact at the (u, v) of the ball centre's foot on the support's offset), and the
+spine's own 6.6e-8 m, where the supports are 0.04 to 2 degrees from tangent. The intersection
+edges and the edge gap are not looked at yet.
+
 **Status**: Open. After EXP-121, `f666f342` still has, besides NQ-076's three edges
 (`scripts/EXP121/timing-f666f342-fins.log`, the resolve on converter 31a5f28):
 
@@ -1794,6 +1803,14 @@ evaluated off its end. Then see whether the intersection edges are touching ends
 **Date raised**: 2026-11-26.
 
 ## NQ-078 — A blend fit's boundary rows and its contact edges against the exact contact
+
+**Status 2026-11-29 (EXP-125)**: answered for head_face's blend 15483. Against the exact contact,
+solved without the blend's spine: edge 11180 is 9.65e-9 m (the 4.87e-8 m was the fitted-spine
+reference sliding along the contact at the edge's first point); the four boundary rows are 8.7e-9
+to 9.6e-9 m, inside the bar; edges 11196 and 11197 are 1.28e-8 and 1.19e-8 m, because a re-anchored
+contact edge was fitted to the row and inherited the row's error. Fitting the exact contact instead:
+9.30e-9 and 7.27e-9 m (change pending its sweep and a blind check). Left: whether `blendSurface`
+should check its rows against the contact itself, and other blends' contact edges.
 
 **Status**: Open. `blendSurface` measures a fit by the distance from the pipe round its spine. Its
 comment says the boundary rows must lie on the supports and should be checked too, and no check
