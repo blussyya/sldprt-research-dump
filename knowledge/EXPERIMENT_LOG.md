@@ -1948,6 +1948,22 @@ and that SURFACE_DATA's `extended_vint` records the extension. Blind-checked.
 
 Evidence: [2026-11-26_v0.5-EXP122.md](evidence/2026-11-26_v0.5-EXP122.md).
 
+## EXP-123 — head_face's two blend surfaces at 1.03e-4 m, and a B-surface's corners
+
+Two converter errors in B-surface evaluation and projection. (1) Faces 2664 and 13194 are 2 mm
+blends on supports that curve at 0.5 mm across u; from the right starting point, the plain
+Gauss-Newton foot overshoots by about distance / radius = 4 each step and diverges to the
+parameter edge, so contacts ended 0.3 mm off. A step inside the knot range that ends more than
+1e-14 m further away is now replaced by a Newton step with the curvature term (or the parabola's
+minimum along the step): both faces 1.03e-4 to 1.03e-7 m. The first version also took it after
+clamped steps and rounding-level increases; that made blend 15483's fits 3.5 times slower and
+2664's spine 7.4e-7 m, and was narrowed. (2) Past a corner of its range a B-surface is extended
+with the cross-derivative term, S + Su a + Sv b + Suv a b; Parasolid's own spine chart points lie on
+that to 1e-16 m, and were 6.1e-6 m off without it. It also fixes `0739c559` edge 6075 (1.57e-4 to
+7.6e-9 m). Sweep pending. Left: the contacts near 13194's spine end, 1.2e-7 to 2.6e-7 m.
+
+Evidence: [2026-11-27_v0.5-EXP123.md](evidence/2026-11-27_v0.5-EXP123.md).
+
 ## EXP-124 — A fin's sense leaves out its trimmed basis sense
 
 A reader error found by a blind agent: `pcurves[].sameSense` multiplies the fin's and its curve's
@@ -1956,3 +1972,15 @@ sample's 4,138 fins are on a '-' basis, and 466 give a tolerant edge its sense, 
 fit and STEP output don't use it. No output changes; the fix waits for its sweep.
 
 Evidence: [2026-11-29_v0.5-EXP124.md](evidence/2026-11-29_v0.5-EXP124.md).
+
+## EXP-125 — A fitted blend's contact edges against the exact contact (NQ-078)
+
+Measured without the blend's spine, on head_face's blend 15483 (a 2 mm ball between an offset
+B-surface and a crease): edge 11180 is 9.65e-9 m from the crease it lies on; the EXP-121 disprove
+agent's 4.87e-8 m was its reference sliding along the contact. The fitted blend's boundary rows are
+8.7e-9 to 9.6e-9 m from the contact, inside the bar. Edges 11196 and 11197 were 1.28e-8 and 1.19e-8 m
+off while reporting 9.7e-9 and 9.8e-9: a re-anchored contact edge was fitted to the row and inherited
+its error. Fitted to the exact contact instead: 9.30e-9 and 7.27e-9 m. Change pending its sweep and
+a blind check.
+
+Evidence: [2026-11-29_v0.5-EXP125.md](evidence/2026-11-29_v0.5-EXP125.md).
