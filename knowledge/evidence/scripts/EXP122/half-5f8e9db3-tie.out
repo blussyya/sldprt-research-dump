@@ -1,0 +1,6 @@
+main: surface bspline, trim 0..0.3584804334822545, fit range 0..1, reported error 7.919622104673062e-9; fit to edge 2.24e-7 m, edge to fit 2.23e-7 m (sampled, chord ~ 4.5e-7 m)
+conv-seed: surface bspline, trim 0..0.3584804334822545, fit range 0..1, reported error 7.919622105184217e-9; fit to edge 2.24e-7 m, edge to fit 2.23e-7 m (sampled, chord ~ 4.5e-7 m)
+conv-tie: surface bspline, trim 0..0.3584804334822545, fit range 0..1, reported error 7.919622105184217e-9; fit to edge 2.24e-7 m, edge to fit 2.23e-7 m (sampled, chord ~ 4.5e-7 m)
+main: surface plane, trim 0.500229268539368..1, fit range 0.5002292685450891..0, reported error 0; fit to edge 5.66e-4 m, edge to fit 5.65e-4 m (sampled, chord ~ 6.6e-7 m)
+conv-seed: surface plane, trim 0.500229268539368..1, fit range 0.5002292685450891..0.9998857762757861, reported error 0; fit to edge 3.02e-7 m, edge to fit 3.02e-7 m (sampled, chord ~ 6.6e-7 m)
+conv-tie: surface plane, trim 0.500229268539368..1, fit range 0.5002292685450891..0.9998857762757861, reported error 0; fit to edge 3.02e-7 m, edge to fit 3.02e-7 m (sampled, chord ~ 6.6e-7 m)

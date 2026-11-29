@@ -2,7 +2,7 @@
 // main and on the trim-seeded copy, against the edge itself (the basis between the trim's ends):
 // the largest distance from fit to edge and from edge to fit, sampled both ways.
 const fs=require('fs'),file=process.argv[2],id=+process.argv[3];
-for(const [name,R] of [['main','/home/user/solidworks-converters'],['seeded',process.argv[4]]]){
+for(const [name,R] of [['main','/home/user/solidworks-converters'],...process.argv.slice(4).map(q=>[require('path').basename(q),q])]){
   const S=require(R+'/src'),N=require(R+'/src/brep/native'),G=require(R+'/src/geom/eval'),F=require(R+'/src/brep/fit');
   const M=N.build(S.readBrep(fs.readFileSync(file)).parsed),e=M.edges.get(id),k=e.curve,c=k.basis,V=e.v.map(v=>M.vertices.get(v));
   const r=F.edgeCurve(e,c,V[0].p,V[1].p,{tolerance:1e-8,vertexTolerance:V.map(v=>v.tolerance||0)});
