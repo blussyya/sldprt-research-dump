@@ -1,0 +1,29 @@
+blend 15483 r 0.002 | support 0 offset 15507 d -0.0035 | spine offset offset 15478 d -0.0015 | crease: blend 15482 range [ 0, 0 ] = offset 15481 d -0.002 basis 15923 and bspline 15500
+the converter's crease fit against the crease solved directly, 101 points: up to 9.06e-12 m
+edge 11197 vertices from support 0 1.50e-3 from the crease 3.66e-10 -> support 1 | edge tol 0.00000175
+converter /tmp/claude-0/-home-user/07cc0b43-8431-53bf-9c6e-c1eac6d58a3f/scratchpad/conv-125 | face fit 8.402e-9 edge fit 7.425e-9 78.2 s
+  0.00 to the exact contact 3.66e-10 | to the fitted-spine reference 5.78e-9 (along the edge 5.76e-9, across 3.66e-10) | crease angle 90.00 deg
+  0.05 to the exact contact 4.51e-9 | to the fitted-spine reference 4.52e-9 (along the edge 1.53e-10, across 4.51e-9) | crease angle 90.00 deg
+  0.10 to the exact contact 2.32e-9 | to the fitted-spine reference 2.76e-9 (along the edge 1.49e-9, across 2.32e-9) | crease angle 90.00 deg
+  0.15 to the exact contact 1.90e-9 | to the fitted-spine reference 1.93e-9 (along the edge 3.68e-10, across 1.90e-9) | crease angle 90.00 deg
+  0.20 to the exact contact 1.94e-9 | to the fitted-spine reference 1.94e-9 (along the edge 1.49e-10, across 1.94e-9) | crease angle 90.00 deg
+  0.25 to the exact contact 3.47e-10 | to the fitted-spine reference 3.60e-10 (along the edge 9.61e-11, across 3.47e-10) | crease angle 90.00 deg
+  0.30 to the exact contact 1.93e-9 | to the fitted-spine reference 1.93e-9 (along the edge 3.05e-11, across 1.93e-9) | crease angle 90.00 deg
+  0.35 to the exact contact 1.52e-9 | to the fitted-spine reference 1.52e-9 (along the edge 1.18e-11, across 1.52e-9) | crease angle 90.00 deg
+  0.40 to the exact contact 4.69e-10 | to the fitted-spine reference 4.96e-10 (along the edge 1.64e-10, across 4.68e-10) | crease angle 90.00 deg
+  0.45 to the exact contact 2.41e-9 | to the fitted-spine reference 2.41e-9 (along the edge 6.45e-11, across 2.41e-9) | crease angle 90.00 deg
+  0.50 to the exact contact 5.41e-10 | to the fitted-spine reference 4.75e-9 (along the edge 4.72e-9, across 5.41e-10) | crease angle 90.00 deg
+  0.55 to the exact contact 2.46e-9 | to the fitted-spine reference 2.46e-9 (along the edge 5.56e-11, across 2.46e-9) | crease angle 90.00 deg
+  0.60 to the exact contact 1.96e-9 | to the fitted-spine reference 2.52e-9 (along the edge 1.58e-9, across 1.96e-9) | crease angle 90.00 deg
+  0.65 to the exact contact 4.69e-10 | to the fitted-spine reference 5.10e-10 (along the edge 2.02e-10, across 4.68e-10) | crease angle 90.00 deg
+  0.70 to the exact contact 6.78e-10 | to the fitted-spine reference 6.89e-10 (along the edge 1.23e-10, across 6.77e-10) | crease angle 90.00 deg
+  0.75 to the exact contact 1.96e-10 | to the fitted-spine reference 1.20e-9 (along the edge 1.18e-9, across 1.96e-10) | crease angle 90.00 deg
+  0.80 to the exact contact 2.24e-9 | to the fitted-spine reference 2.31e-9 (along the edge 5.95e-10, across 2.24e-9) | crease angle 90.00 deg
+  0.85 to the exact contact 6.01e-10 | to the fitted-spine reference 6.38e-10 (along the edge 2.12e-10, across 6.01e-10) | crease angle 90.00 deg
+  0.90 to the exact contact 2.00e-9 | to the fitted-spine reference 3.73e-9 (along the edge 3.15e-9, across 2.00e-9) | crease angle 90.00 deg
+  0.95 to the exact contact 3.08e-10 | to the fitted-spine reference 1.70e-9 (along the edge 1.67e-9, across 3.07e-10) | crease angle 90.00 deg
+  1.00 to the exact contact 1.08e-10 | to the fitted-spine reference 1.07e-9 (along the edge 1.07e-9, across 1.07e-10) | crease angle 90.00 deg
+edge 11197: max distance to the exact contact 7.266e-9 m at 0.015; to the fitted-spine reference 7.555e-9 m at 0.490 (along 7.37e-9, across 1.65e-9)
+  solver residual up to 4.49e-17 m, foot tangency residual up to 3.07e-16 m, smallest angle between the crease surfaces 90.00 deg
+  control: vertex 0 to the exact contact 3.66e-10 m (vertex tolerance 0.0000020233283773499556); the edge's end 0.00e+0 m from the vertex, 3.66e-10 m from the exact contact
+  control: vertex 1 to the exact contact 1.08e-10 m (vertex tolerance 0.0000017501078975614545); the edge's end 0.00e+0 m from the vertex, 1.08e-10 m from the exact contact
