@@ -1,0 +1,26 @@
+--- conv-next3/src/geom/eval.js	2026-11-29 04:56:35.909770510 +0000
++++ conv-next6/src/geom/eval.js	2026-11-29 10:55:01.056470139 +0000
+@@ -218,6 +218,8 @@
+ function surfaceNormal(s,u,v){const e=surfaceEval(s,u,v);return unit(cross(e.du,e.dv));}
+ /* Parameters of the point on s nearest p. Closed form on the analytic surfaces (u in (-π, π]);
+  * otherwise sampling followed by Gauss-Newton. `near` optionally seeds the search. */
++/* How far p - e.p is from the normal: its largest component along a unit tangent, in metres. */
++function lateral(w,e){const a=norm(e.du),b=norm(e.dv);return Math.max(a?Math.abs(dot(w,e.du))/a:0,b?Math.abs(dot(w,e.dv))/b:0);}
+ function surfaceInverse(s,p,near){
+   switch(s.type){
+     case 'plane':{const q=sub(p,s.p);return {u:dot(q,s.x),v:dot(q,cross(s.n,s.x))};}
+@@ -235,6 +237,14 @@
+     case 'bspline':{let r=near?bsplineNewton(s,p,near.u,near.v):null;if(!r){const x=bsplineProject(s,p);r={u:x.u,v:x.v};}
+       const [[u0,u1],[v0,v1]]=surfaceRange(s);
+       if((!wrapsU(s)&&(r.u<=u0||r.u>=u1))||(!wrapsV(s)&&(r.v<=v0||r.v>=v1)))return bsplineNewton(s,p,r.u,r.v,true)||r;
++      // A plain foot can also stop inside the range short of a foot: next to an edge, where its
++      // Gauss-Newton steps overshoot past it and are clamped (f666f342 edge 1371's contacts, up to
++      // 1.9 degrees from tangent and 2.2e-7 m off the radius; the fit then split until it gave up at
++      // 1.57e-3 m, EXP-126). Such a point is followed on as above, and the result kept only if it is
++      // a foot and nearer.
++      const e=bsplineSurface(s,r.u,r.v),w=sub(p,e.p);
++      if(lateral(w,e)>1e-9){const q=bsplineNewton(s,p,r.u,r.v,true);if(q){const f=bsplineSurface(s,q.u,q.v),wq=sub(p,f.p);
++        if(lateral(wq,f)<=1e-9&&norm(wq)<norm(w))return q;}}
+       return r;}
+     // the nearest point on an offset and on its basis lie on one normal line: same (u, v)
+     case 'offset':{

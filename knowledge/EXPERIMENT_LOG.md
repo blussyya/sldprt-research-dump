@@ -1986,3 +1986,16 @@ its error. Fitted to the exact contact instead: 9.30e-9 and 7.27e-9 m. Change pe
 a blind check.
 
 Evidence: [2026-11-29_v0.5-EXP125.md](evidence/2026-11-29_v0.5-EXP125.md).
+
+## EXP-126 — A plain foot that stopped short of a foot (head_face edge 1371)
+
+EXP-123's narrowed away step made head_face's worst edge 1.57e-3 m (main 9.76e-5 m). The profile
+names edge 1371, a contact edge of blend face 2664: near the support's range edge, Gauss-Newton steps
+overshoot past it, are clamped, get no away step, and end inside the range short of a foot, up to
+1.9 degrees from tangent; the fit made 101,711 foot calls in 954 s. `surfaceInverse` now follows a
+B-surface foot more than 1e-9 m from the normal on with the free Newton, as it already did for a foot
+on the range edge, keeping the result if it is a foot and nearer. Edge 1371 7.68e-9 m in 59 s; faces
+2664 and 13194 to their spine's 6.645e-8 m, 44 to 47 s (main 1.03e-4 m); `npm test` passes. Sweep
+running.
+
+Evidence: [2026-11-29_v0.5-EXP126.md](evidence/2026-11-29_v0.5-EXP126.md).
