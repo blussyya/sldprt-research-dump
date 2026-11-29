@@ -50,8 +50,13 @@ function creaseAt(g,T){let Y=g,a,b;
     const D=mul(add(add(mul(c0,F[0]),mul(c1,F[1])),mul(c2,F[2])),-1/det);Y=add(Y,D);if(norm(D)<1e-17)break;}
   a=footOf(SA,Y);b=footOf(SB,Y);
   return {Y,miss:Math.max(Math.abs(a.d),Math.abs(b.d)),t:unit(cross(a.n,b.n)),angle:Math.acos(Math.min(1,Math.abs(dot(a.n,b.n))))*180/Math.PI};}
-// nearest crease point to C: the crease point in the plane normal to the crease's own tangent there
-function creaseNearest(C,T){let x=creaseAt(C,T);for(let i=0;i<8;i++){const y=creaseAt(C,x.t);if(dist(y.Y,x.Y)<1e-16){x=y;break;}x=y;}return x;}
+// nearest crease point to C, for support 0's ball centres: on the converter's own fit of the crease
+// (spineOf at 1e-10), which is first checked here against the crease solved directly. (Solving the
+// nearest point directly inside the contact's Newton took over 2 hours for one boundary row.)
+const creaseFit=Fit.spineOf(crease,1e-10).curve;let ct;
+{const [a,b]=G.curveRange(creaseFit);let w=0;for(let i=0;i<=100;i++){const t=a+(b-a)*i/100,X=G.curvePoint(creaseFit,t),x=creaseAt(X,unit(G.curveTangent(creaseFit,t)));w=Math.max(w,dist(X,x.Y));}
+ console.log('the converter\'s crease fit against the crease solved directly, 101 points: up to',w.toExponential(2),'m');}
+function creaseNearest(C){const r=G.curveProject(creaseFit,C,ct);ct=r.t;return {Y:G.curvePoint(creaseFit,r.t)};}
 
 const e=M.edges.get(eid);let c=e.curve;if(c.type==='trimmed')c=c.basis;
 const P=e.v.map(v=>M.vertices.get(v).p);
@@ -67,7 +72,7 @@ console.log('converter',CONV,'| face fit',R.error.toExponential(3),'edge fit',re
 // support 0: (u, v) on 15506's normal line, Newton on [|15478(u,v) - crease| - r, (15507(u,v) - X).T]
 let uv=null;
 function exact0(X,T){if(!uv){const f=seedFoot(S0,X);uv={u:f.u,v:f.v};}let {u,v}=uv;
-  const F=(u,v)=>{const C=G.surfaceEval(O0,u,v).p,y=creaseNearest(C,T);return [dist(C,y.Y)-r,dot(sub(G.surfaceEval(S0,u,v).p,X),T)];};
+  const F=(u,v)=>{const C=G.surfaceEval(O0,u,v).p,y=creaseNearest(C);return [dist(C,y.Y)-r,dot(sub(G.surfaceEval(S0,u,v).p,X),T)];};
   let g=F(u,v);const h=1e-8;
   for(let it=0;it<40;it++){const gu=F(u+h,v),gv=F(u,v+h),a=(gu[0]-g[0])/h,b=(gv[0]-g[0])/h,cc=(gu[1]-g[1])/h,d=(gv[1]-g[1])/h,det=a*d-b*cc;
     const du=-(d*g[0]-b*g[1])/det,dv=-(a*g[1]-cc*g[0])/det;u+=du;v+=dv;g=F(u,v);if(Math.abs(du)+Math.abs(dv)<1e-15)break;}
