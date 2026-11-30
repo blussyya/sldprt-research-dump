@@ -116,11 +116,10 @@ These come from the user and override any habit that conflicts with them.
 - 132 resolve with every fit within 1e-8 m (`scripts/EXP126/sweep-next6.txt`, converter ddbfd8f).
   Over the bar:
   - `f666f342` (head_face): curves 9.76e-5 m on three blend-to-blend diagonal SP_CURVEs (NQ-076);
-    surfaces reported 6.65e-8 m. Blend faces 2664 and 13194 were 1.03e-4 m until EXP-123 and
-    EXP-126 fixed the plain B-surface foot. Radially they are now within 9.8e-9 m, but their
-    boundary rows slide along the arc by 1.8e-7 m inside the face, which the fit's radial check
-    can't see (EXP-127); the reported 6.65e-8 m is the spine near its T limit, outside the face.
-    These refuse exact STEP.
+    surfaces 1.09e-7 m. Blend faces 2664 and 13194 were 1.03e-4 m until EXP-123 and EXP-126 fixed
+    the plain B-surface foot; since EXP-127 the fit also checks its boundary rows across the
+    contact curve. They are within 8.7e-9 m except within about 2.3 µm of the spine's T limit,
+    where the fitted spine doubles back (NQ-065's kind of problem). These refuse exact STEP.
   - `3c4752f1`: 2.53e-8 m, two plane × blend edges where the blend touches the plane; the curves
     are right, the number scores the undetermined 30 nm next to a touching vertex (EXP-120).
   - `82981f2a`: surfaces 1.54e-8 m, four blends whose spines run to a T limit. Within a few tenths
@@ -136,7 +135,7 @@ These come from the user and override any habit that conflicts with them.
   3.59e-8 to 9.91e-9 m, EXP-125), and a fin's sense includes its trimmed basis's (EXP-124). Blind
   checks of EXP-123, 125 and 126 held the edges and corrected two claims (EXP-126).
 - The converter's `main` has all of this (`dev` is merged and deleted; work goes straight to
-  `main` now). The tests pass: 86, 2 skipped (2026-11-29, 7c6e777).
+  `main` now). The tests pass: 86, 2 skipped (2026-11-30, 78cfd94).
 - Every experiment through EXP-112 has had its blind prove and disprove checks, and the format
   pages carry the results. The checks of 2026-11-23 corrected EXP-099 (994 records without an
   id block, not 56), EXP-105 (its 1e-9 m bar was below float32 rounding) and EXP-110 (+128 isn't
@@ -186,8 +185,8 @@ Part files first; assemblies and drawings wait until these are done (the user's 
    checked.
 5. ~~NQ-069~~: head_face resolves (EXP-119). Left over the bar: NQ-076 (Parasolid's blend u and
    three diagonal edges), NQ-077 (the spine of faces 2664 and 13194 at 6.6e-8 m, six intersection
-   edges, a 1.83e-5 m edge gap). First: EXP-127, a boundary-row check in `blendSurface` (faces
-   2664 and 13194's rows are 1.8e-7 m off).
+   edges, a 1.83e-5 m edge gap). EXP-127's row check is in (78cfd94); it still needs its blind
+   check. The T end of faces 2664 and 13194's spine goes with NQ-065.
 6. Vertices 0.1 to 1 mm off thread and degree-1 surfaces, inside the knot range, in 5 parts
    (`d799e9a3`, `073482d3`, `0d68d32d`, `db8a97e2`, `f0b9a118`).
 7. NQ-070: partly answered by EXP-119 (the spring 50 to 8 s); `3c4752f1`, `0d68d32d`, `d799e9a3`

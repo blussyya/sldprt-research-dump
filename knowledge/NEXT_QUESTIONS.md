@@ -79,8 +79,8 @@ research history; its old `Active` and `Ready` labels are not the current priori
 | NQ-074 | Name the low 16 bits of bounds word +100 (they group faces by feature) and find how the cone cosine is computed. |
 | NQ-075 | Find where the display's ids part from the native node ids in `f666f342` (0, −1, +1) and head_back 2013 (0 to −44); check offset 82 of the legacy tail as the face id in every pre-2014 file. |
 | NQ-076 | Decode Parasolid's blend u (v's start is the spine sense, EXP-121), then map head_face's three diagonal blend-to-blend edges. |
-| NQ-078 | Answered by EXP-125 (11180 is 9.65e-9 m; blend 15483's rows are inside the bar; contact edges inherited the row's error, fixed in e67a7d4). The row check inside `blendSurface` is now EXP-127: faces 2664 and 13194's rows are 1.8e-7 m off along the arc (EXP-126's blind check). |
-| NQ-077 | The two blend surfaces report 6.65e-8 m with EXP-123 and EXP-126 (converter ddbfd8f); radially they are 9.8e-9 m, but their rows slide along the arc by 1.8e-7 m (EXP-127), and the 6.65e-8 m is the spine near its T limit, outside the face; left: six intersection edges at 1e-8 to 1.2e-7 m, and the 1.83e-5 m edge gap. |
+| NQ-078 | Answered by EXP-125 (11180 is 9.65e-9 m; blend 15483's rows are inside the bar; contact edges inherited the row's error, fixed in e67a7d4). The row check inside `blendSurface` is EXP-127 (converter 78cfd94): faces 2664 and 13194's rows were up to 5.8e-7 m across the contact, now 8.7e-9 m except within about 2.3 µm of the T limit. |
+| NQ-077 | The two blend surfaces are within 9.8e-9 m radially and their rows within 8.7e-9 m (EXP-123, 126, 127; converter 78cfd94), except within about 2.3 µm of the spine's T limit, where the fitted spine doubles back and they report 1.09e-7 m; left: that T end, six intersection edges at 1e-8 to 1.2e-7 m, and the 1.83e-5 m edge gap. |
 
 | Blocked on a discriminating file or SolidWorks save | Needed input |
 |---|---|

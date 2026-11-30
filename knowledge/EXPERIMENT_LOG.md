@@ -2006,3 +2006,17 @@ so EXP-123's evidence for the corner rule was the old foot landing on a fold (co
 converter 1065122).
 
 Evidence: [2026-11-29_v0.5-EXP126.md](evidence/2026-11-29_v0.5-EXP126.md).
+
+## EXP-127 — A fitted blend's boundary rows, checked across the contact curve
+
+`blendSurface` measured its fit only by the distance from the pipe round its spine, so a row that
+slides along the arc off the contact passed. head_face face 2664's rows were 9.8e-9 m from the pipe
+and up to 5.8e-7 m across the exact contact curve (found by EXP-126's blind check). The fit now also
+measures each row point across its support's contact curve: 8.7e-9 m from spine t 5e-4 on. A first
+version measured the distance from the contact at the row's station, which counts a row running
+ahead along the curve and didn't converge on face 13093 (4.95e-8 m); across the curve it fits to
+9.45e-9 m. Within about 2.3 µm of the T limit the fitted spine doubles back and the rows stay up to
+6.7e-8 m off, so head_face reports 1.09e-7 m instead of 6.65e-8 m. Sweep: nothing else over the
+bar. Converter 78cfd94. No blind check yet.
+
+Evidence: [2026-11-30_v0.5-EXP127.md](evidence/2026-11-30_v0.5-EXP127.md).
