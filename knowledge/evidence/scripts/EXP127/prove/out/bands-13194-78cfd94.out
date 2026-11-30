@@ -1,0 +1,21 @@
+fit 78cfd94 face 13194: reported error 1.091e-7 m
+  row v=0 all: 3077 samples, max 1.028e-6 m at t=0.000e+0 (fitted spine point 0.000e+0 m from T), over 1e-8: 196
+  row v=0 u <= 0.9705 (inside the face's vertices): 2654 samples, max 1.028e-6 m at t=0.000e+0 (fitted spine point 0.000e+0 m from T), over 1e-8: 196
+  row v=0 u > 0.9705 (past the face's far vertex): 423 samples, max 4.463e-9 m at t=7.027e-1 (fitted spine point 2.999e-3 m from T), over 1e-8: 0
+  row v=0 t >= 5e-4 and u <= 0.9705: 2465 samples, max 1.499e-7 m at t=5.023e-4 (fitted spine point 2.224e-6 m from T), over 1e-8: 7
+  row v=0 t < 5e-4: 189 samples, max 1.028e-6 m at t=0.000e+0 (fitted spine point 0.000e+0 m from T), over 1e-8: 189
+  row v=0 t >= 5e-4: 2888 samples, max 1.499e-7 m at t=5.023e-4 (fitted spine point 2.224e-6 m from T), over 1e-8: 7
+  row v=0 fitted spine point <= 2.3 um from T: 56 samples, max 1.028e-6 m at t=0.000e+0 (fitted spine point 0.000e+0 m from T), over 1e-8: 48
+  row v=0 fitted spine point > 2.3 um from T: 3021 samples, max 6.635e-7 m at t=2.894e-4 (fitted spine point 2.390e-6 m from T), over 1e-8: 148
+  row v=0: last sample over 1e-8 at t=7.019e-1 (fitted spine point 2.996e-3 m from T); all samples after it under the bar
+  row v=1 all: 3077 samples, max 9.463e-7 m at t=0.000e+0 (fitted spine point 0.000e+0 m from T), over 1e-8: 194
+  row v=1 u <= 0.9705 (inside the face's vertices): 2654 samples, max 9.463e-7 m at t=0.000e+0 (fitted spine point 0.000e+0 m from T), over 1e-8: 194
+  row v=1 u > 0.9705 (past the face's far vertex): 423 samples, max 4.845e-9 m at t=7.099e-1 (fitted spine point 3.025e-3 m from T), over 1e-8: 0
+  row v=1 t >= 5e-4 and u <= 0.9705: 2465 samples, max 1.543e-7 m at t=5.023e-4 (fitted spine point 2.224e-6 m from T), over 1e-8: 5
+  row v=1 t < 5e-4: 189 samples, max 9.463e-7 m at t=0.000e+0 (fitted spine point 0.000e+0 m from T), over 1e-8: 189
+  row v=1 t >= 5e-4: 2888 samples, max 1.543e-7 m at t=5.023e-4 (fitted spine point 2.224e-6 m from T), over 1e-8: 5
+  row v=1 fitted spine point <= 2.3 um from T: 56 samples, max 9.463e-7 m at t=0.000e+0 (fitted spine point 0.000e+0 m from T), over 1e-8: 48
+  row v=1 fitted spine point > 2.3 um from T: 3021 samples, max 6.856e-7 m at t=2.872e-4 (fitted spine point 2.388e-6 m from T), over 1e-8: 146
+  row v=1: last sample over 1e-8 at t=5.406e-4 (fitted spine point 2.205e-6 m from T); all samples after it under the bar
+  radial, t < 5e-4: 475 samples, max 5.607e-10 m at t=0.000e+0 v=0, over 1e-8: 0
+  radial, t >= 5e-4: 7220 samples, max 8.343e-11 m at t=7.018e-1 v=0, over 1e-8: 0

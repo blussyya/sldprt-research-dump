@@ -1,0 +1,6 @@
+support 0: converter foot of T at (0.008672, 149.497915): |T-F| - r -1.678e-11, sideways 6.27e-17, (T-F).n - a -1.678e-11
+support 1: converter foot of T at (0.991274, 0.862819): |T-F| - r 1.679e-11, sideways 1.99e-17, (T-F).n - a 1.679e-11
+own system at the converter feet: |c0 - c1| = 3.357e-11 centre from support 0 to T 1.678e-11
+plane through T normal 1,0,0: res 3.6e-11, |c - T| 1.678e-11, normals angle 0.000e+0, to marched spine 2.205e-6
+plane through T normal 0,1,0: res 3.4e-11, |c - T| 1.678e-11, normals angle 0.000e+0, to marched spine 2.205e-6
+plane through T normal 0,0,1: res 3.5e-11, |c - T| 1.678e-11, normals angle 0.000e+0, to marched spine 2.205e-6

@@ -1,0 +1,26 @@
+evaluator: bspline 4590 max point diff 0.00e+0 m; max rel derivative diff 0.00e+0
+evaluator: bspline 4589 max point diff 0.00e+0 m; max rel derivative diff 0.00e+0
+evaluator: bspline 15909 max point diff 0.00e+0 m; max rel derivative diff 0.00e+0
+evaluator: bspline 15910 max point diff 0.00e+0 m; max rel derivative diff 0.00e+0
+evaluator: bspline 15506 max point diff 0.00e+0 m; max rel derivative diff 0.00e+0
+evaluator: bspline 15923 max point diff 0.00e+0 m; max rel derivative diff 0.00e+0
+evaluator: bspline 15500 max point diff 0.00e+0 m; max rel derivative diff 2.32e-15
+15506 and 15923 identical data: true
+FACE 2664 supports 4590,4589 spine offsets 4583(4589 d 0.002),4582(4590 d 0.002)
+ spine chart on bspline 4590 signed d (natural normal): 2.000000000 2.000000000 2.000000000 2.000000000 2.000000000 2.000000000 2.000000000 mm; |d-(NaN)| max NaN side max 3.67e-17 param out-of-range 2.15e+0
+ spine chart on bspline 4589 signed d (natural normal): 2.000000000 2.000000000 2.000000000 2.000000000 2.000000000 2.000000000 2.000000000 mm; |d-(NaN)| max NaN side max 9.12e-17 param out-of-range 2.25e+0
+ spine limit T signed d 1.999999983222, 2.000000016787 mm; normals dot 1.000000000000000
+ spine limit L signed d 2.000000000000, 2.000000000000 mm; normals dot 0.987467164901805
+ edge 1364 chart (14 pts, boundary 1) on bspline 4590 signed d (natural normal): 0.000000000 0.000000000 0.000000000 0.000000000 0.000000000 -0.000000000 -0.000000000 0.000000000 0.000000000 0.000000000 0.000000000 -0.000000000 0.000000000 -0.000000000 mm; |d-(0)| max 2.50e-15 side max 9.56e-18 param out-of-range 2.15e+0
+ edge 1371 chart (6 pts, boundary 0) on bspline 4589 signed d (natural normal): 0.000000000 0.000000000 0.000000000 0.000000000 0.000000000 -0.000000000 mm; |d-(0)| max 3.46e-17 side max 1.31e-17 param out-of-range 2.25e+0
+FACE 13194 supports 15909,15910 spine offsets 15902(15910 d 0.002),15903(15909 d 0.002)
+ spine chart on bspline 15909 signed d (natural normal): -2.000000000 -2.000000000 -2.000000000 -2.000000000 -2.000000000 -2.000000000 -2.000000000 mm; |d-(NaN)| max NaN side max 9.12e-17 param out-of-range 2.25e+0
+ spine chart on bspline 15910 signed d (natural normal): -2.000000000 -2.000000000 -2.000000000 -2.000000000 -2.000000000 -2.000000000 -2.000000000 mm; |d-(NaN)| max NaN side max 3.67e-17 param out-of-range 2.15e+0
+ spine limit T signed d -2.000000016787, -1.999999983222 mm; normals dot 1.000000000000000
+ spine limit L signed d -2.000000000000, -2.000000000000 mm; normals dot 0.987467164901805
+ edge 11204 chart (14 pts, boundary 0) on bspline 15910 signed d (natural normal): -0.000000000 -0.000000000 -0.000000000 -0.000000000 -0.000000000 0.000000000 0.000000000 -0.000000000 -0.000000000 -0.000000000 0.000000000 0.000000000 -0.000000000 0.000000000 mm; |d-(0)| max 2.50e-15 side max 9.56e-18 param out-of-range 2.15e+0
+ edge 11205 chart (6 pts, boundary 1) on bspline 15909 signed d (natural normal): -0.000000000 -0.000000000 -0.000000000 -0.000000000 -0.000000000 0.000000000 mm; |d-(0)| max 3.46e-17 side max 1.31e-17 param out-of-range 2.25e+0
+FACE 13093 support0 offset -0.0035 of 15506 ; support1 crease blend 15482 range [ 0, 0 ]
+ spine 16794 chart on bspline 15506 signed d (natural normal): 1.500000000 1.500000000 1.500000000 1.500000000 1.500000000 1.500000000 1.500000000 1.500000000 1.500000000 mm; |d-(NaN)| max NaN side max 1.43e-17 param out-of-range 1.00e-7
+ crease 16795 chart on bspline 15923 signed d (natural normal): 2.000000000 2.000000000 2.000000000 2.000000000 2.000000000 2.000000000 2.000000000 2.000000000 2.000000000 2.000000000 2.000000000 mm; |d-(NaN)| max NaN side max 1.18e-17 param out-of-range 5.52e-2
+ crease 16795 chart on bspline 15500 signed d (natural normal): -0.000000000 0.000000000 0.000000000 0.000000000 0.000000000 -0.000000000 0.000000000 -0.000000000 0.000000000 0.000000000 -0.000000000 mm; |d-(0)| max 4.52e-17 side max 4.88e-17 param out-of-range 3.94e-1

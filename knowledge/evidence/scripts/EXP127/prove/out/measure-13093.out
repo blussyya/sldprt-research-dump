@@ -1,0 +1,26 @@
+FACE 13093: exact table 3753 stations, 0.6 s; stops: - / -; max residual 1.102e-16 m
+CONTROLS
+  spine chart points inside the table: 2/9, max distance to exact spine 2.563e-17 m
+  crease chart points (11) to the own crease solver: max 4.919e-17 m
+  spine table's crease contacts re-solved on the crease alone (plane normal to the crease): max 5.656e-17 m
+  table: |centre-contact| - r over 50 stations: max 1.908e-17 m
+  synthetic points 1e-9..5.8e-7 m off a contact curve (across in the surface and along the normal): worst relative error 7.694e-8
+  synthetic point 1e-8 m along a contact curve: worst measured 1.346e-15 m (want ~0)
+  synthetic points r+1e-9..1e-7 m from the spine (stations over 0.1 mm from any T point): worst relative radial error 4.259e-8
+  own evaluator vs converter's on the fitted surfaces: max 0.000e+0 m
+
+FIT 78cfd94 face 13093: reported error 9.451e-9 m; 31 x 3 control points, 28 u spans; 2276 u samples
+ row v=0 -> exact contact 0: max 8.938e-9 m at u=5.330e-1 (exact station Infinity m from T); over 1e-8: 0/2276; vs the other contact: min 2.423e-3 m
+   other way (exact contact points to the row): 3741 stations inside the u range, max 8.938e-9 m at u=5.329e-1 (Infinity m from T), over 1e-8: 0
+ row v=1 -> exact contact 1: max 9.491e-9 m at u=5.330e-1 (exact station Infinity m from T); over 1e-8: 0/2276; vs the other contact: min 2.423e-3 m
+   other way (exact contact points to the row): 3741 stations inside the u range, max 9.491e-9 m at u=5.329e-1 (Infinity m from T), over 1e-8: 0
+ radial |dist to exact spine - r|: 5690 samples, max 7.987e-9 m at u=5.315e-1 v=0 (Infinity m from T); over 1e-8: 0
+
+FIT 7c6e777 face 13093: reported error 7.032e-9 m; 29 x 3 control points, 26 u spans; 2256 u samples
+ row v=0 -> exact contact 0: max 8.806e-9 m at u=5.335e-1 (exact station Infinity m from T); over 1e-8: 0/2256; vs the other contact: min 2.423e-3 m
+   other way (exact contact points to the row): 3741 stations inside the u range, max 8.806e-9 m at u=5.335e-1 (Infinity m from T), over 1e-8: 0
+ row v=1 -> exact contact 1: max 9.367e-9 m at u=5.330e-1 (exact station Infinity m from T); over 1e-8: 0/2256; vs the other contact: min 2.423e-3 m
+   other way (exact contact points to the row): 3741 stations inside the u range, max 9.367e-9 m at u=5.332e-1 (Infinity m from T), over 1e-8: 0
+ radial |dist to exact spine - r|: 5640 samples, max 7.088e-9 m at u=5.310e-1 v=0 (Infinity m from T); over 1e-8: 0
+
+largest station residual in the refinement 1.097e-16 m; seconds 470.522

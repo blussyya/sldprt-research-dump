@@ -1,0 +1,9 @@
+dense polyline: stations 861 s 4.560000e-3 .. 4.576276e-3 max spacing 1.13e-8 1.09e-8
+row v=0: 60 points in range; measure.js max 9.463e-7, polyline max 9.463e-7, largest disagreement 4.67e-12 (u 4.217e-6: 9.084e-7 vs 9.084e-7)
+row v=1: 60 points in range; measure.js max 1.029e-6, polyline max 1.028e-6, largest disagreement 1.24e-9 (u 4.217e-10: 1.029e-6 vs 1.028e-6)
+positive control: support 0 contact points pushed 5e-9 across measure within 0.000% by the polyline
+positive control: support 1 contact points pushed 5e-9 across measure within 0.001% by the polyline
+positive control: support 0 contact points pushed 1e-7 across measure within 0.000% by the polyline
+positive control: support 1 contact points pushed 1e-7 across measure within 0.001% by the polyline
+positive control: support 0 contact points pushed 1e-6 across measure within 0.000% by the polyline
+positive control: support 1 contact points pushed 1e-6 across measure within 1.275% by the polyline

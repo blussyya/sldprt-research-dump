@@ -1,0 +1,27 @@
+(a) own vs converter evaluator on 3 B-surfaces: max point diff 0.00e+0 m, max rel derivative diff 1.02e-13
+(b) chart 0 d0=-2.000000e-3 crease
+(b) chart 1 d0=-2.000000e-3 crease
+(b) chart 2 d0=-2.000000e-3 crease
+(b) chart 3 d0=-2.000000e-3 crease
+(b) chart 4 d0=-2.000000e-3 crease
+(b) chart 5 d0=-2.000000e-3 crease
+(b) chart 6 d0=-2.000000e-3 crease
+(b) chart 7 d0=-2.000000e-3 crease
+(b) chart 8 d0=-2.000000e-3 crease
+offset signs a = [ -0.002, null ]
+limit L hvec [[-0.06474871453529596,0.04760925076236216,-0.009502515142018905]]
+   point -0.064748715,0.047609251,-0.009502515 d0-a=1.735e-17 n0=0.997341,-0.062273,0.037859 
+limit L hvec [[0.0099223717739964,-0.014514889895455348,0.005598791688821237]]
+   point 0.009922372,-0.014514890,0.005598792 d0-a=2.602e-18 n0=-0.058722,0.994694,0.084472 
+(c) chart 0 res 2.50e-17 it 6 |c-chart| 4.235e-17 |P0-P1| 2.437e-3 |c-P0|-r -4.34e-19 |c-P1|-r 1.21e-17 OUT
+(c) chart 1 res 1.81e-17 it 9 |c-chart| 1.573e-17 |P0-P1| 2.433e-3 |c-P0|-r 4.34e-18 |c-P1|-r -8.67e-18 
+(c) chart 2 res 1.17e-17 it 9 |c-chart| 3.469e-18 |P0-P1| 2.427e-3 |c-P0|-r 8.67e-19 |c-P1|-r -5.64e-18 
+(c) chart 3 res 1.18e-18 it 5 |c-chart| 1.022e-17 |P0-P1| 2.421e-3 |c-P0|-r 8.67e-19 |c-P1|-r -4.34e-19 OUT
+(c) chart 4 res 2.24e-17 it 5 |c-chart| 2.153e-17 |P0-P1| 2.422e-3 |c-P0|-r -2.17e-18 |c-P1|-r 1.30e-18 OUT
+(c) chart 5 res 9.38e-18 it 10 |c-chart| 5.899e-18 |P0-P1| 2.427e-3 |c-P0|-r 8.67e-19 |c-P1|-r 8.67e-19 OUT
+(c) chart 6 res 9.85e-18 it 6 |c-chart| 8.498e-18 |P0-P1| 2.432e-3 |c-P0|-r -4.34e-19 |c-P1|-r -1.73e-18 
+(c) chart 7 res 9.45e-18 it 1 |c-chart| 1.735e-18 |P0-P1| 2.439e-3 |c-P0|-r 0.00e+0 |c-P1|-r 5.20e-18 OUT
+(d) own vs converter extension past the knot range: max point diff 3.10e-17 m, rel derivative diff 2.64e-13
+(e) crease 15482 chart 0 of 11 dA -3.78e-18 dC -3.99e-17 OUT
+(e) crease 15482 chart 5 of 11 dA 1.93e-17 dC -2.35e-18 OUT
+(e) crease 15482 chart 10 of 11 dA -2.82e-17 dC -2.18e-17 OUT

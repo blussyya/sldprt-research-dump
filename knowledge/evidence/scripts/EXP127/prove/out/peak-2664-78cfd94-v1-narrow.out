@@ -1,0 +1,6 @@
+exact polyline: 5839 stations, max spacing 5.26e-9 m, max residual 1.3e-16
+row v=1, u 0.9688..0.97: row to exact contact curve max 1.0355e-8 m at u=0.969346; exact contact curve to row max 1.0355e-8 m at u=0.969345
+  station at the row-to-curve maximum: unknowns (0.98822804, 149.53548445, 0.00130330, 0.86354924) [u0,v0 on support 0; u1,v1 on support 1]
+  support 1 (node 4589) range u 0..1 v 0.8629748195338341..0.9968201132618832
+  the exact contact curve crosses the support's knot range boundary at u=0.970000 of the row (support params -0.00000244, 0.86354961)
+  profile (u: distance): 0.9688:8.92e-10 0.9689:3.05e-9 0.9690:5.36e-9 0.9691:7.53e-9 0.9692:9.26e-9 0.9693:1.02e-8 0.9694:1.02e-8 0.9695:8.76e-9 0.9696:5.72e-9 0.9697:1.33e-9 0.9698:3.30e-9 0.9699:6.99e-9 0.9700:8.56e-9

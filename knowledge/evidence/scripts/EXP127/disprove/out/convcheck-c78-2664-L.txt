@@ -1,0 +1,5 @@
+row v=0: converter's measure max 1.78e-8 (radial 5.55e-12, across 1.78e-8) at u 9.805e-1, where the exact measure says 2.74e-10
+   u > 0.01: converter max 1.78e-8, exact max 4.85e-9
+row v=1: converter's measure max 1.96e-8 (radial 1.00e-11, across 1.96e-8) at u 9.706e-1, where the exact measure says 4.84e-11
+   at the worst exact point (u 9.693e-1, exact 1.04e-8) the converter's measure gives 1.03e-8; exact > 1e-8 at 8 points, converter > 1e-8 at 9
+   u > 0.01: converter max 1.96e-8, exact max 1.04e-8

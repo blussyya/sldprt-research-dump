@@ -1,0 +1,30 @@
+FACE 2664: exact table 7335 stations, 1.9 s; stops: - / -; max residual 1.526e-16 m
+  table starts at the exact spine's closest approach to the T point: 2.205e-6 m
+CONTROLS
+  spine chart points inside the table: 5/7, max distance to exact spine 3.464e-15 m
+  edge 1364 chart (contact with support 0, node 4590): 14/14 inside the table, max distance to exact contact 5.657e-14 m; at the table end: none
+  edge 1371 chart (contact with support 1, node 4589): 6/6 inside the table, max distance to exact contact 2.493e-13 m; at the table end: none
+  synthetic points 1e-9..5.8e-7 m off a contact curve (across in the surface and along the normal): worst relative error 1.697e-4
+  synthetic point 1e-8 m along a contact curve: worst measured 2.057e-11 m (want ~0)
+  synthetic points r+1e-9..1e-7 m from the spine (stations over 0.1 mm from any T point): worst relative radial error 3.128e-9
+  own evaluator vs converter's on the fitted surfaces: max 0.000e+0 m
+
+FIT 7c6e777 face 2664: reported error 6.645e-8 m; 30 x 3 control points, 27 u spans; 2233 u samples
+ row v=0 -> exact contact 0: max 1.614e-6 m at u=9.795e-1 (exact station 3.026e-3 m from T); over 1e-8: 271/2233; vs the other contact: min 5.158e-7 m
+    stations 2.300e-6..5.000e-6 m from T: 27 samples, max 9.463e-7 m at u=0.000e+0, over 1e-8: 27
+    stations 5.000e-6..2.000e-5 m from T: 13 samples, max 4.402e-7 m at u=1.500e-3, over 1e-8: 13
+    stations 2.000e-5..1.000e-4 m from T: 48 samples, max 1.086e-7 m at u=6.500e-3, over 1e-8: 48
+    stations 1.000e-4..Infinity m from T: 2145 samples, max 1.614e-6 m at u=9.795e-1, over 1e-8: 183
+    over the bar, u range: 0.000e+0..9.995e-1
+   other way (exact contact points to the row): 7308 stations inside the u range, max 1.767e-6 m at u=9.792e-1 (3.025e-3 m from T), over 1e-8: 5817
+ row v=1 -> exact contact 1: max 1.028e-6 m at u=0.000e+0 (exact station 3.550e-6 m from T); over 1e-8: 281/2233; vs the other contact: min 2.545e-8 m
+    stations 2.300e-6..5.000e-6 m from T: 27 samples, max 1.028e-6 m at u=0.000e+0, over 1e-8: 27
+    stations 5.000e-6..2.000e-5 m from T: 13 samples, max 4.655e-7 m at u=1.500e-3, over 1e-8: 13
+    stations 2.000e-5..1.000e-4 m from T: 48 samples, max 1.123e-7 m at u=6.500e-3, over 1e-8: 48
+    stations 1.000e-4..Infinity m from T: 2145 samples, max 1.826e-7 m at u=9.656e-1, over 1e-8: 193
+    over the bar, u range: 0.000e+0..9.995e-1
+   other way (exact contact points to the row): 7308 stations inside the u range, max 1.555e-6 m at u=6.715e-4 (2.205e-6 m from T), over 1e-8: 5819
+ radial |dist to exact spine - r|: 5585 samples, max 9.760e-9 m at u=9.650e-1 v=1 (2.979e-3 m from T); over 1e-8: 0
+
+largest station residual in the refinement 5.958e-13 m; seconds 224.521
+exit 0

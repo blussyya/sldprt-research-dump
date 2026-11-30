@@ -1,0 +1,35 @@
+face 13194 fit fit-c78-13194.json reported error 1.0913826277777305e-7 spine fit error 6.645300868601635e-8 uRange [ 0, 0.7240125865952269 ]
+T end of the exact spine: station 424 s 4.5762759e-3 |c-T| 2.205e-6 normals angle 3.045e-5 |P0-P1| 6.090e-8
+vertex 12092 station 385 s 4.573016e-3 off the contact curves 1.143e-5 tolerance 0.000020157565981838704
+vertex 12093 station 78 s 1.362182e-3 off the contact curves 3.056e-5 tolerance 0.00005670951449354258
+control: own vs converter evaluation of the fitted surface, max 0.00e+0 m
+vertex 12092 station s 4.5730160e-3 is at u 1.7290e-3 / 1.7290e-3 on rows 0 / 1
+vertex 12093 station s 1.3621825e-3 is at u 9.7026e-1 / 9.7028e-1 on rows 0 / 1
+row v=0 between the vertices' u [1.7290e-3, 9.7026e-1]: n 4132, max 9.86e-9 at u 9.6925e-1, over 1e-8: 0; outside: n 1171, max 1.03e-6 at u 4.2170e-10, over 1e-8: 204
+row v=1 between the vertices' u [1.7290e-3, 9.7026e-1]: n 4132, max 4.93e-9 at u 2.1200e-1, over 1e-8: 0; outside: n 1171, max 9.46e-7 at u 0.0000e+0, over 1e-8: 204
+row v=0: 5303 points; max d 1.03e-6, in face 9.86e-9, margin 1.03e-6; over 1e-8: 204; clamped at T: 121; max |along| 7.46e-8; max solver res 1.55e-16
+   arc to the exact T end in [0.00e+0,2.30e-6): n 345, max d 1.03e-6 (normal 4.47e-10, in-surface 1.03e-6, along -7.46e-8) at u 4.217e-10, over 1e-8: 204
+   arc to the exact T end in [2.30e-6,5.00e-6): n 165, max d 6.56e-11 (normal 2.63e-15, in-surface 6.56e-11, along -1.16e-14) at u 1.850e-3, over 1e-8: 0
+   arc to the exact T end in [5.00e-6,2.00e-5): n 170, max d 5.10e-11 (normal 2.73e-15, in-surface 5.10e-11, along -1.52e-14) at u 2.695e-3, over 1e-8: 0
+   arc to the exact T end in [2.00e-5,1.00e-4): n 97, max d 2.40e-10 (normal -7.02e-15, in-surface 2.40e-10, along 2.15e-15) at u 2.325e-2, over 1e-8: 0
+   arc to the exact T end in [1.00e-4,1.00e+0): n 4526, max d 9.86e-9 (normal 8.44e-11, in-surface 9.86e-9, along -4.65e-16) at u 9.692e-1, over 1e-8: 0
+   |c-T| (euclidean) in [0.00e+0,2.30e-6): n 163, max d 6.44e-7 (normal 1.78e-11, in-surface 6.82e-8, along 6.40e-7) at u 4.000e-4, over 1e-8: 132
+   |c-T| (euclidean) in [2.30e-6,5.00e-6): n 266, max d 1.03e-6 (normal 4.47e-10, in-surface 1.03e-6, along -7.46e-8) at u 4.217e-10, over 1e-8: 72
+   |c-T| (euclidean) in [5.00e-6,2.00e-5): n 249, max d 6.55e-11 (normal 2.63e-15, in-surface 6.55e-11, along -3.90e-14) at u 1.855e-3, over 1e-8: 0
+   |c-T| (euclidean) in [2.00e-5,1.00e-4): n 98, max d 2.40e-10 (normal -7.02e-15, in-surface 2.40e-10, along 2.15e-15) at u 2.325e-2, over 1e-8: 0
+   |c-T| (euclidean) in [1.00e-4,1.00e+0): n 4527, max d 9.86e-9 (normal 8.44e-11, in-surface 9.86e-9, along -4.65e-16) at u 9.692e-1, over 1e-8: 0
+   contact -> row: 358 stations, max 3.84e-9 at s 3.879470e-3 |c-T| 6.96e-4; over 1e-8: 0; max with |c-T| > 2.3e-6: 3.84e-9
+row v=1: 5303 points; max d 9.46e-7, in face 4.93e-9, margin 9.46e-7; over 1e-8: 204; clamped at T: 123; max |along| 4.98e-9; max solver res 1.29e-16
+   arc to the exact T end in [0.00e+0,2.30e-6): n 345, max d 9.46e-7 (normal 4.85e-10, in-surface 9.46e-7, along -4.71e-9) at u 0.000e+0, over 1e-8: 204
+   arc to the exact T end in [2.30e-6,5.00e-6): n 165, max d 6.15e-11 (normal 3.40e-15, in-surface 6.15e-11, along -9.23e-15) at u 1.850e-3, over 1e-8: 0
+   arc to the exact T end in [5.00e-6,2.00e-5): n 170, max d 4.95e-11 (normal 3.90e-15, in-surface 4.95e-11, along -1.74e-14) at u 2.690e-3, over 1e-8: 0
+   arc to the exact T end in [2.00e-5,1.00e-4): n 97, max d 2.40e-10 (normal -7.24e-15, in-surface 2.40e-10, along 3.27e-16) at u 2.325e-2, over 1e-8: 0
+   arc to the exact T end in [1.00e-4,1.00e+0): n 4526, max d 4.93e-9 (normal 1.06e-11, in-surface 4.93e-9, along -9.55e-16) at u 2.120e-1, over 1e-8: 0
+   |c-T| (euclidean) in [0.00e+0,2.30e-6): n 164, max d 6.65e-7 (normal 1.71e-11, in-surface 6.92e-8, along 6.61e-7) at u 3.950e-4, over 1e-8: 133
+   |c-T| (euclidean) in [2.30e-6,5.00e-6): n 265, max d 9.46e-7 (normal 4.85e-10, in-surface 9.46e-7, along -4.71e-9) at u 0.000e+0, over 1e-8: 71
+   |c-T| (euclidean) in [5.00e-6,2.00e-5): n 249, max d 6.14e-11 (normal 3.42e-15, in-surface 6.14e-11, along -1.05e-13) at u 1.855e-3, over 1e-8: 0
+   |c-T| (euclidean) in [2.00e-5,1.00e-4): n 98, max d 2.40e-10 (normal -7.24e-15, in-surface 2.40e-10, along 3.27e-16) at u 2.325e-2, over 1e-8: 0
+   |c-T| (euclidean) in [1.00e-4,1.00e+0): n 4527, max d 4.93e-9 (normal 1.06e-11, in-surface 4.93e-9, along -9.55e-16) at u 2.120e-1, over 1e-8: 0
+   contact -> row: 358 stations, max 5.61e-7 at s 4.574605e-3 |c-T| 3.11e-6; over 1e-8: 25; max with |c-T| > 2.3e-6: 5.61e-7
+fitted spine vs exact: max 2.21e-6 at u 0.000e+0 (|P-T| 0.00e+0)
+fitted spine samples whose exact station runs backwards: 113 first at u 1.000e-10 s 4.5762154e-3

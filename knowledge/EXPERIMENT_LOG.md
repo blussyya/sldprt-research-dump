@@ -2017,6 +2017,12 @@ version measured the distance from the contact at the row's station, which count
 ahead along the curve and didn't converge on face 13093 (4.95e-8 m); across the curve it fits to
 9.45e-9 m. Within about 2.3 µm of the T limit the fitted spine doubles back and the rows stay up to
 6.7e-8 m off, so head_face reports 1.09e-7 m instead of 6.65e-8 m. Sweep: nothing else over the
-bar. Converter 78cfd94. No blind check yet.
+bar. Converter 78cfd94.
+
+Correction, 2026-11-30 (blind check): row v = 1 of 2664 is 1.0355e-8 m at u 0.96935, inside the
+face, next to where its contact leaves support 4589's knot range; the check's points fall either
+side of it. Near T the rows are about 1e-6 m from the exact contact, not 6.7e-8 m (that was against
+the converter's own spine, which is pinned at a T point 2.2 µm off the exact spine), but that
+stretch is in the fit's margin past vertex 2017, outside the face. Control 13093 holds (9.49e-9 m).
 
 Evidence: [2026-11-30_v0.5-EXP127.md](evidence/2026-11-30_v0.5-EXP127.md).

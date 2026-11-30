@@ -1,0 +1,24 @@
+(a) own vs converter evaluator on 2 B-surfaces: max point diff 0.00e+0 m, max rel derivative diff 4.07e-14
+(b) chart 0 d0=-1.978011e-3 OUT d1=-1.978081e-3 OUT
+(b) chart 1 d0=-1.830363e-3 OUT d1=-1.831201e-3 OUT
+(b) chart 2 d0=-1.479843e-3 OUT d1=-1.482157e-3 OUT
+(b) chart 3 d0=-8.608043e-4 OUT d1=-8.684327e-4 OUT
+(b) chart 4 d0=-1.993747e-3 OUT d1=-1.872931e-3
+(b) chart 5 d0=-2.000000e-3 OUT d1=-2.000000e-3 OUT
+(b) chart 6 d0=-2.000000e-3 OUT d1=-2.000000e-3 OUT
+offset signs a = [ -0.002, -0.002 ]
+limit T hvec [[-0.05739956420339965,0.026890377648307522,0.029708377816379687],[-0.05738712904936262,0.026940424930344462,0.029723858830317005]]
+   point -0.057399564,0.026890378,0.029708378 d0-a=2.292e-6 n0=0.753543,-0.018431,-0.657140 d1-a=2.289e-6 n1=0.754442,-0.018956,-0.656092
+   angle between normals (rad) 1.477e-3
+   point -0.057387129,0.026940425,0.029723859 d0-a=2.199e-5 n0=0.719270,-0.120919,-0.684127 d1-a=2.192e-5 n1=0.722546,-0.122683,-0.680350
+   angle between normals (rad) 5.302e-3
+limit L hvec [[-0.05429265373258804,0.02944522648073601,0.02868005057475945]]
+   point -0.054292654,0.029445226,0.028680051 d0-a=-1.995e-17 n0=-0.080991,-0.823794,-0.561073 d1-a=1.952e-17 n1=0.000000,-0.895345,-0.445373
+   angle between normals (rad) 1.585e-1
+(c) chart 0 res 3.84e-17 it 7 |c-chart| 3.165e-14 |P0-P1| 1.486e-6 |c-P0|-r 1.30e-18 |c-P1|-r -2.34e-17 OUT
+(c) chart 1 res 2.09e-3 it 2 |c-chart| 2.305e-3 |P0-P1| 1.075e-4 |c-P0|-r 2.17e-18 |c-P1|-r 3.57e-6 OUT
+(c) chart 2 res 4.90e-3 it 2 |c-chart| 2.463e-3 |P0-P1| 2.036e-3 |c-P0|-r -1.30e-18 |c-P1|-r 1.63e-3 OUT
+(c) chart 3 res 1.84e-3 it 4 |c-chart| 3.027e-3 |P0-P1| 3.673e-4 |c-P0|-r -1.73e-18 |c-P1|-r 2.88e-5 OUT
+(c) chart 4 res 1.51e-3 it 2 |c-chart| 5.974e-4 |P0-P1| 6.284e-4 |c-P0|-r 0.00e+0 |c-P1|-r 1.27e-4 OUT
+(c) chart 5 res 1.06e-17 it 9 |c-chart| 2.785e-16 |P0-P1| 9.463e-5 |c-P0|-r 8.67e-19 |c-P1|-r 3.04e-18 OUT
+(d) own vs converter extension past the knot range: max point diff 1.43e-17 m, rel derivative diff 4.25e-14

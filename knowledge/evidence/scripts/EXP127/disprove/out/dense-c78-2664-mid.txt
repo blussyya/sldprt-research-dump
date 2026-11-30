@@ -1,0 +1,19 @@
+face 2664 fit fit-c78-2664.json reported error 1.0913820419838441e-7 spine fit error 6.645066950287626e-8 uRange [ 0, 0.7240125866360083 ]
+T end of the exact spine: station 424 s 4.5762759e-3 |c-T| 2.205e-6 normals angle 3.045e-5 |P0-P1| 6.090e-8
+vertex 2017 station 385 s 4.573016e-3 off the contact curves 1.143e-5 tolerance 0.000020157565981838704
+vertex 2018 station 78 s 1.362182e-3 off the contact curves 3.056e-5 tolerance 0.00005670951449354258
+control: own vs converter evaluation of the fitted surface, max 0.00e+0 m
+vertex 2017 station s 4.5730160e-3 is at u 1.7290e-3 / 1.7290e-3 on rows 0 / 1
+vertex 2018 station s 1.3621825e-3 is at u 9.7028e-1 / 9.7026e-1 on rows 0 / 1
+row v=0 between the vertices' u [1.7290e-3, 9.7026e-1]: n 2601, max 4.93e-9 at u 2.1210e-1, over 1e-8: 0; outside: n 0, max 0.00e+0 at u 0.0000e+0, over 1e-8: 0
+row v=1 between the vertices' u [1.7290e-3, 9.7026e-1]: n 2601, max 3.85e-9 at u 2.1205e-1, over 1e-8: 0; outside: n 0, max 0.00e+0 at u 0.0000e+0, over 1e-8: 0
+row v=0: 2601 points; max d 4.93e-9, in face 4.93e-9, margin 0.00e+0; over 1e-8: 0; clamped at T: 0; max |along| 7.58e-15; max solver res 1.35e-16
+   arc to the exact T end in [1.00e-4,1.00e+0): n 2601, max d 4.93e-9 (normal -1.07e-11, in-surface 4.93e-9, along 4.23e-15) at u 2.121e-1, over 1e-8: 0
+   |c-T| (euclidean) in [1.00e-4,1.00e+0): n 2601, max d 4.93e-9 (normal -1.07e-11, in-surface 4.93e-9, along 4.23e-15) at u 2.121e-1, over 1e-8: 0
+   contact -> row: 24 stations, max 4.92e-9 at s 3.879470e-3 |c-T| 6.96e-4; over 1e-8: 0; max with |c-T| > 2.3e-6: 4.92e-9
+row v=1: 2601 points; max d 3.85e-9, in face 3.85e-9, margin 0.00e+0; over 1e-8: 0; clamped at T: 0; max |along| 6.65e-15; max solver res 1.23e-16
+   arc to the exact T end in [1.00e-4,1.00e+0): n 2601, max d 3.85e-9 (normal -1.17e-11, in-surface 3.85e-9, along 1.08e-15) at u 2.120e-1, over 1e-8: 0
+   |c-T| (euclidean) in [1.00e-4,1.00e+0): n 2601, max d 3.85e-9 (normal -1.17e-11, in-surface 3.85e-9, along 1.08e-15) at u 2.120e-1, over 1e-8: 0
+   contact -> row: 24 stations, max 3.84e-9 at s 3.879470e-3 |c-T| 6.96e-4; over 1e-8: 0; max with |c-T| > 2.3e-6: 3.84e-9
+fitted spine vs exact: max 2.52e-11 at u 1.657e-1 (|P-T| 5.47e-4)
+fitted spine samples whose exact station runs backwards: 0 

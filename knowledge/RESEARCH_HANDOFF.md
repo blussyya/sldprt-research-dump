@@ -6,7 +6,8 @@ New here? Read [START_HERE.md](START_HERE.md) first.
 
 head_face (`f666f342`) resolves with blend faces 2664 and 13194 radially within 9.8e-9 m, down from
 1.03e-4 m, and since EXP-127 (converter 78cfd94) their boundary rows within 8.7e-9 m across the
-contact, except within about 2.3 µm of the spine's T limit, where it reports 1.09e-7 m. The two faces were the converter's plain B-surface foot
+contact, except one spot at 1.0355e-8 m (EXP-127's blind check). Its reported 1.09e-7 m is the fit's
+margin past vertex 2017, where the spine is pinned at a T point 2.2 µm off the exact spine. The two faces were the converter's plain B-surface foot
 diverging under a 2 mm ball on supports that curve at 0.5 mm, a missing cross-derivative term past
 a B-surface's corner, and feet next to the range edge that stopped short of a foot (EXP-123,
 EXP-126, converter ddbfd8f; sweep: nothing worse, `0739c559` 1.57e-4 to 9.91e-9 m). Its curves are

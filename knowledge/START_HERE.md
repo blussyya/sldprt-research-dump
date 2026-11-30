@@ -118,8 +118,10 @@ These come from the user and override any habit that conflicts with them.
   - `f666f342` (head_face): curves 9.76e-5 m on three blend-to-blend diagonal SP_CURVEs (NQ-076);
     surfaces 1.09e-7 m. Blend faces 2664 and 13194 were 1.03e-4 m until EXP-123 and EXP-126 fixed
     the plain B-surface foot; since EXP-127 the fit also checks its boundary rows across the
-    contact curve. They are within 8.7e-9 m except within about 2.3 µm of the spine's T limit,
-    where the fitted spine doubles back (NQ-065's kind of problem). These refuse exact STEP.
+    contact curve. Inside the face they are within the bar except one spot at 1.0355e-8 m, next to
+    where a contact leaves its support's knot range. The 1.09e-7 m is the fit's margin past vertex
+    2017, where the spine is pinned at a T point 2.2 µm off the exact spine (NQ-065's kind of
+    problem). These refuse exact STEP.
   - `3c4752f1`: 2.53e-8 m, two plane × blend edges where the blend touches the plane; the curves
     are right, the number scores the undetermined 30 nm next to a touching vertex (EXP-120).
   - `82981f2a`: surfaces 1.54e-8 m, four blends whose spines run to a T limit. Within a few tenths
@@ -185,8 +187,8 @@ Part files first; assemblies and drawings wait until these are done (the user's 
    checked.
 5. ~~NQ-069~~: head_face resolves (EXP-119). Left over the bar: NQ-076 (Parasolid's blend u and
    three diagonal edges), NQ-077 (the spine of faces 2664 and 13194 at 6.6e-8 m, six intersection
-   edges, a 1.83e-5 m edge gap). EXP-127's row check is in (78cfd94); it still needs its blind
-   check. The T end of faces 2664 and 13194's spine goes with NQ-065.
+   edges, a 1.83e-5 m edge gap). EXP-127's row check is in (78cfd94) and blind-checked: one row
+   point at 1.0355e-8 m is left inside the face. The T end of faces 2664 and 13194's spine goes with NQ-065.
 6. Vertices 0.1 to 1 mm off thread and degree-1 surfaces, inside the knot range, in 5 parts
    (`d799e9a3`, `073482d3`, `0d68d32d`, `db8a97e2`, `f0b9a118`).
 7. NQ-070: partly answered by EXP-119 (the spring 50 to 8 s); `3c4752f1`, `0d68d32d`, `d799e9a3`
