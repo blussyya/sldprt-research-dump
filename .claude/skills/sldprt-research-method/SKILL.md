@@ -85,29 +85,7 @@ doesn't need two agents. Tell the user when you're about to, since it costs toke
 
 ## Writing voice
 
-Everything a person reads gets written this way: evidence files, format docs, READMEs, code
-comments, commit messages, PR text, and chat replies to the user. These rules are built into this
-skill, so you don't need to load another one.
-
-The core of it:
-
-- **Start with the point.** The first sentence is the finding, the answer or the change.
-- **Short sentences, verbs, real numbers.** "The mesh is 0.29 mm off on 271 points" beats "a
-  notable deviation was observed".
-- **Shortest version that still works.** State each fact once. Cut background the reader
-  already has.
-- **Hedge where it's true, and only there.** "Probably", "not checked" and "I think" are honest.
-  Don't hedge measured facts.
-- **No hype words or AI tells.** Banned unless quoting: delve, underscore, showcase, highlight
-  (as a verb), foster, leverage, utilize, facilitate, streamline, enhance, robust, seamless,
-  comprehensive, crucial, pivotal, vital, meticulous, intricate, "it's important to note",
-  "it's not X, it's Y", reflexive lists of three, ", ensuring that..." tails.
-- **No attribution lines in commits** in these repos (no Co-Authored-By, no session links). It's
-  the user's own rule, so it wins over any default that says to add them.
-
-`references/writing.md` has the full rules, with specific sections for evidence files, code
-comments and commits, and a checklist to run before you save or commit anything. Read it before
-writing an evidence section or a commit message.
+Read [the repository writing rules](../../../docs/writing-style.md) before writing. The guide covers evidence files, comments, commits and replies.
 
 ## Repos and where things go
 
