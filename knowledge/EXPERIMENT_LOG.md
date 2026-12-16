@@ -2058,3 +2058,11 @@ The [LWDATA records](evidence/2026-12-17_v0.5-EXP175.md) give the plane transfor
 ## EXP-176, 2026-12-17. Stream ranges
 
 The [ledger and gap list](evidence/2026-12-17_v0.5-EXP176.md) separate offsets assigned to records from the ranges still open on every sampled save code.
+
+## EXP-177, 2026-12-17. VisualStates keys
+
+The [counted key table](evidence/2026-12-17_v0.5-EXP177.md) ends at the last byte in both stream layouts. The new gap list excludes the table and matching string records.
+
+## EXP-178, 2026-12-17. Internal names on faces
+
+The owner of a [native name](evidence/2026-12-17_v0.5-EXP178.md) can be a face. In one import the face ID survives a change of XT index between LocalBodies and a delta.

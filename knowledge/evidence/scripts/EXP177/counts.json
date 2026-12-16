@@ -1,0 +1,72 @@
+{
+  "bytes": {
+    "Config-N-DownstreamIdData": 304,
+    "Config-N-ResolvedFeatures": 324520,
+    "VisualStates": 1374192,
+    "VisualStates__ZLB": 1026
+  },
+  "negative": {
+    "count-1": 53,
+    "count1": 53,
+    "swap": 48,
+    "truncate": 53
+  },
+  "nonemptyByCode": {
+    "4700": 2,
+    "7000": 1,
+    "8000": 1,
+    "10000": 2,
+    "11000": 3,
+    "12000": 6,
+    "13000": 4,
+    "14000": 3,
+    "15000": 9,
+    "16000": 10,
+    "17000": 6,
+    "18000": 6
+  },
+  "outside": {
+    "Config-N-DownstreamIdData": 184895,
+    "Config-N-ResolvedFeatures": 23422195,
+    "VisualStates": 1430633
+  },
+  "rangesSHA256": "935e079b2041fc35699c2a012a2cf235fd6173108597ab61696d2b9b020c8aa4",
+  "remainingSHA256": "54709cf756d346552aded6ce4ae64cee52b49e64602d3334723b25dfedd930b0",
+  "results": {
+    "Config-N-DownstreamIdData.files": 4,
+    "Config-N-DownstreamIdData.unmatched": 4,
+    "Config-N-ResolvedFeatures.exact": 3910,
+    "Config-N-ResolvedFeatures.files": 53,
+    "Config-N-ResolvedFeatures.prefixedOnly": 26,
+    "Config-N-ResolvedFeatures.unmatched": 334,
+    "VisualStates.emptyCandidate": 128,
+    "VisualStates.keys": 17546,
+    "VisualStates.prefixed": 386,
+    "VisualStates.repeats": 38,
+    "VisualStates.tables": 50,
+    "VisualStates__ZLB.emptyCandidate": 32,
+    "VisualStates__ZLB.keys": 13,
+    "VisualStates__ZLB.prefixed": 0,
+    "VisualStates__ZLB.repeats": 1,
+    "VisualStates__ZLB.tables": 3,
+    "innerOutside": 1774781,
+    "streamGaps": 37060,
+    "streamOutside": 49237145
+  },
+  "streams": {
+    "Config-N-DownstreamIdData": 4,
+    "Config-N-ResolvedFeatures": 58,
+    "VisualStates": 50,
+    "VisualStates__ZLB": 3
+  },
+  "unmatched": {
+    "Config-N-DownstreamIdData.1e794aad": 1,
+    "Config-N-DownstreamIdData.3e41786b": 1,
+    "Config-N-DownstreamIdData.6ccc1814": 1,
+    "Config-N-DownstreamIdData.a0ab30c8": 1,
+    "Config-N-ResolvedFeatures.0739c559": 218,
+    "Config-N-ResolvedFeatures.2f121983": 1,
+    "Config-N-ResolvedFeatures.4803f393": 30,
+    "Config-N-ResolvedFeatures.678a73af": 85
+  }
+}

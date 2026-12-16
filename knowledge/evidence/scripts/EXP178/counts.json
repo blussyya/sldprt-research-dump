@@ -1,0 +1,76 @@
+{
+  "stats": {
+    "sections": 1567,
+    "withKeys": 296,
+    "face": 2777,
+    "partition": 370,
+    "visual": 3086,
+    "feature": 3137,
+    "both": 3045,
+    "repeatedFeature": 132,
+    "body": 412,
+    "deltas": 614,
+    "copied": 8,
+    "plain": 2205
+  },
+  "files": 52,
+  "checks": {
+    "oneDigit": 0,
+    "shellBody": 2777,
+    "prefixVisual": 29,
+    "prefixFeature": 8,
+    "faceOccurrences": 2677,
+    "repeatedAcrossBodies": 44,
+    "faceKeys": 2442,
+    "sharedWords": 5,
+    "repeatedKeys": 130,
+    "indexChanges": 2
+  },
+  "joins": {
+    "14/1/1": 2666,
+    "12/1/1": 379,
+    "14/0/1": 89,
+    "14/1/0": 11,
+    "12/1/0": 30,
+    "14/0/0": 11,
+    "12/0/1": 3
+  },
+  "orphanFiles": {
+    "678a73af": 11
+  },
+  "breakdown": {
+    "Config-N-Partition/partition/face/1/1": 290,
+    "Config-N-Partition/partition/body/1/1": 69,
+    "Config-N-Partition/deltas/body/1/1": 120,
+    "Config-N-Partition/deltas/face/0/1": 72,
+    "Config-N-Partition/deltas/face/1/1": 379,
+    "Config-N-Partition/deltas/face/1/0": 6,
+    "Config-N-ResolvedFeatures/plain/face/1/0": 5,
+    "LocalBodies/plain/face/1/1": 1997,
+    "LocalBodies/plain/body/1/0": 3,
+    "Config-N-Partition/deltas/body/1/0": 26,
+    "LocalBodies/plain/body/1/1": 190,
+    "Config-N-Partition/partition/face/0/1": 7,
+    "LocalBodies/plain/face/0/1": 10,
+    "Config-N-Partition/partition/body/1/0": 1,
+    "Config-N-Partition/partition/face/0/0": 2,
+    "Config-N-Partition/partition/body/0/1": 1,
+    "Config-N-Partition/deltas/body/0/1": 2,
+    "Config-N-Partition/deltas/face/0/0": 9
+  },
+  "codes": {
+    "4700": 2,
+    "7000": 7,
+    "8000": 434,
+    "10000": 16,
+    "11000": 176,
+    "12000": 61,
+    "13000": 10,
+    "14000": 9,
+    "15000": 137,
+    "16000": 1205,
+    "17000": 1043,
+    "18000": 89
+  },
+  "sha256": "47a98371b1592a086410def58bd37cf5cc1acd6e3e4614c5d7f0518c6e7f598d"
+}
