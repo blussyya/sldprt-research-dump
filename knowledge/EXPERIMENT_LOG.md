@@ -2042,3 +2042,7 @@ The two [preview formats](evidence/2026-12-17_v0.5-EXP171.md) never have the sam
 ## EXP-172, 2026-12-17. Embedded databases
 
 The [UnQLite records](evidence/2026-12-17_v0.5-EXP172.md) give plane transforms and dimension values. TOC points to a different configuration from the matching model header on both multi-partition examples.
+
+## EXP-173, 2026-12-17. Default planes
+
+The [three-plane group](evidence/2026-12-17_v0.5-EXP173.md) ends at the origin class across all sampled save codes. Transpose the rotation matrix before comparing it to the database.

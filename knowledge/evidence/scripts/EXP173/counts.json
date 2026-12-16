@@ -1,0 +1,149 @@
+{
+  "controls": {
+    "SW2011": {
+      "centers": 48,
+      "planes": 75,
+      "scaled": 56
+    },
+    "SW2022": {
+      "centers": 48,
+      "planes": 72,
+      "scaled": 56
+    }
+  },
+  "differentNames": [
+    "14f9214b"
+  ],
+  "exceptions": [
+    [
+      "ef1d5cfe",
+      1,
+      "off plane"
+    ],
+    [
+      "678a73af",
+      2,
+      "asymmetric"
+    ],
+    [
+      "678a73af",
+      -1,
+      "center mismatch"
+    ]
+  ],
+  "firstID": {
+    "1": 4,
+    "2": 250,
+    "3": 6
+  },
+  "matchedRecords": 516,
+  "planes": {
+    "additional": 293283,
+    "databasePairs": 570,
+    "differentName": 3,
+    "earlierDeclaration": 1,
+    "rowsWithMatch": 435,
+    "rowsWithSeveralMatches": 60,
+    "shiftedOrigin": 0,
+    "withoutTranspose": 190
+  },
+  "rangesSHA256": "d71a94c003dcb53722645b9303f77f7b44e62e154138c7b96e14b8a3f40bb230",
+  "shared": {
+    "center2": 1,
+    "center3": 256,
+    "width1": 1,
+    "width2": 22,
+    "width3": 237
+  },
+  "special": [
+    [
+      "065f38b0",
+      5,
+      4979,
+      12,
+      "state"
+    ],
+    [
+      "065f38b0",
+      5,
+      5208,
+      13,
+      "state"
+    ],
+    [
+      "7192bb05",
+      5,
+      4560,
+      12,
+      "state"
+    ],
+    [
+      "7192bb05",
+      5,
+      4789,
+      13,
+      "state"
+    ],
+    [
+      "d799e9a3",
+      7,
+      1888,
+      153,
+      "state"
+    ],
+    [
+      "15567d51",
+      7,
+      95647,
+      38,
+      "string"
+    ],
+    [
+      "7841a106",
+      9,
+      5606,
+      12,
+      "string"
+    ]
+  ],
+  "tails": {
+    "cfg": {
+      "bytes": 133531,
+      "dateWindow": 990,
+      "inline": 256,
+      "ranges": 1027,
+      "state": 4
+    },
+    "rf": {
+      "bytes": 1004101,
+      "dateWindow": 7630,
+      "inline": 362,
+      "ranges": 7657,
+      "state": 1,
+      "string": 2,
+      "zeroTime": 28
+    }
+  },
+  "versions": {
+    "629": 1,
+    "1500": 1,
+    "1950": 1,
+    "3400": 1,
+    "4400": 2,
+    "4700": 27,
+    "6000": 3,
+    "7000": 3,
+    "8000": 2,
+    "9000": 40,
+    "10000": 9,
+    "11000": 7,
+    "12000": 15,
+    "13000": 11,
+    "14000": 6,
+    "15000": 64,
+    "16000": 15,
+    "17000": 19,
+    "18000": 19,
+    "19000": 14
+  }
+}
