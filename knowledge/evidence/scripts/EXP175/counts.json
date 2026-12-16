@@ -1,0 +1,178 @@
+{
+  "axis": {
+    "pointOnLine": 119,
+    "startEqualsPoint": 117
+  },
+  "exceptions": [
+    [
+      "0739c559",
+      5,
+      null,
+      "header midpoint"
+    ],
+    [
+      "0132519a",
+      5,
+      null,
+      "header midpoint"
+    ],
+    [
+      "ca465363",
+      5,
+      null,
+      "header midpoint"
+    ],
+    [
+      "a3a44709",
+      4,
+      null,
+      "header midpoint"
+    ],
+    [
+      "3c4752f1",
+      6,
+      null,
+      "header midpoint"
+    ],
+    [
+      "03764871",
+      6,
+      null,
+      "header midpoint"
+    ],
+    [
+      "d0d61cde",
+      7,
+      null,
+      "header midpoint"
+    ],
+    [
+      "ef1d5cfe",
+      6,
+      null,
+      "header midpoint"
+    ],
+    [
+      "2300f35c",
+      6,
+      39,
+      "signed widths"
+    ],
+    [
+      "2300f35c",
+      6,
+      40,
+      "signed widths"
+    ],
+    [
+      "2300f35c",
+      6,
+      41,
+      "signed widths"
+    ],
+    [
+      "2300f35c",
+      6,
+      42,
+      "signed widths"
+    ],
+    [
+      "2300f35c",
+      6,
+      43,
+      "signed widths"
+    ],
+    [
+      "2300f35c",
+      6,
+      44,
+      "signed widths"
+    ],
+    [
+      "a4ecc6f5",
+      7,
+      null,
+      "header midpoint"
+    ],
+    [
+      "05d0b4c3",
+      8,
+      null,
+      "header midpoint"
+    ],
+    [
+      "6fd68589",
+      8,
+      null,
+      "header midpoint"
+    ],
+    [
+      "c613782b",
+      9,
+      null,
+      "header radius"
+    ],
+    [
+      "c613782b",
+      15,
+      null,
+      "header radius"
+    ],
+    [
+      "c613782b",
+      21,
+      null,
+      "header midpoint"
+    ],
+    [
+      "c613782b",
+      27,
+      null,
+      "header midpoint"
+    ],
+    [
+      "678a73af",
+      6,
+      4,
+      "feature center"
+    ]
+  ],
+  "groups": {
+    "axis": 155,
+    "plane": 927,
+    "point": 1,
+    "system": 2
+  },
+  "header": {
+    "copies0": 7,
+    "copies1": 220,
+    "copies2": 26,
+    "mid0radius0": 13,
+    "mid1radius0": 2,
+    "mid1radius1": 238
+  },
+  "planes": {
+    "moConstraintCoincLineAtAnglePlaneRefplaneData_c": 3,
+    "moConstraintCoincLinePerpPlaneRefplaneData_c": 2,
+    "moConstraintCoincPlaneRefplaneData_c": 3,
+    "moConstraintCoincTwoLinesRefplaneData_c": 82,
+    "moConstraintMidPlaneRefplaneData_c": 5,
+    "moConstraintPrllPlnTanOneCylinderRefplaneData_c": 1,
+    "moDefaultRefPlnData_c": 759,
+    "moFacePtRefPlnData_c": 4,
+    "moFaceRefPlnData_c": 32,
+    "moFixedRefPlnData_c": 3,
+    "moLinePtRefPlnData_c": 1,
+    "moRefPlnData_c": 32
+  },
+  "rangesSHA256": "7e06b915871c15efcd089e1f275062c83bce6410c31367a65d3823277b4469d8",
+  "summary": {
+    "bytes": 465149,
+    "normalAsRow": 336,
+    "rotations": 759,
+    "sameName": 759,
+    "streams": 253,
+    "withCenter": 759,
+    "zeroTranslation": 774
+  }
+}

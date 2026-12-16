@@ -1,0 +1,153 @@
+{
+  "byCode": {
+    "629": 24773,
+    "1500": 6366,
+    "1950": 45372,
+    "3400": 56540,
+    "4400": 90363,
+    "4700": 964831,
+    "6000": 106729,
+    "7000": 946861,
+    "8000": 2518438,
+    "9000": 6060150,
+    "10000": 947662,
+    "11000": 3440495,
+    "12000": 3461899,
+    "13000": 1962262,
+    "14000": 1662072,
+    "15000": 7350537,
+    "16000": 9827462,
+    "17000": 3989180,
+    "18000": 5228465,
+    "19000": 2245704
+  },
+  "checks": {
+    "codepage": 328,
+    "dictionaryEntries": 1427,
+    "exchangeXML": 8046,
+    "sections": 339
+  },
+  "extra": {
+    "exchange.bytes": 4461,
+    "exchange.count": 5,
+    "image.bytes": 6144220,
+    "image.count": 5,
+    "properties.bytes": 81187,
+    "properties.count": 207,
+    "texture.bytes": 472060,
+    "texture.count": 1
+  },
+  "gapsSHA256": "798dcd193033de1ba6930e4aa52cf2978bcad6ee2da326dd24fffc2900036066",
+  "largestFamilies": {
+    "Animator": 60020,
+    "CMgr": 1469165,
+    "CMgrHdr2": 39680,
+    "CnfgObjs": 350493,
+    "Config-N": 8144429,
+    "Config-N-DownstreamIdData": 185199,
+    "Config-N-ModelHeader": 762107,
+    "Config-N-ResolvedFeatures": 23746715,
+    "Config0-Schema1": 17163,
+    "CusProps": 102540,
+    "Definition": 992731,
+    "DisplayLists": 8924656,
+    "GSSLMachineWorks": 1616529,
+    "Header2": 887164,
+    "MATERIALTREE": 169872,
+    "MBLinkData": 131013,
+    "OleItems": 261127,
+    "SwDocContentMgrInfo": 135730,
+    "ThirdPtySTGStore": 77508,
+    "VisualStates": 2804825
+  },
+  "largestGaps": [
+    [
+      859024,
+      "0739c559",
+      20,
+      0,
+      859024
+    ],
+    [
+      532887,
+      "03764871",
+      5,
+      0,
+      532887
+    ],
+    [
+      426408,
+      "15567d51",
+      7,
+      96771,
+      523179
+    ],
+    [
+      388467,
+      "ef1d5cfe",
+      5,
+      0,
+      388467
+    ],
+    [
+      342232,
+      "a4ecc6f5",
+      32,
+      0,
+      342232
+    ],
+    [
+      318713,
+      "a4ecc6f5",
+      10,
+      5766,
+      324479
+    ],
+    [
+      273326,
+      "86514282",
+      9,
+      183679,
+      457005
+    ],
+    [
+      251760,
+      "d2515121",
+      4,
+      0,
+      251760
+    ],
+    [
+      244543,
+      "678a73af",
+      9,
+      103851,
+      348394
+    ],
+    [
+      206480,
+      "03764871",
+      25,
+      0,
+      206480
+    ]
+  ],
+  "ledgerSHA256": "0f8a8714ee79de7a05fe1f057931766fcaa3ab24ed257563b67801d9f91911a8",
+  "properties": {
+    "11": 38,
+    "2": 328,
+    "3": 64,
+    "30": 720,
+    "64": 77,
+    "dictionary": 339
+  },
+  "summary": {
+    "expandedXML": 89846,
+    "gapCount": 32786,
+    "innerOutside": 1775807,
+    "outside": 50936161,
+    "streamBytes": 178721829,
+    "streams": 9087,
+    "streamsWithGaps": 4197
+  }
+}

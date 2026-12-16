@@ -2050,3 +2050,11 @@ The [three-plane group](evidence/2026-12-17_v0.5-EXP173.md) ends at the origin c
 ## EXP-174, 2026-12-17. Imported body flags
 
 The [owner test](evidence/2026-12-17_v0.5-EXP174.md) links every explicit value to its own body. Both multi-section entries lack the attribute throughout.
+
+## EXP-175, 2026-12-17. Lightweight plane and axis data
+
+The [LWDATA records](evidence/2026-12-17_v0.5-EXP175.md) give the plane transforms and rectangle limits. One asymmetric plane separates the stored feature vector from the rectangle centre.
+
+## EXP-176, 2026-12-17. Stream ranges
+
+The [ledger and gap list](evidence/2026-12-17_v0.5-EXP176.md) separate offsets assigned to records from the ranges still open on every sampled save code.
