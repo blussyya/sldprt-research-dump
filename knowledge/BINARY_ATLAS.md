@@ -83,3 +83,7 @@ Unresolved serialization indices are listed explicitly. The published format per
 - Enum/flag meanings beyond established values, unobserved bit masks, mathematical spline evaluation and converter correctness remain open.
 
 No claim is made that the entire SLDPRT format or every bit has been understood. The atlas makes the decoded region and the remaining raw region explicit so further work can be measured rather than guessed.
+
+## 2026-12-17. Physical and expanded ranges
+
+[EXP-169](evidence/2026-12-17_v0.5-EXP169.md) maps each input byte to a container range and keeps gaps explicit. It follows both branches of the two forked delta histories. See the [stream counts](evidence/scripts/EXP169/counts.json) for the bytes outside the selected application records.

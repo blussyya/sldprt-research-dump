@@ -2026,3 +2026,7 @@ the converter's own spine, which is pinned at a T point 2.2 µm off the exact sp
 stretch is in the fit's margin past vertex 2017, outside the face. Control 13093 holds (9.49e-9 m).
 
 Evidence: [2026-11-30_v0.5-EXP127.md](evidence/2026-11-30_v0.5-EXP127.md).
+
+## EXP-169, 2026-12-17. Delta histories and file offsets
+
+The [byte map](evidence/2026-12-17_v0.5-EXP169.md) reaches the end of every native section in the sample. Two histories fork. Fifteen parts without readable display faces have faces in LocalBodies alone.
