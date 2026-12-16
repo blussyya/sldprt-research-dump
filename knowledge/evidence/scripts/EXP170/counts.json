@@ -1,0 +1,294 @@
+{
+  "counts": {
+    "at2": 33,
+    "at6": 221,
+    "both": 0,
+    "cfgBytes": 55464,
+    "cfgCandidates": 1287,
+    "cfgMatches": 1287,
+    "checkedPairs": 254,
+    "configExclusive": 1071,
+    "configOnly": 5,
+    "expandedXML": 89846,
+    "featureExclusive": 6038,
+    "indexPairs": 7109,
+    "indexedFiles": 209,
+    "missing": 0,
+    "negativeId": 2,
+    "parts": 217,
+    "rfBytes": 319754,
+    "rfCandidates": 8043,
+    "rfMatches": 8022,
+    "shift-1": 0,
+    "shift-4": 0,
+    "shift0": 9309,
+    "shift1": 0,
+    "shift4": 0,
+    "streamXML": 4392994,
+    "tagShift-1": 0,
+    "tagShift1": 0
+  },
+  "keywordPrefix": {
+    "85": 3,
+    "86": 206,
+    "absent": 1
+  },
+  "negativeIds": [
+    "15567d51",
+    "7841a106"
+  ],
+  "noIds": [
+    "05187d94"
+  ],
+  "rangesSHA256": "1839ce3f21a47b68470ec3f09346598fe5c4dc6cfde1d95a1efa82dac69dee70",
+  "tagFrequency": {
+    "32772": 134,
+    "32773": 33,
+    "32774": 2,
+    "32775": 1,
+    "32799": 1,
+    "32826": 1,
+    "32832": 10,
+    "32834": 6,
+    "32836": 3,
+    "32837": 10,
+    "32839": 1,
+    "32840": 1,
+    "32842": 5,
+    "32843": 1,
+    "32844": 4,
+    "32846": 1,
+    "32847": 1,
+    "32850": 2,
+    "32852": 1,
+    "32862": 1,
+    "32866": 7,
+    "32873": 2,
+    "32889": 1,
+    "32924": 1,
+    "32925": 1,
+    "32927": 3,
+    "32931": 1,
+    "32938": 20,
+    "32967": 1,
+    "32970": 1,
+    "33004": 1,
+    "33730": 1
+  },
+  "unconfirmed": [
+    [
+      "118a3cb0",
+      "0",
+      "rf",
+      114608,
+      146
+    ],
+    [
+      "118a3cb0",
+      "0",
+      "rf",
+      177384,
+      200
+    ],
+    [
+      "118a3cb0",
+      "0",
+      "rf",
+      182913,
+      203
+    ],
+    [
+      "118a3cb0",
+      "0",
+      "rf",
+      195198,
+      211
+    ],
+    [
+      "118a3cb0",
+      "1",
+      "rf",
+      5526,
+      213
+    ],
+    [
+      "118a3cb0",
+      "1",
+      "rf",
+      107824,
+      146
+    ],
+    [
+      "118a3cb0",
+      "1",
+      "rf",
+      167755,
+      200
+    ],
+    [
+      "118a3cb0",
+      "1",
+      "rf",
+      173554,
+      203
+    ],
+    [
+      "118a3cb0",
+      "1",
+      "rf",
+      184547,
+      211
+    ],
+    [
+      "118a3cb0",
+      "2",
+      "rf",
+      5526,
+      213
+    ],
+    [
+      "118a3cb0",
+      "2",
+      "rf",
+      107839,
+      146
+    ],
+    [
+      "118a3cb0",
+      "2",
+      "rf",
+      167686,
+      200
+    ],
+    [
+      "118a3cb0",
+      "2",
+      "rf",
+      173485,
+      203
+    ],
+    [
+      "118a3cb0",
+      "2",
+      "rf",
+      184485,
+      211
+    ],
+    [
+      "118a3cb0",
+      "30",
+      "rf",
+      160519,
+      200
+    ],
+    [
+      "118a3cb0",
+      "4",
+      "rf",
+      5526,
+      213
+    ],
+    [
+      "118a3cb0",
+      "4",
+      "rf",
+      107820,
+      146
+    ],
+    [
+      "118a3cb0",
+      "4",
+      "rf",
+      164691,
+      200
+    ],
+    [
+      "118a3cb0",
+      "4",
+      "rf",
+      170490,
+      203
+    ],
+    [
+      "118a3cb0",
+      "4",
+      "rf",
+      181481,
+      211
+    ],
+    [
+      "225c13ed",
+      "0",
+      "rf",
+      2979,
+      207
+    ]
+  ],
+  "xml": {
+    ".rels": {
+      "bytes": 104475,
+      "prefixBytes": 0,
+      "streams": 175
+    },
+    "Config-N-Cutlist-Properties.xml": {
+      "bytes": 8798,
+      "prefixBytes": 0,
+      "streams": 29
+    },
+    "Config-N-Properties.xml": {
+      "bytes": 885391,
+      "prefixBytes": 0,
+      "streams": 414
+    },
+    "Features": {
+      "bytes": 204613,
+      "prefixBytes": 0,
+      "streams": 175
+    },
+    "Features__ZLB": {
+      "bytes": 24235,
+      "prefixBytes": 0,
+      "streams": 32
+    },
+    "ISolidWorksInformation.xml": {
+      "bytes": 1874521,
+      "prefixBytes": 0,
+      "streams": 175
+    },
+    "KeyWords": {
+      "bytes": 564078,
+      "prefixBytes": 175,
+      "streams": 175
+    },
+    "KeyWords__ZLB": {
+      "bytes": 65611,
+      "prefixBytes": 34,
+      "streams": 35
+    },
+    "OpenTime.xml": {
+      "bytes": 68164,
+      "prefixBytes": 0,
+      "streams": 163
+    },
+    "[Content_Types].xml": {
+      "bytes": 97300,
+      "prefixBytes": 0,
+      "streams": 175
+    },
+    "app.xml": {
+      "bytes": 99750,
+      "prefixBytes": 0,
+      "streams": 175
+    },
+    "core.xml": {
+      "bytes": 101614,
+      "prefixBytes": 0,
+      "streams": 175
+    },
+    "custom.xml": {
+      "bytes": 384290,
+      "prefixBytes": 0,
+      "streams": 178
+    }
+  }
+}

@@ -2030,3 +2030,15 @@ Evidence: [2026-11-30_v0.5-EXP127.md](evidence/2026-11-30_v0.5-EXP127.md).
 ## EXP-169, 2026-12-17. Delta histories and file offsets
 
 The [byte map](evidence/2026-12-17_v0.5-EXP169.md) reaches the end of every native section in the sample. Two histories fork. Fifteen parts without readable display faces have faces in LocalBodies alone.
+
+## EXP-170, 2026-12-17. Indexed feature names
+
+The [name ranges](evidence/2026-12-17_v0.5-EXP170.md) cover 7,109 distinct ID and name pairs. Reading ResolvedFeatures alone misses the configuration's scene records.
+
+## EXP-171, 2026-12-17. Preview rows and PNG chunks
+
+The two [preview formats](evidence/2026-12-17_v0.5-EXP171.md) never have the same dimensions in a pair.
+
+## EXP-172, 2026-12-17. Embedded databases
+
+The [UnQLite records](evidence/2026-12-17_v0.5-EXP172.md) give plane transforms and dimension values. TOC points to a different configuration from the matching model header on both multi-partition examples.

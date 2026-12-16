@@ -1,0 +1,164 @@
+{
+  "classes": {
+    "PMI": 1894,
+    "dmConfigHeader_c": 66,
+    "moAdvHoleWzd_c": 4,
+    "moCoordSys_c": 12,
+    "moHoleWzd_c": 15,
+    "moPartConfiguration_c": 13,
+    "moRefAxis_c": 4,
+    "moRefPlane_c": 645,
+    "moRefPoint_c": 3,
+    "moRevolution_c": 2,
+    "moSavedExtBody_c": 2,
+    "moSelectionSetFolder_c": 11,
+    "moSheetMetal_c": 2,
+    "moSplitBody_c": 1,
+    "moSplit_c": 2,
+    "moSweepThread_c": 4,
+    "moTemplateSheetMetal_c": 1,
+    "object-map": 140,
+    "swMaterials": 9,
+    "uiPartDoc_c": 164,
+    "visStateKeyData_c": 10
+  },
+  "dimensions": {
+    "Angle": {
+      "concordantType": 152,
+      "degrees": 138,
+      "direct+mm+degrees+inch": 11,
+      "missing": 26,
+      "none": 3,
+      "unique": 152
+    },
+    "Diameter": {
+      "concordantType": 169,
+      "inch": 17,
+      "missing": 9,
+      "mm": 147,
+      "none": 5,
+      "unique": 169
+    },
+    "Linear": {
+      "ambiguous": 1,
+      "concordantType": 1112,
+      "direct+mm+degrees+inch": 18,
+      "inch": 75,
+      "mark.<MOD-DIAM>": 30,
+      "missing": 114,
+      "mm": 1006,
+      "none": 43,
+      "unique": 1142
+    },
+    "Radial": {
+      "concordantType": 144,
+      "direct+mm+degrees+inch": 2,
+      "inch": 5,
+      "missing": 18,
+      "mm": 135,
+      "none": 2,
+      "unique": 144
+    },
+    "blank": {
+      "direct": 50,
+      "missing": 60,
+      "mm": 1,
+      "none": 8,
+      "unique": 59
+    }
+  },
+  "links": {
+    "header.absent": 11,
+    "header.found": 55,
+    "toc.moCoordSys_c": 1,
+    "toc.moRefAxis_c": 4,
+    "toc.moRefPlane_c": 133,
+    "toc.moSweepThread_c": 2
+  },
+  "maxNormalError": 2.220446049250313e-16,
+  "multi": [
+    [
+      "03afebf4",
+      [
+        1,
+        7
+      ],
+      1,
+      [
+        7
+      ]
+    ],
+    [
+      "c613782b",
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      1,
+      [
+        3
+      ]
+    ]
+  ],
+  "planes": {
+    "exact": 641,
+    "roundoff": 4
+  },
+  "rangesSHA256": "0f7264610b7ace2a6892e118bd9fbfdd5f16c5277f14044b75b2af75e2266add",
+  "types": {
+    "3DExperienceExchange2": {
+      "bucket": 1860,
+      "buckets": 155,
+      "bytes": 2129920,
+      "cell": 27144,
+      "file": 4089,
+      "free": 267264,
+      "freeHeader": 800,
+      "key": 32964,
+      "other": 1444049,
+      "overflow": 1494,
+      "overflowPages": 83,
+      "pages": 520,
+      "records": 1044,
+      "streams": 141,
+      "table": 8652,
+      "value": 341604
+    },
+    "3DExperienceExchange_ConfigHeader": {
+      "bucket": 612,
+      "buckets": 51,
+      "bytes": 626688,
+      "cell": 1716,
+      "file": 1479,
+      "free": 197844,
+      "freeHeader": 204,
+      "key": 2376,
+      "other": 413253,
+      "pages": 153,
+      "records": 66,
+      "streams": 51,
+      "table": 3060,
+      "value": 6144
+    },
+    "PMISemanticDataDB": {
+      "bucket": 2568,
+      "buckets": 214,
+      "bytes": 3407872,
+      "cell": 49244,
+      "file": 2784,
+      "free": 413105,
+      "freeHeader": 2336,
+      "key": 68184,
+      "other": 2384766,
+      "overflow": 7668,
+      "overflowPages": 426,
+      "pages": 832,
+      "records": 1894,
+      "streams": 96,
+      "table": 7328,
+      "value": 469889
+    }
+  }
+}
