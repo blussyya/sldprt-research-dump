@@ -1,0 +1,64 @@
+{
+  "byCode": {
+    "3400": 1,
+    "4400": 2,
+    "4700": 27,
+    "6000": 3,
+    "7000": 3,
+    "8000": 2,
+    "9000": 40,
+    "10000": 9,
+    "11000": 7,
+    "12000": 15,
+    "13000": 11,
+    "14000": 6,
+    "15000": 64,
+    "16000": 15,
+    "17000": 19,
+    "18000": 19,
+    "19000": 14
+  },
+  "newer": [
+    [
+      "f1c0c009",
+      5,
+      18000,
+      19000
+    ]
+  ],
+  "rangesSHA256": "0c47de652a4134ad175b4d28b563a44a8758f5b3eb86d2527c963cf24ab89553",
+  "remainingSHA256": "f5d554deb2226ee0195f2223ea3d6eb29623d401901be5028d12addf9c6ebbf3",
+  "results": {
+    "addedBytes": 159222,
+    "atomRows": 1339,
+    "badLengthRejected": 514,
+    "belowCeiling": 38,
+    "config": 259,
+    "differentOrder": 68,
+    "framed": 257,
+    "gaps": 37317,
+    "ghostRows": 588,
+    "multiple": 93,
+    "namedNodes": 171,
+    "pastLast": 48,
+    "sameVersion": 151,
+    "streamOutside": 49077923,
+    "walked": 254,
+    "withGhost": 196
+  },
+  "topology": {
+    "0/edges": 48,
+    "0/faces": 22,
+    "0/point": 3,
+    "1/faces": 1,
+    "11/edges": 4,
+    "17/edges": 2,
+    "2/edges": 28,
+    "20/origin": 424,
+    "20/point": 35,
+    "3/point": 1,
+    "7/edges": 2,
+    "8/edges": 1,
+    "8/faces": 17
+  }
+}

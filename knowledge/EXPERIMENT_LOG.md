@@ -2066,3 +2066,7 @@ The [counted key table](evidence/2026-12-17_v0.5-EXP177.md) ends at the last byt
 ## EXP-178, 2026-12-17. Internal names on faces
 
 The owner of a [native name](evidence/2026-12-17_v0.5-EXP178.md) can be a face. In one import the face ID survives a change of XT index between LocalBodies and a delta.
+
+## EXP-179, 2026-12-17. Configuration lengths and ghost IDs
+
+The [second block](evidence/2026-12-17_v0.5-EXP179.md) gives the ghost body IDs for each configuration. Match by ID, since the XT instances can come in a different order.
