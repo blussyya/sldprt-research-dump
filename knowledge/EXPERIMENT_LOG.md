@@ -2046,3 +2046,7 @@ The [UnQLite records](evidence/2026-12-17_v0.5-EXP172.md) give plane transforms 
 ## EXP-173, 2026-12-17. Default planes
 
 The [three-plane group](evidence/2026-12-17_v0.5-EXP173.md) ends at the origin class across all sampled save codes. Transpose the rotation matrix before comparing it to the database.
+
+## EXP-174, 2026-12-17. Imported body flags
+
+The [owner test](evidence/2026-12-17_v0.5-EXP174.md) links every explicit value to its own body. Both multi-section entries lack the attribute throughout.
