@@ -2070,3 +2070,7 @@ The owner of a [native name](evidence/2026-12-17_v0.5-EXP178.md) can be a face. 
 ## EXP-179, 2026-12-17. Configuration lengths and ghost IDs
 
 The [second block](evidence/2026-12-17_v0.5-EXP179.md) gives the ghost body IDs for each configuration. Match by ID, since the XT instances can come in a different order.
+
+## EXP-180, 2026-12-17. Fonts and dimension styles
+
+The [font tail](evidence/2026-12-17_v0.5-EXP180.md) gains a word in the later files. The [merged ledger](evidence/scripts/EXP180/ledger.json.xz) includes the new style records and the remaining gaps.
