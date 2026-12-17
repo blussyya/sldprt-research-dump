@@ -10,6 +10,8 @@ Rebuild the counts with `python knowledge/evidence/scripts/EXP656/coverage.py`. 
 
 ResolvedFeatures accounts for 6,914,412 of the extracted bytes outside mapped ranges. Start with the component and naming gaps between checked feature nodes. Require an independently read feature identity in the same configuration before assigning ownership. Check geometry against native surfaces or a matched SolidWorks export and keep competing matches unassigned. A face name, a repeated class tag or a bounded interval is not enough.
 
+[EXP-657](evidence/2026-12-17_v0.5-EXP657.md) retains the native delta values and array lengths. All 1,454 checked earlier states pass the graph checks across 166 files; 1,121 contain bodies. Six saved fillets revert to the same pre-fillet solid as existing STEP controls at 1 nm. Use the replay to check historical geometry before proposing links to indexed feature IDs. Those links, the full geometric check in other shapes, and the meaning of the pointer tags remain open.
+
 These results do not verify conversion without a display mesh on arbitrary parts. Use existing same-configuration SolidWorks exports first. STEP can test solid geometry, but it cannot establish the sequence of SolidWorks' display triangles. No assembly results are included.
 
 

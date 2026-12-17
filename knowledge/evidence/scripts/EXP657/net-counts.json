@@ -1,0 +1,37 @@
+{
+  "errors": {},
+  "releases": {
+    "4700": 1,
+    "5000": 12,
+    "6000": 9,
+    "7000": 17,
+    "8000": 3,
+    "9000": 40,
+    "10000": 12,
+    "11000": 39,
+    "12000": 2,
+    "13000": 16,
+    "14000": 2,
+    "15000": 3,
+    "17000": 2
+  },
+  "totals": {
+    "BaseBuildFailures": 0,
+    "BaseNamedTagCandidate": 0,
+    "BaseSnapshots": 158,
+    "BaseTopologyErrors": 0,
+    "BaseWithBodies": 158,
+    "BaseWithNoBodies": 0,
+    "HistoryBuildFailures": 0,
+    "HistoryNamedTagCandidate": 0,
+    "HistorySnapshots": 1430,
+    "HistoryTopologyErrors": 0,
+    "HistoryWithBodies": 1113,
+    "HistoryWithNoBodies": 317,
+    "SideBranchSnapshots": 0,
+    "archives": 158,
+    "archivesWithParseOrReferenceError": 0,
+    "historyErrorsWithoutArrayLength": 10,
+    "wideHomogeneousValues": 1460
+  }
+}
