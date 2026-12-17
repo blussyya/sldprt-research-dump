@@ -1,0 +1,50 @@
+{
+  "bySaveCode": {
+    "16000": {
+      "boundsMatch5pct": 8,
+      "boundsTested": 8,
+      "coplanar": 12,
+      "placements": 14
+    }
+  },
+  "count": {
+    "distinctPrior": 8,
+    "frames": 12,
+    "inside": 12,
+    "intactPlane": 12,
+    "nextBox": 3,
+    "nextPlane": 5,
+    "nextcurve": 2,
+    "nexterr0": 0,
+    "nexterr0.025": 0,
+    "nexterr0.05": 0,
+    "nexterr0.1": 0,
+    "placements": 14,
+    "prior2Box": 2,
+    "prior2Plane": 5,
+    "prior2curve": 3,
+    "prior2err0": 0,
+    "prior2err0.025": 0,
+    "prior2err0.05": 0,
+    "prior2err0.1": 0,
+    "priorBox": 8,
+    "priorPlane": 12,
+    "priorcurve": 4,
+    "priorerr0": 0,
+    "priorerr0.025": 0,
+    "priorerr0.05": 8,
+    "priorerr0.1": 0,
+    "priorerrMicro": 8
+  },
+  "sourceSHA256": "667563f6f17ef9b8f7273ef4be8cc355fd2ca91b07790cb588ae346146517942",
+  "summary": {
+    "err5": {
+      "max": 2.220446049250313e-16,
+      "min": 0.0
+    },
+    "gap": {
+      "max": 14042,
+      "min": 1002
+    }
+  }
+}
