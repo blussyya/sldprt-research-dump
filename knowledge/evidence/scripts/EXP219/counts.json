@@ -1,0 +1,81 @@
+{
+  "bySaveCode": {
+    "13000": {
+      "arc": 4,
+      "line": 21,
+      "point": 15
+    },
+    "14000": {
+      "line": 4
+    },
+    "15000": {
+      "arc": 2,
+      "line": 33,
+      "point": 25
+    },
+    "16000": {
+      "arc": 49,
+      "line": 171,
+      "point": 171
+    },
+    "17000": {
+      "arc": 1,
+      "line": 22,
+      "point": 11
+    },
+    "18000": {
+      "arc": 7,
+      "line": 26,
+      "point": 28
+    },
+    "19000": {
+      "line": 9,
+      "point": 2
+    }
+  },
+  "counts": {
+    "arc": {
+      "matchesSourceAsStored": 7,
+      "matchesSourceEitherOrder": 8,
+      "nonzeroObjects": 63,
+      "objects": 63,
+      "objectsMatchingReceiver": 63,
+      "pairs": 189,
+      "pairsBitEqual": 189,
+      "receiverButNotSource": 5,
+      "reversedXYStillMatches": 27,
+      "shiftedXYStillMatches": 0,
+      "sourceReferencesCompared": 13,
+      "thirdCoordinateZero": 189
+    },
+    "line": {
+      "matchesSourceAsStored": 17,
+      "matchesSourceEitherOrder": 17,
+      "nonzeroObjects": 286,
+      "objects": 286,
+      "objectsMatchingReceiver": 286,
+      "pairs": 572,
+      "pairsBitEqual": 547,
+      "receiverButNotSource": 7,
+      "reversedXYStillMatches": 0,
+      "shiftedXYStillMatches": 0,
+      "sourceReferencesCompared": 24,
+      "thirdCoordinateZero": 572
+    },
+    "point": {
+      "matchesSourceAsStored": 86,
+      "matchesSourceEitherOrder": 86,
+      "nonzeroObjects": 175,
+      "objects": 252,
+      "objectsMatchingReceiver": 252,
+      "pairs": 252,
+      "pairsBitEqual": 252,
+      "receiverButNotSource": 0,
+      "shiftedXYStillMatches": 77,
+      "sourceReferencesCompared": 86,
+      "thirdCoordinateZero": 252
+    }
+  },
+  "rangesSHA256": "67ab6369eda9c64501ffb60da6786a027bf376f53bf45a2acd2c2d79a22f8023",
+  "rejected": []
+}

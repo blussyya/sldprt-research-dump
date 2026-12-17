@@ -1,0 +1,35 @@
+{
+  "bySaveCode": {
+    "14000": {
+      "line": 14,
+      "point": 14
+    }
+  },
+  "counts": {
+    "line": {
+      "nonzeroObjects": 14,
+      "objects": 14,
+      "objectsMatchingReceiver": 14,
+      "pairs": 28,
+      "pairsBitEqual": 28,
+      "reversedXYStillMatches": 0,
+      "shiftedXYStillMatches": 0,
+      "thirdCoordinateZero": 28
+    },
+    "point": {
+      "matchesSourceAsStored": 3,
+      "matchesSourceEitherOrder": 3,
+      "nonzeroObjects": 11,
+      "objects": 14,
+      "objectsMatchingReceiver": 14,
+      "pairs": 14,
+      "pairsBitEqual": 14,
+      "receiverButNotSource": 0,
+      "shiftedXYStillMatches": 3,
+      "sourceReferencesCompared": 3,
+      "thirdCoordinateZero": 14
+    }
+  },
+  "rangesSHA256": "d877f4d70765251ff35086f1b68d10dad6e2bc9e92c15c8e79c822839ff632e4",
+  "rejected": []
+}
