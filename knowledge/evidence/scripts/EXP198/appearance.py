@@ -22,6 +22,7 @@ def declaration(name):
 V=declaration('moVisualProperties_c')
 U=declaration('moUnitsTable_c')
 END=declaration('visStateVisualStateAttribute_c')
+PLANE=declaration('moTransRefPlaneData_c')
 
 
 def stream(s):
@@ -66,6 +67,10 @@ def main(root,maps,dest):
             if k=='Config-N':
                 assert b.count(U)==1
                 end=b.index(U,p)
+                if b.find(PLANE,p,end)>=0 or end-p>2048:
+                    count['configUnverifiedEnd']+=1
+                    exceptions.append([d,i,'configFollowerAfterAnotherRecord',end-p])
+                    continue
                 z=prefix(b,p,end)
                 data=b[p:end]
                 appearance.setdefault(data,[]).append(i)

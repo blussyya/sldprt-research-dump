@@ -13,8 +13,7 @@
     },
     "3400": {
       "CMgrNoAppearance": 1,
-      "configBytes": 29675,
-      "configRecords": 1
+      "configUnverifiedEnd": 1
     },
     "4400": {
       "VisualStates__ZLBNoFollower": 2,
@@ -329,6 +328,12 @@
       0
     ],
     [
+      "05187d945bc98fa90d3e42cf23a0825a17fbc311a40278d720236815e795703d",
+      4,
+      "configFollowerAfterAnotherRecord",
+      29649
+    ],
+    [
       "47b2b860af3fc46bbf8fa4e9cd8cc0d3fcf01c9fe0a8e2014d3eac910ce59d89",
       2,
       "manager",
@@ -490,8 +495,7 @@
       "1206": 1,
       "1555": 1,
       "1607": 1,
-      "1637": 1,
-      "29649": 1
+      "1637": 1
     },
     "VisualStates": {
       "457": 1,
@@ -560,12 +564,13 @@
       "997": 1
     }
   },
-  "rangesSHA256": "b5313fb19ac8212e16e663c7c50ab3a3134cf75615f0eec185f724c387aaa532",
+  "rangesSHA256": "111d07e92129efc261c381d0c39f430ef35102725d41795b4badbeb2a89f4175",
   "totals": {
     "CMgrNoAppearance": 4,
     "VisualStates__ZLBNoFollower": 2,
-    "configBytes": 198708,
-    "configRecords": 259,
+    "configBytes": 169033,
+    "configRecords": 258,
+    "configUnverifiedEnd": 1,
     "directView": 178,
     "expandedView": 33,
     "mgrCompared": 212,

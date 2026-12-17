@@ -1,0 +1,96 @@
+{
+  "added": {
+    "195": {
+      "extracted": 377724
+    },
+    "197": {
+      "extracted": 76
+    },
+    "198": {
+      "expanded": 17007,
+      "extracted": 424547
+    },
+    "199": {
+      "sketch.object": 38283
+    }
+  },
+  "deltaSHA256": "c135967250d406836fdd8422cce311032476e45829f91a7af918db85ef23ff97",
+  "namedUnknownBytes": {
+    "appearance.bodyUnknown": 396536,
+    "appearance.prefixWordsUnknown": 8112,
+    "configuration.finalTrailerUnknown": 1624,
+    "configuration.rowTrailerUnknown": 1956,
+    "ellipse.tailWordUnknown": 26,
+    "external.componentBodyUnknown": 28441,
+    "external.handleTailUnknown": 1688,
+    "external.sourceWordUnknown": 1812,
+    "parameter.headerTailUnknown": 96990,
+    "recovered.externalUnknown": 133361,
+    "recovered.sharpTailUnknown": 148,
+    "recovered.sharpWordUnknown": 148,
+    "sketch.object": 418371,
+    "spline.extraValuesUnknown": 44144
+  },
+  "overlap": {
+    "197": {
+      "spline.ellipse": 80
+    }
+  },
+  "remaining": {
+    "expanded": {
+      "Animator__ZLB": 4036,
+      "DisplayLists__ZLB": 1662017,
+      "DisplayLists__Zip": 37648,
+      "VisualStates__ZLB": 33259
+    },
+    "extracted": {
+      "3DViewMetaData": 4,
+      "Animator": 60020,
+      "AssyVisualData": 340,
+      "CMMotionLoadMapU": 9470,
+      "CMgr": 1310681,
+      "CMgrHdr": 148,
+      "CnfgObjs": 350493,
+      "Config-N": 5394606,
+      "Config-N-CnfgObjs": 16298,
+      "Config-N-DownstreamIdData": 184895,
+      "Config-N-ModelHeader": 762107,
+      "Config-N-ResolvedFeatures": 18201887,
+      "Config0-Schema1": 17163,
+      "CusProps": 102540,
+      "DLUpdateStamp": 1272,
+      "Definition": 992731,
+      "DisplayLists": 7994686,
+      "GSSLCAMWorksPDM": 13632,
+      "GSSLMachineWorks": 1616529,
+      "Header": 3963,
+      "Header2": 887164,
+      "MATERIALTREE": 169872,
+      "MBLinkData": 131013,
+      "MOLDFLOWXpress": 3360,
+      "ModelStamps": 2520,
+      "OLE_Item_Data": 496,
+      "OleItems": 261127,
+      "PBPDF": 222,
+      "Printing": 2806,
+      "SwDocContentMgrInfo": 135730,
+      "TextureNameMap": 236,
+      "ThirdPtySTGStore": 77508,
+      "View Orientation Data": 1872,
+      "VisualStates": 1311729,
+      "VisualStates_DisplayPane": 16,
+      "eModelLic": 840
+    }
+  },
+  "remainingBytes": {
+    "expanded": 1736960,
+    "extracted": 40019976
+  },
+  "totals": {
+    "expanded": 75183326,
+    "extracted": 178721829,
+    "files": 217,
+    "physical": 81468633,
+    "streams": 9087
+  }
+}

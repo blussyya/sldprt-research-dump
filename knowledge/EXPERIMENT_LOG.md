@@ -2168,3 +2168,8 @@ differs on many of the same parts.
 [Versioned component widths](evidence/2026-12-17_v0.5-EXP199.md) locate the
 owning feature ID. The handle slot and the digits in the saved entity name
 can differ because the latter give the entity ID.
+
+## EXP-200, 2026-12-17. Updated parameter and appearance offsets
+
+[The atlas delta](evidence/2026-12-17_v0.5-EXP200.md) extends the file maps
+and catches one appearance range that crossed a separate plane record.
