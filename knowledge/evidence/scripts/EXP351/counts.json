@@ -1,0 +1,79 @@
+{
+  "deltaSHA256": "f1d59a0f577db6b931bd8ca3463a87fb1c0d0f5d7a457181c5cc60eab8b73fa2",
+  "incomingOverlap": {},
+  "newBytes": {
+    "349": 137423,
+    "350": 7891
+  },
+  "overlap": {
+    "349": {
+      "parameter.header": 2988,
+      "parameter.headerTailUnknown": 1098,
+      "parameter.nameNode": 2492,
+      "parameter.scalarF64": 320
+    },
+    "350": {
+      "componentFace.componentBodyUnknown": 75,
+      "componentFace.componentTag": 2,
+      "componentFace.facePrefixWordsUnknown": 20,
+      "componentFace.faceSentinels": 16,
+      "componentFace.faceTag": 17,
+      "componentFace.faceZeroWordUnknown": 2,
+      "componentFace.wrapperDeclaration": 18,
+      "componentFace.zeroByteUnknown": 1,
+      "vertexRef.componentBodyUnknown": 79,
+      "vertexRef.componentTag": 2,
+      "vertexRef.kindWordUnknown": 4,
+      "vertexRef.prefixUnknown": 8,
+      "vertexRef.twoFFFFWords": 8,
+      "vertexRef.twoSentinels": 16,
+      "vertexRef.vertexDeclaration": 19,
+      "vertexRef.wrapperDeclaration": 20,
+      "vertexRef.zeroByteUnknown": 1,
+      "vertexRef.zeroWordUnknown": 2
+    }
+  },
+  "refinedBytes": {
+    "350": 34001
+  },
+  "remainingBytes": {
+    "expanded": 263797,
+    "extracted": 21698759
+  },
+  "remainingExtracted": {
+    "3DViewMetaData": 4,
+    "Animator": 60020,
+    "AssyVisualData": 340,
+    "CMMotionLoadMapU": 9470,
+    "CMgr": 1074055,
+    "CMgrHdr": 148,
+    "CnfgObjs": 350493,
+    "Config-N": 3228380,
+    "Config-N-CnfgObjs": 16298,
+    "Config-N-DownstreamIdData": 100547,
+    "Config-N-ModelHeader": 59089,
+    "Config-N-ResolvedFeatures": 11041251,
+    "Config0-Schema1": 17163,
+    "CusProps": 102540,
+    "DLUpdateStamp": 1272,
+    "Definition": 189281,
+    "DisplayLists": 2011707,
+    "GSSLMachineWorks": 1527353,
+    "Header": 3963,
+    "Header2": 67376,
+    "MATERIALTREE": 169872,
+    "MBLinkData": 131013,
+    "MOLDFLOWXpress": 3360,
+    "ModelStamps": 2520,
+    "OLE_Item_Data": 496,
+    "OleItems": 261127,
+    "PBPDF": 222,
+    "Printing": 2806,
+    "TextureNameMap": 236,
+    "ThirdPtySTGStore": 946,
+    "View Orientation Data": 1872,
+    "VisualStates": 1262683,
+    "VisualStates_DisplayPane": 16,
+    "eModelLic": 840
+  }
+}

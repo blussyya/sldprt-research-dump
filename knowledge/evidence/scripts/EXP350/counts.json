@@ -1,0 +1,206 @@
+{
+  "byCode": {
+    "1500": {
+      "configStreams": 1,
+      "sketchDeclarations": 1,
+      "streamsWithLists": 0
+    },
+    "1950": {
+      "configStreams": 1,
+      "sketchDeclarations": 1,
+      "streamsWithLists": 0
+    },
+    "3400": {
+      "configStreams": 1,
+      "sketchDeclarations": 1,
+      "streamsWithLists": 0
+    },
+    "4400": {
+      "arcs": 0,
+      "arrays": 4,
+      "bytes": 1060,
+      "centreCountDisagrees": 0,
+      "configStreams": 2,
+      "declarations": 2,
+      "endpoints": 4,
+      "endpointsOutOfRange": 0,
+      "lineEndsCoincide": 0,
+      "lines": 2,
+      "lowBitSetSegments": 0,
+      "oneBasedEndpointsOutOfRange": 2,
+      "points": 6,
+      "recordedUseDeficit": 0,
+      "recordedUseSurplus": 0,
+      "sketchDeclarations": 2,
+      "streamsWithLists": 2,
+      "unflaggedEndpointsOutOfRange": 0
+    },
+    "4700": {
+      "configStreams": 27,
+      "sketchDeclarations": 0,
+      "streamsWithLists": 0
+    },
+    "6000": {
+      "configStreams": 3,
+      "sketchDeclarations": 0,
+      "streamsWithLists": 0
+    },
+    "7000": {
+      "configStreams": 3,
+      "sketchDeclarations": 0,
+      "streamsWithLists": 0
+    },
+    "8000": {
+      "configStreams": 2,
+      "sketchDeclarations": 0,
+      "streamsWithLists": 0
+    },
+    "9000": {
+      "configStreams": 40,
+      "sketchDeclarations": 0,
+      "streamsWithLists": 0
+    },
+    "10000": {
+      "configStreams": 9,
+      "sketchDeclarations": 1,
+      "streamsWithLists": 0
+    },
+    "11000": {
+      "configStreams": 7,
+      "sketchDeclarations": 0,
+      "streamsWithLists": 0
+    },
+    "12000": {
+      "arcCentresOutOfRange": 6,
+      "arcs": 17,
+      "arrays": 7,
+      "bytes": 19522,
+      "centreCountDisagrees": 0,
+      "configStreams": 15,
+      "declarations": 3,
+      "endpoints": 100,
+      "endpointsOutOfRange": 16,
+      "lineEndsCoincide": 0,
+      "lines": 33,
+      "lowBitSetSegments": 17,
+      "matchingOneBasedSlots": 8,
+      "matchingZeroBasedSlots": 38,
+      "oneBasedEndpointsOutOfRange": 21,
+      "pointHandles": 38,
+      "points": 65,
+      "recordedUseDeficit": 0,
+      "recordedUseSurplus": 0,
+      "sketchDeclarations": 3,
+      "streamsWithLists": 3,
+      "unflaggedCentresOutOfRange": 0,
+      "unflaggedEndpointsOutOfRange": 0
+    },
+    "13000": {
+      "configStreams": 11,
+      "sketchDeclarations": 0,
+      "streamsWithLists": 0
+    },
+    "14000": {
+      "configStreams": 6,
+      "sketchDeclarations": 0,
+      "streamsWithLists": 0
+    },
+    "15000": {
+      "arcCentresOutOfRange": 0,
+      "arcs": 4,
+      "arrays": 4,
+      "bytes": 11094,
+      "centreCountDisagrees": 0,
+      "configStreams": 64,
+      "declarations": 1,
+      "endpoints": 50,
+      "endpointsOutOfRange": 0,
+      "equalRadii": 1,
+      "lineEndsCoincide": 0,
+      "lines": 21,
+      "lowBitSetSegments": 4,
+      "matchingOneBasedSlots": 6,
+      "matchingZeroBasedSlots": 25,
+      "nonclosedArcs": 1,
+      "oneBasedEndpointsOutOfRange": 7,
+      "pointHandles": 25,
+      "points": 35,
+      "recordedUseDeficit": 0,
+      "recordedUseSurplus": 0,
+      "sketchDeclarations": 1,
+      "streamsWithLists": 1,
+      "unflaggedCentresOutOfRange": 0,
+      "unflaggedEndpointsOutOfRange": 0
+    },
+    "16000": {
+      "configStreams": 15,
+      "sketchDeclarations": 0,
+      "streamsWithLists": 0
+    },
+    "17000": {
+      "configStreams": 19,
+      "sketchDeclarations": 0,
+      "streamsWithLists": 0
+    },
+    "18000": {
+      "arcCentresOutOfRange": 0,
+      "arcs": 25,
+      "arrays": 2,
+      "bytes": 10526,
+      "centreCountDisagrees": 0,
+      "configStreams": 19,
+      "declarations": 2,
+      "endpoints": 66,
+      "endpointsOutOfRange": 0,
+      "equalRadii": 24,
+      "lineEndsCoincide": 0,
+      "lines": 8,
+      "lowBitSetSegments": 16,
+      "matchingOneBasedSlots": 4,
+      "matchingZeroBasedSlots": 17,
+      "nonclosedArcs": 24,
+      "oneBasedEndpointsOutOfRange": 0,
+      "pointHandles": 17,
+      "points": 45,
+      "recordedUseDeficit": 0,
+      "recordedUseSurplus": 0,
+      "sketchDeclarations": 2,
+      "streamsWithLists": 2,
+      "unflaggedCentresOutOfRange": 0,
+      "unflaggedEndpointsOutOfRange": 0
+    },
+    "19000": {
+      "configStreams": 14,
+      "sketchDeclarations": 0,
+      "streamsWithLists": 0
+    }
+  },
+  "rangesSHA256": "9c1ec7202a74bd48ca9a010eaef30ec70f6a253fc403bace4ad07ead06031206",
+  "totals": {
+    "arcCentresOutOfRange": 6,
+    "arcs": 46,
+    "arrays": 17,
+    "bytes": 42202,
+    "centreCountDisagrees": 0,
+    "configStreams": 259,
+    "declarations": 8,
+    "endpoints": 220,
+    "endpointsOutOfRange": 16,
+    "equalRadii": 25,
+    "lineEndsCoincide": 0,
+    "lines": 64,
+    "lowBitSetSegments": 37,
+    "matchingOneBasedSlots": 18,
+    "matchingZeroBasedSlots": 80,
+    "nonclosedArcs": 25,
+    "oneBasedEndpointsOutOfRange": 30,
+    "pointHandles": 80,
+    "points": 151,
+    "recordedUseDeficit": 0,
+    "recordedUseSurplus": 0,
+    "sketchDeclarations": 12,
+    "streamsWithLists": 8,
+    "unflaggedCentresOutOfRange": 0,
+    "unflaggedEndpointsOutOfRange": 0
+  }
+}
