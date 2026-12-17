@@ -115,8 +115,9 @@ Its five names select one earlier side opposite the sketch support in 169 parts.
 remain unmatched, nearest to the expected star if P4 is changed to P2. Do not make that a
 reader rule. [EXP-729](evidence/2026-12-17_v0.5-EXP729.md) identifies the per-body
 chooser's primary P number by exact native projections in all 173. The 16 competing segment
-IDs that select different lines fail geometrically. Sixty-one cases still have two matching
-native pointers across states. Use the grouped chooser's native adjacency to narrow these.
+IDs that select different lines fail geometrically. [EXP-730](evidence/2026-12-17_v0.5-EXP730.md)
+narrows all 61 remaining P8 cases to one native face and state by their four FIN neighbors.
+The grouped chooser reference table and the full ICE body remain open.
 [EXP-728](evidence/2026-12-17_v0.5-EXP728.md) adds the 260 outside bytes of
 20 verified literal ICE declarations to the original atlas. Its body and geometry labels
 are unchanged.
