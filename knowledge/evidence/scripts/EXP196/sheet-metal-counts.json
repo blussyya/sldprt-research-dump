@@ -1,0 +1,99 @@
+{
+  "codes": {
+    "16000": 5
+  },
+  "files": 5,
+  "groups": {
+    "bend": {
+      "arrays": 19,
+      "arraysWithDifferences": 16,
+      "differentPoints": 130,
+      "nonZeroAt38": 0,
+      "notTwoOrFewerActiveIncidences": 0,
+      "overCountedByActive": 0,
+      "points": 152,
+      "recordedMaximum": 22,
+      "wouldMatchWithFlagged": 0,
+      "wouldMatchWithRelations": 0
+    },
+    "other": {
+      "arrays": 48,
+      "points": 565
+    }
+  },
+  "identicalWithCountersMasked": [
+    [
+      "16cf9b74260683cdabc2bf8ac30d22af22979e935e011ea833aa58fb04d7d53d",
+      "1916bccc96fef9e10b6d5ea6a16b786c1573887ac5dd0d037d211928da3c3c42",
+      [
+        [
+          9,
+          288741,
+          289779,
+          [
+            4,
+            4,
+            4,
+            4
+          ]
+        ],
+        [
+          9,
+          302035,
+          303073,
+          [
+            6,
+            6,
+            6,
+            6
+          ]
+        ]
+      ]
+    ]
+  ],
+  "rangesSHA256": "c39c2a08286f7e8e050ced22ea8a93073f46994b69a8d83d927e8d75370a758c",
+  "skipped": [
+    [
+      "f6e650c0b0095c9bb970a14994f165995ddf53db356f714aff9fe4a361cf92ba",
+      9,
+      135526,
+      138597,
+      13
+    ],
+    [
+      "f6e650c0b0095c9bb970a14994f165995ddf53db356f714aff9fe4a361cf92ba",
+      9,
+      141353,
+      144405,
+      13
+    ],
+    [
+      "f6e650c0b0095c9bb970a14994f165995ddf53db356f714aff9fe4a361cf92ba",
+      9,
+      253373,
+      259261,
+      27
+    ],
+    [
+      "16cf9b74260683cdabc2bf8ac30d22af22979e935e011ea833aa58fb04d7d53d",
+      9,
+      219242,
+      222313,
+      13
+    ],
+    [
+      "16cf9b74260683cdabc2bf8ac30d22af22979e935e011ea833aa58fb04d7d53d",
+      9,
+      225177,
+      228229,
+      13
+    ],
+    [
+      "16cf9b74260683cdabc2bf8ac30d22af22979e935e011ea833aa58fb04d7d53d",
+      9,
+      383513,
+      389401,
+      27
+    ]
+  ]
+}

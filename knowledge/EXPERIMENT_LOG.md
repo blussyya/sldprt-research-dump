@@ -2146,3 +2146,8 @@ inside named records.
 
 [The parameter payload](evidence/2026-12-17_v0.5-EXP195.md) agrees with all
 1,513 comparable PMI values. Read the parameter class to choose its width.
+
+## EXP-196, 2026-12-17. Point-use words on bend lines
+
+[Two sets of parts](evidence/2026-12-17_v0.5-EXP196.md) contain matching
+bend-line arrays with different point-use words. All other bytes agree.
