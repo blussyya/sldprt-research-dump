@@ -1,0 +1,28 @@
+{
+  "byRelease": {
+    "11000": {
+      "verified": 11
+    }
+  },
+  "classes": {
+    "moLineAxisData_c": 3,
+    "moSurfaceAxisData_c": 2
+  },
+  "counts": {
+    "checkedLightweightAxes": 11,
+    "checkedSignedSpans": 11,
+    "literalAxisFeatureDeclaration": 5,
+    "matchingFeatureIdentity": 11,
+    "negativeSpanProvesSignedValue": 2,
+    "nonPrincipalDirections": 2,
+    "originEqualsAxisMidpoint": 0,
+    "originEqualsLightweightPoint": 11,
+    "shiftedEndpointControl": 0,
+    "spansReversedControl": 0,
+    "startEndDirectionExactlyEqual": 11,
+    "startEndDirectionMatch": 11,
+    "verifiedFiles": 5,
+    "verifiedStreams": 5
+  },
+  "rangesSHA256": "ee5cb9cf1cd946c62047990c891ed0e5cdb753156868c4f88e9a0f364e386ed6"
+}

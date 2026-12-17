@@ -1,0 +1,52 @@
+{
+  "byRelease": {
+    "5000": {
+      "verified": 54
+    },
+    "6000": {
+      "verified": 123
+    },
+    "7000": {
+      "verified": 55
+    },
+    "8000": {
+      "verified": 42
+    },
+    "9000": {
+      "verified": 178
+    },
+    "10000": {
+      "verified": 81
+    },
+    "11000": {
+      "verified": 93
+    },
+    "13000": {
+      "verified": 22
+    },
+    "14000": {
+      "verified": 6
+    }
+  },
+  "classes": {
+    "moPlaneInterAxisData_c": 80,
+    "moSurfaceAxisData_c": 3
+  },
+  "counts": {
+    "checkedLightweightAxes": 654,
+    "checkedSignedSpans": 654,
+    "literalAxisFeatureDeclaration": 88,
+    "matchingFeatureIdentity": 654,
+    "negativeSpanProvesSignedValue": 1,
+    "nonPrincipalDirections": 8,
+    "originEqualsAxisMidpoint": 648,
+    "originEqualsLightweightPoint": 654,
+    "shiftedEndpointControl": 0,
+    "spansReversedControl": 648,
+    "startEndDirectionExactlyEqual": 654,
+    "startEndDirectionMatch": 654,
+    "verifiedFiles": 75,
+    "verifiedStreams": 88
+  },
+  "rangesSHA256": "b844653cdf7c226adca100a816006d20a280f50f03ac163d93cdc1cbd4a20c60"
+}
