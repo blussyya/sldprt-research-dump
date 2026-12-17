@@ -1,0 +1,38 @@
+{
+  "counts": {
+    "earlierCyclesWithSameLength": 1,
+    "earlierSketchArraysLargeEnough": 1,
+    "identicalCentres": 2,
+    "identicalEndpoints": 558,
+    "matchedCentres": 2,
+    "matchedEndpoints": 564,
+    "matchedLoopRotations": 1,
+    "matchedSegments": 282,
+    "rotationsWithSameKinds": 2
+  },
+  "failedRotations": [
+    [
+      "15567d51",
+      7,
+      14623,
+      true,
+      252,
+      0
+    ]
+  ],
+  "rangesSHA256": "018d3f136701293145fbdfbd7108621fda95dffde39a7ccd9388942de4c4a9d3",
+  "results": [
+    [
+      "15567d515daf8dd607c50ab8f982fc865aa6baa63901e524b3c447aaf38f039a",
+      7,
+      14623,
+      96783,
+      false,
+      280,
+      9.813077866773595e-18,
+      0.0,
+      9.7895193676708e-18,
+      1.2450605390994425e-14
+    ]
+  ]
+}
