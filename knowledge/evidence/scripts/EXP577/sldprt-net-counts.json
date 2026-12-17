@@ -1,0 +1,354 @@
+{
+  "counts": {
+    "checkedSpans": 3730,
+    "closedStreams": 3,
+    "coveredBytes": 20414,
+    "digestVerified": 3,
+    "sameShortFeatureLink": 36,
+    "surfaceObjects": 257,
+    "surfaceObjectsAgainstCount": 247
+  },
+  "files": [
+    {
+      "digest": "0e58185e",
+      "end": 1846,
+      "expectedCount": 40,
+      "id": 5,
+      "length": 28315,
+      "partCode": 14000,
+      "selected": 0,
+      "shiftControls": {
+        "-2": {
+          "closed": true,
+          "firstIsDeclaration": false
+        },
+        "2": {
+          "closed": false,
+          "firstIsDeclaration": false
+        }
+      },
+      "tries": [
+        {
+          "at": 1846,
+          "baseObjects": 40,
+          "boundaryChildAbsent": 0,
+          "classes": {
+            "moEndFace3IntSurfIdRep_c": 2,
+            "moEndFaceSurfIdRep_c": 2,
+            "moFilletSurfIdRep_c": 4,
+            "moFromSktEnt3IntSurfIdRep_c": 9,
+            "moFromSktEntSurfIdRep_c": 4,
+            "moWzdHoleSurfIdRep_c": 19
+          },
+          "error": "",
+          "featureLinks": 40,
+          "firstLinkMatches": false,
+          "full": true,
+          "matchedLinks": 35,
+          "matchingStem": 5,
+          "outer": 33,
+          "pathComparisons": 5,
+          "pathSuffixes": 5,
+          "shift": 0,
+          "surfaceObjects": 40,
+          "unresolvedInternal": 1,
+          "variant": -4
+        },
+        {
+          "at": 1846,
+          "baseObjects": 40,
+          "boundaryChildAbsent": 0,
+          "classes": {
+            "moEndFace3IntSurfIdRep_c": 2,
+            "moEndFaceSurfIdRep_c": 2,
+            "moFilletSurfIdRep_c": 4,
+            "moFromSktEnt3IntSurfIdRep_c": 9,
+            "moFromSktEntSurfIdRep_c": 4,
+            "moWzdHoleSurfIdRep_c": 19
+          },
+          "error": "",
+          "featureLinks": 40,
+          "firstLinkMatches": true,
+          "full": true,
+          "matchedLinks": 36,
+          "matchingStem": 5,
+          "outer": 23,
+          "pathComparisons": 5,
+          "pathSuffixes": 5,
+          "shift": 0,
+          "surfaceObjects": 40,
+          "unresolvedInternal": 0,
+          "variant": 0
+        },
+        {
+          "at": 641,
+          "baseObjects": 1,
+          "boundaryChildAbsent": 0,
+          "classes": {
+            "moFromSktEntSurfIdRep_c": 1
+          },
+          "error": "Error: unknown class index 12",
+          "featureLinks": 5,
+          "firstLinkMatches": false,
+          "full": false,
+          "matchedLinks": 4,
+          "matchingStem": 1,
+          "outer": 3,
+          "pathComparisons": 1,
+          "pathSuffixes": 1,
+          "shift": 0,
+          "surfaceObjects": 1,
+          "unresolvedInternal": 0,
+          "variant": 4
+        },
+        {
+          "at": 534,
+          "baseObjects": 1,
+          "boundaryChildAbsent": 0,
+          "classes": {
+            "moFromSktEntSurfIdRep_c": 1
+          },
+          "error": "Error: outer reference",
+          "featureLinks": 1,
+          "firstLinkMatches": false,
+          "full": false,
+          "matchedLinks": 0,
+          "matchingStem": 1,
+          "outer": 2,
+          "pathComparisons": 1,
+          "pathSuffixes": 1,
+          "shift": 0,
+          "surfaceObjects": 1,
+          "unresolvedInternal": 2,
+          "variant": 8
+        }
+      ]
+    },
+    {
+      "digest": "6662835c",
+      "end": 11148,
+      "expectedCount": 127,
+      "id": 36,
+      "length": 111451,
+      "partCode": 14000,
+      "selected": 0,
+      "shiftControls": {
+        "-2": {
+          "closed": true,
+          "firstIsDeclaration": false
+        },
+        "2": {
+          "closed": false,
+          "firstIsDeclaration": false
+        }
+      },
+      "tries": [
+        {
+          "at": 1327,
+          "baseObjects": 12,
+          "boundaryChildAbsent": 0,
+          "classes": {
+            "moEndFaceSurfIdRep_c": 2,
+            "moFilletSurfIdRep_c": 1,
+            "moFromSktEnt3IntSurfIdRep_c": 5,
+            "moFromSktEntSurfIdRep_c": 4
+          },
+          "error": "Error: outer reference",
+          "featureLinks": 12,
+          "firstLinkMatches": false,
+          "full": false,
+          "matchedLinks": 0,
+          "matchingStem": 12,
+          "outer": 23,
+          "pathComparisons": 12,
+          "pathSuffixes": 12,
+          "shift": 0,
+          "surfaceObjects": 12,
+          "unresolvedInternal": 3,
+          "variant": -4
+        },
+        {
+          "at": 11148,
+          "baseObjects": 127,
+          "boundaryChildAbsent": 1,
+          "classes": {
+            "moEndFaceSurfIdRep_c": 2,
+            "moFilletSurfIdRep_c": 4,
+            "moFromSktEnt3IntSurfIdRep_c": 13,
+            "moFromSktEntSurfIdRep_c": 4,
+            "moWzdHoleSurfIdRep_c": 104
+          },
+          "error": "",
+          "featureLinks": 127,
+          "firstLinkMatches": false,
+          "full": true,
+          "matchedLinks": 0,
+          "matchingStem": 127,
+          "outer": 109,
+          "pathComparisons": 127,
+          "pathSuffixes": 127,
+          "shift": 0,
+          "surfaceObjects": 127,
+          "unresolvedInternal": 0,
+          "variant": 0
+        },
+        {
+          "at": 321,
+          "baseObjects": 1,
+          "boundaryChildAbsent": 0,
+          "classes": {
+            "moEndFaceSurfIdRep_c": 1
+          },
+          "error": "Error: outer reference",
+          "featureLinks": 1,
+          "firstLinkMatches": false,
+          "full": false,
+          "matchedLinks": 0,
+          "matchingStem": 1,
+          "outer": 1,
+          "pathComparisons": 1,
+          "pathSuffixes": 1,
+          "shift": 0,
+          "surfaceObjects": 1,
+          "unresolvedInternal": 2,
+          "variant": 4
+        },
+        {
+          "at": 325,
+          "baseObjects": 1,
+          "boundaryChildAbsent": 0,
+          "classes": {
+            "moEndFaceSurfIdRep_c": 1
+          },
+          "error": "Error: outer reference",
+          "featureLinks": 1,
+          "firstLinkMatches": false,
+          "full": false,
+          "matchedLinks": 0,
+          "matchingStem": 1,
+          "outer": 1,
+          "pathComparisons": 1,
+          "pathSuffixes": 1,
+          "shift": 0,
+          "surfaceObjects": 1,
+          "unresolvedInternal": 2,
+          "variant": 8
+        }
+      ]
+    },
+    {
+      "digest": "691c128c",
+      "end": 7528,
+      "expectedCount": 80,
+      "id": 5,
+      "length": 72921,
+      "partCode": 16000,
+      "selected": 0,
+      "shiftControls": {
+        "-2": {
+          "closed": true,
+          "firstIsDeclaration": false
+        },
+        "2": {
+          "closed": false,
+          "firstIsDeclaration": false
+        }
+      },
+      "tries": [
+        {
+          "at": 1113,
+          "baseObjects": 10,
+          "boundaryChildAbsent": 0,
+          "classes": {
+            "moEndFaceSurfIdRep_c": 2,
+            "moFromSktEntSurfIdRep_c": 4,
+            "moWzdHoleSurfIdRep_c": 4
+          },
+          "error": "Error: outer reference",
+          "featureLinks": 10,
+          "firstLinkMatches": false,
+          "full": false,
+          "matchedLinks": 0,
+          "matchingStem": 10,
+          "outer": 22,
+          "pathComparisons": 10,
+          "pathSuffixes": 10,
+          "shift": 0,
+          "surfaceObjects": 10,
+          "unresolvedInternal": 3,
+          "variant": -4
+        },
+        {
+          "at": 7528,
+          "baseObjects": 80,
+          "boundaryChildAbsent": 0,
+          "classes": {
+            "moEndFaceSurfIdRep_c": 2,
+            "moFilletSurfIdRep_c": 2,
+            "moFromSktEnt3IntSurfIdRep_c": 24,
+            "moFromSktEntSurfIdRep_c": 4,
+            "moLPatternSurfIdRep_c": 6,
+            "moMirPatternSurfIdRep_c": 4,
+            "moWzdHoleSurfIdRep_c": 48
+          },
+          "error": "",
+          "featureLinks": 90,
+          "firstLinkMatches": false,
+          "full": true,
+          "matchedLinks": 0,
+          "matchingStem": 81,
+          "outer": 62,
+          "pathComparisons": 81,
+          "pathSuffixes": 81,
+          "shift": 0,
+          "surfaceObjects": 90,
+          "unresolvedInternal": 0,
+          "variant": 0
+        },
+        {
+          "at": 323,
+          "baseObjects": 1,
+          "boundaryChildAbsent": 0,
+          "classes": {
+            "moEndFaceSurfIdRep_c": 1
+          },
+          "error": "Error: outer reference",
+          "featureLinks": 1,
+          "firstLinkMatches": false,
+          "full": false,
+          "matchedLinks": 0,
+          "matchingStem": 1,
+          "outer": 1,
+          "pathComparisons": 1,
+          "pathSuffixes": 1,
+          "shift": 0,
+          "surfaceObjects": 1,
+          "unresolvedInternal": 2,
+          "variant": 4
+        },
+        {
+          "at": 327,
+          "baseObjects": 1,
+          "boundaryChildAbsent": 0,
+          "classes": {
+            "moEndFaceSurfIdRep_c": 1
+          },
+          "error": "Error: outer reference",
+          "featureLinks": 1,
+          "firstLinkMatches": false,
+          "full": false,
+          "matchedLinks": 0,
+          "matchingStem": 1,
+          "outer": 1,
+          "pathComparisons": 1,
+          "pathSuffixes": 1,
+          "shift": 0,
+          "surfaceObjects": 1,
+          "unresolvedInternal": 2,
+          "variant": 8
+        }
+      ]
+    }
+  ],
+  "rangesSHA256": "988024c697ddf848a0eb7a5fc5d6f0e134f4182a387e745af5f10747899618f5"
+}

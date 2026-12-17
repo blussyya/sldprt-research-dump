@@ -1,0 +1,53 @@
+{
+  "byLabel": {
+    "downstreamExtension.appendEdgeCount": 4,
+    "downstreamExtension.appendFaceCount": 4,
+    "downstreamExtension.appendFinalZero": 4,
+    "downstreamExtension.appendGuidKeyUnknown": 8,
+    "downstreamExtension.appendGuidPrefixZerosUnknown": 28,
+    "downstreamExtension.appendHeaderWordCount": 4,
+    "downstreamExtension.appendHeaderWordsUnknown": 8,
+    "downstreamExtension.appendHeaderZero": 4,
+    "downstreamExtension.appendLookupId": 84,
+    "downstreamExtension.postFaceCount": 12,
+    "downstreamExtension.postFaceWordUnknown": 4,
+    "downstreamSurface.classDeclaration": 600,
+    "downstreamSurface.documentConfiguration": 210,
+    "downstreamSurface.documentFieldsUnknown": 450,
+    "downstreamSurface.documentHandleString": 1430,
+    "downstreamSurface.documentHeaderUnknown": 175,
+    "downstreamSurface.documentInlineString": 300,
+    "downstreamSurface.documentTailUnknown": 304,
+    "downstreamSurface.featureLinkIdUnknown": 68,
+    "downstreamSurface.featureLinkSecondUnknown": 68,
+    "downstreamSurface.nullReference": 420,
+    "downstreamSurface.objectReference": 378,
+    "downstreamSurface.sameLinkCreationSecond": 628,
+    "downstreamSurface.sameLinkFeatureId": 628,
+    "downstreamSurface.shortClassTag": 706,
+    "downstreamSurface.surfaceBodyUnknown": 516,
+    "downstreamSurface.surfaceSelectorUnknown": 372
+  },
+  "conflicts": {
+    "577": {
+      "downstream.firstClassDeclaration": 116
+    },
+    "578": {
+      "key.string": 76
+    }
+  },
+  "deltaSHA256": "4f7c46b8569c864c20d4bfa81fe9aae0d493ffe62003a9ea8e51043aec5caaf3",
+  "expandedExplicitUnknown": 146433,
+  "extractedExplicitUnknown": 12093502,
+  "newExtractedBytes": 7417,
+  "refinedByLabel": {
+    "downstreamExtension.appendKeyUnknown": 84
+  },
+  "refinedExtractedBytes": 84,
+  "remainingBytes": {
+    "expanded": 77519,
+    "extracted": 14358191
+  },
+  "remainingDownstreamIdData": 0,
+  "remainingResolvedFeatures": 7469775
+}

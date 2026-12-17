@@ -1,0 +1,461 @@
+{
+  "counts": {
+    "checkedSpans": 1479,
+    "closedStreams": 4,
+    "coveredBytes": 7369,
+    "digestVerified": 4,
+    "sameShortFeatureLink": 157,
+    "surfaceObjects": 174,
+    "surfaceObjectsAgainstCount": 164
+  },
+  "files": [
+    {
+      "digest": "1e794aad",
+      "end": 2704,
+      "expectedCount": 102,
+      "id": 6,
+      "length": 122287,
+      "partCode": 17000,
+      "selected": 4,
+      "shiftControls": {
+        "-2": {
+          "closed": true,
+          "firstIsDeclaration": false
+        },
+        "2": {
+          "closed": false,
+          "firstIsDeclaration": false
+        }
+      },
+      "tries": [
+        {
+          "at": 364,
+          "baseObjects": 1,
+          "boundaryChildAbsent": 0,
+          "classes": {
+            "moFromSktEntSurfIdRep_c": 1
+          },
+          "error": "Error: outer reference",
+          "featureLinks": 1,
+          "firstLinkMatches": false,
+          "full": false,
+          "matchedLinks": 0,
+          "matchingStem": 1,
+          "outer": 1,
+          "pathComparisons": 1,
+          "pathSuffixes": 1,
+          "shift": 0,
+          "surfaceObjects": 1,
+          "unresolvedInternal": 2,
+          "variant": -4
+        },
+        {
+          "at": 2704,
+          "baseObjects": 102,
+          "boundaryChildAbsent": 0,
+          "classes": {
+            "moBendModifiedSurfIdRep_c": 10,
+            "moEndFaceSurfIdRep_c": 2,
+            "moFromSktEntSurfIdRep_c": 92,
+            "moUnBendSurfIdRep_c": 8
+          },
+          "error": "",
+          "featureLinks": 112,
+          "firstLinkMatches": false,
+          "full": true,
+          "matchedLinks": 111,
+          "matchingStem": 1,
+          "outer": 46,
+          "pathComparisons": 1,
+          "pathSuffixes": 1,
+          "shift": 0,
+          "surfaceObjects": 112,
+          "unresolvedInternal": 1,
+          "variant": 0
+        },
+        {
+          "at": 2704,
+          "baseObjects": 102,
+          "boundaryChildAbsent": 0,
+          "classes": {
+            "moBendModifiedSurfIdRep_c": 10,
+            "moEndFaceSurfIdRep_c": 2,
+            "moFromSktEntSurfIdRep_c": 92,
+            "moUnBendSurfIdRep_c": 8
+          },
+          "error": "",
+          "featureLinks": 112,
+          "firstLinkMatches": true,
+          "full": true,
+          "matchedLinks": 112,
+          "matchingStem": 1,
+          "outer": 44,
+          "pathComparisons": 1,
+          "pathSuffixes": 1,
+          "shift": 0,
+          "surfaceObjects": 112,
+          "unresolvedInternal": 0,
+          "variant": 4
+        },
+        {
+          "at": 386,
+          "baseObjects": 1,
+          "boundaryChildAbsent": 0,
+          "classes": {
+            "moFromSktEntSurfIdRep_c": 1
+          },
+          "error": "Error: outer reference",
+          "featureLinks": 2,
+          "firstLinkMatches": false,
+          "full": false,
+          "matchedLinks": 1,
+          "matchingStem": 1,
+          "outer": 1,
+          "pathComparisons": 1,
+          "pathSuffixes": 1,
+          "shift": 0,
+          "surfaceObjects": 1,
+          "unresolvedInternal": 1,
+          "variant": 8
+        }
+      ]
+    },
+    {
+      "digest": "3e41786b",
+      "end": 866,
+      "expectedCount": 18,
+      "id": 41,
+      "length": 13243,
+      "partCode": 18000,
+      "selected": 0,
+      "shiftControls": {
+        "-2": {
+          "closed": true,
+          "firstIsDeclaration": false
+        },
+        "2": {
+          "closed": false,
+          "firstIsDeclaration": false
+        }
+      },
+      "tries": [
+        {
+          "at": 866,
+          "baseObjects": 18,
+          "boundaryChildAbsent": 0,
+          "classes": {
+            "moEndFaceSurfIdRep_c": 2,
+            "moFromSktEntSurfIdRep_c": 4,
+            "moWzdHoleSurfIdRep_c": 12
+          },
+          "error": "",
+          "featureLinks": 18,
+          "firstLinkMatches": false,
+          "full": true,
+          "matchedLinks": 17,
+          "matchingStem": 1,
+          "outer": 14,
+          "pathComparisons": 1,
+          "pathSuffixes": 1,
+          "shift": 0,
+          "surfaceObjects": 18,
+          "unresolvedInternal": 1,
+          "variant": -4
+        },
+        {
+          "at": 866,
+          "baseObjects": 18,
+          "boundaryChildAbsent": 0,
+          "classes": {
+            "moEndFaceSurfIdRep_c": 2,
+            "moFromSktEntSurfIdRep_c": 4,
+            "moWzdHoleSurfIdRep_c": 12
+          },
+          "error": "",
+          "featureLinks": 18,
+          "firstLinkMatches": true,
+          "full": true,
+          "matchedLinks": 18,
+          "matchingStem": 1,
+          "outer": 12,
+          "pathComparisons": 1,
+          "pathSuffixes": 1,
+          "shift": 0,
+          "surfaceObjects": 18,
+          "unresolvedInternal": 0,
+          "variant": 0
+        },
+        {
+          "at": 532,
+          "baseObjects": 1,
+          "boundaryChildAbsent": 0,
+          "classes": {
+            "moFromSktEntSurfIdRep_c": 1
+          },
+          "error": "Error: unknown class index 16",
+          "featureLinks": 5,
+          "firstLinkMatches": false,
+          "full": false,
+          "matchedLinks": 4,
+          "matchingStem": 1,
+          "outer": 3,
+          "pathComparisons": 1,
+          "pathSuffixes": 1,
+          "shift": 0,
+          "surfaceObjects": 1,
+          "unresolvedInternal": 0,
+          "variant": 4
+        },
+        {
+          "at": 436,
+          "baseObjects": 1,
+          "boundaryChildAbsent": 0,
+          "classes": {
+            "moFromSktEntSurfIdRep_c": 1
+          },
+          "error": "Error: outer reference",
+          "featureLinks": 1,
+          "firstLinkMatches": false,
+          "full": false,
+          "matchedLinks": 0,
+          "matchingStem": 1,
+          "outer": 2,
+          "pathComparisons": 1,
+          "pathSuffixes": 1,
+          "shift": 0,
+          "surfaceObjects": 1,
+          "unresolvedInternal": 2,
+          "variant": 8
+        }
+      ]
+    },
+    {
+      "digest": "6ccc1814",
+      "end": 1408,
+      "expectedCount": 9,
+      "id": 41,
+      "length": 6219,
+      "partCode": 15000,
+      "selected": 0,
+      "shiftControls": {
+        "-2": {
+          "closed": true,
+          "firstIsDeclaration": false
+        },
+        "2": {
+          "closed": false,
+          "firstIsDeclaration": false
+        }
+      },
+      "tries": [
+        {
+          "at": 1132,
+          "baseObjects": 6,
+          "boundaryChildAbsent": 0,
+          "classes": {
+            "moEndFace3IntSurfIdRep_c": 1,
+            "moEndFaceSurfIdRep_c": 2,
+            "moFromSktEnt3IntSurfIdRep_c": 1,
+            "moFromSktEntSurfIdRep_c": 1,
+            "moWzdHoleSurfIdRep_c": 1
+          },
+          "error": "Error: outer reference",
+          "featureLinks": 6,
+          "firstLinkMatches": false,
+          "full": false,
+          "matchedLinks": 0,
+          "matchingStem": 6,
+          "outer": 11,
+          "pathComparisons": 6,
+          "pathSuffixes": 6,
+          "shift": 0,
+          "surfaceObjects": 6,
+          "unresolvedInternal": 2,
+          "variant": -4
+        },
+        {
+          "at": 1408,
+          "baseObjects": 9,
+          "boundaryChildAbsent": 0,
+          "classes": {
+            "moEndFace3IntSurfIdRep_c": 1,
+            "moEndFaceSurfIdRep_c": 2,
+            "moFilletSurfIdRep_c": 1,
+            "moFromSktEnt3IntSurfIdRep_c": 1,
+            "moFromSktEntSurfIdRep_c": 1,
+            "moWzdHoleSurfIdRep_c": 3
+          },
+          "error": "",
+          "featureLinks": 9,
+          "firstLinkMatches": false,
+          "full": true,
+          "matchedLinks": 0,
+          "matchingStem": 9,
+          "outer": 4,
+          "pathComparisons": 9,
+          "pathSuffixes": 9,
+          "shift": 0,
+          "surfaceObjects": 9,
+          "unresolvedInternal": 0,
+          "variant": 0
+        },
+        {
+          "at": 602,
+          "baseObjects": 1,
+          "boundaryChildAbsent": 0,
+          "classes": {
+            "moFromSktEntSurfIdRep_c": 1
+          },
+          "error": "Error: outer reference",
+          "featureLinks": 1,
+          "firstLinkMatches": false,
+          "full": false,
+          "matchedLinks": 0,
+          "matchingStem": 1,
+          "outer": 1,
+          "pathComparisons": 1,
+          "pathSuffixes": 1,
+          "shift": 0,
+          "surfaceObjects": 1,
+          "unresolvedInternal": 2,
+          "variant": 4
+        },
+        {
+          "at": 606,
+          "baseObjects": 1,
+          "boundaryChildAbsent": 0,
+          "classes": {
+            "moFromSktEntSurfIdRep_c": 1
+          },
+          "error": "Error: outer reference",
+          "featureLinks": 1,
+          "firstLinkMatches": false,
+          "full": false,
+          "matchedLinks": 0,
+          "matchingStem": 1,
+          "outer": 1,
+          "pathComparisons": 1,
+          "pathSuffixes": 1,
+          "shift": 0,
+          "surfaceObjects": 1,
+          "unresolvedInternal": 2,
+          "variant": 8
+        }
+      ]
+    },
+    {
+      "digest": "a0ab30c8",
+      "end": 2535,
+      "expectedCount": 35,
+      "id": 34,
+      "length": 43450,
+      "partCode": 15000,
+      "selected": 0,
+      "shiftControls": {
+        "-2": {
+          "closed": true,
+          "firstIsDeclaration": false
+        },
+        "2": {
+          "closed": false,
+          "firstIsDeclaration": false
+        }
+      },
+      "tries": [
+        {
+          "at": 1635,
+          "baseObjects": 23,
+          "boundaryChildAbsent": 0,
+          "classes": {
+            "moEndFaceSurfIdRep_c": 2,
+            "moFilletSurfIdRep_c": 4,
+            "moFromSktEnt3IntSurfIdRep_c": 6,
+            "moFromSktEntSurfIdRep_c": 4,
+            "moWzdHoleSurfIdRep_c": 7
+          },
+          "error": "Error: outer reference",
+          "featureLinks": 23,
+          "firstLinkMatches": false,
+          "full": false,
+          "matchedLinks": 19,
+          "matchingStem": 4,
+          "outer": 17,
+          "pathComparisons": 4,
+          "pathSuffixes": 4,
+          "shift": 0,
+          "surfaceObjects": 23,
+          "unresolvedInternal": 2,
+          "variant": -4
+        },
+        {
+          "at": 2535,
+          "baseObjects": 35,
+          "boundaryChildAbsent": 0,
+          "classes": {
+            "moEndFaceSurfIdRep_c": 2,
+            "moFilletSurfIdRep_c": 8,
+            "moFromSktEnt3IntSurfIdRep_c": 10,
+            "moFromSktEntSurfIdRep_c": 4,
+            "moWzdHoleSurfIdRep_c": 11
+          },
+          "error": "",
+          "featureLinks": 35,
+          "firstLinkMatches": true,
+          "full": true,
+          "matchedLinks": 27,
+          "matchingStem": 14,
+          "outer": 19,
+          "pathComparisons": 14,
+          "pathSuffixes": 14,
+          "shift": 0,
+          "surfaceObjects": 35,
+          "unresolvedInternal": 0,
+          "variant": 0
+        },
+        {
+          "at": 444,
+          "baseObjects": 1,
+          "boundaryChildAbsent": 0,
+          "classes": {
+            "moFromSktEntSurfIdRep_c": 1
+          },
+          "error": "Error: outer reference",
+          "featureLinks": 2,
+          "firstLinkMatches": false,
+          "full": false,
+          "matchedLinks": 1,
+          "matchingStem": 1,
+          "outer": 1,
+          "pathComparisons": 1,
+          "pathSuffixes": 1,
+          "shift": 0,
+          "surfaceObjects": 1,
+          "unresolvedInternal": 1,
+          "variant": 4
+        },
+        {
+          "at": 440,
+          "baseObjects": 1,
+          "boundaryChildAbsent": 0,
+          "classes": {
+            "moFromSktEntSurfIdRep_c": 1
+          },
+          "error": "Error: unknown class index 22178",
+          "featureLinks": 1,
+          "firstLinkMatches": false,
+          "full": false,
+          "matchedLinks": 0,
+          "matchingStem": 1,
+          "outer": 2,
+          "pathComparisons": 1,
+          "pathSuffixes": 1,
+          "shift": 0,
+          "surfaceObjects": 1,
+          "unresolvedInternal": 1,
+          "variant": 8
+        }
+      ]
+    }
+  ],
+  "rangesSHA256": "5401dc60fcf5b344fe6b279a74eb39f76d6cbd096229bff7ab43b19745436672"
+}
