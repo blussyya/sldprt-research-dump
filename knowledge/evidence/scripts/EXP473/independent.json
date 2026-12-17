@@ -1,0 +1,995 @@
+{
+  "counts": {
+    "arcs": 7,
+    "arrays": 25,
+    "arraysWithoutArcs": 21,
+    "bytes": 452121,
+    "candidateLines": 49,
+    "code11000Accepted": 35,
+    "code11000Candidates": 35,
+    "code13000Accepted": 13,
+    "code13000Candidates": 13,
+    "code16000Accepted": 1,
+    "code16000Candidates": 1,
+    "cornerIntersections": 0,
+    "exactPairs": 0,
+    "files": 1000,
+    "handles": 79,
+    "later": 0,
+    "lines": 499,
+    "longNullLines": 49,
+    "points": 2081,
+    "streams": 961,
+    "uniqueArcs": 0
+  },
+  "ranges": [
+    [
+      "16bf6da30325b0c975db9a0dff8f1a1e9400dc2c7f563a8ab8a08c9afdf23003",
+      13000,
+      9,
+      31604,
+      34315,
+      13,
+      3,
+      0,
+      [
+        [
+          "s",
+          33761,
+          33857,
+          33833,
+          33806
+        ]
+      ],
+      {
+        "arcs": 0,
+        "arrays": 1,
+        "bytes": 2711,
+        "cornerIntersections": 0,
+        "exactPairs": 0,
+        "handles": 2,
+        "later": 0,
+        "lines": 3,
+        "longNullLines": 1,
+        "points": 13,
+        "uniqueArcs": 0
+      }
+    ],
+    [
+      "283bd9bb26247d1d4d15db01eff709a522913b30314835bb06b10cc0c65ddacd",
+      11000,
+      8,
+      97401,
+      99850,
+      13,
+      4,
+      0,
+      [
+        [
+          "s",
+          99650,
+          99746,
+          99722,
+          99695
+        ]
+      ],
+      {
+        "arcs": 0,
+        "arrays": 1,
+        "bytes": 2449,
+        "cornerIntersections": 0,
+        "exactPairs": 0,
+        "handles": 4,
+        "later": 0,
+        "lines": 4,
+        "longNullLines": 1,
+        "points": 13,
+        "uniqueArcs": 0
+      }
+    ],
+    [
+      "2da2326462509443a0b92f44830ef238cf9e9c0d10468f91948239c847ffd527",
+      11000,
+      8,
+      25867,
+      28685,
+      13,
+      4,
+      0,
+      [
+        [
+          "s",
+          28024,
+          28120,
+          28096,
+          28069
+        ]
+      ],
+      {
+        "arcs": 0,
+        "arrays": 1,
+        "bytes": 2818,
+        "cornerIntersections": 0,
+        "exactPairs": 0,
+        "handles": 4,
+        "later": 0,
+        "lines": 4,
+        "longNullLines": 1,
+        "points": 13,
+        "uniqueArcs": 0
+      }
+    ],
+    [
+      "2da2326462509443a0b92f44830ef238cf9e9c0d10468f91948239c847ffd527",
+      11000,
+      8,
+      65262,
+      69165,
+      21,
+      4,
+      0,
+      [
+        [
+          "s",
+          68535,
+          68631,
+          68607,
+          68580
+        ]
+      ],
+      {
+        "arcs": 0,
+        "arrays": 1,
+        "bytes": 3903,
+        "cornerIntersections": 0,
+        "exactPairs": 0,
+        "handles": 2,
+        "later": 0,
+        "lines": 4,
+        "longNullLines": 1,
+        "points": 21,
+        "uniqueArcs": 0
+      }
+    ],
+    [
+      "374ce88afa9c8d5a870709a06b0982b08daa29238c5150d05f17e9f3db603b97",
+      11000,
+      8,
+      159078,
+      169043,
+      56,
+      15,
+      0,
+      [
+        [
+          "s",
+          167585,
+          167681,
+          167657,
+          167630
+        ],
+        [
+          "s",
+          167865,
+          167961,
+          167937,
+          167910
+        ],
+        [
+          "s",
+          168421,
+          168517,
+          168493,
+          168466
+        ]
+      ],
+      {
+        "arcs": 0,
+        "arrays": 1,
+        "bytes": 9965,
+        "cornerIntersections": 0,
+        "exactPairs": 0,
+        "handles": 10,
+        "later": 0,
+        "lines": 15,
+        "longNullLines": 3,
+        "points": 56,
+        "uniqueArcs": 0
+      }
+    ],
+    [
+      "38b9dffe00fa53f477dfa19b26085575327048b9e3235af8722b3efd5fbd361f",
+      11000,
+      16,
+      17426,
+      22070,
+      26,
+      4,
+      0,
+      [
+        [
+          "s",
+          21501,
+          21597,
+          21573,
+          21546
+        ]
+      ],
+      {
+        "arcs": 0,
+        "arrays": 1,
+        "bytes": 4644,
+        "cornerIntersections": 0,
+        "exactPairs": 0,
+        "handles": 2,
+        "later": 0,
+        "lines": 4,
+        "longNullLines": 1,
+        "points": 26,
+        "uniqueArcs": 0
+      }
+    ],
+    [
+      "38b9dffe00fa53f477dfa19b26085575327048b9e3235af8722b3efd5fbd361f",
+      11000,
+      16,
+      110930,
+      114207,
+      16,
+      5,
+      0,
+      [
+        [
+          "s",
+          113585,
+          113681,
+          113657,
+          113630
+        ]
+      ],
+      {
+        "arcs": 0,
+        "arrays": 1,
+        "bytes": 3277,
+        "cornerIntersections": 0,
+        "exactPairs": 0,
+        "handles": 2,
+        "later": 0,
+        "lines": 5,
+        "longNullLines": 1,
+        "points": 16,
+        "uniqueArcs": 0
+      }
+    ],
+    [
+      "3fbf07f2245fce9782c99c6f9f47f0ba5aaa12ed08bd72da9e906c14997535ed",
+      13000,
+      18,
+      728835,
+      770652,
+      278,
+      11,
+      1,
+      [
+        [
+          "s",
+          769788,
+          769884,
+          769860,
+          769833
+        ]
+      ],
+      {
+        "arcs": 1,
+        "arrays": 1,
+        "bytes": 41817,
+        "cornerIntersections": 0,
+        "exactPairs": 0,
+        "handles": 15,
+        "later": 0,
+        "lines": 11,
+        "longNullLines": 1,
+        "points": 278,
+        "uniqueArcs": 0
+      }
+    ],
+    [
+      "46c25b07b0e4ac9d4b7e42837ed0bf95ebae8e2b84880525d7b757aefef5ac06",
+      11000,
+      8,
+      35300,
+      38463,
+      15,
+      5,
+      0,
+      [
+        [
+          "s",
+          37833,
+          37929,
+          37905,
+          37878
+        ]
+      ],
+      {
+        "arcs": 0,
+        "arrays": 1,
+        "bytes": 3163,
+        "cornerIntersections": 0,
+        "exactPairs": 0,
+        "handles": 4,
+        "later": 0,
+        "lines": 5,
+        "longNullLines": 1,
+        "points": 15,
+        "uniqueArcs": 0
+      }
+    ],
+    [
+      "680103e84457b5e0bd7398731a93a95de96f78a24455c847a1d3ac9489d65540",
+      11000,
+      7,
+      127704,
+      131630,
+      20,
+      4,
+      0,
+      [
+        [
+          "s",
+          131084,
+          131180,
+          131156,
+          131129
+        ]
+      ],
+      {
+        "arcs": 0,
+        "arrays": 1,
+        "bytes": 3926,
+        "cornerIntersections": 0,
+        "exactPairs": 0,
+        "handles": 0,
+        "later": 0,
+        "lines": 4,
+        "longNullLines": 1,
+        "points": 20,
+        "uniqueArcs": 0
+      }
+    ],
+    [
+      "691c128cc5e8b6aea8f993dfa0dc6a6e4034e7a5f4dbece266a52767cffae0de",
+      16000,
+      10,
+      70701,
+      76592,
+      27,
+      4,
+      0,
+      [
+        [
+          "s",
+          76392,
+          76488,
+          76464,
+          76437
+        ]
+      ],
+      {
+        "arcs": 0,
+        "arrays": 1,
+        "bytes": 5891,
+        "cornerIntersections": 0,
+        "exactPairs": 0,
+        "handles": 0,
+        "later": 0,
+        "lines": 4,
+        "longNullLines": 1,
+        "points": 27,
+        "uniqueArcs": 0
+      }
+    ],
+    [
+      "869138b6d3562b5afe5ba8ed560cbf6fcfe72b93816bb678ee6f3b006380870a",
+      11000,
+      8,
+      77004,
+      82780,
+      29,
+      9,
+      1,
+      [
+        [
+          "s",
+          81669,
+          81765,
+          81741,
+          81714
+        ],
+        [
+          "s",
+          81857,
+          81953,
+          81929,
+          81902
+        ]
+      ],
+      {
+        "arcs": 1,
+        "arrays": 1,
+        "bytes": 5776,
+        "cornerIntersections": 0,
+        "exactPairs": 0,
+        "handles": 0,
+        "later": 0,
+        "lines": 9,
+        "longNullLines": 2,
+        "points": 29,
+        "uniqueArcs": 0
+      }
+    ],
+    [
+      "920377e59cb9ded9063d2e8bd0b50a552288b2891e5faaa3524edd9079bb4cab",
+      13000,
+      8,
+      37016,
+      41899,
+      26,
+      5,
+      3,
+      [
+        [
+          "s",
+          41175,
+          41271,
+          41247,
+          41220
+        ],
+        [
+          "s",
+          41363,
+          41459,
+          41435,
+          41408
+        ]
+      ],
+      {
+        "arcs": 3,
+        "arrays": 1,
+        "bytes": 4883,
+        "cornerIntersections": 0,
+        "exactPairs": 0,
+        "handles": 1,
+        "later": 0,
+        "lines": 5,
+        "longNullLines": 2,
+        "points": 26,
+        "uniqueArcs": 0
+      }
+    ],
+    [
+      "920377e59cb9ded9063d2e8bd0b50a552288b2891e5faaa3524edd9079bb4cab",
+      13000,
+      8,
+      190205,
+      198460,
+      46,
+      12,
+      2,
+      [
+        [
+          "s",
+          197204,
+          197300,
+          197276,
+          197249
+        ],
+        [
+          "s",
+          197392,
+          197488,
+          197464,
+          197437
+        ]
+      ],
+      {
+        "arcs": 2,
+        "arrays": 1,
+        "bytes": 8255,
+        "cornerIntersections": 0,
+        "exactPairs": 0,
+        "handles": 1,
+        "later": 0,
+        "lines": 12,
+        "longNullLines": 2,
+        "points": 46,
+        "uniqueArcs": 0
+      }
+    ],
+    [
+      "99b3e345dc6b9a28fc0ca9d6c2813fd71db8ead42b68c3cbbd4123cb8282a8b8",
+      13000,
+      9,
+      25720,
+      31682,
+      24,
+      11,
+      0,
+      [
+        [
+          "s",
+          30302,
+          30398,
+          30374,
+          30347
+        ],
+        [
+          "s",
+          31032,
+          31128,
+          31104,
+          31077
+        ]
+      ],
+      {
+        "arcs": 0,
+        "arrays": 1,
+        "bytes": 5962,
+        "cornerIntersections": 0,
+        "exactPairs": 0,
+        "handles": 6,
+        "later": 0,
+        "lines": 11,
+        "longNullLines": 2,
+        "points": 24,
+        "uniqueArcs": 0
+      }
+    ],
+    [
+      "a7fa382cdf68f3dd19be6bcccac3ec82293e7e8fdffe2e43cf17ab0fdae9798e",
+      11000,
+      8,
+      15644,
+      21502,
+      30,
+      7,
+      0,
+      [
+        [
+          "s",
+          20327,
+          20423,
+          20399,
+          20372
+        ]
+      ],
+      {
+        "arcs": 0,
+        "arrays": 1,
+        "bytes": 5858,
+        "cornerIntersections": 0,
+        "exactPairs": 0,
+        "handles": 6,
+        "later": 0,
+        "lines": 7,
+        "longNullLines": 1,
+        "points": 30,
+        "uniqueArcs": 0
+      }
+    ],
+    [
+      "b3163eaca3717e2c3fb114e3ef65f71cf540fe88794e287bda1f7e3fbf608381",
+      11000,
+      8,
+      67619,
+      72455,
+      19,
+      8,
+      0,
+      [
+        [
+          "s",
+          71387,
+          71483,
+          71459,
+          71432
+        ]
+      ],
+      {
+        "arcs": 0,
+        "arrays": 1,
+        "bytes": 4836,
+        "cornerIntersections": 0,
+        "exactPairs": 0,
+        "handles": 0,
+        "later": 0,
+        "lines": 8,
+        "longNullLines": 1,
+        "points": 19,
+        "uniqueArcs": 0
+      }
+    ],
+    [
+      "b9feb09400092cff290b43f7c3a6a5c589e123f740683753feea8a7ce5403b6f",
+      13000,
+      8,
+      62244,
+      68577,
+      38,
+      4,
+      0,
+      [
+        [
+          "s",
+          68377,
+          68473,
+          68449,
+          68422
+        ]
+      ],
+      {
+        "arcs": 0,
+        "arrays": 1,
+        "bytes": 6333,
+        "cornerIntersections": 0,
+        "exactPairs": 0,
+        "handles": 0,
+        "later": 0,
+        "lines": 4,
+        "longNullLines": 1,
+        "points": 38,
+        "uniqueArcs": 0
+      }
+    ],
+    [
+      "bf6127832cd3ede78b5839d39a516ff07ab9f97034e16ab257efcc1b54c81d00",
+      13000,
+      8,
+      15847,
+      24560,
+      41,
+      17,
+      0,
+      [
+        [
+          "s",
+          21923,
+          22019,
+          21995,
+          21968
+        ],
+        [
+          "s",
+          22203,
+          22299,
+          22275,
+          22248
+        ]
+      ],
+      {
+        "arcs": 0,
+        "arrays": 1,
+        "bytes": 8713,
+        "cornerIntersections": 0,
+        "exactPairs": 0,
+        "handles": 6,
+        "later": 0,
+        "lines": 17,
+        "longNullLines": 2,
+        "points": 41,
+        "uniqueArcs": 0
+      }
+    ],
+    [
+      "bf6127832cd3ede78b5839d39a516ff07ab9f97034e16ab257efcc1b54c81d00",
+      13000,
+      8,
+      82130,
+      87229,
+      28,
+      9,
+      0,
+      [
+        [
+          "s",
+          87029,
+          87125,
+          87101,
+          87074
+        ]
+      ],
+      {
+        "arcs": 0,
+        "arrays": 1,
+        "bytes": 5099,
+        "cornerIntersections": 0,
+        "exactPairs": 0,
+        "handles": 8,
+        "later": 0,
+        "lines": 9,
+        "longNullLines": 1,
+        "points": 28,
+        "uniqueArcs": 0
+      }
+    ],
+    [
+      "cd11e3acab17d3639084fb6719899b17b6bef85d6e61acc5e93714cfb9854f47",
+      11000,
+      8,
+      33212,
+      36253,
+      14,
+      5,
+      0,
+      [
+        [
+          "s",
+          36053,
+          36149,
+          36125,
+          36098
+        ]
+      ],
+      {
+        "arcs": 0,
+        "arrays": 1,
+        "bytes": 3041,
+        "cornerIntersections": 0,
+        "exactPairs": 0,
+        "handles": 6,
+        "later": 0,
+        "lines": 5,
+        "longNullLines": 1,
+        "points": 14,
+        "uniqueArcs": 0
+      }
+    ],
+    [
+      "ce108eeb581045d2d0a964c28aa3c9e1f10e8d8febc8c9db2a62d45c936fe678",
+      11000,
+      8,
+      127813,
+      386989,
+      1042,
+      285,
+      0,
+      [
+        [
+          "s",
+          305927,
+          306023,
+          305999,
+          305972
+        ],
+        [
+          "s",
+          346193,
+          346289,
+          346265,
+          346238
+        ],
+        [
+          "s",
+          355008,
+          355104,
+          355080,
+          355053
+        ],
+        [
+          "s",
+          362853,
+          362949,
+          362925,
+          362898
+        ],
+        [
+          "s",
+          364789,
+          364885,
+          364861,
+          364834
+        ],
+        [
+          "s",
+          365253,
+          365349,
+          365325,
+          365298
+        ],
+        [
+          "s",
+          366729,
+          366825,
+          366801,
+          366774
+        ],
+        [
+          "s",
+          367101,
+          367197,
+          367173,
+          367146
+        ],
+        [
+          "s",
+          374973,
+          375069,
+          375045,
+          375018
+        ],
+        [
+          "s",
+          380438,
+          380534,
+          380510,
+          380483
+        ],
+        [
+          "s",
+          382316,
+          382412,
+          382388,
+          382361
+        ],
+        [
+          "s",
+          384300,
+          384396,
+          384372,
+          384345
+        ]
+      ],
+      {
+        "arcs": 0,
+        "arrays": 1,
+        "bytes": 259176,
+        "cornerIntersections": 0,
+        "exactPairs": 0,
+        "handles": 0,
+        "later": 0,
+        "lines": 285,
+        "longNullLines": 12,
+        "points": 1042,
+        "uniqueArcs": 0
+      }
+    ],
+    [
+      "ce108eeb581045d2d0a964c28aa3c9e1f10e8d8febc8c9db2a62d45c936fe678",
+      11000,
+      8,
+      1198033,
+      1232753,
+      173,
+      38,
+      0,
+      [
+        [
+          "s",
+          1228411,
+          1228507,
+          1228483,
+          1228456
+        ],
+        [
+          "s",
+          1229485,
+          1229581,
+          1229557,
+          1229530
+        ],
+        [
+          "s",
+          1229673,
+          1229769,
+          1229745,
+          1229718
+        ],
+        [
+          "s",
+          1231299,
+          1231395,
+          1231371,
+          1231344
+        ]
+      ],
+      {
+        "arcs": 0,
+        "arrays": 1,
+        "bytes": 34720,
+        "cornerIntersections": 0,
+        "exactPairs": 0,
+        "handles": 0,
+        "later": 0,
+        "lines": 38,
+        "longNullLines": 4,
+        "points": 173,
+        "uniqueArcs": 0
+      }
+    ],
+    [
+      "ce779048d9729d26ab0d1ac66aeb529f420dd1e07a048924d6e65053c4b5e29b",
+      13000,
+      18,
+      211304,
+      213968,
+      11,
+      4,
+      0,
+      [
+        [
+          "s",
+          212876,
+          212972,
+          212948,
+          212921
+        ]
+      ],
+      {
+        "arcs": 0,
+        "arrays": 1,
+        "bytes": 2664,
+        "cornerIntersections": 0,
+        "exactPairs": 0,
+        "handles": 0,
+        "later": 0,
+        "lines": 4,
+        "longNullLines": 1,
+        "points": 11,
+        "uniqueArcs": 0
+      }
+    ],
+    [
+      "e23410adab2b0532cdcd468fd9c657ba2772328e21e39c7d69b8a85da81a2ee7",
+      11000,
+      8,
+      19942,
+      32183,
+      62,
+      22,
+      0,
+      [
+        [
+          "s",
+          28940,
+          29036,
+          29012,
+          28985
+        ],
+        [
+          "s",
+          29220,
+          29316,
+          29292,
+          29265
+        ],
+        [
+          "s",
+          30391,
+          30487,
+          30463,
+          30436
+        ],
+        [
+          "s",
+          31523,
+          31619,
+          31595,
+          31568
+        ]
+      ],
+      {
+        "arcs": 0,
+        "arrays": 1,
+        "bytes": 12241,
+        "cornerIntersections": 0,
+        "exactPairs": 0,
+        "handles": 0,
+        "later": 0,
+        "lines": 22,
+        "longNullLines": 4,
+        "points": 62,
+        "uniqueArcs": 0
+      }
+    ]
+  ]
+}

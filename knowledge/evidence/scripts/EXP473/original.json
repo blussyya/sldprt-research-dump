@@ -1,0 +1,61 @@
+{
+  "counts": {
+    "arcRadii": 18,
+    "arcs": 18,
+    "arrays": 1,
+    "arraysWithoutArcs": 0,
+    "bytes": 14739,
+    "candidateLines": 1,
+    "code13000Accepted": 1,
+    "code13000Candidates": 1,
+    "cornerIntersections": 7,
+    "endpoints": 14,
+    "exactPairs": 7,
+    "files": 217,
+    "handles": 72,
+    "later": 0,
+    "lines": 22,
+    "longNullLines": 1,
+    "points": 68,
+    "sharp": 7,
+    "streams": 254,
+    "uniqueArcs": 7
+  },
+  "ranges": [
+    [
+      "7841a106459a5e9e63064979b0e2bd829954b3ba068157c9c4f37eaf5309a0d1",
+      13000,
+      9,
+      6248,
+      20987,
+      68,
+      22,
+      18,
+      [
+        [
+          "s",
+          18771,
+          18867,
+          18843,
+          18816
+        ]
+      ],
+      {
+        "arcRadii": 18,
+        "arcs": 18,
+        "arrays": 1,
+        "bytes": 14739,
+        "cornerIntersections": 7,
+        "endpoints": 14,
+        "exactPairs": 7,
+        "handles": 72,
+        "later": 0,
+        "lines": 22,
+        "longNullLines": 1,
+        "points": 68,
+        "sharp": 7,
+        "uniqueArcs": 7
+      }
+    ]
+  ]
+}
