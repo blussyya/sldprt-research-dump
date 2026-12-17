@@ -104,7 +104,10 @@ Both records in `2e72e8a6` request an absent local line slot. Keep that geometry
 [EXP-724](evidence/2026-12-17_v0.5-EXP724.md) reaches the indexed profile owner in all 173 parts.
 Its matrix and translation repeat the hidden plane numerically, but the signed-zero bits differ.
 The chooser copies 285 boxes; selector 100001 reverses the two saved contours in 57 checked parts.
-After the exact owner words the following profile payload still requires a checked reader.
+[EXP-725](evidence/2026-12-17_v0.5-EXP725.md) reads the next 2,018 trim objects.
+All 285 left keys select the stored contour keys in chooser order. The right-key list is not
+a complete copy of either source segment-number column. The reader reaches the literal
+`moICE_c` object in all 173 checked profiles.
 
 These results do not verify conversion without a display mesh on arbitrary parts. Use existing same-configuration SolidWorks exports first. STEP can test solid geometry, but it cannot establish the sequence of SolidWorks' display triangles. No assembly results are included.
 
