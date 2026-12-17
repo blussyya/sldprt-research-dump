@@ -1,0 +1,46 @@
+{
+  "counts": {
+    "bytes": 89165,
+    "candidates": 1,
+    "closed": 1,
+    "nameRefsKnownByFeatureId": 1128,
+    "nameRefsWithComparableNodeTime": 1128,
+    "nameRefsWithMatchedNodeTime": 1128,
+    "nameRefsWithTimePlusOneMatches": 0,
+    "namingRows": 1128,
+    "objects": 282,
+    "uniqueTimesInList": 1
+  },
+  "failures": [],
+  "profiles": [
+    [
+      "15567d51",
+      7,
+      408421,
+      497584,
+      282,
+      [
+        [
+          367,
+          1
+        ],
+        [
+          316,
+          281
+        ]
+      ],
+      [
+        [
+          30,
+          282
+        ],
+        [
+          37,
+          846
+        ]
+      ],
+      1
+    ]
+  ],
+  "rangesSHA256": "dd8788157aa79316bc8ad533ee3ca261d33961b20b733fb79a1a970e8de94214"
+}
