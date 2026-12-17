@@ -1,0 +1,70 @@
+{
+  "dimensions": {
+    "angle/0": {
+      "comparable": 14,
+      "withinPrintedRounding": 14
+    },
+    "length/0": {
+      "comparable": 151,
+      "withinPrintedRounding": 146
+    }
+  },
+  "files": 5,
+  "pairs": {
+    "SW_UnitsAngular": {
+      "2/0": 5
+    },
+    "SW_UnitsDualLinear": {
+      "2/3": 5
+    },
+    "SW_UnitsLinear": {
+      "6/0": 5
+    }
+  },
+  "rangesSHA256": "c61880248a46cc0eedb0a24bf38ba302a2814dac7f50b7a40796bf485d9609ee",
+  "totals": {
+    "comparedConfigurations": 5
+  },
+  "unmatched": [
+    [
+      "f6e650c0b0095c9bb970a14994f165995ddf53db356f714aff9fe4a361cf92ba",
+      0,
+      50.0,
+      0.0007366,
+      "Radial",
+      0
+    ],
+    [
+      "f6e650c0b0095c9bb970a14994f165995ddf53db356f714aff9fe4a361cf92ba",
+      0,
+      32.0,
+      0.0007366,
+      "Radial",
+      0
+    ],
+    [
+      "f6e650c0b0095c9bb970a14994f165995ddf53db356f714aff9fe4a361cf92ba",
+      0,
+      32.0,
+      0.0007366,
+      "Radial",
+      0
+    ],
+    [
+      "49282cec8e82a23a192753383a33305a38394c2ba287308b704bff145d510687",
+      0,
+      50.0,
+      0.0007366,
+      "Radial",
+      0
+    ],
+    [
+      "49282cec8e82a23a192753383a33305a38394c2ba287308b704bff145d510687",
+      0,
+      10.0,
+      0.0007366,
+      "Radial",
+      0
+    ]
+  ]
+}

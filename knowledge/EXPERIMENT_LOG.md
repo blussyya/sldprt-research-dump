@@ -2208,3 +2208,9 @@ version at the string's precision and the same date in all 124 pairs.
 
 [Four record widths](evidence/2026-12-17_v0.5-EXP207.md) read every unit
 table in the three sets to the following object.
+
+## EXP-208, 2026-12-17. Display unit properties and dimension text
+
+[XML display units](evidence/2026-12-17_v0.5-EXP208.md) predict the
+scale of 1,489 of 1,498 printed lengths. The first archive word
+does not select the same enum.

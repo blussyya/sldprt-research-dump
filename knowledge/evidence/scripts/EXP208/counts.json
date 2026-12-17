@@ -1,0 +1,89 @@
+{
+  "dimensions": {
+    "angle/0": {
+      "comparable": 129,
+      "withinPrintedRounding": 129
+    },
+    "length/0": {
+      "comparable": 1221,
+      "withinPrintedRounding": 1217
+    },
+    "length/1": {
+      "comparable": 4,
+      "withinPrintedRounding": 4
+    },
+    "length/3": {
+      "comparable": 122,
+      "withinPrintedRounding": 122
+    }
+  },
+  "files": 217,
+  "pairs": {
+    "SW_UnitsAngular": {
+      "1/0": 4,
+      "2/0": 149,
+      "4/0": 1,
+      "8/0": 4
+    },
+    "SW_UnitsDualLinear": {
+      "2/0": 20,
+      "2/3": 111,
+      "3/0": 1,
+      "3/3": 18,
+      "4/0": 1,
+      "4/3": 3,
+      "8/0": 4
+    },
+    "SW_UnitsLinear": {
+      "2/0": 115,
+      "2/1": 1,
+      "2/3": 13,
+      "3/0": 3,
+      "3/3": 4,
+      "4/3": 2,
+      "5/0": 3,
+      "6/0": 12,
+      "6/3": 1,
+      "8/3": 4
+    }
+  },
+  "rangesSHA256": "1990ebc63c14e2508c5bd1d4bb5276905516b0acf0da90b245f133eaf211b8d5",
+  "totals": {
+    "comparedConfigurations": 158,
+    "noNumericUnitProperties": 17
+  },
+  "unmatched": [
+    [
+      "03afebf42f224e6c655a64b0ad3e67c71db5978594d855708efc5ac23734f85e",
+      0,
+      12.4,
+      0.015,
+      "Diameter",
+      1
+    ],
+    [
+      "03afebf42f224e6c655a64b0ad3e67c71db5978594d855708efc5ac23734f85e",
+      0,
+      10.0,
+      0.012,
+      "Diameter",
+      0
+    ],
+    [
+      "c613782bfd23016198567037c323ae95adf4b5f1fe8bfc4df20ea5392f201782",
+      0,
+      6000.0,
+      2.5,
+      "Linear",
+      0
+    ],
+    [
+      "c613782bfd23016198567037c323ae95adf4b5f1fe8bfc4df20ea5392f201782",
+      0,
+      6000.0,
+      3.0,
+      "Linear",
+      0
+    ]
+  ]
+}
