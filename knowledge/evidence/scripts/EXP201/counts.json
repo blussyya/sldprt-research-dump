@@ -1,0 +1,36 @@
+{
+  "byFile": {
+    "15567d515daf8dd607c50ab8f982fc865aa6baa63901e524b3c447aaf38f039a": {
+      "allSketchWeightsCompared": 0,
+      "candidateCountSimple": 0,
+      "ignoringHomogeneousDivisionRejected": 2,
+      "matched": 2,
+      "nativeRowMatches": 8,
+      "nativeWeightsCompared": 4594,
+      "periodicClipped": 2,
+      "rationalNativeCurves": 4,
+      "rawWeightExact": 2,
+      "rotatedWeightsRejected": 2,
+      "tested": 2
+    },
+    "865142829c7d91aa85f65771d2a6e60dad4f58d0093422cb56c94ce6c8959c89": {
+      "allSketchWeightsCompared": 21,
+      "candidateCountSimple": 13,
+      "ignoringHomogeneousDivisionRejected": 20,
+      "matched": 21,
+      "nativeRowMatches": 63,
+      "nativeWeightsCompared": 182,
+      "periodicClipped": 0,
+      "rationalNativeCurves": 252,
+      "rawWeightExact": 21,
+      "rotatedWeightsRejected": 20,
+      "tested": 21
+    }
+  },
+  "files": 217,
+  "rangesSHA256": "132d6f555852b571673f1cec3e65c7d5ea41b1ba895c40c0c461cd127401ac70",
+  "stats": {
+    "extraScalarRecords": 88,
+    "nonUnitRecords": 23
+  }
+}

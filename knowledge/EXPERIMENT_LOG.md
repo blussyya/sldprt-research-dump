@@ -2173,3 +2173,8 @@ can differ because the latter give the entity ID.
 
 [The atlas delta](evidence/2026-12-17_v0.5-EXP200.md) extends the file maps
 and catches one appearance range that crossed a separate plane record.
+
+## EXP-201, 2026-12-17. Rational spline weights
+
+[The extra scalar arrays](evidence/2026-12-17_v0.5-EXP201.md) match the
+Parasolid NURBS weights on all 23 non-unit lists.
