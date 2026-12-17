@@ -113,7 +113,10 @@ All 173 sequential child links resolve to the immediately preceding typed profil
 [EXP-727](evidence/2026-12-17_v0.5-EXP727.md) reads the body-scope wrapper in all 173 parts.
 Its five names select one earlier side opposite the sketch support in 169 parts. Four names
 remain unmatched, nearest to the expected star if P4 is changed to P2. Do not make that a
-reader rule. The following per-body chooser is the next unverified payload.
+reader rule. [EXP-729](evidence/2026-12-17_v0.5-EXP729.md) identifies the per-body
+chooser's primary P number by exact native projections in all 173. The 16 competing segment
+IDs that select different lines fail geometrically. Sixty-one cases still have two matching
+native pointers across states. Use the grouped chooser's native adjacency to narrow these.
 [EXP-728](evidence/2026-12-17_v0.5-EXP728.md) adds the 260 outside bytes of
 20 verified literal ICE declarations to the original atlas. Its body and geometry labels
 are unchanged.
