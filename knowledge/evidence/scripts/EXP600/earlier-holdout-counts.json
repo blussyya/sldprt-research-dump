@@ -1,0 +1,41 @@
+{
+  "byCode": {
+    "9000": {
+      "componentCandidates": 10420,
+      "shortTagWithZeroTailNoRelease": 1058,
+      "zeroPreludeCandidates": 1058
+    },
+    "10000": {
+      "componentCandidates": 1547,
+      "shortTagWithZeroTailNoRelease": 175,
+      "zeroPreludeCandidates": 175
+    },
+    "11000": {
+      "componentCandidates": 8780,
+      "shortTagWithZeroTailNoRelease": 1306,
+      "zeroPreludeCandidates": 1306
+    },
+    "14000": {
+      "checkedPreludes": 43,
+      "compactLeadWords": 43,
+      "componentCandidates": 312,
+      "releaseAt-2": 0,
+      "releaseAt2": 0,
+      "releaseMatchesEarlierSave": 7,
+      "releaseMatchesFile": 36,
+      "zeroPreludeCandidates": 43
+    }
+  },
+  "counts": {
+    "checkedPreludes": 43,
+    "compactLeadWords": 43,
+    "componentCandidates": 21059,
+    "releaseAt-2": 0,
+    "releaseAt2": 0,
+    "releaseMatchesEarlierSave": 7,
+    "releaseMatchesFile": 36,
+    "shortTagWithZeroTailNoRelease": 2539,
+    "zeroPreludeCandidates": 2582
+  },
+  "rangesSHA256": "0c11ed12995c9de31c860f8663a967f7414361b829ece5bf323c2085c8b6ff63"
+}

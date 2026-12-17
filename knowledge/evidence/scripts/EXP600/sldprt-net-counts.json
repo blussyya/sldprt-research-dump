@@ -1,0 +1,107 @@
+{
+  "byCode": {
+    "4700": {
+      "componentCandidates": 228,
+      "shortTagWithZeroTailNoRelease": 14,
+      "zeroPreludeCandidates": 14
+    },
+    "5000": {
+      "componentCandidates": 2216,
+      "shortTagWithZeroTailNoRelease": 109,
+      "zeroPreludeCandidates": 109
+    },
+    "6000": {
+      "componentCandidates": 1348,
+      "shortTagWithZeroTailNoRelease": 91,
+      "zeroPreludeCandidates": 91
+    },
+    "7000": {
+      "componentCandidates": 1617,
+      "shortTagWithZeroTailNoRelease": 80,
+      "zeroPreludeCandidates": 80
+    },
+    "8000": {
+      "componentCandidates": 548,
+      "shortTagWithZeroTailNoRelease": 29,
+      "zeroPreludeCandidates": 29
+    },
+    "9000": {
+      "componentCandidates": 3786,
+      "shortTagWithZeroTailNoRelease": 327,
+      "zeroPreludeCandidates": 333
+    },
+    "10000": {
+      "componentCandidates": 2169,
+      "shortTagWithZeroTailNoRelease": 91,
+      "zeroPreludeCandidates": 91
+    },
+    "11000": {
+      "componentCandidates": 4590,
+      "shortTagWithZeroTailNoRelease": 305,
+      "zeroPreludeCandidates": 305
+    },
+    "12000": {
+      "componentCandidates": 362,
+      "shortTagWithZeroTailNoRelease": 43,
+      "zeroPreludeCandidates": 43
+    },
+    "13000": {
+      "componentCandidates": 2968,
+      "shortTagWithZeroTailNoRelease": 86,
+      "zeroPreludeCandidates": 86
+    },
+    "14000": {
+      "checkedPreludes": 14,
+      "compactLeadWords": 14,
+      "componentCandidates": 305,
+      "releaseAt-2": 0,
+      "releaseAt2": 0,
+      "releaseMatchesEarlierSave": 14,
+      "releaseMatchesFile": 0,
+      "zeroPreludeCandidates": 14
+    },
+    "15000": {
+      "checkedPreludes": 14,
+      "compactLeadWords": 14,
+      "componentCandidates": 245,
+      "releaseAt-2": 0,
+      "releaseAt2": 0,
+      "releaseMatchesEarlierSave": 5,
+      "releaseMatchesFile": 9,
+      "zeroPreludeCandidates": 14
+    },
+    "16000": {
+      "componentCandidates": 116
+    },
+    "17000": {
+      "checkedPreludes": 15,
+      "compactLeadWords": 14,
+      "componentCandidates": 100,
+      "componentReleaseIsCurrentFile": 15,
+      "earlierPreludeCurrentComponent": 15,
+      "hasComponentRelease": 15,
+      "releaseAt-2": 0,
+      "releaseAt2": 0,
+      "releaseMatchesEarlierSave": 15,
+      "releaseMatchesFile": 0,
+      "sameComponentRelease": 0,
+      "zeroPreludeCandidates": 15
+    }
+  },
+  "counts": {
+    "checkedPreludes": 43,
+    "compactLeadWords": 42,
+    "componentCandidates": 20598,
+    "componentReleaseIsCurrentFile": 15,
+    "earlierPreludeCurrentComponent": 15,
+    "hasComponentRelease": 15,
+    "releaseAt-2": 0,
+    "releaseAt2": 0,
+    "releaseMatchesEarlierSave": 34,
+    "releaseMatchesFile": 9,
+    "sameComponentRelease": 0,
+    "shortTagWithZeroTailNoRelease": 1175,
+    "zeroPreludeCandidates": 1224
+  },
+  "rangesSHA256": "b70507172d3ccc55305e3c8c30b3de5d1af4fe2f15eee5a6b05fc668cc99f8ed"
+}
