@@ -1,0 +1,134 @@
+{
+  "bySaveCode": {
+    "9000": {
+      "definitionStreams": 149,
+      "environmentLists": 149,
+      "environmentReadViaHeaderNames": 149
+    },
+    "10000": {
+      "definitionStreams": 23,
+      "environmentLists": 23,
+      "environmentReadViaHeaderNames": 23
+    },
+    "11000": {
+      "definitionStreams": 75,
+      "environmentLists": 75,
+      "environmentReadViaHeaderNames": 75
+    },
+    "14000": {
+      "definitionStreams": 3,
+      "environmentLists": 3,
+      "environmentReadViaHeaderNames": 3
+    }
+  },
+  "counts": {
+    "definitionStreams": 250,
+    "environmentLists": 250,
+    "environmentMatchingHeaderCount": 250,
+    "environmentNamesRead": 652,
+    "environmentReadViaHeaderNames": 250,
+    "fontKeysFoundInLocalTable": 9601,
+    "fontKeysWithLocalTable": 9851,
+    "lineFonts": 9851,
+    "lineStyleLists": 250,
+    "lineStyleRecords": 1750,
+    "rotationBlocks": 250,
+    "rotationWithinTolerance": 250,
+    "scaleIsOne": 247,
+    "shiftedRotationWithinTolerance": 0,
+    "transformBlocks": 250,
+    "translationNonZero": 203
+  },
+  "environmentBodyWidths": {
+    "9000": {
+      "382": 197
+    },
+    "10000": {
+      "226": 3,
+      "382": 30
+    },
+    "11000": {
+      "382": 167
+    },
+    "14000": {
+      "382": 5
+    }
+  },
+  "exactTransformCopies": {
+    "Config-N": {
+      "copies": 66,
+      "singleCopy": 0,
+      "streams": 33
+    },
+    "Config-N-ResolvedFeatures": {
+      "copies": 19,
+      "singleCopy": 4,
+      "streams": 10
+    },
+    "DisplayLists": {
+      "copies": 550,
+      "copiesWithFlag": 500,
+      "singleCopy": 0,
+      "streams": 250
+    }
+  },
+  "fieldBytes": {
+    "archiveIdentifier": 4000,
+    "billOfMaterialsWordsUnknown": 4500,
+    "classDeclaration": 29250,
+    "classReference": 22202,
+    "environmentBodyUnknown": 153096,
+    "environmentCount": 500,
+    "environmentName": 7124,
+    "fontStyleKey": 215834,
+    "fontUseKey": 250838,
+    "fontWordsUnknown": 78808,
+    "journalName": 9940,
+    "lineEndFlag": 1750,
+    "lineFontCount": 500,
+    "linePatternCount": 3500,
+    "linePatternValues": 46000,
+    "lineStyleCount": 1000,
+    "localizedStyleName": 32500,
+    "rotation3x3": 18000,
+    "rotationPresent": 250,
+    "styleKey": 32500,
+    "transformPrefixUnknown": 750,
+    "transformScale": 2000,
+    "translation3": 6000
+  },
+  "fontKeys": {
+    "CENTER": 266,
+    "CONTINUOUS": 6593,
+    "DUMMYTHREAD": 250,
+    "HIDDEN": 1255,
+    "PHANTOM": 1487
+  },
+  "maxRotationDotError": 6.661338147750939e-16,
+  "maxShiftedRotationDotError": 1.0,
+  "rangesSHA256": "bb8acb623fd22010fac8ffa6ce153930551e63f166daf969bb1916ca019cdf43",
+  "stylePatterns": {
+    "CENTER": {
+      "(3.0, -0.25, 0.25, -0.25)": 250
+    },
+    "CHAIN": {
+      "(1.25, -0.25, 0.25, -0.25)": 250
+    },
+    "CHAIN_THICK": {
+      "(1.25, -0.25, 0.25, -0.25)": 250
+    },
+    "CONTINUOUS": {
+      "(12.0,)": 250
+    },
+    "HIDDEN": {
+      "(0.25, -0.125)": 250
+    },
+    "PHANTOM": {
+      "(1.25, -0.25, 0.25, -0.25, 0.25, -0.25)": 250
+    },
+    "STITCH": {
+      "(0.0, -0.125)": 250
+    }
+  },
+  "unresolvedEnvironment": []
+}

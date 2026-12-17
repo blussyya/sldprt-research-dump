@@ -1,0 +1,96 @@
+{
+  "bySaveCode": {
+    "16000": {
+      "definitionStreams": 5,
+      "environmentLists": 5,
+      "environmentReadViaHeaderNames": 5
+    }
+  },
+  "counts": {
+    "definitionStreams": 5,
+    "environmentLists": 5,
+    "environmentMatchingHeaderCount": 5,
+    "environmentNamesRead": 5,
+    "environmentReadViaHeaderNames": 5,
+    "fontKeysFoundInLocalTable": 195,
+    "fontKeysWithLocalTable": 200,
+    "lineFonts": 200,
+    "lineStyleLists": 5,
+    "lineStyleRecords": 35,
+    "rotationBlocks": 5,
+    "rotationWithinTolerance": 5,
+    "scaleIsOne": 5,
+    "shiftedRotationWithinTolerance": 0,
+    "transformBlocks": 5,
+    "translationNonZero": 5
+  },
+  "environmentBodyWidths": {
+    "16000": {}
+  },
+  "exactTransformCopies": {
+    "DisplayLists": {
+      "copies": 10,
+      "copiesWithFlag": 10,
+      "singleCopy": 0,
+      "streams": 5
+    }
+  },
+  "fieldBytes": {
+    "archiveIdentifier": 80,
+    "billOfMaterialsWordsUnknown": 90,
+    "classDeclaration": 585,
+    "classReference": 450,
+    "environmentCount": 10,
+    "environmentName": 40,
+    "fontStyleKey": 4390,
+    "fontUseKey": 5130,
+    "fontWordsUnknown": 1600,
+    "journalName": 200,
+    "lineEndFlag": 35,
+    "lineFontCount": 10,
+    "linePatternCount": 70,
+    "linePatternValues": 920,
+    "lineStyleCount": 20,
+    "localizedStyleName": 650,
+    "rotation3x3": 360,
+    "rotationPresent": 5,
+    "styleKey": 650,
+    "transformPrefixUnknown": 15,
+    "transformScale": 40,
+    "translation3": 120
+  },
+  "fontKeys": {
+    "CENTER": 5,
+    "CONTINUOUS": 135,
+    "DUMMYTHREAD": 5,
+    "HIDDEN": 25,
+    "PHANTOM": 30
+  },
+  "maxRotationDotError": 4.440892098500626e-16,
+  "maxShiftedRotationDotError": 0.7764422912714559,
+  "rangesSHA256": "e43cfb9609e6339a7bec7b601388016460c7343434b57683963cbfd1a77c0c13",
+  "stylePatterns": {
+    "CENTER": {
+      "(3.0, -0.25, 0.25, -0.25)": 5
+    },
+    "CHAIN": {
+      "(1.25, -0.25, 0.25, -0.25)": 5
+    },
+    "CHAIN_THICK": {
+      "(1.25, -0.25, 0.25, -0.25)": 5
+    },
+    "CONTINUOUS": {
+      "(12.0,)": 5
+    },
+    "HIDDEN": {
+      "(0.25, -0.125)": 5
+    },
+    "PHANTOM": {
+      "(1.25, -0.25, 0.25, -0.25, 0.25, -0.25)": 5
+    },
+    "STITCH": {
+      "(0.0, -0.125)": 5
+    }
+  },
+  "unresolvedEnvironment": []
+}
