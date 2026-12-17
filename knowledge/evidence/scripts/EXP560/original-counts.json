@@ -1,0 +1,25 @@
+{
+  "byCode": {
+    "9000": 25,
+    "11000": 1
+  },
+  "counts": {
+    "boundedSourceTables": 26,
+    "dependentTargetTables": 1,
+    "ordinalRunCandidates": 120,
+    "ownerHandleMatches": 1,
+    "sourceFollowsSameCount": 1,
+    "sourceMatchesFirstOffsetHandle": 282,
+    "sourceMatchesOneRowLater": 0,
+    "sourceMatchesSecondOffsetHandle": 0,
+    "sourceOtherClassTag": 2,
+    "sourceRows": 482,
+    "sourceSlotsNonSequential": 168,
+    "targetMatchesOriginalOrder": 282,
+    "targetMatchesSorted": 0,
+    "targetOffsetByOne": 0,
+    "targetRows": 282,
+    "targetTrailingU16One": 282
+  },
+  "rangesSHA256": "b9caf674d3161e5a65e746e208150b38df172ae1fbd2e7dcf4260b9996cbee50"
+}
