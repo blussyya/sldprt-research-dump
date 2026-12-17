@@ -2118,3 +2118,8 @@ a fit-point parameter cannot be read from the knot array.
 
 The [saved face prefix](evidence/2026-12-17_v0.5-EXP190.md) repeats the
 triangle and strip counts. Read the body face counts to group the records.
+
+## EXP-191, 2026-12-17. Configuration manager headers
+
+The [active row](evidence/2026-12-17_v0.5-EXP191.md) matches the first named
+configuration in CMgr. Two configurations share one change stamp in one part.
