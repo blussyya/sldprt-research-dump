@@ -94,8 +94,11 @@ The four typed names match the faces at both endpoints of all 365 earlier native
 The data do not give a general edge-ID map. [EXP-721](evidence/2026-12-17_v0.5-EXP721.md) verifies
 the four embedded support edges in all 168 checked sketches by both endpoint names and FIN order.
 The earlier bogus profile and top-level stops came from the incomplete edge-object reads.
-The corrected reader reaches `moOneContour_c`; read its nested contour references before asserting
-a sketch boundary. Five other sketches still stop at an angular dimension.
+[EXP-722](evidence/2026-12-17_v0.5-EXP722.md) reads three nested references and one box in each of
+the 168 counted contours. All names link to the indexed sketch, but the trim words do not select
+a closed P-number or segment-ID triple. The box matches one closed triangle in 96 sketches and
+two in 16. The duplicate contour and geometry for 56 unmatched boxes remain open. Five cases
+that stop at an angular dimension use a separate reader path.
 
 These results do not verify conversion without a display mesh on arbitrary parts. Use existing same-configuration SolidWorks exports first. STEP can test solid geometry, but it cannot establish the sequence of SolidWorks' display triangles. No assembly results are included.
 
