@@ -1,0 +1,711 @@
+{
+  "stat": {
+    "streams": 250,
+    "baselineIndexed": 2879,
+    "componentWidthsIndexed": 2879,
+    "withFolderWidthsIndexed": 2880,
+    "baselineFull": 63,
+    "componentWidthsFull": 63,
+    "withFolderWidthsFull": 63,
+    "laterThanBaseline": 1,
+    "fewerThanBaseline": 0,
+    "verifiedNamedNodeDisagreements": 0
+  },
+  "by": {
+    "4700": {
+      "streams": 27,
+      "baselineIndexed": 375,
+      "componentWidthsIndexed": 375,
+      "withFolderWidthsIndexed": 375,
+      "baselineFull": 25,
+      "componentWidthsFull": 25,
+      "withFolderWidthsFull": 25,
+      "laterThanBaseline": 0,
+      "fewerThanBaseline": 0,
+      "verifiedNamedNodeDisagreements": 0
+    },
+    "6000": {
+      "streams": 3,
+      "baselineIndexed": 0,
+      "componentWidthsIndexed": 0,
+      "withFolderWidthsIndexed": 0,
+      "baselineFull": 0,
+      "componentWidthsFull": 0,
+      "withFolderWidthsFull": 0,
+      "laterThanBaseline": 0,
+      "fewerThanBaseline": 0,
+      "verifiedNamedNodeDisagreements": 0
+    },
+    "7000": {
+      "streams": 3,
+      "baselineIndexed": 0,
+      "componentWidthsIndexed": 0,
+      "withFolderWidthsIndexed": 0,
+      "baselineFull": 0,
+      "componentWidthsFull": 0,
+      "withFolderWidthsFull": 0,
+      "laterThanBaseline": 0,
+      "fewerThanBaseline": 0,
+      "verifiedNamedNodeDisagreements": 0
+    },
+    "8000": {
+      "streams": 2,
+      "baselineIndexed": 3,
+      "componentWidthsIndexed": 3,
+      "withFolderWidthsIndexed": 3,
+      "baselineFull": 0,
+      "componentWidthsFull": 0,
+      "withFolderWidthsFull": 0,
+      "laterThanBaseline": 0,
+      "fewerThanBaseline": 0,
+      "verifiedNamedNodeDisagreements": 0
+    },
+    "9000": {
+      "streams": 40,
+      "baselineIndexed": 131,
+      "componentWidthsIndexed": 131,
+      "withFolderWidthsIndexed": 131,
+      "baselineFull": 0,
+      "componentWidthsFull": 0,
+      "withFolderWidthsFull": 0,
+      "laterThanBaseline": 0,
+      "fewerThanBaseline": 0,
+      "verifiedNamedNodeDisagreements": 0
+    },
+    "10000": {
+      "streams": 8,
+      "baselineIndexed": 47,
+      "componentWidthsIndexed": 47,
+      "withFolderWidthsIndexed": 47,
+      "baselineFull": 0,
+      "componentWidthsFull": 0,
+      "withFolderWidthsFull": 0,
+      "laterThanBaseline": 0,
+      "fewerThanBaseline": 0,
+      "verifiedNamedNodeDisagreements": 0
+    },
+    "11000": {
+      "streams": 7,
+      "baselineIndexed": 49,
+      "componentWidthsIndexed": 49,
+      "withFolderWidthsIndexed": 49,
+      "baselineFull": 0,
+      "componentWidthsFull": 0,
+      "withFolderWidthsFull": 0,
+      "laterThanBaseline": 0,
+      "fewerThanBaseline": 0,
+      "verifiedNamedNodeDisagreements": 0
+    },
+    "12000": {
+      "streams": 15,
+      "baselineIndexed": 219,
+      "componentWidthsIndexed": 219,
+      "withFolderWidthsIndexed": 219,
+      "baselineFull": 0,
+      "componentWidthsFull": 0,
+      "withFolderWidthsFull": 0,
+      "laterThanBaseline": 0,
+      "fewerThanBaseline": 0,
+      "verifiedNamedNodeDisagreements": 0
+    },
+    "13000": {
+      "streams": 11,
+      "baselineIndexed": 158,
+      "componentWidthsIndexed": 158,
+      "withFolderWidthsIndexed": 158,
+      "baselineFull": 0,
+      "componentWidthsFull": 0,
+      "withFolderWidthsFull": 0,
+      "laterThanBaseline": 0,
+      "fewerThanBaseline": 0,
+      "verifiedNamedNodeDisagreements": 0
+    },
+    "14000": {
+      "streams": 6,
+      "baselineIndexed": 88,
+      "componentWidthsIndexed": 88,
+      "withFolderWidthsIndexed": 88,
+      "baselineFull": 0,
+      "componentWidthsFull": 0,
+      "withFolderWidthsFull": 0,
+      "laterThanBaseline": 0,
+      "fewerThanBaseline": 0,
+      "verifiedNamedNodeDisagreements": 0
+    },
+    "15000": {
+      "streams": 61,
+      "baselineIndexed": 1044,
+      "componentWidthsIndexed": 1044,
+      "withFolderWidthsIndexed": 1044,
+      "baselineFull": 38,
+      "componentWidthsFull": 38,
+      "withFolderWidthsFull": 38,
+      "laterThanBaseline": 0,
+      "fewerThanBaseline": 0,
+      "verifiedNamedNodeDisagreements": 0
+    },
+    "16000": {
+      "streams": 15,
+      "baselineIndexed": 198,
+      "componentWidthsIndexed": 198,
+      "withFolderWidthsIndexed": 199,
+      "baselineFull": 0,
+      "componentWidthsFull": 0,
+      "withFolderWidthsFull": 0,
+      "laterThanBaseline": 1,
+      "fewerThanBaseline": 0,
+      "verifiedNamedNodeDisagreements": 0
+    },
+    "17000": {
+      "streams": 19,
+      "baselineIndexed": 204,
+      "componentWidthsIndexed": 204,
+      "withFolderWidthsIndexed": 204,
+      "baselineFull": 0,
+      "componentWidthsFull": 0,
+      "withFolderWidthsFull": 0,
+      "laterThanBaseline": 0,
+      "fewerThanBaseline": 0,
+      "verifiedNamedNodeDisagreements": 0
+    },
+    "18000": {
+      "streams": 19,
+      "baselineIndexed": 193,
+      "componentWidthsIndexed": 193,
+      "withFolderWidthsIndexed": 193,
+      "baselineFull": 0,
+      "componentWidthsFull": 0,
+      "withFolderWidthsFull": 0,
+      "laterThanBaseline": 0,
+      "fewerThanBaseline": 0,
+      "verifiedNamedNodeDisagreements": 0
+    },
+    "19000": {
+      "streams": 14,
+      "baselineIndexed": 170,
+      "componentWidthsIndexed": 170,
+      "withFolderWidthsIndexed": 170,
+      "baselineFull": 0,
+      "componentWidthsFull": 0,
+      "withFolderWidthsFull": 0,
+      "laterThanBaseline": 0,
+      "fewerThanBaseline": 0,
+      "verifiedNamedNodeDisagreements": 0
+    }
+  },
+  "stop": {
+    "base.no reader for moCutListFolder_c": 2,
+    "component.no reader for moCutListFolder_c": 2,
+    "folder.no reader for moCutListFolder_c": 2,
+    "base.reached count": 64,
+    "component.reached count": 64,
+    "folder.reached count": 64,
+    "base.no reader for moMBimport_c": 7,
+    "component.no reader for moMBimport_c": 7,
+    "folder.no reader for moMBimport_c": 7,
+    "base.bad class name": 14,
+    "component.bad class name": 14,
+    "folder.bad class name": 14,
+    "base.unknown class index": 73,
+    "component.unknown class index": 73,
+    "folder.unknown class index": 73,
+    "base.truncated": 15,
+    "component.truncated": 15,
+    "folder.truncated": 15,
+    "base.no reader for suObArray": 2,
+    "component.no reader for suObArray": 2,
+    "folder.no reader for suObArray": 2,
+    "base.top level reference": 34,
+    "component.top level reference": 34,
+    "folder.top level reference": 34,
+    "base.no reader for moDetailFolder_c": 1,
+    "component.no reader for moDetailFolder_c": 1,
+    "folder.no reader for moDetailFolder_c": 1,
+    "base.no reader for moCompSilhVertex_c": 1,
+    "component.no reader for moCompSilhVertex_c": 1,
+    "folder.no reader for moCompSilhVertex_c": 1,
+    "base.no reader for moTempAxisRef_w": 1,
+    "component.no reader for moTempAxisRef_w": 1,
+    "folder.no reader for moTempAxisRef_w": 1,
+    "base.no reader for sgAnglDim": 4,
+    "component.no reader for sgAnglDim": 4,
+    "folder.no reader for sgAnglDim": 4,
+    "base.no reader for moFtrFolder_c": 15,
+    "component.no reader for moFtrFolder_c": 15,
+    "folder.reader assertion": 16,
+    "base.no reader for moBaseBody_c": 5,
+    "component.no reader for moBaseBody_c": 5,
+    "folder.no reader for moBaseBody_c": 5,
+    "base.no reader for moFixedRefPlnData_c": 2,
+    "component.no reader for moFixedRefPlnData_c": 2,
+    "folder.no reader for moFixedRefPlnData_c": 2,
+    "base.no reader for moRefSurface_c": 4,
+    "component.no reader for moRefSurface_c": 4,
+    "folder.no reader for moRefSurface_c": 4,
+    "base.no reader for moRefPlnData_c": 1,
+    "component.no reader for moRefPlnData_c": 1,
+    "folder.no reader for moRefPlnData_c": 1,
+    "base.reader assertion": 1,
+    "component.reader assertion": 1,
+    "base.no reader for moSubAtomFolder_c": 4,
+    "component.no reader for moSubAtomFolder_c": 4,
+    "folder.no reader for moSubAtomFolder_c": 4
+  },
+  "folderCounts": {
+    "indexedFolderReached": 16,
+    "longOrUnverifiedFolder": 15,
+    "firstWordEqualsSelfIndex": 0,
+    "firstWordEarlierObject": 15,
+    "firstWordEarlierRegisteredClass": 0,
+    "firstWordLaterThanCurrentIndex": 0,
+    "longFolderHasEndTag": 15,
+    "firstWordMatchingOpeningName": 0,
+    "openedPreviously": 15,
+    "firstWordFitsShortReference": 15,
+    "shift-2EarlierMatchingName": 0,
+    "shift2EarlierMatchingName": 0,
+    "shift4EarlierMatchingName": 0,
+    "earlierTypedNoteArea": 14,
+    "earlierNoteAndSelfReference": 14,
+    "previousNoteRefShift-2": 0,
+    "anyEarlierNoteAtShift-2": 0,
+    "selfRefShift-2": 0,
+    "previousNoteRefShift2": 0,
+    "anyEarlierNoteAtShift2": 0,
+    "selfRefShift2": 0,
+    "previousNoteRefShift4": 0,
+    "anyEarlierNoteAtShift4": 0,
+    "selfRefShift4": 0,
+    "nextShortClassWithKnownNameOffset": 1
+  },
+  "forms": [
+    [
+      "1ee60868",
+      8,
+      15000,
+      2222,
+      2430,
+      2434,
+      "long",
+      false,
+      "moNotesAreaFtrFolder_c",
+      false,
+      true,
+      [
+        30
+      ],
+      204
+    ],
+    [
+      "225c13ed",
+      9,
+      17000,
+      2492,
+      2700,
+      2704,
+      "long",
+      false,
+      "moNotesAreaFtrFolder_c",
+      false,
+      true,
+      [
+        30
+      ],
+      204
+    ],
+    [
+      "346a04bc",
+      10,
+      17000,
+      1224,
+      1426,
+      1430,
+      "long",
+      false,
+      "moNotesAreaFtrFolder_c",
+      false,
+      true,
+      [
+        30
+      ],
+      204
+    ],
+    [
+      "3e41786b",
+      10,
+      18000,
+      1659,
+      1867,
+      1871,
+      "long",
+      false,
+      "moNotesAreaFtrFolder_c",
+      false,
+      true,
+      [
+        30
+      ],
+      204
+    ],
+    [
+      "4803f393",
+      9,
+      16000,
+      5631,
+      5811,
+      5815,
+      "short",
+      "moFtrFolder_c"
+    ],
+    [
+      "4803f393",
+      9,
+      16000,
+      5815,
+      6010,
+      6014,
+      "long",
+      false,
+      "moFtrFolder_c",
+      false,
+      true,
+      [],
+      50
+    ],
+    [
+      "766ad273",
+      10,
+      17000,
+      1224,
+      1426,
+      1430,
+      "long",
+      false,
+      "moNotesAreaFtrFolder_c",
+      false,
+      true,
+      [
+        30
+      ],
+      204
+    ],
+    [
+      "822f5572",
+      10,
+      18000,
+      2444,
+      2646,
+      2650,
+      "long",
+      false,
+      "moNotesAreaFtrFolder_c",
+      false,
+      true,
+      [
+        30
+      ],
+      204
+    ],
+    [
+      "8aaecde6",
+      10,
+      18000,
+      1968,
+      2170,
+      2174,
+      "long",
+      false,
+      "moNotesAreaFtrFolder_c",
+      false,
+      true,
+      [
+        30
+      ],
+      204
+    ],
+    [
+      "9aeafb66",
+      9,
+      16000,
+      2337,
+      2545,
+      2549,
+      "long",
+      false,
+      "moNotesAreaFtrFolder_c",
+      false,
+      true,
+      [
+        30
+      ],
+      204
+    ],
+    [
+      "a0ab30c8",
+      9,
+      15000,
+      2452,
+      2660,
+      2664,
+      "long",
+      false,
+      "moNotesAreaFtrFolder_c",
+      false,
+      true,
+      [
+        30
+      ],
+      204
+    ],
+    [
+      "ac760485",
+      10,
+      18000,
+      2444,
+      2646,
+      2650,
+      "long",
+      false,
+      "moNotesAreaFtrFolder_c",
+      false,
+      true,
+      [
+        30
+      ],
+      204
+    ],
+    [
+      "be0e76cf",
+      10,
+      17000,
+      1224,
+      1426,
+      1430,
+      "long",
+      false,
+      "moNotesAreaFtrFolder_c",
+      false,
+      true,
+      [
+        30
+      ],
+      204
+    ],
+    [
+      "bf11f45c",
+      10,
+      17000,
+      1224,
+      1426,
+      1430,
+      "long",
+      false,
+      "moNotesAreaFtrFolder_c",
+      false,
+      true,
+      [
+        30
+      ],
+      204
+    ],
+    [
+      "d0d61cde",
+      10,
+      16000,
+      2452,
+      2660,
+      2664,
+      "long",
+      false,
+      "moNotesAreaFtrFolder_c",
+      false,
+      true,
+      [
+        30
+      ],
+      204
+    ],
+    [
+      "d8206ed0",
+      9,
+      16000,
+      2404,
+      2606,
+      2610,
+      "long",
+      false,
+      "moNotesAreaFtrFolder_c",
+      false,
+      true,
+      [
+        30
+      ],
+      204
+    ]
+  ],
+  "checked": [
+    [
+      "1ee60868",
+      8,
+      15000,
+      2222,
+      2434,
+      2464,
+      2466
+    ],
+    [
+      "225c13ed",
+      9,
+      17000,
+      2492,
+      2704,
+      2734,
+      2736
+    ],
+    [
+      "346a04bc",
+      10,
+      17000,
+      1224,
+      1430,
+      1460,
+      1462
+    ],
+    [
+      "3e41786b",
+      10,
+      18000,
+      1659,
+      1871,
+      1901,
+      1903
+    ],
+    [
+      "766ad273",
+      10,
+      17000,
+      1224,
+      1430,
+      1460,
+      1462
+    ],
+    [
+      "822f5572",
+      10,
+      18000,
+      2444,
+      2650,
+      2680,
+      2682
+    ],
+    [
+      "8aaecde6",
+      10,
+      18000,
+      1968,
+      2174,
+      2204,
+      2206
+    ],
+    [
+      "9aeafb66",
+      9,
+      16000,
+      2337,
+      2549,
+      2579,
+      2581
+    ],
+    [
+      "a0ab30c8",
+      9,
+      15000,
+      2452,
+      2664,
+      2694,
+      2696
+    ],
+    [
+      "ac760485",
+      10,
+      18000,
+      2444,
+      2650,
+      2680,
+      2682
+    ],
+    [
+      "be0e76cf",
+      10,
+      17000,
+      1224,
+      1430,
+      1460,
+      1462
+    ],
+    [
+      "bf11f45c",
+      10,
+      17000,
+      1224,
+      1430,
+      1460,
+      1462
+    ],
+    [
+      "d0d61cde",
+      10,
+      16000,
+      2452,
+      2664,
+      2694,
+      2696
+    ],
+    [
+      "d8206ed0",
+      9,
+      16000,
+      2404,
+      2610,
+      2640,
+      2642
+    ]
+  ],
+  "rows": [
+    [
+      "4803f393",
+      9,
+      16000,
+      {
+        "agree": 16,
+        "disagree": 0,
+        "topCount": 17,
+        "lastClass": null,
+        "firstStopped": 5650,
+        "cursor": 5629,
+        "full": false,
+        "stop": "no reader for moFtrFolder_c"
+      },
+      {
+        "agree": 16,
+        "disagree": 0,
+        "topCount": 17,
+        "lastClass": null,
+        "firstStopped": 5650,
+        "cursor": 5629,
+        "full": false,
+        "stop": "no reader for moFtrFolder_c"
+      },
+      {
+        "agree": 17,
+        "disagree": 0,
+        "topCount": 18,
+        "lastClass": "moFtrFolder_c",
+        "firstStopped": 6010,
+        "cursor": 5815,
+        "full": false,
+        "stop": "reader assertion"
+      }
+    ]
+  ]
+}
