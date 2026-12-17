@@ -1,0 +1,224 @@
+{
+  "bySaveCode": {
+    "8000": {
+      "appearancePrefix": 1,
+      "declarations": 2,
+      "named": 0,
+      "prefixesRead": 2,
+      "propertyRows": 2,
+      "repeatRows": 0,
+      "sameNameInFeatureIndex": 0,
+      "sameRowAndBodyCount": 1,
+      "savedBodyCountCompared": 2,
+      "streamsWithRepeat": 0
+    },
+    "9000": {
+      "appearancePrefix": 4,
+      "declarations": 4,
+      "named": 4,
+      "prefixesRead": 4,
+      "propertyRows": 4,
+      "repeatRows": 0,
+      "sameNameInFeatureIndex": 4,
+      "sameRowAndBodyCount": 4,
+      "savedBodyCountCompared": 4,
+      "streamsWithRepeat": 0
+    },
+    "10000": {
+      "appearancePrefix": 5,
+      "declarations": 5,
+      "named": 4,
+      "prefixesRead": 5,
+      "propertyRows": 5,
+      "repeatRows": 0,
+      "sameNameInFeatureIndex": 4,
+      "sameRowAndBodyCount": 5,
+      "savedBodyCountCompared": 5,
+      "streamsWithRepeat": 0
+    },
+    "11000": {
+      "appearancePrefix": 4,
+      "declarations": 6,
+      "named": 4,
+      "prefixesRead": 5,
+      "propertyRows": 5,
+      "repeatRows": 0,
+      "sameNameInFeatureIndex": 4,
+      "sameRowAndBodyCount": 4,
+      "savedBodyCountCompared": 5,
+      "streamsWithRepeat": 0
+    },
+    "12000": {
+      "appearancePrefix": 11,
+      "declarations": 15,
+      "named": 14,
+      "prefixesRead": 15,
+      "propertyRows": 17,
+      "repeatRows": 2,
+      "sameNameInFeatureIndex": 13,
+      "sameRowAndBodyCount": 11,
+      "savedBodyCountCompared": 15,
+      "streamsWithRepeat": 1
+    },
+    "13000": {
+      "appearancePrefix": 7,
+      "declarations": 8,
+      "named": 8,
+      "prefixesRead": 8,
+      "propertyRows": 8,
+      "repeatRows": 0,
+      "sameNameInFeatureIndex": 8,
+      "sameRowAndBodyCount": 7,
+      "savedBodyCountCompared": 8,
+      "streamsWithRepeat": 0
+    },
+    "14000": {
+      "appearancePrefix": 5,
+      "declarations": 5,
+      "named": 5,
+      "prefixesRead": 5,
+      "propertyRows": 5,
+      "repeatRows": 0,
+      "sameNameInFeatureIndex": 5,
+      "sameRowAndBodyCount": 5,
+      "savedBodyCountCompared": 5,
+      "streamsWithRepeat": 0
+    },
+    "15000": {
+      "appearancePrefix": 54,
+      "declarations": 56,
+      "named": 56,
+      "prefixesRead": 56,
+      "propertyRows": 56,
+      "repeatRows": 0,
+      "sameNameInFeatureIndex": 55,
+      "sameRowAndBodyCount": 54,
+      "savedBodyCountCompared": 56,
+      "streamsWithRepeat": 0
+    },
+    "16000": {
+      "appearancePrefix": 9,
+      "declarations": 15,
+      "named": 13,
+      "prefixesRead": 14,
+      "propertyRows": 15,
+      "repeatRows": 1,
+      "sameNameInFeatureIndex": 13,
+      "sameRowAndBodyCount": 9,
+      "savedBodyCountCompared": 14,
+      "streamsWithRepeat": 1
+    },
+    "17000": {
+      "appearancePrefix": 14,
+      "declarations": 15,
+      "named": 15,
+      "prefixesRead": 15,
+      "propertyRows": 15,
+      "repeatRows": 0,
+      "sameNameInFeatureIndex": 10,
+      "sameRowAndBodyCount": 14,
+      "savedBodyCountCompared": 15,
+      "streamsWithRepeat": 0
+    },
+    "18000": {
+      "appearancePrefix": 14,
+      "declarations": 16,
+      "named": 14,
+      "prefixesRead": 16,
+      "propertyRows": 16,
+      "repeatRows": 0,
+      "sameNameInFeatureIndex": 12,
+      "sameRowAndBodyCount": 14,
+      "savedBodyCountCompared": 16,
+      "streamsWithRepeat": 0
+    },
+    "19000": {
+      "appearancePrefix": 10,
+      "declarations": 11,
+      "named": 11,
+      "prefixesRead": 11,
+      "propertyRows": 11,
+      "repeatRows": 0,
+      "sameNameInFeatureIndex": 9,
+      "sameRowAndBodyCount": 10,
+      "savedBodyCountCompared": 11,
+      "streamsWithRepeat": 0
+    }
+  },
+  "counts": {
+    "appearancePrefix": 138,
+    "declarations": 158,
+    "named": 148,
+    "prefixesRead": 156,
+    "propertyRows": 159,
+    "repeatRows": 3,
+    "sameNameInFeatureIndex": 137,
+    "sameRowAndBodyCount": 138,
+    "savedBodyCountCompared": 156,
+    "streamsWithRepeat": 2
+  },
+  "failures": [
+    [
+      "d2515121",
+      11,
+      11000,
+      8951,
+      "prefix words"
+    ],
+    [
+      "4803f393",
+      12,
+      16000,
+      49052,
+      "prefix words"
+    ]
+  ],
+  "rangesSHA256": "9aedd13798cd7e9df1851b7f06a1abfed4a51c65760cd132ba4c01f76819e4c8",
+  "savedBodiesAndRows": [
+    [
+      1,
+      1,
+      138
+    ],
+    [
+      1,
+      2,
+      1
+    ],
+    [
+      1,
+      3,
+      1
+    ],
+    [
+      2,
+      1,
+      8
+    ],
+    [
+      3,
+      1,
+      4
+    ],
+    [
+      7,
+      1,
+      1
+    ],
+    [
+      8,
+      1,
+      1
+    ],
+    [
+      9,
+      1,
+      1
+    ],
+    [
+      31,
+      1,
+      1
+    ]
+  ]
+}
