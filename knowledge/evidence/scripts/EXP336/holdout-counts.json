@@ -1,0 +1,107 @@
+{
+  "byCode": {
+    "9000": {
+      "alternateF64": 0,
+      "commonFields": 1638,
+      "emptyStrings": 11466,
+      "favouriteTails": 1638,
+      "fixedWidthBeforeNextDimension": 581,
+      "fixedWidthBytes": 241696,
+      "identityShifted": 0,
+      "negativeOneF64": 1638,
+      "nextCheckedDimensionWithin1200": 581,
+      "shiftedNextDimension": 0
+    },
+    "10000": {
+      "alternateF64": 0,
+      "commonFields": 264,
+      "emptyStrings": 1848,
+      "favouriteTails": 264,
+      "fixedWidthBeforeNextDimension": 108,
+      "fixedWidthBytes": 45360,
+      "identityShifted": 0,
+      "negativeOneF64": 264,
+      "nextCheckedDimensionWithin1200": 109,
+      "shiftedNextDimension": 0
+    },
+    "11000": {
+      "alternateF64": 10,
+      "commonFields": 1038,
+      "emptyStrings": 8304,
+      "favouriteTails": 1038,
+      "fixedWidthBeforeNextDimension": 458,
+      "fixedWidthBytes": 194192,
+      "identityShifted": 0,
+      "negativeOneF64": 1028,
+      "nextCheckedDimensionWithin1200": 484,
+      "shiftedNextDimension": 0
+    },
+    "14000": {
+      "alternateF64": 0,
+      "commonFields": 34,
+      "emptyStrings": 272,
+      "favouriteTails": 34,
+      "fixedWidthBeforeNextDimension": 15,
+      "fixedWidthBytes": 6360,
+      "identityShifted": 0,
+      "negativeOneF64": 34,
+      "nextCheckedDimensionWithin1200": 16,
+      "shiftedNextDimension": 0
+    }
+  },
+  "observedWidths": [
+    [
+      9000,
+      416,
+      581
+    ],
+    [
+      10000,
+      420,
+      108
+    ],
+    [
+      10000,
+      459,
+      1
+    ],
+    [
+      11000,
+      424,
+      458
+    ],
+    [
+      11000,
+      463,
+      10
+    ],
+    [
+      11000,
+      496,
+      16
+    ],
+    [
+      14000,
+      424,
+      15
+    ],
+    [
+      14000,
+      498,
+      1
+    ]
+  ],
+  "rangesSHA256": "94d409faf541f9e7efed42bc5113877c305dd252e0e7aeb9f163f52508b9defb",
+  "totals": {
+    "alternateF64": 10,
+    "commonFields": 2974,
+    "emptyStrings": 21890,
+    "favouriteTails": 2974,
+    "fixedWidthBeforeNextDimension": 1162,
+    "fixedWidthBytes": 487608,
+    "identityShifted": 0,
+    "negativeOneF64": 2964,
+    "nextCheckedDimensionWithin1200": 1190,
+    "shiftedNextDimension": 0
+  }
+}
