@@ -33,13 +33,19 @@ def object_tag(b,p):
     return p+2,tag,None
 
 
-def dimension(b,a,code,kind):
+def dimension(b,a,code,kind,allow_other_names=False):
     assert u32(b,a)==0, 'object word'
     p,_,name=object_tag(b,a+4)
     assert name in (None,'moLengthParameter_c','moAngleParameter_c'), 'parameter class'
-    assert u16(b,p)>=0x8000 and b.startswith(b'\xff\xfe\xff',p+2), 'parameter name node'
-    q,label=string(b,p+2)
-    assert NAME.fullmatch(label), 'not a Dn name'
+    if allow_other_names and u16(b,p)==0:
+        q,label=p+2,''
+    else:
+        assert u16(b,p)>=0x8000 and b.startswith(b'\xff\xfe\xff',p+2), 'parameter name node'
+        q,label=string(b,p+2)
+        if allow_other_names:
+            assert len(label)<=128 and '\0' not in label, 'parameter name length'
+        else:
+            assert NAME.fullmatch(label), 'not a Dn name'
     assert b[q+8:q+12]==b'\xff'*4, 'parameter sentinel'
     at=q+(22 if code>=10000 else 18 if code>=7000 else 14)
     value=struct.unpack_from('<d',b,at)[0]

@@ -1,0 +1,2071 @@
+{
+  "bySaveCode": {
+    "629": {},
+    "1500": {},
+    "1950": {},
+    "3400": {},
+    "4400": {},
+    "4700": {
+      "bytes": 4487,
+      "candidates": 10,
+      "dimensions": 26,
+      "relations": 24,
+      "sketchesWithRelations": 3,
+      "skipDimensionsRejected": 3,
+      "walked": 3
+    },
+    "6000": {},
+    "7000": {
+      "bytes": 33347,
+      "candidates": 25,
+      "dimensions": 189,
+      "relations": 129,
+      "shorterTailControl": 21,
+      "shorterTailRejected": 5,
+      "shorterTailSameEnd": 16,
+      "sketchesWithRelations": 20,
+      "skipDimensionsRejected": 21,
+      "walked": 21
+    },
+    "8000": {
+      "bytes": 26151,
+      "candidates": 31,
+      "dimensions": 95,
+      "relations": 146,
+      "shorterTailControl": 16,
+      "shorterTailRejected": 16,
+      "sketchesWithRelations": 16,
+      "skipDimensionsRejected": 16,
+      "walked": 16
+    },
+    "9000": {
+      "bytes": 372420,
+      "candidates": 348,
+      "dimensions": 1458,
+      "relations": 1856,
+      "shorterTailControl": 298,
+      "shorterTailRejected": 298,
+      "sketchesWithRelations": 298,
+      "skipDimensionsRejected": 298,
+      "walked": 298
+    },
+    "10000": {
+      "bytes": 15151,
+      "candidates": 5,
+      "dimensions": 65,
+      "relations": 68,
+      "sketchesWithRelations": 4,
+      "skipDimensionsRejected": 4,
+      "walked": 4
+    },
+    "11000": {
+      "bytes": 123675,
+      "candidates": 73,
+      "dimensions": 481,
+      "relations": 665,
+      "sketchesWithRelations": 61,
+      "skipDimensionsRejected": 61,
+      "walked": 61
+    },
+    "12000": {
+      "bytes": 69730,
+      "candidates": 46,
+      "dimensions": 303,
+      "relations": 331,
+      "sketchesWithRelations": 24,
+      "skipDimensionsRejected": 25,
+      "walked": 25
+    },
+    "13000": {
+      "bytes": 52831,
+      "candidates": 40,
+      "dimensions": 196,
+      "relations": 298,
+      "sketchesWithRelations": 28,
+      "skipDimensionsRejected": 29,
+      "walked": 29
+    },
+    "14000": {
+      "bytes": 1128,
+      "candidates": 1,
+      "dimensions": 4,
+      "relations": 7,
+      "sketchesWithRelations": 1,
+      "skipDimensionsRejected": 1,
+      "walked": 1
+    },
+    "15000": {
+      "bytes": 46753,
+      "candidates": 55,
+      "dimensions": 181,
+      "relations": 248,
+      "sketchesWithRelations": 31,
+      "skipDimensionsRejected": 31,
+      "walked": 31
+    },
+    "16000": {
+      "bytes": 225652,
+      "candidates": 140,
+      "dimensions": 963,
+      "relations": 1025,
+      "sketchesWithRelations": 82,
+      "skipDimensionsRejected": 84,
+      "walked": 84
+    },
+    "17000": {
+      "bytes": 40704,
+      "candidates": 39,
+      "dimensions": 194,
+      "relations": 149,
+      "sketchesWithRelations": 22,
+      "skipDimensionsRejected": 23,
+      "walked": 23
+    },
+    "18000": {
+      "bytes": 52779,
+      "candidates": 72,
+      "dimensions": 151,
+      "relations": 334,
+      "sketchesWithRelations": 31,
+      "skipDimensionsRejected": 31,
+      "walked": 31
+    },
+    "19000": {
+      "bytes": 870,
+      "candidates": 9,
+      "dimensions": 4,
+      "relations": 4,
+      "sketchesWithRelations": 1,
+      "skipDimensionsRejected": 1,
+      "walked": 1
+    }
+  },
+  "failures": {
+    "10000/pattern trailer": 1,
+    "11000/dimension class": 2,
+    "11000/handle pair header": 7,
+    "11000/pattern trailer": 2,
+    "11000/relation framing": 1,
+    "12000/dimension class": 2,
+    "12000/handle pair header": 15,
+    "12000/parameter back-reference": 1,
+    "12000/pattern trailer": 2,
+    "12000/relation framing": 1,
+    "13000/dimension class": 2,
+    "13000/handle pair header": 8,
+    "13000/relation framing": 1,
+    "15000/dimension class": 1,
+    "15000/handle pair header": 12,
+    "15000/pattern trailer": 3,
+    "15000/relation framing": 5,
+    "15000/untyped object reference": 3,
+    "16000/dimension class": 5,
+    "16000/dimension tail words": 11,
+    "16000/handle pair header": 20,
+    "16000/pattern trailer": 6,
+    "16000/relation framing": 5,
+    "16000/untyped object reference": 9,
+    "17000/dimension class": 2,
+    "17000/dimension tail words": 1,
+    "17000/handle pair header": 12,
+    "17000/untyped object reference": 1,
+    "18000/dimension class": 9,
+    "18000/dimension tail words": 7,
+    "18000/handle pair header": 22,
+    "18000/pattern trailer": 2,
+    "18000/untyped object reference": 1,
+    "19000/dimension tail words": 1,
+    "19000/handle pair header": 3,
+    "19000/relation count": 2,
+    "19000/relation framing": 2,
+    "4700/parameter back-reference": 6,
+    "4700/relation framing": 1,
+    "7000/handle pair header": 2,
+    "7000/relation framing": 2,
+    "8000/dimension class": 1,
+    "8000/handle pair header": 9,
+    "8000/relation framing": 4,
+    "8000/untyped object reference": 1,
+    "9000/dimension class": 25,
+    "9000/handle pair header": 25
+  },
+  "geometry": {
+    "axisChecks": 1903,
+    "axisMatches": 1893,
+    "axisSwappedMatches": 10,
+    "axisUnresolved": 81,
+    "nextSlotChecks": 1545,
+    "nextSlotMatches": 242,
+    "symChecks0": 237,
+    "symChecks1": 157,
+    "symChecks2": 269,
+    "symMatches0": 13,
+    "symMatches1": 28,
+    "symMatches2": 226
+  },
+  "rangesSHA256": "3bbdc167add711a76042d3d18644e51011fd457237415bfc39acb91bbbf109ae",
+  "rejected": [
+    [
+      "696d56a5",
+      10,
+      6160,
+      7068,
+      "relation count"
+    ],
+    [
+      "f2a1ed2a",
+      9,
+      16931,
+      20464,
+      "relation framing"
+    ],
+    [
+      "6ff6c243",
+      30,
+      3926,
+      4669,
+      "parameter back-reference"
+    ],
+    [
+      "6ff6c243",
+      30,
+      9182,
+      9849,
+      "parameter back-reference"
+    ],
+    [
+      "6ff6c243",
+      30,
+      15941,
+      16608,
+      "parameter back-reference"
+    ],
+    [
+      "6ff6c243",
+      30,
+      22683,
+      23539,
+      "parameter back-reference"
+    ],
+    [
+      "e1f38af5",
+      32,
+      4134,
+      4893,
+      "parameter back-reference"
+    ],
+    [
+      "e1f38af5",
+      32,
+      29693,
+      30901,
+      "parameter back-reference"
+    ],
+    [
+      "e1f38af5",
+      32,
+      47324,
+      50424,
+      "relation framing"
+    ],
+    [
+      "300f9732",
+      24,
+      10187,
+      12500,
+      "handle pair header"
+    ],
+    [
+      "300f9732",
+      24,
+      252870,
+      255990,
+      "relation framing"
+    ],
+    [
+      "300f9732",
+      38,
+      10187,
+      12500,
+      "handle pair header"
+    ],
+    [
+      "300f9732",
+      38,
+      255564,
+      258684,
+      "relation framing"
+    ],
+    [
+      "0739c559",
+      7,
+      5514,
+      9148,
+      "handle pair header"
+    ],
+    [
+      "0739c559",
+      7,
+      25523,
+      28322,
+      "handle pair header"
+    ],
+    [
+      "0739c559",
+      7,
+      54049,
+      59584,
+      "handle pair header"
+    ],
+    [
+      "0739c559",
+      7,
+      178303,
+      179677,
+      "dimension class"
+    ],
+    [
+      "0739c559",
+      7,
+      389127,
+      392459,
+      "handle pair header"
+    ],
+    [
+      "0739c559",
+      7,
+      463288,
+      466408,
+      "relation framing"
+    ],
+    [
+      "0739c559",
+      7,
+      597009,
+      599602,
+      "handle pair header"
+    ],
+    [
+      "0739c559",
+      7,
+      615875,
+      619520,
+      "handle pair header"
+    ],
+    [
+      "0739c559",
+      7,
+      665222,
+      666596,
+      "untyped object reference"
+    ],
+    [
+      "0739c559",
+      7,
+      675235,
+      679785,
+      "handle pair header"
+    ],
+    [
+      "0739c559",
+      7,
+      718491,
+      721411,
+      "handle pair header"
+    ],
+    [
+      "0739c559",
+      7,
+      847934,
+      851446,
+      "handle pair header"
+    ],
+    [
+      "0739c559",
+      7,
+      1083685,
+      1086805,
+      "relation framing"
+    ],
+    [
+      "0739c559",
+      7,
+      1124183,
+      1127303,
+      "relation framing"
+    ],
+    [
+      "0739c559",
+      7,
+      1166152,
+      1169272,
+      "relation framing"
+    ],
+    [
+      "118a3cb0",
+      7,
+      27769,
+      31501,
+      "dimension class"
+    ],
+    [
+      "118a3cb0",
+      7,
+      79784,
+      81742,
+      "handle pair header"
+    ],
+    [
+      "118a3cb0",
+      12,
+      27661,
+      31393,
+      "dimension class"
+    ],
+    [
+      "118a3cb0",
+      12,
+      79481,
+      81439,
+      "handle pair header"
+    ],
+    [
+      "118a3cb0",
+      138,
+      27087,
+      30953,
+      "dimension class"
+    ],
+    [
+      "118a3cb0",
+      138,
+      81826,
+      83784,
+      "handle pair header"
+    ],
+    [
+      "118a3cb0",
+      143,
+      27810,
+      31542,
+      "dimension class"
+    ],
+    [
+      "118a3cb0",
+      143,
+      79650,
+      81608,
+      "handle pair header"
+    ],
+    [
+      "118a3cb0",
+      148,
+      27672,
+      31404,
+      "dimension class"
+    ],
+    [
+      "118a3cb0",
+      148,
+      79492,
+      81450,
+      "handle pair header"
+    ],
+    [
+      "118a3cb0",
+      153,
+      27674,
+      31406,
+      "dimension class"
+    ],
+    [
+      "118a3cb0",
+      153,
+      79490,
+      81448,
+      "handle pair header"
+    ],
+    [
+      "118a3cb0",
+      158,
+      27661,
+      31393,
+      "dimension class"
+    ],
+    [
+      "118a3cb0",
+      158,
+      79498,
+      81456,
+      "handle pair header"
+    ],
+    [
+      "118a3cb0",
+      163,
+      27663,
+      31395,
+      "dimension class"
+    ],
+    [
+      "118a3cb0",
+      163,
+      79478,
+      81436,
+      "handle pair header"
+    ],
+    [
+      "118a3cb0",
+      168,
+      27661,
+      31393,
+      "dimension class"
+    ],
+    [
+      "118a3cb0",
+      168,
+      79476,
+      81434,
+      "handle pair header"
+    ],
+    [
+      "118a3cb0",
+      173,
+      27661,
+      31393,
+      "dimension class"
+    ],
+    [
+      "118a3cb0",
+      173,
+      79501,
+      81459,
+      "handle pair header"
+    ],
+    [
+      "118a3cb0",
+      178,
+      27661,
+      31393,
+      "dimension class"
+    ],
+    [
+      "118a3cb0",
+      178,
+      79486,
+      81444,
+      "handle pair header"
+    ],
+    [
+      "118a3cb0",
+      183,
+      27658,
+      31390,
+      "dimension class"
+    ],
+    [
+      "118a3cb0",
+      183,
+      79463,
+      81421,
+      "handle pair header"
+    ],
+    [
+      "118a3cb0",
+      188,
+      27658,
+      31390,
+      "dimension class"
+    ],
+    [
+      "118a3cb0",
+      188,
+      79472,
+      81430,
+      "handle pair header"
+    ],
+    [
+      "118a3cb0",
+      193,
+      27821,
+      31553,
+      "dimension class"
+    ],
+    [
+      "118a3cb0",
+      193,
+      79665,
+      81623,
+      "handle pair header"
+    ],
+    [
+      "118a3cb0",
+      198,
+      27675,
+      31407,
+      "dimension class"
+    ],
+    [
+      "118a3cb0",
+      198,
+      79495,
+      81453,
+      "handle pair header"
+    ],
+    [
+      "118a3cb0",
+      203,
+      27671,
+      31403,
+      "dimension class"
+    ],
+    [
+      "118a3cb0",
+      203,
+      79491,
+      81449,
+      "handle pair header"
+    ],
+    [
+      "118a3cb0",
+      208,
+      27675,
+      31407,
+      "dimension class"
+    ],
+    [
+      "118a3cb0",
+      208,
+      79492,
+      81450,
+      "handle pair header"
+    ],
+    [
+      "118a3cb0",
+      213,
+      27660,
+      31392,
+      "dimension class"
+    ],
+    [
+      "118a3cb0",
+      213,
+      79470,
+      81428,
+      "handle pair header"
+    ],
+    [
+      "118a3cb0",
+      218,
+      27675,
+      31407,
+      "dimension class"
+    ],
+    [
+      "118a3cb0",
+      218,
+      79513,
+      81471,
+      "handle pair header"
+    ],
+    [
+      "118a3cb0",
+      223,
+      27673,
+      31405,
+      "dimension class"
+    ],
+    [
+      "118a3cb0",
+      223,
+      79512,
+      81470,
+      "handle pair header"
+    ],
+    [
+      "118a3cb0",
+      228,
+      27664,
+      31396,
+      "dimension class"
+    ],
+    [
+      "118a3cb0",
+      228,
+      79478,
+      81436,
+      "handle pair header"
+    ],
+    [
+      "118a3cb0",
+      233,
+      27660,
+      31392,
+      "dimension class"
+    ],
+    [
+      "118a3cb0",
+      233,
+      79495,
+      81453,
+      "handle pair header"
+    ],
+    [
+      "118a3cb0",
+      238,
+      27491,
+      31223,
+      "dimension class"
+    ],
+    [
+      "118a3cb0",
+      238,
+      79334,
+      81292,
+      "handle pair header"
+    ],
+    [
+      "118a3cb0",
+      243,
+      27810,
+      31542,
+      "dimension class"
+    ],
+    [
+      "118a3cb0",
+      243,
+      79646,
+      81604,
+      "handle pair header"
+    ],
+    [
+      "118a3cb0",
+      248,
+      26593,
+      30325,
+      "dimension class"
+    ],
+    [
+      "118a3cb0",
+      248,
+      75812,
+      77770,
+      "handle pair header"
+    ],
+    [
+      "d799e9a3",
+      7,
+      21508,
+      24142,
+      "pattern trailer"
+    ],
+    [
+      "0132519a",
+      8,
+      57491,
+      61395,
+      "handle pair header"
+    ],
+    [
+      "0132519a",
+      8,
+      96668,
+      97848,
+      "handle pair header"
+    ],
+    [
+      "0132519a",
+      8,
+      292831,
+      297688,
+      "handle pair header"
+    ],
+    [
+      "06b5063b",
+      8,
+      128148,
+      138123,
+      "pattern trailer"
+    ],
+    [
+      "06b5063b",
+      8,
+      171147,
+      175423,
+      "pattern trailer"
+    ],
+    [
+      "361e7dbb",
+      8,
+      184080,
+      189275,
+      "handle pair header"
+    ],
+    [
+      "361e7dbb",
+      8,
+      249553,
+      253197,
+      "handle pair header"
+    ],
+    [
+      "ca465363",
+      8,
+      57491,
+      61395,
+      "handle pair header"
+    ],
+    [
+      "ca465363",
+      8,
+      96668,
+      97848,
+      "handle pair header"
+    ],
+    [
+      "ca465363",
+      8,
+      196897,
+      200075,
+      "dimension class"
+    ],
+    [
+      "ca465363",
+      8,
+      228727,
+      242048,
+      "dimension class"
+    ],
+    [
+      "ca465363",
+      8,
+      367951,
+      373920,
+      "relation framing"
+    ],
+    [
+      "27377fd2",
+      17,
+      5976,
+      7938,
+      "dimension class"
+    ],
+    [
+      "28398415",
+      8,
+      6888,
+      10683,
+      "handle pair header"
+    ],
+    [
+      "28398415",
+      8,
+      145503,
+      188283,
+      "pattern trailer"
+    ],
+    [
+      "28398415",
+      8,
+      230088,
+      234090,
+      "handle pair header"
+    ],
+    [
+      "300d7f07",
+      8,
+      70757,
+      74113,
+      "handle pair header"
+    ],
+    [
+      "300d7f07",
+      8,
+      102532,
+      104590,
+      "dimension class"
+    ],
+    [
+      "300d7f07",
+      8,
+      124189,
+      127797,
+      "handle pair header"
+    ],
+    [
+      "54b05886",
+      8,
+      6888,
+      10777,
+      "handle pair header"
+    ],
+    [
+      "54b05886",
+      8,
+      39071,
+      49080,
+      "handle pair header"
+    ],
+    [
+      "54b05886",
+      8,
+      223182,
+      234780,
+      "handle pair header"
+    ],
+    [
+      "7765d286",
+      8,
+      5730,
+      7018,
+      "handle pair header"
+    ],
+    [
+      "7765d286",
+      8,
+      14488,
+      16452,
+      "handle pair header"
+    ],
+    [
+      "7765d286",
+      8,
+      28506,
+      30390,
+      "handle pair header"
+    ],
+    [
+      "7765d286",
+      8,
+      53042,
+      59616,
+      "handle pair header"
+    ],
+    [
+      "a3a44709",
+      7,
+      6240,
+      12220,
+      "handle pair header"
+    ],
+    [
+      "a3a44709",
+      7,
+      23460,
+      30250,
+      "relation framing"
+    ],
+    [
+      "d381ebab",
+      8,
+      6777,
+      10666,
+      "handle pair header"
+    ],
+    [
+      "d381ebab",
+      8,
+      38944,
+      48709,
+      "handle pair header"
+    ],
+    [
+      "d381ebab",
+      8,
+      205100,
+      216698,
+      "handle pair header"
+    ],
+    [
+      "e8c40c25",
+      8,
+      33904,
+      40133,
+      "parameter back-reference"
+    ],
+    [
+      "e8c40c25",
+      8,
+      87408,
+      114350,
+      "pattern trailer"
+    ],
+    [
+      "14f9214b",
+      9,
+      151423,
+      154759,
+      "handle pair header"
+    ],
+    [
+      "14f9214b",
+      9,
+      185792,
+      189128,
+      "handle pair header"
+    ],
+    [
+      "543861c9",
+      9,
+      32006,
+      34433,
+      "relation framing"
+    ],
+    [
+      "543861c9",
+      9,
+      77906,
+      81753,
+      "dimension class"
+    ],
+    [
+      "9494d959",
+      9,
+      14519,
+      16765,
+      "dimension class"
+    ],
+    [
+      "073482d3",
+      9,
+      13664,
+      18829,
+      "pattern trailer"
+    ],
+    [
+      "073482d3",
+      9,
+      36188,
+      41354,
+      "handle pair header"
+    ],
+    [
+      "073482d3",
+      9,
+      93572,
+      97781,
+      "pattern trailer"
+    ],
+    [
+      "073482d3",
+      9,
+      110970,
+      115584,
+      "handle pair header"
+    ],
+    [
+      "0d68d32d",
+      9,
+      34257,
+      35335,
+      "untyped object reference"
+    ],
+    [
+      "0d68d32d",
+      9,
+      54748,
+      55826,
+      "untyped object reference"
+    ],
+    [
+      "0d68d32d",
+      9,
+      80814,
+      85935,
+      "handle pair header"
+    ],
+    [
+      "0d68d32d",
+      9,
+      144522,
+      147954,
+      "handle pair header"
+    ],
+    [
+      "273a8d53",
+      8,
+      158035,
+      161391,
+      "relation framing"
+    ],
+    [
+      "273a8d53",
+      8,
+      189439,
+      192775,
+      "relation framing"
+    ],
+    [
+      "40e79d45",
+      10,
+      6256,
+      9261,
+      "handle pair header"
+    ],
+    [
+      "6ccc1814",
+      9,
+      6240,
+      7692,
+      "handle pair header"
+    ],
+    [
+      "6ccc1814",
+      9,
+      32622,
+      35998,
+      "handle pair header"
+    ],
+    [
+      "84226163",
+      10,
+      6026,
+      8695,
+      "handle pair header"
+    ],
+    [
+      "9cc04b03",
+      8,
+      152973,
+      156309,
+      "relation framing"
+    ],
+    [
+      "9cc04b03",
+      8,
+      182626,
+      185962,
+      "relation framing"
+    ],
+    [
+      "9cc04b03",
+      8,
+      212351,
+      215687,
+      "relation framing"
+    ],
+    [
+      "a0ab30c8",
+      9,
+      42802,
+      46138,
+      "handle pair header"
+    ],
+    [
+      "a0ab30c8",
+      9,
+      97433,
+      100769,
+      "handle pair header"
+    ],
+    [
+      "a0ab30c8",
+      9,
+      177067,
+      182527,
+      "handle pair header"
+    ],
+    [
+      "a0ab30c8",
+      9,
+      215520,
+      218856,
+      "handle pair header"
+    ],
+    [
+      "1759e569",
+      9,
+      68562,
+      76607,
+      "handle pair header"
+    ],
+    [
+      "2f121983",
+      9,
+      5838,
+      7928,
+      "dimension tail words"
+    ],
+    [
+      "2f121983",
+      9,
+      44303,
+      47568,
+      "dimension tail words"
+    ],
+    [
+      "2f121983",
+      9,
+      88748,
+      92572,
+      "dimension tail words"
+    ],
+    [
+      "2f121983",
+      9,
+      148048,
+      153214,
+      "handle pair header"
+    ],
+    [
+      "2f121983",
+      9,
+      214819,
+      219985,
+      "handle pair header"
+    ],
+    [
+      "2f121983",
+      9,
+      293204,
+      300738,
+      "dimension tail words"
+    ],
+    [
+      "2f121983",
+      9,
+      316790,
+      319224,
+      "dimension class"
+    ],
+    [
+      "2fd21507",
+      9,
+      6946,
+      12437,
+      "handle pair header"
+    ],
+    [
+      "31596c7e",
+      9,
+      34127,
+      35531,
+      "dimension tail words"
+    ],
+    [
+      "3edbf014",
+      9,
+      6234,
+      9509,
+      "handle pair header"
+    ],
+    [
+      "3edbf014",
+      9,
+      21799,
+      24449,
+      "handle pair header"
+    ],
+    [
+      "3edbf014",
+      9,
+      34026,
+      40451,
+      "handle pair header"
+    ],
+    [
+      "3edbf014",
+      9,
+      53732,
+      56563,
+      "handle pair header"
+    ],
+    [
+      "3edbf014",
+      9,
+      89613,
+      94912,
+      "handle pair header"
+    ],
+    [
+      "3edbf014",
+      9,
+      195779,
+      199794,
+      "handle pair header"
+    ],
+    [
+      "3edbf014",
+      9,
+      338692,
+      344228,
+      "handle pair header"
+    ],
+    [
+      "3edbf014",
+      9,
+      467750,
+      478676,
+      "handle pair header"
+    ],
+    [
+      "3edbf014",
+      9,
+      532149,
+      542026,
+      "handle pair header"
+    ],
+    [
+      "41b71219",
+      9,
+      6684,
+      12420,
+      "relation framing"
+    ],
+    [
+      "41b71219",
+      9,
+      37094,
+      50025,
+      "dimension class"
+    ],
+    [
+      "4803f393",
+      9,
+      67228,
+      75886,
+      "dimension class"
+    ],
+    [
+      "4803f393",
+      9,
+      156770,
+      165704,
+      "untyped object reference"
+    ],
+    [
+      "4803f393",
+      9,
+      251835,
+      261749,
+      "untyped object reference"
+    ],
+    [
+      "4803f393",
+      9,
+      268716,
+      279388,
+      "dimension tail words"
+    ],
+    [
+      "4803f393",
+      9,
+      365991,
+      369645,
+      "untyped object reference"
+    ],
+    [
+      "4803f393",
+      9,
+      380572,
+      389862,
+      "untyped object reference"
+    ],
+    [
+      "4803f393",
+      9,
+      417257,
+      420911,
+      "untyped object reference"
+    ],
+    [
+      "4803f393",
+      9,
+      577281,
+      599043,
+      "relation framing"
+    ],
+    [
+      "4803f393",
+      9,
+      612877,
+      616213,
+      "relation framing"
+    ],
+    [
+      "4803f393",
+      9,
+      725177,
+      728553,
+      "handle pair header"
+    ],
+    [
+      "4803f393",
+      9,
+      834471,
+      836626,
+      "dimension tail words"
+    ],
+    [
+      "4803f393",
+      9,
+      850281,
+      863945,
+      "pattern trailer"
+    ],
+    [
+      "4803f393",
+      9,
+      892755,
+      894144,
+      "dimension tail words"
+    ],
+    [
+      "4803f393",
+      9,
+      915960,
+      919238,
+      "untyped object reference"
+    ],
+    [
+      "4803f393",
+      9,
+      932578,
+      941512,
+      "untyped object reference"
+    ],
+    [
+      "4803f393",
+      9,
+      1005064,
+      1008400,
+      "relation framing"
+    ],
+    [
+      "4803f393",
+      9,
+      1032768,
+      1041326,
+      "untyped object reference"
+    ],
+    [
+      "4803f393",
+      9,
+      1101877,
+      1115103,
+      "dimension tail words"
+    ],
+    [
+      "4803f393",
+      9,
+      1138384,
+      1164149,
+      "pattern trailer"
+    ],
+    [
+      "4803f393",
+      9,
+      1210740,
+      1215232,
+      "dimension tail words"
+    ],
+    [
+      "4803f393",
+      9,
+      1262100,
+      1274234,
+      "dimension tail words"
+    ],
+    [
+      "4803f393",
+      9,
+      1317597,
+      1331063,
+      "pattern trailer"
+    ],
+    [
+      "4803f393",
+      9,
+      1425554,
+      1431984,
+      "pattern trailer"
+    ],
+    [
+      "4803f393",
+      9,
+      1448427,
+      1451405,
+      "handle pair header"
+    ],
+    [
+      "d0d61cde",
+      10,
+      91821,
+      93407,
+      "dimension class"
+    ],
+    [
+      "d0d61cde",
+      10,
+      103298,
+      104884,
+      "untyped object reference"
+    ],
+    [
+      "d0d61cde",
+      10,
+      112573,
+      115316,
+      "dimension class"
+    ],
+    [
+      "d77ec77a",
+      9,
+      17115,
+      25626,
+      "relation framing"
+    ],
+    [
+      "d77ec77a",
+      9,
+      52467,
+      58717,
+      "handle pair header"
+    ],
+    [
+      "d77ec77a",
+      9,
+      183865,
+      192206,
+      "handle pair header"
+    ],
+    [
+      "d77ec77a",
+      9,
+      222599,
+      227103,
+      "handle pair header"
+    ],
+    [
+      "d8206ed0",
+      9,
+      7155,
+      11159,
+      "pattern trailer"
+    ],
+    [
+      "d8206ed0",
+      9,
+      28852,
+      32320,
+      "pattern trailer"
+    ],
+    [
+      "09d353a9",
+      10,
+      105712,
+      110098,
+      "handle pair header"
+    ],
+    [
+      "1e794aad",
+      11,
+      5758,
+      40233,
+      "handle pair header"
+    ],
+    [
+      "225c13ed",
+      9,
+      59064,
+      67800,
+      "handle pair header"
+    ],
+    [
+      "37663d8a",
+      10,
+      6002,
+      10114,
+      "handle pair header"
+    ],
+    [
+      "7fa6934e",
+      10,
+      6837,
+      8682,
+      "handle pair header"
+    ],
+    [
+      "7fa6934e",
+      10,
+      20618,
+      23228,
+      "dimension class"
+    ],
+    [
+      "7fa6934e",
+      10,
+      39772,
+      42485,
+      "dimension tail words"
+    ],
+    [
+      "871e670c",
+      10,
+      19265,
+      26440,
+      "handle pair header"
+    ],
+    [
+      "871e670c",
+      10,
+      43351,
+      45843,
+      "handle pair header"
+    ],
+    [
+      "871e670c",
+      10,
+      57082,
+      60991,
+      "handle pair header"
+    ],
+    [
+      "871e670c",
+      10,
+      72511,
+      76705,
+      "handle pair header"
+    ],
+    [
+      "951f2bc1",
+      9,
+      16177,
+      20559,
+      "dimension class"
+    ],
+    [
+      "951f2bc1",
+      9,
+      32787,
+      36065,
+      "untyped object reference"
+    ],
+    [
+      "951f2bc1",
+      9,
+      48059,
+      51547,
+      "handle pair header"
+    ],
+    [
+      "951f2bc1",
+      9,
+      87308,
+      90704,
+      "handle pair header"
+    ],
+    [
+      "16f99cd7",
+      10,
+      6279,
+      12717,
+      "handle pair header"
+    ],
+    [
+      "16f99cd7",
+      10,
+      34554,
+      38040,
+      "handle pair header"
+    ],
+    [
+      "16f99cd7",
+      10,
+      51478,
+      57796,
+      "handle pair header"
+    ],
+    [
+      "3e41786b",
+      10,
+      28478,
+      31854,
+      "handle pair header"
+    ],
+    [
+      "50af9019",
+      10,
+      5755,
+      20477,
+      "pattern trailer"
+    ],
+    [
+      "50af9019",
+      10,
+      47913,
+      80068,
+      "dimension class"
+    ],
+    [
+      "51f01927",
+      10,
+      6852,
+      9590,
+      "pattern trailer"
+    ],
+    [
+      "51f01927",
+      10,
+      30519,
+      36946,
+      "dimension tail words"
+    ],
+    [
+      "822f5572",
+      10,
+      19121,
+      23179,
+      "handle pair header"
+    ],
+    [
+      "822f5572",
+      10,
+      36749,
+      38872,
+      "handle pair header"
+    ],
+    [
+      "822f5572",
+      10,
+      55831,
+      57914,
+      "handle pair header"
+    ],
+    [
+      "822f5572",
+      10,
+      78837,
+      80793,
+      "handle pair header"
+    ],
+    [
+      "822f5572",
+      10,
+      101507,
+      115185,
+      "handle pair header"
+    ],
+    [
+      "822f5572",
+      10,
+      140731,
+      150871,
+      "untyped object reference"
+    ],
+    [
+      "8aaecde6",
+      10,
+      6722,
+      11712,
+      "dimension tail words"
+    ],
+    [
+      "8aaecde6",
+      10,
+      38039,
+      58470,
+      "dimension tail words"
+    ],
+    [
+      "ac760485",
+      10,
+      16733,
+      21113,
+      "handle pair header"
+    ],
+    [
+      "ac760485",
+      10,
+      49652,
+      53316,
+      "handle pair header"
+    ],
+    [
+      "ac760485",
+      10,
+      67937,
+      71383,
+      "handle pair header"
+    ],
+    [
+      "ac760485",
+      10,
+      113469,
+      120825,
+      "handle pair header"
+    ],
+    [
+      "ac760485",
+      10,
+      191081,
+      193029,
+      "handle pair header"
+    ],
+    [
+      "c613782b",
+      12,
+      12244,
+      19651,
+      "dimension class"
+    ],
+    [
+      "c613782b",
+      12,
+      73556,
+      86582,
+      "handle pair header"
+    ],
+    [
+      "c613782b",
+      12,
+      118853,
+      133923,
+      "dimension class"
+    ],
+    [
+      "c613782b",
+      12,
+      192057,
+      236285,
+      "dimension tail words"
+    ],
+    [
+      "c613782b",
+      12,
+      276294,
+      284062,
+      "handle pair header"
+    ],
+    [
+      "c613782b",
+      18,
+      12244,
+      19651,
+      "dimension class"
+    ],
+    [
+      "c613782b",
+      18,
+      73556,
+      86582,
+      "handle pair header"
+    ],
+    [
+      "c613782b",
+      18,
+      118853,
+      133923,
+      "dimension class"
+    ],
+    [
+      "c613782b",
+      18,
+      192263,
+      236491,
+      "dimension tail words"
+    ],
+    [
+      "c613782b",
+      18,
+      276500,
+      284268,
+      "handle pair header"
+    ],
+    [
+      "c613782b",
+      24,
+      12244,
+      19651,
+      "dimension class"
+    ],
+    [
+      "c613782b",
+      24,
+      74837,
+      87863,
+      "handle pair header"
+    ],
+    [
+      "c613782b",
+      24,
+      120134,
+      135204,
+      "dimension class"
+    ],
+    [
+      "c613782b",
+      24,
+      197175,
+      241403,
+      "dimension tail words"
+    ],
+    [
+      "c613782b",
+      24,
+      284926,
+      292694,
+      "handle pair header"
+    ],
+    [
+      "c613782b",
+      30,
+      12244,
+      19651,
+      "dimension class"
+    ],
+    [
+      "c613782b",
+      30,
+      74837,
+      87863,
+      "handle pair header"
+    ],
+    [
+      "c613782b",
+      30,
+      120134,
+      135204,
+      "dimension class"
+    ],
+    [
+      "c613782b",
+      30,
+      193418,
+      237646,
+      "dimension tail words"
+    ],
+    [
+      "c613782b",
+      30,
+      281169,
+      288937,
+      "handle pair header"
+    ],
+    [
+      "4d85599e",
+      10,
+      5757,
+      9169,
+      "handle pair header"
+    ],
+    [
+      "4d85599e",
+      10,
+      25330,
+      26384,
+      "handle pair header"
+    ],
+    [
+      "daa6e9e9",
+      10,
+      5705,
+      7316,
+      "relation count"
+    ],
+    [
+      "daa6e9e9",
+      10,
+      23348,
+      30239,
+      "dimension tail words"
+    ],
+    [
+      "daa6e9e9",
+      10,
+      74777,
+      78108,
+      "relation framing"
+    ],
+    [
+      "daa6e9e9",
+      10,
+      226131,
+      243557,
+      "handle pair header"
+    ],
+    [
+      "d694ebd1",
+      9,
+      36259,
+      48636,
+      "pattern trailer"
+    ],
+    [
+      "d694ebd1",
+      9,
+      71530,
+      101120,
+      "dimension class"
+    ],
+    [
+      "d694ebd1",
+      9,
+      108360,
+      137950,
+      "untyped object reference"
+    ],
+    [
+      "678a73af",
+      9,
+      6710,
+      23998,
+      "handle pair header"
+    ],
+    [
+      "678a73af",
+      9,
+      103863,
+      170125,
+      "handle pair header"
+    ],
+    [
+      "72454b26",
+      10,
+      59774,
+      63130,
+      "handle pair header"
+    ],
+    [
+      "851f3852",
+      9,
+      6272,
+      8217,
+      "handle pair header"
+    ],
+    [
+      "851f3852",
+      9,
+      42577,
+      45417,
+      "handle pair header"
+    ],
+    [
+      "851f3852",
+      9,
+      61353,
+      65670,
+      "handle pair header"
+    ],
+    [
+      "b2928e16",
+      9,
+      66612,
+      71389,
+      "handle pair header"
+    ],
+    [
+      "b2928e16",
+      9,
+      131682,
+      133901,
+      "handle pair header"
+    ],
+    [
+      "b2928e16",
+      9,
+      158659,
+      160956,
+      "handle pair header"
+    ]
+  ]
+}

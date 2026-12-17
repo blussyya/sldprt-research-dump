@@ -1,0 +1,1076 @@
+{
+  "bySaveCode": {
+    "9000": {
+      "bytes": 1722404,
+      "candidates": 1083,
+      "dimensions": 4756,
+      "relations": 11622,
+      "shorterTailControl": 1055,
+      "shorterTailRejected": 1055,
+      "sketchesWithRelations": 1050,
+      "skipDimensionsRejected": 1055,
+      "walked": 1055
+    },
+    "10000": {
+      "bytes": 237124,
+      "candidates": 155,
+      "dimensions": 638,
+      "relations": 1604,
+      "sketchesWithRelations": 148,
+      "skipDimensionsRejected": 149,
+      "walked": 149
+    },
+    "11000": {
+      "bytes": 1007869,
+      "candidates": 680,
+      "dimensions": 3395,
+      "relations": 5862,
+      "sketchesWithRelations": 541,
+      "skipDimensionsRejected": 571,
+      "walked": 571
+    },
+    "14000": {
+      "bytes": 33542,
+      "candidates": 19,
+      "dimensions": 87,
+      "relations": 236,
+      "sketchesWithRelations": 18,
+      "skipDimensionsRejected": 18,
+      "walked": 18
+    }
+  },
+  "failures": {
+    "10000/handle pair header": 6,
+    "11000/dimension class": 5,
+    "11000/dimension tail words": 1,
+    "11000/handle pair header": 51,
+    "11000/relation framing": 52,
+    "14000/handle pair header": 1,
+    "9000/handle pair header": 28
+  },
+  "geometry": {
+    "axisChecks": 5913,
+    "axisMatches": 5898,
+    "axisSwappedMatches": 8,
+    "axisUnresolved": 213,
+    "nextSlotChecks": 4545,
+    "nextSlotMatches": 349,
+    "symChecks0": 50,
+    "symChecks1": 19,
+    "symChecks2": 72,
+    "symMatches0": 5,
+    "symMatches1": 1,
+    "symMatches2": 62
+  },
+  "rangesSHA256": "ff8f3cb22ea3a142307fc99eae82cb90a0f77f3a2b5d4409d09870d2998cc338",
+  "rejected": [
+    [
+      "e1f4b388",
+      7,
+      14627,
+      19256,
+      "handle pair header"
+    ],
+    [
+      "68ffd84f",
+      7,
+      14627,
+      19256,
+      "handle pair header"
+    ],
+    [
+      "6eaa1942",
+      7,
+      14627,
+      19256,
+      "handle pair header"
+    ],
+    [
+      "d4bf3cd6",
+      7,
+      14627,
+      19256,
+      "handle pair header"
+    ],
+    [
+      "0adef299",
+      7,
+      14627,
+      19256,
+      "handle pair header"
+    ],
+    [
+      "eedc81b3",
+      9,
+      16286,
+      21768,
+      "handle pair header"
+    ],
+    [
+      "736f048f",
+      7,
+      14627,
+      19256,
+      "handle pair header"
+    ],
+    [
+      "2c8251fa",
+      7,
+      24219,
+      28646,
+      "handle pair header"
+    ],
+    [
+      "e28160e8",
+      8,
+      26026,
+      30793,
+      "handle pair header"
+    ],
+    [
+      "844e64a0",
+      8,
+      26026,
+      30793,
+      "handle pair header"
+    ],
+    [
+      "2e72e8a6",
+      7,
+      13917,
+      18375,
+      "handle pair header"
+    ],
+    [
+      "00662b33",
+      7,
+      26288,
+      30715,
+      "handle pair header"
+    ],
+    [
+      "4924bd0b",
+      7,
+      26288,
+      30715,
+      "handle pair header"
+    ],
+    [
+      "5b9f61f2",
+      7,
+      24310,
+      28737,
+      "handle pair header"
+    ],
+    [
+      "56f19689",
+      7,
+      26315,
+      30742,
+      "handle pair header"
+    ],
+    [
+      "24f9c31c",
+      8,
+      18554,
+      23352,
+      "handle pair header"
+    ],
+    [
+      "0fe8ab9b",
+      7,
+      24310,
+      28737,
+      "handle pair header"
+    ],
+    [
+      "ef4f1a5f",
+      7,
+      24310,
+      28737,
+      "handle pair header"
+    ],
+    [
+      "6679cd80",
+      7,
+      26288,
+      30715,
+      "handle pair header"
+    ],
+    [
+      "de80539c",
+      7,
+      26315,
+      30742,
+      "handle pair header"
+    ],
+    [
+      "0df222cd",
+      8,
+      18554,
+      23352,
+      "handle pair header"
+    ],
+    [
+      "815cdfbc",
+      7,
+      24310,
+      28737,
+      "handle pair header"
+    ],
+    [
+      "68d60644",
+      7,
+      24310,
+      28737,
+      "handle pair header"
+    ],
+    [
+      "f1bc1c4a",
+      7,
+      26226,
+      30653,
+      "handle pair header"
+    ],
+    [
+      "c4fff1c2",
+      7,
+      24294,
+      28721,
+      "handle pair header"
+    ],
+    [
+      "5b580aa1",
+      8,
+      25924,
+      30691,
+      "handle pair header"
+    ],
+    [
+      "dc651da5",
+      7,
+      17193,
+      21651,
+      "handle pair header"
+    ],
+    [
+      "dc651da5",
+      7,
+      169988,
+      172255,
+      "handle pair header"
+    ],
+    [
+      "8d0b77d8",
+      8,
+      18554,
+      23352,
+      "handle pair header"
+    ],
+    [
+      "161ac4f8",
+      8,
+      18348,
+      23146,
+      "handle pair header"
+    ],
+    [
+      "35b3ac2d",
+      7,
+      24294,
+      28721,
+      "handle pair header"
+    ],
+    [
+      "b84aa389",
+      8,
+      25924,
+      30691,
+      "handle pair header"
+    ],
+    [
+      "3e5dc17d",
+      7,
+      26226,
+      30653,
+      "handle pair header"
+    ],
+    [
+      "b6640e97",
+      7,
+      26210,
+      30637,
+      "handle pair header"
+    ],
+    [
+      "a856187d",
+      7,
+      26226,
+      30653,
+      "handle pair header"
+    ],
+    [
+      "9405d125",
+      7,
+      26210,
+      30637,
+      "handle pair header"
+    ],
+    [
+      "d791a652",
+      7,
+      26210,
+      30637,
+      "handle pair header"
+    ],
+    [
+      "54e2201e",
+      7,
+      24310,
+      28737,
+      "handle pair header"
+    ],
+    [
+      "bb8cf0cd",
+      8,
+      28160,
+      32927,
+      "handle pair header"
+    ],
+    [
+      "bde23d4c",
+      8,
+      17729,
+      22141,
+      "handle pair header"
+    ],
+    [
+      "bde23d4c",
+      8,
+      150035,
+      155320,
+      "handle pair header"
+    ],
+    [
+      "704eeb03",
+      7,
+      16365,
+      20461,
+      "handle pair header"
+    ],
+    [
+      "704eeb03",
+      7,
+      125627,
+      130576,
+      "handle pair header"
+    ],
+    [
+      "0de7b864",
+      8,
+      17729,
+      22141,
+      "handle pair header"
+    ],
+    [
+      "0de7b864",
+      8,
+      139429,
+      144714,
+      "handle pair header"
+    ],
+    [
+      "95d4e67e",
+      7,
+      16365,
+      20461,
+      "handle pair header"
+    ],
+    [
+      "95d4e67e",
+      7,
+      137496,
+      142445,
+      "handle pair header"
+    ],
+    [
+      "3aa4cd4b",
+      7,
+      26226,
+      30653,
+      "handle pair header"
+    ],
+    [
+      "0557f86a",
+      8,
+      167099,
+      170435,
+      "relation framing"
+    ],
+    [
+      "0557f86a",
+      8,
+      211189,
+      214525,
+      "relation framing"
+    ],
+    [
+      "0557f86a",
+      8,
+      240751,
+      242378,
+      "handle pair header"
+    ],
+    [
+      "0557f86a",
+      8,
+      257935,
+      261271,
+      "relation framing"
+    ],
+    [
+      "a6297b96",
+      8,
+      292574,
+      295910,
+      "relation framing"
+    ],
+    [
+      "a6297b96",
+      8,
+      329053,
+      332389,
+      "relation framing"
+    ],
+    [
+      "a6297b96",
+      8,
+      359439,
+      362815,
+      "handle pair header"
+    ],
+    [
+      "a6297b96",
+      8,
+      390253,
+      393629,
+      "handle pair header"
+    ],
+    [
+      "a6297b96",
+      8,
+      434005,
+      437341,
+      "relation framing"
+    ],
+    [
+      "a6297b96",
+      8,
+      463297,
+      466633,
+      "relation framing"
+    ],
+    [
+      "a6297b96",
+      8,
+      496799,
+      500175,
+      "handle pair header"
+    ],
+    [
+      "a6297b96",
+      8,
+      531708,
+      535084,
+      "handle pair header"
+    ],
+    [
+      "a6297b96",
+      8,
+      607975,
+      611311,
+      "relation framing"
+    ],
+    [
+      "a6297b96",
+      8,
+      647971,
+      655410,
+      "dimension class"
+    ],
+    [
+      "a6297b96",
+      8,
+      683823,
+      695589,
+      "handle pair header"
+    ],
+    [
+      "a6297b96",
+      8,
+      783410,
+      786746,
+      "relation framing"
+    ],
+    [
+      "a6297b96",
+      8,
+      810328,
+      815857,
+      "handle pair header"
+    ],
+    [
+      "beb3db71",
+      8,
+      5464,
+      12281,
+      "dimension class"
+    ],
+    [
+      "beb3db71",
+      8,
+      37581,
+      44816,
+      "handle pair header"
+    ],
+    [
+      "beb3db71",
+      8,
+      142050,
+      145386,
+      "relation framing"
+    ],
+    [
+      "beb3db71",
+      8,
+      230221,
+      233557,
+      "relation framing"
+    ],
+    [
+      "beb3db71",
+      8,
+      265736,
+      269072,
+      "relation framing"
+    ],
+    [
+      "beb3db71",
+      8,
+      312432,
+      315768,
+      "relation framing"
+    ],
+    [
+      "beb3db71",
+      8,
+      398999,
+      409195,
+      "handle pair header"
+    ],
+    [
+      "eebfaa9b",
+      8,
+      25722,
+      36647,
+      "handle pair header"
+    ],
+    [
+      "eebfaa9b",
+      8,
+      76050,
+      79406,
+      "relation framing"
+    ],
+    [
+      "eebfaa9b",
+      8,
+      154910,
+      162884,
+      "dimension class"
+    ],
+    [
+      "eebfaa9b",
+      8,
+      221195,
+      223552,
+      "handle pair header"
+    ],
+    [
+      "eebfaa9b",
+      8,
+      239478,
+      244731,
+      "handle pair header"
+    ],
+    [
+      "eebfaa9b",
+      8,
+      328735,
+      332071,
+      "relation framing"
+    ],
+    [
+      "eebfaa9b",
+      8,
+      403435,
+      406771,
+      "relation framing"
+    ],
+    [
+      "eebfaa9b",
+      8,
+      442413,
+      445749,
+      "relation framing"
+    ],
+    [
+      "eebfaa9b",
+      8,
+      481346,
+      484682,
+      "relation framing"
+    ],
+    [
+      "eebfaa9b",
+      8,
+      533092,
+      536428,
+      "relation framing"
+    ],
+    [
+      "eebfaa9b",
+      8,
+      579456,
+      582832,
+      "relation framing"
+    ],
+    [
+      "f82fa0aa",
+      8,
+      16434,
+      18783,
+      "dimension tail words"
+    ],
+    [
+      "f82fa0aa",
+      8,
+      42772,
+      47011,
+      "handle pair header"
+    ],
+    [
+      "f82fa0aa",
+      8,
+      100813,
+      104149,
+      "relation framing"
+    ],
+    [
+      "f82fa0aa",
+      8,
+      146399,
+      149446,
+      "handle pair header"
+    ],
+    [
+      "f82fa0aa",
+      8,
+      167912,
+      171288,
+      "handle pair header"
+    ],
+    [
+      "f82fa0aa",
+      8,
+      262157,
+      265493,
+      "relation framing"
+    ],
+    [
+      "6612f7bc",
+      8,
+      113120,
+      114978,
+      "handle pair header"
+    ],
+    [
+      "6612f7bc",
+      8,
+      139027,
+      141252,
+      "handle pair header"
+    ],
+    [
+      "6612f7bc",
+      8,
+      166755,
+      169055,
+      "handle pair header"
+    ],
+    [
+      "6612f7bc",
+      8,
+      227116,
+      230492,
+      "handle pair header"
+    ],
+    [
+      "6612f7bc",
+      8,
+      260692,
+      264028,
+      "relation framing"
+    ],
+    [
+      "6612f7bc",
+      8,
+      291752,
+      295128,
+      "relation framing"
+    ],
+    [
+      "6612f7bc",
+      8,
+      324126,
+      327502,
+      "handle pair header"
+    ],
+    [
+      "6612f7bc",
+      8,
+      464947,
+      468801,
+      "handle pair header"
+    ],
+    [
+      "6612f7bc",
+      8,
+      481320,
+      483059,
+      "handle pair header"
+    ],
+    [
+      "6612f7bc",
+      8,
+      541240,
+      544797,
+      "handle pair header"
+    ],
+    [
+      "6612f7bc",
+      8,
+      563782,
+      574630,
+      "handle pair header"
+    ],
+    [
+      "87a31ad5",
+      8,
+      81957,
+      85259,
+      "handle pair header"
+    ],
+    [
+      "87a31ad5",
+      8,
+      119265,
+      123220,
+      "handle pair header"
+    ],
+    [
+      "87a31ad5",
+      8,
+      156298,
+      165736,
+      "dimension class"
+    ],
+    [
+      "87a31ad5",
+      8,
+      255346,
+      262928,
+      "handle pair header"
+    ],
+    [
+      "87a31ad5",
+      8,
+      325313,
+      328649,
+      "relation framing"
+    ],
+    [
+      "87a31ad5",
+      8,
+      357469,
+      360805,
+      "relation framing"
+    ],
+    [
+      "87a31ad5",
+      8,
+      390411,
+      393747,
+      "relation framing"
+    ],
+    [
+      "87a31ad5",
+      8,
+      425320,
+      428656,
+      "relation framing"
+    ],
+    [
+      "87a31ad5",
+      8,
+      469610,
+      472986,
+      "handle pair header"
+    ],
+    [
+      "87a31ad5",
+      8,
+      513906,
+      517242,
+      "relation framing"
+    ],
+    [
+      "87a31ad5",
+      8,
+      555757,
+      559093,
+      "relation framing"
+    ],
+    [
+      "9b09ab03",
+      8,
+      115776,
+      117314,
+      "handle pair header"
+    ],
+    [
+      "9b09ab03",
+      8,
+      122161,
+      125497,
+      "relation framing"
+    ],
+    [
+      "9b09ab03",
+      8,
+      160339,
+      167917,
+      "dimension class"
+    ],
+    [
+      "9b09ab03",
+      8,
+      175046,
+      189863,
+      "handle pair header"
+    ],
+    [
+      "9b09ab03",
+      8,
+      237840,
+      241176,
+      "relation framing"
+    ],
+    [
+      "9b09ab03",
+      8,
+      279709,
+      283045,
+      "relation framing"
+    ],
+    [
+      "9b09ab03",
+      8,
+      337854,
+      341190,
+      "relation framing"
+    ],
+    [
+      "9b09ab03",
+      8,
+      383027,
+      386363,
+      "relation framing"
+    ],
+    [
+      "9b09ab03",
+      8,
+      426498,
+      429834,
+      "relation framing"
+    ],
+    [
+      "17a4ad8b",
+      7,
+      83205,
+      86541,
+      "relation framing"
+    ],
+    [
+      "17a4ad8b",
+      7,
+      142068,
+      145404,
+      "relation framing"
+    ],
+    [
+      "17a4ad8b",
+      7,
+      185548,
+      188884,
+      "relation framing"
+    ],
+    [
+      "17a4ad8b",
+      7,
+      221903,
+      226573,
+      "handle pair header"
+    ],
+    [
+      "17a4ad8b",
+      7,
+      291207,
+      294543,
+      "relation framing"
+    ],
+    [
+      "17a4ad8b",
+      7,
+      336032,
+      339368,
+      "relation framing"
+    ],
+    [
+      "17a4ad8b",
+      7,
+      373392,
+      376728,
+      "relation framing"
+    ],
+    [
+      "17a4ad8b",
+      7,
+      409268,
+      413254,
+      "handle pair header"
+    ],
+    [
+      "17a4ad8b",
+      7,
+      445913,
+      449249,
+      "relation framing"
+    ],
+    [
+      "17a4ad8b",
+      7,
+      556160,
+      559496,
+      "relation framing"
+    ],
+    [
+      "17a4ad8b",
+      7,
+      613212,
+      616548,
+      "relation framing"
+    ],
+    [
+      "17a4ad8b",
+      7,
+      666486,
+      669822,
+      "relation framing"
+    ],
+    [
+      "0db9f445",
+      8,
+      76967,
+      83316,
+      "handle pair header"
+    ],
+    [
+      "0db9f445",
+      8,
+      143961,
+      146558,
+      "handle pair header"
+    ],
+    [
+      "0db9f445",
+      8,
+      156575,
+      162805,
+      "handle pair header"
+    ],
+    [
+      "0db9f445",
+      8,
+      244372,
+      247748,
+      "handle pair header"
+    ],
+    [
+      "0db9f445",
+      8,
+      277564,
+      280940,
+      "handle pair header"
+    ],
+    [
+      "0db9f445",
+      8,
+      310630,
+      314006,
+      "handle pair header"
+    ],
+    [
+      "0db9f445",
+      8,
+      376387,
+      379723,
+      "relation framing"
+    ],
+    [
+      "0db9f445",
+      8,
+      415786,
+      419122,
+      "relation framing"
+    ],
+    [
+      "0db9f445",
+      8,
+      448915,
+      452251,
+      "relation framing"
+    ],
+    [
+      "0db9f445",
+      8,
+      486223,
+      489559,
+      "relation framing"
+    ],
+    [
+      "0db9f445",
+      8,
+      526564,
+      529900,
+      "relation framing"
+    ],
+    [
+      "0db9f445",
+      8,
+      576335,
+      579671,
+      "relation framing"
+    ]
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "bySaveCode": {
+    "16000": {
+      "bytes": 56368,
+      "candidates": 27,
+      "dimensions": 266,
+      "relations": 205,
+      "sketchesWithRelations": 22,
+      "skipDimensionsRejected": 22,
+      "walked": 22
+    }
+  },
+  "failures": {
+    "16000/dimension class": 1,
+    "16000/handle pair header": 4
+  },
+  "geometry": {
+    "axisChecks": 61,
+    "axisMatches": 61,
+    "axisSwappedMatches": 0,
+    "axisUnresolved": 7,
+    "nextSlotChecks": 49,
+    "nextSlotMatches": 17,
+    "symChecks0": 6,
+    "symChecks1": 2,
+    "symChecks2": 7,
+    "symMatches0": 0,
+    "symMatches1": 0,
+    "symMatches2": 5
+  },
+  "rangesSHA256": "7ee20851cfc8f8d51ea4119f5e07fe8f4911b45de025b85dbe6fcf5bdf4c3a5a",
+  "rejected": [
+    [
+      "584c64c0",
+      9,
+      38402,
+      53725,
+      "handle pair header"
+    ],
+    [
+      "49282cec",
+      9,
+      338522,
+      342980,
+      "dimension class"
+    ],
+    [
+      "4e624b14",
+      9,
+      38366,
+      44078,
+      "handle pair header"
+    ],
+    [
+      "4e624b14",
+      9,
+      68801,
+      70649,
+      "handle pair header"
+    ],
+    [
+      "4e624b14",
+      9,
+      89046,
+      97684,
+      "handle pair header"
+    ]
+  ]
+}
