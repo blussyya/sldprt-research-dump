@@ -1,0 +1,23 @@
+{
+  "byStream": {
+    "24": {
+      "716": 19
+    },
+    "38": {
+      "716": 19
+    }
+  },
+  "maxNormAndDetErrors": [
+    2.220446049250313e-16,
+    2.220446049250313e-16
+  ],
+  "rangesSHA256": "22a63cf1fbe02a33d0100412ac73b824e61b1fe3c9fb50864a5fdb56b0c7fe74",
+  "totals": {
+    "missingOrAmbiguousFrames": 142,
+    "orthogonalFrames": 38,
+    "positiveDeterminant": 38,
+    "shiftMatches": 0,
+    "suffixes": 180,
+    "width716": 38
+  }
+}
