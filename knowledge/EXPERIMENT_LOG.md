@@ -2078,3 +2078,7 @@ The [font tail](evidence/2026-12-17_v0.5-EXP180.md) gains a word in the later fi
 ## EXP-181, 2026-12-17. Modern filler
 
 The [block replay](evidence/2026-12-17_v0.5-EXP181.md) matches every byte of the modern filler. The generator skips some outputs after the true end record.
+
+## EXP-182, 2026-12-17. Filler and modification time
+
+The [latest XML modification time](evidence/2026-12-17_v0.5-EXP182.md) predicts the start of the filler sequence except on two of the files with a time.
