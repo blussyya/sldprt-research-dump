@@ -1,0 +1,198 @@
+{
+  "by": {
+    "10000": {
+      "baselineFull": 0,
+      "baselineIndexed": 536,
+      "checkedWidthsFull": 0,
+      "checkedWidthsIndexed": 536,
+      "fewerThanBaseline": 0,
+      "laterThanBaseline": 0,
+      "streams": 100,
+      "verifiedNamedNodeDisagreements": 0
+    },
+    "11000": {
+      "baselineFull": 0,
+      "baselineIndexed": 1588,
+      "checkedWidthsFull": 0,
+      "checkedWidthsIndexed": 2422,
+      "fewerThanBaseline": 0,
+      "laterThanBaseline": 104,
+      "streams": 200,
+      "verifiedNamedNodeDisagreements": 0
+    },
+    "12000": {
+      "baselineFull": 0,
+      "baselineIndexed": 350,
+      "checkedWidthsFull": 0,
+      "checkedWidthsIndexed": 350,
+      "fewerThanBaseline": 0,
+      "laterThanBaseline": 0,
+      "streams": 26,
+      "verifiedNamedNodeDisagreements": 0
+    },
+    "13000": {
+      "baselineFull": 0,
+      "baselineIndexed": 1110,
+      "checkedWidthsFull": 0,
+      "checkedWidthsIndexed": 1110,
+      "fewerThanBaseline": 0,
+      "laterThanBaseline": 0,
+      "streams": 82,
+      "verifiedNamedNodeDisagreements": 0
+    },
+    "14000": {
+      "baselineFull": 0,
+      "baselineIndexed": 285,
+      "checkedWidthsFull": 0,
+      "checkedWidthsIndexed": 285,
+      "fewerThanBaseline": 0,
+      "laterThanBaseline": 0,
+      "streams": 21,
+      "verifiedNamedNodeDisagreements": 0
+    },
+    "15000": {
+      "baselineFull": 0,
+      "baselineIndexed": 195,
+      "checkedWidthsFull": 0,
+      "checkedWidthsIndexed": 195,
+      "fewerThanBaseline": 0,
+      "laterThanBaseline": 0,
+      "streams": 12,
+      "verifiedNamedNodeDisagreements": 0
+    },
+    "16000": {
+      "baselineFull": 0,
+      "baselineIndexed": 112,
+      "checkedWidthsFull": 0,
+      "checkedWidthsIndexed": 112,
+      "fewerThanBaseline": 0,
+      "laterThanBaseline": 0,
+      "streams": 8,
+      "verifiedNamedNodeDisagreements": 0
+    },
+    "17000": {
+      "baselineFull": 0,
+      "baselineIndexed": 62,
+      "checkedWidthsFull": 0,
+      "checkedWidthsIndexed": 62,
+      "fewerThanBaseline": 0,
+      "laterThanBaseline": 0,
+      "streams": 4,
+      "verifiedNamedNodeDisagreements": 0
+    },
+    "4700": {
+      "baselineFull": 0,
+      "baselineIndexed": 0,
+      "checkedWidthsFull": 0,
+      "checkedWidthsIndexed": 0,
+      "fewerThanBaseline": 0,
+      "laterThanBaseline": 0,
+      "streams": 6,
+      "verifiedNamedNodeDisagreements": 0
+    },
+    "5000": {
+      "baselineFull": 0,
+      "baselineIndexed": 0,
+      "checkedWidthsFull": 0,
+      "checkedWidthsIndexed": 0,
+      "fewerThanBaseline": 0,
+      "laterThanBaseline": 0,
+      "streams": 60,
+      "verifiedNamedNodeDisagreements": 0
+    },
+    "6000": {
+      "baselineFull": 0,
+      "baselineIndexed": 0,
+      "checkedWidthsFull": 0,
+      "checkedWidthsIndexed": 0,
+      "fewerThanBaseline": 0,
+      "laterThanBaseline": 0,
+      "streams": 67,
+      "verifiedNamedNodeDisagreements": 0
+    },
+    "7000": {
+      "baselineFull": 0,
+      "baselineIndexed": 0,
+      "checkedWidthsFull": 0,
+      "checkedWidthsIndexed": 0,
+      "fewerThanBaseline": 0,
+      "laterThanBaseline": 0,
+      "streams": 82,
+      "verifiedNamedNodeDisagreements": 0
+    },
+    "8000": {
+      "baselineFull": 0,
+      "baselineIndexed": 251,
+      "checkedWidthsFull": 0,
+      "checkedWidthsIndexed": 251,
+      "fewerThanBaseline": 0,
+      "laterThanBaseline": 0,
+      "streams": 29,
+      "verifiedNamedNodeDisagreements": 0
+    },
+    "9000": {
+      "baselineFull": 0,
+      "baselineIndexed": 1510,
+      "checkedWidthsFull": 0,
+      "checkedWidthsIndexed": 1510,
+      "fewerThanBaseline": 0,
+      "laterThanBaseline": 0,
+      "streams": 182,
+      "verifiedNamedNodeDisagreements": 0
+    }
+  },
+  "checkedRecords": {
+    "guardedRecords": 105,
+    "localObjectMatches": 0,
+    "matchedNext": 104,
+    "parts": 105,
+    "shiftedCandidates": 0,
+    "wordsBelowStartingIndex": 105
+  },
+  "probes": {
+    "checkedShortCabinetBase": 736,
+    "retainedEarlierCabinetTail": 18
+  },
+  "stat": {
+    "baselineFull": 0,
+    "baselineIndexed": 5999,
+    "checkedWidthsFull": 0,
+    "checkedWidthsIndexed": 6833,
+    "fewerThanBaseline": 0,
+    "laterThanBaseline": 104,
+    "streams": 879,
+    "verifiedNamedNodeDisagreements": 0
+  },
+  "stop": {
+    "base.bad class name": 72,
+    "base.configuration0 incomplete": 2,
+    "base.no reader for moDetailFolder_c": 1,
+    "base.no reader for moFixedRefPlnData_c": 3,
+    "base.no reader for moFtrFolder_c": 55,
+    "base.no reader for moSketchBlockInst_c": 1,
+    "base.no reader for moTableFolder_c": 1,
+    "base.no reader for moTempAxisRef_w": 1,
+    "base.no reader for sgAnglDim": 1,
+    "base.no reader for sgSplineHandle": 1,
+    "base.reached count": 4,
+    "base.reader assertion": 3,
+    "base.top level reference": 261,
+    "base.truncated": 80,
+    "base.unknown class index": 393,
+    "checked.bad class name": 72,
+    "checked.configuration0 incomplete": 2,
+    "checked.no reader for moDetailFolder_c": 1,
+    "checked.no reader for moFixedRefPlnData_c": 3,
+    "checked.no reader for moFtrFolder_c": 55,
+    "checked.no reader for moSketchBlockInst_c": 1,
+    "checked.no reader for moTableFolder_c": 1,
+    "checked.no reader for moTempAxisRef_w": 1,
+    "checked.no reader for sgAnglDim": 1,
+    "checked.no reader for sgSplineHandle": 1,
+    "checked.reached count": 4,
+    "checked.reader assertion": 4,
+    "checked.top level reference": 156,
+    "checked.truncated": 183,
+    "checked.unknown class index": 394
+  }
+}
