@@ -1,0 +1,17 @@
+{
+  "maxControlErrorMetres": 7.152448122690996e-18,
+  "maxCurveErrorMetres": 6.938893903907228e-18,
+  "rangesSHA256": "d98cb9442f434f687c2b190b0927eb86170bb6e7a87bb41f67dbff63768c0aed",
+  "totals": {
+    "arraysWithNativeMatch": 3,
+    "controlChecks": 27564,
+    "curveRecordPairsWithinTolerance": 12,
+    "curveSamples": 27660,
+    "dropFirstTwoRejected": 12,
+    "nativeRecordPairs": 12,
+    "normalPlacement": 9,
+    "readRepeatedControls": 3,
+    "savedArrays": 3,
+    "storedFrame": 3
+  }
+}
