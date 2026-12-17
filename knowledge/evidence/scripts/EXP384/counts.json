@@ -1,0 +1,92 @@
+{
+  "byCode": {
+    "629": {
+      "missingOrAmbiguousArrayShape": 14
+    },
+    "1500": {},
+    "1950": {},
+    "3400": {},
+    "4400": {},
+    "4700": {},
+    "6000": {},
+    "7000": {},
+    "8000": {
+      "arrayShapes": 346,
+      "nonempty": 4
+    },
+    "9000": {
+      "arrayShapes": 61
+    },
+    "10000": {
+      "arrayShapes": 305
+    },
+    "11000": {
+      "arrayShapes": 3363,
+      "nonempty": 6
+    },
+    "12000": {
+      "arrayShapes": 1121
+    },
+    "13000": {
+      "arrayShapes": 420,
+      "nonempty": 2
+    },
+    "14000": {
+      "arrayShapes": 1875
+    },
+    "15000": {
+      "arrayShapes": 1374,
+      "nonempty": 4
+    },
+    "16000": {
+      "arrayShapes": 4122,
+      "facesWithFrames": 37,
+      "firstAgreesU": 60,
+      "firstAgreesV": 0,
+      "frameRows": 1852,
+      "negativeHandedness": 734,
+      "nonempty": 186,
+      "orthogonalAt1e-5": 1852,
+      "orthogonalAt1e-6": 1852,
+      "positiveHandedness": 1118,
+      "secondAgreesU": 0,
+      "secondAgreesV": 325,
+      "shiftedNormalTangentOrthogonalAt1e-6": 1472,
+      "stepOnlyU": 60,
+      "stepOnlyV": 325
+    },
+    "17000": {
+      "arrayShapes": 1664,
+      "missingOrAmbiguousArrayShape": 1,
+      "nonempty": 8
+    },
+    "18000": {
+      "arrayShapes": 65,
+      "missingOrAmbiguousArrayShape": 2344,
+      "nonempty": 34
+    },
+    "19000": {
+      "missingOrAmbiguousArrayShape": 2140
+    }
+  },
+  "maxAbsoluteCosine": 7.226533916853206e-07,
+  "rangesSHA256": "c63ee0b938c9cc205dc36779ffa938eb374e7042bdf2fb6642dfbfdf5070c95d",
+  "totals": {
+    "arrayShapes": 14716,
+    "facesWithFrames": 37,
+    "firstAgreesU": 60,
+    "firstAgreesV": 0,
+    "frameRows": 1852,
+    "missingOrAmbiguousArrayShape": 4499,
+    "negativeHandedness": 734,
+    "nonempty": 244,
+    "orthogonalAt1e-5": 1852,
+    "orthogonalAt1e-6": 1852,
+    "positiveHandedness": 1118,
+    "secondAgreesU": 0,
+    "secondAgreesV": 325,
+    "shiftedNormalTangentOrthogonalAt1e-6": 1472,
+    "stepOnlyU": 60,
+    "stepOnlyV": 325
+  }
+}
