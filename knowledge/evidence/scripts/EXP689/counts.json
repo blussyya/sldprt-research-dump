@@ -1,0 +1,51 @@
+{
+  "counts": {
+    "bestWordOnlyAssignment": 158,
+    "code10000.faces6.match": 20,
+    "code10000.faces6.tested": 20,
+    "code11000.faces6.match": 62,
+    "code11000.faces6.tested": 62,
+    "code11000.faces8.match": 2,
+    "code11000.faces8.tested": 2,
+    "code9000.faces6.match": 147,
+    "code9000.faces6.tested": 147,
+    "code9000.faces8.match": 2,
+    "code9000.faces8.tested": 2,
+    "distinctSourceFiles": 233,
+    "dropRoleControl": 158,
+    "holdout": 86,
+    "holdoutMatch": 86,
+    "structuredTriads": 233,
+    "swapSideControl": 0,
+    "train": 147,
+    "trainMatch": 147,
+    "triadAndGeometry": 233
+  },
+  "rules": [
+    [
+      "long",
+      0,
+      "Y-"
+    ],
+    [
+      "long",
+      1,
+      "Y+"
+    ],
+    [
+      "short",
+      1,
+      "Z-"
+    ],
+    [
+      "short",
+      2,
+      "X+"
+    ],
+    [
+      "short",
+      3,
+      "Z+"
+    ]
+  ]
+}
