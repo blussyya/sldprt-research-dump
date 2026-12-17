@@ -1,0 +1,71 @@
+{
+  "bySaveCode": {
+    "16000": {
+      "boundedBytes": 4028,
+      "chains": 55,
+      "entities": 108
+    }
+  },
+  "counts": {
+    "boundedBytes": 4028,
+    "canSwapInterior": 13,
+    "candidatesWithHeader": 61,
+    "chainsInGroupsWithMatchingCounts": 55,
+    "closedAfterInteriorSwap": 0,
+    "closedAfterShiftByOne": 35,
+    "closedAsEntityIds": 31,
+    "entityIdsAllExistWithoutClosing": 9,
+    "fromClassDeclaration": 4,
+    "fullGroupsInOrdinalOrder": 16,
+    "groupsWithMatchingCounts": 19,
+    "members": 108,
+    "resolvedChains": 55,
+    "streamsWithDeclaration": 5,
+    "tailCandidates": 61
+  },
+  "rangesSHA256": "c399111c36b23d4beab3820bb2aaeec191d43870bd177cae1451454722e7307b",
+  "rejected": [
+    [
+      "584c64c0",
+      9,
+      14933,
+      1,
+      0
+    ],
+    [
+      "f6e650c0",
+      9,
+      96525,
+      1,
+      0
+    ],
+    [
+      "f6e650c0",
+      9,
+      96593,
+      1,
+      0
+    ],
+    [
+      "49282cec",
+      9,
+      183365,
+      1,
+      0
+    ],
+    [
+      "4e624b14",
+      9,
+      150664,
+      1,
+      0
+    ],
+    [
+      "16cf9b74",
+      9,
+      53199,
+      1,
+      0
+    ]
+  ]
+}
