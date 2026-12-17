@@ -1,0 +1,65 @@
+{
+  "byCode": {
+    "9000": {
+      "checkedTailBytes": 5364,
+      "checkedTails": 149,
+      "keyTables": 149,
+      "literalProperty": 149,
+      "matchedAppearance": 149,
+      "rootHeads": 149,
+      "rootLastThreeWordsOneOneTwo": 149,
+      "shiftedRootHeads": 0,
+      "shiftedTails": 0,
+      "tailStrings": 298
+    },
+    "10000": {
+      "checkedTailBytes": 920,
+      "checkedTails": 23,
+      "keyTables": 23,
+      "literalProperty": 23,
+      "matchedAppearance": 23,
+      "rootHeads": 23,
+      "rootLastThreeWordsOneOneTwo": 20,
+      "shiftedRootHeads": 0,
+      "shiftedTails": 0,
+      "tailStrings": 46
+    },
+    "11000": {
+      "checkedTailBytes": 3300,
+      "checkedTails": 75,
+      "keyTables": 75,
+      "literalProperty": 75,
+      "matchedAppearance": 75,
+      "rootHeads": 75,
+      "rootLastThreeWordsOneOneTwo": 66,
+      "shiftedRootHeads": 0,
+      "shiftedTails": 0,
+      "tailStrings": 150
+    },
+    "14000": {
+      "checkedTailBytes": 456,
+      "checkedTails": 3,
+      "keyTables": 3,
+      "literalProperty": 3,
+      "matchedAppearance": 3,
+      "rootHeads": 3,
+      "rootLastThreeWordsOneOneTwo": 3,
+      "shiftedRootHeads": 0,
+      "shiftedTails": 0,
+      "tailStrings": 18
+    }
+  },
+  "rangesSHA256": "6697bd5cc3fa5ad4ed8cd11cdae9141f13262a5efb24e0a228cbc708f2732450",
+  "totals": {
+    "checkedTailBytes": 10040,
+    "checkedTails": 250,
+    "keyTables": 250,
+    "literalProperty": 250,
+    "matchedAppearance": 250,
+    "rootHeads": 250,
+    "rootLastThreeWordsOneOneTwo": 238,
+    "shiftedRootHeads": 0,
+    "shiftedTails": 0,
+    "tailStrings": 512
+  }
+}

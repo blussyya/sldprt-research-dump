@@ -1,0 +1,41 @@
+{
+  "byFamily": {
+    "CMgr": {
+      "accepted": 636,
+      "bytes": 56894,
+      "candidates": 644,
+      "shifted": 0,
+      "strings": 2369
+    },
+    "Config-N": {
+      "accepted": 1697,
+      "bytes": 212830,
+      "candidates": 1701,
+      "shifted": 0,
+      "strings": 8380
+    },
+    "DisplayLists": {
+      "accepted": 1556,
+      "bytes": 214028,
+      "candidates": 1575,
+      "shifted": 0,
+      "strings": 8341
+    },
+    "VisualStates": {
+      "accepted": 274,
+      "bytes": 36854,
+      "candidates": 275,
+      "displayStateDeclarationAfter": 175,
+      "shifted": 0,
+      "strings": 1450,
+      "wordTwelveAfter": 99
+    }
+  },
+  "crossArchive": {
+    "inFourFamilies": 151,
+    "inMultipleFamilies": 201,
+    "perFileDistinctTails": 213,
+    "withAcceptedTails": 181
+  },
+  "rangesSHA256": "9fc1fdd46d1c07a12f0af091d6fb6dd5f98ebc32a5751f61d6f8dccecd3ca5f7"
+}
