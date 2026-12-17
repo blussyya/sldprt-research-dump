@@ -1,0 +1,72 @@
+{
+  "byCode": {
+    "9000": {},
+    "10000": {},
+    "11000": {
+      "endsInOne": 26,
+      "endsInZero": 5,
+      "last48BytesAllZero": 31,
+      "moreMatchedSketchSlots": 26,
+      "noKnots": 0,
+      "prefixes": 31,
+      "shiftedSentinels": 0,
+      "tagMatchesFitParameterMode": 31,
+      "twoMinus1000": 31
+    },
+    "14000": {}
+  },
+  "layoutWords": [
+    [
+      [
+        11000,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      5
+    ],
+    [
+      [
+        11000,
+        1,
+        0,
+        0,
+        0,
+        9,
+        1
+      ],
+      26
+    ]
+  ],
+  "rangesSHA256": "60fa356fccf108727fe00639531e29c848eb9e777828b251124dc112fcce1080",
+  "tagAndMode": [
+    [
+      [
+        0,
+        "9"
+      ],
+      5
+    ],
+    [
+      [
+        1,
+        "0"
+      ],
+      26
+    ]
+  ],
+  "totals": {
+    "endsInOne": 26,
+    "endsInZero": 5,
+    "last48BytesAllZero": 31,
+    "moreMatchedSketchSlots": 26,
+    "noKnots": 0,
+    "prefixes": 31,
+    "shiftedSentinels": 0,
+    "tagMatchesFitParameterMode": 31,
+    "twoMinus1000": 31
+  }
+}
