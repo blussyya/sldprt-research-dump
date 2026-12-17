@@ -63,7 +63,7 @@ def depth_nodes(b, tag, code, header):
     return nodes
 
 
-def main(root, maps):
+def select(root, maps, extra_sketches=False):
     counts = Counter()
     rows = []
     for f in inputs(root, maps):
@@ -101,9 +101,15 @@ def main(root, maps):
                 continue
             sketches = [a for a, kind in objs if kind == 'Sketch']
             extrusions = [a for a, kind in objs if kind == 'Extrusion']
-            if len(extrusions) != 1 or len(sketches) != 2 or any(kind in OTHER_FEATURES for _, kind in objs):
+            if len(extrusions) != 1 or len(sketches) < 2 or not extra_sketches and len(sketches) != 2:
                 continue
-            sketch, extrusion = max(sketches), extrusions[0]
+            if any(kind in OTHER_FEATURES for _, kind in objs):
+                continue
+            extrusion = extrusions[0]
+            prior = [a for a in sketches if a < extrusion]
+            if not prior:
+                continue
+            sketch = max(prior) if extra_sketches else max(sketches)
             if not sketch < extrusion < q:
                 continue
             counts['oneSketchExtrusion'+str(mode)] += 1
@@ -117,8 +123,8 @@ def main(root, maps):
             baseline = from_body == bytes(28)+b'\xff'*4
             rows.append([sha, f['sha'], code, s['id'], q, mode, at, plane, origin, normal,
                          depth_nodes(b, tag, code, q), baseline])
-    print(json.dumps(dict(counts=counts, rows=rows), sort_keys=True))
+    return dict(counts=counts, rows=rows)
 
 
 if __name__ == '__main__':
-    main(*map(Path, sys.argv[1:]))
+    print(json.dumps(select(*map(Path, sys.argv[1:])), sort_keys=True))
