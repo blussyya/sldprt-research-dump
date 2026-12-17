@@ -1,0 +1,102 @@
+{
+  "files": {
+    "0e58185e": {
+      "counts": {
+        "closedByFlatWordCount": 98,
+        "denseFromOne": false,
+        "edgePairs": 256,
+        "edgeRecords": 64,
+        "facePairs": 60,
+        "facePairsMatchUniqueEdgeSlot": 30,
+        "facePairsWithUniqueEdgeSlot": 30,
+        "faceRecords": 34,
+        "faceShift-1Distinct": 30,
+        "faceShift-1Fit": 0,
+        "faceShift1Distinct": 30,
+        "faceShift1Fit": 0,
+        "flat": 98,
+        "idsWithConflictingSlots": 2,
+        "localShortSlots": 444,
+        "logicalItems": 444,
+        "matchesCountMinusOne": 0,
+        "matchesCountPlusOne": 0,
+        "namingKeys": 0,
+        "outerHeaderCount": 260,
+        "pairs": 316,
+        "records": 98,
+        "tableAt-2": 0,
+        "tableAt2": 0,
+        "uniqueIds": 34
+      },
+      "releaseCode": 14000,
+      "savedPartCode": 14000
+    },
+    "6662835c": {
+      "counts": {
+        "closedByFlatWordCount": 373,
+        "denseFromOne": true,
+        "edgePairs": 984,
+        "edgeRecords": 246,
+        "facePairs": 246,
+        "facePairsMatchUniqueEdgeSlot": 246,
+        "facePairsWithUniqueEdgeSlot": 246,
+        "faceRecords": 127,
+        "faceShift-1Distinct": 246,
+        "faceShift-1Fit": 0,
+        "faceShift1Distinct": 246,
+        "faceShift1Fit": 0,
+        "flat": 373,
+        "idsWithConflictingSlots": 0,
+        "localShortSlots": 1661,
+        "logicalItems": 1661,
+        "matchesCountMinusOne": 0,
+        "matchesCountPlusOne": 0,
+        "namingKeys": 0,
+        "outerHeaderCount": 374,
+        "pairs": 1230,
+        "records": 373,
+        "tableAt-2": 0,
+        "tableAt2": 0,
+        "uniqueIds": 127
+      },
+      "releaseCode": 14000,
+      "savedPartCode": 14000
+    },
+    "691c128c": {
+      "counts": {
+        "closedByFlatWordCount": 242,
+        "denseFromOne": true,
+        "edgePairs": 648,
+        "edgeRecords": 162,
+        "facePairs": 162,
+        "facePairsMatchUniqueEdgeSlot": 162,
+        "facePairsWithUniqueEdgeSlot": 162,
+        "faceRecords": 80,
+        "faceShift-1Distinct": 162,
+        "faceShift-1Fit": 0,
+        "faceShift1Distinct": 162,
+        "faceShift1Fit": 0,
+        "flat": 242,
+        "idsWithConflictingSlots": 0,
+        "localShortSlots": 1076,
+        "logicalItems": 1076,
+        "matchesCountMinusOne": 0,
+        "matchesCountPlusOne": 0,
+        "namingKeys": 0,
+        "outerHeaderCount": 243,
+        "pairs": 810,
+        "records": 242,
+        "tableAt-2": 0,
+        "tableAt2": 0,
+        "uniqueIds": 80
+      },
+      "releaseCode": 16000,
+      "savedPartCode": 16000
+    }
+  },
+  "inventory": {
+    "streamCount": 3
+  },
+  "rangesSHA256": "fb4f1dc31e31f37a18e00589ab46ad7ea48b3717ecab4279cde6c6efc2f1b5d6",
+  "unresolved": []
+}

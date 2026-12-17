@@ -1,0 +1,47 @@
+{
+  "counts": {
+    "earlierReleasePairInHistory": 3,
+    "edgeClaimEqualsCount": 3,
+    "edgeCountAndRepeatOrdinalsMatch": 2,
+    "edgeDeclarations": 3,
+    "edgeRepeatRows": 469,
+    "extraShortTagOccurrences": 0,
+    "faceClaimEqualsCount": 3,
+    "faceCountAndRepeatOrdinalsMatch": 2,
+    "faceDeclarations": 3,
+    "faceRepeatRows": 238,
+    "filesWithBothOrdinalRuns": 2,
+    "firstWordEqualsBothCountsPlusOne": 2,
+    "laterReleasePairInHistory": 3,
+    "nonzeroPrefixWord16": 11,
+    "recognizedShortPrefixes": 707,
+    "seenShortPrefixes": 707,
+    "sequentialOrdinals": 611,
+    "shiftedWidthMinusTwo": 0,
+    "shiftedWidthPlusTwo": 0,
+    "streams": 3,
+    "word28MatchesHistorySave": 0
+  },
+  "exceptions": [
+    [
+      "0e58185e",
+      5,
+      14000,
+      260,
+      98,
+      [
+        [
+          "face",
+          34,
+          34
+        ],
+        [
+          "edge",
+          64,
+          64
+        ]
+      ]
+    ]
+  ],
+  "rangesSHA256": "19e064fdb68c8be0b9c4a3d6b1679315f3bdf5d1fab7e843ff2fdb7918512b04"
+}
