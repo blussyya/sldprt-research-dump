@@ -1,0 +1,45 @@
+{
+  "bySaveCode": {
+    "16000": {
+      "declarations": 5,
+      "matrixPresent": 2,
+      "nativeCompared": 5,
+      "nativeCoplanar": 4,
+      "nativeUniqueCoplanar": 3,
+      "negativeOriginWithoutRotation": 0,
+      "nonzeroOrigin": 2,
+      "normalAsColumn": 5,
+      "normalAsRow": 4,
+      "positiveOriginWithoutRotation": 1,
+      "projectedOrigin": 5,
+      "recordsRead": 5,
+      "wrongRotationDirection": 1
+    }
+  },
+  "counts": {
+    "declarations": 5,
+    "matrixPresent": 2,
+    "nativeCompared": 5,
+    "nativeCoplanar": 4,
+    "nativeUniqueCoplanar": 3,
+    "negativeOriginWithoutRotation": 0,
+    "nonzeroOrigin": 2,
+    "normalAsColumn": 5,
+    "normalAsRow": 4,
+    "positiveOriginWithoutRotation": 1,
+    "projectedOrigin": 5,
+    "recordsRead": 5,
+    "wrongRotationDirection": 1
+  },
+  "maxTranslationError": 4.336808689942018e-19,
+  "noNativeMatch": [
+    [
+      "584c64c0",
+      9,
+      86138,
+      4
+    ]
+  ],
+  "rangesSHA256": "141e94854b0060512fc65d888402783c62918a090621c5975ace1117d0f2db18",
+  "unreadable": []
+}
