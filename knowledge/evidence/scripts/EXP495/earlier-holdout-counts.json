@@ -1,0 +1,77 @@
+{
+  "byCode": {
+    "10000": {
+      "declarationWitnesses": 23,
+      "previousVerifiedBodies": 1,
+      "streamsWithAdditionalRecords": 0
+    },
+    "11000": {
+      "additionalBodies": 10,
+      "bytes": 2676,
+      "class-class": 10,
+      "declarationWitnesses": 75,
+      "sameHeadingWord": 10,
+      "sameHeadingWordWithTwoReferences": 0,
+      "streamsWithAdditionalRecords": 8,
+      "twoInlineWithPartSuffix": 9,
+      "twoInlineWithSameBasename": 9,
+      "twoShortReferencesConsecutive": 0,
+      "twoShortReferencesDifferentByThree": 0
+    },
+    "14000": {
+      "additionalBodies": 5,
+      "bytes": 503,
+      "class-class": 4,
+      "declarationWitnesses": 3,
+      "previousVerifiedBodies": 53,
+      "reference-reference": 1,
+      "sameHeadingWord": 5,
+      "sameHeadingWordWithTwoReferences": 1,
+      "streamsWithAdditionalRecords": 3,
+      "twoInlineWithPartSuffix": 1,
+      "twoInlineWithSameBasename": 1,
+      "twoShortReferencesConsecutive": 1,
+      "twoShortReferencesDifferentByThree": 0
+    },
+    "9000": {
+      "additionalBodies": 15,
+      "bytes": 4790,
+      "class-class": 15,
+      "declarationWitnesses": 149,
+      "previousVerifiedBodies": 143,
+      "sameHeadingWord": 15,
+      "sameHeadingWordWithTwoReferences": 0,
+      "streamsWithAdditionalRecords": 15,
+      "twoInlineWithPartSuffix": 15,
+      "twoInlineWithSameBasename": 15,
+      "twoShortReferencesConsecutive": 0,
+      "twoShortReferencesDifferentByThree": 0
+    }
+  },
+  "streams": {
+    "Config-N": {
+      "bytes": 6270,
+      "records": 20
+    },
+    "Config-N-ResolvedFeatures": {
+      "bytes": 1699,
+      "records": 10
+    }
+  },
+  "totals": {
+    "additionalBodies": 30,
+    "bytes": 7969,
+    "class-class": 29,
+    "declarationWitnesses": 250,
+    "files": 250,
+    "previousVerifiedBodies": 197,
+    "reference-reference": 1,
+    "sameHeadingWord": 30,
+    "sameHeadingWordWithTwoReferences": 1,
+    "streamsWithAdditionalRecords": 26,
+    "twoInlineWithPartSuffix": 25,
+    "twoInlineWithSameBasename": 25,
+    "twoShortReferencesConsecutive": 1,
+    "twoShortReferencesDifferentByThree": 0
+  }
+}
