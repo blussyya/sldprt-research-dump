@@ -2178,3 +2178,8 @@ and catches one appearance range that crossed a separate plane record.
 
 [The extra scalar arrays](evidence/2026-12-17_v0.5-EXP201.md) match the
 Parasolid NURBS weights on all 23 non-unit lists.
+
+## EXP-202, 2026-12-17. Parasolid curves inside sketch records
+
+[Three nearby frames](evidence/2026-12-17_v0.5-EXP202.md) carry curves
+that meet endpoints missed by the corresponding raw spline arrays.
