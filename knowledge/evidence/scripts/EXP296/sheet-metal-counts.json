@@ -1,0 +1,62 @@
+{
+  "byCode": {
+    "16000": {
+      "bytes": 241572,
+      "changedFirstSeparatorRejected": 1908,
+      "copiesInSameStream": 1195,
+      "firstIntegerChecked": 3544,
+      "firstIntegerInKeywords": 3544,
+      "firstIntegerMinusOneInKeywords": 1294,
+      "firstIntegerPlusOneInKeywords": 3062,
+      "nestedNodes": 1504,
+      "newlineChildSeparators": 272,
+      "nodes": 3544,
+      "parts": 5,
+      "rows": 2040,
+      "shiftedPrefixMatches": 0,
+      "streamsWithTrees": 5,
+      "strings": 1908,
+      "targets": 1908
+    }
+  },
+  "classes": {
+    "moBendEndSurfIdRep_c": 52,
+    "moCirPatternSurfIdRep2_c": 90,
+    "moDerivedSurfIdRep_c": 16,
+    "moEndFace3IntSurfIdRep_c": 72,
+    "moEndFaceSurfIdRep_c": 406,
+    "moFilletSurfIdRep_c": 16,
+    "moFromSktEnt3IntSurfIdRep_c": 212,
+    "moFromSktEntSurfIdRep_c": 148,
+    "moIndirectSurfIdRep_c": 790,
+    "moLPatternSurfIdRep_c": 280,
+    "moMacroFeatRefSurfIdRep_c": 272,
+    "moMacroFeatSurfIdRep_c": 272,
+    "moMirPatternSurfIdRep_c": 56,
+    "moRadiateSurfIdRep_c": 34,
+    "moSideFace3IntSurfIdRep_c": 440,
+    "moThinClosingSurfIdRep_c": 68,
+    "moThinOffsetSurfIdRep_c": 72,
+    "moUnBendSurfIdRep_c": 248
+  },
+  "rangesSHA256": "4796a9c3c6f52552e6b2cf797c2649b59044d721ac250e5aa983f1d01045e18a",
+  "totals": {
+    "bytes": 241572,
+    "changedFirstSeparatorRejected": 1908,
+    "copiesInSameStream": 1195,
+    "firstIntegerChecked": 3544,
+    "firstIntegerInKeywords": 3544,
+    "firstIntegerMinusOneInKeywords": 1294,
+    "firstIntegerPlusOneInKeywords": 3062,
+    "nestedNodes": 1504,
+    "newlineChildSeparators": 272,
+    "nodes": 3544,
+    "parts": 5,
+    "rows": 2040,
+    "shiftedPrefixMatches": 0,
+    "streamsWithTrees": 5,
+    "strings": 1908,
+    "targets": 1908
+  },
+  "unmatchedByClass": {}
+}

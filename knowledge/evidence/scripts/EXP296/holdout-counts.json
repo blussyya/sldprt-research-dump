@@ -1,0 +1,66 @@
+{
+  "byCode": {
+    "9000": {
+      "copiesInSameStream": 0,
+      "parts": 149,
+      "streamsWithTrees": 0
+    },
+    "10000": {
+      "copiesInSameStream": 0,
+      "parts": 23,
+      "streamsWithTrees": 0
+    },
+    "11000": {
+      "copiesInSameStream": 0,
+      "parts": 75,
+      "streamsWithTrees": 0
+    },
+    "14000": {
+      "bytes": 58776,
+      "changedFirstSeparatorRejected": 624,
+      "copiesInSameStream": 357,
+      "firstIntegerChecked": 840,
+      "firstIntegerInKeywords": 840,
+      "firstIntegerMinusOneInKeywords": 8,
+      "firstIntegerPlusOneInKeywords": 116,
+      "nestedNodes": 216,
+      "newlineChildSeparators": 0,
+      "nodes": 840,
+      "parts": 3,
+      "rows": 624,
+      "shiftedPrefixMatches": 0,
+      "streamsWithTrees": 3,
+      "strings": 624,
+      "targets": 624
+    }
+  },
+  "classes": {
+    "moEndFace3IntSurfIdRep_c": 18,
+    "moEndFaceSurfIdRep_c": 6,
+    "moFilletSurfIdRep_c": 288,
+    "moFromSktEnt3IntSurfIdRep_c": 272,
+    "moFromSktEntSurfIdRep_c": 40,
+    "moLPatternSurfIdRep_c": 168,
+    "moShellSurfIdRep_c": 48
+  },
+  "rangesSHA256": "c103f4144839817e489fcc8a4cad76f80041d987e95caa5ad7b39f364c8ce850",
+  "totals": {
+    "bytes": 58776,
+    "changedFirstSeparatorRejected": 624,
+    "copiesInSameStream": 357,
+    "firstIntegerChecked": 840,
+    "firstIntegerInKeywords": 840,
+    "firstIntegerMinusOneInKeywords": 8,
+    "firstIntegerPlusOneInKeywords": 116,
+    "nestedNodes": 216,
+    "newlineChildSeparators": 0,
+    "nodes": 840,
+    "parts": 250,
+    "rows": 624,
+    "shiftedPrefixMatches": 0,
+    "streamsWithTrees": 3,
+    "strings": 624,
+    "targets": 624
+  },
+  "unmatchedByClass": {}
+}
