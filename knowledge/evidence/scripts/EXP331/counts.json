@@ -1,0 +1,110 @@
+{
+  "byCode": {
+    "629": {},
+    "1500": {},
+    "1950": {},
+    "3400": {},
+    "4400": {
+      "distinctCandidateTags": 0
+    },
+    "4700": {
+      "distinctCandidateTags": 0
+    },
+    "6000": {
+      "distinctCandidateTags": 0
+    },
+    "7000": {
+      "distinctCandidateTags": 0
+    },
+    "8000": {
+      "distinctCandidateTags": 0
+    },
+    "9000": {
+      "distinctCandidateTags": 0
+    },
+    "10000": {
+      "distinctCandidateTags": 0
+    },
+    "11000": {
+      "distinctCandidateTags": 0
+    },
+    "12000": {
+      "distinctCandidateTags": 0
+    },
+    "13000": {
+      "bytes": 21060,
+      "copyTags": 1,
+      "distinctCandidateTags": 1,
+      "sameBodyCopies": 351,
+      "sameStampWord": 351,
+      "shiftedConfigPrefix": 0,
+      "streamsWithCopies": 1
+    },
+    "14000": {
+      "distinctCandidateTags": 0
+    },
+    "15000": {
+      "bytes": 14994,
+      "copyTags": 2,
+      "distinctCandidateTags": 2,
+      "sameBodyCopies": 254,
+      "sameStampWord": 254,
+      "shiftedConfigPrefix": 0,
+      "streamsWithCopies": 2
+    },
+    "16000": {
+      "distinctCandidateTags": 0
+    },
+    "17000": {
+      "distinctCandidateTags": 0
+    },
+    "18000": {
+      "bytes": 561,
+      "copyTags": 1,
+      "distinctCandidateTags": 1,
+      "sameBodyCopies": 11,
+      "sameStampWord": 11,
+      "shiftedConfigPrefix": 0,
+      "streamsWithCopies": 1
+    },
+    "19000": {
+      "distinctCandidateTags": 0
+    }
+  },
+  "rangesSHA256": "518623a9a350370c2f2dce3e111e7e159ac6d8a6b7f3568c5919e341a81f9542",
+  "streams": [
+    [
+      "24344735",
+      5,
+      15000,
+      250
+    ],
+    [
+      "72b08e3e",
+      9,
+      13000,
+      351
+    ],
+    [
+      "822f5572",
+      10,
+      18000,
+      11
+    ],
+    [
+      "ceefa2a9",
+      2,
+      15000,
+      4
+    ]
+  ],
+  "totals": {
+    "bytes": 36615,
+    "copyTags": 4,
+    "distinctCandidateTags": 4,
+    "sameBodyCopies": 616,
+    "sameStampWord": 616,
+    "shiftedConfigPrefix": 0,
+    "streamsWithCopies": 4
+  }
+}

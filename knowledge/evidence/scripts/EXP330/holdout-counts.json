@@ -1,0 +1,62 @@
+{
+  "byCode": {
+    "9000": {
+      "checkedBytes": 45264,
+      "documentSameAsPathBasename": 149,
+      "emptyConfigurationStrings": 149,
+      "literalTags": 149,
+      "pathEndsInPartSuffix": 149,
+      "readConfigurationStrings": 149,
+      "shiftedConfigurationMarker": 0,
+      "twoInlineHandleStrings": 149
+    },
+    "10000": {
+      "checkedBytes": 5314,
+      "documentSameAsPathBasename": 23,
+      "emptyConfigurationStrings": 23,
+      "literalTags": 23,
+      "pathEndsInPartSuffix": 23,
+      "readConfigurationStrings": 23,
+      "shiftedConfigurationMarker": 0,
+      "twoInlineHandleStrings": 23
+    },
+    "11000": {
+      "checkedBytes": 18008,
+      "declaredFeatureLinkParents": 75,
+      "documentSameAsPathBasename": 75,
+      "emptyConfigurationStrings": 0,
+      "followingKnownFeatureId": 75,
+      "literalTags": 75,
+      "pathEndsInPartSuffix": 75,
+      "readConfigurationStrings": 75,
+      "shiftedConfigurationMarker": 0,
+      "twoInlineHandleStrings": 75
+    },
+    "14000": {
+      "checkedBytes": 635,
+      "declaredFeatureLinkParents": 3,
+      "documentSameAsPathBasename": 3,
+      "emptyConfigurationStrings": 0,
+      "followingKnownFeatureId": 3,
+      "literalTags": 3,
+      "pathEndsInPartSuffix": 3,
+      "readConfigurationStrings": 3,
+      "shiftedConfigurationMarker": 0,
+      "twoInlineHandleStrings": 3
+    }
+  },
+  "rangesSHA256": "d8e3c14b1420ca88cd6107fa7e5a4f2229e6384ad6758003629f9366f786f436",
+  "rejected": [],
+  "totals": {
+    "checkedBytes": 69221,
+    "declaredFeatureLinkParents": 78,
+    "documentSameAsPathBasename": 250,
+    "emptyConfigurationStrings": 172,
+    "followingKnownFeatureId": 78,
+    "literalTags": 250,
+    "pathEndsInPartSuffix": 250,
+    "readConfigurationStrings": 250,
+    "shiftedConfigurationMarker": 0,
+    "twoInlineHandleStrings": 250
+  }
+}
