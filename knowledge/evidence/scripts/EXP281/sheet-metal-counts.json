@@ -1,0 +1,42 @@
+{
+  "byCode": {
+    "16000": {
+      "accepted": 6,
+      "acceptedLater": 1,
+      "bytesInLaterRecords": 647,
+      "copyEndFirst": 5,
+      "exactAmongCandidateEnds": 5,
+      "exactCopyWitnesses": 5,
+      "firstFlagAgreesWithLaterPosition": 6,
+      "initialCandidates": 5,
+      "laterCandidates": 1,
+      "marker100Candidates": 0,
+      "marker102Candidates": 0,
+      "noSameConfigBody": 1,
+      "recordBytes": 4002,
+      "sameConfigBodyDiffers": 0,
+      "shiftedMarkerMinusTwo": 0,
+      "shiftedMarkerPlusTwo": 0
+    }
+  },
+  "counts": {
+    "accepted": 6,
+    "acceptedLater": 1,
+    "bytesInLaterRecords": 647,
+    "copyEndFirst": 5,
+    "exactAmongCandidateEnds": 5,
+    "exactCopyWitnesses": 5,
+    "firstFlagAgreesWithLaterPosition": 6,
+    "initialCandidates": 5,
+    "laterCandidates": 1,
+    "marker100Candidates": 0,
+    "marker102Candidates": 0,
+    "noSameConfigBody": 1,
+    "recordBytes": 4002,
+    "sameConfigBodyDiffers": 0,
+    "shiftedMarkerMinusTwo": 0,
+    "shiftedMarkerPlusTwo": 0
+  },
+  "exceptions": [],
+  "rangesSHA256": "acb6c609c3dad198900430f4f6bd11cdc60371227e4d800e8f6286a2ee258698"
+}

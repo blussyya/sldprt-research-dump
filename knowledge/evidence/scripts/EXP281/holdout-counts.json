@@ -1,0 +1,106 @@
+{
+  "byCode": {
+    "9000": {
+      "accepted": 149,
+      "acceptedLater": 0,
+      "bytesInLaterRecords": 0,
+      "copyEndFirst": 149,
+      "exactAmongCandidateEnds": 149,
+      "exactCopyWitnesses": 149,
+      "firstFlagAgreesWithLaterPosition": 149,
+      "initialCandidates": 149,
+      "marker100Candidates": 0,
+      "marker102Candidates": 0,
+      "noSameConfigBody": 0,
+      "recordBytes": 84901,
+      "sameConfigBodyDiffers": 0,
+      "shiftedMarkerMinusTwo": 0,
+      "shiftedMarkerPlusTwo": 0
+    },
+    "10000": {
+      "accepted": 23,
+      "acceptedLater": 0,
+      "bytesInLaterRecords": 0,
+      "copyEndFirst": 23,
+      "exactAmongCandidateEnds": 23,
+      "exactCopyWitnesses": 23,
+      "firstFlagAgreesWithLaterPosition": 23,
+      "initialCandidates": 23,
+      "marker100Candidates": 0,
+      "marker102Candidates": 0,
+      "noSameConfigBody": 0,
+      "recordBytes": 11807,
+      "sameConfigBodyDiffers": 0,
+      "shiftedMarkerMinusTwo": 0,
+      "shiftedMarkerPlusTwo": 0
+    },
+    "11000": {
+      "accepted": 75,
+      "acceptedLater": 0,
+      "bytesInLaterRecords": 0,
+      "copyEndFirst": 75,
+      "exactAmongCandidateEnds": 75,
+      "exactCopyWitnesses": 75,
+      "firstFlagAgreesWithLaterPosition": 75,
+      "initialCandidates": 75,
+      "marker100Candidates": 0,
+      "marker102Candidates": 0,
+      "noSameConfigBody": 0,
+      "nonUniqueBoundary": 1,
+      "recordBytes": 41367,
+      "sameConfigBodyDiffers": 0,
+      "shiftedMarkerMinusTwo": 0,
+      "shiftedMarkerPlusTwo": 0
+    },
+    "14000": {
+      "accepted": 3,
+      "acceptedLater": 0,
+      "bytesInLaterRecords": 0,
+      "copyEndFirst": 3,
+      "exactAmongCandidateEnds": 3,
+      "exactCopyWitnesses": 3,
+      "firstFlagAgreesWithLaterPosition": 3,
+      "initialCandidates": 3,
+      "marker100Candidates": 0,
+      "marker102Candidates": 0,
+      "noSameConfigBody": 0,
+      "recordBytes": 1935,
+      "sameConfigBodyDiffers": 0,
+      "shiftedMarkerMinusTwo": 0,
+      "shiftedMarkerPlusTwo": 0
+    }
+  },
+  "counts": {
+    "accepted": 250,
+    "acceptedLater": 0,
+    "bytesInLaterRecords": 0,
+    "copyEndFirst": 250,
+    "exactAmongCandidateEnds": 250,
+    "exactCopyWitnesses": 250,
+    "firstFlagAgreesWithLaterPosition": 250,
+    "initialCandidates": 250,
+    "marker100Candidates": 0,
+    "marker102Candidates": 0,
+    "noSameConfigBody": 0,
+    "nonUniqueBoundary": 1,
+    "recordBytes": 140010,
+    "sameConfigBodyDiffers": 0,
+    "shiftedMarkerMinusTwo": 0,
+    "shiftedMarkerPlusTwo": 0
+  },
+  "exceptions": [
+    [
+      "9b09ab03",
+      0,
+      11000,
+      0,
+      278,
+      [
+        735,
+        1843
+      ],
+      735
+    ]
+  ],
+  "rangesSHA256": "69225e169a364cb0befd47095b1110ba8f1372eb6083fa91e1c84ccaca64cf08"
+}
