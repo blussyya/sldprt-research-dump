@@ -2193,3 +2193,8 @@ pairs checked against History and timestamps with the high word first.
 
 [Three variants](evidence/2026-12-17_v0.5-EXP204.md) recover 1,529
 nodes that the previous parser skipped. The earlier record ends stay fixed.
+
+## EXP-205, 2026-12-17. Feature and spline field ranges
+
+[The delta](evidence/2026-12-17_v0.5-EXP205.md) separates the verified
+fields from still-unknown bytes inside the former feature and spline spans.
