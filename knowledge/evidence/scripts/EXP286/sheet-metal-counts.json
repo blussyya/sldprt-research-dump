@@ -1,0 +1,69 @@
+{
+  "byCode": {
+    "16000": {
+      "arrayStrings": 0,
+      "complete": 4,
+      "completeBytes": 1876,
+      "featurePairEntries": 5,
+      "featurePairEntriesWithNamedFeature": 4,
+      "featurePairLists": 5,
+      "nonemptyPostArraySecondStrings": 1,
+      "nonemptyStringArrays": 0,
+      "postArrayLists": 5,
+      "postArrayPairs": 6,
+      "streams": 5,
+      "stringArrays": 5,
+      "tailList1Closed": 4,
+      "tailList1Entries": 4,
+      "tailList2Closed": 4,
+      "tailList2Entries": 4,
+      "tailList3Closed": 4,
+      "tailList3Entries": 4,
+      "tailList4Closed": 4,
+      "tailList4Entries": 4,
+      "tailList5Closed": 4,
+      "tailList5Entries": 4,
+      "thirdIdsAgree": 6,
+      "thirdIdsShiftedAgree": 0,
+      "thirdListEntries": 6
+    }
+  },
+  "counts": {
+    "arrayStrings": 0,
+    "complete": 4,
+    "completeBytes": 1876,
+    "featurePairEntries": 5,
+    "featurePairEntriesWithNamedFeature": 4,
+    "featurePairLists": 5,
+    "nonemptyPostArraySecondStrings": 1,
+    "nonemptyStringArrays": 0,
+    "postArrayLists": 5,
+    "postArrayPairs": 6,
+    "streams": 5,
+    "stringArrays": 5,
+    "tailList1Closed": 4,
+    "tailList1Entries": 4,
+    "tailList2Closed": 4,
+    "tailList2Entries": 4,
+    "tailList3Closed": 4,
+    "tailList3Entries": 4,
+    "tailList4Closed": 4,
+    "tailList4Entries": 4,
+    "tailList5Closed": 4,
+    "tailList5Entries": 4,
+    "thirdIdsAgree": 6,
+    "thirdIdsShiftedAgree": 0,
+    "thirdListEntries": 6
+  },
+  "rangesSHA256": "7ccfe47dec399d95e1eb27b7b9c3f4b1447df3649c218d41c214accb688ce044",
+  "unclosed": [
+    [
+      "4e624b14",
+      21,
+      16000,
+      1,
+      675,
+      3689
+    ]
+  ]
+}
