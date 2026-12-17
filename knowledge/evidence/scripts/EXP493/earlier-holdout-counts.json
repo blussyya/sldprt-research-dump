@@ -1,0 +1,93 @@
+{
+  "codes": {
+    "10000": {
+      "alreadyLocatedByCopies": 0,
+      "bytes": 56,
+      "exactTagTriples": 1,
+      "fullMatches": 1,
+      "pathAndNameAgree": 23,
+      "pathIndexUsedAsClass": 0,
+      "readDeclarations": 23,
+      "sameBodyFields": 0,
+      "sameConfiguration": 0,
+      "sameHeadingWord": 1,
+      "shiftedExternalClass": 0,
+      "shiftedHandleIndices": 0,
+      "streamsWithMatches": 1,
+      "swappedHandles": 0,
+      "witnesses": 23
+    },
+    "11000": {
+      "pathAndNameAgree": 75,
+      "pathIndexUsedAsClass": 0,
+      "readDeclarations": 75,
+      "shiftedExternalClass": 0,
+      "shiftedHandleIndices": 0,
+      "streamsWithMatches": 0,
+      "swappedHandles": 0,
+      "witnesses": 75
+    },
+    "14000": {
+      "alreadyLocatedByCopies": 0,
+      "bytes": 3233,
+      "exactTagTriples": 53,
+      "fullMatches": 53,
+      "pathAndNameAgree": 3,
+      "pathIndexUsedAsClass": 0,
+      "readDeclarations": 3,
+      "sameBodyFields": 0,
+      "sameConfiguration": 53,
+      "sameHeadingWord": 53,
+      "shiftedExternalClass": 0,
+      "shiftedHandleIndices": 0,
+      "streamsWithMatches": 2,
+      "swappedHandles": 0,
+      "witnesses": 3
+    },
+    "9000": {
+      "alreadyLocatedByCopies": 0,
+      "bytes": 7436,
+      "exactTagTriples": 143,
+      "fullMatches": 143,
+      "pathAndNameAgree": 149,
+      "pathIndexUsedAsClass": 0,
+      "readDeclarations": 149,
+      "sameBodyFields": 0,
+      "sameConfiguration": 0,
+      "sameHeadingWord": 143,
+      "shiftedExternalClass": 0,
+      "shiftedHandleIndices": 0,
+      "streamsWithMatches": 143,
+      "swappedHandles": 0,
+      "witnesses": 149
+    }
+  },
+  "counts": {
+    "alreadyLocatedByCopies": 0,
+    "bytes": 10725,
+    "exactTagTriples": 197,
+    "files": 250,
+    "fullMatches": 197,
+    "pathAndNameAgree": 250,
+    "pathIndexUsedAsClass": 0,
+    "readDeclarations": 250,
+    "sameBodyFields": 0,
+    "sameConfiguration": 53,
+    "sameHeadingWord": 197,
+    "shiftedExternalClass": 0,
+    "shiftedHandleIndices": 0,
+    "streamsWithMatches": 146,
+    "swappedHandles": 0,
+    "witnesses": 250
+  },
+  "streams": {
+    "Config-N": {
+      "bytes": 7492,
+      "records": 144
+    },
+    "Config-N-ResolvedFeatures": {
+      "bytes": 3233,
+      "records": 53
+    }
+  }
+}
