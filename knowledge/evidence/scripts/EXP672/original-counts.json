@@ -1,0 +1,53 @@
+{
+  "saveCodes": [
+    4700,
+    7000,
+    8000,
+    9000,
+    10000,
+    12000,
+    13000,
+    14000,
+    15000,
+    16000,
+    17000,
+    18000,
+    19000
+  ],
+  "scopeCounts": {
+    "allRingsOnFinalFaceWithExtraRings": 20,
+    "exactScopesInFinal": 1,
+    "historicalOnlySameBodyIdOnFinalPlane": 81,
+    "historicalOnlySameFaceIdOnFinalPlane": 66,
+    "historicalOnlyWithBoxChecked": 88,
+    "historicalOnlyWithBoxMatch": 54,
+    "moreThanOneExactHistoricalFaceId": 1,
+    "moreThanOneExactHistoricalState": 7,
+    "movedPlaneExact": 0,
+    "parts": 80
+  },
+  "stats": {
+    "analyticInput": 111,
+    "comparedSupportedScope": 111,
+    "embeddedBoundsAgree": 54,
+    "embeddedBoundsAvailable": 89,
+    "embeddedPlaneAgrees": 111,
+    "finalCompleteMatches": 1,
+    "finalPlanes": 195,
+    "finalRingMatches": 90,
+    "finalStates": 111,
+    "forkCompleteMatches": 0,
+    "forkPlanes": 0,
+    "forkRingMatches": 0,
+    "forkStates": 1,
+    "mainCompleteMatches": 99,
+    "mainPlanes": 1548,
+    "mainRingMatches": 626,
+    "mainStates": 886,
+    "scopePlaneCandidates": 111,
+    "scopesWithAnyExactMatch": 90,
+    "scopesWithExactOnlyInHistory": 89,
+    "scopesWithHistoricalExact": 90,
+    "uniqueEmbeddedPayloads": 109
+  }
+}

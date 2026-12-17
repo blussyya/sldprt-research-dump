@@ -1,0 +1,50 @@
+{
+  "saveCodes": [
+    4700,
+    5000,
+    6000,
+    7000,
+    8000,
+    9000,
+    10000,
+    11000,
+    12000,
+    13000,
+    14000,
+    15000,
+    16000,
+    17000
+  ],
+  "scopeCounts": {
+    "allRingsOnFinalFaceWithExtraRings": 80,
+    "exactScopesInFinal": 9,
+    "historicalOnlySameBodyIdOnFinalPlane": 371,
+    "historicalOnlySameFaceIdOnFinalPlane": 274,
+    "historicalOnlyWithBoxChecked": 382,
+    "historicalOnlyWithBoxMatch": 189,
+    "moreThanOneExactHistoricalFaceId": 4,
+    "moreThanOneExactHistoricalState": 26,
+    "movedPlaneExact": 0,
+    "parts": 424
+  },
+  "stats": {
+    "analyticInput": 425,
+    "comparedSupportedScope": 425,
+    "embeddedBoundsAgree": 196,
+    "embeddedBoundsAvailable": 393,
+    "embeddedPlaneAgrees": 425,
+    "finalCompleteMatches": 10,
+    "finalPlanes": 574,
+    "finalRingMatches": 154,
+    "finalStates": 425,
+    "mainCompleteMatches": 441,
+    "mainPlanes": 2832,
+    "mainRingMatches": 1097,
+    "mainStates": 2291,
+    "scopePlaneCandidates": 425,
+    "scopesWithAnyExactMatch": 391,
+    "scopesWithExactOnlyInHistory": 382,
+    "scopesWithHistoricalExact": 390,
+    "uniqueEmbeddedPayloads": 425
+  }
+}
