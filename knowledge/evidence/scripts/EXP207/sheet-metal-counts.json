@@ -1,0 +1,72 @@
+{
+  "codes": {
+    "density": {
+      "2": 5
+    },
+    "length": {
+      "2": 10,
+      "6": 5
+    },
+    "moAngleUserUnits_c": {
+      "2": 5
+    },
+    "moEnergyUnits_c": {
+      "2": 5
+    },
+    "moFloatNumberUserUnits_c": {
+      "2": 5
+    },
+    "moForceUnits_c": {
+      "2": 5
+    },
+    "moFrequencyUserUnits_c": {
+      "2": 5
+    },
+    "moGravityUnits_c": {
+      "2": 5
+    },
+    "moLinearMotorUnits_c": {
+      "2": 5
+    },
+    "moNumberUserUnits_c": {
+      "2": 5
+    },
+    "moPercentUserUnits_c": {
+      "2": 2
+    },
+    "moPowerUnits_c": {
+      "2": 5
+    },
+    "moRotaryMotorUnits_c": {
+      "2": 5
+    },
+    "moSpringConstantUnits_c": {
+      "2": 5
+    },
+    "moStressUnits_c": {
+      "2": 5
+    },
+    "moTimeUnits_c": {
+      "2": 5
+    },
+    "moUnitSysUnits_c": {
+      "2": 5
+    }
+  },
+  "failures": [],
+  "files": 5,
+  "layouts": {
+    "62": {
+      "16": 3,
+      "17": 2
+    }
+  },
+  "rangesSHA256": "81b528bf42f862e9b43ce88bcee65d12c4fa8ccc0418996140a36e425e96909e",
+  "totals": {
+    "bytes": 7959,
+    "declaredUnitSlots": 82,
+    "nestedUnits": 10,
+    "newComponent": 5,
+    "tables": 5
+  }
+}

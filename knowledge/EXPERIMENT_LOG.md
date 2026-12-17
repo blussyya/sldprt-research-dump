@@ -2203,3 +2203,8 @@ fields from still-unknown bytes inside the former feature and spline spans.
 
 [Two CAM headers](evidence/2026-12-17_v0.5-EXP206.md) give the same
 version at the string's precision and the same date in all 124 pairs.
+
+## EXP-207, 2026-12-17. Counted configuration unit tables
+
+[Four record widths](evidence/2026-12-17_v0.5-EXP207.md) read every unit
+table in the three sets to the following object.
