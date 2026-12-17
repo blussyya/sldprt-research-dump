@@ -1,0 +1,63 @@
+{
+  "byCode": {
+    "629": {},
+    "1500": {},
+    "1950": {},
+    "3400": {
+      "literalChains": 1,
+      "readFirstFeature": 1
+    },
+    "4400": {},
+    "4700": {},
+    "6000": {},
+    "7000": {},
+    "8000": {},
+    "9000": {},
+    "10000": {
+      "literalChains": 1,
+      "readFirstFeature": 1
+    },
+    "11000": {},
+    "12000": {
+      "literalChains": 2,
+      "readFirstFeature": 2
+    },
+    "13000": {
+      "literalChains": 2,
+      "readFirstFeature": 2
+    },
+    "14000": {},
+    "15000": {
+      "literalChains": 1,
+      "readFirstFeature": 1
+    },
+    "16000": {},
+    "17000": {
+      "literalChains": 1,
+      "readFirstFeature": 1
+    },
+    "18000": {
+      "closedVertexPrefixes": 1,
+      "literalChains": 1,
+      "readFirstFeature": 1,
+      "shiftedVertexDeclaration": 0,
+      "vertexParents": 1
+    },
+    "19000": {
+      "closedVertexPrefixes": 1,
+      "literalChains": 1,
+      "readFirstFeature": 1,
+      "shiftedVertexDeclaration": 0,
+      "vertexParents": 1
+    }
+  },
+  "distinctClosedChainBodies": 1,
+  "rangesSHA256": "88f5fef2eee2077976f6fd58ad0924114b54b0f21dfc00754ccab9477fb71f85",
+  "totals": {
+    "closedVertexPrefixes": 2,
+    "literalChains": 10,
+    "readFirstFeature": 10,
+    "shiftedVertexDeclaration": 0,
+    "vertexParents": 2
+  }
+}
