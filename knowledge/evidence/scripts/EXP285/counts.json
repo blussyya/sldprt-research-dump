@@ -1,0 +1,146 @@
+{
+  "byCode": {
+    "629": {},
+    "1500": {},
+    "1950": {},
+    "3400": {},
+    "4400": {},
+    "4700": {
+      "candidateTailMinusEight": 31,
+      "candidateTailPlusEight": 0,
+      "independentSourceIdAndHandle": 31
+    },
+    "6000": {},
+    "7000": {
+      "candidateTailMinusEight": 16,
+      "candidateTailPlusEight": 0,
+      "independentSourceIdAndHandle": 16
+    },
+    "8000": {
+      "candidateTailMinusEight": 15,
+      "candidateTailPlusEight": 0,
+      "independentSourceIdAndHandle": 15
+    },
+    "9000": {
+      "accepted": 124,
+      "actualVersionEqualsSaveCode": 124,
+      "actualVersionOlder": 0,
+      "actualVersionZero": 0,
+      "candidateTailMinusEight": 0,
+      "candidateTailPlusEight": 0,
+      "independentSourceIdAndHandle": 124,
+      "nameAt52": 124,
+      "pointNames": 124
+    },
+    "10000": {
+      "accepted": 9,
+      "actualVersionEqualsSaveCode": 6,
+      "actualVersionOlder": 1,
+      "actualVersionZero": 2,
+      "candidateTailMinusEight": 0,
+      "candidateTailPlusEight": 0,
+      "independentSourceIdAndHandle": 9,
+      "nameAt52": 9,
+      "pointNames": 9
+    },
+    "11000": {
+      "accepted": 73,
+      "actualVersionEqualsSaveCode": 72,
+      "actualVersionOlder": 1,
+      "actualVersionZero": 0,
+      "arcNames": 2,
+      "candidateTailMinusEight": 0,
+      "candidateTailPlusEight": 0,
+      "independentSourceIdAndHandle": 74,
+      "lineNames": 36,
+      "nameAt52": 73,
+      "pointNames": 35
+    },
+    "12000": {
+      "candidateTailMinusEight": 0,
+      "candidateTailPlusEight": 0,
+      "independentSourceIdAndHandle": 14
+    },
+    "13000": {
+      "candidateTailMinusEight": 0,
+      "candidateTailPlusEight": 0,
+      "independentSourceIdAndHandle": 27
+    },
+    "14000": {
+      "candidateTailMinusEight": 0,
+      "candidateTailPlusEight": 0,
+      "independentSourceIdAndHandle": 1
+    },
+    "15000": {
+      "candidateTailMinusEight": 0,
+      "candidateTailPlusEight": 0,
+      "independentSourceIdAndHandle": 67
+    },
+    "16000": {
+      "candidateTailMinusEight": 0,
+      "candidateTailPlusEight": 0,
+      "independentSourceIdAndHandle": 97
+    },
+    "17000": {
+      "candidateTailMinusEight": 0,
+      "candidateTailPlusEight": 0,
+      "independentSourceIdAndHandle": 28
+    },
+    "18000": {
+      "candidateTailMinusEight": 0,
+      "candidateTailPlusEight": 0,
+      "independentSourceIdAndHandle": 40
+    },
+    "19000": {
+      "candidateTailMinusEight": 0,
+      "candidateTailPlusEight": 0,
+      "independentSourceIdAndHandle": 7
+    }
+  },
+  "counts": {
+    "accepted": 206,
+    "actualVersionEqualsSaveCode": 202,
+    "actualVersionOlder": 2,
+    "actualVersionZero": 2,
+    "arcNames": 2,
+    "candidateTailMinusEight": 62,
+    "candidateTailPlusEight": 0,
+    "independentSourceIdAndHandle": 550,
+    "lineNames": 36,
+    "nameAt52": 206,
+    "pointNames": 168
+  },
+  "rangesSHA256": "58b4b7f441cc6336032dac402b828e8135cd0b7d21bddc9486239d4acf17446b",
+  "versions": [
+    [
+      9000,
+      9000,
+      124
+    ],
+    [
+      10000,
+      0,
+      2
+    ],
+    [
+      10000,
+      8000,
+      1
+    ],
+    [
+      10000,
+      10000,
+      6
+    ],
+    [
+      11000,
+      7000,
+      1
+    ],
+    [
+      11000,
+      11000,
+      72
+    ]
+  ]
+}
