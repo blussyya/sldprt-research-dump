@@ -1,0 +1,13 @@
+{
+  "replaySHA256": "93ce4ef2605bf1a68811fdadca070208e940014968c1a4160ac2d13c35ad0aeb",
+  "edits": [
+    [
+      "function profileTail(r,o){o.t=[r.i32(),r.u32(),r.u32()];if(o.t[2]>101&&(o.t[2]&1)){o.t1=r.u16();o.chooser=r.object('contour chooser');o.t2=r.bytes(6).toString('hex');return;}o.t1=r.u32();const n=r.u16();o.objs=[];for(let i=0;i<n;i++)o.objs.push(r.object('profile object'));\n  // then the edges, named by trimmed segments (four in Helical Bevel Gear's Sketch9), and u32 (not in SW2011): the 6 bytes of earlier files\n  {const m=r.u16();o.edges=[];for(let i=0;i<m;i++)o.edges.push(r.object('profile edge'));}if(!r.legacy)o.t2=r.u32();}\n",
+      "function saveProfileFooter(r,o,fallback){\n  const a=r.p;\n  const check=p=>{\n    if(p+6>r.b.length||r.b.readUInt16LE(p)!==0xffff||r.b.readUInt16LE(p+2)!==1)return null;\n    const n=r.b.readUInt16LE(p+4);\n    const kind=n<=32?r.b.subarray(p+6,p+6+n).toString('ascii'):'';\n    return /^mo(Extrusion|Revolution)_c$/.test(kind)?kind:null;\n  };\n  const kind=r.saveCode<=11000?check(a)||check(a+4):null;\n  const width=kind?(check(a)?0:4):fallback;\n  if(kind)r.footerEvidence.push([r.currDigest?.slice(0,8),r.saveCode,a,kind,width,width>0&&width<=4?r.b.subarray(a,a+width).toString('hex'):null,\n    [a-2,a+width+2].filter(x=>x>=0&&check(x)).length]);\n  o.t2=r.bytes(process.env.TRYC==='1'?width:fallback);\n}\nfunction profileTail(r,o){o.t=[r.i32(),r.u32(),r.u32()];if(o.t[2]>101&&(o.t[2]&1)){o.t1=r.u16();o.chooser=r.object('contour chooser');saveProfileFooter(r,o,6);return;}o.t1=r.u32();const n=r.u16();o.objs=[];for(let i=0;i<n;i++)o.objs.push(r.object('profile object'));\n  // then the edges, named by trimmed segments (four in Helical Bevel Gear's Sketch9), and u32 (not in SW2011): the 6 bytes of earlier files\n  {const m=r.u16();o.edges=[];for(let i=0;i<m;i++)o.edges.push(r.object('profile edge'));}\n  if(!r.legacy){\n    saveProfileFooter(r,o,4);\n  }\n}\n"
+    ],
+    [
+      "R.moDisplayDistanceDim_c=(r,o)=>{displayDim(r,o,587);o.x3=r.bytes(54).toString('hex');};",
+      "R.moDisplayDistanceDim_c=(r,o)=>{\n displayDim(r,o,587);\n const end=r.p,w={9000:42,11000:50}[r.saveCode],k=[...r.classes.values()].find(c=>c.name==='moDisplayDistanceDim_c');\n if(w&&k&&end+w+2<=r.b.length){\n  const match=x=>end+x+2<=r.b.length&&r.b.readUInt16LE(end+x)===(0x8000|k.index);\n  r.ddEvidence.push([r.currDigest.slice(0,8),r.saveCode,end,w,k.index,match(w),match(w-2),match(w+2),match(54)]);\n }\n o.x3=r.bytes(r.saveCode!==undefined&&w&&process.env.TRYB==='1'?w:54).toString('hex');\n};"
+    ]
+  ]
+}
