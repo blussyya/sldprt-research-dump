@@ -1,0 +1,22 @@
+{
+  "counts": {
+    "wrapperStreams": 49,
+    "wrapperBytes": 77508,
+    "closed": 49,
+    "withoutPayload": 47,
+    "innerPayloads": 2,
+    "xmlPayloads": 2,
+    "lengthControlsRejected": 98
+  },
+  "bytesByRange": {
+    "length": 196,
+    "header": 25088,
+    "fat": 25088,
+    "directory": 25088,
+    "miniFat": 1024,
+    "miniStream": 946,
+    "streamTail": 78
+  },
+  "rejected": [],
+  "rangesSHA256": "bc364fe47809c6e1ad4d90d3f6d1b8a681ba0864cb144f16248a37be7f3854ea"
+}
