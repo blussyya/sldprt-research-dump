@@ -1,0 +1,23 @@
+{
+  "totals": {
+    "plane": {
+      "edges": 8,
+      "positions": 56,
+      "sharedExact": 56,
+      "distanceChecked": 56,
+      "distanceNear1um": 56,
+      "minDistanceMetres": 3.469446951953614e-18,
+      "maxDistanceMetres": 5.907848869227822e-8
+    },
+    "cylinder": {
+      "edges": 4,
+      "positions": 3192,
+      "sharedExact": 3192,
+      "distanceChecked": 3192,
+      "distanceNear1um": 0,
+      "minDistanceMetres": 0.000019482487000812426,
+      "maxDistanceMetres": 0.000034146084927453614
+    }
+  },
+  "rangesSHA256": "51ba5712c98ab057b7b6b208ccd030b5af175467cb1004d2ba2ea28eade27516"
+}
