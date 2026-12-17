@@ -1,0 +1,49 @@
+{
+  "byLabel": {
+    "compactCircle.arcSlot": 108,
+    "compactCircle.diameterMetres": 40,
+    "compactCircle.dimensionType": 488,
+    "compactCircle.emptyClassTag": 244,
+    "compactCircle.emptyHandleMarker": 1220,
+    "compactCircle.emptyTrailerUnknown": 244,
+    "compactCircle.firstClassTag": 244,
+    "compactCircle.firstHandleMinusOne": 488,
+    "compactCircle.firstZeroWordUnknown": 488,
+    "compactCircle.handleCount": 244,
+    "compactCircle.slotUnknown": 136,
+    "compactCircle.storedValueF64": 656,
+    "compactCircle.valueFlagUnknown": 244
+  },
+  "conflicts": {
+    "705": {
+      "parameter.scalarF64": 280,
+      "sketchCircle.diameterMetres": 496,
+      "sketchCircle.radiusMetres": 192,
+      "sketchDimension.handles": 9438,
+      "sketchDimension.preHandleWordUnknown": 726,
+      "sketchDimension.typeWord": 1452,
+      "sketchDimension.valueF64": 2216,
+      "sketchDimension.valueFlag": 726
+    }
+  },
+  "deltaSHA256": "4f0faee0055d496d1db6d9c2e8a981caeb09cd06b5d641875c797eebaa16d236",
+  "expandedExplicitUnknown": 179266,
+  "extractedExplicitUnknown": 12577141,
+  "newExtractedBytes": 4844,
+  "refinedByLabel": {},
+  "refinedExtractedBytes": 0,
+  "remainingBytes": {
+    "expanded": 13994,
+    "extracted": 13542381
+  },
+  "remainingCMgr": 634859,
+  "remainingDisplayLists": 763357,
+  "remainingDownstreamIdData": 0,
+  "remainingExpanded": {
+    "DisplayLists__ZLB": 5338,
+    "DisplayLists__Zip": 410,
+    "VisualStates__ZLB": 8246
+  },
+  "remainingResolvedFeatures": 6888383,
+  "remainingVisualStates": 641423
+}

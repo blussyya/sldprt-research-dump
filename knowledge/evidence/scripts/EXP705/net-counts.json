@@ -1,0 +1,181 @@
+{
+  "counts": {
+    "distinctNeighbor.15/0": 74,
+    "distinctNeighbor.15/1": 172,
+    "distinctNeighbor.3/0": 14,
+    "distinctNeighbor.3/1": 20,
+    "earlierCountedSketch": 932,
+    "geometryCompared.15/0": 204,
+    "geometryCompared.15/1": 581,
+    "geometryCompared.3/0": 18,
+    "geometryCompared.3/1": 84,
+    "geometryMatch.15/0": 204,
+    "geometryMatch.15/1": 102,
+    "geometryMatch.3/0": 18,
+    "geometryMatch.3/1": 13,
+    "guarded": 932,
+    "neighborFits.15/0": 0,
+    "neighborFits.15/1": 5,
+    "neighborFits.3/0": 0,
+    "neighborFits.3/1": 2,
+    "oppositeFactor.15/0": 0,
+    "oppositeFactor.15/1": 2,
+    "oppositeFactor.3/0": 0,
+    "oppositeFactor.3/1": 0,
+    "sameCheckedFeature": 909,
+    "sameCheckedSketch": 907,
+    "shiftedTagPattern": 0
+  },
+  "forms": [
+    [
+      10000,
+      3,
+      0,
+      1
+    ],
+    [
+      10000,
+      3,
+      1,
+      17
+    ],
+    [
+      10000,
+      15,
+      0,
+      28
+    ],
+    [
+      10000,
+      15,
+      1,
+      80
+    ],
+    [
+      11000,
+      3,
+      0,
+      15
+    ],
+    [
+      11000,
+      3,
+      1,
+      44
+    ],
+    [
+      11000,
+      15,
+      0,
+      133
+    ],
+    [
+      11000,
+      15,
+      1,
+      330
+    ],
+    [
+      12000,
+      3,
+      1,
+      1
+    ],
+    [
+      12000,
+      15,
+      0,
+      12
+    ],
+    [
+      12000,
+      15,
+      1,
+      36
+    ],
+    [
+      13000,
+      3,
+      1,
+      8
+    ],
+    [
+      13000,
+      15,
+      0,
+      20
+    ],
+    [
+      13000,
+      15,
+      1,
+      101
+    ],
+    [
+      14000,
+      3,
+      0,
+      1
+    ],
+    [
+      14000,
+      3,
+      1,
+      1
+    ],
+    [
+      14000,
+      15,
+      0,
+      6
+    ],
+    [
+      14000,
+      15,
+      1,
+      13
+    ],
+    [
+      15000,
+      3,
+      1,
+      1
+    ],
+    [
+      15000,
+      15,
+      0,
+      2
+    ],
+    [
+      15000,
+      15,
+      1,
+      10
+    ],
+    [
+      16000,
+      3,
+      0,
+      1
+    ],
+    [
+      16000,
+      3,
+      1,
+      12
+    ],
+    [
+      16000,
+      15,
+      0,
+      3
+    ],
+    [
+      16000,
+      15,
+      1,
+      11
+    ]
+  ]
+}
