@@ -1,0 +1,62 @@
+{
+  "byGapWidth": {
+    "4": {
+      "candidates": 3562,
+      "minusOneThenZero": 0,
+      "shortClassPrefix": 3562,
+      "shortPrefixAtShift-2": 0,
+      "shortPrefixAtShift2": 0,
+      "zeroContext": 3371
+    },
+    "8": {
+      "candidates": 46923,
+      "firstWordEqualsPriorFeature": 178,
+      "minusOneThenZero": 0,
+      "shortClassPrefix": 46923,
+      "shortPrefixAtShift-2": 0,
+      "shortPrefixAtShift2": 0,
+      "zeroContext": 45653
+    },
+    "12": {
+      "candidates": 15224,
+      "firstWordEqualsPriorFeature": 27,
+      "minusOneThenZero": 0,
+      "shortClassPrefix": 15224,
+      "shortPrefixAtShift-2": 0,
+      "shortPrefixAtShift2": 0,
+      "zeroContext": 14240
+    },
+    "16": {
+      "candidates": 25315,
+      "firstWordEqualsPriorFeature": 1,
+      "minusOneThenZero": 21085,
+      "shortClassPrefix": 25315,
+      "shortPrefixAtShift-2": 0,
+      "shortPrefixAtShift2": 0,
+      "zeroContext": 25315
+    },
+    "20": {
+      "candidates": 784,
+      "firstWordEqualsPriorFeature": 0,
+      "minusOneThenZero": 0,
+      "shortClassPrefix": 784,
+      "shortPrefixAtShift-2": 0,
+      "shortPrefixAtShift2": 0,
+      "zeroContext": 784
+    },
+    "24": {
+      "candidates": 1393,
+      "firstWordEqualsPriorFeature": 0,
+      "minusOneThenZero": 1276,
+      "shortClassPrefix": 1393,
+      "shortPrefixAtShift-2": 0,
+      "shortPrefixAtShift2": 0,
+      "zeroContext": 1393
+    }
+  },
+  "counts": {
+    "boundedIntervals": 93201,
+    "knownCopiedLinks": 146916
+  },
+  "rangesSHA256": "43bb5c649357749d4b4a4c1ea0c60ef08950293879b38cde165799633eff3c33"
+}
