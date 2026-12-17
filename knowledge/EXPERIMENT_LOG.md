@@ -2198,3 +2198,8 @@ nodes that the previous parser skipped. The earlier record ends stay fixed.
 
 [The delta](evidence/2026-12-17_v0.5-EXP205.md) separates the verified
 fields from still-unknown bytes inside the former feature and spline spans.
+
+## EXP-206, 2026-12-17. CAMWorks version fields
+
+[Two CAM headers](evidence/2026-12-17_v0.5-EXP206.md) give the same
+version at the string's precision and the same date in all 124 pairs.
