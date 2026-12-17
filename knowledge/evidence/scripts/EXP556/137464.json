@@ -1,0 +1,96 @@
+{
+  "case": "137464",
+  "sha": "e2f2a4c0",
+  "nativeFace": 879,
+  "radiusMetres": 0.0020999999999999934,
+  "nativeLoopSizes": [
+    1,
+    1,
+    2
+  ],
+  "maxResolvedFitMetres": 8.643021962468328e-11,
+  "endpointAngularOffsetsRadians": null,
+  "cases": [
+    {
+      "phaseRadians": 0,
+      "chartPointSeparationMetres": 0,
+      "artifact": "137464-phase0",
+      "error": "split: face 879 hole in no region"
+    },
+    {
+      "phaseRadians": -1e-7,
+      "chartPointSeparationMetres": 6.85709661831387e-19,
+      "artifact": "137464-phase1",
+      "error": "split: face 874 chain does not end on a cut line"
+    },
+    {
+      "phaseRadians": 1e-7,
+      "chartPointSeparationMetres": 6.85709661831387e-19,
+      "artifact": "137464-phase2",
+      "error": "split: face 879 chain does not end on a cut line"
+    },
+    {
+      "phaseRadians": -0.00001,
+      "chartPointSeparationMetres": 9.199760500100246e-19,
+      "artifact": "137464-phase3",
+      "faces": 64,
+      "oneUse": 0,
+      "overUse": 0,
+      "pieces": 2
+    },
+    {
+      "phaseRadians": 0.00001,
+      "chartPointSeparationMetres": 1.2266347333466993e-18,
+      "artifact": "137464-phase4",
+      "faces": 64,
+      "oneUse": 0,
+      "overUse": 0,
+      "pieces": 2
+    },
+    {
+      "phaseRadians": -0.01,
+      "chartPointSeparationMetres": 7.818293051731878e-19,
+      "artifact": "137464-phase5",
+      "faces": 64,
+      "oneUse": 0,
+      "overUse": 0,
+      "pieces": 2
+    },
+    {
+      "phaseRadians": 0.01,
+      "chartPointSeparationMetres": 7.818293051731878e-19,
+      "artifact": "137464-phase6",
+      "faces": 64,
+      "oneUse": 0,
+      "overUse": 0,
+      "pieces": 2
+    },
+    {
+      "phaseRadians": 0.4487989505128276,
+      "chartPointSeparationMetres": 2.42434975903054e-19,
+      "artifact": "137464-phase7",
+      "faces": 64,
+      "oneUse": 0,
+      "overUse": 0,
+      "pieces": 2
+    },
+    {
+      "phaseRadians": -0.4487989505128276,
+      "chartPointSeparationMetres": 4.336808689942018e-19,
+      "artifact": "137464-phase8",
+      "faces": 64,
+      "oneUse": 0,
+      "overUse": 0,
+      "pieces": 2
+    },
+    {
+      "phaseRadians": 1.5707963267948966,
+      "chartPointSeparationMetres": 4.336808689942018e-19,
+      "artifact": "137464-phase9",
+      "faces": 64,
+      "oneUse": 0,
+      "overUse": 0,
+      "pieces": 2
+    }
+  ]
+}

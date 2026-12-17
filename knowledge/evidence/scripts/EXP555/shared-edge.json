@@ -1,0 +1,52 @@
+{
+  "part": "4e9cf194",
+  "edge": 1444,
+  "vertex": 1424,
+  "sameVertex": true,
+  "rawEdgeBytes": [
+    7977,
+    8009
+  ],
+  "rawFinBytes": [
+    [
+      30098,
+      30121
+    ],
+    [
+      30121,
+      30144
+    ]
+  ],
+  "rawFinVertex": [
+    120,
+    120
+  ],
+  "finSenses": [
+    "+",
+    "-"
+  ],
+  "supportTypes": [
+    "cylinder",
+    "cylinder"
+  ],
+  "chartPoints": 20,
+  "chartLengthMetres": 0.010894145065584,
+  "chartEndGapMetres": 0.000011710797687011776,
+  "limitTypes": [
+    "T",
+    "T"
+  ],
+  "limitVertexGapMetres": [
+    0,
+    0
+  ],
+  "maximumNativeSurfaceGapMetres": 2.456802122852153e-16,
+  "fitError": "interp: singular",
+  "fitSamples": [
+    {
+      "samples": 2,
+      "identicalNeighbourCount": 1,
+      "uniqueChordParameters": 1
+    }
+  ]
+}

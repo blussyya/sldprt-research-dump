@@ -1,0 +1,167 @@
+{
+  "part": "16b47c73",
+  "rows": [
+    {
+      "face": 480,
+      "chartPoints": 6,
+      "sectionRadiusMetres": 0.005,
+      "supportUsesBlend": false,
+      "observation": [
+        {
+          "type": "cylinder",
+          "forwardRadiusErrorMetres": 2.6020852139652106e-18,
+          "reverseRadiusErrorMetres": 2.6020852139652106e-18,
+          "resetRadiusErrorMetres": 2.6020852139652106e-18,
+          "countWithinMicrometre": 6,
+          "maxContactDirectionGapMetres": 0
+        },
+        {
+          "type": "cylinder",
+          "forwardRadiusErrorMetres": 1.3877787807814457e-17,
+          "reverseRadiusErrorMetres": 1.3877787807814457e-17,
+          "resetRadiusErrorMetres": 1.3877787807814457e-17,
+          "countWithinMicrometre": 6,
+          "maxContactDirectionGapMetres": 0
+        }
+      ],
+      "spineFitErrorMetres": 1.6748619107747768e-10,
+      "surfaceFitErrorMetres": 9.589217787007998e-9,
+      "fittedSpineColumns": 20
+    },
+    {
+      "face": 769,
+      "chartPoints": 16,
+      "sectionRadiusMetres": 0.01,
+      "supportUsesBlend": true,
+      "observation": [
+        {
+          "type": "blend",
+          "forwardRadiusErrorMetres": 1.518746792217307e-8,
+          "reverseRadiusErrorMetres": 6.8976893571881526e-9,
+          "resetRadiusErrorMetres": 7.27446401727061e-12,
+          "countWithinMicrometre": 16,
+          "maxContactDirectionGapMetres": 0.0000963495418990748
+        },
+        {
+          "type": "plane",
+          "forwardRadiusErrorMetres": 1.734723475976807e-18,
+          "reverseRadiusErrorMetres": 1.734723475976807e-18,
+          "resetRadiusErrorMetres": 1.734723475976807e-18,
+          "countWithinMicrometre": 16,
+          "maxContactDirectionGapMetres": 0
+        }
+      ],
+      "spineFitErrorMetres": 1.9421435050038224e-10,
+      "surfaceFitErrorMetres": 0.0013969463343742015,
+      "fittedSpineColumns": 6375
+    },
+    {
+      "face": 763,
+      "chartPoints": 7,
+      "sectionRadiusMetres": 0.01,
+      "supportUsesBlend": true,
+      "observation": [
+        {
+          "type": "blend",
+          "forwardRadiusErrorMetres": 7.27446401727061e-12,
+          "reverseRadiusErrorMetres": 2.368188753917866e-7,
+          "resetRadiusErrorMetres": 7.274470956164514e-12,
+          "countWithinMicrometre": 7,
+          "maxContactDirectionGapMetres": 0.00027993597804724794
+        },
+        {
+          "type": "plane",
+          "forwardRadiusErrorMetres": 1.734723475976807e-18,
+          "reverseRadiusErrorMetres": 1.734723475976807e-18,
+          "resetRadiusErrorMetres": 1.734723475976807e-18,
+          "countWithinMicrometre": 7,
+          "maxContactDirectionGapMetres": 0
+        }
+      ],
+      "spineFitErrorMetres": 7.715803016809036e-10,
+      "surfaceFitErrorMetres": 0.001786759262988952,
+      "fittedSpineColumns": 6368
+    },
+    {
+      "face": 478,
+      "chartPoints": 6,
+      "sectionRadiusMetres": 0.005,
+      "supportUsesBlend": false,
+      "observation": [
+        {
+          "type": "cylinder",
+          "forwardRadiusErrorMetres": 1.3877787807814457e-17,
+          "reverseRadiusErrorMetres": 1.3877787807814457e-17,
+          "resetRadiusErrorMetres": 1.3877787807814457e-17,
+          "countWithinMicrometre": 6,
+          "maxContactDirectionGapMetres": 0
+        },
+        {
+          "type": "cylinder",
+          "forwardRadiusErrorMetres": 2.6020852139652106e-18,
+          "reverseRadiusErrorMetres": 2.6020852139652106e-18,
+          "resetRadiusErrorMetres": 2.6020852139652106e-18,
+          "countWithinMicrometre": 6,
+          "maxContactDirectionGapMetres": 0
+        }
+      ],
+      "spineFitErrorMetres": 9.029728417795458e-12,
+      "surfaceFitErrorMetres": 8.142204790603791e-9,
+      "fittedSpineColumns": 20
+    },
+    {
+      "face": 486,
+      "chartPoints": 13,
+      "sectionRadiusMetres": 0.005,
+      "supportUsesBlend": false,
+      "observation": [
+        {
+          "type": "cylinder",
+          "forwardRadiusErrorMetres": 6.938893903907228e-18,
+          "reverseRadiusErrorMetres": 6.938893903907228e-18,
+          "resetRadiusErrorMetres": 6.938893903907228e-18,
+          "countWithinMicrometre": 13,
+          "maxContactDirectionGapMetres": 0
+        },
+        {
+          "type": "cylinder",
+          "forwardRadiusErrorMetres": 7.806255641895632e-18,
+          "reverseRadiusErrorMetres": 7.806255641895632e-18,
+          "resetRadiusErrorMetres": 7.806255641895632e-18,
+          "countWithinMicrometre": 13,
+          "maxContactDirectionGapMetres": 0
+        }
+      ],
+      "spineFitErrorMetres": 7.599852203268672e-10,
+      "surfaceFitErrorMetres": 8.903035916135726e-9,
+      "fittedSpineColumns": 45
+    },
+    {
+      "face": 472,
+      "chartPoints": 6,
+      "sectionRadiusMetres": 0.005,
+      "supportUsesBlend": false,
+      "observation": [
+        {
+          "type": "cylinder",
+          "forwardRadiusErrorMetres": 1.1275702593849246e-17,
+          "reverseRadiusErrorMetres": 1.1275702593849246e-17,
+          "resetRadiusErrorMetres": 1.1275702593849246e-17,
+          "countWithinMicrometre": 6,
+          "maxContactDirectionGapMetres": 0
+        },
+        {
+          "type": "cylinder",
+          "forwardRadiusErrorMetres": 2.6020852139652106e-18,
+          "reverseRadiusErrorMetres": 2.6020852139652106e-18,
+          "resetRadiusErrorMetres": 2.6020852139652106e-18,
+          "countWithinMicrometre": 6,
+          "maxContactDirectionGapMetres": 0
+        }
+      ],
+      "spineFitErrorMetres": 9.029720891930736e-12,
+      "surfaceFitErrorMetres": 8.142204814022558e-9,
+      "fittedSpineColumns": 20
+    }
+  ]
+}

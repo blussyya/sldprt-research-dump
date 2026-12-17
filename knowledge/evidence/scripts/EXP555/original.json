@@ -1,0 +1,816 @@
+{
+  "counts": {
+    "files": 217,
+    "parsed": 207,
+    "noVertex": 52,
+    "noVertexWithTwoHLimits": 52,
+    "distinctVertices": 3167,
+    "ambiguousPartition": 7,
+    "sharedVertex": 4,
+    "sharedWithNonzeroChart": 4,
+    "sharedWithLimitsAtVertex": 4,
+    "notParsed": 3
+  },
+  "rows": [
+    {
+      "part": "0132519a",
+      "edge": 4847,
+      "vertexForm": "sharedVertex",
+      "chartPoints": 21,
+      "chartLengthMetres": 0.003182017889595266,
+      "chartEndGapMetres": 1.1569464218874545e-17,
+      "chartExtentMetres": 0.000998723909879921,
+      "limitTypes": [
+        "H",
+        "H"
+      ],
+      "limitGapMetres": 0,
+      "limitToVertexMetres": [
+        0,
+        0
+      ]
+    },
+    {
+      "part": "0132519a",
+      "edge": 4848,
+      "vertexForm": "sharedVertex",
+      "chartPoints": 21,
+      "chartLengthMetres": 0.003182017889595266,
+      "chartEndGapMetres": 1.1569464218874545e-17,
+      "chartExtentMetres": 0.000998723909879921,
+      "limitTypes": [
+        "H",
+        "H"
+      ],
+      "limitGapMetres": 0,
+      "limitToVertexMetres": [
+        0,
+        0
+      ]
+    },
+    {
+      "part": "0132519a",
+      "edge": 4850,
+      "vertexForm": "noVertex",
+      "chartPoints": 20,
+      "chartLengthMetres": 0.00313726954899359,
+      "chartEndGapMetres": 9.69739903612216e-19,
+      "chartExtentMetres": 0.0009978836700136567,
+      "limitTypes": [
+        "H",
+        "H"
+      ],
+      "limitGapMetres": 0
+    },
+    {
+      "part": "0132519a",
+      "edge": 4852,
+      "vertexForm": "noVertex",
+      "chartPoints": 20,
+      "chartLengthMetres": 0.0031372695489935904,
+      "chartEndGapMetres": 1.5636586103463756e-18,
+      "chartExtentMetres": 0.0009978836700136563,
+      "limitTypes": [
+        "H",
+        "H"
+      ],
+      "limitGapMetres": 0
+    },
+    {
+      "part": "0132519a",
+      "edge": 5101,
+      "vertexForm": "sharedVertex",
+      "chartPoints": 21,
+      "chartLengthMetres": 0.003182017889595266,
+      "chartEndGapMetres": 1.078528382205413e-17,
+      "chartExtentMetres": 0.0009987239098799218,
+      "limitTypes": [
+        "H",
+        "H"
+      ],
+      "limitGapMetres": 0,
+      "limitToVertexMetres": [
+        8.673617379884035e-19,
+        8.673617379884035e-19
+      ]
+    },
+    {
+      "part": "0132519a",
+      "edge": 5102,
+      "vertexForm": "sharedVertex",
+      "chartPoints": 21,
+      "chartLengthMetres": 0.0031820178895952656,
+      "chartEndGapMetres": 1.1588860820423371e-17,
+      "chartExtentMetres": 0.000998723909879921,
+      "limitTypes": [
+        "H",
+        "H"
+      ],
+      "limitGapMetres": 0,
+      "limitToVertexMetres": [
+        0,
+        0
+      ]
+    },
+    {
+      "part": "0132519a",
+      "edge": 5104,
+      "vertexForm": "noVertex",
+      "chartPoints": 20,
+      "chartLengthMetres": 0.003137269309109418,
+      "chartEndGapMetres": 8.81488990988557e-19,
+      "chartExtentMetres": 0.0009978755481781455,
+      "limitTypes": [
+        "H",
+        "H"
+      ],
+      "limitGapMetres": 0
+    },
+    {
+      "part": "0132519a",
+      "edge": 5106,
+      "vertexForm": "noVertex",
+      "chartPoints": 20,
+      "chartLengthMetres": 0.003137269548993591,
+      "chartEndGapMetres": 9.69739903612216e-19,
+      "chartExtentMetres": 0.0009978836700136567,
+      "limitTypes": [
+        "H",
+        "H"
+      ],
+      "limitGapMetres": 0
+    },
+    {
+      "part": "0d68d32d",
+      "edge": 1492,
+      "vertexForm": "noVertex",
+      "chartPoints": 21,
+      "chartLengthMetres": 0.022908611456204778,
+      "chartEndGapMetres": 1.0408340855860843e-17,
+      "chartExtentMetres": 0.008207816419045673,
+      "limitTypes": [
+        "H",
+        "H"
+      ],
+      "limitGapMetres": 0
+    },
+    {
+      "part": "0d68d32d",
+      "edge": 1494,
+      "vertexForm": "noVertex",
+      "chartPoints": 21,
+      "chartLengthMetres": 0.03965024805333545,
+      "chartEndGapMetres": 3.878959614448864e-18,
+      "chartExtentMetres": 0.014287743157632263,
+      "limitTypes": [
+        "H",
+        "H"
+      ],
+      "limitGapMetres": 0
+    },
+    {
+      "part": "0d68d32d",
+      "edge": 1698,
+      "vertexForm": "noVertex",
+      "chartPoints": 21,
+      "chartLengthMetres": 0.022908611456204778,
+      "chartEndGapMetres": 1.0408340855860843e-17,
+      "chartExtentMetres": 0.008207816419045673,
+      "limitTypes": [
+        "H",
+        "H"
+      ],
+      "limitGapMetres": 0
+    },
+    {
+      "part": "0d68d32d",
+      "edge": 1700,
+      "vertexForm": "noVertex",
+      "chartPoints": 21,
+      "chartLengthMetres": 0.03965024805333545,
+      "chartEndGapMetres": 3.878959614448864e-18,
+      "chartExtentMetres": 0.014287743157632263,
+      "limitTypes": [
+        "H",
+        "H"
+      ],
+      "limitGapMetres": 0
+    },
+    {
+      "part": "10459a56",
+      "edge": 6010,
+      "vertexForm": "noVertex",
+      "chartPoints": 20,
+      "chartLengthMetres": 0.009433338857600152,
+      "chartEndGapMetres": 1.5977312948339111e-9,
+      "chartExtentMetres": 0.0029991730423201144,
+      "limitTypes": [
+        "H",
+        "H"
+      ],
+      "limitGapMetres": 0
+    },
+    {
+      "part": "10459a56",
+      "edge": 6067,
+      "vertexForm": "noVertex",
+      "chartPoints": 20,
+      "chartLengthMetres": 0.009433641096466668,
+      "chartEndGapMetres": 4.46252345931806e-16,
+      "chartExtentMetres": 0.003006406244650932,
+      "limitTypes": [
+        "H",
+        "H"
+      ],
+      "limitGapMetres": 0
+    },
+    {
+      "part": "316fc38a",
+      "edge": 361,
+      "vertexForm": "noVertex",
+      "chartPoints": 22,
+      "chartLengthMetres": 0.039850324415521124,
+      "chartEndGapMetres": 3.5804289117824333e-17,
+      "chartExtentMetres": 0.01296885684843302,
+      "limitTypes": [
+        "H",
+        "H"
+      ],
+      "limitGapMetres": 0
+    },
+    {
+      "part": "316fc38a",
+      "edge": 362,
+      "vertexForm": "noVertex",
+      "chartPoints": 21,
+      "chartLengthMetres": 0.04201984844613439,
+      "chartEndGapMetres": 1.0551910960100404e-17,
+      "chartExtentMetres": 0.013638997857552048,
+      "limitTypes": [
+        "H",
+        "H"
+      ],
+      "limitGapMetres": 0
+    },
+    {
+      "part": "316fc38a",
+      "edge": 856,
+      "vertexForm": "noVertex",
+      "chartPoints": 20,
+      "chartLengthMetres": 0.007817558339703051,
+      "chartEndGapMetres": 3.469446951953614e-18,
+      "chartExtentMetres": 0.002496536993698131,
+      "limitTypes": [
+        "H",
+        "H"
+      ],
+      "limitGapMetres": 0
+    },
+    {
+      "part": "316fc38a",
+      "edge": 860,
+      "vertexForm": "noVertex",
+      "chartPoints": 21,
+      "chartLengthMetres": 0.021479756844473126,
+      "chartEndGapMetres": 5.051591013050332e-17,
+      "chartExtentMetres": 0.007051387177267993,
+      "limitTypes": [
+        "H",
+        "H"
+      ],
+      "limitGapMetres": 0
+    },
+    {
+      "part": "316fc38a",
+      "edge": 861,
+      "vertexForm": "noVertex",
+      "chartPoints": 20,
+      "chartLengthMetres": 0.007817558339703054,
+      "chartEndGapMetres": 7.757919228897728e-18,
+      "chartExtentMetres": 0.002496536993698134,
+      "limitTypes": [
+        "H",
+        "H"
+      ],
+      "limitGapMetres": 0
+    },
+    {
+      "part": "316fc38a",
+      "edge": 865,
+      "vertexForm": "noVertex",
+      "chartPoints": 22,
+      "chartLengthMetres": 0.02149170639172089,
+      "chartEndGapMetres": 1.8111044797400594e-17,
+      "chartExtentMetres": 0.007055162813371416,
+      "limitTypes": [
+        "H",
+        "H"
+      ],
+      "limitGapMetres": 0
+    },
+    {
+      "part": "316fc38a",
+      "edge": 866,
+      "vertexForm": "noVertex",
+      "chartPoints": 20,
+      "chartLengthMetres": 0.007200809690157314,
+      "chartEndGapMetres": 1.0500828707059862e-17,
+      "chartExtentMetres": 0.002302358877582085,
+      "limitTypes": [
+        "H",
+        "H"
+      ],
+      "limitGapMetres": 0
+    },
+    {
+      "part": "3c4752f1",
+      "edge": 1838,
+      "vertexForm": "noVertex",
+      "chartPoints": 20,
+      "chartLengthMetres": 0.006099100322585777,
+      "chartEndGapMetres": 4.1285768025894414e-19,
+      "chartExtentMetres": 0.0019472057499293764,
+      "limitTypes": [
+        "H",
+        "H"
+      ],
+      "limitGapMetres": 0
+    },
+    {
+      "part": "6ff6c243",
+      "edge": 250,
+      "vertexForm": "noVertex",
+      "chartPoints": 20,
+      "chartLengthMetres": 0.012552080444483226,
+      "chartEndGapMetres": 4.610468288018604e-19,
+      "chartExtentMetres": 0.003991265799607428,
+      "limitTypes": [
+        "H",
+        "H"
+      ],
+      "limitGapMetres": 0
+    },
+    {
+      "part": "72454b26",
+      "edge": 1556,
+      "vertexForm": "noVertex",
+      "chartPoints": 20,
+      "chartLengthMetres": 0.014954228461863048,
+      "chartEndGapMetres": 0,
+      "chartExtentMetres": 0.004751408917591949,
+      "limitTypes": [
+        "H",
+        "H"
+      ],
+      "limitGapMetres": 0
+    },
+    {
+      "part": "72454b26",
+      "edge": 1557,
+      "vertexForm": "noVertex",
+      "chartPoints": 20,
+      "chartLengthMetres": 0.015029620797060213,
+      "chartEndGapMetres": 1.3877787807814457e-17,
+      "chartExtentMetres": 0.004747839290169087,
+      "limitTypes": [
+        "H",
+        "H"
+      ],
+      "limitGapMetres": 0
+    },
+    {
+      "part": "72454b26",
+      "edge": 1558,
+      "vertexForm": "noVertex",
+      "chartPoints": 20,
+      "chartLengthMetres": 0.014954228461863048,
+      "chartEndGapMetres": 0,
+      "chartExtentMetres": 0.004751408917591949,
+      "limitTypes": [
+        "H",
+        "H"
+      ],
+      "limitGapMetres": 0
+    },
+    {
+      "part": "72454b26",
+      "edge": 1559,
+      "vertexForm": "noVertex",
+      "chartPoints": 20,
+      "chartLengthMetres": 0.015029620797060213,
+      "chartEndGapMetres": 1.3877787807814457e-17,
+      "chartExtentMetres": 0.004747839290169087,
+      "limitTypes": [
+        "H",
+        "H"
+      ],
+      "limitGapMetres": 0
+    },
+    {
+      "part": "82981f2a",
+      "edge": 361,
+      "vertexForm": "noVertex",
+      "chartPoints": 22,
+      "chartLengthMetres": 0.039850324415521124,
+      "chartEndGapMetres": 3.5804289117824333e-17,
+      "chartExtentMetres": 0.01296885684843302,
+      "limitTypes": [
+        "H",
+        "H"
+      ],
+      "limitGapMetres": 0
+    },
+    {
+      "part": "82981f2a",
+      "edge": 362,
+      "vertexForm": "noVertex",
+      "chartPoints": 21,
+      "chartLengthMetres": 0.04201984844613439,
+      "chartEndGapMetres": 1.0551910960100404e-17,
+      "chartExtentMetres": 0.013638997857552048,
+      "limitTypes": [
+        "H",
+        "H"
+      ],
+      "limitGapMetres": 0
+    },
+    {
+      "part": "82981f2a",
+      "edge": 856,
+      "vertexForm": "noVertex",
+      "chartPoints": 20,
+      "chartLengthMetres": 0.007817558339703051,
+      "chartEndGapMetres": 3.469446951953614e-18,
+      "chartExtentMetres": 0.002496536993698131,
+      "limitTypes": [
+        "H",
+        "H"
+      ],
+      "limitGapMetres": 0
+    },
+    {
+      "part": "82981f2a",
+      "edge": 860,
+      "vertexForm": "noVertex",
+      "chartPoints": 21,
+      "chartLengthMetres": 0.021479756844473126,
+      "chartEndGapMetres": 5.051591013050332e-17,
+      "chartExtentMetres": 0.007051387177267993,
+      "limitTypes": [
+        "H",
+        "H"
+      ],
+      "limitGapMetres": 0
+    },
+    {
+      "part": "82981f2a",
+      "edge": 861,
+      "vertexForm": "noVertex",
+      "chartPoints": 20,
+      "chartLengthMetres": 0.007817558339703054,
+      "chartEndGapMetres": 7.757919228897728e-18,
+      "chartExtentMetres": 0.002496536993698134,
+      "limitTypes": [
+        "H",
+        "H"
+      ],
+      "limitGapMetres": 0
+    },
+    {
+      "part": "82981f2a",
+      "edge": 865,
+      "vertexForm": "noVertex",
+      "chartPoints": 22,
+      "chartLengthMetres": 0.02149170639172089,
+      "chartEndGapMetres": 1.8111044797400594e-17,
+      "chartExtentMetres": 0.007055162813371416,
+      "limitTypes": [
+        "H",
+        "H"
+      ],
+      "limitGapMetres": 0
+    },
+    {
+      "part": "82981f2a",
+      "edge": 866,
+      "vertexForm": "noVertex",
+      "chartPoints": 20,
+      "chartLengthMetres": 0.007200809690157314,
+      "chartEndGapMetres": 1.0500828707059862e-17,
+      "chartExtentMetres": 0.002302358877582085,
+      "limitTypes": [
+        "H",
+        "H"
+      ],
+      "limitGapMetres": 0
+    },
+    {
+      "part": "d2515121",
+      "edge": 21772,
+      "vertexForm": "noVertex",
+      "chartPoints": 21,
+      "chartLengthMetres": 0.0036940698816982464,
+      "chartEndGapMetres": 0,
+      "chartExtentMetres": 0.0013469879358020004,
+      "limitTypes": [
+        "H",
+        "H"
+      ],
+      "limitGapMetres": 0
+    },
+    {
+      "part": "d2515121",
+      "edge": 21786,
+      "vertexForm": "noVertex",
+      "chartPoints": 23,
+      "chartLengthMetres": 0.0016316427574124253,
+      "chartEndGapMetres": 0,
+      "chartExtentMetres": 0.0006889320675959942,
+      "limitTypes": [
+        "H",
+        "H"
+      ],
+      "limitGapMetres": 0
+    },
+    {
+      "part": "d2515121",
+      "edge": 21802,
+      "vertexForm": "noVertex",
+      "chartPoints": 23,
+      "chartLengthMetres": 0.0016316427574124342,
+      "chartEndGapMetres": 0,
+      "chartExtentMetres": 0.0006889320675960046,
+      "limitTypes": [
+        "H",
+        "H"
+      ],
+      "limitGapMetres": 0
+    },
+    {
+      "part": "d2515121",
+      "edge": 21864,
+      "vertexForm": "noVertex",
+      "chartPoints": 21,
+      "chartLengthMetres": 0.003694069881697792,
+      "chartEndGapMetres": 0,
+      "chartExtentMetres": 0.0013469879358019997,
+      "limitTypes": [
+        "H",
+        "H"
+      ],
+      "limitGapMetres": 0
+    },
+    {
+      "part": "f666f342",
+      "edge": 955,
+      "vertexForm": "noVertex",
+      "chartPoints": 20,
+      "chartLengthMetres": 0.012971288545897021,
+      "chartEndGapMetres": 1.754607624703595e-16,
+      "chartExtentMetres": 0.004114596162725881,
+      "limitTypes": [
+        "H",
+        "H"
+      ],
+      "limitGapMetres": 0
+    },
+    {
+      "part": "f666f342",
+      "edge": 1005,
+      "vertexForm": "noVertex",
+      "chartPoints": 20,
+      "chartLengthMetres": 0.006970594279359069,
+      "chartEndGapMetres": 3.274218758650567e-17,
+      "chartExtentMetres": 0.002199074470867469,
+      "limitTypes": [
+        "H",
+        "H"
+      ],
+      "limitGapMetres": 0
+    },
+    {
+      "part": "f666f342",
+      "edge": 1240,
+      "vertexForm": "noVertex",
+      "chartPoints": 21,
+      "chartLengthMetres": 0.011174291518268703,
+      "chartEndGapMetres": 6.939740885162004e-18,
+      "chartExtentMetres": 0.0035473999752336236,
+      "limitTypes": [
+        "H",
+        "H"
+      ],
+      "limitGapMetres": 0
+    },
+    {
+      "part": "f666f342",
+      "edge": 1241,
+      "vertexForm": "noVertex",
+      "chartPoints": 21,
+      "chartLengthMetres": 0.01118347206421777,
+      "chartEndGapMetres": 1.551621725782134e-17,
+      "chartExtentMetres": 0.003541491042630197,
+      "limitTypes": [
+        "H",
+        "H"
+      ],
+      "limitGapMetres": 0
+    },
+    {
+      "part": "f666f342",
+      "edge": 1464,
+      "vertexForm": "noVertex",
+      "chartPoints": 21,
+      "chartLengthMetres": 0.013069826958523979,
+      "chartEndGapMetres": 8.29963667627602e-18,
+      "chartExtentMetres": 0.004155323086098886,
+      "limitTypes": [
+        "H",
+        "H"
+      ],
+      "limitGapMetres": 0
+    },
+    {
+      "part": "f666f342",
+      "edge": 1569,
+      "vertexForm": "noVertex",
+      "chartPoints": 20,
+      "chartLengthMetres": 0.007817558361677069,
+      "chartEndGapMetres": 1.3877787807814457e-17,
+      "chartExtentMetres": 0.002496536992232385,
+      "limitTypes": [
+        "H",
+        "H"
+      ],
+      "limitGapMetres": 0
+    },
+    {
+      "part": "f666f342",
+      "edge": 1587,
+      "vertexForm": "noVertex",
+      "chartPoints": 20,
+      "chartLengthMetres": 0.017845540988460924,
+      "chartEndGapMetres": 4.1700293169030186e-17,
+      "chartExtentMetres": 0.0057058832391006205,
+      "limitTypes": [
+        "H",
+        "H"
+      ],
+      "limitGapMetres": 0
+    },
+    {
+      "part": "f666f342",
+      "edge": 1610,
+      "vertexForm": "noVertex",
+      "chartPoints": 20,
+      "chartLengthMetres": 0.007200817792504916,
+      "chartEndGapMetres": 2.7955422794293535e-17,
+      "chartExtentMetres": 0.0023023640614578088,
+      "limitTypes": [
+        "H",
+        "H"
+      ],
+      "limitGapMetres": 0
+    },
+    {
+      "part": "f666f342",
+      "edge": 7245,
+      "vertexForm": "noVertex",
+      "chartPoints": 21,
+      "chartLengthMetres": 0.015942247997795565,
+      "chartEndGapMetres": 2.849069596282615e-16,
+      "chartExtentMetres": 0.005092932803688503,
+      "limitTypes": [
+        "H",
+        "H"
+      ],
+      "limitGapMetres": 0
+    },
+    {
+      "part": "f666f342",
+      "edge": 7422,
+      "vertexForm": "noVertex",
+      "chartPoints": 21,
+      "chartLengthMetres": 0.009622706719441602,
+      "chartEndGapMetres": 4.728973622775055e-15,
+      "chartExtentMetres": 0.0030499733940335663,
+      "limitTypes": [
+        "H",
+        "H"
+      ],
+      "limitGapMetres": 0
+    },
+    {
+      "part": "f666f342",
+      "edge": 10990,
+      "vertexForm": "noVertex",
+      "chartPoints": 20,
+      "chartLengthMetres": 0.006970594279359069,
+      "chartEndGapMetres": 3.274218758650567e-17,
+      "chartExtentMetres": 0.002199074470867469,
+      "limitTypes": [
+        "H",
+        "H"
+      ],
+      "limitGapMetres": 0
+    },
+    {
+      "part": "f666f342",
+      "edge": 11281,
+      "vertexForm": "noVertex",
+      "chartPoints": 21,
+      "chartLengthMetres": 0.011174291518268703,
+      "chartEndGapMetres": 6.939740885162004e-18,
+      "chartExtentMetres": 0.0035473999752336236,
+      "limitTypes": [
+        "H",
+        "H"
+      ],
+      "limitGapMetres": 0
+    },
+    {
+      "part": "f666f342",
+      "edge": 11282,
+      "vertexForm": "noVertex",
+      "chartPoints": 21,
+      "chartLengthMetres": 0.013069826958523979,
+      "chartEndGapMetres": 8.29963667627602e-18,
+      "chartExtentMetres": 0.004155323086098886,
+      "limitTypes": [
+        "H",
+        "H"
+      ],
+      "limitGapMetres": 0
+    },
+    {
+      "part": "f666f342",
+      "edge": 11421,
+      "vertexForm": "noVertex",
+      "chartPoints": 20,
+      "chartLengthMetres": 0.012971288545897021,
+      "chartEndGapMetres": 1.754607624703595e-16,
+      "chartExtentMetres": 0.004114596162725881,
+      "limitTypes": [
+        "H",
+        "H"
+      ],
+      "limitGapMetres": 0
+    },
+    {
+      "part": "f666f342",
+      "edge": 11422,
+      "vertexForm": "noVertex",
+      "chartPoints": 21,
+      "chartLengthMetres": 0.01118347206421777,
+      "chartEndGapMetres": 1.551621725782134e-17,
+      "chartExtentMetres": 0.003541491042630197,
+      "limitTypes": [
+        "H",
+        "H"
+      ],
+      "limitGapMetres": 0
+    },
+    {
+      "part": "f666f342",
+      "edge": 11637,
+      "vertexForm": "noVertex",
+      "chartPoints": 20,
+      "chartLengthMetres": 0.007817558361677069,
+      "chartEndGapMetres": 1.3877787807814457e-17,
+      "chartExtentMetres": 0.002496536992232385,
+      "limitTypes": [
+        "H",
+        "H"
+      ],
+      "limitGapMetres": 0
+    },
+    {
+      "part": "f666f342",
+      "edge": 11873,
+      "vertexForm": "noVertex",
+      "chartPoints": 21,
+      "chartLengthMetres": 0.015942247997795565,
+      "chartEndGapMetres": 2.849069596282615e-16,
+      "chartExtentMetres": 0.005092932803688503,
+      "limitTypes": [
+        "H",
+        "H"
+      ],
+      "limitGapMetres": 0
+    },
+    {
+      "part": "f666f342",
+      "edge": 11874,
+      "vertexForm": "noVertex",
+      "chartPoints": 21,
+      "chartLengthMetres": 0.009622706719441602,
+      "chartEndGapMetres": 4.728973622775055e-15,
+      "chartExtentMetres": 0.0030499733940335663,
+      "limitTypes": [
+        "H",
+        "H"
+      ],
+      "limitGapMetres": 0
+    }
+  ]
+}

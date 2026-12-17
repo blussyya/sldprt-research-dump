@@ -1,0 +1,58 @@
+{
+  "case": "108008",
+  "sha": "ce779048",
+  "nativeFace": 2107,
+  "radiusMetres": 0.0020000000000000287,
+  "nativeLoopSizes": [
+    4
+  ],
+  "maxResolvedFitMetres": 2.6739325982713473e-9,
+  "endpointAngularOffsetsRadians": [
+    1.639127722441442e-7,
+    1.639127722441442e-7
+  ],
+  "cases": [
+    {
+      "angularTestRadians": 1e-7,
+      "artifact": "108008-tol0",
+      "error": "split: face 2107 chain does not end on a cut line"
+    },
+    {
+      "angularTestRadians": 1.6e-7,
+      "artifact": "108008-tol1",
+      "error": "split: face 2107 chain does not end on a cut line"
+    },
+    {
+      "angularTestRadians": 1.64e-7,
+      "artifact": "108008-tol2",
+      "faces": 435,
+      "oneUse": 0,
+      "overUse": 0,
+      "pieces": 2
+    },
+    {
+      "angularTestRadians": 2e-7,
+      "artifact": "108008-tol3",
+      "faces": 435,
+      "oneUse": 0,
+      "overUse": 0,
+      "pieces": 2
+    },
+    {
+      "angularTestRadians": 0.000001,
+      "artifact": "108008-tol4",
+      "faces": 435,
+      "oneUse": 0,
+      "overUse": 0,
+      "pieces": 2
+    },
+    {
+      "angularTestRadians": 0.00001,
+      "artifact": "108008-tol5",
+      "faces": 435,
+      "oneUse": 0,
+      "overUse": 0,
+      "pieces": 2
+    }
+  ]
+}
