@@ -1,0 +1,73 @@
+{
+  "byCode": {
+    "10000": {
+      "sameLayoutAsFixedReader": 1
+    },
+    "11000": {
+      "sameLayoutAsFixedReader": 2
+    },
+    "12000": {
+      "bytes": 2522,
+      "flagged": 12,
+      "flaggedPredecessorLater": 0,
+      "flaggedReciprocal": 1,
+      "flaggedSuccessorImmediatelyLater": 3,
+      "flaggedSuccessorSelfOrEarlier": 9,
+      "inlineDeclarations": 0,
+      "lists": 1,
+      "nonreciprocalUnflagged": 0,
+      "rows": 20,
+      "sameLayoutAsFixedReader": 2,
+      "twoHandlesWithHeader3": 0,
+      "variableWidthRows": 0
+    },
+    "13000": {
+      "bytes": 9078,
+      "flagged": 18,
+      "flaggedPredecessorLater": 0,
+      "flaggedReciprocal": 3,
+      "flaggedSuccessorImmediatelyLater": 0,
+      "flaggedSuccessorSelfOrEarlier": 18,
+      "inlineDeclarations": 0,
+      "lists": 3,
+      "nonreciprocalUnflagged": 0,
+      "rows": 72,
+      "twoHandlesWithHeader3": 18,
+      "variableWidthRows": 0
+    },
+    "15000": {
+      "sameLayoutAsFixedReader": 3
+    },
+    "16000": {
+      "bytes": 2414,
+      "flagged": 4,
+      "flaggedPredecessorLater": 0,
+      "flaggedReciprocal": 0,
+      "flaggedSuccessorImmediatelyLater": 3,
+      "flaggedSuccessorSelfOrEarlier": 1,
+      "inlineDeclarations": 1,
+      "lists": 2,
+      "nonreciprocalUnflagged": 0,
+      "rows": 19,
+      "sameLayoutAsFixedReader": 8,
+      "twoHandlesWithHeader3": 0,
+      "variableWidthRows": 1
+    }
+  },
+  "rangesSHA256": "23d51253a7023a3a063871b738e305c447e079dc8b433b3adc9339629fea7092",
+  "totals": {
+    "bytes": 14014,
+    "flagged": 34,
+    "flaggedPredecessorLater": 0,
+    "flaggedReciprocal": 4,
+    "flaggedSuccessorImmediatelyLater": 6,
+    "flaggedSuccessorSelfOrEarlier": 28,
+    "inlineDeclarations": 1,
+    "lists": 6,
+    "nonreciprocalUnflagged": 0,
+    "rows": 111,
+    "sameLayoutAsFixedReader": 16,
+    "twoHandlesWithHeader3": 18,
+    "variableWidthRows": 1
+  }
+}
