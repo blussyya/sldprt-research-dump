@@ -78,6 +78,13 @@ shows that aggregating vertices within a sketch cannot choose between states 210
 in `c7f9f188`. Check the embedded topology identities or independent state selectors rather
 than borrowing a final vertex or inferring a state from loop geometry alone.
 
+[EXP-718](evidence/2026-12-17_v0.5-EXP718.md) compares the literal FIN start, traversal and
+coordinate bits after complete trim matching. It narrows three of 30 competing scopes, including
+the two ambiguous vertices in `c7f9f188`: state 2105 copies the embedded coordinate bits and 2150
+differs in one component. Embedded vertex IDs did not map directly, and no copied attribute
+selects that scope. Use exact ordered geometry as a witness where it distinguishes a state,
+not as a general rule. The remaining scopes need curve-parameter or archive state evidence.
+
 These results do not verify conversion without a display mesh on arbitrary parts. Use existing same-configuration SolidWorks exports first. STEP can test solid geometry, but it cannot establish the sequence of SolidWorks' display triangles. No assembly results are included.
 
 

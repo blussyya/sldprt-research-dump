@@ -1,0 +1,73 @@
+{
+  "counts": {
+    "withNativeCheck": 512,
+    "withExactLoop": 512,
+    "oneEmbeddedVertexAtPoint": 512,
+    "shiftedControl": 0,
+    "embeddedIndexAgrees": 0,
+    "embeddedNodeIDAgrees": 0,
+    "embeddedOneOffsetNodeIDAgrees": 0,
+    "ambiguousNativeNodeID": 2,
+    "embeddedIDSelectsOne": 0
+  },
+  "ambiguous": [
+    [
+      "c7f9f188",
+      7,
+      10000,
+      29684,
+      36849,
+      22,
+      24,
+      [
+        [
+          "main",
+          2105,
+          79,
+          2,
+          2117,
+          201,
+          true
+        ],
+        [
+          "main",
+          2150,
+          79,
+          2,
+          2196,
+          22,
+          true
+        ]
+      ]
+    ],
+    [
+      "c7f9f188",
+      7,
+      10000,
+      30218,
+      36849,
+      26,
+      21,
+      [
+        [
+          "main",
+          2105,
+          79,
+          2,
+          2161,
+          209,
+          true
+        ],
+        [
+          "main",
+          2150,
+          79,
+          2,
+          2194,
+          25,
+          true
+        ]
+      ]
+    ]
+  ]
+}
