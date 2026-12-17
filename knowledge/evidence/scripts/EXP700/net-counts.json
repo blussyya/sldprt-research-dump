@@ -1,0 +1,62 @@
+{
+  "byRelease": [
+    [
+      5000,
+      2,
+      108
+    ],
+    [
+      6000,
+      2,
+      246
+    ],
+    [
+      7000,
+      2,
+      108
+    ],
+    [
+      8000,
+      2,
+      84
+    ],
+    [
+      9000,
+      2,
+      354
+    ],
+    [
+      10000,
+      2,
+      160
+    ],
+    [
+      11000,
+      2,
+      186
+    ],
+    [
+      13000,
+      3,
+      44
+    ],
+    [
+      14000,
+      3,
+      12
+    ]
+  ],
+  "counts": {
+    "blocks": 1302,
+    "bothClockMatches": 426,
+    "equalsFeatureCreation": 362,
+    "equalsFeatureLastChange": 1302,
+    "equalsFileRelease": 660,
+    "identicalLinkMetadata": 648,
+    "matchesSaveHistory": 1302,
+    "mixedClockMatches": 0,
+    "neitherClockMatches": 225,
+    "shiftedWordMatchesLastChange": 0,
+    "sourceClockMatches": 852
+  }
+}
