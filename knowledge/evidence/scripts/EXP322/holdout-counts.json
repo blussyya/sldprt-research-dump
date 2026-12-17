@@ -1,0 +1,64 @@
+{
+  "byCode": {
+    "11000": {
+      "compatibleCurveStructure": 31,
+      "fitWithNoDistinctControlToCheck": 3,
+      "matchedNativeRecords": 56,
+      "matchesAfterRigidFit": 28,
+      "matchesWithRawKnotValues": 28,
+      "perturbedWithheldRejected": 56,
+      "storedArrays": 31,
+      "storedFrameMatches": 26
+    }
+  },
+  "maxWithheldMetres": 5.204170427930421e-18,
+  "rangesSHA256": "16157d18f6693ebc3c014af1b05c86b3a433bf12ee2c9c9810cf4766cbcb3297",
+  "totals": {
+    "compatibleCurveStructure": 31,
+    "files": 5,
+    "filesWithNativeCurves": 5,
+    "fitWithNoDistinctControlToCheck": 3,
+    "matchedNativeRecords": 56,
+    "matchesAfterRigidFit": 28,
+    "matchesWithRawKnotValues": 28,
+    "nativeCandidates": 340,
+    "perturbedWithheldRejected": 56,
+    "storedArrays": 31,
+    "storedFrameMatches": 26
+  },
+  "withoutVerifiedFit": [
+    [
+      "73d4d3bb",
+      8,
+      11000,
+      153153,
+      2,
+      3,
+      true,
+      true,
+      true
+    ],
+    [
+      "7690cc18",
+      8,
+      11000,
+      157955,
+      2,
+      3,
+      true,
+      true,
+      true
+    ],
+    [
+      "f7620cb2",
+      8,
+      11000,
+      147690,
+      2,
+      3,
+      true,
+      true,
+      true
+    ]
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "byCode": {
+    "11000": {
+      "compatibleCurveStructure": 4,
+      "fitWithNoDistinctControlToCheck": 0,
+      "matchedNativeRecords": 16,
+      "matchesAfterRigidFit": 2,
+      "matchesWithRawKnotValues": 2,
+      "perturbedWithheldRejected": 16,
+      "storedArrays": 7,
+      "storedFrameMatches": 2
+    },
+    "14000": {
+      "compatibleCurveStructure": 314,
+      "fitWithNoDistinctControlToCheck": 0,
+      "matchedNativeRecords": 933,
+      "matchesAfterRigidFit": 311,
+      "matchesWithRawKnotValues": 311,
+      "perturbedWithheldRejected": 933,
+      "storedArrays": 314,
+      "storedFrameMatches": 314
+    },
+    "15000": {
+      "compatibleCurveStructure": 82,
+      "fitWithNoDistinctControlToCheck": 0,
+      "matchedNativeRecords": 208,
+      "matchesAfterRigidFit": 82,
+      "matchesWithRawKnotValues": 82,
+      "perturbedWithheldRejected": 208,
+      "storedArrays": 82,
+      "storedFrameMatches": 0
+    },
+    "16000": {
+      "compatibleCurveStructure": 5,
+      "fitWithNoDistinctControlToCheck": 0,
+      "matchedNativeRecords": 8,
+      "matchesAfterRigidFit": 4,
+      "matchesWithRawKnotValues": 4,
+      "perturbedWithheldRejected": 8,
+      "storedArrays": 5,
+      "storedFrameMatches": 3
+    }
+  },
+  "maxWithheldMetres": 1.8294779011826053e-15,
+  "rangesSHA256": "38049dd4ed770a5491d5424e9252fc868e9cfa45797e3765ee6f3b434907aa67",
+  "totals": {
+    "compatibleCurveStructure": 405,
+    "files": 6,
+    "filesWithNativeCurves": 6,
+    "fitWithNoDistinctControlToCheck": 0,
+    "matchedNativeRecords": 1165,
+    "matchesAfterRigidFit": 399,
+    "matchesWithRawKnotValues": 399,
+    "nativeCandidates": 1215,
+    "perturbedWithheldRejected": 1165,
+    "storedArrays": 408,
+    "storedFrameMatches": 319
+  },
+  "withoutVerifiedFit": [
+    [
+      "06b5063b",
+      8,
+      11000,
+      79438,
+      5,
+      6,
+      true,
+      false,
+      false
+    ],
+    [
+      "06b5063b",
+      8,
+      11000,
+      81452,
+      5,
+      6,
+      true,
+      false,
+      false
+    ],
+    [
+      "15567d51",
+      7,
+      11000,
+      255113,
+      3,
+      2299,
+      false,
+      false,
+      false
+    ],
+    [
+      "15567d51",
+      7,
+      11000,
+      537176,
+      3,
+      2299,
+      false,
+      false,
+      false
+    ],
+    [
+      "15567d51",
+      7,
+      11000,
+      675037,
+      3,
+      2299,
+      false,
+      false,
+      false
+    ],
+    [
+      "2f121983",
+      9,
+      16000,
+      345137,
+      3,
+      4,
+      true,
+      false,
+      false
+    ],
+    [
+      "86514282",
+      9,
+      14000,
+      292285,
+      3,
+      4,
+      true,
+      true,
+      false
+    ],
+    [
+      "86514282",
+      9,
+      14000,
+      436665,
+      3,
+      4,
+      true,
+      true,
+      false
+    ],
+    [
+      "86514282",
+      9,
+      14000,
+      437145,
+      3,
+      4,
+      true,
+      true,
+      false
+    ]
+  ]
+}
