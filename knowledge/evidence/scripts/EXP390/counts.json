@@ -1,0 +1,69 @@
+{
+  "byCode": {
+    "3400": {
+      "faces": 13
+    },
+    "4400": {
+      "faces": 13,
+      "leadingWords": 13,
+      "earlierWord": 13,
+      "uniqueOwner": 13,
+      "matchingId": 0,
+      "candidateIsNativeId": 0,
+      "completeBoundary": 13,
+      "completeBoundaryMatches": 0,
+      "shiftedCompared-2": 13,
+      "shiftedMatches-2": 0,
+      "shiftedCompared2": 2,
+      "shiftedMatches2": 0
+    },
+    "4700": {
+      "faces": 174,
+      "leadingWords": 159,
+      "earlierWord": 159,
+      "uniqueOwner": 145,
+      "matchingId": 0,
+      "candidateIsNativeId": 0,
+      "completeBoundary": 145,
+      "completeBoundaryMatches": 0,
+      "shiftedCompared-2": 145,
+      "shiftedMatches-2": 0,
+      "shiftedCompared2": 145,
+      "shiftedMatches2": 0,
+      "tooFewKnownEdges": 14
+    },
+    "6000": {
+      "faces": 1380,
+      "leadingWords": 1380,
+      "code6000": 1380,
+      "ambiguousOwner": 654,
+      "tooFewKnownEdges": 227,
+      "uniqueOwner": 499,
+      "matchingId": 466,
+      "candidateIsNativeId": 469,
+      "completeBoundary": 473,
+      "completeBoundaryMatches": 455,
+      "shiftedCompared-2": 499,
+      "shiftedMatches-2": 0,
+      "shiftedCompared2": 1,
+      "shiftedMatches2": 0
+    },
+    "7000": {
+      "faces": 118,
+      "leadingWords": 118,
+      "shortTail": 92,
+      "uniqueOwner": 118,
+      "matchingId": 118,
+      "candidateIsNativeId": 118,
+      "completeBoundary": 118,
+      "completeBoundaryMatches": 118,
+      "shiftedCompared-2": 118,
+      "shiftedMatches-2": 0,
+      "shiftedCompared2": 2,
+      "shiftedMatches2": 0,
+      "appearanceThenTail": 1,
+      "longTail": 25
+    }
+  },
+  "rangesSHA256": "5eece1b68b954b6cbc4f0cc06647f53012116e51811410b9d65ffbc1c47201cd"
+}
