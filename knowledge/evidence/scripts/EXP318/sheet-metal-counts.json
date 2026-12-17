@@ -1,0 +1,74 @@
+{
+  "byCode": {
+    "16000": {
+      "anchorLinks": 587,
+      "hasAnyExactNodeWitness": 2462,
+      "otherWithKnownId": 657,
+      "repeatedLinks": 2462,
+      "reportedBytes": 29544,
+      "shiftedIdMinusOne": 0,
+      "shiftedIdPlusOne": 0,
+      "shiftedSecondMinusOne": 0,
+      "shiftedSecondPlusOne": 0,
+      "shiftedStart": 0,
+      "storedSecondExact": 1047,
+      "streamsWithMatches": 5,
+      "witnessPairs": 5,
+      "witnessPairsWithExactNodeSecond": 5
+    }
+  },
+  "rangesSHA256": "3d8574b9942c7d7df1eb138dec903a6af80a67a3c9e16eb8edc7b151cbfdfe21",
+  "streams": [
+    [
+      "16cf9b74",
+      9,
+      16000,
+      462,
+      171
+    ],
+    [
+      "49282cec",
+      9,
+      16000,
+      443,
+      194
+    ],
+    [
+      "4e624b14",
+      9,
+      16000,
+      920,
+      163
+    ],
+    [
+      "584c64c0",
+      9,
+      16000,
+      52,
+      38
+    ],
+    [
+      "f6e650c0",
+      9,
+      16000,
+      585,
+      481
+    ]
+  ],
+  "totals": {
+    "anchorLinks": 587,
+    "hasAnyExactNodeWitness": 2462,
+    "otherWithKnownId": 657,
+    "repeatedLinks": 2462,
+    "reportedBytes": 29544,
+    "shiftedIdMinusOne": 0,
+    "shiftedIdPlusOne": 0,
+    "shiftedSecondMinusOne": 0,
+    "shiftedSecondPlusOne": 0,
+    "shiftedStart": 0,
+    "storedSecondExact": 1047,
+    "streamsWithMatches": 5,
+    "witnessPairs": 5,
+    "witnessPairsWithExactNodeSecond": 5
+  }
+}
