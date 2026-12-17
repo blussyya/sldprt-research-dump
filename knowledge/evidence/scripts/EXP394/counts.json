@@ -1,0 +1,43 @@
+{
+  "byCode": {
+    "3400": {
+      "bytes": 144,
+      "onlyPrefixCopied": 2,
+      "prefix": 2,
+      "samePrefixOtherArchive": 2,
+      "shiftedPrefix": 0
+    },
+    "4400": {
+      "bytes": 124,
+      "onlyPrefixCopied": 2,
+      "prefix": 2,
+      "samePrefixOtherArchive": 2,
+      "shiftedPrefix": 0
+    },
+    "4700": {
+      "bytes": 1794,
+      "crossesPriorRange": 1,
+      "onlyPrefixCopied": 27,
+      "prefix": 29,
+      "samePrefixOtherArchive": 27,
+      "shiftedPrefix": 0
+    },
+    "6000": {
+      "appearance": 3,
+      "bytes": 1731,
+      "prefix": 3,
+      "samePrefixOtherArchive": 3,
+      "shiftedPrefix": 0,
+      "tail": 3
+    },
+    "7000": {
+      "appearance": 3,
+      "bytes": 2897,
+      "prefix": 3,
+      "samePrefixOtherArchive": 3,
+      "shiftedPrefix": 0,
+      "tail": 3
+    }
+  },
+  "rangesSHA256": "d2aa3c6b6708938151e779c53ddc2f308d1f42585ea3aeb5cdf653196028ec94"
+}
