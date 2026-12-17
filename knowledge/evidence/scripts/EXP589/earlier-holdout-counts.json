@@ -1,0 +1,112 @@
+{
+  "byCode": {
+    "9000": {
+      "addedRows": 128,
+      "addedRowsD": 128,
+      "boundedTails": 55,
+      "differentFooter": 54,
+      "firstHandleAt-2": 0,
+      "firstHandleAt2": 0,
+      "headersD": 7345,
+      "headersRD": 140,
+      "newPairOutsideEarlierSelector": 128,
+      "noTwoInEitherCandidateWord": 28,
+      "pmiAt-2": 0,
+      "pmiAt2": 0,
+      "pmiCandidates": 0,
+      "pmiExact": 0,
+      "sameHandleTag": 126,
+      "threeButNoTwoInCandidateWords": 28
+    },
+    "10000": {
+      "addedRows": 30,
+      "addedRowsD": 30,
+      "boundedTails": 21,
+      "differentFooter": 12,
+      "firstHandleAt-2": 0,
+      "firstHandleAt2": 0,
+      "headersD": 1062,
+      "newPairOutsideEarlierSelector": 30,
+      "noTwoInEitherCandidateWord": 18,
+      "pmiAt-2": 0,
+      "pmiAt2": 0,
+      "pmiCandidates": 0,
+      "pmiExact": 0,
+      "sameHandleTag": 30,
+      "threeButNoTwoInCandidateWords": 18
+    },
+    "11000": {
+      "addedRows": 357,
+      "addedRowsD": 110,
+      "addedRowsnamed": 247,
+      "boundedTails": 271,
+      "differentFooter": 71,
+      "firstHandleAt-2": 0,
+      "firstHandleAt2": 0,
+      "headersD": 12435,
+      "headersRD": 43,
+      "headersnamed": 292,
+      "newPairOutsideEarlierSelector": 110,
+      "noTwoInEitherCandidateWord": 51,
+      "pmiAt-2": 0,
+      "pmiAt2": 0,
+      "pmiCandidates": 0,
+      "pmiExact": 0,
+      "renamedWithEarlierSelector": 247,
+      "sameHandleTag": 310,
+      "threeButNoTwoInCandidateWords": 51
+    },
+    "14000": {
+      "addedRows": 5,
+      "addedRowsD": 5,
+      "boundedTails": 4,
+      "differentFooter": 2,
+      "firstHandleAt-2": 0,
+      "firstHandleAt2": 0,
+      "headersD": 164,
+      "newPairOutsideEarlierSelector": 5,
+      "noTwoInEitherCandidateWord": 3,
+      "pmiAt-2": 0,
+      "pmiAt2": 0,
+      "pmiCandidates": 0,
+      "pmiExact": 0,
+      "sameHandleTag": 5,
+      "threeButNoTwoInCandidateWords": 3
+    }
+  },
+  "counts": {
+    "addedRows": 520,
+    "addedRowsD": 273,
+    "addedRowsnamed": 247,
+    "boundedTails": 351,
+    "differentFooter": 139,
+    "firstHandleAt-2": 0,
+    "firstHandleAt2": 0,
+    "headersD": 21006,
+    "headersRD": 183,
+    "headersnamed": 292,
+    "newPairOutsideEarlierSelector": 273,
+    "noTwoInEitherCandidateWord": 100,
+    "pmiAt-2": 0,
+    "pmiAt2": 0,
+    "pmiCandidates": 0,
+    "pmiExact": 0,
+    "renamedWithEarlierSelector": 247,
+    "sameHandleTag": 471,
+    "threeButNoTwoInCandidateWords": 100
+  },
+  "layouts": {
+    "D": {
+      "(43, (1, 1, 1))": 134,
+      "(43, (1, 1, 2))": 3,
+      "(43, (1, 1, 3))": 129,
+      "(43, (1, 2, 1))": 3,
+      "(43, (1, 3, 1))": 2,
+      "(43, (2, 2, 1))": 2
+    },
+    "named": {
+      "(43, (1, 1, 1))": 247
+    }
+  },
+  "rangesSHA256": "04f67ba1d814ae44d61c72f174c73e1645b97b378a741afe12d92ba8fdfaecf2"
+}

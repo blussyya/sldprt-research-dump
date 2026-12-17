@@ -1,0 +1,58 @@
+{
+  "byLabel": {
+    "variantDimensionHandleBody.handleClassTag": 920,
+    "variantDimensionHandleBody.handleMinusOne": 1840,
+    "variantDimensionHandleBody.handleSlot": 920,
+    "variantDimensionHandleBody.handleZeroWord": 1840,
+    "variantDimensionHandleBody.preHandleWordsUnknown": 2760,
+    "variantDimensionHandleBody.prefixFieldsUnknown": 4621,
+    "variantDimensionHandleBody.prefixZerosUnknown": 176,
+    "variantDimensionHandleBody.storedF64": 1480,
+    "variantDimensionHandleBody.tailBytesUnknown": 5280,
+    "variantDimensionHandleBody.tailFirstClassTag": 408,
+    "variantDimensionHandleBody.tailLastClassTag": 408,
+    "variantDimensionHandleBody.tailZeroWord": 816,
+    "variantDimensionHandleBody.threeFooterWordsUnknown": 1410,
+    "variantDimensionHandleBody.threeZeroBytes": 690
+  },
+  "conflicts": {
+    "589": {
+      "namedScalar.scalarF64": 376,
+      "parameter.scalarF64": 232,
+      "sketchAngle.supplementSelector": 356,
+      "sketchDimension.afterParameterUnknown": 21214,
+      "sketchDimension.dimensionTailUnknown": 25896,
+      "sketchDimension.handleCount": 160,
+      "sketchDimension.handlePrefixUnknown": 6038,
+      "sketchDimension.parameterPrefixUnknown": 3012,
+      "sketchDimension.preHandleWordUnknown": 2256,
+      "sketchDimension.typeWord": 4532,
+      "sketchDimension.valueF64": 8816,
+      "sketchDimension.valueFlag": 2266
+    }
+  },
+  "deltaSHA256": "c42de0795a7891227e981672d4e41100e10cc08f12dc0ea071cb91f7c3baf53e",
+  "expandedExplicitUnknown": 146433,
+  "extractedExplicitUnknown": 12161832,
+  "newExtractedBytes": 23569,
+  "refinedByLabel": {
+    "dimensionHandleBody.preHandleIndicatorUnknown": 16150,
+    "variantDimensionHandleBody.handleClassTag": 4532,
+    "variantDimensionHandleBody.handleMinusOne": 9064,
+    "variantDimensionHandleBody.handleSlot": 4532,
+    "variantDimensionHandleBody.handleZeroWord": 9064,
+    "variantDimensionHandleBody.tailFirstClassTag": 1522,
+    "variantDimensionHandleBody.tailLastClassTag": 1522,
+    "variantDimensionHandleBody.tailZeroWord": 3044,
+    "variantDimensionHandleBody.threeZeroBytes": 3399
+  },
+  "refinedExtractedBytes": 52829,
+  "remainingBytes": {
+    "expanded": 77519,
+    "extracted": 14115812
+  },
+  "remainingCMgr": 634859,
+  "remainingDisplayLists": 763357,
+  "remainingDownstreamIdData": 0,
+  "remainingResolvedFeatures": 7446206
+}
