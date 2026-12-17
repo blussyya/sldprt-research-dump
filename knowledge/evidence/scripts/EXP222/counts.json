@@ -1,0 +1,90 @@
+{
+  "bySaveCode": {
+    "1500": {
+      "managers": 1
+    },
+    "1950": {
+      "equations": 2,
+      "managers": 1
+    },
+    "3400": {
+      "equations": 2,
+      "managers": 1
+    },
+    "4400": {
+      "managers": 2
+    },
+    "4700": {
+      "managers": 27
+    },
+    "6000": {
+      "managers": 3
+    },
+    "7000": {
+      "managers": 3
+    },
+    "8000": {
+      "managers": 2
+    },
+    "9000": {
+      "managers": 40
+    },
+    "10000": {
+      "equations": 10,
+      "managers": 9
+    },
+    "11000": {
+      "managers": 7
+    },
+    "12000": {
+      "equations": 26,
+      "managers": 15
+    },
+    "13000": {
+      "managers": 11
+    },
+    "14000": {
+      "managers": 6
+    },
+    "15000": {
+      "equations": 17,
+      "managers": 64
+    },
+    "16000": {
+      "managers": 15
+    },
+    "17000": {
+      "equations": 1,
+      "managers": 19
+    },
+    "18000": {
+      "equations": 17,
+      "managers": 19
+    },
+    "19000": {
+      "managers": 14
+    }
+  },
+  "counts": {
+    "empty": 249,
+    "emptyAndNoRelationDeclaration": 249,
+    "equations": 75,
+    "expressionsCompared": 18,
+    "expressionsConsistent": 18,
+    "firstSideCountOne": 71,
+    "managers": 259,
+    "managersWithFirstSideDeclaration": 8,
+    "managersWithOneRepeatedSideTag": 7,
+    "noSideFollowedByZeroWord": 4,
+    "nonempty": 10,
+    "operatorDeclarations": 8,
+    "operatorEqualsSign": 8,
+    "sideRows": 71,
+    "sideWord2or3": 71,
+    "tagAfterSideHeader": 71,
+    "valueDeclarations": 7,
+    "valueOccursInFormula": 7,
+    "withoutSideRows": 4
+  },
+  "rangesSHA256": "5bf69e7364a3f73e7721024b55aa768b21fc8e2f812251164f2fe175a146e35c"
+}
