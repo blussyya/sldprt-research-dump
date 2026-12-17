@@ -1,0 +1,65 @@
+{
+  "byCode": {
+    "9000": {
+      "bytes": 42500,
+      "headAndRepeatSameTag": 0,
+      "items": 2125,
+      "lists": 151,
+      "shiftedByTwo": 0,
+      "streamsWithLists": 149
+    },
+    "10000": {
+      "bytes": 4480,
+      "headAndRepeatSameTag": 0,
+      "items": 224,
+      "lists": 26,
+      "shiftedByTwo": 0,
+      "streamsWithLists": 23
+    },
+    "11000": {
+      "bytes": 31240,
+      "headAndRepeatSameTag": 0,
+      "items": 1562,
+      "lists": 103,
+      "shiftedByTwo": 0,
+      "streamsWithLists": 74
+    },
+    "14000": {
+      "bytes": 540,
+      "headAndRepeatSameTag": 0,
+      "items": 27,
+      "lists": 3,
+      "shiftedByTwo": 0,
+      "streamsWithLists": 3
+    }
+  },
+  "rangesSHA256": "c899ed725894fb177b2413201cc57f02feff469dc52c8f18686eea574c4c9bee",
+  "sizes": {
+    "4": 1,
+    "5": 10,
+    "6": 4,
+    "7": 3,
+    "8": 1,
+    "9": 118,
+    "13": 6,
+    "17": 124,
+    "23": 1,
+    "25": 3,
+    "26": 1,
+    "32": 4,
+    "33": 2,
+    "34": 1,
+    "55": 1,
+    "57": 1,
+    "59": 1,
+    "60": 1
+  },
+  "totals": {
+    "bytes": 78760,
+    "headAndRepeatSameTag": 0,
+    "items": 3938,
+    "lists": 283,
+    "shiftedByTwo": 0,
+    "streamsWithLists": 249
+  }
+}
