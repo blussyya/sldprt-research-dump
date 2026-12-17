@@ -1,0 +1,100 @@
+{
+  "byCode": {
+    "4700": {
+      "oldOmitted": 4
+    },
+    "7000": {
+      "oldOmitted": 2
+    },
+    "8000": {
+      "oldOmitted": 13
+    },
+    "9000": {
+      "oldOmitted": 25
+    },
+    "12000": {
+      "alternateMarkerArc": 30,
+      "alternateMarkerLine": 6,
+      "alternateMarkerPoint": 0,
+      "alternatePointPayload": 4,
+      "arcs": 81,
+      "bytes": 39536,
+      "clearArcRadiiEqual1nm": 41,
+      "clearArcRadiiTested": 41,
+      "equalArcRadii1nm": 45,
+      "externalNameBounded": 17,
+      "externalObjects": 17,
+      "extraPointBothAnchors": 4,
+      "extraPointEqualDistances": 2,
+      "extraPointSharpGeometry": 0,
+      "extraPointType.30": 4,
+      "laterListLocated": 0,
+      "lines": 60,
+      "lists": 2,
+      "oldOmitted": 0,
+      "points": 126,
+      "setArcRadiiEqual1nm": 4,
+      "setArcRadiiTested": 29,
+      "shiftedCentreEqual1nm": 2,
+      "shiftedCentreTested": 136,
+      "testedArcRadii": 70
+    },
+    "16000": {
+      "oldOmitted": 2
+    },
+    "17000": {
+      "alternateMarkerArc": 0,
+      "alternateMarkerLine": 0,
+      "alternateMarkerPoint": 0,
+      "alternatePointPayload": 1,
+      "arcs": 4,
+      "bytes": 9000,
+      "clearArcRadiiEqual1nm": 4,
+      "clearArcRadiiTested": 4,
+      "equalArcRadii1nm": 4,
+      "externalNameBounded": 1,
+      "externalObjects": 1,
+      "extraPointBothAnchors": 1,
+      "extraPointEqualDistances": 1,
+      "extraPointSharpGeometry": 1,
+      "extraPointType.18": 1,
+      "laterListLocated": 0,
+      "lines": 26,
+      "lists": 1,
+      "oldOmitted": 0,
+      "points": 38,
+      "shiftedCentreEqual1nm": 0,
+      "shiftedCentreTested": 8,
+      "testedArcRadii": 4
+    }
+  },
+  "rangesSHA256": "d090080f0c1337007fcfa9405923ffb91a65c05b5b203b7b2a737af918c18f35",
+  "totals": {
+    "alternateMarkerArc": 30,
+    "alternateMarkerLine": 6,
+    "alternateMarkerPoint": 0,
+    "alternatePointPayload": 5,
+    "arcs": 85,
+    "bytes": 48536,
+    "clearArcRadiiEqual1nm": 45,
+    "clearArcRadiiTested": 45,
+    "equalArcRadii1nm": 49,
+    "externalNameBounded": 18,
+    "externalObjects": 18,
+    "extraPointBothAnchors": 5,
+    "extraPointEqualDistances": 3,
+    "extraPointSharpGeometry": 1,
+    "extraPointType.18": 1,
+    "extraPointType.30": 4,
+    "laterListLocated": 0,
+    "lines": 86,
+    "lists": 3,
+    "oldOmitted": 46,
+    "points": 164,
+    "setArcRadiiEqual1nm": 4,
+    "setArcRadiiTested": 29,
+    "shiftedCentreEqual1nm": 2,
+    "shiftedCentreTested": 144,
+    "testedArcRadii": 74
+  }
+}

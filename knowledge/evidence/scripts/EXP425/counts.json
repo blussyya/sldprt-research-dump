@@ -1,0 +1,76 @@
+{
+  "deltaSHA256": "6d7682f1bacc74a9e8c8231da3699f52bb7de04ebb193b1ba2ccad460d46fdd4",
+  "newBytes": {
+    "expanded": {},
+    "extracted": {
+      "424": 46038
+    }
+  },
+  "overlap": {
+    "424": {
+      "copiedNamingLink.documentSlot": 82,
+      "copiedNamingLink.featureId": 164,
+      "copiedNamingLink.savedSecond": 164,
+      "copiedNamingLink.shortTag": 82,
+      "topologyComponent.bodyUnknown": 1275,
+      "topologyComponent.innerTag": 34,
+      "topologyComponent.tailByteUnknown": 17,
+      "topologyReference.doubleSentinel": 272,
+      "topologyReference.notNativeIdUnknown": 68,
+      "topologyReference.prefixFlagsUnknown": 68,
+      "topologyReference.prefixVariant": 68,
+      "topologyReference.prefixWordsUnknown": 136,
+      "topologyReference.shortTag": 34,
+      "topologyReference.zeroWordUnknown": 34
+    }
+  },
+  "refinedBytes": {},
+  "remaining": {
+    "expanded": {
+      "Animator__ZLB": 4036,
+      "DisplayLists__ZLB": 145516,
+      "DisplayLists__Zip": 14966,
+      "VisualStates__ZLB": 23267
+    },
+    "extracted": {
+      "3DViewMetaData": 4,
+      "Animator": 60020,
+      "AssyVisualData": 340,
+      "CMMotionLoadMapU": 9470,
+      "CMgr": 835111,
+      "CMgrHdr": 148,
+      "CnfgObjs": 350493,
+      "Config-N": 2826533,
+      "Config-N-CnfgObjs": 16298,
+      "Config-N-DownstreamIdData": 100547,
+      "Config-N-ModelHeader": 59089,
+      "Config-N-ResolvedFeatures": 10761505,
+      "Config0-Schema1": 17163,
+      "CusProps": 102540,
+      "DLUpdateStamp": 1272,
+      "Definition": 189281,
+      "DisplayLists": 1604427,
+      "GSSLMachineWorks": 1085779,
+      "Header": 3963,
+      "Header2": 67376,
+      "MATERIALTREE": 169872,
+      "MBLinkData": 131013,
+      "MOLDFLOWXpress": 3360,
+      "ModelStamps": 2520,
+      "OLE_Item_Data": 496,
+      "OleItems": 261127,
+      "PBPDF": 222,
+      "Printing": 2806,
+      "TextureNameMap": 236,
+      "ThirdPtySTGStore": 946,
+      "View Orientation Data": 1872,
+      "VisualStates": 771629,
+      "VisualStates_DisplayPane": 16,
+      "eModelLic": 840
+    }
+  },
+  "remainingBytes": {
+    "expanded": 187785,
+    "extracted": 19438314
+  }
+}
