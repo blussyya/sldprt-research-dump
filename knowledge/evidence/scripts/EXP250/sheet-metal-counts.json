@@ -1,0 +1,165 @@
+{
+  "byCode": {
+    "16000": {
+      "closed": 60,
+      "unique": 60
+    }
+  },
+  "files": 5,
+  "lengths": {
+    "moCommentsFolder_c": {
+      "4": 5
+    },
+    "moDocsFolder_c": {
+      "4": 5
+    },
+    "moEqnFolder_c": {
+      "4": 5
+    },
+    "moFavoriteFolder_c": {
+      "12": 5
+    },
+    "moHistoryFolder_c": {
+      "6": 5
+    },
+    "moInkMarkupFolder_c": {
+      "4": 5
+    },
+    "moMaterialFolder_c": {
+      "12": 5
+    },
+    "moOriginProfileFeature_c": {
+      "10": 5
+    },
+    "moRefPlane_c": {
+      "150": 5
+    },
+    "moSelectionSetFolder_c": {
+      "10": 5
+    },
+    "moSensorFolder_c": {
+      "4": 5
+    },
+    "moSurfaceBodyFolder_c": {
+      "16": 5
+    }
+  },
+  "outcome": {
+    "moCommentsFolder_c": {
+      "closed": 5,
+      "firstTailWordNonzero": 5,
+      "secondTailWordOne": 5,
+      "sharedTailWords": 15,
+      "sharedWidthTwelveWouldMiss": 0,
+      "thirdTailWordZeroOrOne": 5,
+      "unique": 5
+    },
+    "moDocsFolder_c": {
+      "closed": 5,
+      "firstTailWordNonzero": 5,
+      "secondTailWordOne": 5,
+      "sharedTailWords": 15,
+      "sharedWidthTwelveWouldMiss": 0,
+      "thirdTailWordZeroOrOne": 5,
+      "unique": 5
+    },
+    "moEqnFolder_c": {
+      "closed": 5,
+      "firstTailWordNonzero": 5,
+      "secondTailWordOne": 5,
+      "sharedTailWords": 15,
+      "sharedWidthTwelveWouldMiss": 0,
+      "thirdTailWordZeroOrOne": 5,
+      "unique": 5
+    },
+    "moFavoriteFolder_c": {
+      "closed": 5,
+      "firstTailWordNonzero": 5,
+      "secondTailWordOne": 5,
+      "sharedTailWords": 15,
+      "sharedWidthTwelveWouldMiss": 0,
+      "thirdTailWordZeroOrOne": 5,
+      "unique": 5
+    },
+    "moHistoryFolder_c": {
+      "closed": 5,
+      "firstTailWordNonzero": 5,
+      "secondTailWordOne": 5,
+      "sharedTailWords": 15,
+      "sharedWidthTwelveWouldMiss": 0,
+      "thirdTailWordZeroOrOne": 5,
+      "unique": 5,
+      "withItems": 5
+    },
+    "moInkMarkupFolder_c": {
+      "closed": 5,
+      "firstTailWordNonzero": 5,
+      "secondTailWordOne": 5,
+      "sharedTailWords": 15,
+      "sharedWidthTwelveWouldMiss": 0,
+      "thirdTailWordZeroOrOne": 5,
+      "unique": 5
+    },
+    "moMaterialFolder_c": {
+      "closed": 5,
+      "firstTailWordNonzero": 5,
+      "secondTailWordOne": 5,
+      "sharedTailWords": 15,
+      "sharedWidthTwelveWouldMiss": 0,
+      "thirdTailWordZeroOrOne": 5,
+      "unique": 5
+    },
+    "moOriginProfileFeature_c": {
+      "closed": 5,
+      "firstTailWordNonzero": 5,
+      "secondTailWordOne": 5,
+      "sharedTailWords": 15,
+      "sharedWidthTwelveWouldMiss": 0,
+      "thirdTailWordZeroOrOne": 5,
+      "unique": 5
+    },
+    "moRefPlane_c": {
+      "closed": 5,
+      "firstTailWordNonzero": 5,
+      "secondTailWordOne": 5,
+      "sharedTailWords": 15,
+      "sharedWidthTwelveWouldMiss": 0,
+      "thirdTailWordZeroOrOne": 5,
+      "unique": 5
+    },
+    "moSelectionSetFolder_c": {
+      "closed": 5,
+      "firstTailWordNonzero": 5,
+      "secondTailWordOne": 5,
+      "sharedTailWords": 15,
+      "sharedWidthTwelveWouldMiss": 0,
+      "thirdTailWordZeroOrOne": 5,
+      "unique": 5,
+      "withItems": 0
+    },
+    "moSensorFolder_c": {
+      "closed": 5,
+      "firstTailWordNonzero": 5,
+      "secondTailWordOne": 5,
+      "sharedTailWords": 15,
+      "sharedWidthTwelveWouldMiss": 0,
+      "thirdTailWordZeroOrOne": 5,
+      "unique": 5
+    },
+    "moSurfaceBodyFolder_c": {
+      "closed": 5,
+      "firstTailWordNonzero": 5,
+      "secondTailWordOne": 5,
+      "sharedTailWords": 15,
+      "sharedWidthTwelveWouldMiss": 0,
+      "thirdTailWordZeroOrOne": 5,
+      "unique": 5
+    }
+  },
+  "rangesSHA256": "4a92db425a29133c660efee2541907b98e432ca022a85de88676c2968056070e",
+  "tests": {
+    "candidates": 65,
+    "noUniqueNodeEnd": 5
+  },
+  "unclosedExamples": []
+}

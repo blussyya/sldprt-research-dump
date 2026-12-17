@@ -1,0 +1,276 @@
+{
+  "byCode": {
+    "9000": {
+      "closed": 1788,
+      "unique": 1788
+    },
+    "10000": {
+      "closed": 276,
+      "unique": 276
+    },
+    "11000": {
+      "closed": 886,
+      "unclosed": 7,
+      "unique": 893
+    },
+    "14000": {
+      "closed": 39,
+      "unique": 39
+    }
+  },
+  "files": 250,
+  "lengths": {
+    "moCommentsFolder_c": {
+      "0": 172,
+      "4": 78
+    },
+    "moDocsFolder_c": {
+      "0": 172,
+      "4": 78
+    },
+    "moEqnFolder_c": {
+      "0": 172,
+      "4": 78
+    },
+    "moFavoriteFolder_c": {
+      "8": 172,
+      "12": 78
+    },
+    "moHistoryFolder_c": {
+      "2": 172,
+      "6": 78
+    },
+    "moInkMarkupFolder_c": {
+      "4": 3
+    },
+    "moMaterialFolder_c": {
+      "8": 172,
+      "12": 71
+    },
+    "moOriginProfileFeature_c": {
+      "10": 250
+    },
+    "moRefPlane_c": {
+      "146": 240,
+      "150": 3
+    },
+    "moSelectionSetFolder_c": {
+      "2": 1,
+      "6": 172,
+      "10": 77
+    },
+    "moSensorFolder_c": {
+      "0": 172,
+      "4": 78
+    },
+    "moSolidBodyFolder_c": {
+      "12": 152,
+      "14": 20,
+      "18": 78
+    },
+    "moSurfaceBodyFolder_c": {
+      "10": 149,
+      "12": 23,
+      "16": 78
+    }
+  },
+  "outcome": {
+    "moCommentsFolder_c": {
+      "closed": 250,
+      "firstTailWordNonzero": 3,
+      "secondTailWordOne": 78,
+      "sharedTailWords": 429,
+      "sharedWidthTwelveWouldMiss": 172,
+      "thirdTailWordZeroOrOne": 78,
+      "unique": 250
+    },
+    "moDocsFolder_c": {
+      "closed": 250,
+      "firstTailWordNonzero": 152,
+      "secondTailWordOne": 78,
+      "sharedTailWords": 429,
+      "sharedWidthTwelveWouldMiss": 172,
+      "thirdTailWordZeroOrOne": 78,
+      "unique": 250
+    },
+    "moEqnFolder_c": {
+      "closed": 250,
+      "firstTailWordNonzero": 152,
+      "secondTailWordOne": 78,
+      "sharedTailWords": 429,
+      "sharedWidthTwelveWouldMiss": 172,
+      "thirdTailWordZeroOrOne": 78,
+      "unique": 250
+    },
+    "moFavoriteFolder_c": {
+      "closed": 250,
+      "firstTailWordNonzero": 157,
+      "secondTailWordOne": 78,
+      "sharedTailWords": 429,
+      "sharedWidthTwelveWouldMiss": 172,
+      "thirdTailWordZeroOrOne": 78,
+      "unique": 250
+    },
+    "moHistoryFolder_c": {
+      "closed": 250,
+      "firstTailWordNonzero": 157,
+      "secondTailWordOne": 78,
+      "sharedTailWords": 429,
+      "sharedWidthTwelveWouldMiss": 172,
+      "thirdTailWordZeroOrOne": 78,
+      "unique": 250,
+      "withItems": 246
+    },
+    "moInkMarkupFolder_c": {
+      "closed": 3,
+      "firstTailWordNonzero": 3,
+      "secondTailWordOne": 3,
+      "sharedTailWords": 9,
+      "sharedWidthTwelveWouldMiss": 0,
+      "thirdTailWordZeroOrOne": 3,
+      "unique": 3
+    },
+    "moMaterialFolder_c": {
+      "closed": 243,
+      "firstTailWordNonzero": 151,
+      "secondTailWordOne": 71,
+      "sharedTailWords": 408,
+      "sharedWidthTwelveWouldMiss": 172,
+      "thirdTailWordZeroOrOne": 71,
+      "unclosed": 7,
+      "unique": 250
+    },
+    "moOriginProfileFeature_c": {
+      "closed": 250,
+      "firstTailWordNonzero": 3,
+      "secondTailWordOne": 78,
+      "sharedTailWords": 429,
+      "sharedWidthTwelveWouldMiss": 172,
+      "thirdTailWordZeroOrOne": 78,
+      "unique": 250
+    },
+    "moRefPlane_c": {
+      "closed": 243,
+      "firstTailWordNonzero": 2,
+      "secondTailWordOne": 71,
+      "sharedTailWords": 408,
+      "sharedWidthTwelveWouldMiss": 172,
+      "thirdTailWordZeroOrOne": 71,
+      "unique": 243
+    },
+    "moSelectionSetFolder_c": {
+      "closed": 250,
+      "firstTailWordNonzero": 157,
+      "secondTailWordOne": 78,
+      "sharedTailWords": 429,
+      "sharedWidthTwelveWouldMiss": 172,
+      "thirdTailWordZeroOrOne": 78,
+      "unique": 250,
+      "withItems": 2
+    },
+    "moSensorFolder_c": {
+      "closed": 250,
+      "firstTailWordNonzero": 152,
+      "secondTailWordOne": 78,
+      "sharedTailWords": 429,
+      "sharedWidthTwelveWouldMiss": 172,
+      "thirdTailWordZeroOrOne": 78,
+      "unique": 250
+    },
+    "moSolidBodyFolder_c": {
+      "closed": 250,
+      "firstTailWordNonzero": 152,
+      "includesBodyTag": 247,
+      "secondTailWordOne": 78,
+      "sharedTailWords": 429,
+      "sharedWidthTwelveWouldMiss": 172,
+      "thirdTailWordZeroOrOne": 78,
+      "unique": 250
+    },
+    "moSurfaceBodyFolder_c": {
+      "closed": 250,
+      "firstTailWordNonzero": 152,
+      "secondTailWordOne": 78,
+      "sharedTailWords": 429,
+      "sharedWidthTwelveWouldMiss": 172,
+      "thirdTailWordZeroOrOne": 78,
+      "unique": 250
+    }
+  },
+  "rangesSHA256": "1b52abe0f74a316f786bf50217b85c04c09fddf9d42125c1e21d004f079f354b",
+  "tests": {
+    "candidates": 2996
+  },
+  "unclosedExamples": [
+    [
+      "0557f86a",
+      8,
+      11000,
+      "moMaterialFolder_c",
+      "moDefaultRefPlnData_c",
+      6878,
+      6902,
+      7225
+    ],
+    [
+      "a6297b96",
+      8,
+      11000,
+      "moMaterialFolder_c",
+      "moDefaultRefPlnData_c",
+      54118,
+      54142,
+      54465
+    ],
+    [
+      "beb3db71",
+      8,
+      11000,
+      "moMaterialFolder_c",
+      "moDefaultRefPlnData_c",
+      2720,
+      2744,
+      3067
+    ],
+    [
+      "eebfaa9b",
+      8,
+      11000,
+      "moMaterialFolder_c",
+      "moDefaultRefPlnData_c",
+      3105,
+      3129,
+      3452
+    ],
+    [
+      "f82fa0aa",
+      8,
+      11000,
+      "moMaterialFolder_c",
+      "moDefaultRefPlnData_c",
+      13690,
+      13714,
+      14037
+    ],
+    [
+      "9b09ab03",
+      8,
+      11000,
+      "moMaterialFolder_c",
+      "moDefaultRefPlnData_c",
+      67951,
+      67975,
+      68298
+    ],
+    [
+      "07f8b1f5",
+      8,
+      11000,
+      "moMaterialFolder_c",
+      "moDefaultRefPlnData_c",
+      45839,
+      45863,
+      46186
+    ]
+  ]
+}
