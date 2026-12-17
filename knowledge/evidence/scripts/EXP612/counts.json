@@ -1,0 +1,27 @@
+{
+  "byRelease": {
+    "1950": {
+      "alsoMatchesEdgeTokenStarts": 35,
+      "alsoMatchesTriangleStarts": 35,
+      "constantNormalsAndMeshPlane1um": 6,
+      "diameterMatches2Radius": 189,
+      "endsAtNextFace": 188,
+      "endsBeforeSectionTail": 1,
+      "facesChecked": 189,
+      "flagMatchesConstantNormals": 189,
+      "flagMatchesMeshPlane1um": 159,
+      "flagMatchesNormalVariation": 0,
+      "independentlyCheckedBounds": 189,
+      "matchedStripStartTables": 189,
+      "normalVariation": 183,
+      "secondFlagOne": 6,
+      "shiftedTableMatches": 0,
+      "stripStartValues": 867,
+      "varyingNormalsAndMeshPlane1um": 30
+    }
+  },
+  "checks": {
+    "sectionsChecked": 2
+  },
+  "rangesSHA256": "a3af9b41d5caa3417cb524e46720994f428d94ad5dcfdf039bf2c880380c43ac"
+}
