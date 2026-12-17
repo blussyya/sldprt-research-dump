@@ -1,0 +1,89 @@
+{
+  "bySaveCode": {
+    "9000": {
+      "compared": 149,
+      "definitionWidth.8": 149,
+      "displayRecords": 5811,
+      "displayWidth.8": 149,
+      "environmentAfter": 0,
+      "environmentBefore": 149,
+      "pairedDeclarations": 149,
+      "sameOrderOfKeys": 103,
+      "sameSetOfKeys": 149,
+      "styleInDefinitionForUse": 5811,
+      "tailInDefinitionForKeys": 5811,
+      "useInDefinition": 5811,
+      "width8SentinelMinusOne": 5811
+    },
+    "10000": {
+      "compared": 23,
+      "definitionWidth.8": 23,
+      "displayRecords": 919,
+      "displayWidth.8": 23,
+      "environmentAfter": 0,
+      "environmentBefore": 23,
+      "pairedDeclarations": 23,
+      "sameOrderOfKeys": 21,
+      "sameSetOfKeys": 22,
+      "styleInDefinitionForUse": 919,
+      "tailInDefinitionForKeys": 919,
+      "useInDefinition": 919,
+      "width8SentinelMinusOne": 919
+    },
+    "11000": {
+      "compared": 75,
+      "definitionWidth.8": 75,
+      "displayRecords": 3000,
+      "displayWidth.8": 75,
+      "environmentAfter": 0,
+      "environmentBefore": 75,
+      "pairedDeclarations": 75,
+      "sameOrderOfKeys": 75,
+      "sameSetOfKeys": 75,
+      "styleInDefinitionForUse": 3000,
+      "tailInDefinitionForKeys": 3000,
+      "useInDefinition": 3000,
+      "width8SentinelMinusOne": 3000
+    },
+    "14000": {
+      "compared": 3,
+      "definitionWidth.8": 3,
+      "displayRecords": 120,
+      "displayWidth.8": 3,
+      "environmentAfter": 0,
+      "environmentBefore": 3,
+      "pairedDeclarations": 3,
+      "sameOrderOfKeys": 3,
+      "sameSetOfKeys": 3,
+      "styleInDefinitionForUse": 120,
+      "tailInDefinitionForKeys": 120,
+      "useInDefinition": 120,
+      "width8SentinelMinusOne": 120
+    }
+  },
+  "counts": {
+    "compared": 250,
+    "definitionWidth.8": 250,
+    "displayRecords": 9850,
+    "displayWidth.8": 250,
+    "environmentAfter": 0,
+    "environmentBefore": 250,
+    "pairedDeclarations": 250,
+    "sameOrderOfKeys": 202,
+    "sameSetOfKeys": 249,
+    "styleInDefinitionForUse": 9850,
+    "tailInDefinitionForKeys": 9850,
+    "useInDefinition": 9850,
+    "width8SentinelMinusOne": 9850
+  },
+  "failures": [],
+  "rangesSHA256": "16e6fed17e54986eee8fd9da95f1d8bc9844f93ad8ae611b1bbea0c3f338d433",
+  "suffixPatterns": {
+    "8": {
+      "0000000080bf0000": 8997,
+      "0100000080bf0000": 259,
+      "0200000080bf0000": 494,
+      "0200000080bf0200": 100
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "bySaveCode": {
+    "10000": {
+      "compared": 1,
+      "definitionWidth.8": 1,
+      "displayRecords": 40,
+      "displayWidth.8": 1,
+      "environmentAfter": 0,
+      "environmentBefore": 1,
+      "pairedDeclarations": 1,
+      "sameOrderOfKeys": 1,
+      "sameSetOfKeys": 1,
+      "styleInDefinitionForUse": 40,
+      "tailInDefinitionForKeys": 40,
+      "useInDefinition": 40,
+      "width8SentinelMinusOne": 40
+    }
+  },
+  "counts": {
+    "compared": 1,
+    "definitionWidth.8": 1,
+    "displayRecords": 40,
+    "displayWidth.8": 1,
+    "environmentAfter": 0,
+    "environmentBefore": 1,
+    "pairedDeclarations": 1,
+    "sameOrderOfKeys": 1,
+    "sameSetOfKeys": 1,
+    "styleInDefinitionForUse": 40,
+    "tailInDefinitionForKeys": 40,
+    "useInDefinition": 40,
+    "width8SentinelMinusOne": 40
+  },
+  "failures": [],
+  "rangesSHA256": "bcea5bae8f48518bf2d6af87281cb61f5114030949e430fa290e1f56b531d706",
+  "suffixPatterns": {
+    "8": {
+      "0000000080bf0000": 36,
+      "0100000080bf0000": 1,
+      "0200000080bf0000": 2,
+      "0200000080bf0200": 1
+    }
+  }
+}
