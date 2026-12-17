@@ -1,0 +1,124 @@
+{
+  "affected": [
+    [
+      "2300f35c",
+      17000,
+      34,
+      [
+        [
+          "moDerivedSurfIdRep_c",
+          "moEndFace3IntSurfIdRep_c",
+          28
+        ],
+        [
+          "moDerivedSurfIdRep_c",
+          "moEndFaceSurfIdRep_c",
+          24
+        ],
+        [
+          "moDerivedSurfIdRep_c",
+          "moFilletSurfIdRep_c",
+          196
+        ],
+        [
+          "moDerivedSurfIdRep_c",
+          "moFromSktEnt3IntSurfIdRep_c",
+          92
+        ],
+        [
+          "moDerivedSurfIdRep_c",
+          "moFromSktEntSurfIdRep_c",
+          32
+        ]
+      ]
+    ],
+    [
+      "316fc38a",
+      19000,
+      12,
+      [
+        [
+          "moDerivedSurfIdRep_c",
+          "moCopySurfIdRep_c",
+          2
+        ],
+        [
+          "moDerivedSurfIdRep_c",
+          "moDerivedSurfIdRep_c",
+          28
+        ],
+        [
+          "moDerivedSurfIdRep_c",
+          "moEndFace3IntSurfIdRep_c",
+          94
+        ],
+        [
+          "moDerivedSurfIdRep_c",
+          "moFaceBlendSurfIdRep_c",
+          4
+        ],
+        [
+          "moDerivedSurfIdRep_c",
+          "moFilletSurfIdRep_c",
+          398
+        ],
+        [
+          "moDerivedSurfIdRep_c",
+          "moFromSktEnt3IntSurfIdRep_c",
+          472
+        ],
+        [
+          "moDerivedSurfIdRep_c",
+          "moFromSktEntSurfIdRep_c",
+          18
+        ],
+        [
+          "moDerivedSurfIdRep_c",
+          "moIndirectSurfIdRep_c",
+          164
+        ],
+        [
+          "moDerivedSurfIdRep_c",
+          "moMirPatternSurfIdRep_c",
+          32
+        ],
+        [
+          "moDerivedSurfIdRep_c",
+          "moPunchSurfIdRep_c",
+          104
+        ],
+        [
+          "moDerivedSurfIdRep_c",
+          "moShellSurfIdRep_c",
+          24
+        ],
+        [
+          "moDerivedSurfIdRep_c",
+          "moSimpleSurfIdRep_c",
+          62
+        ],
+        [
+          "moDerivedSurfIdRep_c",
+          "moWzdHoleSurfIdRep_c",
+          88
+        ]
+      ]
+    ]
+  ],
+  "derivedTypes": {
+    "MirrorStock": 372,
+    "SplitBody": 1136
+  },
+  "totals": {
+    "childIdsMissingLocal": 1862,
+    "childIdsMissingLocalUnderDerivedRoot": 1862,
+    "childIdsMissingLocalWithExternalModelFile": 1862,
+    "childIdsMissingLocallySeenInArchive": 0,
+    "children": 5026,
+    "derivedRoots": 1508,
+    "derivedRootsWithExternalId": 1508,
+    "derivedRootsWithExternalModelFile": 1508,
+    "rootIds": 30922,
+    "rootIdsMatchLocal": 30922
+  }
+}
