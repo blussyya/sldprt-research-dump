@@ -1,0 +1,57 @@
+{
+  "checks": {
+    "appearanceNameWithColorField": 33,
+    "bodyAppearanceCandidates": 33,
+    "checkedCopies": 33,
+    "detailsWithIdentityNineFloats": 31,
+    "detailsWithNinetyAndOne": 31,
+    "longTailCString": 5,
+    "nearStreamEnd": 33,
+    "packedRGBAgreesWithPrefix": 33,
+    "previousAppearanceParserAtBoth": 5,
+    "sections": 37,
+    "shiftMatches100Bytes": 0,
+    "shortTailCString": 26
+  },
+  "rangesSHA256": "49e9d8956ee9fa9d9d8f933f9ad071edd61ae50e61a3bb2f1ab05b79e91a30d6",
+  "widths": {
+    "bytesByField": {
+      "appearanceFlag": 66,
+      "appearanceName": 2200,
+      "auxiliaryCString": 16,
+      "copiedBodyUnknown": 13816,
+      "detailCString": 996,
+      "f32NinetyAndOne": 496,
+      "mode": 264,
+      "packedRGB": 264,
+      "prefixUnknown": 1056,
+      "propertyCString": 264,
+      "repeatedDoublesUnknown": 64,
+      "tailCString": 248,
+      "tailNextCString": 248,
+      "textureCString": 6504
+    },
+    "copyBytes": {
+      "193": 2,
+      "377": 25,
+      "405": 1,
+      "471": 3,
+      "745": 1,
+      "877": 1
+    },
+    "release": {
+      "4400": 2,
+      "4700": 26,
+      "6000": 3,
+      "7000": 2
+    },
+    "remainderBytes": {
+      "32": 2,
+      "36": 26,
+      "40": 5
+    },
+    "streamKind": {
+      "DisplayLists__ZLB": 33
+    }
+  }
+}
