@@ -20,6 +20,8 @@ ResolvedFeatures accounts for 6,895,060 of the extracted bytes outside mapped ra
 
 [EXP-683](evidence/2026-12-17_v0.5-EXP683.md) finds 55 feature boxes that match earlier native solids and do not match any fully compared final solid. [EXP-684](evidence/2026-12-17_v0.5-EXP684.md) independently joins 44 earlier support faces and the boxes of their named source features to the same native state and body. Eight have a directly decoded box owner. One held-out source box and support face match different states of body pointer 2. Do not infer generic ID conversion from body pointers or matching bounds. The atlas counts stay at EXP-682.
 
+[EXP-685](evidence/2026-12-17_v0.5-EXP685.md) matches 79 receiving sketch points to one native vertex each on independently identified earlier support bodies. The raw loop pointers put 78 of them on the support face. One projection-only example yields two vertices on the same body below the plane. [EXP-686](evidence/2026-12-17_v0.5-EXP686.md) finds 75 earlier indexed feature names and 12 vertices on the same native body and state as the named feature box. Direct archive reference ownership and the remaining nested naming rows stay open. The atlas still uses EXP-682.
+
 These results do not verify conversion without a display mesh on arbitrary parts. Use existing same-configuration SolidWorks exports first. STEP can test solid geometry, but it cannot establish the sequence of SolidWorks' display triangles. No assembly results are included.
 
 
