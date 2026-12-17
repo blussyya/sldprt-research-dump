@@ -2094,3 +2094,7 @@ The [next records](evidence/2026-12-17_v0.5-EXP184.md) after the arcs explain ev
 ## EXP-185, 2026-12-17. Sketch reference flags
 
 [Bit 0 after the external object](evidence/2026-12-17_v0.5-EXP185.md) marks every record with an out-of-range endpoint or centre. The kept records reproduce the stored centre count on every point.
+
+## EXP-186, 2026-12-17. Three offset maps
+
+The [file and stream maps](evidence/2026-12-17_v0.5-EXP186.md) include the modern filler blocks, the sketch arrays and the open ranges at each scale.

@@ -14,6 +14,8 @@ These tests cover parts. We haven’t tested assembly conversion here.
 
 ## Reading the files
 
+The [offset maps](knowledge/evidence/2026-12-17_v0.5-EXP186.md) cover 217 parts across 20 save codes. Look up a file by its SHA-256 to see its streams and the ranges still open.
+
 Start with the [container and streams](knowledge/CONTAINER_AND_STREAMS.md) to locate the data. The [binary atlas](knowledge/BINARY_ATLAS.md) describes the records. For a STEP comparison against SolidWorks exports, see [EXP-076](knowledge/evidence/2026-10-03_v0.5-EXP076.md).
 
 The [research handoff](knowledge/RESEARCH_HANDOFF.md) gives the background. Check the [dated experiments](knowledge/evidence/) for later findings and corrections.
