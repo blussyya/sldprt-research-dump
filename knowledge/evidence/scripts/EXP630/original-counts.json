@@ -1,0 +1,89 @@
+{
+  "byRelease": {
+    "4700": {
+      "headers": 12
+    },
+    "10000": {
+      "headers": 2
+    },
+    "11000": {
+      "headers": 7
+    },
+    "12000": {
+      "headers": 22
+    },
+    "13000": {
+      "headers": 17
+    },
+    "15000": {
+      "headers": 72
+    },
+    "16000": {
+      "headers": 19
+    },
+    "17000": {
+      "headers": 13
+    },
+    "18000": {
+      "headers": 19
+    },
+    "19000": {
+      "headers": 9
+    }
+  },
+  "counts": {
+    "allListWordsConsecutive": 190,
+    "checkedNameNodeTail": 233,
+    "declaredSweepFeatureHeads": 314,
+    "headersWithMoreThanOneListWord": 9,
+    "includesCurrentFeatureId": 0,
+    "oneScopeHasLiteralSolidBodyReference": 64,
+    "shiftedHeaderMatches": 0,
+    "startsAt101": 113,
+    "verifiedFiles": 126,
+    "verifiedHeaders": 192,
+    "zeroScopeHasLiteralChooser": 128
+  },
+  "fields": {
+    "firstWordAgainstClass": {
+      "101/moExtrusion_c": 99,
+      "101/moICE_c": 1,
+      "101/moRevolution_c": 13,
+      "102/moExtrusion_c": 1,
+      "102/moICE_c": 43
+    },
+    "indexedClass": {
+      "moCut_c": 2,
+      "moExtrusion_c": 112,
+      "moICE_c": 64,
+      "moRevolution_c": 14
+    },
+    "keywordRole": {
+      "Cut": 2,
+      "Extrusion": 176,
+      "Feature": 14
+    },
+    "listWordCount": {
+      "1": 183,
+      "2": 3,
+      "4": 1,
+      "6": 5
+    },
+    "listWordCountByClass": {
+      "2/moExtrusion_c": 2,
+      "2/moICE_c": 1,
+      "4/moICE_c": 1,
+      "6/moExtrusion_c": 4,
+      "6/moICE_c": 1
+    },
+    "nextScopeCount": {
+      "0": 128,
+      "1": 64
+    },
+    "taggedKeyCount": {
+      "0": 128,
+      "1": 64
+    }
+  },
+  "rangesSHA256": "0fe18cb2480f690455e5eb01e710b3434e4169105e21b07986fd57a602d78ad0"
+}

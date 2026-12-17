@@ -1,5 +1,18 @@
 # Research Handoff
 
+## Format map checkpoint, Dec 17, 2026
+
+The byte map is incomplete. All physical offsets in the original 217 parts are accounted for. Among extracted bytes, 13,583,559 are outside mapped ranges and 12,559,152 are inside mapped ranges with unknown meanings. The expanded counts are 13,994 and 179,266. The layers describe nested data; do not add their totals.
+
+Rebuild the counts with `python knowledge/evidence/scripts/EXP631/coverage.py`. It checks the [original atlas](evidence/2026-12-17_v0.5-EXP186.md), all published deltas through EXP-631 and the size of each layer. The experiment notes give the corresponding readers and the original and held-out checks. The held-out sets validate particular layouts; they are not counted in this atlas.
+
+[EXP-620](evidence/2026-12-17_v0.5-EXP620.md) reads reference-axis endpoints, directions and signed distances, including three source origins outside their segments. [EXP-626](evidence/2026-12-17_v0.5-EXP626.md) confirms the first referenced plane in 653 cases but leaves the second plane open. [EXP-624](evidence/2026-12-17_v0.5-EXP624.md) and [EXP-628](evidence/2026-12-17_v0.5-EXP628.md) check literal and archive-local short class tags. [EXP-630](evidence/2026-12-17_v0.5-EXP630.md) separates the counted words in swept-feature headers from both operation type and displayed body count.
+
+ResolvedFeatures accounts for 6,929,561 of the extracted bytes outside mapped ranges. Start with the component and naming gaps between checked feature nodes. Require an independently read feature identity in the same configuration before assigning ownership. Check geometry against native surfaces or a matched SolidWorks export and keep competing matches unassigned. A face name, a repeated class tag or a bounded interval is not enough.
+
+These results do not verify conversion without a display mesh on arbitrary parts. Use existing same-configuration SolidWorks exports first. STEP can test solid geometry, but it cannot establish the sequence of SolidWorks' display triangles. No assembly results are included.
+
+
 ## Checkpoint — 2026-11-29, EXP-119 to EXP-126 (head_face's fits)
 
 New here? Read [START_HERE.md](START_HERE.md) first.
