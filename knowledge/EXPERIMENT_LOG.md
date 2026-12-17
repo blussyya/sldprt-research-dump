@@ -2074,3 +2074,7 @@ The [second block](evidence/2026-12-17_v0.5-EXP179.md) gives the ghost body IDs 
 ## EXP-180, 2026-12-17. Fonts and dimension styles
 
 The [font tail](evidence/2026-12-17_v0.5-EXP180.md) gains a word in the later files. The [merged ledger](evidence/scripts/EXP180/ledger.json.xz) includes the new style records and the remaining gaps.
+
+## EXP-181, 2026-12-17. Modern filler
+
+The [block replay](evidence/2026-12-17_v0.5-EXP181.md) matches every byte of the modern filler. The generator skips some outputs after the true end record.
