@@ -1,0 +1,71 @@
+{
+  "checks": {
+    "boxMatchesFaceUnion1nm": 312,
+    "faceUnionMismatches": 2,
+    "fontTableParsed": 307,
+    "fullCopyToFontManager": 311,
+    "literalRootEnvironment": 318,
+    "mismatchesWithFaceUnionInsideRoot": 2,
+    "mismatchesWithRootInsideFaceUnion": 1,
+    "mismatchesWithSelfConsistentRoot": 0,
+    "nameAlsoInHeader2": 314,
+    "postBoundsWord1000": 299,
+    "rootWithoutCheckedDefinitionName": 1,
+    "rootWithoutCheckedDefinitionTransform": 3,
+    "sameWidthScaleOne": 314,
+    "sectionsChecked": 318,
+    "sectionsWithFaceBounds": 314,
+    "shiftedBoxMatches": 0,
+    "shiftedTransformMatches": 0,
+    "startsAfter96Bytes": 301,
+    "transformWithRotation": 302,
+    "verifiedRootEnvironments": 314
+  },
+  "rangeBytes": {
+    "boxCenter": 7488,
+    "boxHalfDiagonal": 2496,
+    "boxHigh": 7488,
+    "boxLow": 7488,
+    "environmentDeclaration": 6908,
+    "environmentName": 7378,
+    "environmentPrefixUnknown": 4082,
+    "exactCopyTailUnknown": 79361,
+    "postBoundsWordUnknown": 2392,
+    "rootBoundsUnknown": 176,
+    "rootWordsUnknown": 2512,
+    "rotation3x3": 21744,
+    "rotationPresent": 314,
+    "transformPrefixUnknown": 942,
+    "transformScale": 2512,
+    "translation3": 7536
+  },
+  "rangesSHA256": "50e274f0ce1b96a474674434ca96bf9d1ea0db80dabd026b2a34b5cd5f114d0b",
+  "widths": {
+    "bodyToFontManagerBytes": {
+      "304": 12,
+      "360": 1,
+      "372": 12,
+      "376": 289
+    },
+    "exactCopyBytes": {
+      "123": 1,
+      "168": 1,
+      "176": 1,
+      "304": 12,
+      "372": 12,
+      "376": 287
+    },
+    "kind": {
+      "DisplayLists__ZLB": 313,
+      "DisplayLists__Zip": 1
+    },
+    "release": {
+      "3400": 9,
+      "4400": 33,
+      "4700": 24,
+      "5000": 113,
+      "6000": 54,
+      "7000": 81
+    }
+  }
+}
