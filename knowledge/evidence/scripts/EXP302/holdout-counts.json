@@ -1,0 +1,128 @@
+{
+  "byStreamAndCode": [
+    [
+      [
+        "Config-N",
+        9000
+      ],
+      {
+        "checkedBytes": 9282,
+        "literalAccepted": 78,
+        "longerByTwoAccepted": 0,
+        "shorterByTwoAccepted": 0,
+        "wrappers": 78
+      }
+    ],
+    [
+      [
+        "Config-N",
+        10000
+      ],
+      {
+        "checkedBytes": 119,
+        "literalAccepted": 1,
+        "longerByTwoAccepted": 0,
+        "shorterByTwoAccepted": 0,
+        "wrappers": 1
+      }
+    ],
+    [
+      [
+        "Config-N",
+        11000
+      ],
+      {
+        "checkedBytes": 6292,
+        "literalAccepted": 44,
+        "longerByTwoAccepted": 0,
+        "shorterByTwoAccepted": 0,
+        "wrappers": 44
+      }
+    ],
+    [
+      [
+        "Config-N-ResolvedFeatures",
+        9000
+      ],
+      {
+        "checkedBytes": 7414,
+        "literalAccepted": 2,
+        "longerByTwoAccepted": 0,
+        "shortAccepted": 69,
+        "shorterByTwoAccepted": 0,
+        "wrappers": 71
+      }
+    ],
+    [
+      [
+        "Config-N-ResolvedFeatures",
+        10000
+      ],
+      {
+        "checkedBytes": 2288,
+        "longerByTwoAccepted": 0,
+        "shortAccepted": 22,
+        "shorterByTwoAccepted": 0,
+        "wrappers": 22
+      }
+    ],
+    [
+      [
+        "Config-N-ResolvedFeatures",
+        11000
+      ],
+      {
+        "checkedBytes": 3998,
+        "literalAccepted": 2,
+        "longerByTwoAccepted": 0,
+        "shortAccepted": 29,
+        "shorterByTwoAccepted": 0,
+        "wrappers": 31
+      }
+    ],
+    [
+      [
+        "Config-N-ResolvedFeatures",
+        14000
+      ],
+      {
+        "checkedBytes": 420,
+        "longerByTwoAccepted": 0,
+        "shortAccepted": 3,
+        "shorterByTwoAccepted": 0,
+        "wrappers": 3
+      }
+    ]
+  ],
+  "faceKindWords": {
+    "4": 1,
+    "5": 6,
+    "6": 136,
+    "7": 17,
+    "8": 16,
+    "10": 32,
+    "11": 4,
+    "12": 12,
+    "13": 1,
+    "14": 1,
+    "17": 2,
+    "18": 4,
+    "19": 2,
+    "20": 1,
+    "21": 1,
+    "22": 1,
+    "26": 4,
+    "35": 8,
+    "38": 1
+  },
+  "rangesSHA256": "bcd655883b8ef0342a67eeed58dc81d8d676428814b835a5c21953c359cfa401",
+  "rejected": [],
+  "totals": {
+    "checkedBytes": 29813,
+    "literalAccepted": 127,
+    "longerByTwoAccepted": 0,
+    "shortAccepted": 123,
+    "shorterByTwoAccepted": 0,
+    "wrappers": 250
+  }
+}

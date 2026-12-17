@@ -1,0 +1,43 @@
+{
+  "byStreamAndCode": [
+    [
+      [
+        "Config-N",
+        16000
+      ],
+      {
+        "checkedBytes": 155,
+        "literalAccepted": 1,
+        "longerByTwoAccepted": 0,
+        "shorterByTwoAccepted": 0,
+        "wrappers": 1
+      }
+    ],
+    [
+      [
+        "Config-N-ResolvedFeatures",
+        16000
+      ],
+      {
+        "checkedBytes": 560,
+        "longerByTwoAccepted": 0,
+        "shortAccepted": 4,
+        "shorterByTwoAccepted": 0,
+        "wrappers": 4
+      }
+    ]
+  ],
+  "faceKindWords": {
+    "6": 5
+  },
+  "rangesSHA256": "dca2f98448ac333c2f7d0a570f9844c9074f6116ab7d2e4796652fae887cf6b4",
+  "rejected": [],
+  "totals": {
+    "checkedBytes": 715,
+    "literalAccepted": 1,
+    "longerByTwoAccepted": 0,
+    "shortAccepted": 4,
+    "shorterByTwoAccepted": 0,
+    "wrappers": 5
+  }
+}
