@@ -2113,3 +2113,8 @@ reference. The two escaped tags in one archive need six bytes each.
 
 [Four curves in an unseen part](evidence/2026-12-17_v0.5-EXP189.md) show why
 a fit-point parameter cannot be read from the knot array.
+
+## EXP-190, 2026-12-17. Display body counts and face prefixes
+
+The [saved face prefix](evidence/2026-12-17_v0.5-EXP190.md) repeats the
+triangle and strip counts. Read the body face counts to group the records.

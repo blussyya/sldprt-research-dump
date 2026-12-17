@@ -1,0 +1,79 @@
+{
+  "byFamilyAndCode": [
+    [
+      "DisplayLists",
+      9000,
+      {
+        "arrayBytes": 3486312,
+        "arrays": 8213,
+        "bodies": 149,
+        "bodyPrefixBytes": 4470,
+        "boundBytes": 657040,
+        "declarations": 149,
+        "facePrefixBytes": 85706,
+        "faceStreams": 149,
+        "faces": 8213,
+        "late": 0,
+        "moreThanOneBody": 0,
+        "reversedCountMatches": 0,
+        "smallFalsePositives": 0
+      }
+    ],
+    [
+      "DisplayLists",
+      10000,
+      {
+        "arrayBytes": 512344,
+        "arrays": 1089,
+        "bodies": 23,
+        "bodyPrefixBytes": 690,
+        "boundBytes": 87120,
+        "declarations": 23,
+        "facePrefixBytes": 11442,
+        "faceStreams": 23,
+        "faces": 1089,
+        "late": 0,
+        "moreThanOneBody": 0,
+        "reversedCountMatches": 0,
+        "smallFalsePositives": 0
+      }
+    ],
+    [
+      "DisplayLists",
+      11000,
+      {
+        "arrayBytes": 5136,
+        "arrays": 6,
+        "bodies": 75,
+        "bodyPrefixBytes": 2250,
+        "boundBytes": 480,
+        "declarations": 75,
+        "facePrefixBytes": 60550,
+        "faceStreams": 75,
+        "faces": 5875,
+        "late": 0,
+        "moreThanOneBody": 0,
+        "reversedCountMatches": 130,
+        "smallFalsePositives": 0
+      }
+    ],
+    [
+      "DisplayLists",
+      14000,
+      {
+        "bodies": 3,
+        "bodyPrefixBytes": 90,
+        "declarations": 3,
+        "facePrefixBytes": 3192,
+        "faceStreams": 3,
+        "faces": 312,
+        "late": 0,
+        "moreThanOneBody": 0,
+        "reversedCountMatches": 0,
+        "smallFalsePositives": 0
+      }
+    ]
+  ],
+  "failures": [],
+  "rangesSHA256": "beb294e9b3dcb8064fb4277324c31120f9945c51114c6eea5afd33cba34457a2"
+}
