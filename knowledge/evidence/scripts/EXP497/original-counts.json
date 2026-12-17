@@ -1,0 +1,43 @@
+{
+  "counts": {
+    "alternate": {
+      "basenameAndTimeMatch": 24,
+      "basenameInXml": 24,
+      "matchAnyFileTime": 765,
+      "pathAndTimeMatch": 23,
+      "pathInXml": 23,
+      "records": 776,
+      "shiftedWordMatches": 0,
+      "withPathHandle": 35,
+      "withXmlFileTimes": 773
+    },
+    "declaration": {
+      "basenameAndTimeMatch": 110,
+      "basenameInXml": 110,
+      "matchAnyFileTime": 223,
+      "pathAndTimeMatch": 105,
+      "pathInXml": 105,
+      "records": 235,
+      "shiftedWordMatches": 0,
+      "withPathHandle": 156,
+      "withXmlFileTimes": 231
+    },
+    "indexed": {
+      "basenameAndTimeMatch": 389,
+      "basenameInXml": 389,
+      "matchAnyFileTime": 754,
+      "pathAndTimeMatch": 138,
+      "pathInXml": 138,
+      "records": 761,
+      "shiftedWordMatches": 0,
+      "withPathHandle": 393,
+      "withXmlFileTimes": 754
+    }
+  },
+  "filesWithMatch": {
+    "alternate": 24,
+    "declaration": 181,
+    "indexed": 19
+  },
+  "nsriMatches": 737
+}
