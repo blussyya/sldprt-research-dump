@@ -1,0 +1,75 @@
+{
+  "byRelease": {
+    "4700": {
+      "checkedParameterHeads": 1,
+      "scalarAt0": 1
+    },
+    "5000": {
+      "checkedParameterHeads": 13,
+      "scalarAt0": 13
+    },
+    "6000": {
+      "checkedParameterHeads": 10,
+      "scalarAt4": 10
+    },
+    "7000": {
+      "checkedParameterHeads": 17,
+      "scalarAt4": 17
+    },
+    "8000": {
+      "checkedParameterHeads": 4,
+      "scalarAt4": 4
+    },
+    "9000": {
+      "checkedParameterHeads": 44,
+      "scalarAt4": 44
+    },
+    "10000": {
+      "checkedParameterHeads": 14,
+      "scalarAt0": 14
+    },
+    "11000": {
+      "checkedParameterHeads": 43,
+      "scalarAt0": 43
+    },
+    "12000": {
+      "checkedParameterHeads": 2,
+      "scalarAt0": 2
+    },
+    "13000": {
+      "checkedParameterHeads": 16,
+      "scalarAt0": 16
+    },
+    "14000": {
+      "checkedParameterHeads": 3,
+      "scalarAt0": 3
+    },
+    "15000": {
+      "checkedParameterHeads": 3,
+      "scalarAt0": 3
+    },
+    "17000": {
+      "checkedParameterHeads": 2,
+      "scalarAt0": 2
+    }
+  },
+  "counts": {
+    "checkedParameterHeads": 172,
+    "declarations": 172,
+    "exactPMI": 5,
+    "labelSupportsRadius": 172,
+    "multipleCandidateSlots": 0,
+    "multipleConfirmedSlots": 0,
+    "oppositeFactorMatchesLabel": 0,
+    "oppositeFactorMatchesPMI": 0,
+    "qualifiedRadiusScalars": 172,
+    "shiftedParameterHeads": 0,
+    "shiftedValueMatchesLabel": 0,
+    "shiftedValueMatchesPMI": 0,
+    "withActiveConfigurationPMI": 5,
+    "withActiveConfigurationRadiusLabel": 172,
+    "withIndependentValueCheck": 172,
+    "withRadiusLabel": 172
+  },
+  "rangesSHA256": "d0211b30cafdb92c24b8718472b46011e3160dcb15cb51c030b9ef53e6546c4d"
+}

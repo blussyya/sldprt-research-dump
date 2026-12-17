@@ -1,0 +1,76 @@
+{
+  "byRelease": {
+    "4700": {
+      "checkedParameterHeads": 5,
+      "scalarAt0": 4
+    },
+    "7000": {
+      "checkedParameterHeads": 3,
+      "scalarAt4": 2
+    },
+    "8000": {
+      "checkedParameterHeads": 1,
+      "scalarAt4": 1
+    },
+    "9000": {
+      "checkedParameterHeads": 34,
+      "scalarAt4": 15
+    },
+    "11000": {
+      "checkedParameterHeads": 3,
+      "scalarAt0": 3
+    },
+    "12000": {
+      "checkedParameterHeads": 11,
+      "scalarAt0": 10
+    },
+    "13000": {
+      "checkedParameterHeads": 6,
+      "scalarAt0": 6
+    },
+    "14000": {
+      "checkedParameterHeads": 1,
+      "scalarAt0": 1
+    },
+    "15000": {
+      "checkedParameterHeads": 10,
+      "scalarAt0": 8
+    },
+    "16000": {
+      "checkedParameterHeads": 8,
+      "scalarAt0": 7
+    },
+    "17000": {
+      "checkedParameterHeads": 5,
+      "scalarAt0": 4
+    },
+    "18000": {
+      "checkedParameterHeads": 7,
+      "scalarAt0": 7
+    },
+    "19000": {
+      "checkedParameterHeads": 3,
+      "scalarAt0": 3
+    }
+  },
+  "counts": {
+    "checkedParameterHeads": 97,
+    "declarations": 98,
+    "exactPMI": 29,
+    "labelOrPMIWithoutUniqueValue": 19,
+    "labelSupportsRadius": 71,
+    "multipleCandidateSlots": 0,
+    "multipleConfirmedSlots": 0,
+    "oppositeFactorMatchesLabel": 1,
+    "oppositeFactorMatchesPMI": 0,
+    "qualifiedRadiusScalars": 71,
+    "shiftedParameterHeads": 0,
+    "shiftedValueMatchesLabel": 0,
+    "shiftedValueMatchesPMI": 0,
+    "withActiveConfigurationPMI": 29,
+    "withActiveConfigurationRadiusLabel": 58,
+    "withIndependentValueCheck": 71,
+    "withRadiusLabel": 90
+  },
+  "rangesSHA256": "54f2337944527c3336b304ddf08a560a39f6e2ead1b7ad45c2da844ebfda36f8"
+}
