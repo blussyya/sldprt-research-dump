@@ -1,0 +1,75 @@
+{
+  "checks": {
+    "compactTail": 30,
+    "fullyBoundedBetweenFontsAndLights": 37,
+    "independentFontAndLightBounds": 37,
+    "leadingScaleOne": 35,
+    "leadingTransformChecked": 35,
+    "leadingXYZAllZero": 35,
+    "sectionsChecked": 37,
+    "shiftedCopyMatches": 0
+  },
+  "rangesSHA256": "e090bde005548a9a4979360c01d1823532e3e2fbedf69d87be3c291fc6d7696b",
+  "release": {
+    "1500": {
+      "checkedCopies": 1
+    },
+    "1950": {
+      "checkedCopies": 1
+    },
+    "3400": {
+      "checkedCopies": 1
+    },
+    "4400": {
+      "checkedCopies": 2
+    },
+    "4700": {
+      "checkedCopies": 27
+    },
+    "6000": {
+      "checkedCopies": 3
+    },
+    "7000": {
+      "checkedCopies": 2
+    }
+  },
+  "sizes": {
+    "afterCopyBytes": {
+      "52": 1,
+      "66": 28,
+      "70": 2,
+      "208": 1,
+      "261": 1,
+      "484": 1,
+      "514": 1,
+      "522": 1,
+      "1368": 1
+    },
+    "beforeCopyBytes": {
+      "0": 2,
+      "33": 35
+    },
+    "bytesByField": {
+      "betweenCopyAndLightsUnknown": 4721,
+      "copyPrefixUnknown": 72,
+      "copyRotation3x3": 2232,
+      "copyRotationPresent": 37,
+      "copyTailUnknown": 1295,
+      "copyTransformPrefixUnknown": 111,
+      "copyTransformScale": 296,
+      "copyTranslation3": 888,
+      "emptyCString": 140,
+      "firstRotationPresent": 35,
+      "firstTransformScale": 280,
+      "firstTranslation3": 840,
+      "lightPrefixWordsUnknown": 296,
+      "shortTailPrefixWordsUnknown": 240
+    },
+    "copyBytes": {
+      "72": 1,
+      "73": 5,
+      "144": 1,
+      "145": 30
+    }
+  }
+}

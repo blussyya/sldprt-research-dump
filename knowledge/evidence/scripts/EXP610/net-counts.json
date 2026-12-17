@@ -1,0 +1,131 @@
+{
+  "checks": {
+    "compactTail": 90,
+    "firstHasRotation": 3,
+    "firstNonIdentity": 3,
+    "firstRotationOrthonormal": 3,
+    "firstRotationSameAsRoot": 0,
+    "fullyBoundedBetweenFontsAndLights": 312,
+    "independentFontAndLightBounds": 312,
+    "leadingScaleOne": 312,
+    "leadingTransformChecked": 312,
+    "leadingXYZAllZero": 312,
+    "sectionsChecked": 318,
+    "shiftedCopyMatches": 0
+  },
+  "rangesSHA256": "7a0ec6aaf03db4553c2c370a5c5287c5113bdb982aaf5b2a0d9e5c6f8a01cd22",
+  "release": {
+    "3400": {
+      "checkedCopies": 9
+    },
+    "4400": {
+      "checkedCopies": 33
+    },
+    "4700": {
+      "checkedCopies": 24
+    },
+    "5000": {
+      "checkedCopies": 112
+    },
+    "6000": {
+      "checkedCopies": 53
+    },
+    "7000": {
+      "checkedCopies": 81
+    }
+  },
+  "sizes": {
+    "afterCopyBytes": {
+      "64": 4,
+      "66": 74,
+      "70": 12,
+      "142": 1,
+      "194": 1,
+      "212": 12,
+      "220": 3,
+      "313": 1,
+      "358": 14,
+      "370": 2,
+      "412": 1,
+      "468": 1,
+      "472": 2,
+      "504": 2,
+      "514": 7,
+      "522": 64,
+      "534": 22,
+      "580": 1,
+      "650": 5,
+      "668": 16,
+      "684": 1,
+      "796": 2,
+      "814": 6,
+      "834": 3,
+      "868": 1,
+      "870": 1,
+      "896": 1,
+      "942": 1,
+      "970": 1,
+      "984": 1,
+      "1072": 1,
+      "1088": 1,
+      "1090": 1,
+      "1106": 5,
+      "1122": 1,
+      "1134": 2,
+      "1142": 1,
+      "1234": 6,
+      "1270": 1,
+      "1284": 3,
+      "1315": 1,
+      "1380": 2,
+      "1414": 1,
+      "1434": 1,
+      "1526": 1,
+      "1560": 1,
+      "1578": 1,
+      "1584": 1,
+      "1600": 1,
+      "1672": 1,
+      "1818": 1,
+      "1836": 1,
+      "1947": 1,
+      "1982": 2,
+      "2128": 1,
+      "2142": 1,
+      "2420": 1,
+      "2454": 1,
+      "2768": 1,
+      "2858": 1,
+      "3670": 1,
+      "3819": 1,
+      "4458": 1,
+      "5143": 1,
+      "11224": 1
+    },
+    "beforeCopyBytes": {
+      "33": 309,
+      "105": 3
+    },
+    "bytesByField": {
+      "betweenCopyAndLightsUnknown": 187347,
+      "copyPrefixUnknown": 624,
+      "copyRotation3x3": 21600,
+      "copyRotationPresent": 312,
+      "copyTailUnknown": 10920,
+      "copyTransformPrefixUnknown": 936,
+      "copyTransformScale": 2496,
+      "copyTranslation3": 7488,
+      "emptyCString": 1248,
+      "firstRotation3x3": 216,
+      "firstRotationPresent": 312,
+      "firstTransformScale": 2496,
+      "firstTranslation3": 7488,
+      "lightPrefixWordsUnknown": 2496,
+      "shortTailPrefixWordsUnknown": 720
+    },
+    "copyBytes": {
+      "73": 12,
+      "145": 300
+    }
+  }
+}
