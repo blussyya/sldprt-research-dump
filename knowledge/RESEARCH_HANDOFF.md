@@ -47,6 +47,14 @@ fixtures [EXP-687](evidence/2026-12-17_v0.5-EXP687.md) reads the first wrapped v
 stops at the next short class tag. Verify skipped object allocations and the next local
 name before relying on the archive index for ownership.
 
+[EXP-711](evidence/2026-12-17_v0.5-EXP711.md) uses a diagnostic +2/+4 archive-index adjustment
+to read later wrappers. All 234 independently bounded receiving points match native vertices
+on earlier support loops. [EXP-712](evidence/2026-12-17_v0.5-EXP712.md) joins them to the first
+extrusion profile and verifies all three incident face roles, including 61 later P8 sides. The
+diagnostic shift does not account for the missing allocations. Continue with typed field
+reads before the first literal wrapper or an independent archive-index witness. Do not
+promote the index shift to a reader rule. These records do not change the original atlas.
+
 These results do not verify conversion without a display mesh on arbitrary parts. Use existing same-configuration SolidWorks exports first. STEP can test solid geometry, but it cannot establish the sequence of SolidWorks' display triangles. No assembly results are included.
 
 

@@ -1,0 +1,54 @@
+{
+  "byRelease": {
+    "11000": 69,
+    "9000": 165
+  },
+  "indexProbe": {
+    "bad class name after moExtrusion_c": 106,
+    "no reader for moDetailFolder_c (schema 1) after moDocsFolder_c": 10,
+    "no reader for moRefDimHandle_c (schema 1) after moDetailCabinet_c": 22,
+    "no reader for moSelectionSetData_c (schema 1) after moHistoryFolder_c": 2,
+    "terminal feature word: expected 2, got 0 after moDocsFolder_c": 3,
+    "top-level reference after moDetailCabinet_c": 9,
+    "unknown class index after moDocsFolder_c": 20,
+    "unknown class index after moExtrusion_c": 67,
+    "unknown class index after moMaterialFolder_c": 1,
+    "unknown class index after moOriginProfileFeature_c": 3,
+    "unknown class index after moProfileFeature_c": 7
+  },
+  "native": {
+    "bodyWordAt16IsZero": 234,
+    "checkedPlacement": 234,
+    "modelChecked": 234,
+    "onMatchedSupportLoop": 234,
+    "pointDirect": 234,
+    "pointDirectCurrent": 0,
+    "pointExactEarlierOnly": 234,
+    "pointPlanarProjection": 234,
+    "rawWordMatchExactVertexID": 0,
+    "rawWordMatchExactVertexIndex": 0,
+    "sameTrimMatchedBodyExact": 234,
+    "sameTrimMatchedBodyOnlyProjection": 0,
+    "sameTrimMatchedBodyProjection": 234,
+    "sameTrimMatchedBodyUniqueVertex": 234,
+    "shiftedPointControl": 0,
+    "supportLoopIncidenceCompared": 234,
+    "uniqueNativeVertexAcrossMatchingStates": 234,
+    "withIndependentlyMatchedSupportBody": 234
+  },
+  "negativeControls": {
+    "oneExtra": 0,
+    "zero": 0
+  },
+  "receivers": {
+    "correctLocalF64Offset": 234,
+    "diagnosticWrappers": 234,
+    "exactCountedPoint": 234,
+    "knownNamingRowFound": 234,
+    "oneCheckedNearbyPlane": 234,
+    "parentEndsAtReceiver": 234,
+    "parentSentinelsFound": 234,
+    "shiftedLateBoundary": 0,
+    "topologyPrefixFound": 234
+  }
+}

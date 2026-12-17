@@ -1,0 +1,63 @@
+{
+  "bySide": [
+    [
+      9000,
+      1,
+      "Z-",
+      110
+    ],
+    [
+      9000,
+      2,
+      "X+",
+      165
+    ],
+    [
+      9000,
+      3,
+      "Z+",
+      12
+    ],
+    [
+      9000,
+      8,
+      "Z+",
+      43
+    ],
+    [
+      11000,
+      1,
+      "Z-",
+      47
+    ],
+    [
+      11000,
+      2,
+      "X+",
+      69
+    ],
+    [
+      11000,
+      3,
+      "Z+",
+      4
+    ],
+    [
+      11000,
+      8,
+      "Z+",
+      18
+    ]
+  ],
+  "counts": {
+    "capOnPositiveYFar": 234,
+    "crossRoleNumericCollision": 157,
+    "exactExtrusionChild": 234,
+    "exactFaceRoleAndP": 234,
+    "shiftedProjectionMatches": 0,
+    "sideP8": 61,
+    "sideP8AsP3WouldStillMatch": 0,
+    "sideP8AtZMaximum": 61,
+    "starCompared": 234
+  }
+}
