@@ -1,0 +1,53 @@
+{
+  "byRelease": {
+    "5000": {
+      "checked": 54
+    },
+    "6000": {
+      "checked": 123
+    },
+    "7000": {
+      "checked": 54
+    },
+    "8000": {
+      "checked": 42
+    },
+    "9000": {
+      "checked": 177
+    },
+    "10000": {
+      "checked": 80
+    },
+    "11000": {
+      "checked": 93
+    },
+    "13000": {
+      "checked": 22
+    },
+    "14000": {
+      "checked": 6
+    }
+  },
+  "counts": {
+    "axisGeometryCandidates": 654,
+    "literalCandidates": 85,
+    "matchedLiteral": 85,
+    "matchedShort": 566,
+    "planeSourcesVerified": 651,
+    "shiftedSourceMatches": 0,
+    "shortCandidates": 566,
+    "sourceSecondMatchesFeatureNode": 426,
+    "sourceSecondWithFeatureClock": 651,
+    "sourceWordInUnixSecondRange": 651,
+    "verifiedFiles": 72
+  },
+  "rangesSHA256": "78e7d6049478352491a77a03362cac0df848bebe9636de98e4505331a3ab1623",
+  "uniqueShortTagsPerStream": {
+    "1": 82
+  },
+  "unitBodyWidths": {
+    "43": 530,
+    "67": 93,
+    "79": 28
+  }
+}

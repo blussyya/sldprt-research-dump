@@ -1,0 +1,30 @@
+{
+  "byRelease": {
+    "11000": {
+      "checked": 1
+    },
+    "16000": {
+      "checked": 1
+    }
+  },
+  "counts": {
+    "axisGeometryCandidates": 155,
+    "literalCandidates": 2,
+    "matchedShort": 2,
+    "planeSourcesVerified": 2,
+    "shiftedSourceMatches": 0,
+    "shortCandidates": 3,
+    "sourceSecondMatchesFeatureNode": 1,
+    "sourceSecondWithFeatureClock": 2,
+    "sourceWordInUnixSecondRange": 2,
+    "verifiedFiles": 2
+  },
+  "rangesSHA256": "ccd2fbd00eb73aca27c063dfa5a99264e168e797f5cc7eedc87a91029be0e06e",
+  "uniqueShortTagsPerStream": {
+    "1": 2
+  },
+  "unitBodyWidths": {
+    "67": 1,
+    "79": 1
+  }
+}
