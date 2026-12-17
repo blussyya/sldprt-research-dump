@@ -1,0 +1,57 @@
+{
+  "geometry": {
+    "allIndependentlyLocatedReceivers": 227,
+    "axisNormalToPlane": 205,
+    "directAxisMatch": 205,
+    "distinctCrossingDirections": 0,
+    "earlierAxisOnly": 9,
+    "finalAxisMatch": 196,
+    "nativeHistoryAvailable": 218,
+    "oneNativeFaceNumber": 57,
+    "onlyProjected": 1,
+    "receiversWithPose": 218,
+    "shiftedNoncollinear": 0,
+    "singleRadiusAcrossFullMatches": 71,
+    "uniqueAxisDirection": 205
+  },
+  "names": {
+    "exact.line": 0,
+    "exact.point": 205,
+    "exactAxisWithGuardedNamedPrefix": 136,
+    "exactNativeType.cone": 43,
+    "exactNativeType.cylinder": 205,
+    "knownEarlierSourceName": 121,
+    "knownEarlierSourceWithExactAxis": 115,
+    "receiver.line": 1,
+    "receiver.point": 217,
+    "single.bodyPointer": 144,
+    "single.faceNumber": 32,
+    "sourceFeatureRole.Cut": 5,
+    "sourceFeatureRole.Extrusion": 81,
+    "sourceFeatureRole.Feature": 10,
+    "sourceFeatureRole.HoleWizard": 24,
+    "sourceFeatureRole.Sketch": 1
+  },
+  "prefix": {
+    "literal": 236,
+    "namedShape": 160,
+    "nestedLiteral": 24,
+    "ordinaryComponentStart": 183,
+    "predictedPrefixShape": 173,
+    "singleGuardedPrefix": 173,
+    "verifiedShiftControl": 0
+  },
+  "receivers": {
+    "exactPoseCandidate": 218,
+    "inOneReceivingEntity": 227,
+    "line": 2,
+    "point": 225
+  },
+  "tags": {
+    "axisNamedStringNearby": 0,
+    "literal": 236,
+    "withNearbyNativeFrame": 0,
+    "withTopologyPrefix": 224,
+    "withVersionMarkers": 158
+  }
+}
