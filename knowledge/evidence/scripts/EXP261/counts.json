@@ -1,0 +1,131 @@
+{
+  "byCode": {
+    "629": {},
+    "1500": {},
+    "1950": {},
+    "3400": {},
+    "4400": {},
+    "4700": {
+      "oneEntityBytes": 3992,
+      "oneEntityLists": 21,
+      "oneEntityRecords": 79,
+      "pairLists": 22,
+      "typeOffset.26": 79,
+      "zeroWordBeforePairCount": 1
+    },
+    "6000": {},
+    "7000": {
+      "oneEntityBytes": 3390,
+      "oneEntityLists": 21,
+      "oneEntityRecords": 62,
+      "pairLists": 24,
+      "typeOffset.26": 62,
+      "zeroWordBeforePairCount": 3
+    },
+    "8000": {
+      "oneEntityBytes": 4904,
+      "oneEntityLists": 22,
+      "oneEntityRecords": 90,
+      "pairLists": 29,
+      "typeOffset.26": 90,
+      "zeroWordBeforePairCount": 7
+    },
+    "9000": {
+      "oneEntityBytes": 47660,
+      "oneEntityLists": 313,
+      "oneEntityRecords": 871,
+      "pairLists": 342,
+      "typeOffset.26": 871,
+      "zeroWordBeforePairCount": 29
+    },
+    "10000": {
+      "oneEntityBytes": 1466,
+      "oneEntityLists": 4,
+      "oneEntityRecords": 27,
+      "pairLists": 5,
+      "typeOffset.28": 27,
+      "zeroWordBeforePairCount": 1
+    },
+    "11000": {
+      "oneEntityBytes": 15508,
+      "oneEntityLists": 59,
+      "oneEntityRecords": 285,
+      "pairLists": 64,
+      "typeOffset.28": 285,
+      "zeroWordBeforePairCount": 5
+    },
+    "12000": {
+      "oneEntityBytes": 13460,
+      "oneEntityLists": 34,
+      "oneEntityRecords": 248,
+      "pairLists": 38,
+      "typeOffset.28": 248,
+      "zeroWordBeforePairCount": 4
+    },
+    "13000": {
+      "oneEntityBytes": 9344,
+      "oneEntityLists": 28,
+      "oneEntityRecords": 172,
+      "pairLists": 35,
+      "typeOffset.28": 172,
+      "zeroWordBeforePairCount": 7
+    },
+    "14000": {
+      "oneEntityBytes": 218,
+      "oneEntityLists": 1,
+      "oneEntityRecords": 4,
+      "pairLists": 1,
+      "typeOffset.28": 4
+    },
+    "15000": {
+      "oneEntityBytes": 16172,
+      "oneEntityLists": 59,
+      "oneEntityRecords": 297,
+      "pairLists": 65,
+      "typeOffset.28": 297,
+      "zeroWordBeforePairCount": 6
+    },
+    "16000": {
+      "oneEntityBytes": 33346,
+      "oneEntityLists": 95,
+      "oneEntityRecords": 614,
+      "pairLists": 127,
+      "typeOffset.28": 614,
+      "zeroWordBeforePairCount": 32
+    },
+    "17000": {
+      "oneEntityBytes": 6196,
+      "oneEntityLists": 20,
+      "oneEntityRecords": 114,
+      "pairLists": 28,
+      "typeOffset.28": 114,
+      "zeroWordBeforePairCount": 8
+    },
+    "18000": {
+      "oneEntityBytes": 21538,
+      "oneEntityLists": 44,
+      "oneEntityRecords": 390,
+      "pairLists": 62,
+      "typeOffset.29": 390,
+      "zeroWordBeforePairCount": 18
+    },
+    "19000": {}
+  },
+  "counts": {
+    "oneEntityBytes": 177194,
+    "oneEntityLists": 721,
+    "oneEntityRecords": 3253,
+    "pairLists": 842,
+    "typeOffset.26": 1102,
+    "typeOffset.28": 1761,
+    "typeOffset.29": 390,
+    "zeroWordBeforePairCount": 121
+  },
+  "kinds": {
+    "4": 1567,
+    "5": 1667,
+    "17": 17,
+    "65": 2
+  },
+  "rangesSHA256": "790b2f453dd135d55b57f8165746fc9a37a5b086cc665ebc77d4be11d49680a5"
+}

@@ -1,0 +1,52 @@
+{
+  "byCode": {
+    "9000": {
+      "oneEntityBytes": 185716,
+      "oneEntityLists": 977,
+      "oneEntityRecords": 3403,
+      "pairLists": 977,
+      "typeOffset.26": 3403
+    },
+    "10000": {
+      "oneEntityBytes": 28206,
+      "oneEntityLists": 144,
+      "oneEntityRecords": 517,
+      "pairLists": 145,
+      "typeOffset.28": 517,
+      "zeroWordBeforePairCount": 1
+    },
+    "11000": {
+      "oneEntityBytes": 106676,
+      "oneEntityLists": 499,
+      "oneEntityRecords": 1957,
+      "pairLists": 536,
+      "typeOffset.28": 1957,
+      "zeroWordBeforePairCount": 37
+    },
+    "14000": {
+      "oneEntityBytes": 4788,
+      "oneEntityLists": 18,
+      "oneEntityRecords": 88,
+      "pairLists": 18,
+      "typeOffset.28": 88
+    }
+  },
+  "counts": {
+    "oneEntityBytes": 325386,
+    "oneEntityLists": 1638,
+    "oneEntityRecords": 5965,
+    "pairLists": 1676,
+    "typeOffset.26": 3403,
+    "typeOffset.28": 2562,
+    "zeroWordBeforePairCount": 38
+  },
+  "kinds": {
+    "4": 2982,
+    "5": 2907,
+    "17": 71,
+    "50": 2,
+    "64": 2,
+    "65": 1
+  },
+  "rangesSHA256": "eee319d1be51c78846bfbe46c02a1cdee804aef02134bd8e129c1036513cd5e8"
+}
