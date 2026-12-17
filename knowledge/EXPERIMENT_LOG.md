@@ -2098,3 +2098,8 @@ The [next records](evidence/2026-12-17_v0.5-EXP184.md) after the arcs explain ev
 ## EXP-186, 2026-12-17. Three offset maps
 
 The [file and stream maps](evidence/2026-12-17_v0.5-EXP186.md) include the modern filler blocks, the sketch arrays and the open ranges at each scale.
+
+## EXP-187, 2026-12-17. Spline handles and curve arrays
+
+The [spline lists](evidence/2026-12-17_v0.5-EXP187.md) carry point slots, knots and
+control points. Their interior slots and the ellipse axes explain 286 excess use counts.
