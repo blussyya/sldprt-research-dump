@@ -1,0 +1,39 @@
+{
+  "checks": [
+    [
+      "8c323b93",
+      17,
+      0,
+      259,
+      229,
+      {
+        "predicted": 1597,
+        "observed": 3023,
+        "predictedExact": 1594,
+        "missingExactButNear1um": 3,
+        "observedOffGrid": 1429,
+        "offGridNear100nm": 1429,
+        "offGridNear1um": 1429,
+        "maxChordMetres": 6.7832206857757835e-9
+      }
+    ],
+    [
+      "8c323b93",
+      17,
+      0,
+      265,
+      226,
+      {
+        "predicted": 1603,
+        "observed": 3034,
+        "predictedExact": 1599,
+        "missingExactButNear1um": 4,
+        "observedOffGrid": 1435,
+        "offGridNear100nm": 1435,
+        "offGridNear1um": 1435,
+        "maxChordMetres": 6.752592162067478e-9
+      }
+    ]
+  ],
+  "rangesSHA256": "9c20b489fcb34735c9de0ce82db0d74aed2efbb74a38023abcfec0aca3de737b"
+}

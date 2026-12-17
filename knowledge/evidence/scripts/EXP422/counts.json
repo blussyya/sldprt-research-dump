@@ -1,0 +1,41 @@
+{
+  "byType": {
+    "blend": {
+      "faces": 2,
+      "vertices": 3303,
+      "unsupported": 3303
+    },
+    "bspline": {
+      "faces": 6,
+      "vertices": 28472,
+      "offSurfaceNormals": 4711,
+      "offSurfaceDirectNativePositive": 56,
+      "offSurfaceNativeVectorNear1em5": 4711,
+      "offSurfaceNativeVectorExactF32": 34,
+      "otherNormals": 23761,
+      "otherDirectNativePositive": 48,
+      "otherNativeVectorNear1em5": 23761,
+      "otherNativeVectorExactF32": 217,
+      "checkedChordNormals": 3248,
+      "linearNear1em5": 24,
+      "linearExactF32": 0,
+      "unitLinearNear1em5": 56,
+      "unitLinearExactF32": 0
+    }
+  },
+  "byFile": {
+    "b8fa3e6c": {
+      "faces": 2,
+      "vertices": 3303
+    },
+    "8c323b93": {
+      "faces": 2,
+      "vertices": 28368
+    },
+    "03d40c03": {
+      "faces": 4,
+      "vertices": 104
+    }
+  },
+  "rangesSHA256": "7d4b3c215dc00c41ec81537888bee6fd942652d96e463dc46f09ce42aa3e180b"
+}
