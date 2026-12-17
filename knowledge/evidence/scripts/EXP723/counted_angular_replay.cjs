@@ -1,0 +1,11 @@
+'use strict';
+const fs=require('node:fs');
+const {createRequire}=require('node:module');
+const vm=require('node:vm');
+const path=require.resolve('../EXP722/counted_contour_box.cjs');
+let source=fs.readFileSync(path,'utf8');
+const anchor="JSON.stringify(contour)+";
+if(source.split(anchor).length!==2)throw Error('contour reader anchor');
+const patch="const angleIndex=new Map((process.env.ANGULAR_MAP?JSON.parse(fs.readFileSync(process.env.ANGULAR_MAP,'utf8')):[])\n                        .map(row=>[row[0]+':'+row[2]+':'+row[4],row]));\nconst oldAngle=READ.sgAnglDim;\nREAD.sgAnglDim=(r,o)=>{\n const row=angleIndex.get(r.currDigest.slice(0,8)+':'+r.saveCode+':'+o.at);\n if(!r.vertexTail||!row||(row[10]&&row[10]!=='sgAnglDim')){\n  if(oldAngle)return oldAngle(r,o);\n  throw Error('angular dimension outside counted input at '+o.at);\n }\n const [_,stream,c,sketch,start,body,value,meta,footer,end,kind,mode,flag,handles]=row;\n r.expect(body,r.p,'angular body');\n r.expect(0,r.u32(),'angular header');\n o.param=r.object('angular parameter');\n r.expect('moAngleParameter_c',o.param?.class,'angular parameter type');\n r.expect(value+8+Number(process.env.ANGLE_VALUE_SHIFT??0),r.p,'angular scalar end');\n if(!Number.isFinite(o.param?.value)||!o.param?.node)throw Error('angular parameter scalar at '+value);\n const first=handles[0][0];\n if(first-r.p<0)throw Error('angular pre-handle size at '+r.p);\n o.pre=r.bytes(first-r.p);\n o.handles=[];\n for(const [p,z,k,slot] of handles){\n  r.expect(p,r.p,'angular handle start');\n  const h=r.object('angular handle');\n  r.expect(z,r.p,'angular handle end');\n  r.expect(slot,h?.id,'angular slot');\n  if(k)r.expect(k,h?.class,'angular handle class');\n  o.handles.push(h);\n }\n r.expect(footer,r.p,'angular footer');\n r.bytes(end-footer);\n r.edgeEnds.push(['checkedAngle',r.currDigest.slice(0,8),c,stream,sketch,o.at,end,mode,flag,\n     o.param.value,o.handles.map(h=>[h.id,h.class])]);\n};\n";
+source=source.replace(anchor,"JSON.stringify("+JSON.stringify(patch)+"+contour)+");
+vm.compileFunction(source,['require'])(createRequire(path));

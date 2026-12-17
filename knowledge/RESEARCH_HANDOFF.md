@@ -97,8 +97,10 @@ The earlier bogus profile and top-level stops came from the incomplete edge-obje
 [EXP-722](evidence/2026-12-17_v0.5-EXP722.md) reads three nested references and one box in each of
 the 168 counted contours. All names link to the indexed sketch, but the trim words do not select
 a closed P-number or segment-ID triple. The box matches one closed triangle in 96 sketches and
-two in 16. The duplicate contour and geometry for 56 unmatched boxes remain open. Five cases
-that stop at an angular dimension use a separate reader path.
+two in 16. The duplicate contour and geometry for 56 unmatched boxes remain open.
+[EXP-723](evidence/2026-12-17_v0.5-EXP723.md) reads ten paired angular records in the other five
+sketches and reaches their contour boxes. Eight values match the supplementary line angle.
+Both records in `2e72e8a6` request an absent local line slot. Keep that geometry unassigned.
 
 These results do not verify conversion without a display mesh on arbitrary parts. Use existing same-configuration SolidWorks exports first. STEP can test solid geometry, but it cannot establish the sequence of SolidWorks' display triangles. No assembly results are included.
 
