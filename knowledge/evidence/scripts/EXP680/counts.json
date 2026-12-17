@@ -1,0 +1,46 @@
+{
+  "byLabel": {
+    "circularPattern.centreHandleClass": 10,
+    "circularPattern.centreHandleMinusOne": 20,
+    "circularPattern.centreHandleZeroWord": 20,
+    "circularPattern.centrePointSlot": 10,
+    "circularPattern.instanceCount": 10,
+    "circularPattern.instanceCountCopy": 10,
+    "circularPattern.listCount": 10
+  },
+  "conflicts": {
+    "679": {
+      "parameter.scalarU32": 20,
+      "pattern127.count": 2,
+      "pattern127.ownIndex": 16,
+      "pattern127.predecessor": 16,
+      "pattern127.successor": 16,
+      "sketchPattern.count": 8,
+      "sketchPattern.predecessorIndex": 136,
+      "sketchPattern.rowIndex": 136,
+      "sketchPattern.successorIndex": 136
+    }
+  },
+  "deltaSHA256": "8b615711d91b8bba81a7f8892e8822d22b77d774d42a42f985b504d3ccfcfea6",
+  "expandedExplicitUnknown": 179266,
+  "extractedExplicitUnknown": 12576438,
+  "newExtractedBytes": 90,
+  "refinedByLabel": {
+    "circularPattern.instanceStep": 152
+  },
+  "refinedExtractedBytes": 152,
+  "remainingBytes": {
+    "expanded": 13994,
+    "extracted": 13549198
+  },
+  "remainingCMgr": 634859,
+  "remainingDisplayLists": 763357,
+  "remainingDownstreamIdData": 0,
+  "remainingExpanded": {
+    "DisplayLists__ZLB": 5338,
+    "DisplayLists__Zip": 410,
+    "VisualStates__ZLB": 8246
+  },
+  "remainingResolvedFeatures": 6895200,
+  "remainingVisualStates": 641423
+}
