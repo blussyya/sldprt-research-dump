@@ -1,0 +1,102 @@
+{
+  "byCode": {
+    "629": {
+      "parts": 1
+    },
+    "1500": {
+      "parts": 1
+    },
+    "1950": {
+      "parts": 1
+    },
+    "3400": {
+      "parts": 1
+    },
+    "4400": {
+      "parts": 2
+    },
+    "4700": {
+      "parts": 27
+    },
+    "6000": {
+      "parts": 3
+    },
+    "7000": {
+      "parts": 2
+    },
+    "8000": {
+      "parts": 2,
+      "templateStrings": 9
+    },
+    "9000": {
+      "parts": 4,
+      "templateStrings": 13
+    },
+    "10000": {
+      "parts": 7,
+      "templateStrings": 22
+    },
+    "11000": {
+      "parts": 7,
+      "templateStrings": 19
+    },
+    "12000": {
+      "parts": 15,
+      "templateStrings": 51
+    },
+    "13000": {
+      "parts": 11,
+      "templateStrings": 30
+    },
+    "14000": {
+      "parts": 6,
+      "templateStrings": 9
+    },
+    "15000": {
+      "bitmapEndsAtIds": 5,
+      "endMinusFourMatches": 0,
+      "endMinusOneRowMatches": 0,
+      "endPlusFourMatches": 0,
+      "endPlusOneRowMatches": 0,
+      "fourthBytesAllZero": 5,
+      "parts": 64,
+      "pixelBytes": 96000,
+      "pixelCount": 24000,
+      "templateStrings": 154,
+      "validHeaderAndLength": 5
+    },
+    "16000": {
+      "parts": 15,
+      "templateStrings": 51
+    },
+    "17000": {
+      "parts": 18,
+      "templateStrings": 55
+    },
+    "18000": {
+      "parts": 16,
+      "templateStrings": 55
+    },
+    "19000": {
+      "parts": 14,
+      "templateStrings": 42
+    }
+  },
+  "rangesSHA256": "125ce9b70ed8807e341451484333865adeeaec4278848d5886f9d214a196487a",
+  "sizes": {
+    "80x60 stride 320": 5
+  },
+  "totals": {
+    "bitmapEndsAtIds": 5,
+    "endMinusFourMatches": 0,
+    "endMinusOneRowMatches": 0,
+    "endPlusFourMatches": 0,
+    "endPlusOneRowMatches": 0,
+    "fourthBytesAllZero": 5,
+    "parts": 217,
+    "pixelBytes": 96000,
+    "pixelCount": 24000,
+    "templateStrings": 510,
+    "validHeaderAndLength": 5
+  }
+}
