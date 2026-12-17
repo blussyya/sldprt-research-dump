@@ -1,0 +1,44 @@
+{
+  "byLabel": {
+    "dualLinearPattern.directionXY": 64,
+    "dualLinearPattern.firstCount": 8,
+    "dualLinearPattern.firstCountCopy": 8,
+    "dualLinearPattern.firstCountDimension": 4,
+    "dualLinearPattern.firstStepMetres": 16,
+    "dualLinearPattern.listCount": 4,
+    "dualLinearPattern.secondCount": 8,
+    "dualLinearPattern.secondCountCopy": 8,
+    "dualLinearPattern.secondCountDimension": 4,
+    "dualLinearPattern.secondStepMetres": 16
+  },
+  "conflicts": {
+    "681": {
+      "parameter.scalarU32": 8,
+      "pattern127.count": 2,
+      "sketchPattern.count": 2
+    }
+  },
+  "deltaSHA256": "5d82406f31c90d2ba95accaba40af7805e9a4635f1cdd9af4b70f791f7f21afb",
+  "expandedExplicitUnknown": 179266,
+  "extractedExplicitUnknown": 12575706,
+  "newExtractedBytes": 140,
+  "refinedByLabel": {
+    "dualLinearPattern.firstOrdinal": 366,
+    "dualLinearPattern.secondOrdinal": 366
+  },
+  "refinedExtractedBytes": 732,
+  "remainingBytes": {
+    "expanded": 13994,
+    "extracted": 13549058
+  },
+  "remainingCMgr": 634859,
+  "remainingDisplayLists": 763357,
+  "remainingDownstreamIdData": 0,
+  "remainingExpanded": {
+    "DisplayLists__ZLB": 5338,
+    "DisplayLists__Zip": 410,
+    "VisualStates__ZLB": 8246
+  },
+  "remainingResolvedFeatures": 6895060,
+  "remainingVisualStates": 641423
+}
