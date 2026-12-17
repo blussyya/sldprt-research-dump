@@ -204,11 +204,12 @@ def inspect(f):
                 worst = max(worst,err)
 
 
-root,maps,out = map(Path,sys.argv[1:])
-for f in inputs(root,maps):
-    inspect(f)
-body=json.dumps(ranges,separators=(',',':')).encode()
-out.write_bytes(gzip.compress(body,mtime=0))
-print(json.dumps(dict(types=types,classes=fields,links=links,multi=multi,planes=planes,
-                      maxNormalError=worst,dimensions=dims,rangesSHA256=hashlib.sha256(body).hexdigest()),
-                 indent=2,sort_keys=True))
+if __name__ == "__main__":
+    root,maps,out = map(Path,sys.argv[1:])
+    for f in inputs(root,maps):
+        inspect(f)
+    body=json.dumps(ranges,separators=(',',':')).encode()
+    out.write_bytes(gzip.compress(body,mtime=0))
+    print(json.dumps(dict(types=types,classes=fields,links=links,multi=multi,planes=planes,
+                          maxNormalError=worst,dimensions=dims,rangesSHA256=hashlib.sha256(body).hexdigest()),
+                     indent=2,sort_keys=True))

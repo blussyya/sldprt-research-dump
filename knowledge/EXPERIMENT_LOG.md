@@ -2141,3 +2141,8 @@ confirm the line slots against the sketch coordinates.
 [The delta](evidence/2026-12-17_v0.5-EXP194.md) applies the new ranges to
 EXP-186 without overlaps. Outside ranges remain separate from unknown fields
 inside named records.
+
+## EXP-195, 2026-12-17. Named feature parameters
+
+[The parameter payload](evidence/2026-12-17_v0.5-EXP195.md) agrees with all
+1,513 comparable PMI values. Read the parameter class to choose its width.
