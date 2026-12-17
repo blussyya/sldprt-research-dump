@@ -2103,3 +2103,8 @@ The [file and stream maps](evidence/2026-12-17_v0.5-EXP186.md) include the moder
 
 The [spline lists](evidence/2026-12-17_v0.5-EXP187.md) carry point slots, knots and
 control points. Their interior slots and the ellipse axes explain 286 excess use counts.
+
+## EXP-188, 2026-12-17. External sketch references
+
+[Four archive tags](evidence/2026-12-17_v0.5-EXP188.md) lead into a component
+reference. The two escaped tags in one archive need six bytes each.

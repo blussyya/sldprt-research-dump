@@ -1,0 +1,477 @@
+{
+  "byCode": {
+    "4700": {
+      "bytes": 7867,
+      "class": 59,
+      "declaration": 81,
+      "moSketchExtRef_w": 26,
+      "moTempAxisRef_w": 1,
+      "nameEmpty": 1,
+      "nameNonASCII": 5,
+      "oldSaveCode": 10,
+      "references": 35,
+      "run2": 35,
+      "sameSaveCode": 25,
+      "suffixBytes": 924,
+      "tagBytes": 1921,
+      "trailerBytes": 560,
+      "versionAtSuffixMinus26": 0,
+      "wrongComponentOffset": 29,
+      "zeroSaveCode": 0
+    },
+    "7000": {
+      "bytes": 13704,
+      "class": 194,
+      "declaration": 14,
+      "moSketchExtRef_w": 3,
+      "nameEmpty": 0,
+      "nameNonASCII": 28,
+      "oldSaveCode": 0,
+      "references": 52,
+      "run2": 52,
+      "sameSaveCode": 52,
+      "suffixBytes": 1076,
+      "tagBytes": 683,
+      "trailerBytes": 832,
+      "versionAtSuffixMinus26": 0,
+      "wrongComponentOffset": 8,
+      "zeroSaveCode": 0
+    },
+    "8000": {
+      "bytes": 13000,
+      "class": 169,
+      "declaration": 5,
+      "moSketchExtRef_w": 1,
+      "moTempAxisRef_w": 1,
+      "nameEmpty": 3,
+      "nameNonASCII": 0,
+      "oldSaveCode": 0,
+      "references": 44,
+      "run2": 44,
+      "sameSaveCode": 44,
+      "suffixBytes": 660,
+      "tagBytes": 456,
+      "trailerBytes": 704,
+      "versionAtSuffixMinus26": 0,
+      "wideClass": 2,
+      "wrongComponentOffset": 5,
+      "zeroSaveCode": 0
+    },
+    "9000": {
+      "bytes": 118723,
+      "class": 1619,
+      "declaration": 145,
+      "moSketchExtRef_w": 40,
+      "nameEmpty": 0,
+      "nameNonASCII": 0,
+      "oldSaveCode": 0,
+      "references": 441,
+      "run2": 441,
+      "sameSaveCode": 441,
+      "suffixBytes": 8304,
+      "tagBytes": 6418,
+      "trailerBytes": 7056,
+      "versionAtSuffixMinus26": 0,
+      "wrongComponentOffset": 65,
+      "zeroSaveCode": 0
+    },
+    "10000": {
+      "bytes": 2735,
+      "class": 48,
+      "nameEmpty": 0,
+      "nameNonASCII": 0,
+      "oldSaveCode": 4,
+      "references": 12,
+      "run2": 12,
+      "sameSaveCode": 6,
+      "suffixBytes": 280,
+      "tagBytes": 96,
+      "trailerBytes": 192,
+      "versionAtSuffixMinus26": 0,
+      "wrongComponentOffset": 0,
+      "zeroSaveCode": 2
+    },
+    "11000": {
+      "bytes": 28525,
+      "class": 456,
+      "declaration": 16,
+      "moSketchExtRef_w": 5,
+      "nameEmpty": 0,
+      "nameNonASCII": 0,
+      "oldSaveCode": 1,
+      "references": 118,
+      "run2": 118,
+      "sameSaveCode": 117,
+      "suffixBytes": 3624,
+      "tagBytes": 1267,
+      "trailerBytes": 1888,
+      "versionAtSuffixMinus26": 0,
+      "wrongComponentOffset": 6,
+      "zeroSaveCode": 0
+    },
+    "12000": {
+      "bytes": 38687,
+      "class": 394,
+      "declaration": 34,
+      "moSketchExtRef_w": 7,
+      "moTempAxisRef_w": 4,
+      "nameEmpty": 9,
+      "nameNonASCII": 0,
+      "oldSaveCode": 11,
+      "references": 107,
+      "run2": 98,
+      "sameSaveCode": 87,
+      "suffixBytes": 1464,
+      "tagBytes": 1513,
+      "trailerBytes": 1568,
+      "versionAtSuffixMinus26": 89,
+      "withoutMarker": 9,
+      "wrongComponentOffset": 20,
+      "zeroSaveCode": 0
+    },
+    "13000": {
+      "bytes": 27278,
+      "class": 244,
+      "declaration": 28,
+      "moSketchExtRef_w": 6,
+      "moTempAxisRef_w": 3,
+      "nameEmpty": 14,
+      "nameNonASCII": 35,
+      "oldSaveCode": 3,
+      "references": 68,
+      "run3": 63,
+      "sameSaveCode": 58,
+      "suffixBytes": 1312,
+      "tagBytes": 1102,
+      "trailerBytes": 1260,
+      "versionAtSuffixMinus26": 5,
+      "withoutMarker": 5,
+      "wrongComponentOffset": 15,
+      "zeroSaveCode": 2
+    },
+    "14000": {
+      "bytes": 2116,
+      "class": 16,
+      "declaration": 4,
+      "moSketchExtRef_w": 1,
+      "nameEmpty": 0,
+      "nameNonASCII": 5,
+      "oldSaveCode": 0,
+      "references": 5,
+      "run3": 5,
+      "sameSaveCode": 5,
+      "suffixBytes": 110,
+      "tagBytes": 117,
+      "trailerBytes": 100,
+      "versionAtSuffixMinus26": 0,
+      "wrongComponentOffset": 2,
+      "zeroSaveCode": 0
+    },
+    "15000": {
+      "bytes": 45362,
+      "class": 340,
+      "declaration": 156,
+      "moSketchExtRef_w": 47,
+      "moTempAxisRef_w": 3,
+      "nameEmpty": 6,
+      "nameNonASCII": 32,
+      "oldSaveCode": 15,
+      "references": 124,
+      "run3": 122,
+      "sameSaveCode": 107,
+      "suffixBytes": 2546,
+      "tagBytes": 4111,
+      "trailerBytes": 2440,
+      "versionAtSuffixMinus26": 14,
+      "withoutMarker": 2,
+      "wrongComponentOffset": 62,
+      "zeroSaveCode": 0
+    },
+    "16000": {
+      "bytes": 170282,
+      "class": 1693,
+      "declaration": 47,
+      "moSketchExtRef_w": 7,
+      "moTempAxisRef_w": 7,
+      "nameEmpty": 33,
+      "nameNonASCII": 139,
+      "oldSaveCode": 5,
+      "references": 435,
+      "run3": 435,
+      "sameSaveCode": 430,
+      "suffixBytes": 7124,
+      "tagBytes": 4358,
+      "trailerBytes": 8700,
+      "versionAtSuffixMinus26": 0,
+      "wrongComponentOffset": 32,
+      "zeroSaveCode": 0
+    },
+    "17000": {
+      "bytes": 28135,
+      "class": 234,
+      "declaration": 30,
+      "moSketchExtRef_w": 7,
+      "moTempAxisRef_w": 3,
+      "nameEmpty": 18,
+      "nameNonASCII": 17,
+      "oldSaveCode": 15,
+      "references": 66,
+      "run3": 53,
+      "sameSaveCode": 32,
+      "suffixBytes": 934,
+      "tagBytes": 1123,
+      "trailerBytes": 1060,
+      "versionAtSuffixMinus26": 0,
+      "withoutMarker": 13,
+      "wrongComponentOffset": 16,
+      "zeroSaveCode": 6
+    },
+    "18000": {
+      "bytes": 33987,
+      "class": 294,
+      "declaration": 38,
+      "moSketchExtRef_w": 9,
+      "moTempAxisRef_w": 1,
+      "nameEmpty": 13,
+      "nameNonASCII": 20,
+      "oldSaveCode": 19,
+      "references": 83,
+      "run3": 81,
+      "sameSaveCode": 58,
+      "suffixBytes": 1080,
+      "tagBytes": 1396,
+      "trailerBytes": 1620,
+      "versionAtSuffixMinus26": 0,
+      "withoutMarker": 2,
+      "wrongComponentOffset": 18,
+      "zeroSaveCode": 4
+    },
+    "19000": {
+      "bytes": 9662,
+      "class": 68,
+      "declaration": 24,
+      "moSketchExtRef_w": 6,
+      "moTempAxisRef_w": 1,
+      "nameEmpty": 7,
+      "nameNonASCII": 0,
+      "oldSaveCode": 5,
+      "references": 23,
+      "run3": 21,
+      "sameSaveCode": 12,
+      "suffixBytes": 346,
+      "tagBytes": 664,
+      "trailerBytes": 420,
+      "versionAtSuffixMinus26": 0,
+      "withoutMarker": 2,
+      "wrongComponentOffset": 10,
+      "zeroSaveCode": 4
+    }
+  },
+  "declaredTargets": {
+    "moCompEdge_c": 42,
+    "moCompFace_c": 2,
+    "moCompRefAxis_c": 1,
+    "moCompSilhEdge_c": 4,
+    "moCompSilhVertex_c": 1,
+    "moCompSketchEntHandle_c": 160,
+    "moCompVertex_c": 50
+  },
+  "failures": [],
+  "files": 151,
+  "rangesSHA256": "2d42e969771c7c4670be4966d1fb0a69a31d45d4e725d6cb4ac7030b60dc3777",
+  "stats": {
+    "sampled": 1613
+  },
+  "version": [
+    [
+      4700,
+      3800,
+      6
+    ],
+    [
+      4700,
+      4400,
+      4
+    ],
+    [
+      4700,
+      4700,
+      25
+    ],
+    [
+      7000,
+      7000,
+      52
+    ],
+    [
+      8000,
+      8000,
+      44
+    ],
+    [
+      9000,
+      9000,
+      441
+    ],
+    [
+      10000,
+      0,
+      2
+    ],
+    [
+      10000,
+      8000,
+      4
+    ],
+    [
+      10000,
+      10000,
+      6
+    ],
+    [
+      11000,
+      7000,
+      1
+    ],
+    [
+      11000,
+      11000,
+      117
+    ],
+    [
+      12000,
+      5000,
+      9
+    ],
+    [
+      12000,
+      9000,
+      1
+    ],
+    [
+      12000,
+      10000,
+      1
+    ],
+    [
+      12000,
+      12000,
+      87
+    ],
+    [
+      13000,
+      0,
+      2
+    ],
+    [
+      13000,
+      9000,
+      3
+    ],
+    [
+      13000,
+      13000,
+      58
+    ],
+    [
+      14000,
+      14000,
+      5
+    ],
+    [
+      15000,
+      4400,
+      14
+    ],
+    [
+      15000,
+      4700,
+      1
+    ],
+    [
+      15000,
+      15000,
+      107
+    ],
+    [
+      16000,
+      13000,
+      3
+    ],
+    [
+      16000,
+      14000,
+      2
+    ],
+    [
+      16000,
+      16000,
+      430
+    ],
+    [
+      17000,
+      0,
+      6
+    ],
+    [
+      17000,
+      16000,
+      15
+    ],
+    [
+      17000,
+      17000,
+      32
+    ],
+    [
+      18000,
+      0,
+      4
+    ],
+    [
+      18000,
+      8000,
+      2
+    ],
+    [
+      18000,
+      12000,
+      6
+    ],
+    [
+      18000,
+      15000,
+      5
+    ],
+    [
+      18000,
+      16000,
+      6
+    ],
+    [
+      18000,
+      18000,
+      58
+    ],
+    [
+      19000,
+      0,
+      4
+    ],
+    [
+      19000,
+      4700,
+      2
+    ],
+    [
+      19000,
+      15000,
+      3
+    ],
+    [
+      19000,
+      19000,
+      12
+    ]
+  ]
+}
