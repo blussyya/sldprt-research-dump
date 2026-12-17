@@ -1,0 +1,32 @@
+{
+  "byCode": {
+    "9000": 4487,
+    "10000": 659,
+    "11000": 10589,
+    "14000": 90
+  },
+  "countBytesBeforeHandle": {
+    "8": 11338,
+    "10": 4487
+  },
+  "counts": {
+    "bodies": 15825,
+    "boundedTail": 13510,
+    "roundedLabelCandidates": 8577,
+    "roundedLabelsFit": 5019,
+    "sameFirstHandleAtShift-2": 0,
+    "sameFirstHandleAtShift2": 0,
+    "tailUnknownBytesAllZero": 13509,
+    "twoDistinctSlots": 15653,
+    "twoSameClassTags": 12924
+  },
+  "layoutByFloatHandleCount": {
+    "0/43/2": 11338,
+    "4/43/2": 4487
+  },
+  "rangesSHA256": "ace5bc1dfa55d618b62248906ec1e7d57f191f35b8abbd3bbd690f2c60e953fb",
+  "suffixWidths": {
+    "36": 13509,
+    "40": 1
+  }
+}

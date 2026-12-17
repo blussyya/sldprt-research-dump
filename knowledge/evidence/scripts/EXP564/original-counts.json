@@ -1,0 +1,50 @@
+{
+  "byCode": {
+    "7000": 392,
+    "8000": 741,
+    "9000": 704,
+    "10000": 51,
+    "11000": 628,
+    "12000": 678,
+    "13000": 563,
+    "14000": 4,
+    "15000": 1230,
+    "16000": 1800,
+    "17000": 708,
+    "18000": 556,
+    "19000": 95
+  },
+  "countBytesBeforeHandle": {
+    "8": 6313,
+    "10": 1837
+  },
+  "counts": {
+    "bodies": 8150,
+    "boundedTail": 6985,
+    "pmiCandidates": 2112,
+    "pmiExactF64": 636,
+    "pmiExactF64AtShift-2": 0,
+    "pmiExactF64AtShift2": 0,
+    "pmiF64AndIdTogether": 0,
+    "pmiIdAtFirstU32": 10,
+    "pmiIdCandidates": 1600,
+    "roundedLabelCandidates": 3827,
+    "roundedLabelsFit": 1482,
+    "sameFirstHandleAtShift-2": 0,
+    "sameFirstHandleAtShift2": 0,
+    "tailUnknownBytesAllZero": 6979,
+    "twoDistinctSlots": 8065,
+    "twoSameClassTags": 6561
+  },
+  "layoutByFloatHandleCount": {
+    "0/43/2": 5662,
+    "0/44/2": 651,
+    "4/43/2": 1837
+  },
+  "rangesSHA256": "731204e5e78d36e189164c922113a2f8e8c0a068ce800e2d86d5e79535cc8ee3",
+  "suffixWidths": {
+    "12": 346,
+    "36": 6633,
+    "40": 6
+  }
+}

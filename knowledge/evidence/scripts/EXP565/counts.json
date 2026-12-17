@@ -1,0 +1,56 @@
+{
+  "byLabel": {
+    "dimensionHandleBody.firstWordUnknown": 15204,
+    "dimensionHandleBody.handleClassTag": 15204,
+    "dimensionHandleBody.handleCount": 7602,
+    "dimensionHandleBody.handleMinusOne": 30408,
+    "dimensionHandleBody.handlePrefixUnknown": 24444,
+    "dimensionHandleBody.handleSlot": 15204,
+    "dimensionHandleBody.handleZeroWord": 30408,
+    "dimensionHandleBody.prefixFieldsUnknown": 74667,
+    "dimensionHandleBody.prefixZerosUnknown": 3276,
+    "dimensionHandleBody.storedF64": 29456,
+    "dimensionHandleBody.tailBytesUnknown": 96676,
+    "dimensionHandleBody.tailFirstClassTag": 7310,
+    "dimensionHandleBody.tailLastClassTag": 7310,
+    "dimensionHandleBody.tailZeroWord": 14620,
+    "dimensionHandleBody.threeOneWords": 23256,
+    "dimensionHandleBody.threeZeroBytes": 11403
+  },
+  "conflicts": {
+    "564": {
+      "parameter.scalarF64": 4224,
+      "sketchDimension.afterParameterUnknown": 85310,
+      "sketchDimension.dimensionTailUnknown": 90600,
+      "sketchDimension.handleCount": 150,
+      "sketchDimension.handlePrefixUnknown": 19432,
+      "sketchDimension.listCount": 24,
+      "sketchDimension.parameterPrefixUnknown": 4072,
+      "sketchDimension.typeWord": 17396,
+      "sketchDimension.valueF64": 31520,
+      "sketchDimension.valueFlag": 8698
+    }
+  },
+  "deltaSHA256": "0aaa202e84a8f0731e346caaa90f122c60350180c162353624289a0b6c95104f",
+  "expandedExplicitUnknown": 146433,
+  "extractedExplicitUnknown": 11582057,
+  "newExtractedBytes": 406448,
+  "refinedByLabel": {
+    "dimensionHandleBody.handleClassTag": 17396,
+    "dimensionHandleBody.handleCount": 8548,
+    "dimensionHandleBody.handleMinusOne": 34792,
+    "dimensionHandleBody.handleSlot": 17396,
+    "dimensionHandleBody.handleZeroWord": 34792,
+    "dimensionHandleBody.tailFirstClassTag": 6660,
+    "dimensionHandleBody.tailLastClassTag": 6660,
+    "dimensionHandleBody.tailZeroWord": 13320,
+    "dimensionHandleBody.threeOneWords": 25644,
+    "dimensionHandleBody.threeZeroBytes": 13047
+  },
+  "refinedExtractedBytes": 178255,
+  "remainingBytes": {
+    "expanded": 77519,
+    "extracted": 15457690
+  },
+  "remainingResolvedFeatures": 8250631
+}
