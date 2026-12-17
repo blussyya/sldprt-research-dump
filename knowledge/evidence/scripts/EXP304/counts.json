@@ -1,0 +1,131 @@
+{
+  "byArchive": [
+    [
+      "073482d3",
+      9,
+      6
+    ],
+    [
+      "0739c559",
+      7,
+      1
+    ],
+    [
+      "14f9214b",
+      9,
+      2
+    ],
+    [
+      "1e794aad",
+      11,
+      62
+    ],
+    [
+      "2f121983",
+      9,
+      6
+    ],
+    [
+      "300d7f07",
+      8,
+      3
+    ],
+    [
+      "300f9732",
+      24,
+      1
+    ],
+    [
+      "300f9732",
+      38,
+      1
+    ],
+    [
+      "4803f393",
+      9,
+      9
+    ],
+    [
+      "4febfc67",
+      10,
+      2
+    ],
+    [
+      "e1f38af5",
+      32,
+      3
+    ]
+  ],
+  "byCode": {
+    "629": {},
+    "1500": {},
+    "1950": {},
+    "3400": {},
+    "4400": {},
+    "4700": {
+      "bytesInNewPrefixes": 1435,
+      "matchingTagPair": 3,
+      "newPrefixes": 3,
+      "shiftedCStringStart": 0
+    },
+    "6000": {},
+    "7000": {
+      "bytesInNewPrefixes": 1030,
+      "matchingTagPair": 2,
+      "newPrefixes": 2,
+      "shiftedCStringStart": 0
+    },
+    "8000": {
+      "badCStringBoundaries": 12,
+      "bytesInNewPrefixes": 519,
+      "matchingTagPair": 13,
+      "newPrefixes": 1,
+      "shiftedCStringStart": 0
+    },
+    "9000": {},
+    "10000": {},
+    "11000": {},
+    "12000": {
+      "bytesInNewPrefixes": 1645,
+      "matchingTagPair": 3,
+      "newPrefixes": 3,
+      "shiftedCStringStart": 0
+    },
+    "13000": {
+      "bytesInNewPrefixes": 1118,
+      "matchingTagPair": 2,
+      "newPrefixes": 2,
+      "shiftedCStringStart": 0
+    },
+    "14000": {},
+    "15000": {
+      "bytesInNewPrefixes": 4146,
+      "matchingTagPair": 6,
+      "newPrefixes": 6,
+      "shiftedCStringStart": 0
+    },
+    "16000": {
+      "badCStringBoundaries": 5,
+      "bytesInNewPrefixes": 10425,
+      "matchingTagPair": 20,
+      "newPrefixes": 15,
+      "shiftedCStringStart": 0
+    },
+    "17000": {
+      "bytesInNewPrefixes": 44538,
+      "matchingTagPair": 64,
+      "newPrefixes": 64,
+      "shiftedCStringStart": 0
+    },
+    "18000": {},
+    "19000": {}
+  },
+  "rangesSHA256": "2456c983a0c90f39decc3b750688083a7844653335f16ede0e46992bc76b55a9",
+  "totals": {
+    "badCStringBoundaries": 17,
+    "bytesInNewPrefixes": 64856,
+    "matchingTagPair": 113,
+    "newPrefixes": 96,
+    "shiftedCStringStart": 0
+  }
+}
