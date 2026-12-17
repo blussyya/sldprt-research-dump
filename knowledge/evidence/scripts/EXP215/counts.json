@@ -1,0 +1,118 @@
+{
+  "added": {
+    "213": {
+      "extracted": 110294
+    },
+    "214": {
+      "extracted": 56166
+    }
+  },
+  "deltaSHA256": "b987a5b710959cb83cb7604b1ad362fa1dab8d57255c90ad6cb41dcd82d3ff21",
+  "namedUnknownBytes": {
+    "appearance.bodyUnknown": 396536,
+    "appearance.prefixWordsUnknown": 8112,
+    "cam.documentHeaderWordsUnknown": 384,
+    "cam.headerWordsUnknown": 384,
+    "cam.versionTailUnknown": 184,
+    "camPdm.dateHeaderUnknown": 384,
+    "camPdm.tailUnknown": 11232,
+    "camPdm.versionHeaderUnknown": 672,
+    "configuration.finalTrailerUnknown": 1624,
+    "configuration.rowTrailerUnknown": 1956,
+    "definition.billOfMaterialsWordsUnknown": 3834,
+    "definition.environmentBodyUnknown": 164122,
+    "definition.fontWordsUnknown": 64252,
+    "definition.transformPrefixUnknown": 648,
+    "ellipse.tailWordUnknown": 26,
+    "external.componentBodyUnknown": 28441,
+    "external.handleTailUnknown": 1688,
+    "external.sourceWordUnknown": 1812,
+    "featureNode.childPrefixUnknown": 107446,
+    "featureNode.fixedPrefixUnknown": 160860,
+    "featureNode.laterWordUnknown": 61280,
+    "featureNode.tailUnknown": 321720,
+    "featureNode.variantPrefixUnknown": 3914,
+    "featureNode.wordUnknown": 15320,
+    "headerLog.afterLogWordsUnknown": 3072,
+    "headerLog.beforeExternalObjectUnknown": 1824,
+    "headerLog.headerWordUnknown": 1032,
+    "headerLog.stampWordsUnknown": 103336,
+    "parameter.headerTailUnknown": 96990,
+    "recovered.externalUnknown": 133361,
+    "recovered.sharpTailUnknown": 148,
+    "recovered.sharpWordUnknown": 148,
+    "sketch.object": 418371,
+    "sketchChain.tailUnknown": 75816,
+    "sketchDimension.afterParameterUnknown": 12102,
+    "sketchDimension.handlePrefixUnknown": 2550,
+    "sketchDimension.objectWordUnknown": 2160,
+    "sketchDimension.parameterPrefixUnknown": 6144,
+    "spline.extraValuesUnknown": 5936,
+    "unitTable.commonBodyUnknown": 255178,
+    "unitTable.memberTailUnknown": 8619
+  },
+  "overlap": {
+    "214": {
+      "parameter.header": 6480,
+      "parameter.headerTailUnknown": 3840,
+      "parameter.nameNode": 5424,
+      "parameter.scalarF64": 544
+    }
+  },
+  "remaining": {
+    "expanded": {
+      "Animator__ZLB": 4036,
+      "DisplayLists__ZLB": 1662017,
+      "DisplayLists__Zip": 37648,
+      "VisualStates__ZLB": 33259
+    },
+    "extracted": {
+      "3DViewMetaData": 4,
+      "Animator": 60020,
+      "AssyVisualData": 340,
+      "CMMotionLoadMapU": 9470,
+      "CMgr": 1310681,
+      "CMgrHdr": 148,
+      "CnfgObjs": 350493,
+      "Config-N": 5007937,
+      "Config-N-CnfgObjs": 16298,
+      "Config-N-DownstreamIdData": 184895,
+      "Config-N-ModelHeader": 59089,
+      "Config-N-ResolvedFeatures": 18035052,
+      "Config0-Schema1": 17163,
+      "CusProps": 102540,
+      "DLUpdateStamp": 1272,
+      "Definition": 192138,
+      "DisplayLists": 7964318,
+      "GSSLMachineWorks": 1527353,
+      "Header": 3963,
+      "Header2": 67376,
+      "MATERIALTREE": 169872,
+      "MBLinkData": 131013,
+      "MOLDFLOWXpress": 3360,
+      "ModelStamps": 2520,
+      "OLE_Item_Data": 496,
+      "OleItems": 261127,
+      "PBPDF": 222,
+      "Printing": 2806,
+      "SwDocContentMgrInfo": 135730,
+      "TextureNameMap": 236,
+      "ThirdPtySTGStore": 77508,
+      "View Orientation Data": 1872,
+      "VisualStates": 1311729,
+      "VisualStates_DisplayPane": 16,
+      "eModelLic": 840
+    }
+  },
+  "remainingBytes": {
+    "expanded": 1736960,
+    "extracted": 37009897
+  },
+  "totals": {
+    "expanded": 75183326,
+    "extracted": 178721829,
+    "files": 217,
+    "physical": 81468633,
+    "streams": 9087
+  }
+}
