@@ -1,0 +1,56 @@
+{
+  "codes": {
+    "16000": {
+      "configBytes": 3355,
+      "configRecords": 5,
+      "directView": 5,
+      "mgrCompared": 5,
+      "mgrCopiedToMoreConfigs": 0,
+      "mgrMatchBytes": 3355,
+      "mgrShift-2": 0,
+      "mgrShift2": 0,
+      "mgrUniqueMatch": 5,
+      "viewBytes": 3025,
+      "viewCompared": 5,
+      "viewFirstColorMatch": 5,
+      "viewFullMatch": 0,
+      "viewMaterialNamesMatch": 5,
+      "viewNonzeroColorMatch": 5,
+      "viewShift-2": 0,
+      "viewShift2": 0
+    }
+  },
+  "exceptions": [],
+  "files": 5,
+  "lengths": {
+    "CMgr": {
+      "645": 5
+    },
+    "Config-N": {
+      "645": 5
+    },
+    "VisualStates": {
+      "579": 5
+    }
+  },
+  "rangesSHA256": "33790b2335d4c16897c5e0794f65c78612b6646983fcbab626783b581415febf",
+  "totals": {
+    "configBytes": 3355,
+    "configRecords": 5,
+    "directView": 5,
+    "mgrCompared": 5,
+    "mgrCopiedToMoreConfigs": 0,
+    "mgrMatchBytes": 3355,
+    "mgrShift-2": 0,
+    "mgrShift2": 0,
+    "mgrUniqueMatch": 5,
+    "viewBytes": 3025,
+    "viewCompared": 5,
+    "viewFirstColorMatch": 5,
+    "viewFullMatch": 0,
+    "viewMaterialNamesMatch": 5,
+    "viewNonzeroColorMatch": 5,
+    "viewShift-2": 0,
+    "viewShift2": 0
+  }
+}

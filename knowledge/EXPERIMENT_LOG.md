@@ -2156,3 +2156,9 @@ bend-line arrays with different point-use words. All other bytes agree.
 
 [Six skipped lists](evidence/2026-12-17_v0.5-EXP197.md) read once the
 external objects' variable lengths count toward the ellipse stride.
+
+## EXP-198, 2026-12-17. Appearance records in three archives
+
+[Configuration appearance bytes](evidence/2026-12-17_v0.5-EXP198.md) match
+the manager on 207 original and 255 later parts. The display-state copy
+differs on many of the same parts.
