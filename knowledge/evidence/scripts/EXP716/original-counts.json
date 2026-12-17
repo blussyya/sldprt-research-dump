@@ -1,0 +1,53 @@
+{
+  "native": {
+    "bodyWordAt16IsZero": 1,
+    "checkedPlacement": 1,
+    "modelChecked": 1,
+    "onMatchedSupportLoop": 0,
+    "pointDirect": 1,
+    "pointDirectCurrent": 1,
+    "pointExactEarlierOnly": 0,
+    "pointPlanarProjection": 1,
+    "rawWordMatchExactVertexID": 0,
+    "rawWordMatchExactVertexIndex": 0,
+    "sameTrimMatchedBodyExact": 0,
+    "sameTrimMatchedBodyOnlyProjection": 1,
+    "sameTrimMatchedBodyProjection": 1,
+    "sameTrimMatchedBodyUniqueVertex": 0,
+    "shiftedPointControl": 0,
+    "supportLoopIncidenceCompared": 0,
+    "uniqueNativeVertexAcrossMatchingStates": 0,
+    "withIndependentlyMatchedSupportBody": 1
+  },
+  "placement": {
+    "independentWithinSketchFrame": 1,
+    "oneExactSameSketchPlacement": 1,
+    "receiverLocations": 3,
+    "sameArrayInterval": 2,
+    "shortPlacement": 1
+  },
+  "support": {
+    "analyticInput": 1,
+    "comparedSupportedScope": 1,
+    "embeddedBoundsAgree": 0,
+    "embeddedBoundsAvailable": 1,
+    "embeddedPlaneAgrees": 1,
+    "finalCompleteMatches": 0,
+    "finalPlanes": 4,
+    "finalRingMatches": 0,
+    "finalStates": 1,
+    "mainCompleteMatches": 7,
+    "mainPlanes": 96,
+    "mainRingMatches": 7,
+    "mainStates": 44,
+    "scopePlaneCandidates": 1,
+    "scopesWithAnyExactMatch": 1,
+    "scopesWithExactOnlyInHistory": 1,
+    "scopesWithHistoricalExact": 1,
+    "uniqueEmbeddedPayloads": 1
+  },
+  "witnesses": {
+    "directFinalOutsideSupportStates": 1,
+    "projectionOnlyInSupportState": 1
+  }
+}

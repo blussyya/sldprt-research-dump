@@ -1,0 +1,156 @@
+{
+  "ambiguousRows": [
+    [
+      "c7f9f188",
+      7,
+      10000,
+      28321,
+      32087,
+      36849,
+      29684,
+      [
+        [
+          2117,
+          201
+        ],
+        [
+          2196,
+          22
+        ]
+      ],
+      [
+        [
+          2117,
+          201
+        ],
+        [
+          2196,
+          22
+        ]
+      ],
+      [
+        [
+          "main",
+          2105,
+          79,
+          2
+        ],
+        [
+          "main",
+          2150,
+          79,
+          2
+        ]
+      ],
+      [
+        [
+          "main",
+          2105,
+          79,
+          2,
+          [
+            [
+              2117,
+              201
+            ]
+          ]
+        ],
+        [
+          "main",
+          2150,
+          79,
+          2,
+          [
+            [
+              2196,
+              22
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "c7f9f188",
+      7,
+      10000,
+      28321,
+      32087,
+      36849,
+      30218,
+      [
+        [
+          2161,
+          209
+        ],
+        [
+          2194,
+          25
+        ]
+      ],
+      [
+        [
+          2161,
+          209
+        ],
+        [
+          2194,
+          25
+        ]
+      ],
+      [
+        [
+          "main",
+          2105,
+          79,
+          2
+        ],
+        [
+          "main",
+          2150,
+          79,
+          2
+        ]
+      ],
+      [
+        [
+          "main",
+          2105,
+          79,
+          2,
+          [
+            [
+              2161,
+              209
+            ]
+          ]
+        ],
+        [
+          "main",
+          2150,
+          79,
+          2,
+          [
+            [
+              2194,
+              25
+            ]
+          ]
+        ]
+      ]
+    ]
+  ],
+  "counts": {
+    "allPoints": 1053,
+    "ambiguousPointID": 2,
+    "ambiguousPointIDFixedByScope": 0,
+    "ambiguousPointState": 15,
+    "ambiguousStateFixedByScope": 0,
+    "multiPointScopesNoCommonState": 0,
+    "multiPointScopesWithNarrowing": 0,
+    "multiplePoints": 405,
+    "multiplePointsWithCommonState": 405,
+    "multiplePointsWithOneCommonState": 400,
+    "sketchScopes": 582,
+    "sketchScopesWithMultipleCommonStates": 10
+  }
+}

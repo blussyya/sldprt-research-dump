@@ -70,6 +70,14 @@ a shared feature ID. [EXP-715](evidence/2026-12-17_v0.5-EXP715.md) replaces gene
 geometry check needs a placement from the receiving sketch, not an earlier neighbor. No
 additional multisource receiver passed that placement check.
 
+[EXP-716](evidence/2026-12-17_v0.5-EXP716.md) recovers short placements for 512 held-out
+multisource vertices and one original vertex. The held-out points all match earlier support
+loops. In the original part, only projection agrees with the matched earlier support body;
+the exact point appears outside those states. [EXP-717](evidence/2026-12-17_v0.5-EXP717.md)
+shows that aggregating vertices within a sketch cannot choose between states 2105 and 2150
+in `c7f9f188`. Check the embedded topology identities or independent state selectors rather
+than borrowing a final vertex or inferring a state from loop geometry alone.
+
 These results do not verify conversion without a display mesh on arbitrary parts. Use existing same-configuration SolidWorks exports first. STEP can test solid geometry, but it cannot establish the sequence of SolidWorks' display triangles. No assembly results are included.
 
 
