@@ -1,0 +1,90 @@
+{
+  "byExperiment": {
+    "187": {
+      "extracted": 341614
+    },
+    "188": {
+      "sketch.object": 83409
+    },
+    "190": {
+      "expanded": 20814,
+      "extracted": 929970
+    },
+    "191": {
+      "extracted": 61554
+    },
+    "192": {
+      "extracted": 1087470
+    },
+    "193": {
+      "extracted": 106569
+    }
+  },
+  "deltaSHA256": "35ff559c76314f1c3e94a0a7f033a820c98b8163a285b5b7dfc7bb60b6a61c0f",
+  "namedUnknownBytes": {
+    "configuration.finalTrailerUnknown": 1624,
+    "configuration.rowTrailerUnknown": 1956,
+    "recovered.externalUnknown": 133361,
+    "recovered.sharpTailUnknown": 148,
+    "recovered.sharpWordUnknown": 148,
+    "sketch.object": 456654,
+    "spline.extraValuesUnknown": 44144
+  },
+  "remaining": {
+    "expanded": {
+      "Animator__ZLB": 4036,
+      "DisplayLists__ZLB": 1662017,
+      "DisplayLists__Zip": 37648,
+      "VisualStates__ZLB": 50266
+    },
+    "extracted": {
+      "3DViewMetaData": 4,
+      "Animator": 60020,
+      "AssyVisualData": 340,
+      "CMMotionLoadMapU": 9470,
+      "CMgr": 1447291,
+      "CMgrHdr": 148,
+      "CnfgObjs": 350493,
+      "Config-N": 5563639,
+      "Config-N-CnfgObjs": 16298,
+      "Config-N-DownstreamIdData": 184895,
+      "Config-N-ModelHeader": 762107,
+      "Config-N-ResolvedFeatures": 18579687,
+      "Config0-Schema1": 17163,
+      "CusProps": 102540,
+      "DLUpdateStamp": 1272,
+      "Definition": 992731,
+      "DisplayLists": 7994686,
+      "GSSLCAMWorksPDM": 13632,
+      "GSSLMachineWorks": 1616529,
+      "Header": 3963,
+      "Header2": 887164,
+      "MATERIALTREE": 169872,
+      "MBLinkData": 131013,
+      "MOLDFLOWXpress": 3360,
+      "ModelStamps": 2520,
+      "OLE_Item_Data": 496,
+      "OleItems": 261127,
+      "PBPDF": 222,
+      "Printing": 2806,
+      "SwDocContentMgrInfo": 135730,
+      "TextureNameMap": 236,
+      "ThirdPtySTGStore": 77508,
+      "View Orientation Data": 1872,
+      "VisualStates": 1430633,
+      "VisualStates_DisplayPane": 16,
+      "eModelLic": 840
+    }
+  },
+  "remainingBytes": {
+    "expanded": 1753967,
+    "extracted": 40822323
+  },
+  "totals": {
+    "expanded": 75183326,
+    "extracted": 178721829,
+    "files": 217,
+    "physical": 81468633,
+    "streams": 9087
+  }
+}

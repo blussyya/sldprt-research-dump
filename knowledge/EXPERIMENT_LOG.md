@@ -2135,3 +2135,9 @@ stored coordinates of each virtual sharp.
 The [counted groups](evidence/2026-12-17_v0.5-EXP193.md) separate relations
 with one, two and three handles. Horizontal and vertical constraints
 confirm the line slots against the sketch coordinates.
+
+## EXP-194, 2026-12-17. Updated gaps in the three offset maps
+
+[The delta](evidence/2026-12-17_v0.5-EXP194.md) applies the new ranges to
+EXP-186 without overlaps. Outside ranges remain separate from unknown fields
+inside named records.
