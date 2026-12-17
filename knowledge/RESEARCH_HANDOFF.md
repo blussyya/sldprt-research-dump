@@ -121,8 +121,9 @@ narrows all 61 remaining P8 cases to one native face and state by their four FIN
 planes, with an extra class index in the literal form. This gives 1,660 direct grouped chooser
 references without adjusting indices. [EXP-732](evidence/2026-12-17_v0.5-EXP732.md)
 reads the additional 40 references in the four derived names and reaches the next indexed
-sketch in 169 parts. The four derived cases still stop after the grouped names. The containing
-archive and the rest of the original-corpus ranges remain open.
+sketch in 169 parts. [EXP-733](evidence/2026-12-17_v0.5-EXP733.md) reaches the next indexed
+sketch in the other four cases by reading a shorter face ending and two bitwise equal box
+copies. The containing archive and the rest of the original-corpus ranges remain open.
 [EXP-728](evidence/2026-12-17_v0.5-EXP728.md) adds the 260 outside bytes of
 20 verified literal ICE declarations to the original atlas. Its body and geometry labels
 are unchanged.
