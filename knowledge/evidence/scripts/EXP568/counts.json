@@ -1,0 +1,63 @@
+{
+  "byLabel": {
+    "topologyReference.doubleSentinel": 193392,
+    "topologyReference.firstWordUnknown": 48348,
+    "topologyReference.namingDocumentWordUnknown": 37172,
+    "topologyReference.namingFeatureId": 74344,
+    "topologyReference.namingFeatureTag": 37172,
+    "topologyReference.namingSavedSecond": 74344,
+    "topologyReference.namingShortTag": 37172,
+    "topologyReference.namingZeroContext": 37172,
+    "topologyReference.notNativeIdUnknown": 48348,
+    "topologyReference.prefixFlagsUnknown": 48348,
+    "topologyReference.prefixVariant": 48348,
+    "topologyReference.secondWordUnknown": 48348,
+    "topologyReference.shortTag": 24174,
+    "topologyReference.zeroWordUnknown": 24174
+  },
+  "conflicts": {
+    "567": {
+      "componentFace.facePrefixWordsUnknown": 20,
+      "componentFace.faceSentinels": 16,
+      "componentFace.faceTag": 2,
+      "componentFace.faceZeroWordUnknown": 2,
+      "extendedSketch.externalFieldsUnknown": 272,
+      "externalEdgeList.edgeReferenceTag": 562,
+      "externalEdgeList.namingCreationSecond": 1124,
+      "externalEdgeList.namingFeatureId": 1124,
+      "externalEdgeList.namingFirstTag": 562,
+      "externalEdgeList.namingFlagsUnknown": 562,
+      "externalEdgeList.namingSecondTag": 562,
+      "externalEdgeList.namingWordUnknown": 562,
+      "recovered.externalUnknown": 13104,
+      "sketch.object": 52648,
+      "sketchExtension.externalFieldsUnknown": 64,
+      "topologyNaming.featureId": 5220,
+      "topologyNaming.firstClassTag": 2610,
+      "topologyNaming.linkUnknown": 2610,
+      "topologyNaming.nodeSecond": 5220,
+      "topologyNaming.secondClassTag": 2610,
+      "topologyNaming.wordUnknown": 2610,
+      "topologyReference.doubleSentinel": 162784,
+      "topologyReference.notNativeIdUnknown": 40696,
+      "topologyReference.prefixFlagsUnknown": 40696,
+      "topologyReference.prefixVariant": 40696,
+      "topologyReference.prefixWordsUnknown": 81392,
+      "topologyReference.shortTag": 19786,
+      "topologyReference.zeroWordUnknown": 20348
+    }
+  },
+  "deltaSHA256": "d9a377df70988d6a412aadba8822d2f15bc8c852424bf30a8e6db10d0e2f2c1b",
+  "expandedExplicitUnknown": 146433,
+  "extractedExplicitUnknown": 11836427,
+  "newExtractedBytes": 780856,
+  "refinedByLabel": {
+    "sketchAngle.supplementSelector": 422
+  },
+  "refinedExtractedBytes": 422,
+  "remainingBytes": {
+    "expanded": 77519,
+    "extracted": 14676834
+  },
+  "remainingResolvedFeatures": 7469775
+}

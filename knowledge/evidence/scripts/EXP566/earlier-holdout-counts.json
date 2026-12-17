@@ -1,0 +1,286 @@
+{
+  "byCode": {
+    "9000": {
+      "compared": 8,
+      "either": 6
+    },
+    "11000": {
+      "compared": 37,
+      "either": 23
+    }
+  },
+  "counts": {
+    "closedSketches": 1862,
+    "type2": 114
+  },
+  "maxFitDeltaRadians": {
+    "declared/0": 1.1102230246251565e-16,
+    "declared/1": 6.661338147750939e-15,
+    "repeat/0": 8.43769498715119e-15,
+    "repeat/1": 6.661338147750939e-15,
+    "selector": 8.43769498715119e-15
+  },
+  "rangesSHA256": "d05add2634c4fa9aae92e433ab5a75f6e732f0ad9a1f2edabceba5e1364f59d9",
+  "rows": {
+    "declared/0": {
+      "both": 0,
+      "compared": 1,
+      "either": 1,
+      "included": 1,
+      "nextFirstCompared": 1,
+      "nextFirstFit": 1,
+      "nextFirstNonidentical": 0,
+      "nextSecondCompared": 1,
+      "nextSecondFit": 1,
+      "nextSecondNonidentical": 0,
+      "reflex": 0,
+      "reflexAndFit": 0,
+      "shiftBothCompared": 1,
+      "shiftBothFit": 1,
+      "shiftBothNonidentical": 0,
+      "supplement": 0
+    },
+    "declared/1": {
+      "both": 0,
+      "compared": 8,
+      "either": 4,
+      "included": 0,
+      "nextFirstCompared": 8,
+      "nextFirstFit": 0,
+      "nextFirstNonidentical": 8,
+      "nextSecondCompared": 8,
+      "nextSecondFit": 0,
+      "nextSecondNonidentical": 8,
+      "outsideOrDegenerate": 33,
+      "reflex": 0,
+      "reflexAndFit": 0,
+      "shiftBothCompared": 8,
+      "shiftBothFit": 0,
+      "shiftBothNonidentical": 5,
+      "supplement": 4
+    },
+    "repeat/0": {
+      "both": 0,
+      "compared": 19,
+      "either": 19,
+      "included": 7,
+      "nextFirstCompared": 13,
+      "nextFirstFit": 4,
+      "nextFirstNonidentical": 9,
+      "nextSecondCompared": 18,
+      "nextSecondFit": 3,
+      "nextSecondNonidentical": 15,
+      "reflex": 0,
+      "reflexAndFit": 0,
+      "shiftBothCompared": 12,
+      "shiftBothFit": 9,
+      "shiftBothNonidentical": 3,
+      "supplement": 12
+    },
+    "repeat/1": {
+      "both": 0,
+      "compared": 17,
+      "either": 5,
+      "included": 1,
+      "nextFirstCompared": 11,
+      "nextFirstFit": 0,
+      "nextFirstNonidentical": 10,
+      "nextSecondCompared": 17,
+      "nextSecondFit": 0,
+      "nextSecondNonidentical": 16,
+      "outsideOrDegenerate": 36,
+      "reflex": 0,
+      "reflexAndFit": 0,
+      "shiftBothCompared": 11,
+      "shiftBothFit": 0,
+      "shiftBothNonidentical": 6,
+      "supplement": 4
+    }
+  },
+  "selector": {
+    "1": {
+      "checked": 8,
+      "nextFirstDistinct": 3,
+      "nextFirstDistinctFit": 0,
+      "nextSecondDistinct": 4,
+      "nextSecondDistinctFit": 0,
+      "opposite": 0,
+      "predicted": 8,
+      "shiftBothDistinct": 1,
+      "shiftBothDistinctFit": 0
+    },
+    "3": {
+      "checked": 12,
+      "nextFirstDistinct": 6,
+      "nextFirstDistinctFit": 0,
+      "nextSecondDistinct": 11,
+      "nextSecondDistinctFit": 0,
+      "opposite": 0,
+      "predicted": 12,
+      "shiftBothDistinct": 2,
+      "shiftBothDistinctFit": 0
+    }
+  },
+  "unmatched": [
+    [
+      "0de7b864",
+      8,
+      11000,
+      56796,
+      58717,
+      58757,
+      1,
+      false
+    ],
+    [
+      "6612f7bc",
+      8,
+      11000,
+      191585,
+      196623,
+      196676,
+      1,
+      true
+    ],
+    [
+      "704eeb03",
+      7,
+      9000,
+      53767,
+      55556,
+      55592,
+      1,
+      false
+    ],
+    [
+      "87a31ad5",
+      8,
+      11000,
+      81957,
+      85434,
+      85487,
+      1,
+      true
+    ],
+    [
+      "87a31ad5",
+      8,
+      11000,
+      81957,
+      85729,
+      85769,
+      1,
+      false
+    ],
+    [
+      "95d4e67e",
+      7,
+      9000,
+      53767,
+      55556,
+      55592,
+      1,
+      false
+    ],
+    [
+      "a6297b96",
+      8,
+      11000,
+      120730,
+      128788,
+      128841,
+      1,
+      true
+    ],
+    [
+      "a6297b96",
+      8,
+      11000,
+      120730,
+      129224,
+      129264,
+      1,
+      false
+    ],
+    [
+      "a6297b96",
+      8,
+      11000,
+      120730,
+      129647,
+      129687,
+      1,
+      false
+    ],
+    [
+      "a6297b96",
+      8,
+      11000,
+      120730,
+      130070,
+      130110,
+      1,
+      false
+    ],
+    [
+      "a6297b96",
+      8,
+      11000,
+      120730,
+      133212,
+      133254,
+      1,
+      false
+    ],
+    [
+      "a6297b96",
+      8,
+      11000,
+      120730,
+      133641,
+      133683,
+      1,
+      false
+    ],
+    [
+      "bde23d4c",
+      8,
+      11000,
+      56796,
+      58717,
+      58757,
+      1,
+      false
+    ],
+    [
+      "beb3db71",
+      8,
+      11000,
+      37581,
+      46133,
+      46208,
+      1,
+      true
+    ],
+    [
+      "beb3db71",
+      8,
+      11000,
+      68097,
+      75007,
+      75047,
+      1,
+      false
+    ],
+    [
+      "beb3db71",
+      8,
+      11000,
+      68097,
+      75430,
+      75470,
+      1,
+      false
+    ]
+  ]
+}
