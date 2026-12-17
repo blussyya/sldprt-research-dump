@@ -1,0 +1,119 @@
+{
+  "counts": [
+    [
+      [
+        "VisualStates",
+        9000
+      ],
+      {
+        "literalCandidates": 3,
+        "literalClockAvailable": 0,
+        "literalFeatureClockExact": 0,
+        "literalIdFound": 3,
+        "literalIdPlusOneFound": 0,
+        "literalLinks": 3,
+        "shortClockAvailable": 45,
+        "shortFeatureClockExact": 18,
+        "shortIdFound": 55,
+        "shortIdPlusOneFound": 22,
+        "shortLinks": 55,
+        "shortMarkers": 61,
+        "shortPairElsewhereConfig-N": 0,
+        "shortPairElsewhereConfig-N-ResolvedFeatures": 50,
+        "shortPairElsewhereShiftedConfig-N": 0,
+        "shortPairElsewhereShiftedConfig-N-ResolvedFeatures": 6,
+        "shortTermShifted": 0
+      }
+    ],
+    [
+      [
+        "VisualStates",
+        10000
+      ],
+      {
+        "literalCandidates": 18,
+        "literalClockAvailable": 17,
+        "literalFeatureClockExact": 0,
+        "literalIdFound": 17,
+        "literalIdPlusOneFound": 0,
+        "literalLinks": 17,
+        "shortClockAvailable": 266,
+        "shortFeatureClockExact": 102,
+        "shortIdFound": 266,
+        "shortIdPlusOneFound": 120,
+        "shortLinks": 266,
+        "shortMarkers": 266,
+        "shortPairElsewhereConfig-N": 0,
+        "shortPairElsewhereConfig-N-ResolvedFeatures": 248,
+        "shortPairElsewhereShiftedConfig-N": 0,
+        "shortPairElsewhereShiftedConfig-N-ResolvedFeatures": 34,
+        "shortTermShifted": 0
+      }
+    ],
+    [
+      [
+        "VisualStates",
+        11000
+      ],
+      {
+        "literalCandidates": 5,
+        "literalClockAvailable": 3,
+        "literalFeatureClockExact": 0,
+        "literalIdFound": 3,
+        "literalIdPlusOneFound": 0,
+        "literalLinks": 3,
+        "shortClockAvailable": 71,
+        "shortFeatureClockExact": 27,
+        "shortIdFound": 75,
+        "shortIdPlusOneFound": 32,
+        "shortLinks": 75,
+        "shortMarkers": 75,
+        "shortPairElsewhereConfig-N": 3,
+        "shortPairElsewhereConfig-N-ResolvedFeatures": 42,
+        "shortPairElsewhereShiftedConfig-N": 0,
+        "shortPairElsewhereShiftedConfig-N-ResolvedFeatures": 6,
+        "shortTermShifted": 0
+      }
+    ],
+    [
+      [
+        "VisualStates",
+        14000
+      ],
+      {
+        "literalCandidates": 3,
+        "literalClockAvailable": 3,
+        "literalFeatureClockExact": 0,
+        "literalIdFound": 3,
+        "literalIdPlusOneFound": 0,
+        "literalLinks": 3,
+        "shortClockAvailable": 48,
+        "shortFeatureClockExact": 14,
+        "shortIdFound": 48,
+        "shortIdPlusOneFound": 22,
+        "shortLinks": 48,
+        "shortMarkers": 48,
+        "shortPairElsewhereConfig-N": 0,
+        "shortPairElsewhereConfig-N-ResolvedFeatures": 48,
+        "shortPairElsewhereShiftedConfig-N": 0,
+        "shortPairElsewhereShiftedConfig-N-ResolvedFeatures": 9,
+        "shortTermShifted": 0
+      }
+    ]
+  ],
+  "totals": {
+    "literalCandidates": 29,
+    "literalClockAvailable": 23,
+    "literalIdFound": 26,
+    "literalLinks": 26,
+    "shortClockAvailable": 430,
+    "shortFeatureClockExact": 161,
+    "shortIdFound": 444,
+    "shortIdPlusOneFound": 196,
+    "shortLinks": 444,
+    "shortMarkers": 450,
+    "shortPairElsewhereConfig-N": 3,
+    "shortPairElsewhereConfig-N-ResolvedFeatures": 388,
+    "shortPairElsewhereShiftedConfig-N-ResolvedFeatures": 55
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "byLabel": {
+    "expanded": {
+      "visualComponent.bodyTailUnknown": 1400,
+      "visualComponent.componentClassTag": 939,
+      "visualComponent.featureIdCandidate": 700,
+      "visualComponent.innerTag": 350,
+      "visualComponent.secondWordUnknown": 700,
+      "visualComponent.stateAttributeClass": 972,
+      "visualComponent.stateFlagsUnknown": 540,
+      "visualComponent.terminalWords": 2100,
+      "visualComponent.zeroPrefixUnknown": 6125
+    },
+    "extracted": {
+      "visualComponent.beforeMarkerUnknown": 8336,
+      "visualComponent.bodyTailUnknown": 21068,
+      "visualComponent.componentClassTag": 4685,
+      "visualComponent.featureIdCandidate": 4468,
+      "visualComponent.innerTag": 2234,
+      "visualComponent.markerFF16": 16672,
+      "visualComponent.secondWordUnknown": 4468,
+      "visualComponent.stateAttributeClass": 108,
+      "visualComponent.stateFlagsUnknown": 60,
+      "visualComponent.terminalWords": 13404,
+      "visualComponent.zeroPrefixUnknown": 39095
+    }
+  },
+  "conflicts": {
+    "546": {
+      "visualRoot.visualStateAttributeClass": 4680,
+      "visualStateRoot.count": 520,
+      "visualStateRoot.nameCandidateUnknown": 520,
+      "visualStateRoot.oneUnknown": 520,
+      "visualStateRoot.sixUnknown": 520,
+      "visualStateRoot.zeroUnknown": 520
+    }
+  },
+  "deltaSHA256": "dbaab82b3fc9b156775f01a11550aecd7734a30f84e14c9c4e6505dde0d317de",
+  "expandedExplicitUnknown": 146433,
+  "extractedExplicitUnknown": 10005101,
+  "newBytes": {
+    "expanded": 13826,
+    "extracted": 114598
+  },
+  "remainingBytes": {
+    "expanded": 77519,
+    "extracted": 17672816
+  },
+  "remainingResolvedFeatures": 9356763
+}
