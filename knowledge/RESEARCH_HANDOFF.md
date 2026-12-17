@@ -55,6 +55,14 @@ diagnostic shift does not account for the missing allocations. Continue with typ
 reads before the first literal wrapper or an independent archive-index witness. Do not
 promote the index shift to a reader rule. These records do not change the original atlas.
 
+[EXP-713](evidence/2026-12-17_v0.5-EXP713.md) reads 679 later point reference bounds without the
+index adjustment. It confirms all 234 diagnostic witnesses and another 68 native loop matches,
+including save code 10000. The raw context references in the diagnostic sample all precede the
+first index of the ResolvedFeatures archive. The current sibling Config-N reader stops before
+any of those object indices; do not turn this into a context-ID mapping. The alternate original
+wrappers in `361e7dbb` have a bounded `Vertex` parent but link multiple feature IDs in shorter
+and longer naming rows. Verify each row width and source separately.
+
 These results do not verify conversion without a display mesh on arbitrary parts. Use existing same-configuration SolidWorks exports first. STEP can test solid geometry, but it cannot establish the sequence of SolidWorks' display triangles. No assembly results are included.
 
 
