@@ -1,0 +1,86 @@
+{
+  "stats": {
+    "scopePlaneCandidates": 2,
+    "embeddedPlaneAgrees": 2,
+    "embeddedBoundsAvailable": 2,
+    "embeddedBoundsAgree": 2,
+    "comparedNativePlanes": 2,
+    "oneCandidateBody": 2,
+    "multipleCandidateBodies": 0,
+    "faceAmbiguityInOneBody": 0,
+    "multipleSolidsOneCoplanarBody": 0,
+    "matchingNativeLoops": 0,
+    "uniqueMatchingLoops": 0,
+    "uniqueMatchingLoopsAndBox": 0,
+    "resolvedCoplanarAmbiguityAndBox": 0,
+    "uniqueEmbeddedPayloads": 2,
+    "uniqueMultisolidEmbeddedPayloads": 0
+  },
+  "rows": [
+    [
+      "456e1daa",
+      27,
+      6000,
+      37063,
+      35983,
+      35684,
+      29954,
+      "loopResult",
+      0,
+      1,
+      0,
+      [
+        18,
+        1
+      ],
+      [
+        [
+          18,
+          18,
+          0
+        ]
+      ],
+      1,
+      1,
+      [
+        1
+      ],
+      [
+        1
+      ],
+      35862
+    ],
+    [
+      "76c4ed40",
+      9,
+      13000,
+      29993,
+      29117,
+      28774,
+      26765,
+      "loopResult",
+      0,
+      1,
+      0,
+      [
+        4
+      ],
+      [
+        [
+          2,
+          4,
+          0
+        ]
+      ],
+      1,
+      1,
+      [
+        1
+      ],
+      [
+        1
+      ],
+      28952
+    ]
+  ]
+}
