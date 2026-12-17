@@ -655,3 +655,5 @@ Per instruction, this handoff does not designate one of these as an in-progress 
   START_HERE.md.
 - 2026-11-23: blind checks of EXP-099, EXP-105, EXP-110 and EXP-112; log, queue and format pages
   caught up. Next is in START_HERE.md, part files first (NQ-071 at the top).
+
+[EXP-687](evidence/2026-12-17_v0.5-EXP687.md) closes the first vertex and parent external reference in 173 earlier held-out feature streams at codes 9000 and 11000. The next short external-class tag remains unassigned. [EXP-688](evidence/2026-12-17_v0.5-EXP688.md) verifies the archive endpoint against 173 independently read point slots and puts all 239 checked receiving vertices on earlier exact support-face loops. None match final vertices. The three per-vertex naming words still lack a link to individual native faces or edges. Compare them with full incidence on earlier body states before using them as native IDs. The original totals remain those of EXP-682.
