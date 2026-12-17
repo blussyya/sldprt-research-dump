@@ -1,0 +1,34 @@
+{
+  "byCode": {
+    "9000": {
+      "literalHandles": 22,
+      "nested2E": 22,
+      "readThroughSelector": 22,
+      "scalarAngle": 21,
+      "scalarLength": 1,
+      "selector1": 22,
+      "shiftedNested": 0
+    },
+    "11000": {
+      "literalHandles": 10,
+      "nested1E": 1,
+      "nested2E": 9,
+      "readThroughSelector": 10,
+      "scalarAngle": 5,
+      "scalarLength": 5,
+      "selector1": 10,
+      "shiftedNested": 0
+    }
+  },
+  "rangesSHA256": "612d3e768a06ee5de5aa6a9a7b02521f1aa40441fb39075358eb100915e28dd1",
+  "totals": {
+    "literalHandles": 32,
+    "nested1E": 1,
+    "nested2E": 31,
+    "readThroughSelector": 32,
+    "scalarAngle": 26,
+    "scalarLength": 6,
+    "selector1": 32,
+    "shiftedNested": 0
+  }
+}
