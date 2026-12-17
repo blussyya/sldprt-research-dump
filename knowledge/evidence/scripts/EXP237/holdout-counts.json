@@ -1,0 +1,135 @@
+{
+  "bySaveCode": {
+    "9000": {
+      "annotationGroups": 149,
+      "firstTrailerWordIsMaxId": 149,
+      "firstTrailerWordIsMaxIdPlusOne": 0,
+      "groupsRead": 149,
+      "modelViewNumberEqualToOrder": 1490,
+      "modelViewNumbers": 1490,
+      "rowsRead": 619,
+      "trailer.standard": 149
+    },
+    "10000": {
+      "annotationGroups": 23,
+      "firstTrailerWordIsMaxId": 23,
+      "firstTrailerWordIsMaxIdPlusOne": 0,
+      "groupsRead": 23,
+      "modelViewNumberEqualToOrder": 230,
+      "modelViewNumbers": 230,
+      "rowsRead": 69,
+      "trailer.standard": 23
+    },
+    "11000": {
+      "annotationGroups": 75,
+      "firstTrailerWordIsMaxId": 64,
+      "firstTrailerWordIsMaxIdPlusOne": 0,
+      "groupsRead": 64,
+      "modelViewNumberEqualToOrder": 750,
+      "modelViewNumbers": 750,
+      "rowsRead": 201,
+      "trailer.standard": 64
+    },
+    "14000": {
+      "annotationGroups": 3,
+      "firstTrailerWordIsMaxId": 3,
+      "firstTrailerWordIsMaxIdPlusOne": 0,
+      "groupsRead": 3,
+      "modelViewNumberEqualToOrder": 30,
+      "modelViewNumbers": 30,
+      "rowsRead": 9,
+      "trailer.standard": 3
+    }
+  },
+  "counts": {
+    "annotationGroups": 250,
+    "firstTrailerWordIsMaxId": 239,
+    "firstTrailerWordIsMaxIdPlusOne": 0,
+    "groupsRead": 239,
+    "modelViewNumberEqualToOrder": 2500,
+    "modelViewNumbers": 2500,
+    "rowsRead": 898,
+    "trailer.standard": 239
+  },
+  "duplicateViewIds": [],
+  "failures": [
+    [
+      "0557f86a",
+      3,
+      11000,
+      23800,
+      "view tag 4"
+    ],
+    [
+      "a6297b96",
+      3,
+      11000,
+      25882,
+      "view tag 10"
+    ],
+    [
+      "beb3db71",
+      3,
+      11000,
+      24006,
+      "view tag 3"
+    ],
+    [
+      "eebfaa9b",
+      3,
+      11000,
+      28365,
+      "view tag 4"
+    ],
+    [
+      "f82fa0aa",
+      3,
+      11000,
+      25493,
+      "view tag 4"
+    ],
+    [
+      "6612f7bc",
+      3,
+      11000,
+      24722,
+      "following fields"
+    ],
+    [
+      "87a31ad5",
+      3,
+      11000,
+      32908,
+      "following fields"
+    ],
+    [
+      "9b09ab03",
+      3,
+      11000,
+      24842,
+      "view tag 1"
+    ],
+    [
+      "17a4ad8b",
+      3,
+      11000,
+      25264,
+      "view tag 14"
+    ],
+    [
+      "0db9f445",
+      3,
+      11000,
+      39108,
+      "following fields"
+    ],
+    [
+      "07f8b1f5",
+      3,
+      11000,
+      24697,
+      "view tag 4"
+    ]
+  ],
+  "rangesSHA256": "e2100ed1251cdf996fda42eece93310f9ad38d18336c441fa030f4b8067564ae"
+}
