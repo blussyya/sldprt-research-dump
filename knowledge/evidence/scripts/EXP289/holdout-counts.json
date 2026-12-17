@@ -1,0 +1,93 @@
+{
+  "byCode": {
+    "9000": {
+      "configGroups": 149,
+      "fullStreamBytes": 67899,
+      "idAndNameInKeywords": 0,
+      "idOneGreaterInKeywords": 0,
+      "identicalOrderedRows": 149,
+      "nameInKeywords": 149,
+      "nameRows": 149,
+      "newEndMatches": 0,
+      "shiftedStartRejects": 149,
+      "streams": 149,
+      "tailBytes": 31394,
+      "truncatedEndRejects": 149,
+      "valueRows": 149,
+      "zeroLengthNameGroups": 0,
+      "zeroLengthValueGroups": 0
+    },
+    "10000": {
+      "configGroups": 23,
+      "fullStreamBytes": 10647,
+      "idAndNameInKeywords": 0,
+      "idOneGreaterInKeywords": 0,
+      "identicalOrderedRows": 23,
+      "nameInKeywords": 23,
+      "nameRows": 23,
+      "newEndMatches": 0,
+      "shiftedStartRejects": 23,
+      "streams": 23,
+      "tailBytes": 5012,
+      "truncatedEndRejects": 23,
+      "valueRows": 23,
+      "zeroLengthNameGroups": 0,
+      "zeroLengthValueGroups": 0
+    },
+    "11000": {
+      "configGroups": 75,
+      "fullStreamBytes": 34297,
+      "idAndNameInKeywords": 0,
+      "idOneGreaterInKeywords": 0,
+      "identicalOrderedRows": 75,
+      "nameInKeywords": 75,
+      "nameRows": 75,
+      "newEndMatches": 0,
+      "shiftedStartRejects": 75,
+      "streams": 75,
+      "tailBytes": 15920,
+      "truncatedEndRejects": 75,
+      "valueRows": 75,
+      "zeroLengthNameGroups": 0,
+      "zeroLengthValueGroups": 0
+    },
+    "14000": {
+      "configGroups": 3,
+      "fullStreamBytes": 1277,
+      "idAndNameInKeywords": 0,
+      "idOneGreaterInKeywords": 0,
+      "identicalOrderedRows": 3,
+      "nameInKeywords": 3,
+      "nameRows": 3,
+      "newEndMatches": 0,
+      "shiftedStartRejects": 3,
+      "streams": 3,
+      "tailBytes": 638,
+      "truncatedEndRejects": 3,
+      "valueRows": 3,
+      "zeroLengthNameGroups": 0,
+      "zeroLengthValueGroups": 0
+    }
+  },
+  "rangesSHA256": "b25269b089556439b3b23cdbe777055a6d8513a5c79a05bab84632a9aa22784c",
+  "totals": {
+    "configGroups": 250,
+    "fullStreamBytes": 114120,
+    "idAndNameInKeywords": 0,
+    "idOneGreaterInKeywords": 0,
+    "identicalOrderedRows": 250,
+    "nameInKeywords": 250,
+    "nameRows": 250,
+    "newEndMatches": 0,
+    "shiftedStartRejects": 250,
+    "streams": 250,
+    "tailBytes": 52964,
+    "truncatedEndRejects": 250,
+    "valueRows": 250,
+    "zeroLengthNameGroups": 0,
+    "zeroLengthValueGroups": 0
+  },
+  "valueWords": {
+    "1": 250
+  }
+}
