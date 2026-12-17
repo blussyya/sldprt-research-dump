@@ -1,0 +1,69 @@
+{
+  "counts": {
+    "11000/0": {
+      "curves": 4,
+      "frameFollowedBy16": 2,
+      "frameHasLengthPlusOne": 2,
+      "nativeFrame": 2
+    },
+    "11000/4294967295": {
+      "curves": 2,
+      "frameFollowedBy16": 1,
+      "frameHasLengthPlusOne": 1,
+      "nativeFrame": 1
+    },
+    "14000/0": {
+      "curves": 228
+    },
+    "14000/4294967295": {
+      "curves": 86
+    },
+    "15000/7": {
+      "curves": 82,
+      "fitPointCopies": 410,
+      "nextSlotChecks": 78,
+      "nextSlotStillMatches": 0,
+      "ordinalEqualToSourceSlot": 10,
+      "reverseChecks": 82,
+      "reverseStillMatches": 0
+    },
+    "16000/0": {
+      "curves": 4,
+      "frameFollowedBy16": 1,
+      "frameHasLengthPlusOne": 1,
+      "nativeFrame": 1
+    },
+    "16000/4": {
+      "curves": 1,
+      "fitPointCopies": 2,
+      "nextSlotChecks": 1,
+      "nextSlotStillMatches": 0,
+      "ordinalEqualToSourceSlot": 0,
+      "reverseChecks": 1,
+      "reverseStillMatches": 0
+    }
+  },
+  "openCases": [],
+  "rangesSHA256": "d4336308dfed4387cb87b755a70de5dccfdf1868dc68450ccc3a252eae7b720c",
+  "tailBytes": {
+    "11000/0": {
+      "40": 1,
+      "811": 2
+    },
+    "11000/4294967295": {
+      "45613": 1
+    },
+    "14000/0": {
+      "40": 228
+    },
+    "14000/4294967295": {
+      "32": 85
+    },
+    "15000/7": {
+      "192": 77
+    },
+    "16000/0": {
+      "699": 1
+    }
+  }
+}
