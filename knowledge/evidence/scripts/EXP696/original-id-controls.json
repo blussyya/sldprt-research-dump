@@ -1,0 +1,109 @@
+{
+  "counts": {
+    "bothPresentAndAbsentWithSameSourceNode": 7,
+    "namedGroups": 50,
+    "sourceFlagWhenAbsent.1073742144": 0,
+    "sourceFlagWhenAbsent.3221225792": 78,
+    "sourceFlagWhenPresent.1073742144": 6,
+    "sourceFlagWhenPresent.3221225792": 66,
+    "sourceNode": 150
+  },
+  "offsets": [
+    [
+      "prefix",
+      46,
+      2,
+      "sourceFeature",
+      72,
+      2
+    ],
+    [
+      "prefix",
+      46,
+      4,
+      "sourceFeature",
+      72,
+      2
+    ],
+    [
+      "following",
+      20,
+      2,
+      "sourceFeature",
+      72,
+      2
+    ],
+    [
+      "following",
+      20,
+      4,
+      "sourceFeature",
+      72,
+      2
+    ],
+    [
+      "prefix",
+      13,
+      2,
+      "body",
+      62,
+      1
+    ],
+    [
+      "wrapper",
+      6,
+      2,
+      "body",
+      56,
+      1
+    ],
+    [
+      "wrapper",
+      6,
+      4,
+      "body",
+      56,
+      1
+    ],
+    [
+      "wrapper",
+      25,
+      2,
+      "body",
+      16,
+      1
+    ],
+    [
+      "wrapper",
+      25,
+      4,
+      "body",
+      16,
+      1
+    ],
+    [
+      "following",
+      32,
+      2,
+      "body",
+      9,
+      1
+    ],
+    [
+      "following",
+      32,
+      4,
+      "body",
+      9,
+      1
+    ],
+    [
+      "prefix",
+      18,
+      2,
+      "body",
+      8,
+      1
+    ]
+  ]
+}
