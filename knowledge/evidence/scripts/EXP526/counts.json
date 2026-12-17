@@ -1,0 +1,61 @@
+{
+  "byCode": {
+    "4700": {
+      "displayRecords": 7,
+      "edgeOwner": 4,
+      "wholeBoundaryOwner": 4,
+      "footerNumberAgrees": 0,
+      "surfaceEvaluated": 4,
+      "bestFullFaceWithin1um": 0,
+      "independentOwnerFullFaceWithin1um": 0,
+      "shiftedFullFaceWithin1um": 0
+    },
+    "6000": {
+      "displayRecords": 550,
+      "edgeOwner": 182,
+      "wholeBoundaryOwner": 170,
+      "surfaceEvaluated": 62,
+      "bestFullFaceWithin1um": 7,
+      "independentOwnerFullFaceWithin1um": 6,
+      "shiftedFullFaceWithin1um": 0,
+      "footerNumberAgrees": 178
+    }
+  },
+  "bySurface": {
+    "bspline": {
+      "facesWithOwner": 19,
+      "endpointsCompared": 107,
+      "endpointsStoredAt1e6": 59,
+      "endpointsStoredAt1e5": 65,
+      "endpointsSwappedAt1e6": 8,
+      "endpointsShiftedAt1e6": 3,
+      "finsCompared": 55,
+      "facesWithComparableFins": 18
+    },
+    "offset": {
+      "facesWithOwner": 17,
+      "finsCompared": 25,
+      "facesWithComparableFins": 8,
+      "endpointsCompared": 50,
+      "endpointsStoredAt1e6": 2,
+      "endpointsStoredAt1e5": 2,
+      "endpointsSwappedAt1e6": 0,
+      "endpointsShiftedAt1e6": 1
+    },
+    "blend": {
+      "facesWithOwner": 148,
+      "endpointsCompared": 108,
+      "endpointsStoredAt1e6": 66,
+      "endpointsStoredAt1e5": 71,
+      "endpointsSwappedAt1e6": 6,
+      "endpointsShiftedAt1e6": 4,
+      "finsCompared": 55,
+      "facesWithComparableFins": 31
+    },
+    "swept": {
+      "facesWithOwner": 2,
+      "finsCompared": 0,
+      "facesWithComparableFins": 0
+    }
+  }
+}
