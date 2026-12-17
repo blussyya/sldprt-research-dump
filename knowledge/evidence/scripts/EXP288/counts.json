@@ -1,0 +1,245 @@
+{
+  "counts": {
+    "full": 63,
+    "full.4700": 25,
+    "full.15000": 38,
+    "truncated after moExtrusion_c": 1,
+    "no reader for suObArray (schema 1) after moExtrusion_c": 1,
+    "unknown class index after moRefPlane_c": 27,
+    "no reader for moCutListFolder_c (schema 1) after moSurfaceBodyFolder_c": 2,
+    "no reader for moMBimport_c (schema 1) after moOriginProfileFeature_c": 7,
+    "bad class name after moOriginProfileFeature_c": 14,
+    "unknown class index after moOriginProfileFeature_c": 6,
+    "noInitialIndex": 8,
+    "top-level reference after moDetailCabinet_c": 3,
+    "no reader for moConfigTableFolder_c (schema 1) after moOriginProfileFeature_c": 40,
+    "truncated after moOriginProfileFeature_c": 4,
+    "Cannot set properties of null (setting 'after') after moOriginProfileFeature_c": 3,
+    "unknown class index after moDocsFolder_c": 7,
+    "no reader for moBaseBody_c (schema 1) after moOriginProfileFeature_c": 10,
+    "no reader for moDetailFolder_c (schema 1) after moDocsFolder_c": 1,
+    "no reader for moRefPlnData_c (schema 1) after moOriginProfileFeature_c": 3,
+    "top-level reference after moProfileFeature_c": 1,
+    "top-level reference after null": 1,
+    "truncated after moRefPlane_c": 12,
+    "no reader for moCompSilhVertex_c (schema 1) after moOriginProfileFeature_c": 1,
+    "top-level reference after moSolidBodyFolder_c": 2,
+    "no reader for moTempAxisRef_w (schema 1) after moOriginProfileFeature_c": 1,
+    "no reader for sgAnglDim (schema 1) after moExtrusion_c": 1,
+    "no reader for moFtrFolder_c (schema 1) after moDocsFolder_c": 15,
+    "no reader for moFixedRefPlnData_c (schema 1) after moOriginProfileFeature_c": 2,
+    "no reader for moRefSurface_c (schema 1) after moOriginProfileFeature_c": 6,
+    "no reader for sgAnglDim (schema 1) after moOriginProfileFeature_c": 3,
+    "no reader for suObArray (schema 1) after moOriginProfileFeature_c": 1,
+    "archive bytes remain after null": 1,
+    "no reader for moFtrFolder_c (schema 1) after moOriginProfileFeature_c": 1,
+    "class definition inside skipped stretch after null": 1,
+    "no reader for moSubAtomFolder_c (schema 1) after moSurfaceBodyFolder_c": 4,
+    "no reader for moCutListFolder_c (schema 1) after moInkMarkupFolder_c": 1
+  },
+  "dimEvidence": {
+    "[15000,\"moSkDimHandleValG2_c\",true]": {
+      "n": 17,
+      "shifts": 0,
+      "marker": 17,
+      "examples": [
+        [
+          "d694ebd1",
+          16131,
+          16234,
+          214,
+          214
+        ],
+        [
+          "d694ebd1",
+          17592,
+          17695,
+          214,
+          214
+        ],
+        [
+          "d694ebd1",
+          19031,
+          19134,
+          214,
+          214
+        ],
+        [
+          "d694ebd1",
+          20470,
+          20573,
+          214,
+          214
+        ]
+      ]
+    },
+    "[15000,\"moSkDimHandleRadial_c\",true]": {
+      "n": 8,
+      "shifts": 0,
+      "marker": 8,
+      "examples": [
+        [
+          "d694ebd1",
+          56062,
+          56165,
+          515,
+          515
+        ],
+        [
+          "d694ebd1",
+          57591,
+          57694,
+          515,
+          515
+        ],
+        [
+          "d694ebd1",
+          61998,
+          62101,
+          515,
+          515
+        ],
+        [
+          "d694ebd1",
+          171909,
+          172012,
+          1658,
+          1658
+        ]
+      ]
+    },
+    "[15000,\"moSkDimHandleCircularPattCnt_c\",true]": {
+      "n": 1,
+      "shifts": 0,
+      "marker": 1,
+      "examples": [
+        [
+          "d694ebd1",
+          63576,
+          63679,
+          515,
+          515
+        ]
+      ]
+    },
+    "[9000,\"moSkDimHandleValG2_c\",true]": {
+      "n": 1,
+      "shifts": 0,
+      "marker": 1,
+      "examples": [
+        [
+          "118a3cb0",
+          9115,
+          9182,
+          361,
+          361
+        ]
+      ]
+    },
+    "[9000,\"moSkDimHandleRadial_c\",true]": {
+      "n": 1,
+      "shifts": 0,
+      "marker": 1,
+      "examples": [
+        [
+          "629adcec",
+          6547,
+          6614,
+          235,
+          235
+        ]
+      ]
+    },
+    "[11000,\"moSkDimHandleValG2_c\",true]": {
+      "n": 2,
+      "shifts": 0,
+      "marker": 2,
+      "examples": [
+        [
+          "06b5063b",
+          11992,
+          12083,
+          196,
+          196
+        ],
+        [
+          "eefa906d",
+          9339,
+          9430,
+          180,
+          180
+        ]
+      ]
+    },
+    "[13000,\"moSkDimHandleValG2_c\",true]": {
+      "n": 1,
+      "shifts": 0,
+      "marker": 1,
+      "examples": [
+        [
+          "320de1b5",
+          9390,
+          9493,
+          192,
+          192
+        ]
+      ]
+    },
+    "[16000,\"moSkDimHandleValG2_c\",true]": {
+      "n": 2,
+      "shifts": 0,
+      "marker": 2,
+      "examples": [
+        [
+          "d2f7f9bd",
+          13081,
+          13184,
+          176,
+          176
+        ],
+        [
+          "d2f7f9bd",
+          14538,
+          14641,
+          176,
+          176
+        ]
+      ]
+    },
+    "[16000,\"moSkDimHandleRadial_c\",true]": {
+      "n": 1,
+      "shifts": 0,
+      "marker": 1,
+      "examples": [
+        [
+          "d2f7f9bd",
+          16022,
+          16125,
+          176,
+          176
+        ]
+      ]
+    },
+    "[17000,\"moSkDimHandleValG2_c\",true]": {
+      "n": 2,
+      "shifts": 0,
+      "marker": 2,
+      "examples": [
+        [
+          "951f2bc1",
+          9711,
+          9818,
+          215,
+          215
+        ],
+        [
+          "951f2bc1",
+          11176,
+          11283,
+          215,
+          215
+        ]
+      ]
+    }
+  }
+}

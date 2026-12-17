@@ -1,0 +1,25 @@
+{
+  "sha256": "14684453df10535cbfb139e81fce3c1839ef00511b25fede29a4d3080010ef40",
+  "edits": [
+    [
+      "R.moOriginProfileFeature_c=(r,o)=>{feature(r,o);o.x=r.bytes(10).toString('hex');o.sketch=r.object('origin sketch');profileTail(r,o);};\n",
+      "R.moOriginProfileFeature_c=(r,o)=>{feature(r,o);o.x=r.bytes(10).toString('hex');o.sketch=r.object('origin sketch');\n if(r.saveCode!==undefined){o.t=[r.i32(),r.u32(),r.u32()];r.expect(-7,o.t[0],'origin footer');\n o.tail=r.bytes(r.saveCode<12000?8:12);\n if(o.tail.some(x=>x!==0))throw Error('origin footer tail at '+r.p);\n }else profileTail(r,o);\n};\n"
+    ],
+    [
+      "function attrs(r){const a={};a.x0=r.bytes(35).toString('hex');a.ext=r.object('entity external ref');a.x1=r.bytes(r.legacy?19:27).toString('hex');return a;}   // SW2011 lacks 8 zero bytes after the f64 1.0\n",
+      "function attrs(r){const a={};a.x0=r.bytes(35).toString('hex');a.ext=r.object('entity external ref');a.x1=r.bytes((r.saveCode??15000)<11000||r.legacy?19:27).toString('hex');return a;}\n"
+    ],
+    [
+      "  o.regions=r.objectAs('@oblist','sketch regions');o.x6b=r.bytes(r.legacy?10:30).toString('hex');\n",
+      "  o.regions=r.objectAs('@oblist','sketch regions');o.x6b=r.bytes(r.legacy?10:(r.saveCode??15000)<=9000?26:(r.saveCode??15000)<=11000?28:30).toString('hex');\n"
+    ],
+    [
+      "  o.x0=r.bytes(52).toString('hex');o.version=r.b.readUInt32LE(at+34);\n",
+      "  o.x0=r.bytes(52).toString('hex');o.version=r.b.readUInt32LE(at+34);\n  if(r.b[r.p]===255&&r.b[r.p+1]===254&&r.b[r.p+2]===255){o.name=r.str();return;}\n"
+    ],
+    [
+      "  o.x0b=r.bytes(r.legacy?374-159:556-159).toString('hex');   // SW2022 inserts 182 bytes at offset 236\n",
+      "  const fixed={4700:370,7000:392,8000:396,9000:396,10000:396,11000:400,12000:400,13000:400,\n    14000:552,15000:552,16000:552,17000:552,18000:552,19000:552};\n  o.x0b=r.bytes((fixed[r.saveCode]??(r.legacy?370:552))-155).toString('hex');\n"
+    ]
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "counts": {
+    "unknown class index after moDocsFolder_c": 20,
+    "terminal feature word: expected 2, got 0 after moDocsFolder_c": 3,
+    "unknown class index after moOriginProfileFeature_c": 57,
+    "truncated after moOriginProfileFeature_c": 124,
+    "no reader for moRefDimHandle_c (schema 1) after moDetailCabinet_c": 22,
+    "top-level reference after moDetailCabinet_c": 9,
+    "Cannot set properties of null (setting 'after') after moOriginProfileFeature_c": 2,
+    "no reader for moSelectionSetData_c (schema 1) after moHistoryFolder_c": 2,
+    "no reader for moDetailFolder_c (schema 1) after moDocsFolder_c": 10,
+    "unknown class index after moMaterialFolder_c": 1
+  },
+  "dimEvidence": {
+    "[14000,\"moSkDimHandleValG2_c\",true]": {
+      "n": 2,
+      "shifts": 0,
+      "marker": 2,
+      "examples": [
+        [
+          "644e08bf",
+          10033,
+          10136,
+          215,
+          215
+        ],
+        [
+          "eedc81b3",
+          10033,
+          10136,
+          217,
+          217
+        ]
+      ]
+    },
+    "[11000,\"moSkDimHandleValG2_c\",true]": {
+      "n": 54,
+      "shifts": 0,
+      "marker": 54,
+      "examples": [
+        [
+          "a7de53e2",
+          9551,
+          9642,
+          311,
+          311
+        ],
+        [
+          "3ffb8f90",
+          9551,
+          9642,
+          327,
+          327
+        ],
+        [
+          "f9aa3e1f",
+          9551,
+          9642,
+          310,
+          310
+        ],
+        [
+          "f78a1828",
+          9551,
+          9642,
+          279,
+          279
+        ]
+      ]
+    },
+    "[9000,\"moSkDimHandleValG2_c\",true]": {
+      "n": 126,
+      "shifts": 0,
+      "marker": 126,
+      "examples": [
+        [
+          "84673f80",
+          8447,
+          8514,
+          490,
+          490
+        ],
+        [
+          "43a25721",
+          8447,
+          8514,
+          455,
+          455
+        ],
+        [
+          "b22f3acf",
+          8447,
+          8514,
+          443,
+          443
+        ],
+        [
+          "2a72d36a",
+          8447,
+          8514,
+          477,
+          477
+        ]
+      ]
+    }
+  }
+}
