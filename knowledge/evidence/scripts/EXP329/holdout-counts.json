@@ -1,0 +1,76 @@
+{
+  "byCode": {
+    "9000": {
+      "bytes": 5364,
+      "considered": 149,
+      "nonemptyStrings": 0,
+      "shiftedUnitsBoundaryMatches": 0,
+      "strings": 298,
+      "unitsBoundaryMatches": 149
+    },
+    "10000": {
+      "bytes": 920,
+      "considered": 23,
+      "nonemptyStrings": 0,
+      "shiftedUnitsBoundaryMatches": 0,
+      "strings": 46,
+      "unitsBoundaryMatches": 23
+    },
+    "11000": {
+      "bytes": 3300,
+      "considered": 75,
+      "nonemptyStrings": 0,
+      "shiftedUnitsBoundaryMatches": 0,
+      "strings": 150,
+      "unitsBoundaryMatches": 75
+    },
+    "14000": {
+      "bytes": 456,
+      "considered": 3,
+      "nonemptyStrings": 0,
+      "shiftedUnitsBoundaryMatches": 0,
+      "strings": 18,
+      "unitsBoundaryMatches": 3
+    }
+  },
+  "rangesSHA256": "a3adf656ade9a9f0c6347a5ddfc46e4f8e8b2386c1c9389f074e3c83b32fd69d",
+  "rejected": [],
+  "totals": {
+    "bytes": 10040,
+    "considered": 250,
+    "nonemptyStrings": 0,
+    "shiftedUnitsBoundaryMatches": 0,
+    "strings": 512,
+    "unitsBoundaryMatches": 250
+  },
+  "widths": [
+    [
+      [
+        9000,
+        36
+      ],
+      149
+    ],
+    [
+      [
+        10000,
+        40
+      ],
+      23
+    ],
+    [
+      [
+        11000,
+        44
+      ],
+      75
+    ],
+    [
+      [
+        14000,
+        152
+      ],
+      3
+    ]
+  ]
+}

@@ -1,0 +1,253 @@
+{
+  "byCode": {
+    "629": {},
+    "1500": {},
+    "1950": {},
+    "3400": {},
+    "4400": {},
+    "4700": {},
+    "6000": {
+      "bytes": 108,
+      "considered": 3,
+      "nonemptyStrings": 0,
+      "shiftedUnitsBoundaryMatches": 0,
+      "strings": 6,
+      "unitsBoundaryMatches": 3
+    },
+    "7000": {
+      "bytes": 108,
+      "considered": 3,
+      "nonemptyStrings": 0,
+      "shiftedUnitsBoundaryMatches": 0,
+      "strings": 6,
+      "unitsBoundaryMatches": 3
+    },
+    "8000": {
+      "bytes": 72,
+      "considered": 2,
+      "nonemptyStrings": 0,
+      "shiftedUnitsBoundaryMatches": 0,
+      "strings": 4,
+      "unitsBoundaryMatches": 2
+    },
+    "9000": {
+      "bytes": 1440,
+      "considered": 40,
+      "nonemptyStrings": 0,
+      "shiftedUnitsBoundaryMatches": 0,
+      "strings": 80,
+      "unitsBoundaryMatches": 40
+    },
+    "10000": {
+      "bytes": 320,
+      "considered": 8,
+      "nonemptyStrings": 0,
+      "shiftedUnitsBoundaryMatches": 0,
+      "strings": 16,
+      "unitsBoundaryMatches": 8
+    },
+    "11000": {
+      "bytes": 308,
+      "considered": 7,
+      "nonemptyStrings": 0,
+      "shiftedUnitsBoundaryMatches": 0,
+      "strings": 14,
+      "unitsBoundaryMatches": 7
+    },
+    "12000": {
+      "bytes": 660,
+      "considered": 15,
+      "nonemptyStrings": 0,
+      "shiftedUnitsBoundaryMatches": 0,
+      "strings": 30,
+      "unitsBoundaryMatches": 15
+    },
+    "13000": {
+      "bytes": 484,
+      "considered": 11,
+      "nonemptyStrings": 0,
+      "shiftedUnitsBoundaryMatches": 0,
+      "strings": 22,
+      "unitsBoundaryMatches": 11
+    },
+    "14000": {
+      "bytes": 912,
+      "considered": 6,
+      "nonemptyStrings": 0,
+      "shiftedUnitsBoundaryMatches": 0,
+      "strings": 36,
+      "unitsBoundaryMatches": 6
+    },
+    "15000": {
+      "bytes": 9984,
+      "considered": 64,
+      "nonemptyStrings": 0,
+      "shiftedUnitsBoundaryMatches": 0,
+      "strings": 384,
+      "unitsBoundaryMatches": 64
+    },
+    "16000": {
+      "bytes": 2340,
+      "considered": 15,
+      "nonemptyStrings": 0,
+      "shiftedUnitsBoundaryMatches": 0,
+      "strings": 90,
+      "unitsBoundaryMatches": 15
+    },
+    "17000": {
+      "bytes": 2880,
+      "considered": 18,
+      "nonemptyStrings": 0,
+      "shiftedUnitsBoundaryMatches": 0,
+      "strings": 108,
+      "unitsBoundaryMatches": 18
+    },
+    "18000": {
+      "bytes": 2880,
+      "considered": 18,
+      "nonemptyStrings": 0,
+      "shiftedUnitsBoundaryMatches": 0,
+      "strings": 108,
+      "unitsBoundaryMatches": 18
+    },
+    "19000": {
+      "bytes": 4882,
+      "considered": 13,
+      "nonemptyStrings": 27,
+      "shiftedUnitsBoundaryMatches": 0,
+      "strings": 195,
+      "unitsBoundaryMatches": 13
+    }
+  },
+  "rangesSHA256": "6768aeb22856a861a345dc9b79e9d627bbfa1f31347d19849d4017d18dc55da2",
+  "rejected": [],
+  "totals": {
+    "bytes": 27378,
+    "considered": 223,
+    "nonemptyStrings": 27,
+    "shiftedUnitsBoundaryMatches": 0,
+    "strings": 1099,
+    "unitsBoundaryMatches": 223
+  },
+  "widths": [
+    [
+      [
+        6000,
+        36
+      ],
+      3
+    ],
+    [
+      [
+        7000,
+        36
+      ],
+      3
+    ],
+    [
+      [
+        8000,
+        36
+      ],
+      2
+    ],
+    [
+      [
+        9000,
+        36
+      ],
+      40
+    ],
+    [
+      [
+        10000,
+        40
+      ],
+      8
+    ],
+    [
+      [
+        11000,
+        44
+      ],
+      7
+    ],
+    [
+      [
+        12000,
+        44
+      ],
+      15
+    ],
+    [
+      [
+        13000,
+        44
+      ],
+      11
+    ],
+    [
+      [
+        14000,
+        152
+      ],
+      6
+    ],
+    [
+      [
+        15000,
+        156
+      ],
+      64
+    ],
+    [
+      [
+        16000,
+        156
+      ],
+      15
+    ],
+    [
+      [
+        17000,
+        160
+      ],
+      18
+    ],
+    [
+      [
+        18000,
+        160
+      ],
+      18
+    ],
+    [
+      [
+        19000,
+        356
+      ],
+      8
+    ],
+    [
+      [
+        19000,
+        360
+      ],
+      3
+    ],
+    [
+      [
+        19000,
+        364
+      ],
+      1
+    ],
+    [
+      [
+        19000,
+        590
+      ],
+      1
+    ]
+  ]
+}
