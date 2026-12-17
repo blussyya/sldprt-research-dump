@@ -1,0 +1,68 @@
+{
+  "byStreamAndCode": [
+    [
+      [
+        "Config-N-ResolvedFeatures",
+        9000
+      ],
+      {
+        "accepted": 149,
+        "checkedBytes": 18327,
+        "longerByTwoAccepted": 0,
+        "shorterByTwoAccepted": 0,
+        "wrappers": 149
+      }
+    ],
+    [
+      [
+        "Config-N-ResolvedFeatures",
+        10000
+      ],
+      {
+        "accepted": 23,
+        "checkedBytes": 2829,
+        "longerByTwoAccepted": 0,
+        "shorterByTwoAccepted": 0,
+        "wrappers": 23
+      }
+    ],
+    [
+      [
+        "Config-N-ResolvedFeatures",
+        11000
+      ],
+      {
+        "accepted": 69,
+        "checkedBytes": 10143,
+        "longerByTwoAccepted": 0,
+        "shorterByTwoAccepted": 0,
+        "wrappers": 69
+      }
+    ],
+    [
+      [
+        "Config-N-ResolvedFeatures",
+        14000
+      ],
+      {
+        "accepted": 3,
+        "checkedBytes": 477,
+        "longerByTwoAccepted": 0,
+        "shorterByTwoAccepted": 0,
+        "wrappers": 3
+      }
+    ]
+  ],
+  "rangesSHA256": "b7ef8d489912f1a2628237619849cf1edf0b948e719b5f18aa4dc7e777942b99",
+  "rejected": [],
+  "thirdWords": {
+    "3": 244
+  },
+  "totals": {
+    "accepted": 244,
+    "checkedBytes": 31776,
+    "longerByTwoAccepted": 0,
+    "shorterByTwoAccepted": 0,
+    "wrappers": 244
+  }
+}

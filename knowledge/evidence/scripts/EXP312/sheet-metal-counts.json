@@ -1,0 +1,30 @@
+{
+  "byStreamAndCode": [
+    [
+      [
+        "Config-N-ResolvedFeatures",
+        16000
+      ],
+      {
+        "accepted": 5,
+        "checkedBytes": 795,
+        "longerByTwoAccepted": 0,
+        "shorterByTwoAccepted": 0,
+        "wrappers": 5
+      }
+    ]
+  ],
+  "rangesSHA256": "2368897768561f23457cedd1d4186ff8c1c4caefc10349ff10ae971e3e07b6c2",
+  "rejected": [],
+  "thirdWords": {
+    "3": 3,
+    "4": 2
+  },
+  "totals": {
+    "accepted": 5,
+    "checkedBytes": 795,
+    "longerByTwoAccepted": 0,
+    "shorterByTwoAccepted": 0,
+    "wrappers": 5
+  }
+}

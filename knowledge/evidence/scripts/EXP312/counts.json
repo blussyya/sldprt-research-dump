@@ -1,0 +1,186 @@
+{
+  "byStreamAndCode": [
+    [
+      [
+        "Config-N",
+        15000
+      ],
+      {
+        "accepted": 1,
+        "checkedBytes": 159,
+        "longerByTwoAccepted": 0,
+        "shorterByTwoAccepted": 0,
+        "wrappers": 1
+      }
+    ],
+    [
+      [
+        "Config-N-ResolvedFeatures",
+        7000
+      ],
+      {
+        "accepted": 2,
+        "checkedBytes": 246,
+        "longerByTwoAccepted": 0,
+        "shorterByTwoAccepted": 0,
+        "wrappers": 2
+      }
+    ],
+    [
+      [
+        "Config-N-ResolvedFeatures",
+        8000
+      ],
+      {
+        "accepted": 1,
+        "checkedBytes": 123,
+        "longerByTwoAccepted": 0,
+        "shorterByTwoAccepted": 0,
+        "wrappers": 1
+      }
+    ],
+    [
+      [
+        "Config-N-ResolvedFeatures",
+        9000
+      ],
+      {
+        "accepted": 25,
+        "checkedBytes": 3075,
+        "longerByTwoAccepted": 0,
+        "shorterByTwoAccepted": 0,
+        "wrappers": 25
+      }
+    ],
+    [
+      [
+        "Config-N-ResolvedFeatures",
+        11000
+      ],
+      {
+        "accepted": 1,
+        "checkedBytes": 147,
+        "longerByTwoAccepted": 0,
+        "shorterByTwoAccepted": 0,
+        "wrappers": 1
+      }
+    ],
+    [
+      [
+        "Config-N-ResolvedFeatures",
+        12000
+      ],
+      {
+        "accepted": 4,
+        "checkedBytes": 620,
+        "longerByTwoAccepted": 0,
+        "shorterByTwoAccepted": 0,
+        "wrappers": 4
+      }
+    ],
+    [
+      [
+        "Config-N-ResolvedFeatures",
+        13000
+      ],
+      {
+        "accepted": 2,
+        "checkedBytes": 318,
+        "longerByTwoAccepted": 0,
+        "shorterByTwoAccepted": 0,
+        "wrappers": 2
+      }
+    ],
+    [
+      [
+        "Config-N-ResolvedFeatures",
+        15000
+      ],
+      {
+        "accepted": 4,
+        "checkedBytes": 636,
+        "longerByTwoAccepted": 0,
+        "shorterByTwoAccepted": 0,
+        "wrappers": 4
+      }
+    ],
+    [
+      [
+        "Config-N-ResolvedFeatures",
+        16000
+      ],
+      {
+        "accepted": 7,
+        "checkedBytes": 1113,
+        "longerByTwoAccepted": 0,
+        "shorterByTwoAccepted": 0,
+        "wrappers": 7
+      }
+    ],
+    [
+      [
+        "Config-N-ResolvedFeatures",
+        17000
+      ],
+      {
+        "accepted": 3,
+        "checkedBytes": 489,
+        "longerByTwoAccepted": 0,
+        "shorterByTwoAccepted": 0,
+        "wrappers": 3
+      }
+    ],
+    [
+      [
+        "Config-N-ResolvedFeatures",
+        18000
+      ],
+      {
+        "accepted": 7,
+        "checkedBytes": 1141,
+        "longerByTwoAccepted": 0,
+        "shorterByTwoAccepted": 0,
+        "wrappers": 8
+      }
+    ],
+    [
+      [
+        "Config-N-ResolvedFeatures",
+        19000
+      ],
+      {
+        "wrappers": 1
+      }
+    ]
+  ],
+  "rangesSHA256": "9ee9fc1d6e0ed951c6f12f7da284af978e5307067a3a9904f3775e3d305a584b",
+  "rejected": [
+    [
+      "f1c0c009",
+      9,
+      18000,
+      29294,
+      29400,
+      "component"
+    ],
+    [
+      "f2a1ed2a",
+      9,
+      19000,
+      29312,
+      29418,
+      "component"
+    ]
+  ],
+  "thirdWords": {
+    "3": 56,
+    "4": 1
+  },
+  "totals": {
+    "accepted": 57,
+    "checkedBytes": 8067,
+    "longerByTwoAccepted": 0,
+    "shorterByTwoAccepted": 0,
+    "wrappers": 59
+  }
+}
