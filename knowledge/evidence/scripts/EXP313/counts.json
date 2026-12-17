@@ -1,0 +1,110 @@
+{
+  "arcChecksMax": [
+    6.938893903907228e-18,
+    0,
+    0,
+    0,
+    0
+  ],
+  "arcTailWords": {
+    "0": 19
+  },
+  "byCode": {
+    "629": {},
+    "1500": {},
+    "1950": {},
+    "3400": {},
+    "4400": {},
+    "4700": {},
+    "6000": {},
+    "7000": {},
+    "8000": {},
+    "9000": {},
+    "10000": {},
+    "11000": {
+      "arcBytes": 1106,
+      "arcEndsOnOtherLines": 8,
+      "arcExactOriginInPoint": 7,
+      "arcFollowingPoint": 7,
+      "arcHeaders": 7,
+      "arcNextStyle": 0,
+      "arcOriginOnPlane": 7,
+      "arcRepeatedEnds": 3,
+      "arcShiftedStyle": 0,
+      "arcs": 7,
+      "pathBytes": 1896,
+      "pathEndsOnLines": 8,
+      "pathHeaders": 8,
+      "pathNextStyle": 8,
+      "pathPoints": 57,
+      "pathShiftedStyle": 0,
+      "paths": 8
+    },
+    "12000": {
+      "arcBytes": 948,
+      "arcEndsOnOtherLines": 0,
+      "arcExactOriginInPoint": 6,
+      "arcFollowingPoint": 6,
+      "arcHeaders": 6,
+      "arcNextStyle": 0,
+      "arcOriginOnPlane": 6,
+      "arcRepeatedEnds": 6,
+      "arcShiftedStyle": 0,
+      "arcs": 6
+    },
+    "13000": {},
+    "14000": {},
+    "15000": {},
+    "16000": {
+      "arcBytes": 632,
+      "arcEndsOnOtherLines": 0,
+      "arcExactOriginInPoint": 4,
+      "arcFollowingPoint": 4,
+      "arcHeaders": 4,
+      "arcNextStyle": 0,
+      "arcOriginOnPlane": 4,
+      "arcRepeatedEnds": 4,
+      "arcShiftedStyle": 0,
+      "arcs": 4
+    },
+    "17000": {},
+    "18000": {
+      "arcBytes": 316,
+      "arcEndsOnOtherLines": 0,
+      "arcExactOriginInPoint": 2,
+      "arcFollowingPoint": 2,
+      "arcHeaders": 2,
+      "arcNextStyle": 0,
+      "arcOriginOnPlane": 2,
+      "arcRepeatedEnds": 2,
+      "arcShiftedStyle": 0,
+      "arcs": 2
+    },
+    "19000": {}
+  },
+  "pathPointCounts": {
+    "7": 7,
+    "8": 1
+  },
+  "rangesSHA256": "33a66b6cbd247d78bb81071b0602aa82f17511bc447bbc00ce6dec55f8530c42",
+  "totals": {
+    "arcBytes": 3002,
+    "arcEndsOnOtherLines": 8,
+    "arcExactOriginInPoint": 19,
+    "arcFollowingPoint": 19,
+    "arcHeaders": 19,
+    "arcNextStyle": 0,
+    "arcOriginOnPlane": 19,
+    "arcRepeatedEnds": 15,
+    "arcShiftedStyle": 0,
+    "arcs": 19,
+    "pathBytes": 1896,
+    "pathEndsOnLines": 8,
+    "pathHeaders": 8,
+    "pathNextStyle": 8,
+    "pathPoints": 57,
+    "pathShiftedStyle": 0,
+    "paths": 8
+  },
+  "tripleFlags": {}
+}

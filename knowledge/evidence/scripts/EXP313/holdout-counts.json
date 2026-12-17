@@ -1,0 +1,112 @@
+{
+  "arcChecksMax": [
+    1.2569968937253817e-16,
+    0,
+    4.5102810375396984e-17,
+    0.00020342880639310362,
+    0.00020342880639310362
+  ],
+  "arcTailWords": {
+    "0": 144,
+    "1": 72
+  },
+  "byCode": {
+    "9000": {
+      "arcBytes": 13746,
+      "arcEndsOnOtherLines": 69,
+      "arcExactOriginInPoint": 3,
+      "arcFollowingPoint": 3,
+      "arcHeaders": 87,
+      "arcNextStyle": 42,
+      "arcOriginOnPlane": 87,
+      "arcRepeatedEnds": 0,
+      "arcShiftedStyle": 0,
+      "arcs": 87,
+      "pathBytes": 2772,
+      "pathEndsOnLines": 0,
+      "pathHeaders": 2,
+      "pathNextStyle": 0,
+      "pathPoints": 110,
+      "pathShiftedStyle": 0,
+      "paths": 2
+    },
+    "10000": {},
+    "11000": {
+      "arcBytes": 19908,
+      "arcEndsOnOtherLines": 55,
+      "arcExactOriginInPoint": 20,
+      "arcFollowingPoint": 20,
+      "arcHeaders": 126,
+      "arcNextStyle": 25,
+      "arcOriginOnPlane": 112,
+      "arcRepeatedEnds": 83,
+      "arcShiftedStyle": 0,
+      "arcs": 126,
+      "pathBytes": 8136,
+      "pathEndsOnLines": 0,
+      "pathHeaders": 4,
+      "pathNextStyle": 0,
+      "pathPoints": 328,
+      "pathShiftedStyle": 0,
+      "paths": 4,
+      "tripleBytes": 13800,
+      "tripleConstantAxis": 90,
+      "tripleHeaders": 100,
+      "tripleNextStyle": 78,
+      "triplePointsOnArcs": 1,
+      "triplePointsOnLines": 22,
+      "tripleShiftedStyle": 0,
+      "triples": 100
+    },
+    "14000": {
+      "arcBytes": 474,
+      "arcEndsOnOtherLines": 6,
+      "arcExactOriginInPoint": 3,
+      "arcFollowingPoint": 3,
+      "arcHeaders": 3,
+      "arcNextStyle": 0,
+      "arcOriginOnPlane": 3,
+      "arcRepeatedEnds": 0,
+      "arcShiftedStyle": 0,
+      "arcs": 3
+    }
+  },
+  "pathPointCounts": {
+    "40": 1,
+    "62": 1,
+    "70": 2,
+    "98": 2
+  },
+  "rangesSHA256": "402440784f4181f60fa780609b7d20ebf972a91e2cd4ed5a4b4511ea48a3707c",
+  "totals": {
+    "arcBytes": 34128,
+    "arcEndsOnOtherLines": 130,
+    "arcExactOriginInPoint": 26,
+    "arcFollowingPoint": 26,
+    "arcHeaders": 216,
+    "arcNextStyle": 67,
+    "arcOriginOnPlane": 202,
+    "arcRepeatedEnds": 83,
+    "arcShiftedStyle": 0,
+    "arcs": 216,
+    "pathBytes": 10908,
+    "pathEndsOnLines": 0,
+    "pathHeaders": 6,
+    "pathNextStyle": 0,
+    "pathPoints": 438,
+    "pathShiftedStyle": 0,
+    "paths": 6,
+    "tripleBytes": 13800,
+    "tripleConstantAxis": 90,
+    "tripleHeaders": 100,
+    "tripleNextStyle": 78,
+    "triplePointsOnArcs": 1,
+    "triplePointsOnLines": 22,
+    "tripleShiftedStyle": 0,
+    "triples": 100
+  },
+  "tripleFlags": {
+    "0": 56,
+    "1": 44
+  }
+}
