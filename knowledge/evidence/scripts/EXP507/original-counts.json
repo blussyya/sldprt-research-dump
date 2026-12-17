@@ -1,0 +1,102 @@
+{
+  "byCode": {
+    "12000": {
+      "lineDelta1": 1,
+      "lineSlotsCompared": 2,
+      "lineSlotsParallel": 0,
+      "lists": 1,
+      "pairs": 2,
+      "pointAbsentID": 1,
+      "pointDelta1": 1,
+      "sameClassTag": 2,
+      "shiftedSlotsCompared": 2,
+      "shiftedSlotsParallel": 1
+    },
+    "13000": {
+      "lineDelta1": 2,
+      "lineSlotsCompared": 4,
+      "lineSlotsParallel": 0,
+      "lists": 2,
+      "pairs": 4,
+      "pointAbsentID": 2,
+      "pointDelta1": 2,
+      "sameClassTag": 4,
+      "shiftedSlotsCompared": 4,
+      "shiftedSlotsParallel": 0
+    },
+    "15000": {
+      "lineDelta1": 9,
+      "lineSlotsCompared": 18,
+      "lineSlotsParallel": 1,
+      "lists": 9,
+      "pairs": 18,
+      "pointAbsentID": 9,
+      "pointDelta1": 8,
+      "pointDelta2": 1,
+      "precedingRunnerUpCompared": 1,
+      "precedingRunnerUpLineExact": 0,
+      "sameClassTag": 18,
+      "shiftedSlotsCompared": 17,
+      "shiftedSlotsParallel": 5
+    },
+    "16000": {
+      "lineDelta1": 3,
+      "lineSlotsCompared": 6,
+      "lineSlotsParallel": 0,
+      "lists": 3,
+      "pairs": 6,
+      "pointAbsentID": 3,
+      "pointDelta1": 3,
+      "precedingRunnerUpCompared": 3,
+      "precedingRunnerUpLineExact": 0,
+      "sameClassTag": 6,
+      "shiftedSlotsCompared": 6,
+      "shiftedSlotsParallel": 0
+    },
+    "17000": {
+      "lineDelta1": 2,
+      "lineSlotsCompared": 4,
+      "lineSlotsParallel": 2,
+      "lists": 2,
+      "pairs": 4,
+      "pointAbsentID": 2,
+      "pointDelta1": 2,
+      "precedingRunnerUpCompared": 1,
+      "precedingRunnerUpLineExact": 0,
+      "sameClassTag": 4,
+      "shiftedSlotsCompared": 4,
+      "shiftedSlotsParallel": 0,
+      "storedLineIdsCompared": 1,
+      "storedLineIdsParallel": 0
+    },
+    "18000": {
+      "lineDelta1": 1,
+      "lineSlotsCompared": 2,
+      "lineSlotsParallel": 1,
+      "lists": 1,
+      "pairs": 2,
+      "pointAbsentID": 1,
+      "pointDelta2": 1,
+      "precedingRunnerUpCompared": 1,
+      "precedingRunnerUpLineExact": 0,
+      "sameClassTag": 2,
+      "shiftedSlotsCompared": 1,
+      "shiftedSlotsParallel": 0
+    }
+  },
+  "totals": {
+    "lineDelta1": 18,
+    "lineSlotsCompared": 36,
+    "lineSlotsParallel": 4,
+    "lists": 18,
+    "pairs": 36,
+    "pointAbsentID": 18,
+    "pointDelta1": 16,
+    "pointDelta2": 2,
+    "precedingRunnerUpCompared": 6,
+    "sameClassTag": 36,
+    "shiftedSlotsCompared": 34,
+    "shiftedSlotsParallel": 6,
+    "storedLineIdsCompared": 1
+  }
+}
