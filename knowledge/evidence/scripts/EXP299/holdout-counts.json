@@ -1,0 +1,90 @@
+{
+  "byCode": {
+    "9000": {
+      "endpointCount": 1338,
+      "endpointReuse": 229,
+      "lineBytes": 71583,
+      "lines": 669,
+      "nextStyleAtEnd": 502,
+      "nextStyleAtShift": 0,
+      "parts": 149,
+      "streamsWithLines": 25,
+      "styledObjects": 1213,
+      "zeroLastByte": 669
+    },
+    "10000": {
+      "endpointCount": 10,
+      "endpointReuse": 0,
+      "lineBytes": 485,
+      "lines": 5,
+      "nextStyleAtEnd": 4,
+      "nextStyleAtShift": 0,
+      "parts": 23,
+      "streamsWithLines": 2,
+      "styledObjects": 9,
+      "zeroLastByte": 5
+    },
+    "11000": {
+      "endpointCount": 7072,
+      "endpointReuse": 2496,
+      "lineBytes": 378272,
+      "lines": 3536,
+      "nextStyleAtEnd": 3277,
+      "nextStyleAtShift": 0,
+      "parts": 75,
+      "streamsWithLines": 23,
+      "styledObjects": 7923,
+      "zeroLastByte": 3536
+    },
+    "14000": {
+      "endpointCount": 62,
+      "endpointReuse": 25,
+      "lineBytes": 3287,
+      "lines": 31,
+      "nextStyleAtEnd": 31,
+      "nextStyleAtShift": 0,
+      "parts": 3,
+      "streamsWithLines": 1,
+      "styledObjects": 38,
+      "zeroLastByte": 31
+    }
+  },
+  "headerKinds": {
+    "1008,5": 1,
+    "104,28": 52,
+    "108,10": 2,
+    "120,6": 100,
+    "126,10": 1014,
+    "128,2": 216,
+    "1536,5": 1,
+    "166,18": 1,
+    "1728,5": 2,
+    "176,18": 1,
+    "236,18": 1,
+    "24,27": 326,
+    "2400,5": 2,
+    "286,18": 1,
+    "40,29": 146,
+    "48,29": 426,
+    "56,1": 3,
+    "56,30": 39,
+    "60,9": 19,
+    "68,12": 4,
+    "78,12": 2585,
+    "80,4": 4241
+  },
+  "rangesSHA256": "ac2b1a7d0cb3df1c050f0a4cff8833367c7253d7a39940c484176f2a2f81312f",
+  "rectangleRuns": [],
+  "totals": {
+    "endpointCount": 8482,
+    "endpointReuse": 2750,
+    "lineBytes": 453627,
+    "lines": 4241,
+    "nextStyleAtEnd": 3814,
+    "nextStyleAtShift": 0,
+    "parts": 250,
+    "streamsWithLines": 51,
+    "styledObjects": 9183,
+    "zeroLastByte": 4241
+  }
+}

@@ -1,0 +1,214 @@
+{
+  "byCode": {
+    "629": {
+      "parts": 1,
+      "streamsWithLines": 0
+    },
+    "1500": {
+      "parts": 1
+    },
+    "1950": {
+      "parts": 1
+    },
+    "3400": {
+      "parts": 1
+    },
+    "4400": {
+      "parts": 2
+    },
+    "4700": {
+      "parts": 27
+    },
+    "6000": {
+      "parts": 3
+    },
+    "7000": {
+      "parts": 2
+    },
+    "8000": {
+      "parts": 2,
+      "streamsWithLines": 0
+    },
+    "9000": {
+      "parts": 4,
+      "streamsWithLines": 0
+    },
+    "10000": {
+      "parts": 7,
+      "streamsWithLines": 0
+    },
+    "11000": {
+      "endpointCount": 548,
+      "endpointReuse": 303,
+      "fourSideTwoDiagonalRuns": 15,
+      "lineBytes": 28478,
+      "lines": 274,
+      "nextStyleAtEnd": 266,
+      "nextStyleAtShift": 0,
+      "parts": 7,
+      "streamsWithLines": 4,
+      "styledObjects": 316,
+      "zeroLastByte": 274
+    },
+    "12000": {
+      "parts": 15,
+      "streamsWithLines": 0,
+      "styledObjects": 6
+    },
+    "13000": {
+      "parts": 11,
+      "streamsWithLines": 0,
+      "styledObjects": 3
+    },
+    "14000": {
+      "parts": 6,
+      "streamsWithLines": 0
+    },
+    "15000": {
+      "parts": 64,
+      "streamsWithLines": 0,
+      "styledObjects": 2
+    },
+    "16000": {
+      "parts": 15,
+      "streamsWithLines": 0,
+      "styledObjects": 8
+    },
+    "17000": {
+      "parts": 18,
+      "streamsWithLines": 0,
+      "styledObjects": 6
+    },
+    "18000": {
+      "endpointCount": 4,
+      "endpointReuse": 0,
+      "lineBytes": 194,
+      "lines": 2,
+      "nextStyleAtEnd": 2,
+      "nextStyleAtShift": 0,
+      "parts": 16,
+      "streamsWithLines": 2,
+      "styledObjects": 9,
+      "zeroLastByte": 2
+    },
+    "19000": {
+      "parts": 14,
+      "streamsWithLines": 0
+    }
+  },
+  "headerKinds": {
+    "128,2": 19,
+    "216,5": 7,
+    "240,5": 1,
+    "56,1": 41,
+    "60,9": 4,
+    "68,12": 2,
+    "80,4": 276
+  },
+  "rangesSHA256": "a99dc77c83a185ac5e503f1e9e813aeaee1d98a9328eae70ae80dd7d17dfa2f8",
+  "rectangleRuns": [
+    [
+      "0132519a",
+      36,
+      4189,
+      4811
+    ],
+    [
+      "0132519a",
+      36,
+      4943,
+      5565
+    ],
+    [
+      "06b5063b",
+      11,
+      3895,
+      4517
+    ],
+    [
+      "06b5063b",
+      11,
+      4649,
+      5271
+    ],
+    [
+      "06b5063b",
+      11,
+      5271,
+      5893
+    ],
+    [
+      "06b5063b",
+      11,
+      13658,
+      14280
+    ],
+    [
+      "06b5063b",
+      11,
+      14795,
+      15417
+    ],
+    [
+      "06b5063b",
+      11,
+      15417,
+      16039
+    ],
+    [
+      "06b5063b",
+      11,
+      16039,
+      16661
+    ],
+    [
+      "06b5063b",
+      11,
+      16661,
+      17283
+    ],
+    [
+      "06b5063b",
+      11,
+      19020,
+      19642
+    ],
+    [
+      "361e7dbb",
+      11,
+      4189,
+      4811
+    ],
+    [
+      "361e7dbb",
+      11,
+      4943,
+      5565
+    ],
+    [
+      "ca465363",
+      35,
+      4193,
+      4815
+    ],
+    [
+      "ca465363",
+      35,
+      4947,
+      5569
+    ]
+  ],
+  "totals": {
+    "endpointCount": 552,
+    "endpointReuse": 303,
+    "fourSideTwoDiagonalRuns": 15,
+    "lineBytes": 28672,
+    "lines": 276,
+    "nextStyleAtEnd": 268,
+    "nextStyleAtShift": 0,
+    "parts": 217,
+    "streamsWithLines": 6,
+    "styledObjects": 350,
+    "zeroLastByte": 276
+  }
+}
