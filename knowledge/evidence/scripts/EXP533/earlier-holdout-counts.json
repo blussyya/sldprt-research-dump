@@ -1,0 +1,49 @@
+{
+  "byCode": {
+    "9000": {
+      "closed": 27,
+      "empty": 1,
+      "lists": 28,
+      "members": 62,
+      "nonempty": 27,
+      "trailer": 27,
+      "twoByteShiftStarts": 0
+    },
+    "10000": {
+      "closed": 6,
+      "empty": 0,
+      "lists": 6,
+      "members": 24,
+      "nonempty": 6,
+      "trailer": 6,
+      "twoByteShiftStarts": 0
+    },
+    "11000": {
+      "closed": 32,
+      "empty": 2,
+      "lists": 34,
+      "members": 128,
+      "nonempty": 32,
+      "trailer": 28,
+      "twoByteShiftStarts": 0
+    },
+    "14000": {
+      "closed": 1,
+      "empty": 0,
+      "lists": 1,
+      "members": 4,
+      "nonempty": 1,
+      "trailer": 1,
+      "twoByteShiftStarts": 0
+    }
+  },
+  "failures": [],
+  "totals": {
+    "closed": 66,
+    "empty": 3,
+    "lists": 69,
+    "members": 218,
+    "nonempty": 66,
+    "trailer": 62
+  }
+}

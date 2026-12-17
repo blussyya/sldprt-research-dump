@@ -1,0 +1,29 @@
+{
+  "byCode": {
+    "16000": {
+      "candidates": 27,
+      "closedWithoutG3": 2,
+      "sameOld": 22
+    }
+  },
+  "failures": [
+    [
+      16000,
+      false,
+      "handle header",
+      2
+    ],
+    [
+      16000,
+      false,
+      "pattern trailer",
+      1
+    ]
+  ],
+  "totals": {
+    "candidates": 27,
+    "closedWithoutG3": 2,
+    "sameOld": 22
+  },
+  "types": []
+}

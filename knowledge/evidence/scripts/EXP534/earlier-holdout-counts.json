@@ -1,0 +1,44 @@
+{
+  "byCode": {
+    "9000": {
+      "candidates": 1083,
+      "closedWithoutG3": 28,
+      "sameOld": 1055
+    },
+    "10000": {
+      "candidates": 155,
+      "closedWithoutG3": 6,
+      "sameOld": 149
+    },
+    "11000": {
+      "candidates": 680,
+      "closedWithoutG3": 34,
+      "sameOld": 571
+    },
+    "14000": {
+      "candidates": 19,
+      "closedWithoutG3": 1,
+      "sameOld": 18
+    }
+  },
+  "failures": [
+    [
+      11000,
+      false,
+      "",
+      65
+    ],
+    [
+      11000,
+      false,
+      "handle header",
+      10
+    ]
+  ],
+  "totals": {
+    "candidates": 1937,
+    "closedWithoutG3": 69,
+    "sameOld": 1793
+  },
+  "types": []
+}

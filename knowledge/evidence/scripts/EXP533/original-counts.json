@@ -1,0 +1,103 @@
+{
+  "byCode": {
+    "7000": {
+      "closed": 2,
+      "empty": 0,
+      "lists": 2,
+      "members": 18,
+      "nonempty": 2,
+      "trailer": 0,
+      "twoByteShiftStarts": 0
+    },
+    "8000": {
+      "closed": 5,
+      "empty": 0,
+      "lists": 5,
+      "members": 13,
+      "nonempty": 5,
+      "trailer": 2,
+      "twoByteShiftStarts": 0
+    },
+    "9000": {
+      "closed": 50,
+      "empty": 0,
+      "lists": 50,
+      "members": 75,
+      "nonempty": 50,
+      "trailer": 25,
+      "twoByteShiftStarts": 0
+    },
+    "11000": {
+      "closed": 8,
+      "empty": 1,
+      "lists": 9,
+      "members": 17,
+      "nonempty": 8,
+      "trailer": 1,
+      "twoByteShiftStarts": 0
+    },
+    "12000": {
+      "closed": 7,
+      "empty": 0,
+      "lists": 7,
+      "members": 30,
+      "nonempty": 7,
+      "trailer": 5,
+      "twoByteShiftStarts": 0
+    },
+    "13000": {
+      "closed": 2,
+      "empty": 0,
+      "lists": 2,
+      "members": 5,
+      "nonempty": 2,
+      "trailer": 0,
+      "twoByteShiftStarts": 0
+    },
+    "15000": {
+      "closed": 5,
+      "empty": 2,
+      "lists": 7,
+      "members": 20,
+      "nonempty": 5,
+      "trailer": 1,
+      "twoByteShiftStarts": 0
+    },
+    "16000": {
+      "closed": 33,
+      "empty": 0,
+      "lists": 33,
+      "members": 127,
+      "nonempty": 33,
+      "trailer": 13,
+      "twoByteShiftStarts": 0
+    },
+    "17000": {
+      "closed": 9,
+      "empty": 0,
+      "lists": 9,
+      "members": 46,
+      "nonempty": 9,
+      "trailer": 7,
+      "twoByteShiftStarts": 0
+    },
+    "18000": {
+      "closed": 27,
+      "empty": 0,
+      "lists": 27,
+      "members": 82,
+      "nonempty": 27,
+      "trailer": 13,
+      "twoByteShiftStarts": 0
+    }
+  },
+  "failures": [],
+  "totals": {
+    "closed": 148,
+    "empty": 3,
+    "lists": 151,
+    "members": 433,
+    "nonempty": 148,
+    "trailer": 67
+  }
+}

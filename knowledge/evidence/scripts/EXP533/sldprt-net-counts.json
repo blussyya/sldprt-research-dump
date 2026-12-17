@@ -1,0 +1,136 @@
+{
+  "byCode": {
+    "4700": {
+      "ambiguousNextMember": 2,
+      "closed": 1,
+      "empty": 0,
+      "lists": 1,
+      "members": 4,
+      "nonempty": 1,
+      "resolvedEarlyFooter": 2,
+      "trailer": 0,
+      "twoByteShiftStarts": 0
+    },
+    "5000": {
+      "ambiguousNextMember": 19,
+      "closed": 25,
+      "empty": 0,
+      "lists": 25,
+      "members": 59,
+      "nonempty": 25,
+      "resolvedEarlyFooter": 19,
+      "trailer": 0,
+      "twoByteShiftStarts": 0
+    },
+    "7000": {
+      "closed": 11,
+      "empty": 2,
+      "lists": 13,
+      "members": 45,
+      "nonempty": 11,
+      "trailer": 0,
+      "twoByteShiftStarts": 0
+    },
+    "8000": {
+      "closed": 8,
+      "empty": 0,
+      "lists": 8,
+      "members": 29,
+      "nonempty": 8,
+      "trailer": 4,
+      "twoByteShiftStarts": 0
+    },
+    "9000": {
+      "closed": 40,
+      "empty": 2,
+      "lists": 42,
+      "members": 145,
+      "nonempty": 40,
+      "trailer": 24,
+      "twoByteShiftStarts": 0
+    },
+    "10000": {
+      "closed": 28,
+      "empty": 2,
+      "lists": 30,
+      "members": 78,
+      "nonempty": 28,
+      "trailer": 18,
+      "twoByteShiftStarts": 0
+    },
+    "11000": {
+      "closed": 48,
+      "empty": 2,
+      "lists": 50,
+      "members": 192,
+      "nonempty": 48,
+      "trailer": 27,
+      "twoByteShiftStarts": 0
+    },
+    "12000": {
+      "closed": 7,
+      "empty": 0,
+      "lists": 7,
+      "members": 28,
+      "nonempty": 7,
+      "trailer": 5,
+      "twoByteShiftStarts": 0
+    },
+    "13000": {
+      "closed": 17,
+      "empty": 2,
+      "lists": 19,
+      "members": 53,
+      "nonempty": 17,
+      "trailer": 8,
+      "twoByteShiftStarts": 0
+    },
+    "14000": {
+      "closed": 5,
+      "empty": 1,
+      "lists": 6,
+      "members": 26,
+      "nonempty": 5,
+      "trailer": 3,
+      "twoByteShiftStarts": 0
+    },
+    "15000": {
+      "closed": 4,
+      "empty": 0,
+      "lists": 4,
+      "members": 10,
+      "nonempty": 4,
+      "trailer": 0,
+      "twoByteShiftStarts": 0
+    },
+    "16000": {
+      "closed": 1,
+      "empty": 1,
+      "lists": 2,
+      "members": 6,
+      "nonempty": 1,
+      "trailer": 0,
+      "twoByteShiftStarts": 0
+    },
+    "17000": {
+      "closed": 1,
+      "empty": 0,
+      "lists": 1,
+      "members": 6,
+      "nonempty": 1,
+      "trailer": 0,
+      "twoByteShiftStarts": 0
+    }
+  },
+  "failures": [],
+  "totals": {
+    "ambiguousNextMember": 21,
+    "closed": 196,
+    "empty": 12,
+    "lists": 208,
+    "members": 681,
+    "nonempty": 196,
+    "resolvedEarlyFooter": 21,
+    "trailer": 89
+  }
+}
