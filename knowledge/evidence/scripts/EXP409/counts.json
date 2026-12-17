@@ -1,0 +1,35 @@
+{
+  "byType": {
+    "blend": {
+      "faces": 2,
+      "vertices": 3303,
+      "unsupported": 3303
+    },
+    "bspline": {
+      "faces": 6,
+      "vertices": 28472,
+      "uniqueOutsidePositions": 3248,
+      "alsoWithin1umAtSamePosition": 0,
+      "immediateNeighboursAvailable": 3248,
+      "immediateChordNear1um": 3248,
+      "twoNearFaceAnchorsAvailable": 3248,
+      "nearFaceAnchorChordNear1um": 3248,
+      "nearFaceAnchorChordNear10um": 3248
+    }
+  },
+  "byFile": {
+    "b8fa3e6c": {
+      "faces": 2,
+      "vertices": 3303
+    },
+    "8c323b93": {
+      "faces": 2,
+      "vertices": 28368
+    },
+    "03d40c03": {
+      "faces": 4,
+      "vertices": 104
+    }
+  },
+  "rangesSHA256": "f675cbe687233c08eaea03f3cd9a7533d8fcba91222d861e2828def23b82a56c"
+}

@@ -1,0 +1,34 @@
+{
+  "byType": {
+    "blend": {
+      "faces": 2,
+      "vertices": 3303,
+      "unsupported": 3303
+    },
+    "bspline": {
+      "faces": 6,
+      "vertices": 28472,
+      "coarseChords": 3224,
+      "anchorQueries": 3910,
+      "anchorEvaluated": 3910,
+      "anchorNear1um": 3910,
+      "bothAnchorsOnNativeCurve": 3224,
+      "sampledDeflectionOver10um": 3224
+    }
+  },
+  "byFile": {
+    "b8fa3e6c": {
+      "faces": 2,
+      "vertices": 3303
+    },
+    "8c323b93": {
+      "faces": 2,
+      "vertices": 28368
+    },
+    "03d40c03": {
+      "faces": 4,
+      "vertices": 104
+    }
+  },
+  "rangesSHA256": "2c4fb47a9da493b93e66fdd5b1f8810b5354f91dbdff2a6d5f31cc643de86498"
+}

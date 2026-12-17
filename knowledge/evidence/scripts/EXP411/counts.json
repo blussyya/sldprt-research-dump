@@ -1,0 +1,44 @@
+{
+  "byType": {
+    "blend": {
+      "faces": 2,
+      "vertices": 3303,
+      "unsupported": 3303
+    },
+    "bspline": {
+      "faces": 6,
+      "vertices": 28472,
+      "uniqueOutsidePositions": 3248,
+      "fittedNear10nm": 3215,
+      "fittedExactF32": 1270,
+      "fittedNear1nm": 1559,
+      "fittedNear1um": 3248,
+      "dominantAxisExactF32": 2124,
+      "dominantAxisNear1nm": 1549,
+      "dominantAxisNear1um": 3248,
+      "ordinalExactF32": 0,
+      "ordinalNear1nm": 0,
+      "ordinalNear1um": 11,
+      "parameterChordExactF32": 0,
+      "parameterChordNear1nm": 0,
+      "parameterChordNear1um": 805,
+      "dyadicDenominatorAtMost256Near1nm": 0,
+      "storedAnchorChords": 3224
+    }
+  },
+  "byFile": {
+    "b8fa3e6c": {
+      "faces": 2,
+      "vertices": 3303
+    },
+    "8c323b93": {
+      "faces": 2,
+      "vertices": 28368
+    },
+    "03d40c03": {
+      "faces": 4,
+      "vertices": 104
+    }
+  },
+  "rangesSHA256": "081c0c551e492710875b1a0d62bd374d8951b0f471c346615b9d414c9cd4087b"
+}
