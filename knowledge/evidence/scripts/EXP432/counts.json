@@ -1,0 +1,509 @@
+{
+  "edges": [
+    [
+      "8c323b93",
+      17,
+      0,
+      259,
+      220,
+      79,
+      {
+        "coarse": 1588,
+        "subdivisions": 1418,
+        "nativeGrid": 1588,
+        "strongestHarmonic": [
+          24,
+          0.9999857515782514
+        ],
+        "coarseHarmonic24": 0.0024124255853102765,
+        "maxPhaseErrorRadians": 0.00032877713680035114,
+        "methodsByPhase": [
+          [
+            0,
+            {
+              "angle": {
+                "predicted": 1418,
+                "exact": 0,
+                "near10nm": 17,
+                "near100nm": 168,
+                "near1um": 1418,
+                "maxError": 5.214678771325126e-7,
+                "maxErrorAmong100nmMatches": 9.998741142062566e-8,
+                "uniqueObservedWithin100nm": 168
+              },
+              "ray": {
+                "predicted": 1418,
+                "exact": 0,
+                "near10nm": 5,
+                "near100nm": 58,
+                "near1um": 648,
+                "maxError": 0.000001568719869778325,
+                "maxErrorAmong100nmMatches": 9.936414279623522e-8,
+                "uniqueObservedWithin100nm": 58
+              },
+              "f32Angle": {
+                "predicted": 1418,
+                "exact": 0,
+                "near10nm": 16,
+                "near100nm": 167,
+                "near1um": 1418,
+                "maxError": 5.216606293117939e-7,
+                "maxErrorAmong100nmMatches": 9.993399347168349e-8,
+                "uniqueObservedWithin100nm": 167
+              },
+              "nativeCut": {
+                "predicted": 1418,
+                "exact": 10,
+                "near10nm": 356,
+                "near100nm": 370,
+                "near1um": 509,
+                "maxError": 0.000004348548261939219,
+                "maxErrorAmong100nmMatches": 9.980681138495634e-8,
+                "uniqueObservedWithin100nm": 370
+              },
+              "nativeProjected": {
+                "predicted": 1418,
+                "exact": 9,
+                "near10nm": 687,
+                "near100nm": 1418,
+                "near1um": 1418,
+                "maxError": 2.6744124087146456e-8,
+                "maxErrorAmong100nmMatches": 2.6744124087146456e-8,
+                "uniqueObservedWithin100nm": 1418
+              }
+            }
+          ],
+          [
+            0.1308996938995747,
+            {
+              "angle": {
+                "predicted": 1419,
+                "exact": 0,
+                "near10nm": 0,
+                "near100nm": 0,
+                "near1um": 0,
+                "maxError": 0.000625069697683008,
+                "uniqueObservedWithin100nm": 0
+              },
+              "ray": {
+                "predicted": 1419,
+                "exact": 0,
+                "near10nm": 0,
+                "near100nm": 0,
+                "near1um": 0,
+                "maxError": 0.00062466091386967,
+                "uniqueObservedWithin100nm": 0
+              },
+              "f32Angle": {
+                "predicted": 1419,
+                "exact": 0,
+                "near10nm": 0,
+                "near100nm": 0,
+                "near1um": 0,
+                "maxError": 0.0006250701085528001,
+                "uniqueObservedWithin100nm": 0
+              },
+              "nativeCut": {
+                "predicted": 1419,
+                "exact": 0,
+                "near10nm": 0,
+                "near100nm": 0,
+                "near1um": 0,
+                "maxError": 0.0006246503573227634,
+                "uniqueObservedWithin100nm": 0
+              },
+              "nativeProjected": {
+                "predicted": 1419,
+                "exact": 0,
+                "near10nm": 0,
+                "near100nm": 0,
+                "near1um": 0,
+                "maxError": 0.000625510684596706,
+                "uniqueObservedWithin100nm": 0
+              }
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "8c323b93",
+      17,
+      0,
+      259,
+      229,
+      268,
+      {
+        "coarse": 1597,
+        "subdivisions": 1426,
+        "nativeGrid": 1597,
+        "strongestHarmonic": [
+          24,
+          0.9999857795194916
+        ],
+        "coarseHarmonic24": 0.0017328541916221442,
+        "maxPhaseErrorRadians": 0.0003285989333143835,
+        "methodsByPhase": [
+          [
+            0,
+            {
+              "angle": {
+                "predicted": 1426,
+                "exact": 0,
+                "near10nm": 20,
+                "near100nm": 212,
+                "near1um": 1426,
+                "maxError": 4.268262796497088e-7,
+                "maxErrorAmong100nmMatches": 9.987674763566721e-8,
+                "uniqueObservedWithin100nm": 212
+              },
+              "ray": {
+                "predicted": 1426,
+                "exact": 0,
+                "near10nm": 6,
+                "near100nm": 69,
+                "near1um": 869,
+                "maxError": 0.0000012854699603554084,
+                "maxErrorAmong100nmMatches": 9.910992288882369e-8,
+                "uniqueObservedWithin100nm": 69
+              },
+              "f32Angle": {
+                "predicted": 1426,
+                "exact": 0,
+                "near10nm": 19,
+                "near100nm": 212,
+                "near1um": 1426,
+                "maxError": 4.268262796497088e-7,
+                "maxErrorAmong100nmMatches": 9.987674763566721e-8,
+                "uniqueObservedWithin100nm": 212
+              },
+              "nativeCut": {
+                "predicted": 1426,
+                "exact": 5,
+                "near10nm": 358,
+                "near100nm": 375,
+                "near1um": 552,
+                "maxError": 0.0000035645464180499584,
+                "maxErrorAmong100nmMatches": 9.916098301657846e-8,
+                "uniqueObservedWithin100nm": 375
+              },
+              "nativeProjected": {
+                "predicted": 1426,
+                "exact": 7,
+                "near10nm": 624,
+                "near100nm": 1426,
+                "near1um": 1426,
+                "maxError": 3.2157612350992015e-8,
+                "maxErrorAmong100nmMatches": 3.2157612350992015e-8,
+                "uniqueObservedWithin100nm": 1426
+              }
+            }
+          ],
+          [
+            0.1308996938995747,
+            {
+              "angle": {
+                "predicted": 1426,
+                "exact": 0,
+                "near10nm": 0,
+                "near100nm": 0,
+                "near1um": 0,
+                "maxError": 0.0005120315065273165,
+                "uniqueObservedWithin100nm": 0
+              },
+              "ray": {
+                "predicted": 1426,
+                "exact": 0,
+                "near10nm": 0,
+                "near100nm": 0,
+                "near1um": 0,
+                "maxError": 0.0005120449553072766,
+                "uniqueObservedWithin100nm": 0
+              },
+              "f32Angle": {
+                "predicted": 1426,
+                "exact": 0,
+                "near10nm": 0,
+                "near100nm": 0,
+                "near1um": 0,
+                "maxError": 0.0005120315065273165,
+                "uniqueObservedWithin100nm": 0
+              },
+              "nativeCut": {
+                "predicted": 1426,
+                "exact": 0,
+                "near10nm": 0,
+                "near100nm": 0,
+                "near1um": 0,
+                "maxError": 0.0005120340399690905,
+                "uniqueObservedWithin100nm": 0
+              },
+              "nativeProjected": {
+                "predicted": 1426,
+                "exact": 0,
+                "near10nm": 0,
+                "near100nm": 0,
+                "near1um": 0,
+                "maxError": 0.0005120274521768669,
+                "uniqueObservedWithin100nm": 0
+              }
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "8c323b93",
+      17,
+      0,
+      265,
+      223,
+      79,
+      {
+        "coarse": 1612,
+        "subdivisions": 1438,
+        "nativeGrid": 1612,
+        "strongestHarmonic": [
+          24,
+          0.9999857146511059
+        ],
+        "coarseHarmonic24": 0.003094931044780752,
+        "maxPhaseErrorRadians": 0.0003290439516402399,
+        "methodsByPhase": [
+          [
+            0,
+            {
+              "angle": {
+                "predicted": 1440,
+                "exact": 0,
+                "near10nm": 17,
+                "near100nm": 172,
+                "near1um": 1438,
+                "maxError": 0.0012471121205164725,
+                "maxErrorAmong100nmMatches": 9.97474847130172e-8,
+                "uniqueObservedWithin100nm": 172
+              },
+              "ray": {
+                "predicted": 1440,
+                "exact": 0,
+                "near10nm": 5,
+                "near100nm": 55,
+                "near1um": 656,
+                "maxError": 0.0012471121205164706,
+                "maxErrorAmong100nmMatches": 9.573056374887872e-8,
+                "uniqueObservedWithin100nm": 55
+              },
+              "f32Angle": {
+                "predicted": 1440,
+                "exact": 0,
+                "near10nm": 16,
+                "near100nm": 173,
+                "near1um": 1438,
+                "maxError": 0.0012471121205164725,
+                "maxErrorAmong100nmMatches": 9.97474847130172e-8,
+                "uniqueObservedWithin100nm": 173
+              },
+              "nativeCut": {
+                "predicted": 1440,
+                "exact": 13,
+                "near10nm": 360,
+                "near100nm": 376,
+                "near1um": 518,
+                "maxError": 0.0012471121205158988,
+                "maxErrorAmong100nmMatches": 9.320622457755574e-8,
+                "uniqueObservedWithin100nm": 376
+              },
+              "nativeProjected": {
+                "predicted": 1440,
+                "exact": 4,
+                "near10nm": 696,
+                "near100nm": 1438,
+                "near1um": 1438,
+                "maxError": 0.0012471121205158882,
+                "maxErrorAmong100nmMatches": 2.6494654113155352e-8,
+                "uniqueObservedWithin100nm": 1438
+              }
+            }
+          ],
+          [
+            0.1308996938995747,
+            {
+              "angle": {
+                "predicted": 1440,
+                "exact": 0,
+                "near10nm": 0,
+                "near100nm": 0,
+                "near1um": 0,
+                "maxError": 0.0006249988214403259,
+                "uniqueObservedWithin100nm": 0
+              },
+              "ray": {
+                "predicted": 1440,
+                "exact": 0,
+                "near10nm": 0,
+                "near100nm": 0,
+                "near1um": 0,
+                "maxError": 0.0006246624074423882,
+                "uniqueObservedWithin100nm": 0
+              },
+              "f32Angle": {
+                "predicted": 1440,
+                "exact": 0,
+                "near10nm": 0,
+                "near100nm": 0,
+                "near1um": 0,
+                "maxError": 0.0006249988214403259,
+                "uniqueObservedWithin100nm": 0
+              },
+              "nativeCut": {
+                "predicted": 1440,
+                "exact": 0,
+                "near10nm": 0,
+                "near100nm": 0,
+                "near1um": 0,
+                "maxError": 0.0006246548574645695,
+                "uniqueObservedWithin100nm": 0
+              },
+              "nativeProjected": {
+                "predicted": 1440,
+                "exact": 0,
+                "near10nm": 0,
+                "near100nm": 0,
+                "near1um": 0,
+                "maxError": 0.0006254997000711132,
+                "uniqueObservedWithin100nm": 0
+              }
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "8c323b93",
+      17,
+      0,
+      265,
+      226,
+      268,
+      {
+        "coarse": 1603,
+        "subdivisions": 1431,
+        "nativeGrid": 1603,
+        "strongestHarmonic": [
+          24,
+          0.999985730625493
+        ],
+        "coarseHarmonic24": 0.0021400269585237592,
+        "maxPhaseErrorRadians": 0.0003288509715493326,
+        "methodsByPhase": [
+          [
+            0,
+            {
+              "angle": {
+                "predicted": 1432,
+                "exact": 0,
+                "near10nm": 21,
+                "near100nm": 212,
+                "near1um": 1431,
+                "maxError": 0.0010213536289099018,
+                "maxErrorAmong100nmMatches": 9.869081014164848e-8,
+                "uniqueObservedWithin100nm": 212
+              },
+              "ray": {
+                "predicted": 1432,
+                "exact": 0,
+                "near10nm": 5,
+                "near100nm": 67,
+                "near1um": 872,
+                "maxError": 0.0010213536289099018,
+                "maxErrorAmong100nmMatches": 9.948976889275328e-8,
+                "uniqueObservedWithin100nm": 67
+              },
+              "f32Angle": {
+                "predicted": 1432,
+                "exact": 0,
+                "near10nm": 21,
+                "near100nm": 213,
+                "near1um": 1431,
+                "maxError": 0.0010213536289099018,
+                "maxErrorAmong100nmMatches": 9.993616328470627e-8,
+                "uniqueObservedWithin100nm": 213
+              },
+              "nativeCut": {
+                "predicted": 1432,
+                "exact": 5,
+                "near10nm": 358,
+                "near100nm": 375,
+                "near1um": 552,
+                "maxError": 0.0010213536289099018,
+                "maxErrorAmong100nmMatches": 9.363534082095853e-8,
+                "uniqueObservedWithin100nm": 375
+              },
+              "nativeProjected": {
+                "predicted": 1432,
+                "exact": 3,
+                "near10nm": 624,
+                "near100nm": 1431,
+                "near1um": 1431,
+                "maxError": 0.0010213536289099018,
+                "maxErrorAmong100nmMatches": 3.2157612350992015e-8,
+                "uniqueObservedWithin100nm": 1431
+              }
+            }
+          ],
+          [
+            0.1308996938995747,
+            {
+              "angle": {
+                "predicted": 1432,
+                "exact": 0,
+                "near10nm": 0,
+                "near100nm": 0,
+                "near1um": 0,
+                "maxError": 0.0005120579564045304,
+                "uniqueObservedWithin100nm": 0
+              },
+              "ray": {
+                "predicted": 1432,
+                "exact": 0,
+                "near10nm": 0,
+                "near100nm": 0,
+                "near1um": 0,
+                "maxError": 0.0005120546854248062,
+                "uniqueObservedWithin100nm": 0
+              },
+              "f32Angle": {
+                "predicted": 1432,
+                "exact": 0,
+                "near10nm": 0,
+                "near100nm": 0,
+                "near1um": 0,
+                "maxError": 0.0005120579564045304,
+                "uniqueObservedWithin100nm": 0
+              },
+              "nativeCut": {
+                "predicted": 1432,
+                "exact": 0,
+                "near10nm": 0,
+                "near100nm": 0,
+                "near1um": 0,
+                "maxError": 0.0005120621848816786,
+                "uniqueObservedWithin100nm": 0
+              },
+              "nativeProjected": {
+                "predicted": 1432,
+                "exact": 0,
+                "near10nm": 0,
+                "near100nm": 0,
+                "near1um": 0,
+                "maxError": 0.000512059535993484,
+                "uniqueObservedWithin100nm": 0
+              }
+            }
+          ]
+        ]
+      }
+    ]
+  ],
+  "rangesSHA256": "b7f2064c49b229aa50914ec90a09685a969de07c89084213f17eba2be705141e"
+}

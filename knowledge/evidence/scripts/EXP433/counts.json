@@ -1,0 +1,249 @@
+{
+  "edges": [
+    [
+      "8c323b93",
+      17,
+      0,
+      259,
+      220,
+      79,
+      {
+        "coarse": 1588,
+        "subdivisions": 1418,
+        "nativeGrid": 1588,
+        "strongestHarmonic": [
+          24,
+          0.9999857515782514
+        ],
+        "coarseHarmonic24": 0.0024124255853102765,
+        "maxPhaseErrorRadians": 0.00032877713680035114,
+        "methodsByPhase": [
+          [
+            0,
+            {
+              "radialProjection": {
+                "predicted": 1418,
+                "exact": 46,
+                "near10nm": 1418,
+                "near100nm": 1418,
+                "near1um": 1418,
+                "maxError": 7.566100363280588e-9,
+                "maxErrorAmong100nmMatches": 7.566100363280588e-9,
+                "uniqueObservedWithin100nm": 1418
+              },
+              "roundedEnds": {
+                "predicted": 1418,
+                "exact": 34,
+                "near10nm": 1418,
+                "near100nm": 1418,
+                "near1um": 1418,
+                "maxError": 7.637412970353256e-9,
+                "maxErrorAmong100nmMatches": 7.637412970353256e-9,
+                "uniqueObservedWithin100nm": 1418
+              },
+              "singlePrecisionFraction": {
+                "predicted": 1418,
+                "exact": 55,
+                "near10nm": 1418,
+                "near100nm": 1418,
+                "near1um": 1418,
+                "maxError": 7.566100363280588e-9,
+                "maxErrorAmong100nmMatches": 7.566100363280588e-9,
+                "uniqueObservedWithin100nm": 1418
+              }
+            },
+            [],
+            []
+          ]
+        ]
+      }
+    ],
+    [
+      "8c323b93",
+      17,
+      0,
+      259,
+      229,
+      268,
+      {
+        "coarse": 1597,
+        "subdivisions": 1426,
+        "nativeGrid": 1597,
+        "strongestHarmonic": [
+          24,
+          0.9999857795194916
+        ],
+        "coarseHarmonic24": 0.0017328541916221442,
+        "maxPhaseErrorRadians": 0.0003285989333143835,
+        "methodsByPhase": [
+          [
+            0,
+            {
+              "radialProjection": {
+                "predicted": 1426,
+                "exact": 29,
+                "near10nm": 1426,
+                "near100nm": 1426,
+                "near1um": 1426,
+                "maxError": 7.637412970353256e-9,
+                "maxErrorAmong100nmMatches": 7.637412970353256e-9,
+                "uniqueObservedWithin100nm": 1426
+              },
+              "roundedEnds": {
+                "predicted": 1426,
+                "exact": 22,
+                "near10nm": 1426,
+                "near100nm": 1426,
+                "near1um": 1426,
+                "maxError": 7.71509554506321e-9,
+                "maxErrorAmong100nmMatches": 7.71509554506321e-9,
+                "uniqueObservedWithin100nm": 1426
+              },
+              "singlePrecisionFraction": {
+                "predicted": 1426,
+                "exact": 33,
+                "near10nm": 1426,
+                "near100nm": 1426,
+                "near1um": 1426,
+                "maxError": 7.659562001748001e-9,
+                "maxErrorAmong100nmMatches": 7.659562001748001e-9,
+                "uniqueObservedWithin100nm": 1426
+              }
+            },
+            [],
+            []
+          ]
+        ]
+      }
+    ],
+    [
+      "8c323b93",
+      17,
+      0,
+      265,
+      223,
+      79,
+      {
+        "coarse": 1612,
+        "subdivisions": 1438,
+        "nativeGrid": 1612,
+        "strongestHarmonic": [
+          24,
+          0.9999857146511059
+        ],
+        "coarseHarmonic24": 0.003094931044780752,
+        "maxPhaseErrorRadians": 0.0003290439516402399,
+        "methodsByPhase": [
+          [
+            0,
+            {
+              "radialProjection": {
+                "predicted": 1438,
+                "exact": 51,
+                "near10nm": 1438,
+                "near100nm": 1438,
+                "near1um": 1438,
+                "maxError": 7.637412970353256e-9,
+                "maxErrorAmong100nmMatches": 7.637412970353256e-9,
+                "uniqueObservedWithin100nm": 1438
+              },
+              "roundedEnds": {
+                "predicted": 1438,
+                "exact": 37,
+                "near10nm": 1438,
+                "near100nm": 1438,
+                "near1um": 1438,
+                "maxError": 7.637412970353256e-9,
+                "maxErrorAmong100nmMatches": 7.637412970353256e-9,
+                "uniqueObservedWithin100nm": 1438
+              },
+              "singlePrecisionFraction": {
+                "predicted": 1438,
+                "exact": 45,
+                "near10nm": 1438,
+                "near100nm": 1438,
+                "near1um": 1438,
+                "maxError": 7.637412970353256e-9,
+                "maxErrorAmong100nmMatches": 7.637412970353256e-9,
+                "uniqueObservedWithin100nm": 1438
+              }
+            },
+            [],
+            [
+              [
+                1124,
+                -2,
+                1.3575829349576907e-10
+              ]
+            ]
+          ]
+        ]
+      }
+    ],
+    [
+      "8c323b93",
+      17,
+      0,
+      265,
+      226,
+      268,
+      {
+        "coarse": 1603,
+        "subdivisions": 1431,
+        "nativeGrid": 1603,
+        "strongestHarmonic": [
+          24,
+          0.999985730625493
+        ],
+        "coarseHarmonic24": 0.0021400269585237592,
+        "maxPhaseErrorRadians": 0.0003288509715493326,
+        "methodsByPhase": [
+          [
+            0,
+            {
+              "radialProjection": {
+                "predicted": 1431,
+                "exact": 27,
+                "near10nm": 1431,
+                "near100nm": 1431,
+                "near1um": 1431,
+                "maxError": 7.681982822699969e-9,
+                "maxErrorAmong100nmMatches": 7.681982822699969e-9,
+                "uniqueObservedWithin100nm": 1431
+              },
+              "roundedEnds": {
+                "predicted": 1431,
+                "exact": 19,
+                "near10nm": 1431,
+                "near100nm": 1431,
+                "near1um": 1431,
+                "maxError": 7.71509554506321e-9,
+                "maxErrorAmong100nmMatches": 7.71509554506321e-9,
+                "uniqueObservedWithin100nm": 1431
+              },
+              "singlePrecisionFraction": {
+                "predicted": 1431,
+                "exact": 25,
+                "near10nm": 1431,
+                "near100nm": 1431,
+                "near1um": 1431,
+                "maxError": 7.68429312422371e-9,
+                "maxErrorAmong100nmMatches": 7.68429312422371e-9,
+                "uniqueObservedWithin100nm": 1431
+              }
+            },
+            [],
+            [
+              [
+                1124,
+                4,
+                1.3575951474109615e-10
+              ]
+            ]
+          ]
+        ]
+      }
+    ]
+  ],
+  "rangesSHA256": "7e8a740532120b324bdd1ad6ee89e0808c773f42b3f1ff85799bceff0c8311ad"
+}
