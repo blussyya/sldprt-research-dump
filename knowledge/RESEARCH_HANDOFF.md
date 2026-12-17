@@ -91,8 +91,11 @@ actual object and parameter reads allocate the four slots naturally and match 17
 far-cap depths by bits. All 234 later wrapped vertices now replay without an index patch.
 [EXP-720](evidence/2026-12-17_v0.5-EXP720.md) reads the next wrapped edge objects.
 The four typed names match the faces at both endpoints of all 365 earlier native line edges.
-The data do not give a general edge-ID map. Compare the following sketch relation and dimension
-counts against the independently counted arrays before treating the object archive as closed.
+The data do not give a general edge-ID map. [EXP-721](evidence/2026-12-17_v0.5-EXP721.md) verifies
+the four embedded support edges in all 168 checked sketches by both endpoint names and FIN order.
+The earlier bogus profile and top-level stops came from the incomplete edge-object reads.
+The corrected reader reaches `moOneContour_c`; read its nested contour references before asserting
+a sketch boundary. Five other sketches still stop at an angular dimension.
 
 These results do not verify conversion without a display mesh on arbitrary parts. Use existing same-configuration SolidWorks exports first. STEP can test solid geometry, but it cannot establish the sequence of SolidWorks' display triangles. No assembly results are included.
 

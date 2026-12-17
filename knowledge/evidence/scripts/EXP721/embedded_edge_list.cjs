@@ -1,0 +1,11 @@
+'use strict';
+const fs=require('node:fs');
+const {createRequire}=require('node:module');
+const vm=require('node:vm');
+const path=require.resolve('../EXP720/edge_naming_replay.cjs');
+let source=fs.readFileSync(path,'utf8');
+const prior="vm.compileFunction(source,['require'])(createRequire(path));";
+if(source.split(prior).length!==2)throw Error('edge reader anchor');
+const patch="const oldLead=\"o.g0=r.bytes(12).toString('hex');const ne=r.u16();o.faceEdges=[];for(let i=0;i<ne;i++)o.faceEdges.push(r.object('face edge'));\";\nconst newLead=String.raw`const edgeStart=r.p;\n    const shape=(r.saveCode===9000||r.saveCode===11000)&&r.vertexTail&&\n      !r.b.subarray(edgeStart,edgeStart+12).some(Boolean)&&r.b.readUInt16LE(edgeStart+12)===4&&\n      r.b.subarray(edgeStart+36,edgeStart+52).equals(Buffer.from('7dc39425ad49b2547dc39425ad49b254','hex'));\n    o.g0=r.bytes(12).toString('hex');\n    const ne=r.u16();o.faceEdges=[];\n    for(let i=0;i<ne;i++){\n     r.readFaceEdge=shape&&process.env.FACE_EDGES==='1';\n     try{o.faceEdges.push(r.object('face edge'));}finally{r.readFaceEdge=false;}\n    }\n    if(shape&&process.env.FACE_EDGES==='1')r.edgeEnds.push(['embeddedEdges',r.currDigest.slice(0,8),r.saveCode,edgeStart,r.p,\n      r.sketchIndex,o.faceEdges.map(e=>[e.at,e.end,e.topologyWord,e.rows])]);`;\nconst classPatches=\"settings.edits.push(\"+JSON.stringify([oldLead,newLead])+\");\\n\";\nconst nestedMarker=\"const prior=\\\"process.env.NEW='1';\\\";\";\nedit(nestedMarker,\"const anchor='process.env.NEW=\\\\'1\\\\';';\\nedit(anchor,\"+JSON.stringify(classPatches)+\"+anchor);\\n\"+nestedMarker);\nconst traceEdges=String.raw`\nconst wrappedGeometry=READ.moEdgeRef_c;\nREAD.moEdgeRef_c=(r,o)=>{\n if(!r.readFaceEdge)return wrappedGeometry(r,o);\n r.readWrappedEdge=true;\n try{wrappedGeometry(r,o);}finally{r.readWrappedEdge=false;}\n const n=(r.saveCode===9000?4:8)+Number(process.env.FACE_EDGE_PAD??0);\n if(r.bytes(n).some(Boolean))throw Error('embedded face edge nonzero at '+r.p);\n};\n`;\nedit('const ext=READ.moSketchExtRef_w;',traceEdges+'const ext=READ.moSketchExtRef_w;');\n";
+source=source.replace(prior,patch+prior);
+vm.compileFunction(source,['require'])(createRequire(path));
