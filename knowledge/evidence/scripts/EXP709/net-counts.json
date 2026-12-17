@@ -1,0 +1,43 @@
+{
+  "ambiguousTailCount": 0,
+  "counts": {
+    "alreadyClaimedWithinNamedParameters": 13594,
+    "exactStringBridge": 14678,
+    "independentSameStreamTag": 9536,
+    "tailInsideUnassignedInterval": 14692
+  },
+  "fullWitnessSHA256": "2276a3cc55b7743b3cb6b3ed5c085ed88d7e92799a8df540934ddd122c068a3e",
+  "groups": [
+    [
+      null,
+      null,
+      true,
+      true,
+      8987
+    ],
+    [
+      null,
+      null,
+      false,
+      true,
+      4607
+    ],
+    [
+      null,
+      null,
+      true,
+      false,
+      549
+    ],
+    [
+      null,
+      null,
+      false,
+      false,
+      535
+    ]
+  ],
+  "namedNew": 549,
+  "releaseCount": 11,
+  "uniqueParts": 369
+}
