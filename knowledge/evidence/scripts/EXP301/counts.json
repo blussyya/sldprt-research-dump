@@ -1,0 +1,258 @@
+{
+  "byCode": {
+    "629": {},
+    "1500": {
+      "noBoundary": 1
+    },
+    "1950": {
+      "lists": 1,
+      "standardPrefix": 1,
+      "zeroCountAnd12Bytes": 0,
+      "zeroCountLists": 1
+    },
+    "3400": {
+      "lists": 1,
+      "standardPrefix": 1,
+      "zeroCountAnd12Bytes": 1,
+      "zeroCountLists": 1
+    },
+    "4400": {
+      "lists": 2,
+      "standardPrefix": 2,
+      "zeroCountAnd12Bytes": 2,
+      "zeroCountLists": 2
+    },
+    "4700": {
+      "candidateStarts": 2,
+      "checkedPrefixBytes": 228,
+      "exactRowCounts": 2,
+      "firstAt11": 2,
+      "firstStringsNonempty": 2,
+      "listBytesWithPositiveCount": 1366,
+      "lists": 27,
+      "nonzeroCountLists": 2,
+      "rowCountsSum": 2,
+      "secondStringsNonempty": 2,
+      "shiftedStarts": 0,
+      "standardPrefix": 27,
+      "zeroCountAnd12Bytes": 25,
+      "zeroCountLists": 25
+    },
+    "6000": {
+      "lists": 3,
+      "standardPrefix": 3,
+      "zeroCountAnd12Bytes": 3,
+      "zeroCountLists": 3
+    },
+    "7000": {
+      "lists": 3,
+      "standardPrefix": 3,
+      "zeroCountAnd12Bytes": 3,
+      "zeroCountLists": 3
+    },
+    "8000": {
+      "candidateStarts": 78,
+      "checkedPrefixBytes": 8580,
+      "exactRowCounts": 1,
+      "firstAt11": 1,
+      "firstStringsNonempty": 0,
+      "listBytesWithPositiveCount": 71519,
+      "lists": 2,
+      "nonzeroCountLists": 1,
+      "rowCountsSum": 78,
+      "secondStringsNonempty": 78,
+      "shiftedStarts": 0,
+      "standardPrefix": 2,
+      "zeroCountAnd12Bytes": 1,
+      "zeroCountLists": 1
+    },
+    "9000": {
+      "lists": 40,
+      "standardPrefix": 40,
+      "zeroCountAnd12Bytes": 40,
+      "zeroCountLists": 40
+    },
+    "10000": {
+      "candidateStarts": 2,
+      "checkedPrefixBytes": 112,
+      "exactRowCounts": 1,
+      "firstAt11": 1,
+      "firstStringsNonempty": 0,
+      "listBytesWithPositiveCount": 1575,
+      "lists": 8,
+      "noBoundary": 1,
+      "nonzeroCountLists": 1,
+      "rowCountsSum": 2,
+      "secondStringsNonempty": 0,
+      "shiftedStarts": 0,
+      "standardPrefix": 8,
+      "zeroCountAnd12Bytes": 7,
+      "zeroCountLists": 7
+    },
+    "11000": {
+      "candidateStarts": 44,
+      "checkedPrefixBytes": 2464,
+      "exactRowCounts": 1,
+      "firstAt11": 1,
+      "firstStringsNonempty": 0,
+      "listBytesWithPositiveCount": 32532,
+      "lists": 7,
+      "nonzeroCountLists": 1,
+      "rowCountsSum": 44,
+      "secondStringsNonempty": 0,
+      "shiftedStarts": 0,
+      "standardPrefix": 7,
+      "zeroCountAnd12Bytes": 6,
+      "zeroCountLists": 6
+    },
+    "12000": {
+      "candidateStarts": 27,
+      "checkedPrefixBytes": 1512,
+      "exactRowCounts": 3,
+      "firstAt11": 3,
+      "firstStringsNonempty": 0,
+      "listBytesWithPositiveCount": 26908,
+      "lists": 15,
+      "nonzeroCountLists": 3,
+      "rowCountsSum": 27,
+      "secondStringsNonempty": 0,
+      "shiftedStarts": 0,
+      "standardPrefix": 15,
+      "zeroCountAnd12Bytes": 12,
+      "zeroCountLists": 12
+    },
+    "13000": {
+      "candidateStarts": 4,
+      "checkedPrefixBytes": 248,
+      "exactRowCounts": 2,
+      "firstAt11": 2,
+      "firstStringsNonempty": 2,
+      "listBytesWithPositiveCount": 3087,
+      "lists": 11,
+      "nonzeroCountLists": 2,
+      "rowCountsSum": 4,
+      "secondStringsNonempty": 0,
+      "shiftedStarts": 0,
+      "standardPrefix": 11,
+      "zeroCountAnd12Bytes": 9,
+      "zeroCountLists": 9
+    },
+    "14000": {
+      "candidateStarts": 2,
+      "checkedPrefixBytes": 112,
+      "exactRowCounts": 1,
+      "firstAt11": 1,
+      "firstStringsNonempty": 0,
+      "listBytesWithPositiveCount": 2253,
+      "lists": 6,
+      "nonzeroCountLists": 1,
+      "rowCountsSum": 2,
+      "secondStringsNonempty": 0,
+      "shiftedStarts": 0,
+      "standardPrefix": 6,
+      "zeroCountAnd12Bytes": 5,
+      "zeroCountLists": 5
+    },
+    "15000": {
+      "candidateStarts": 55,
+      "checkedPrefixBytes": 3248,
+      "exactRowCounts": 3,
+      "firstAt11": 3,
+      "firstStringsNonempty": 4,
+      "listBytesWithPositiveCount": 67450,
+      "lists": 64,
+      "nonzeroCountLists": 3,
+      "rowCountsSum": 55,
+      "secondStringsNonempty": 4,
+      "shiftedStarts": 0,
+      "standardPrefix": 64,
+      "zeroCountAnd12Bytes": 61,
+      "zeroCountLists": 61
+    },
+    "16000": {
+      "candidateStarts": 949,
+      "checkedPrefixBytes": 53234,
+      "exactRowCounts": 5,
+      "firstAt11": 5,
+      "firstStringsNonempty": 1,
+      "listBytesWithPositiveCount": 872211,
+      "lists": 15,
+      "nonzeroCountLists": 5,
+      "rowCountsSum": 949,
+      "secondStringsNonempty": 2,
+      "shiftedStarts": 0,
+      "standardPrefix": 15,
+      "zeroCountAnd12Bytes": 10,
+      "zeroCountLists": 10
+    },
+    "17000": {
+      "candidateStarts": 9,
+      "checkedPrefixBytes": 702,
+      "exactRowCounts": 2,
+      "firstAt11": 2,
+      "firstStringsNonempty": 9,
+      "listBytesWithPositiveCount": 5734,
+      "lists": 19,
+      "nonzeroCountLists": 2,
+      "rowCountsSum": 9,
+      "secondStringsNonempty": 9,
+      "shiftedStarts": 0,
+      "standardPrefix": 19,
+      "zeroCountAnd12Bytes": 15,
+      "zeroCountLists": 17
+    },
+    "18000": {
+      "lists": 19,
+      "standardPrefix": 19,
+      "zeroCountAnd12Bytes": 19,
+      "zeroCountLists": 19
+    },
+    "19000": {
+      "lists": 14,
+      "standardPrefix": 14,
+      "zeroCountAnd12Bytes": 14,
+      "zeroCountLists": 14
+    }
+  },
+  "rangesSHA256": "09f856c34924e4bd63bd397b96ea707ae1180634f9d70532afd001dc0b3fe9e7",
+  "totals": {
+    "candidateStarts": 1172,
+    "checkedPrefixBytes": 70440,
+    "exactRowCounts": 21,
+    "firstAt11": 21,
+    "firstStringsNonempty": 18,
+    "listBytesWithPositiveCount": 1084635,
+    "lists": 257,
+    "noBoundary": 2,
+    "nonzeroCountLists": 21,
+    "rowCountsSum": 1172,
+    "secondStringsNonempty": 95,
+    "shiftedStarts": 0,
+    "standardPrefix": 257,
+    "zeroCountAnd12Bytes": 233,
+    "zeroCountLists": 236
+  },
+  "unclosed": [
+    [
+      "03afebf4",
+      5,
+      17000,
+      0,
+      2986
+    ],
+    [
+      "03afebf4",
+      11,
+      17000,
+      0,
+      2986
+    ],
+    [
+      "77b81e1c",
+      10,
+      1950,
+      0,
+      31323
+    ]
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "byCode": {
+    "9000": {
+      "candidateStarts": 205,
+      "checkedPrefixBytes": 12928,
+      "exactRowCounts": 78,
+      "firstAt11": 78,
+      "firstStringsNonempty": 97,
+      "listBytesWithPositiveCount": 231308,
+      "lists": 149,
+      "nonzeroCountLists": 78,
+      "rowCountsSum": 205,
+      "secondStringsNonempty": 9,
+      "shiftedStarts": 0,
+      "standardPrefix": 149,
+      "zeroCountAnd12Bytes": 71,
+      "zeroCountLists": 71
+    },
+    "10000": {
+      "candidateStarts": 1,
+      "checkedPrefixBytes": 56,
+      "exactRowCounts": 1,
+      "firstAt11": 1,
+      "firstStringsNonempty": 0,
+      "listBytesWithPositiveCount": 950,
+      "lists": 23,
+      "nonzeroCountLists": 1,
+      "rowCountsSum": 1,
+      "secondStringsNonempty": 0,
+      "shiftedStarts": 0,
+      "standardPrefix": 23,
+      "zeroCountAnd12Bytes": 22,
+      "zeroCountLists": 22
+    },
+    "11000": {
+      "candidateStarts": 180,
+      "checkedPrefixBytes": 10914,
+      "exactRowCounts": 40,
+      "firstAt11": 40,
+      "firstStringsNonempty": 42,
+      "listBytesWithPositiveCount": 179064,
+      "lists": 75,
+      "nonzeroCountLists": 40,
+      "rowCountsSum": 180,
+      "secondStringsNonempty": 26,
+      "shiftedStarts": 0,
+      "standardPrefix": 75,
+      "zeroCountAnd12Bytes": 35,
+      "zeroCountLists": 35
+    },
+    "14000": {
+      "lists": 3,
+      "standardPrefix": 3,
+      "zeroCountAnd12Bytes": 3,
+      "zeroCountLists": 3
+    }
+  },
+  "rangesSHA256": "e55048ecf06862be0c6da595142f3e625225f1f081d882fe330fe630b8afbeac",
+  "totals": {
+    "candidateStarts": 386,
+    "checkedPrefixBytes": 23898,
+    "exactRowCounts": 119,
+    "firstAt11": 119,
+    "firstStringsNonempty": 139,
+    "listBytesWithPositiveCount": 411322,
+    "lists": 250,
+    "nonzeroCountLists": 119,
+    "rowCountsSum": 386,
+    "secondStringsNonempty": 35,
+    "shiftedStarts": 0,
+    "standardPrefix": 250,
+    "zeroCountAnd12Bytes": 131,
+    "zeroCountLists": 131
+  },
+  "unclosed": []
+}

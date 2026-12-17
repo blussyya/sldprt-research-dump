@@ -1,0 +1,38 @@
+{
+  "byCode": {
+    "16000": {
+      "candidateStarts": 1,
+      "checkedPrefixBytes": 70,
+      "exactRowCounts": 1,
+      "firstAt11": 1,
+      "firstStringsNonempty": 1,
+      "listBytesWithPositiveCount": 1926,
+      "lists": 5,
+      "nonzeroCountLists": 1,
+      "rowCountsSum": 1,
+      "secondStringsNonempty": 0,
+      "shiftedStarts": 0,
+      "standardPrefix": 5,
+      "zeroCountAnd12Bytes": 4,
+      "zeroCountLists": 4
+    }
+  },
+  "rangesSHA256": "0c33fa9efc2cbb1098b2b2f450ecf70083542e33885ecea85966f7107e3e7954",
+  "totals": {
+    "candidateStarts": 1,
+    "checkedPrefixBytes": 70,
+    "exactRowCounts": 1,
+    "firstAt11": 1,
+    "firstStringsNonempty": 1,
+    "listBytesWithPositiveCount": 1926,
+    "lists": 5,
+    "nonzeroCountLists": 1,
+    "rowCountsSum": 1,
+    "secondStringsNonempty": 0,
+    "shiftedStarts": 0,
+    "standardPrefix": 5,
+    "zeroCountAnd12Bytes": 4,
+    "zeroCountLists": 4
+  },
+  "unclosed": []
+}
