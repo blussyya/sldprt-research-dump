@@ -1,0 +1,605 @@
+{
+  "byCode": {
+    "629": {},
+    "1500": {},
+    "1950": {},
+    "3400": {},
+    "4400": {},
+    "4700": {
+      "countMatches": 22,
+      "countMismatch": 1,
+      "relationTypeOffset.26": 51,
+      "runsWithMultipleRecords": 23,
+      "verifiedBytes": 5086,
+      "verifiedPairsLists": 22,
+      "verifiedThreeEntityRelations": 0,
+      "verifiedTwoEntityRelations": 51
+    },
+    "6000": {},
+    "7000": {
+      "countMatches": 24,
+      "countMismatch": 2,
+      "relationTypeOffset.26": 125,
+      "runsWithMultipleRecords": 26,
+      "verifiedBytes": 13302,
+      "verifiedPairsLists": 24,
+      "verifiedThreeEntityRelations": 4,
+      "verifiedTwoEntityRelations": 121
+    },
+    "8000": {
+      "countMatches": 29,
+      "countMismatch": 9,
+      "relationTypeOffset.26": 205,
+      "runsWithMultipleRecords": 38,
+      "verifiedBytes": 21252,
+      "verifiedPairsLists": 29,
+      "verifiedThreeEntityRelations": 27,
+      "verifiedTwoEntityRelations": 178
+    },
+    "9000": {
+      "countMatches": 342,
+      "relationTypeOffset.26": 1504,
+      "runsWithMultipleRecords": 342,
+      "verifiedBytes": 159692,
+      "verifiedPairsLists": 342,
+      "verifiedThreeEntityRelations": 50,
+      "verifiedTwoEntityRelations": 1454
+    },
+    "10000": {
+      "countMatches": 6,
+      "noVerifiedFollowingList": 1,
+      "relationTypeOffset.28": 43,
+      "runsWithMultipleRecords": 6,
+      "verifiedBytes": 4578,
+      "verifiedPairsLists": 5,
+      "verifiedThreeEntityRelations": 0,
+      "verifiedTwoEntityRelations": 43
+    },
+    "11000": {
+      "countMatches": 66,
+      "countMismatch": 6,
+      "noVerifiedFollowingList": 2,
+      "relationTypeOffset.28": 1051,
+      "runsWithMultipleRecords": 72,
+      "verifiedBytes": 109041,
+      "verifiedPairsLists": 64,
+      "verifiedThreeEntityRelations": 120,
+      "verifiedTwoEntityRelations": 931
+    },
+    "12000": {
+      "countMatches": 41,
+      "countMismatch": 15,
+      "noVerifiedFollowingList": 3,
+      "relationTypeOffset.28": 312,
+      "runsWithMultipleRecords": 56,
+      "verifiedBytes": 32491,
+      "verifiedPairsLists": 38,
+      "verifiedThreeEntityRelations": 34,
+      "verifiedTwoEntityRelations": 278
+    },
+    "13000": {
+      "countMatches": 38,
+      "countMismatch": 4,
+      "noVerifiedFollowingList": 3,
+      "relationTypeOffset.28": 317,
+      "runsWithMultipleRecords": 42,
+      "verifiedBytes": 32774,
+      "verifiedPairsLists": 35,
+      "verifiedThreeEntityRelations": 44,
+      "verifiedTwoEntityRelations": 273
+    },
+    "14000": {
+      "countMatches": 1,
+      "countMismatch": 2,
+      "relationTypeOffset.28": 3,
+      "runsWithMultipleRecords": 3,
+      "verifiedBytes": 322,
+      "verifiedPairsLists": 1,
+      "verifiedThreeEntityRelations": 0,
+      "verifiedTwoEntityRelations": 3
+    },
+    "15000": {
+      "countMatches": 68,
+      "countMismatch": 9,
+      "noVerifiedFollowingList": 3,
+      "relationTypeOffset.28": 355,
+      "runsWithMultipleRecords": 77,
+      "verifiedBytes": 37362,
+      "verifiedPairsLists": 65,
+      "verifiedThreeEntityRelations": 24,
+      "verifiedTwoEntityRelations": 331
+    },
+    "16000": {
+      "countMatches": 136,
+      "countMismatch": 17,
+      "noVerifiedFollowingList": 9,
+      "relationTypeOffset.28": 2567,
+      "runsWithMultipleRecords": 153,
+      "verifiedBytes": 267880,
+      "verifiedPairsLists": 127,
+      "verifiedThreeEntityRelations": 215,
+      "verifiedTwoEntityRelations": 2352
+    },
+    "17000": {
+      "countMatches": 28,
+      "countMismatch": 3,
+      "relationTypeOffset.28": 296,
+      "runsWithMultipleRecords": 31,
+      "verifiedBytes": 30124,
+      "verifiedPairsLists": 28,
+      "verifiedThreeEntityRelations": 62,
+      "verifiedTwoEntityRelations": 234
+    },
+    "18000": {
+      "countMatches": 67,
+      "countMismatch": 10,
+      "noVerifiedFollowingList": 5,
+      "relationTypeOffset.29": 1706,
+      "runsWithMultipleRecords": 77,
+      "verifiedBytes": 181294,
+      "verifiedPairsLists": 62,
+      "verifiedThreeEntityRelations": 68,
+      "verifiedTwoEntityRelations": 1638
+    },
+    "19000": {}
+  },
+  "counts": {
+    "countMatches": 868,
+    "countMismatch": 78,
+    "noVerifiedFollowingList": 26,
+    "relationTypeOffset.26": 1885,
+    "relationTypeOffset.28": 4944,
+    "relationTypeOffset.29": 1706,
+    "runsWithMultipleRecords": 946,
+    "verifiedBytes": 895198,
+    "verifiedPairsLists": 842,
+    "verifiedThreeEntityRelations": 648,
+    "verifiedTwoEntityRelations": 7887
+  },
+  "offsetFitComparisons": [
+    [
+      "15567d51",
+      7,
+      347317,
+      282,
+      282,
+      282,
+      1
+    ]
+  ],
+  "rangesSHA256": "2e2a11b8777aa99cd711fada784f12f97f0610bde159da8a6952520767338389",
+  "types": [
+    [
+      2,
+      6,
+      609
+    ],
+    [
+      2,
+      7,
+      21
+    ],
+    [
+      2,
+      8,
+      107
+    ],
+    [
+      2,
+      9,
+      2877
+    ],
+    [
+      2,
+      10,
+      387
+    ],
+    [
+      2,
+      12,
+      681
+    ],
+    [
+      2,
+      14,
+      935
+    ],
+    [
+      2,
+      16,
+      858
+    ],
+    [
+      2,
+      25,
+      232
+    ],
+    [
+      2,
+      26,
+      325
+    ],
+    [
+      2,
+      27,
+      204
+    ],
+    [
+      2,
+      28,
+      5
+    ],
+    [
+      2,
+      32,
+      326
+    ],
+    [
+      2,
+      40,
+      12
+    ],
+    [
+      2,
+      47,
+      18
+    ],
+    [
+      2,
+      53,
+      4
+    ],
+    [
+      2,
+      60,
+      282
+    ],
+    [
+      2,
+      67,
+      4
+    ],
+    [
+      3,
+      11,
+      550
+    ],
+    [
+      3,
+      13,
+      98
+    ]
+  ],
+  "unresolved": [
+    [
+      "d799e9a3",
+      7,
+      10000,
+      24534,
+      24852,
+      3,
+      0,
+      "following fields"
+    ],
+    [
+      "06b5063b",
+      8,
+      11000,
+      49919,
+      54689,
+      45,
+      0,
+      "count"
+    ],
+    [
+      "06b5063b",
+      8,
+      11000,
+      139791,
+      140745,
+      9,
+      0,
+      "following fields"
+    ],
+    [
+      "06b5063b",
+      8,
+      11000,
+      177232,
+      177550,
+      3,
+      0,
+      "following fields"
+    ],
+    [
+      "28398415",
+      8,
+      12000,
+      189669,
+      189881,
+      2,
+      0,
+      "following fields"
+    ],
+    [
+      "54b05886",
+      8,
+      12000,
+      115316,
+      118708,
+      32,
+      151,
+      "count"
+    ],
+    [
+      "54b05886",
+      8,
+      12000,
+      119130,
+      131426,
+      116,
+      0,
+      "count"
+    ],
+    [
+      "7765d286",
+      8,
+      12000,
+      63920,
+      64450,
+      5,
+      20,
+      "following fields"
+    ],
+    [
+      "d381ebab",
+      8,
+      12000,
+      111849,
+      115241,
+      32,
+      142,
+      "count"
+    ],
+    [
+      "d381ebab",
+      8,
+      12000,
+      115663,
+      127005,
+      107,
+      0,
+      "count"
+    ],
+    [
+      "e8c40c25",
+      8,
+      12000,
+      120175,
+      123901,
+      35,
+      0,
+      "following fields"
+    ],
+    [
+      "72b08e3e",
+      9,
+      13000,
+      22825,
+      24112,
+      12,
+      20,
+      "following fields"
+    ],
+    [
+      "72b08e3e",
+      9,
+      13000,
+      76214,
+      77486,
+      12,
+      20,
+      "following fields"
+    ],
+    [
+      "72b08e3e",
+      9,
+      13000,
+      116706,
+      117978,
+      12,
+      20,
+      "following fields"
+    ],
+    [
+      "073482d3",
+      9,
+      15000,
+      20128,
+      20552,
+      4,
+      0,
+      "following fields"
+    ],
+    [
+      "073482d3",
+      9,
+      15000,
+      98391,
+      98603,
+      2,
+      0,
+      "following fields"
+    ],
+    [
+      "4803f393",
+      9,
+      16000,
+      281319,
+      282273,
+      9,
+      0,
+      "following fields"
+    ],
+    [
+      "4803f393",
+      9,
+      16000,
+      864416,
+      864840,
+      4,
+      0,
+      "following fields"
+    ],
+    [
+      "4803f393",
+      9,
+      16000,
+      1165676,
+      1166100,
+      4,
+      0,
+      "following fields"
+    ],
+    [
+      "4803f393",
+      9,
+      16000,
+      1276663,
+      1277405,
+      7,
+      16,
+      "following fields"
+    ],
+    [
+      "4803f393",
+      9,
+      16000,
+      1332169,
+      1333229,
+      10,
+      0,
+      "following fields"
+    ],
+    [
+      "4803f393",
+      9,
+      16000,
+      1434779,
+      1435839,
+      10,
+      0,
+      "following fields"
+    ],
+    [
+      "d77ec77a",
+      9,
+      16000,
+      195518,
+      195942,
+      4,
+      8,
+      "following fields"
+    ],
+    [
+      "d8206ed0",
+      9,
+      16000,
+      12841,
+      13159,
+      3,
+      0,
+      "following fields"
+    ],
+    [
+      "1e794aad",
+      11,
+      17000,
+      79194,
+      84070,
+      46,
+      164,
+      "count"
+    ],
+    [
+      "1e794aad",
+      11,
+      17000,
+      84176,
+      96578,
+      117,
+      0,
+      "count"
+    ],
+    [
+      "50af9019",
+      10,
+      18000,
+      23617,
+      24259,
+      6,
+      0,
+      "following fields"
+    ],
+    [
+      "50af9019",
+      10,
+      18000,
+      87243,
+      90025,
+      26,
+      15,
+      "following fields"
+    ],
+    [
+      "51f01927",
+      10,
+      18000,
+      10238,
+      10666,
+      4,
+      0,
+      "following fields"
+    ],
+    [
+      "8aaecde6",
+      10,
+      18000,
+      14462,
+      14676,
+      2,
+      0,
+      "following fields"
+    ],
+    [
+      "8aaecde6",
+      10,
+      18000,
+      61628,
+      63447,
+      17,
+      2,
+      "following fields"
+    ],
+    [
+      "d694ebd1",
+      9,
+      15000,
+      50344,
+      51828,
+      14,
+      4,
+      "following fields"
+    ],
+    [
+      "678a73af",
+      9,
+      16000,
+      513342,
+      515462,
+      20,
+      135,
+      "following fields"
+    ]
+  ]
+}

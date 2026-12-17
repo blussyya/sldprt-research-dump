@@ -1,0 +1,155 @@
+{
+  "byCode": {
+    "9000": {
+      "countMatches": 977,
+      "relationTypeOffset.26": 8226,
+      "runsWithMultipleRecords": 977,
+      "verifiedBytes": 875864,
+      "verifiedPairsLists": 977,
+      "verifiedThreeEntityRelations": 0,
+      "verifiedTwoEntityRelations": 8226
+    },
+    "10000": {
+      "countMatches": 145,
+      "relationTypeOffset.28": 1157,
+      "runsWithMultipleRecords": 145,
+      "verifiedBytes": 123222,
+      "verifiedPairsLists": 145,
+      "verifiedThreeEntityRelations": 0,
+      "verifiedTwoEntityRelations": 1157
+    },
+    "11000": {
+      "countMatches": 538,
+      "countMismatch": 67,
+      "noVerifiedFollowingList": 2,
+      "relationTypeOffset.28": 4530,
+      "runsWithMultipleRecords": 605,
+      "verifiedBytes": 479703,
+      "verifiedPairsLists": 536,
+      "verifiedThreeEntityRelations": 120,
+      "verifiedTwoEntityRelations": 4410
+    },
+    "14000": {
+      "countMatches": 18,
+      "relationTypeOffset.28": 175,
+      "runsWithMultipleRecords": 18,
+      "verifiedBytes": 18490,
+      "verifiedPairsLists": 18,
+      "verifiedThreeEntityRelations": 6,
+      "verifiedTwoEntityRelations": 169
+    }
+  },
+  "counts": {
+    "countMatches": 1678,
+    "countMismatch": 67,
+    "noVerifiedFollowingList": 2,
+    "relationTypeOffset.26": 8226,
+    "relationTypeOffset.28": 5862,
+    "runsWithMultipleRecords": 1745,
+    "verifiedBytes": 1497279,
+    "verifiedPairsLists": 1676,
+    "verifiedThreeEntityRelations": 126,
+    "verifiedTwoEntityRelations": 13962
+  },
+  "offsetFitComparisons": [],
+  "rangesSHA256": "5dcfed61a970637dc12b2506c915c7fd84d123573bb771fff4ac3502a1c94757",
+  "types": [
+    [
+      2,
+      6,
+      212
+    ],
+    [
+      2,
+      7,
+      6
+    ],
+    [
+      2,
+      8,
+      1
+    ],
+    [
+      2,
+      9,
+      6021
+    ],
+    [
+      2,
+      10,
+      2
+    ],
+    [
+      2,
+      12,
+      4579
+    ],
+    [
+      2,
+      14,
+      410
+    ],
+    [
+      2,
+      16,
+      35
+    ],
+    [
+      2,
+      25,
+      1225
+    ],
+    [
+      2,
+      26,
+      1284
+    ],
+    [
+      2,
+      27,
+      95
+    ],
+    [
+      2,
+      32,
+      27
+    ],
+    [
+      2,
+      47,
+      65
+    ],
+    [
+      3,
+      11,
+      103
+    ],
+    [
+      3,
+      13,
+      23
+    ]
+  ],
+  "unresolved": [
+    [
+      "0557f86a",
+      8,
+      11000,
+      121667,
+      121985,
+      3,
+      0,
+      "following fields"
+    ],
+    [
+      "9b09ab03",
+      8,
+      11000,
+      198355,
+      201217,
+      27,
+      70,
+      "following fields"
+    ]
+  ]
+}
