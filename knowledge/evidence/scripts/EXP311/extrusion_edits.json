@@ -1,0 +1,13 @@
+{
+  "sha256": "63cc2d862a6879dea2fd8016a9b5979486189baf2002bb8f9a49bb287294594f",
+  "edits": [
+    [
+      "R.moPerBodyChooserData_c=(r,o)=>{const n=r.u16();o.faces=[];for(let i=0;i<n;i++)o.faces.push(r.object('chooser face'));};",
+      "const PREFACE=Buffer.from('7dc39425ad49b2547dc39425ad49b254','hex');\nR['@shortChooserLink']=(r,o)=>{\n  const ext=r.object('chooser component context');\n  if(!ext?.ref||ext.ref>=r.next)throw Error('chooser unknown component object at '+r.p);\n  o.id=r.u32();o.second=r.u32();\n};\nfunction chooserRow(r,o,first){\n  r.expect(0,r.u16(),'chooser null context');\n  o.frame=r.objectAs('@shortChooserLink','chooser feature link');\n  if(o.frame?.class!=='@shortChooserLink')throw Error('unexpected chooser link class at '+r.p);\n  o.ordinal=r.u32();\n  if(first)r.expect(0,r.u32(),'chooser first trailer');\n}\nR['@shortChooserFirst']=(r,o)=>chooserRow(r,o,true);\nR['@shortChooserNext']=(r,o)=>chooserRow(r,o,false);\nR['@shortChooserFace']=(r,o)=>{\n  const z=r.bytes(38);\n  r.expect(1,z.readUInt32LE(0),'chooser face prefix first');\n  r.expect(0,z.readUInt32LE(4),'chooser face prefix second');\n  r.expect(6,z.readUInt32LE(8),'chooser face prefix kind');\n  if(!z.subarray(20,36).equals(PREFACE))throw Error('chooser face sentinels at '+r.p);\n  o.first=r.objectAs('@shortChooserFirst','chooser first rep');\n  o.items=[];\n  for(let j=0;j<4;j++)o.items.push(r.objectAs('@shortChooserNext','chooser next rep'));\n  const end=r.bytes(r.saveCode===9000?10:14);\n  if(end.some(x=>x))throw Error('chooser nonzero trailer at '+r.p);\n};\nR.moPerBodyChooserData_c=(r,o)=>{\n  const at=r.p;\n  const n=r.u16();\n  const a=r.p,w={9000:154,11000:158}[r.saveCode];\n  const marks=w&&a+2*w<=r.b.length&&n===2&&r.b.subarray(a+22,a+38).equals(PREFACE)\n                       &&r.b.subarray(a+w+22,a+w+38).equals(PREFACE);\n  o.faces=[];\n  for(let i=0;i<n;i++)o.faces.push(process.env.CHOOSER==='1'&&marks?\n    r.objectAs('@shortChooserFace','chooser face'):r.object('chooser face'));\n  if(marks&&process.env.CHOOSER==='1'){\n    r.expect(a+2*w,r.p,'paired face chooser boundary');\n    r.chooserNotes.push([r.currDigest.slice(0,8),r.saveCode,at,a,r.p,r.next]);\n  }\n};\n// Helical Bevel Gear's Cut-Extrude1: written as the plain one (no file name in it)"
+    ],
+    [
+      "o.x8=r.bytes(r.legacy?4:8).toString('hex');",
+      "const tag=Buffer.from('ffff01000f00','hex');\n  const off=r.p+4;\n  const name=Buffer.from('moFromEndSpec_c');\n  const ready=r.saveCode<=10000&&r.b.subarray(off,off+6).equals(tag)&&r.b.subarray(off+6,off+6+name.length).equals(name);\n  if(ready)r.fromNotes.push([r.currDigest.slice(0,8),r.saveCode,r.p,off]);\n  o.x8=r.bytes(r.legacy||(ready&&process.env.FROMSPEC==='1')?4:8).toString('hex');"
+    ]
+  ]
+}
