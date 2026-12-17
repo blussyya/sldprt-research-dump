@@ -2214,3 +2214,8 @@ table in the three sets to the following object.
 [XML display units](evidence/2026-12-17_v0.5-EXP208.md) predict the
 scale of 1,489 of 1,498 printed lengths. The first archive word
 does not select the same enum.
+
+## EXP-209, 2026-12-17. Mapped CAM and unit tables
+
+[The delta](evidence/2026-12-17_v0.5-EXP209.md) assigns 489,477 more
+extracted bytes. It keeps unknown fields inside the newly bounded records.
