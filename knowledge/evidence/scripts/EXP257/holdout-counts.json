@@ -1,0 +1,165 @@
+{
+  "absentViewIds": [
+    [
+      "644e08bf",
+      9,
+      14000,
+      101171,
+      [
+        199
+      ]
+    ],
+    [
+      "2c8251fa",
+      7,
+      9000,
+      97679,
+      [
+        199
+      ]
+    ],
+    [
+      "e28160e8",
+      8,
+      11000,
+      120153,
+      [
+        199
+      ]
+    ]
+  ],
+  "byCode": {
+    "9000": {
+      "closed": 130,
+      "dimensionDeclarations": 445,
+      "forcedLegacyWouldClose": 0,
+      "forcedModernWouldClose": 0,
+      "nextDeclarationPlusTwoMatches": 0,
+      "oneView": 130,
+      "shiftedViewIdsMatch": 130,
+      "twoViews": 0,
+      "viewIds199": 1,
+      "viewIdsComparable": 130,
+      "viewIdsMatch": 129,
+      "viewRecordsAllMatch": 129,
+      "viewReferences": 130,
+      "withHandleDeclaration": 130,
+      "zeroViews": 0
+    },
+    "10000": {
+      "closed": 23,
+      "dimensionDeclarations": 64,
+      "forcedLegacyWouldClose": 0,
+      "forcedModernWouldClose": 0,
+      "nextDeclarationPlusTwoMatches": 0,
+      "oneView": 23,
+      "shiftedViewIdsMatch": 23,
+      "twoViews": 0,
+      "viewIds199": 0,
+      "viewIdsComparable": 23,
+      "viewIdsMatch": 23,
+      "viewRecordsAllMatch": 23,
+      "viewReferences": 23,
+      "withHandleDeclaration": 23,
+      "zeroViews": 0
+    },
+    "11000": {
+      "closed": 79,
+      "dimensionDeclarations": 230,
+      "forcedLegacyWouldClose": 0,
+      "forcedModernWouldClose": 0,
+      "nextDeclarationPlusTwoMatches": 0,
+      "oneView": 76,
+      "shiftedViewIdsMatch": 57,
+      "twoViews": 2,
+      "viewGroupsUnavailable": 20,
+      "viewIds199": 1,
+      "viewIdsComparable": 58,
+      "viewIdsMatch": 57,
+      "viewRecordsAllMatch": 57,
+      "viewReferences": 80,
+      "withHandleDeclaration": 79,
+      "zeroViews": 1
+    },
+    "14000": {
+      "closed": 4,
+      "dimensionDeclarations": 12,
+      "forcedLegacyWouldClose": 0,
+      "forcedModernWouldClose": 4,
+      "nextDeclarationPlusTwoMatches": 0,
+      "oneView": 3,
+      "shiftedViewIdsMatch": 4,
+      "twoViews": 1,
+      "viewIds199": 1,
+      "viewIdsComparable": 5,
+      "viewIdsMatch": 4,
+      "viewRecordsAllMatch": 3,
+      "viewReferences": 5,
+      "withHandleDeclaration": 4,
+      "zeroViews": 0
+    }
+  },
+  "counts": {
+    "closed": 236,
+    "dimensionDeclarations": 751,
+    "forcedLegacyWouldClose": 0,
+    "forcedModernWouldClose": 4,
+    "nextDeclarationPlusTwoMatches": 0,
+    "oneView": 232,
+    "shiftedViewIdsMatch": 214,
+    "twoViews": 3,
+    "viewGroupsUnavailable": 20,
+    "viewIds199": 3,
+    "viewIdsComparable": 216,
+    "viewIdsMatch": 213,
+    "viewRecordsAllMatch": 212,
+    "viewReferences": 238,
+    "withHandleDeclaration": 236,
+    "zeroViews": 1
+  },
+  "rangesSHA256": "4d763765af5e138c4cf5d7d50dea0161358d1ad71de7211cece8137e9ed6beda",
+  "widths": [
+    [
+      9000,
+      396,
+      1,
+      130
+    ],
+    [
+      10000,
+      396,
+      1,
+      23
+    ],
+    [
+      11000,
+      400,
+      0,
+      1
+    ],
+    [
+      11000,
+      400,
+      1,
+      76
+    ],
+    [
+      11000,
+      400,
+      2,
+      2
+    ],
+    [
+      14000,
+      552,
+      1,
+      3
+    ],
+    [
+      14000,
+      552,
+      2,
+      1
+    ]
+  ]
+}
