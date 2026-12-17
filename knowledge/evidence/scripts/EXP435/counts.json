@@ -1,0 +1,503 @@
+{
+  "edges": [
+    [
+      "8c323b93",
+      17,
+      0,
+      259,
+      220,
+      79,
+      {
+        "coarse": 1588,
+        "subdivisions": 1418,
+        "nativeGrid": 1588,
+        "strongestHarmonic": [
+          24,
+          0.9999857515782514
+        ],
+        "coarseHarmonic24": 0.0024124255853102765,
+        "maxPhaseErrorRadians": 0.00032877713680035114,
+        "methodsByPhase": [
+          [
+            0,
+            {
+              "radialProjection": {
+                "predicted": 1418,
+                "exact": 46,
+                "near10nm": 1418,
+                "near100nm": 1418,
+                "near1um": 1418,
+                "maxError": 7.566100363280588e-9,
+                "near1nm": 713,
+                "differentCoords": 2238,
+                "oneUlpPositions": 82,
+                "maxUlp": 16956,
+                "maxErrorAmong100nmMatches": 7.566100363280588e-9,
+                "uniqueObservedWithin100nm": 1418
+              },
+              "helixProjection": {
+                "predicted": 1418,
+                "exact": 1418,
+                "near10nm": 1418,
+                "near100nm": 1418,
+                "near1um": 1418,
+                "maxError": 0,
+                "near1nm": 1418,
+                "maxErrorAmong100nmMatches": 0,
+                "uniqueObservedWithin100nm": 1418
+              },
+              "combinedProjection": {
+                "predicted": 1418,
+                "exact": 1418,
+                "near10nm": 1418,
+                "near100nm": 1418,
+                "near1um": 1418,
+                "maxError": 0,
+                "near1nm": 1418,
+                "maxErrorAmong100nmMatches": 0,
+                "uniqueObservedWithin100nm": 1418
+              },
+              "rotateAxial": {
+                "predicted": 1418,
+                "exact": 1418,
+                "near10nm": 1418,
+                "near100nm": 1418,
+                "near1um": 1418,
+                "maxError": 0,
+                "near1nm": 1418,
+                "maxErrorAmong100nmMatches": 0,
+                "uniqueObservedWithin100nm": 1418
+              },
+              "roundedEnds3D": {
+                "predicted": 1418,
+                "exact": 672,
+                "near10nm": 1418,
+                "near100nm": 1418,
+                "near1um": 1418,
+                "maxError": 7.46874834054403e-9,
+                "near1nm": 1153,
+                "differentCoords": 945,
+                "oneUlpPositions": 401,
+                "maxUlp": 7204,
+                "maxErrorAmong100nmMatches": 7.46874834054403e-9,
+                "uniqueObservedWithin100nm": 1418
+              },
+              "radialDenominator": {
+                "predicted": 1418,
+                "exact": 1160,
+                "near10nm": 1418,
+                "near100nm": 1418,
+                "near1um": 1418,
+                "maxError": 5.206251464550825e-10,
+                "near1nm": 1418,
+                "maxErrorAmong100nmMatches": 5.206251464550825e-10,
+                "differentCoords": 260,
+                "oneUlpPositions": 21,
+                "maxUlp": 52,
+                "uniqueObservedWithin100nm": 1418
+              },
+              "taylor": {
+                "predicted": 1418,
+                "exact": 1162,
+                "near10nm": 1418,
+                "near100nm": 1418,
+                "near1um": 1418,
+                "maxError": 4.656813264021562e-10,
+                "near1nm": 1418,
+                "maxErrorAmong100nmMatches": 4.656813264021562e-10,
+                "differentCoords": 257,
+                "oneUlpPositions": 20,
+                "maxUlp": 118,
+                "uniqueObservedWithin100nm": 1418
+              }
+            },
+            [],
+            []
+          ]
+        ]
+      }
+    ],
+    [
+      "8c323b93",
+      17,
+      0,
+      259,
+      229,
+      268,
+      {
+        "coarse": 1597,
+        "subdivisions": 1426,
+        "nativeGrid": 1597,
+        "strongestHarmonic": [
+          24,
+          0.9999857795194916
+        ],
+        "coarseHarmonic24": 0.0017328541916221442,
+        "maxPhaseErrorRadians": 0.0003285989333143835,
+        "methodsByPhase": [
+          [
+            0,
+            {
+              "radialProjection": {
+                "predicted": 1426,
+                "exact": 29,
+                "near10nm": 1426,
+                "near100nm": 1426,
+                "near1um": 1426,
+                "maxError": 7.637412970353256e-9,
+                "near1nm": 567,
+                "differentCoords": 2551,
+                "oneUlpPositions": 49,
+                "maxUlp": 25307,
+                "maxErrorAmong100nmMatches": 7.637412970353256e-9,
+                "uniqueObservedWithin100nm": 1426
+              },
+              "helixProjection": {
+                "predicted": 1426,
+                "exact": 1426,
+                "near10nm": 1426,
+                "near100nm": 1426,
+                "near1um": 1426,
+                "maxError": 0,
+                "near1nm": 1426,
+                "maxErrorAmong100nmMatches": 0,
+                "uniqueObservedWithin100nm": 1426
+              },
+              "combinedProjection": {
+                "predicted": 1426,
+                "exact": 1426,
+                "near10nm": 1426,
+                "near100nm": 1426,
+                "near1um": 1426,
+                "maxError": 0,
+                "near1nm": 1426,
+                "maxErrorAmong100nmMatches": 0,
+                "uniqueObservedWithin100nm": 1426
+              },
+              "rotateAxial": {
+                "predicted": 1426,
+                "exact": 1426,
+                "near10nm": 1426,
+                "near100nm": 1426,
+                "near1um": 1426,
+                "maxError": 0,
+                "near1nm": 1426,
+                "maxErrorAmong100nmMatches": 0,
+                "uniqueObservedWithin100nm": 1426
+              },
+              "roundedEnds3D": {
+                "predicted": 1426,
+                "exact": 710,
+                "near10nm": 1426,
+                "near100nm": 1426,
+                "near1um": 1426,
+                "maxError": 7.4551266835003e-9,
+                "near1nm": 1152,
+                "maxErrorAmong100nmMatches": 7.4551266835003e-9,
+                "differentCoords": 905,
+                "oneUlpPositions": 387,
+                "maxUlp": 3352,
+                "uniqueObservedWithin100nm": 1426
+              },
+              "radialDenominator": {
+                "predicted": 1426,
+                "exact": 1150,
+                "near10nm": 1426,
+                "near100nm": 1426,
+                "near1um": 1426,
+                "maxError": 2.6031257322754127e-10,
+                "near1nm": 1426,
+                "maxErrorAmong100nmMatches": 2.6031257322754127e-10,
+                "differentCoords": 277,
+                "oneUlpPositions": 38,
+                "maxUlp": 115,
+                "uniqueObservedWithin100nm": 1426
+              },
+              "taylor": {
+                "predicted": 1426,
+                "exact": 1184,
+                "near10nm": 1426,
+                "near100nm": 1426,
+                "near1um": 1426,
+                "maxError": 2.3283064365386963e-10,
+                "near1nm": 1426,
+                "differentCoords": 242,
+                "oneUlpPositions": 27,
+                "maxUlp": 121,
+                "maxErrorAmong100nmMatches": 2.3283064365386963e-10,
+                "uniqueObservedWithin100nm": 1426
+              }
+            },
+            [],
+            []
+          ]
+        ]
+      }
+    ],
+    [
+      "8c323b93",
+      17,
+      0,
+      265,
+      223,
+      79,
+      {
+        "coarse": 1612,
+        "subdivisions": 1438,
+        "nativeGrid": 1612,
+        "strongestHarmonic": [
+          24,
+          0.9999857146511059
+        ],
+        "coarseHarmonic24": 0.003094931044780752,
+        "maxPhaseErrorRadians": 0.0003290439516402399,
+        "methodsByPhase": [
+          [
+            0,
+            {
+              "radialProjection": {
+                "predicted": 1438,
+                "exact": 51,
+                "near10nm": 1438,
+                "near100nm": 1438,
+                "near1um": 1438,
+                "maxError": 7.637412970353256e-9,
+                "near1nm": 709,
+                "differentCoords": 2275,
+                "oneUlpPositions": 78,
+                "maxUlp": 17039,
+                "maxErrorAmong100nmMatches": 7.637412970353256e-9,
+                "uniqueObservedWithin100nm": 1438
+              },
+              "helixProjection": {
+                "predicted": 1438,
+                "exact": 1428,
+                "near10nm": 1438,
+                "near100nm": 1438,
+                "near1um": 1438,
+                "maxError": 5.684341886080802e-14,
+                "near1nm": 1438,
+                "maxErrorAmong100nmMatches": 5.684341886080802e-14,
+                "differentCoords": 10,
+                "oneUlpPositions": 9,
+                "maxUlp": 3,
+                "uniqueObservedWithin100nm": 1438
+              },
+              "combinedProjection": {
+                "predicted": 1438,
+                "exact": 1428,
+                "near10nm": 1438,
+                "near100nm": 1438,
+                "near1um": 1438,
+                "maxError": 5.684341886080802e-14,
+                "near1nm": 1438,
+                "maxErrorAmong100nmMatches": 5.684341886080802e-14,
+                "differentCoords": 10,
+                "oneUlpPositions": 9,
+                "maxUlp": 3,
+                "uniqueObservedWithin100nm": 1438
+              },
+              "rotateAxial": {
+                "predicted": 1438,
+                "exact": 1428,
+                "near10nm": 1438,
+                "near100nm": 1438,
+                "near1um": 1438,
+                "maxError": 5.684341886080802e-14,
+                "near1nm": 1438,
+                "maxErrorAmong100nmMatches": 5.684341886080802e-14,
+                "differentCoords": 10,
+                "oneUlpPositions": 9,
+                "maxUlp": 3,
+                "uniqueObservedWithin100nm": 1438
+              },
+              "roundedEnds3D": {
+                "predicted": 1438,
+                "exact": 694,
+                "near10nm": 1438,
+                "near100nm": 1438,
+                "near1um": 1438,
+                "maxError": 7.46874834054403e-9,
+                "near1nm": 1176,
+                "differentCoords": 964,
+                "oneUlpPositions": 398,
+                "maxUlp": 18368,
+                "maxErrorAmong100nmMatches": 7.46874834054403e-9,
+                "uniqueObservedWithin100nm": 1438
+              },
+              "radialDenominator": {
+                "predicted": 1438,
+                "exact": 1182,
+                "near10nm": 1438,
+                "near100nm": 1438,
+                "near1um": 1438,
+                "maxError": 4.656869466304434e-10,
+                "near1nm": 1438,
+                "maxErrorAmong100nmMatches": 4.656869466304434e-10,
+                "differentCoords": 257,
+                "oneUlpPositions": 17,
+                "maxUlp": 52,
+                "uniqueObservedWithin100nm": 1438
+              },
+              "taylor": {
+                "predicted": 1438,
+                "exact": 1177,
+                "near10nm": 1438,
+                "near100nm": 1438,
+                "near1um": 1438,
+                "maxError": 4.656612873077393e-10,
+                "near1nm": 1438,
+                "maxErrorAmong100nmMatches": 4.656612873077393e-10,
+                "differentCoords": 261,
+                "oneUlpPositions": 22,
+                "maxUlp": 109,
+                "uniqueObservedWithin100nm": 1438
+              }
+            },
+            [],
+            [
+              [
+                1124,
+                -2,
+                1.3575829349576907e-10
+              ]
+            ]
+          ]
+        ]
+      }
+    ],
+    [
+      "8c323b93",
+      17,
+      0,
+      265,
+      226,
+      268,
+      {
+        "coarse": 1603,
+        "subdivisions": 1431,
+        "nativeGrid": 1603,
+        "strongestHarmonic": [
+          24,
+          0.999985730625493
+        ],
+        "coarseHarmonic24": 0.0021400269585237592,
+        "maxPhaseErrorRadians": 0.0003288509715493326,
+        "methodsByPhase": [
+          [
+            0,
+            {
+              "radialProjection": {
+                "predicted": 1431,
+                "exact": 27,
+                "near10nm": 1431,
+                "near100nm": 1431,
+                "near1um": 1431,
+                "maxError": 7.681982822699969e-9,
+                "near1nm": 571,
+                "differentCoords": 2551,
+                "oneUlpPositions": 51,
+                "maxUlp": 25319,
+                "maxErrorAmong100nmMatches": 7.681982822699969e-9,
+                "uniqueObservedWithin100nm": 1431
+              },
+              "helixProjection": {
+                "predicted": 1431,
+                "exact": 1426,
+                "near10nm": 1431,
+                "near100nm": 1431,
+                "near1um": 1431,
+                "maxError": 2.842170943040401e-14,
+                "near1nm": 1431,
+                "maxErrorAmong100nmMatches": 2.842170943040401e-14,
+                "differentCoords": 5,
+                "oneUlpPositions": 4,
+                "maxUlp": 3,
+                "uniqueObservedWithin100nm": 1431
+              },
+              "combinedProjection": {
+                "predicted": 1431,
+                "exact": 1426,
+                "near10nm": 1431,
+                "near100nm": 1431,
+                "near1um": 1431,
+                "maxError": 2.842170943040401e-14,
+                "near1nm": 1431,
+                "maxErrorAmong100nmMatches": 2.842170943040401e-14,
+                "differentCoords": 5,
+                "oneUlpPositions": 4,
+                "maxUlp": 3,
+                "uniqueObservedWithin100nm": 1431
+              },
+              "rotateAxial": {
+                "predicted": 1431,
+                "exact": 1426,
+                "near10nm": 1431,
+                "near100nm": 1431,
+                "near1um": 1431,
+                "maxError": 2.842170943040401e-14,
+                "near1nm": 1431,
+                "maxErrorAmong100nmMatches": 2.842170943040401e-14,
+                "differentCoords": 5,
+                "oneUlpPositions": 4,
+                "maxUlp": 3,
+                "uniqueObservedWithin100nm": 1431
+              },
+              "roundedEnds3D": {
+                "predicted": 1431,
+                "exact": 728,
+                "near10nm": 1431,
+                "near100nm": 1431,
+                "near1um": 1431,
+                "maxError": 7.45785300528955e-9,
+                "near1nm": 1178,
+                "differentCoords": 927,
+                "oneUlpPositions": 360,
+                "maxUlp": 4956,
+                "maxErrorAmong100nmMatches": 7.45785300528955e-9,
+                "uniqueObservedWithin100nm": 1431
+              },
+              "radialDenominator": {
+                "predicted": 1431,
+                "exact": 1150,
+                "near10nm": 1431,
+                "near100nm": 1431,
+                "near1um": 1431,
+                "maxError": 2.3283064365386963e-10,
+                "near1nm": 1431,
+                "maxErrorAmong100nmMatches": 2.3283064365386963e-10,
+                "differentCoords": 281,
+                "oneUlpPositions": 43,
+                "maxUlp": 116,
+                "uniqueObservedWithin100nm": 1431
+              },
+              "taylor": {
+                "predicted": 1431,
+                "exact": 1187,
+                "near10nm": 1431,
+                "near100nm": 1431,
+                "near1um": 1431,
+                "maxError": 2.328893670464106e-10,
+                "near1nm": 1431,
+                "maxErrorAmong100nmMatches": 2.328893670464106e-10,
+                "differentCoords": 245,
+                "oneUlpPositions": 26,
+                "maxUlp": 129,
+                "uniqueObservedWithin100nm": 1431
+              }
+            },
+            [],
+            [
+              [
+                1124,
+                4,
+                1.3575951474109615e-10
+              ]
+            ]
+          ]
+        ]
+      }
+    ]
+  ],
+  "rangesSHA256": "8dd5f67d3fd7ed6d72b4007c7911f59cdb650609ec25e0e73370fe6fd77f86df"
+}
