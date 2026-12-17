@@ -1,0 +1,183 @@
+{
+  "counts": {
+    "cptsSplineList_c": {
+      "declarations": 4,
+      "endpointSlotsMatchRawIds": 0,
+      "exactEndpointSlots": 4,
+      "exactEndpointSlotsAfterShift": 0,
+      "geometryChecked": 4,
+      "geometryMatch100nm": 4,
+      "geometryMatch1nm": 4,
+      "geometryMatch1um": 4,
+      "geometryMatchSwapped1nm": 0,
+      "geometryXYMatch1nm": 4,
+      "handleSlotsWithinOwner": 4,
+      "hasMultipleOwners": 0,
+      "hasNoOwner": 0,
+      "hasOneOwner": 4,
+      "ordinalZero": 4,
+      "ownerFromOrdinary": 1,
+      "ownerFromRecovered": 3,
+      "sameDisplacementAt1nm": 4
+    },
+    "modifSplineList_c": {
+      "declarations": 1,
+      "hasMultipleOwners": 0,
+      "hasNoOwner": 1,
+      "hasOneOwner": 0
+    }
+  },
+  "data": [
+    [
+      "73d4d3bb",
+      8,
+      11000,
+      "cptsSplineList_c",
+      153019,
+      153067,
+      2,
+      [
+        147455,
+        152913,
+        152925,
+        153017,
+        152997,
+        "recovered",
+        0,
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      [
+        0.0,
+        0.0,
+        0.0004494551465870217,
+        0.0,
+        0.0,
+        0.0,
+        3
+      ]
+    ],
+    [
+      "7690cc18",
+      8,
+      11000,
+      "cptsSplineList_c",
+      157821,
+      157869,
+      2,
+      [
+        148653,
+        157715,
+        157727,
+        157819,
+        157799,
+        "recovered",
+        0,
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      [
+        0.0,
+        0.0,
+        0.0003110837995250733,
+        0.0,
+        0.0,
+        0.0,
+        3
+      ]
+    ],
+    [
+      "8e905646",
+      8,
+      11000,
+      "cptsSplineList_c",
+      135098,
+      135146,
+      2,
+      [
+        130374,
+        134992,
+        135004,
+        135096,
+        135076,
+        "ordinary",
+        0,
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      [
+        3.469446951953614e-18,
+        3.469446951953614e-18,
+        0.0006502016185674457,
+        3.469446951953614e-18,
+        0.0,
+        0.0,
+        4
+      ]
+    ],
+    [
+      "a7de53e2",
+      8,
+      11000,
+      "modifSplineList_c",
+      54172,
+      54305,
+      9,
+      null,
+      null
+    ],
+    [
+      "f7620cb2",
+      8,
+      11000,
+      "cptsSplineList_c",
+      147556,
+      147604,
+      2,
+      [
+        144996,
+        147450,
+        147462,
+        147554,
+        147534,
+        "recovered",
+        0,
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      [
+        0.0,
+        0.0,
+        0.0004545518198700784,
+        0.0,
+        0.0,
+        0.0,
+        3
+      ]
+    ]
+  ]
+}

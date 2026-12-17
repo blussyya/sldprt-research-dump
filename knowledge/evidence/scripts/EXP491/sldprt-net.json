@@ -1,0 +1,114 @@
+{
+  "counts": {
+    "cptsSplineList_c": {
+      "declarations": 1,
+      "endpointSlotsMatchRawIds": 0,
+      "exactEndpointSlots": 1,
+      "exactEndpointSlotsAfterShift": 0,
+      "geometryChecked": 1,
+      "geometryMatch100nm": 1,
+      "geometryMatch1nm": 1,
+      "geometryMatch1um": 1,
+      "geometryMatchSwapped1nm": 0,
+      "geometryXYMatch1nm": 1,
+      "handleSlotsWithinOwner": 1,
+      "hasMultipleOwners": 0,
+      "hasNoOwner": 0,
+      "hasOneOwner": 1,
+      "ordinalZero": 1,
+      "ownerFromOrdinary": 1,
+      "sameDisplacementAt1nm": 1
+    },
+    "modifSplineList_c": {
+      "declarations": 1,
+      "endpointSlotsMatchRawIds": 1,
+      "exactEndpointSlots": 1,
+      "exactEndpointSlotsAfterShift": 0,
+      "geometryChecked": 1,
+      "geometryMatch100nm": 1,
+      "geometryMatch1nm": 1,
+      "geometryMatch1um": 1,
+      "geometryMatchSwapped1nm": 0,
+      "geometryXYMatch1nm": 1,
+      "handleSlotsWithinOwner": 1,
+      "hasMultipleOwners": 0,
+      "hasNoOwner": 0,
+      "hasOneOwner": 1,
+      "ordinalZero": 1,
+      "ownerFromAlternatemarker": 1,
+      "sameDisplacementAt1nm": 1
+    }
+  },
+  "data": [
+    [
+      "1b5b108b",
+      7,
+      10000,
+      "modifSplineList_c",
+      8546,
+      8643,
+      6,
+      [
+        5096,
+        8448,
+        8460,
+        8544,
+        8524,
+        "alternateMarker",
+        0,
+        [
+          10,
+          4
+        ],
+        [
+          10,
+          4
+        ]
+      ],
+      [
+        8.673617379884035e-19,
+        8.673617379884035e-19,
+        0.014422205101855953,
+        1.0788268416747904e-18,
+        0.0,
+        0.0,
+        6
+      ]
+    ],
+    [
+      "ce779048",
+      18,
+      13000,
+      "cptsSplineList_c",
+      45313,
+      45361,
+      2,
+      [
+        6468,
+        45207,
+        45219,
+        45311,
+        45291,
+        "ordinary",
+        0,
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      [
+        0.0,
+        0.0,
+        0.0008576305238173056,
+        0.0,
+        0.0,
+        0.0,
+        4
+      ]
+    ]
+  ]
+}
