@@ -1,0 +1,44 @@
+{
+  "byLabel": {
+    "boundsDirectFrame.firstFlagUnknown": 4116,
+    "boundsDirectFrame.firstWordUnknown": 4116,
+    "boundsDirectFrame.innerWordsUnknown": 13824,
+    "boundsDirectFrame.oneWord": 8232,
+    "boundsDirectFrame.scalarF32Unknown": 660,
+    "boundsDirectFrame.secondFlagUnknown": 4116,
+    "boundsDirectFrame.thirdFlagUnknown": 4116,
+    "boundsDirectFrame.unitDirection": 1980,
+    "trailerDirectFrame.copiedFaceId": 12348,
+    "trailerDirectFrame.earlyWordUnknown": 12348,
+    "trailerDirectFrame.featureId": 12348,
+    "trailerDirectFrame.flagUnknown": 12348,
+    "trailerDirectFrame.minusOne": 21312,
+    "trailerDirectFrame.oneWord": 21312,
+    "trailerDirectFrame.scalarF64Unknown": 24696,
+    "trailerDirectFrame.secondWordUnknown": 12348,
+    "trailerDirectFrame.selectorUnknown": 8964,
+    "trailerDirectFrame.shortWordUnknown": 6174,
+    "trailerDirectFrame.zeroWord": 3384
+  },
+  "conflicts": {},
+  "deltaSHA256": "85722c5ace02d49b863a40fc59242cc0fe54c3ab0ddfd89d8f80e986ffe2440a",
+  "expandedExplicitUnknown": 146433,
+  "extractedExplicitUnknown": 11063743,
+  "newExtractedBytes": 188742,
+  "refinedByLabel": {
+    "boundsDirectFrame.firstFlagUnknown": 48144,
+    "boundsDirectFrame.firstWordUnknown": 48144,
+    "boundsDirectFrame.innerWordsUnknown": 154832,
+    "boundsDirectFrame.oneWord": 96288,
+    "boundsDirectFrame.scalarF32Unknown": 9436,
+    "boundsDirectFrame.secondFlagUnknown": 48144,
+    "boundsDirectFrame.thirdFlagUnknown": 48144,
+    "boundsDirectFrame.unitDirection": 28308
+  },
+  "refinedExtractedBytes": 481440,
+  "remainingBytes": {
+    "expanded": 77519,
+    "extracted": 16497424
+  },
+  "remainingResolvedFeatures": 9290365
+}
