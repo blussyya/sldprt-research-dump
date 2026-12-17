@@ -1,0 +1,169 @@
+{
+  "bySaveCode": {
+    "6000": {
+      "byte0/count1": 1
+    },
+    "7000": {
+      "byte0/count1": 12
+    },
+    "9000": {
+      "byte2/count1": 22
+    },
+    "10000": {
+      "byte2/count1": 21
+    },
+    "11000": {
+      "byte2/count1": 17
+    },
+    "12000": {
+      "byte2/count1": 1
+    },
+    "13000": {
+      "byte2/count1": 5
+    },
+    "16000": {
+      "byte2/count0": 8,
+      "byte2/count1": 4
+    }
+  },
+  "counts": {
+    "checked": 91,
+    "dimensionNameByte2": 54,
+    "equalLeftAfterTrim": 8,
+    "equalRightAfterLeadingTrim": 6,
+    "equalRightNormalized": 8,
+    "firstCount0": 8,
+    "firstCount1": 83,
+    "interrowTail12Zero": 7,
+    "interrowTail16": 7,
+    "locatedSideBytes": 814,
+    "olderTextRows": 0,
+    "otherNameByte0": 13,
+    "otherNameByte2": 24,
+    "prefixByte0": 13,
+    "prefixByte2": 78,
+    "prefixEqualsInRight": 8
+  },
+  "zeroCountRanges": [
+    [
+      "5d13928e5cbf967f7e695d713e780823229e571795cd5576d42df8adc7a5c431",
+      16000,
+      4,
+      0,
+      9942,
+      10031,
+      10051,
+      10065,
+      10091,
+      10125,
+      true,
+      true,
+      true
+    ],
+    [
+      "5d13928e5cbf967f7e695d713e780823229e571795cd5576d42df8adc7a5c431",
+      16000,
+      4,
+      1,
+      10125,
+      10193,
+      10217,
+      10231,
+      10271,
+      10305,
+      true,
+      true,
+      true
+    ],
+    [
+      "5d13928e5cbf967f7e695d713e780823229e571795cd5576d42df8adc7a5c431",
+      16000,
+      4,
+      2,
+      10305,
+      10355,
+      10375,
+      10389,
+      10415,
+      10449,
+      true,
+      true,
+      true
+    ],
+    [
+      "5d13928e5cbf967f7e695d713e780823229e571795cd5576d42df8adc7a5c431",
+      16000,
+      4,
+      3,
+      10449,
+      10503,
+      10527,
+      10541,
+      10567,
+      10601,
+      true,
+      true,
+      true
+    ],
+    [
+      "5d13928e5cbf967f7e695d713e780823229e571795cd5576d42df8adc7a5c431",
+      16000,
+      4,
+      4,
+      10601,
+      10653,
+      10675,
+      10689,
+      10715,
+      10749,
+      true,
+      true,
+      true
+    ],
+    [
+      "5d13928e5cbf967f7e695d713e780823229e571795cd5576d42df8adc7a5c431",
+      16000,
+      4,
+      5,
+      10749,
+      10799,
+      10819,
+      10833,
+      10859,
+      10893,
+      true,
+      true,
+      true
+    ],
+    [
+      "5d13928e5cbf967f7e695d713e780823229e571795cd5576d42df8adc7a5c431",
+      16000,
+      4,
+      6,
+      10893,
+      10949,
+      10977,
+      10991,
+      11017,
+      11051,
+      true,
+      false,
+      true
+    ],
+    [
+      "5d13928e5cbf967f7e695d713e780823229e571795cd5576d42df8adc7a5c431",
+      16000,
+      4,
+      7,
+      11051,
+      11149,
+      11171,
+      11185,
+      11255,
+      11273,
+      true,
+      false,
+      true
+    ]
+  ]
+}
