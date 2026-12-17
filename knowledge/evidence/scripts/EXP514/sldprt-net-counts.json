@@ -1,0 +1,83 @@
+{
+  "byCode": {
+    "8000": {
+      "differentMemberPrefix": 0,
+      "endBeyondEarlierWindow": 1,
+      "favouriteGap318": 0,
+      "followingTrailer": 1,
+      "listsWithEveryMember": 1,
+      "members": 25,
+      "notInEarlierDisplayLists": 1,
+      "shiftedIdentity": 0,
+      "shortFavouriteGap318": 0
+    },
+    "9000": {
+      "differentMemberPrefix": 2,
+      "endBeyondEarlierWindow": 0,
+      "favouriteGap318": 0,
+      "followingTrailer": 1,
+      "listsWithEveryMember": 1,
+      "members": 3,
+      "notInEarlierDisplayLists": 1,
+      "shiftedIdentity": 0,
+      "shortFavouriteGap318": 0
+    },
+    "10000": {
+      "differentMemberPrefix": 2,
+      "endBeyondEarlierWindow": 0,
+      "favouriteGap318": 4,
+      "followingTrailer": 1,
+      "listsWithEveryMember": 2,
+      "members": 7,
+      "notInEarlierDisplayLists": 2,
+      "shiftedIdentity": 0,
+      "shortFavouriteGap318": 3
+    },
+    "11000": {
+      "differentMemberPrefix": 2,
+      "endBeyondEarlierWindow": 5,
+      "favouriteGap318": 0,
+      "followingTrailer": 4,
+      "listsWithEveryMember": 7,
+      "members": 123,
+      "missingNextMember": 2,
+      "multipleFollowingMembers": 0,
+      "notInEarlierDisplayLists": 9,
+      "shiftedIdentity": 0,
+      "shortFavouriteGap318": 0
+    },
+    "12000": {
+      "differentMemberPrefix": 0,
+      "endBeyondEarlierWindow": 0,
+      "favouriteGap318": 4,
+      "followingTrailer": 1,
+      "listsWithEveryMember": 1,
+      "members": 4,
+      "notInEarlierDisplayLists": 1,
+      "shiftedIdentity": 0,
+      "shortFavouriteGap318": 3
+    },
+    "13000": {
+      "differentMemberPrefix": 9,
+      "endBeyondEarlierWindow": 0,
+      "favouriteGap318": 0,
+      "followingTrailer": 6,
+      "listsWithEveryMember": 6,
+      "members": 19,
+      "notInEarlierDisplayLists": 6,
+      "shiftedIdentity": 0,
+      "shortFavouriteGap318": 0
+    }
+  },
+  "totals": {
+    "differentMemberPrefix": 15,
+    "endBeyondEarlierWindow": 6,
+    "favouriteGap318": 8,
+    "followingTrailer": 14,
+    "listsWithEveryMember": 18,
+    "members": 181,
+    "missingNextMember": 2,
+    "notInEarlierDisplayLists": 20,
+    "shortFavouriteGap318": 6
+  }
+}

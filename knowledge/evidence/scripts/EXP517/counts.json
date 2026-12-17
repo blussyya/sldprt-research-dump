@@ -1,0 +1,53 @@
+{
+  "addedByLabel": {
+    "earlySketchTrailer.beforeCStringUnknown": 1302,
+    "earlySketchTrailer.beforeFlagUnknown": 164,
+    "earlySketchTrailer.beforeIdLimitsUnknown": 88,
+    "earlySketchTrailer.finalFooterUnknown": 1696,
+    "earlySketchTrailer.leadingWordUnknown": 56,
+    "earlySketchTrailer.leadingZeroWord": 32,
+    "earlySketchTrailer.lineIdUpperBound": 88,
+    "earlySketchTrailer.pointIdUpperBound": 88,
+    "earlySketchTrailer.twoU16Words": 88,
+    "earlySketchTrailer.unicodeCString": 88
+  },
+  "conflicts": {
+    "516": {
+      "alternateSketchDisplay.beforeCStringUnknown": 320,
+      "alternateSketchDisplay.beforeWordsUnknown": 40,
+      "alternateSketchDisplay.emptyCString": 188,
+      "alternateSketchDisplay.footerUnknown": 1678,
+      "alternateSketchDisplay.identityMatrix": 576,
+      "alternateSketchDisplay.interveningUnknown": 208,
+      "alternateSketchDisplay.trailerZeroWord": 20,
+      "alternateSketchDisplay.twoU16Words": 20,
+      "dimensionTail.emptyCString": 704,
+      "dimensionTail.identityMatrix": 2088,
+      "dimensionTail.leadingF64": 232,
+      "dimensionTail.longFieldsUnknown": 104,
+      "dimensionTail.longWordsUnknown": 12,
+      "dimensionTail.sixDoublesUnknown": 96,
+      "ordinarySketchDisplay.beforeCStringUnknown": 640,
+      "ordinarySketchDisplay.beforeWordsUnknown": 80,
+      "ordinarySketchDisplay.emptyCString": 40,
+      "ordinarySketchDisplay.footerUnknown": 5624,
+      "ordinarySketchDisplay.interveningUnknown": 500,
+      "ordinarySketchDisplay.trailerZeroWord": 40,
+      "ordinarySketchDisplay.twoU16Words": 40,
+      "referenceDisplay.f64Value": 128,
+      "referenceDisplay.f64ValueCopy": 128
+    }
+  },
+  "deltaSHA256": "41bf91cff35ebb1ef08915e29329071d8c00933010445806a7bd934bbeaef409",
+  "extractedExplicitUnknown": 9699757,
+  "newExtractedBytes": 3690,
+  "refinedUnknownByOldLabel": {
+    "alternateSketchDisplay.beforeCStringUnknown": 40,
+    "ordinarySketchDisplay.beforeCStringUnknown": 80
+  },
+  "remainingBytes": {
+    "expanded": 187785,
+    "extracted": 18315567
+  },
+  "remainingResolvedFeatures": 9824896
+}
