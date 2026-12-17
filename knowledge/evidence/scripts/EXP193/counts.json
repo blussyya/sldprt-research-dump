@@ -1,0 +1,301 @@
+{
+  "byCode": {
+    "629": {},
+    "1500": {},
+    "1950": {},
+    "3400": {},
+    "4400": {},
+    "4700": {
+      "bytes": 10653,
+      "candidateArrays": 63,
+      "group1": 51,
+      "group2": 29,
+      "records1": 104,
+      "records2": 49,
+      "typeOffset26": 153
+    },
+    "6000": {
+      "bytes": 207,
+      "candidateArrays": 3,
+      "group1": 3,
+      "records1": 3,
+      "typeOffset26": 3
+    },
+    "7000": {
+      "bytes": 219,
+      "candidateArrays": 11,
+      "group1": 3,
+      "records1": 3,
+      "typeOffset26": 3
+    },
+    "8000": {
+      "bytes": 5058,
+      "candidateArrays": 8,
+      "group1": 7,
+      "group2": 6,
+      "records1": 16,
+      "records2": 39,
+      "typeOffset26": 55
+    },
+    "9000": {
+      "bytes": 2920,
+      "candidateArrays": 40,
+      "group1": 40,
+      "records1": 40,
+      "typeOffset26": 40
+    },
+    "10000": {
+      "bytes": 962,
+      "candidateArrays": 11,
+      "group1": 9,
+      "group2": 2,
+      "records1": 9,
+      "records2": 3,
+      "typeOffset28": 12
+    },
+    "11000": {
+      "bytes": 5593,
+      "candidateArrays": 16,
+      "group1": 13,
+      "group2": 7,
+      "records1": 28,
+      "records2": 37,
+      "typeOffset28": 65
+    },
+    "12000": {
+      "bytes": 6340,
+      "candidateArrays": 27,
+      "group1": 21,
+      "group2": 7,
+      "records1": 38,
+      "records2": 38,
+      "typeOffset28": 76
+    },
+    "13000": {
+      "bytes": 2997,
+      "candidateArrays": 17,
+      "group1": 13,
+      "group2": 6,
+      "records1": 16,
+      "records2": 18,
+      "typeOffset28": 34
+    },
+    "14000": {
+      "bytes": 1526,
+      "candidateArrays": 12,
+      "group1": 10,
+      "group2": 4,
+      "records1": 18,
+      "records2": 4,
+      "typeOffset28": 22
+    },
+    "15000": {
+      "bytes": 26377,
+      "candidateArrays": 148,
+      "group1": 115,
+      "group2": 57,
+      "records1": 264,
+      "records2": 101,
+      "typeOffset28": 365
+    },
+    "16000": {
+      "bytes": 32851,
+      "candidateArrays": 40,
+      "group1": 30,
+      "group2": 23,
+      "group3": 4,
+      "records1": 100,
+      "records2": 139,
+      "records3": 147,
+      "typeOffset28": 386
+    },
+    "17000": {
+      "bytes": 4298,
+      "candidateArrays": 24,
+      "group1": 20,
+      "group2": 4,
+      "records1": 22,
+      "records2": 26,
+      "typeOffset28": 48
+    },
+    "18000": {
+      "bytes": 4319,
+      "candidateArrays": 33,
+      "group1": 22,
+      "group2": 10,
+      "records1": 29,
+      "records2": 22,
+      "typeOffset29": 51
+    },
+    "19000": {
+      "bytes": 2249,
+      "candidateArrays": 20,
+      "group1": 17,
+      "group2": 3,
+      "records1": 30,
+      "records2": 3,
+      "typeOffset29": 33
+    }
+  },
+  "failures": [
+    [
+      "3a864951",
+      10,
+      19000,
+      5755,
+      7577,
+      2,
+      2,
+      1,
+      7686
+    ],
+    [
+      "ea24cb74",
+      10,
+      19000,
+      5755,
+      7577,
+      2,
+      2,
+      1,
+      7686
+    ],
+    [
+      "db1382ed",
+      10,
+      19000,
+      6636,
+      7693,
+      3,
+      65535,
+      0,
+      7695
+    ],
+    [
+      "db1382ed",
+      10,
+      19000,
+      11662,
+      12872,
+      3,
+      65535,
+      0,
+      12874
+    ],
+    [
+      "db1382ed",
+      10,
+      19000,
+      18951,
+      19907,
+      3,
+      65535,
+      0,
+      19909
+    ],
+    [
+      "f1c0c009",
+      9,
+      18000,
+      28025,
+      31719,
+      2,
+      5,
+      0,
+      31721
+    ],
+    [
+      "f2a1ed2a",
+      9,
+      19000,
+      28043,
+      31737,
+      2,
+      5,
+      0,
+      31739
+    ]
+  ],
+  "geometry": {
+    "axisChecks": 465,
+    "axisMatches": 465,
+    "axisSwappedMatches": 0,
+    "axisUnresolved": 1,
+    "nextSlotChecks": 364,
+    "nextSlotMatches": 12,
+    "symChecks0": 112,
+    "symChecks1": 49,
+    "symChecks2": 147,
+    "symMatches0": 3,
+    "symMatches1": 0,
+    "symMatches2": 118
+  },
+  "rangesSHA256": "93599e4835324436f5ae4470aeac1d7ed6c4aeb8f43dc0cb1da5561987eef729",
+  "recordTypes": [
+    [
+      1,
+      4,
+      233
+    ],
+    [
+      1,
+      5,
+      233
+    ],
+    [
+      1,
+      17,
+      254
+    ],
+    [
+      2,
+      6,
+      2
+    ],
+    [
+      2,
+      8,
+      3
+    ],
+    [
+      2,
+      9,
+      296
+    ],
+    [
+      2,
+      10,
+      1
+    ],
+    [
+      2,
+      12,
+      23
+    ],
+    [
+      2,
+      14,
+      55
+    ],
+    [
+      2,
+      27,
+      19
+    ],
+    [
+      2,
+      32,
+      77
+    ],
+    [
+      2,
+      40,
+      3
+    ],
+    [
+      3,
+      11,
+      147
+    ]
+  ]
+}

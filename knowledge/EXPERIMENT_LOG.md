@@ -2129,3 +2129,9 @@ configuration in CMgr. Two configurations share one change stamp in one part.
 [Walking alternative record boundaries](evidence/2026-12-17_v0.5-EXP192.md)
 recovers skipped point and segment lists. Two extended lines meet at the
 stored coordinates of each virtual sharp.
+
+## EXP-193, 2026-12-17. Sketch relation lists without dimensions
+
+The [counted groups](evidence/2026-12-17_v0.5-EXP193.md) separate relations
+with one, two and three handles. Horizontal and vertical constraints
+confirm the line slots against the sketch coordinates.

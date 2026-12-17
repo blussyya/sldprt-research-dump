@@ -1,0 +1,97 @@
+{
+  "byCode": {
+    "9000": {
+      "bytes": 11789,
+      "candidateArrays": 157,
+      "group1": 150,
+      "group2": 1,
+      "records1": 159,
+      "records2": 7,
+      "typeOffset26": 166
+    },
+    "10000": {
+      "bytes": 5387,
+      "candidateArrays": 33,
+      "group1": 32,
+      "group2": 9,
+      "records1": 38,
+      "records2": 27,
+      "typeOffset28": 65
+    },
+    "11000": {
+      "bytes": 21150,
+      "candidateArrays": 112,
+      "group1": 93,
+      "group2": 32,
+      "records1": 168,
+      "records2": 101,
+      "typeOffset28": 269
+    },
+    "14000": {
+      "bytes": 755,
+      "candidateArrays": 4,
+      "group1": 4,
+      "group2": 1,
+      "records1": 5,
+      "records2": 4,
+      "typeOffset28": 9
+    }
+  },
+  "failures": [],
+  "geometry": {
+    "axisChecks": 52,
+    "axisMatches": 52,
+    "axisSwappedMatches": 0,
+    "axisUnresolved": 3,
+    "nextSlotChecks": 39,
+    "nextSlotMatches": 15
+  },
+  "rangesSHA256": "3831212fe3d327ffc60307ab3efe710ce05282199d9caffda2b0ea407e4216b5",
+  "recordTypes": [
+    [
+      1,
+      4,
+      32
+    ],
+    [
+      1,
+      5,
+      23
+    ],
+    [
+      1,
+      17,
+      315
+    ],
+    [
+      2,
+      6,
+      22
+    ],
+    [
+      2,
+      9,
+      69
+    ],
+    [
+      2,
+      10,
+      3
+    ],
+    [
+      2,
+      12,
+      37
+    ],
+    [
+      2,
+      27,
+      2
+    ],
+    [
+      2,
+      32,
+      6
+    ]
+  ]
+}
