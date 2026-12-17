@@ -1,0 +1,35 @@
+{
+  "counts": {
+    "15/0": {
+      "PMIReferenceOnly": 0,
+      "arcMatchesPMI": 27,
+      "comparisons": 27,
+      "savedMatchesArc": 27,
+      "savedMatchesPMI": 27
+    },
+    "15/1": {
+      "PMIReferenceOnly": 0,
+      "arcMatchesPMI": 26,
+      "comparisons": 26,
+      "savedMatchesArc": 1,
+      "savedMatchesPMI": 1
+    },
+    "3/0": {
+      "PMIReferenceOnly": 0,
+      "arcMatchesPMI": 4,
+      "comparisons": 4,
+      "savedMatchesArc": 4,
+      "savedMatchesPMI": 4
+    },
+    "3/1": {
+      "PMIReferenceOnly": 0,
+      "arcMatchesPMI": 3,
+      "comparisons": 13,
+      "savedMatchesArc": 1,
+      "savedMatchesPMI": 0
+    }
+  },
+  "totals": {
+    "filesWithCircularPMI": 22
+  }
+}

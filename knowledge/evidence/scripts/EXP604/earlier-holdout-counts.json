@@ -1,0 +1,94 @@
+{
+  "byCode": {
+    "9000": {
+      "framedTransitions": 25159,
+      "nestedNameTransitions": 0,
+      "rightPrefixAt-2": 0,
+      "rightPrefixAt2": 0,
+      "simpleNumericSpans": 25131
+    },
+    "10000": {
+      "framedTransitions": 3194,
+      "nestedAt-2": 0,
+      "nestedAt2": 0,
+      "nestedEqualsLeftIdentity": 0,
+      "nestedEqualsRightIdentity": 0,
+      "nestedNameMatchesFeatureTime": 5,
+      "nestedNameMatchesNamingLink": 0,
+      "nestedNameRows": 5,
+      "nestedNameTransitions": 5,
+      "rightPrefixAt-2": 0,
+      "rightPrefixAt2": 0,
+      "simpleNumericSpans": 3189
+    },
+    "11000": {
+      "framedTransitions": 16553,
+      "nestedAt-2": 0,
+      "nestedAt2": 0,
+      "nestedEqualsLeftIdentity": 0,
+      "nestedEqualsRightIdentity": 0,
+      "nestedNameMatchesFeatureTime": 0,
+      "nestedNameMatchesNamingLink": 54,
+      "nestedNameRows": 54,
+      "nestedNameTransitions": 48,
+      "rightPrefixAt-2": 0,
+      "rightPrefixAt2": 0,
+      "simpleNumericSpans": 16404
+    },
+    "14000": {
+      "framedTransitions": 568,
+      "nestedNameTransitions": 0,
+      "rightPrefixAt-2": 0,
+      "rightPrefixAt2": 0,
+      "simpleNumericSpans": 566
+    }
+  },
+  "byWidth": {
+    "all": {
+      "4": 1118,
+      "10": 8555,
+      "12": 12073,
+      "14": 4,
+      "16": 23531,
+      "18": 9,
+      "24": 22,
+      "28": 8,
+      "32": 70,
+      "34": 1,
+      "36": 57,
+      "38": 4,
+      "40": 6,
+      "46": 1,
+      "52": 5,
+      "56": 2,
+      "64": 1,
+      "92": 4,
+      "104": 1,
+      "122": 1,
+      "130": 1
+    },
+    "simple": {
+      "4": 1118,
+      "10": 8555,
+      "12": 12073,
+      "14": 4,
+      "16": 23531,
+      "18": 9
+    }
+  },
+  "counts": {
+    "framedTransitions": 45474,
+    "nestedAt-2": 0,
+    "nestedAt2": 0,
+    "nestedEqualsLeftIdentity": 0,
+    "nestedEqualsRightIdentity": 0,
+    "nestedNameMatchesFeatureTime": 5,
+    "nestedNameMatchesNamingLink": 54,
+    "nestedNameRows": 59,
+    "nestedNameTransitions": 53,
+    "rightPrefixAt-2": 0,
+    "rightPrefixAt2": 0,
+    "simpleNumericSpans": 45290
+  },
+  "rangesSHA256": "90d0569b76fc7dc578995dfc4c3c1e7a2e2f060502c562058d2a15b5945792a3"
+}
