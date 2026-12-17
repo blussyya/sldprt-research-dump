@@ -1,0 +1,45 @@
+{
+  "candidates": {
+    "boundedWireCandidates": 41,
+    "declarations": 229
+  },
+  "wire": {
+    "boundedLineWire": 41,
+    "sizePlusOne": 41,
+    "anchorXMatchesWire": 40,
+    "terminalXMatchesWire": 41,
+    "wireEndpointDirectionMatches": 41,
+    "lengthAndUnitDirectionMatch": 40,
+    "lengthShiftedTwoBytes": 0,
+    "sameTrim": 0,
+    "earlierOnly": 0,
+    "final": 0,
+    "historical": 0,
+    "unboundedOnly": 0,
+    "shiftControl": 0
+  },
+  "inPartSpace": {
+    "boundedLineWire": 41,
+    "sizePlusOne": 41,
+    "anchorXMatchesWire": 40,
+    "terminalXMatchesWire": 41,
+    "wireEndpointDirectionMatches": 41,
+    "lengthAndUnitDirectionMatch": 40,
+    "lengthShiftedTwoBytes": 0,
+    "sameTrim": 0,
+    "earlierOnly": 0,
+    "final": 0,
+    "historical": 0,
+    "unboundedOnly": 0,
+    "shiftControl": 0,
+    "savedLengthOrDirectionDisagrees": 1
+  },
+  "sketchProjection": {
+    "all": 41,
+    "hasSameSketchPlane": 16,
+    "matchesFull": 14,
+    "matchesProjected": 14,
+    "oneSameSketchPlane": 16,
+    "shiftedXY": 0
+  }
+}
