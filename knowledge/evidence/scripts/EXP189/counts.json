@@ -1,0 +1,150 @@
+{
+  "baseline": {
+    "checks": 412,
+    "misses": 0
+  },
+  "byCode": {
+    "9000": {
+      "arrays": 1218,
+      "centreMisses": 0,
+      "externalReferences": 3185,
+      "inlineHandles": 10667,
+      "missingInlineHandles": 0,
+      "parts": 149,
+      "pointUseMissesAfter": 0,
+      "pointUseMissesBefore": 0,
+      "points": 13946,
+      "streamBytes": 89455129,
+      "streams": 5884
+    },
+    "10000": {
+      "arrays": 177,
+      "centreMisses": 0,
+      "externalReferences": 482,
+      "inlineHandles": 1436,
+      "missingInlineHandles": 0,
+      "parts": 23,
+      "pointUseMissesAfter": 0,
+      "pointUseMissesBefore": 0,
+      "points": 1906,
+      "streamBytes": 11909925,
+      "streams": 906
+    },
+    "11000": {
+      "arrays": 784,
+      "centreMisses": 0,
+      "externalReferences": 1796,
+      "inlineHandles": 6553,
+      "missingInlineHandles": 0,
+      "parameterChecks": 36,
+      "parameterMisses": 0,
+      "parameterReversalMisses": 32,
+      "parts": 75,
+      "pointUseMissesAfter": 0,
+      "pointUseMissesBefore": 32,
+      "points": 9690,
+      "repeatKnotRuleFailures": 4,
+      "splineHandles": 82,
+      "splineKnotMisses": 8,
+      "splineLists": 2,
+      "splineRecords": 27,
+      "streamBytes": 71449482,
+      "streams": 3420
+    },
+    "14000": {
+      "arrays": 22,
+      "centreMisses": 0,
+      "externalReferences": 59,
+      "inlineHandles": 245,
+      "missingInlineHandles": 0,
+      "parts": 3,
+      "pointUseMissesAfter": 0,
+      "pointUseMissesBefore": 0,
+      "points": 287,
+      "streamBytes": 2115137,
+      "streams": 131
+    }
+  },
+  "bySource": {
+    "CherryMX": {
+      "arrays": 1972,
+      "centreMisses": 0,
+      "externalReferences": 5213,
+      "inlineHandles": 16925,
+      "missingInlineHandles": 0,
+      "parameterChecks": 36,
+      "parameterMisses": 0,
+      "parameterReversalMisses": 32,
+      "parts": 239,
+      "pointUseMissesAfter": 0,
+      "pointUseMissesBefore": 28,
+      "points": 22324,
+      "repeatKnotRuleFailures": 4,
+      "splineHandles": 82,
+      "splineKnotMisses": 8,
+      "splineLists": 2,
+      "splineRecords": 27,
+      "streamBytes": 146745948,
+      "streams": 9760
+    },
+    "NIST": {
+      "arrays": 229,
+      "centreMisses": 0,
+      "externalReferences": 309,
+      "inlineHandles": 1976,
+      "missingInlineHandles": 0,
+      "parts": 11,
+      "pointUseMissesAfter": 0,
+      "pointUseMissesBefore": 4,
+      "points": 3505,
+      "streamBytes": 28183725,
+      "streams": 581
+    }
+  },
+  "records": [
+    [
+      "a7de53e2",
+      8,
+      60776,
+      0,
+      66742,
+      67098,
+      67170,
+      1.734723475976807e-18,
+      7.320610143161725e-05
+    ],
+    [
+      "a7de53e2",
+      8,
+      60776,
+      1,
+      67698,
+      68054,
+      68126,
+      1.2266347333466993e-18,
+      7.255299388716405e-05
+    ],
+    [
+      "a7de53e2",
+      8,
+      60776,
+      2,
+      68654,
+      69010,
+      69082,
+      1.939479807224432e-18,
+      7.234910657749677e-05
+    ],
+    [
+      "a7de53e2",
+      8,
+      60776,
+      3,
+      69610,
+      69966,
+      70038,
+      1.939479807224432e-18,
+      7.300403815808984e-05
+    ]
+  ]
+}

@@ -19,7 +19,7 @@ MODES = (0, 0xffffffff)
 EPSILON = 1e-9  # metres
 
 
-def payload(b, end, limit, points):
+def payload(b, end, limit, points, check_repeated_knots=True):
     p = end+2
     tag = u16(b, p)
     p += 2
@@ -69,7 +69,7 @@ def payload(b, end, limit, points):
     assert bounds == (knots[degree], knots[-degree-1])
     tail = offset+20+size*8
     values = struct.unpack_from(f'<{size}d', b, offset+20)
-    if mode not in MODES:
+    if mode not in MODES and check_repeated_knots:
         assert values == knots[2:-2]
     if mode == MODES[1]:
         assert size == nc and all(math.isfinite(v) and v > 0 for v in values)

@@ -2108,3 +2108,8 @@ control points. Their interior slots and the ellipse axes explain 286 excess use
 
 [Four archive tags](evidence/2026-12-17_v0.5-EXP188.md) lead into a component
 reference. The two escaped tags in one archive need six bytes each.
+
+## EXP-189, 2026-12-17. Spline parameters on unseen parts
+
+[Four curves in an unseen part](evidence/2026-12-17_v0.5-EXP189.md) show why
+a fit-point parameter cannot be read from the knot array.
