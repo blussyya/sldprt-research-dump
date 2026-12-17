@@ -1,0 +1,27 @@
+{
+  "byCode": {
+    "10000": {
+      "absoluteDeclarations": 2,
+      "absoluteFiniteNonzeroTriplet": 2,
+      "absoluteOtherClassNearby": 0,
+      "absoluteOtherClassSameTriplet": 0,
+      "absoluteRepeatedTriplet": 0,
+      "absoluteShiftedCopy": 0,
+      "absoluteZeroFollowingTriplet": 2
+    },
+    "13000": {
+      "absoluteDeclarations": 1,
+      "absoluteFiniteNonzeroTriplet": 1,
+      "absoluteOtherClassNearby": 0,
+      "absoluteOtherClassSameTriplet": 0,
+      "absoluteRepeatedTriplet": 0,
+      "absoluteShiftedCopy": 0,
+      "absoluteZeroFollowingTriplet": 1
+    }
+  },
+  "totals": {
+    "absoluteDeclarations": 3,
+    "absoluteFiniteNonzeroTriplet": 3,
+    "absoluteZeroFollowingTriplet": 3
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "byCode": {
+    "7000": {
+      "arcs": 0,
+      "arrays": 8,
+      "arraysWithOneMultiplier": 4,
+      "doublePairsWithDifferentLineIds": 44,
+      "doublePairsWithSameDirection": 44,
+      "doublePairsWithSamePNumber": 29,
+      "doubleSerializedPairs": 44,
+      "flaggedOnlyPairs": 0,
+      "flaggedOnlyPairsWithPositiveUse": 0,
+      "lines": 96,
+      "nextPairControlCompared": 44,
+      "nextPairControlSameWord": 36,
+      "pairWordsAtLeastMultiplicity": 52,
+      "pairWordsEqual": 52,
+      "pairs": 52,
+      "points": 104,
+      "pointsPerPairPartition": 8,
+      "trailerWordEqualsOnePlusSumOverPairs": 8
+    },
+    "12000": {
+      "arcs": 0,
+      "arrays": 4,
+      "arraysWithOneMultiplier": 0,
+      "doublePairsWithDifferentLineIds": 9,
+      "doublePairsWithSameDirection": 9,
+      "doublePairsWithSamePNumber": 9,
+      "doubleSerializedPairs": 9,
+      "flaggedOnlyPairs": 8,
+      "flaggedOnlyPairsWithPositiveUse": 8,
+      "lines": 29,
+      "nextPairControlCompared": 11,
+      "nextPairControlSameWord": 4,
+      "outOfRangeEndpointsFFFF": 0,
+      "outOfRangeEndpointsFlagged": 1,
+      "outOfRangeLineEndpoints": 1,
+      "pairWordsAtLeastMultiplicity": 15,
+      "pairWordsEqual": 15,
+      "pairs": 15,
+      "points": 30,
+      "pointsPerPairPartition": 4,
+      "trailerWordEqualsOnePlusSumOverPairs": 0
+    },
+    "14000": {
+      "arcs": 0,
+      "arrays": 2,
+      "arraysWithOneMultiplier": 2,
+      "doublePairsWithDifferentLineIds": 0,
+      "doublePairsWithSameDirection": 0,
+      "doublePairsWithSamePNumber": 0,
+      "doubleSerializedPairs": 0,
+      "flaggedOnlyPairs": 0,
+      "flaggedOnlyPairsWithPositiveUse": 0,
+      "lines": 24,
+      "nextPairControlCompared": 6,
+      "nextPairControlSameWord": 6,
+      "pairWordsAtLeastMultiplicity": 8,
+      "pairWordsEqual": 8,
+      "pairs": 8,
+      "points": 16,
+      "pointsPerPairPartition": 2,
+      "trailerWordEqualsOnePlusSumOverPairs": 0
+    },
+    "18000": {
+      "arcs": 0,
+      "arrays": 3,
+      "arraysWithOneMultiplier": 3,
+      "doublePairsWithDifferentLineIds": 3,
+      "doublePairsWithSameDirection": 3,
+      "doublePairsWithSamePNumber": 3,
+      "doubleSerializedPairs": 3,
+      "flaggedOnlyPairs": 0,
+      "flaggedOnlyPairsWithPositiveUse": 0,
+      "lines": 6,
+      "pairWordsAtLeastMultiplicity": 3,
+      "pairWordsEqual": 3,
+      "pairs": 3,
+      "points": 6,
+      "pointsPerPairPartition": 3,
+      "trailerWordEqualsOnePlusSumOverPairs": 3
+    }
+  },
+  "totals": {
+    "arrays": 17,
+    "arraysWithOneMultiplier": 9,
+    "doublePairsWithDifferentLineIds": 56,
+    "doublePairsWithSameDirection": 56,
+    "doublePairsWithSamePNumber": 41,
+    "doubleSerializedPairs": 56,
+    "flaggedOnlyPairs": 8,
+    "flaggedOnlyPairsWithPositiveUse": 8,
+    "lines": 155,
+    "nextPairControlCompared": 61,
+    "nextPairControlSameWord": 46,
+    "outOfRangeEndpointsFlagged": 1,
+    "outOfRangeLineEndpoints": 1,
+    "pairWordsAtLeastMultiplicity": 78,
+    "pairWordsEqual": 78,
+    "pairs": 78,
+    "points": 156,
+    "pointsPerPairPartition": 17,
+    "trailerWordEqualsOnePlusSumOverPairs": 11
+  },
+  "wordByMultiplicity": [
+    [
+      1,
+      1,
+      4
+    ],
+    [
+      1,
+      3,
+      4
+    ],
+    [
+      1,
+      5,
+      1
+    ],
+    [
+      1,
+      9,
+      3
+    ],
+    [
+      2,
+      2,
+      22
+    ],
+    [
+      2,
+      3,
+      13
+    ],
+    [
+      2,
+      4,
+      2
+    ],
+    [
+      2,
+      5,
+      10
+    ],
+    [
+      2,
+      6,
+      2
+    ],
+    [
+      2,
+      8,
+      1
+    ],
+    [
+      2,
+      9,
+      4
+    ],
+    [
+      2,
+      11,
+      1
+    ],
+    [
+      2,
+      14,
+      1
+    ],
+    [
+      3,
+      6,
+      1
+    ],
+    [
+      3,
+      9,
+      1
+    ],
+    [
+      3,
+      221,
+      4
+    ],
+    [
+      3,
+      222,
+      4
+    ]
+  ]
+}
