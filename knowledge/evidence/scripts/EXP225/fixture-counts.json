@@ -1,0 +1,44 @@
+{
+  "bySaveCode": {
+    "10000": {
+      "compared": 5,
+      "explicitDeclarations": 1,
+      "matrixCoefficientsEqual": 5,
+      "matrixMatches": 5,
+      "multipleRepeatedTags": 0,
+      "originsNonzero": 0,
+      "poses": 5,
+      "rotationOmitted": 1,
+      "sameTagOnAllRepeats": 1,
+      "shiftedPlaneIdCompared": 5,
+      "shiftedPlaneIdMatch": 0,
+      "streamsWithDeclarationAndPlanes": 1,
+      "thirdColumnMatchesNormal": 5,
+      "thirdRowMatchesNormal": 1,
+      "translationMatches": 5,
+      "translationNonzero": 0,
+      "transposeMatches": 1
+    }
+  },
+  "counts": {
+    "compared": 5,
+    "explicitDeclarations": 1,
+    "matrixCoefficientsEqual": 5,
+    "matrixMatches": 5,
+    "multipleRepeatedTags": 0,
+    "originsNonzero": 0,
+    "poses": 5,
+    "rotationOmitted": 1,
+    "sameTagOnAllRepeats": 1,
+    "shiftedPlaneIdCompared": 5,
+    "shiftedPlaneIdMatch": 0,
+    "streamsWithDeclarationAndPlanes": 1,
+    "thirdColumnMatchesNormal": 5,
+    "thirdRowMatchesNormal": 1,
+    "translationMatches": 5,
+    "translationNonzero": 0,
+    "transposeMatches": 1
+  },
+  "failures": [],
+  "rangesSHA256": "3c7967dc0a90842115acd5f7c3fc0cdabbafc8ca14e12835d11e160587050789"
+}
