@@ -1,0 +1,172 @@
+{
+  "byCode": {
+    "9000": {
+      "exactIdAndSecond": 491,
+      "exactIdAndSecondOtherSlot": 491,
+      "exactIdAndSecondSlot255": 0,
+      "idMinusOne": 0,
+      "idPlusOne": 0,
+      "prefixes": 30475,
+      "prefixesWithMatch": 369,
+      "prefixesWithOnlyMatchedRows": 257,
+      "rowShift-2": 0,
+      "rowShift2": 0,
+      "rowsWithKnownId": 41952,
+      "rowsWithShape": 43098,
+      "timeMinus25": 0,
+      "timeMinusOne": 0,
+      "timePlus25": 0,
+      "timePlusOne": 1
+    },
+    "10000": {
+      "exactIdAndSecond": 263,
+      "exactIdAndSecondOtherSlot": 263,
+      "exactIdAndSecondSlot255": 0,
+      "idMinusOne": 0,
+      "idPlusOne": 0,
+      "prefixes": 4360,
+      "prefixesWithMatch": 122,
+      "prefixesWithOnlyMatchedRows": 77,
+      "rowShift-2": 0,
+      "rowShift2": 0,
+      "rowsWithKnownId": 7148,
+      "rowsWithShape": 7437,
+      "timeMinus25": 0,
+      "timeMinusOne": 0,
+      "timePlus25": 0,
+      "timePlusOne": 0
+    },
+    "11000": {
+      "exactIdAndSecond": 671,
+      "exactIdAndSecondOtherSlot": 671,
+      "exactIdAndSecondSlot255": 0,
+      "idMinusOne": 7,
+      "idPlusOne": 104,
+      "prefixes": 19856,
+      "prefixesWithMatch": 412,
+      "prefixesWithOnlyMatchedRows": 154,
+      "rowShift-2": 0,
+      "rowShift2": 0,
+      "rowsWithKnownId": 27606,
+      "rowsWithShape": 28837,
+      "timeMinus25": 0,
+      "timeMinusOne": 0,
+      "timePlus25": 0,
+      "timePlusOne": 8
+    },
+    "14000": {
+      "idMinusOne": 0,
+      "idPlusOne": 0,
+      "prefixes": 809,
+      "rowShift-2": 0,
+      "rowShift2": 0,
+      "rowsWithKnownId": 1136,
+      "rowsWithShape": 1183,
+      "timeMinus25": 0,
+      "timeMinusOne": 0,
+      "timePlus25": 0,
+      "timePlusOne": 27
+    }
+  },
+  "counts": {
+    "exactIdAndSecond": 1425,
+    "exactIdAndSecondOtherSlot": 1425,
+    "exactIdAndSecondSlot255": 0,
+    "idMinusOne": 7,
+    "idPlusOne": 104,
+    "prefixes": 55500,
+    "prefixesWithMatch": 903,
+    "prefixesWithOnlyMatchedRows": 488,
+    "rowShift-2": 0,
+    "rowShift2": 0,
+    "rowsWithKnownId": 77842,
+    "rowsWithShape": 80555,
+    "timeMinus25": 0,
+    "timeMinusOne": 0,
+    "timePlus25": 0,
+    "timePlusOne": 36
+  },
+  "lengths": [
+    [
+      1,
+      1,
+      296
+    ],
+    [
+      2,
+      1,
+      145
+    ],
+    [
+      2,
+      2,
+      118
+    ],
+    [
+      3,
+      1,
+      48
+    ],
+    [
+      3,
+      2,
+      62
+    ],
+    [
+      3,
+      3,
+      67
+    ],
+    [
+      4,
+      1,
+      19
+    ],
+    [
+      4,
+      2,
+      53
+    ],
+    [
+      4,
+      3,
+      25
+    ],
+    [
+      4,
+      4,
+      3
+    ],
+    [
+      5,
+      1,
+      30
+    ],
+    [
+      5,
+      2,
+      2
+    ],
+    [
+      5,
+      3,
+      19
+    ],
+    [
+      5,
+      4,
+      12
+    ],
+    [
+      5,
+      5,
+      3
+    ],
+    [
+      9,
+      9,
+      1
+    ]
+  ],
+  "rangesSHA256": "53e53e3cc8f685be360f3f36357916fb43e55294c248b5f559887e50ba1c75c4"
+}

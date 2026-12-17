@@ -1,0 +1,63 @@
+{
+  "byCode": {
+    "16000": {
+      "exactIdAndSecond": 308,
+      "exactIdAndSecondOtherSlot": 308,
+      "exactIdAndSecondSlot255": 0,
+      "idMinusOne": 0,
+      "idPlusOne": 176,
+      "prefixes": 594,
+      "prefixesWithMatch": 255,
+      "prefixesWithOnlyMatchedRows": 244,
+      "rowShift-2": 0,
+      "rowShift2": 0,
+      "rowsWithKnownId": 395,
+      "rowsWithShape": 588,
+      "timeMinus25": 0,
+      "timeMinusOne": 0,
+      "timePlus25": 0,
+      "timePlusOne": 1
+    }
+  },
+  "counts": {
+    "exactIdAndSecond": 308,
+    "exactIdAndSecondOtherSlot": 308,
+    "exactIdAndSecondSlot255": 0,
+    "idMinusOne": 0,
+    "idPlusOne": 176,
+    "prefixes": 594,
+    "prefixesWithMatch": 255,
+    "prefixesWithOnlyMatchedRows": 244,
+    "rowShift-2": 0,
+    "rowShift2": 0,
+    "rowsWithKnownId": 395,
+    "rowsWithShape": 588,
+    "timeMinus25": 0,
+    "timeMinusOne": 0,
+    "timePlus25": 0,
+    "timePlusOne": 1
+  },
+  "lengths": [
+    [
+      1,
+      1,
+      205
+    ],
+    [
+      2,
+      1,
+      11
+    ],
+    [
+      2,
+      2,
+      25
+    ],
+    [
+      3,
+      3,
+      14
+    ]
+  ],
+  "rangesSHA256": "a7f396910e42aad081e7b23f32188bcdd8e27f0c5cab32f3794fd5ca72183d73"
+}
