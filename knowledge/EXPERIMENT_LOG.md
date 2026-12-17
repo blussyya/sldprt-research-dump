@@ -2188,3 +2188,8 @@ that meet endpoints missed by the corresponding raw spline arrays.
 
 [Named leaf records](evidence/2026-12-17_v0.5-EXP203.md) carry version
 pairs checked against History and timestamps with the high word first.
+
+## EXP-204, 2026-12-17. Alternate child lists in feature nodes
+
+[Three variants](evidence/2026-12-17_v0.5-EXP204.md) recover 1,529
+nodes that the previous parser skipped. The earlier record ends stay fixed.

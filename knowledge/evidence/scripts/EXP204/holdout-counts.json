@@ -1,0 +1,50 @@
+{
+  "byCode": {
+    "9000": {
+      "newBytesAfterId": 119926,
+      "newNodes": 988,
+      "nextU16Control": 0,
+      "noUniqueLayout": 105,
+      "previous": 4457,
+      "previouslyUnresolved": 1093,
+      "shortRefs": 1177,
+      "wideRefs": 0
+    },
+    "10000": {
+      "noUniqueLayout": 43,
+      "previous": 791,
+      "previouslyUnresolved": 43
+    },
+    "11000": {
+      "newBytesAfterId": 17550,
+      "newNodes": 150,
+      "nextU16Control": 0,
+      "noUniqueLayout": 195,
+      "previous": 3264,
+      "previouslyUnresolved": 345,
+      "shortRefs": 0,
+      "wideRefs": 0
+    },
+    "14000": {
+      "noUniqueLayout": 6,
+      "previous": 107,
+      "previouslyUnresolved": 6
+    }
+  },
+  "files": 250,
+  "layouts": {
+    "short": 150,
+    "transitional": 988
+  },
+  "rangesSHA256": "416a36ba0b4782df47ef80b789f937f962fec3f3c6bb423ed49fb476f13bd181",
+  "totals": {
+    "newBytesAfterId": 137476,
+    "newNodes": 1138,
+    "nextU16Control": 0,
+    "noUniqueLayout": 349,
+    "previous": 8619,
+    "previouslyUnresolved": 1487,
+    "shortRefs": 1177,
+    "wideRefs": 0
+  }
+}

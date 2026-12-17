@@ -1,0 +1,129 @@
+{
+  "byCode": {
+    "629": {},
+    "1500": {},
+    "1950": {},
+    "3400": {},
+    "4400": {},
+    "4700": {
+      "noUniqueLayout": 2,
+      "previous": 426,
+      "previouslyUnresolved": 2
+    },
+    "6000": {
+      "previous": 42
+    },
+    "7000": {
+      "newBytesAfterId": 1815,
+      "newNodes": 15,
+      "nextU16Control": 0,
+      "noUniqueLayout": 32,
+      "previous": 249,
+      "previouslyUnresolved": 47,
+      "shortRefs": 15,
+      "wideRefs": 0
+    },
+    "8000": {
+      "newBytesAfterId": 3396,
+      "newNodes": 28,
+      "nextU16Control": 0,
+      "noUniqueLayout": 4,
+      "previous": 100,
+      "previouslyUnresolved": 32,
+      "shortRefs": 26,
+      "wideRefs": 2
+    },
+    "9000": {
+      "newBytesAfterId": 41624,
+      "newNodes": 344,
+      "nextU16Control": 0,
+      "noUniqueLayout": 37,
+      "previous": 1276,
+      "previouslyUnresolved": 381,
+      "shortRefs": 344,
+      "wideRefs": 0
+    },
+    "10000": {
+      "noUniqueLayout": 9,
+      "previous": 184,
+      "previouslyUnresolved": 9
+    },
+    "11000": {
+      "newBytesAfterId": 117,
+      "newNodes": 1,
+      "nextU16Control": 0,
+      "noUniqueLayout": 16,
+      "previous": 473,
+      "previouslyUnresolved": 17,
+      "shortRefs": 0,
+      "wideRefs": 0
+    },
+    "12000": {
+      "noUniqueLayout": 31,
+      "previous": 439,
+      "previouslyUnresolved": 31
+    },
+    "13000": {
+      "newBytesAfterId": 117,
+      "newNodes": 1,
+      "nextU16Control": 0,
+      "noUniqueLayout": 22,
+      "previous": 324,
+      "previouslyUnresolved": 23,
+      "shortRefs": 0,
+      "wideRefs": 0
+    },
+    "14000": {
+      "noUniqueLayout": 17,
+      "previous": 215,
+      "previouslyUnresolved": 17
+    },
+    "15000": {
+      "noUniqueLayout": 70,
+      "previous": 1424,
+      "previouslyUnresolved": 70
+    },
+    "16000": {
+      "newBytesAfterId": 258,
+      "newNodes": 2,
+      "nextU16Control": 0,
+      "noUniqueLayout": 28,
+      "previous": 720,
+      "previouslyUnresolved": 30,
+      "shortRefs": 0,
+      "wideRefs": 2
+    },
+    "17000": {
+      "noUniqueLayout": 34,
+      "previous": 477,
+      "previouslyUnresolved": 34
+    },
+    "18000": {
+      "noUniqueLayout": 43,
+      "previous": 606,
+      "previouslyUnresolved": 43
+    },
+    "19000": {
+      "noUniqueLayout": 17,
+      "previous": 314,
+      "previouslyUnresolved": 17
+    }
+  },
+  "files": 217,
+  "layouts": {
+    "modern": 2,
+    "short": 2,
+    "transitional": 387
+  },
+  "rangesSHA256": "14c5b3570616f30c56e5d2c72e8446d98bab284cab40dbcedd33f6d23b2ccf51",
+  "totals": {
+    "newBytesAfterId": 47327,
+    "newNodes": 391,
+    "nextU16Control": 0,
+    "noUniqueLayout": 362,
+    "previous": 7269,
+    "previouslyUnresolved": 753,
+    "shortRefs": 385,
+    "wideRefs": 4
+  }
+}
