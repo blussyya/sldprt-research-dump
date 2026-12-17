@@ -1,0 +1,72 @@
+{
+  "byCode": {
+    "4400": {
+      "documentNamesAndIdentities": 2,
+      "unknownBeforeConfigBytes": 48
+    },
+    "4700": {
+      "documentNamesAndIdentities": 7,
+      "unknownBeforeConfigBytes": 168
+    },
+    "5000": {
+      "documentNamesAndIdentities": 52,
+      "unknownBeforeConfigBytes": 1248
+    },
+    "6000": {
+      "documentNamesAndIdentities": 30,
+      "unknownBeforeConfigBytes": 720
+    },
+    "7000": {
+      "documentNamesAndIdentities": 38,
+      "unknownBeforeConfigBytes": 912
+    },
+    "8000": {
+      "documentNamesAndIdentities": 10,
+      "unknownBeforeConfigBytes": 240
+    },
+    "9000": {
+      "documentNamesAndIdentities": 75,
+      "unknownBeforeConfigBytes": 2136
+    },
+    "10000": {
+      "documentNamesAndIdentities": 49,
+      "unknownBeforeConfigBytes": 1568
+    },
+    "11000": {
+      "documentNamesAndIdentities": 90,
+      "unknownBeforeConfigBytes": 2880
+    },
+    "12000": {
+      "documentNamesAndIdentities": 12,
+      "unknownBeforeConfigBytes": 384
+    },
+    "13000": {
+      "documentNamesAndIdentities": 39,
+      "unknownBeforeConfigBytes": 1452
+    },
+    "14000": {
+      "documentNamesAndIdentities": 8,
+      "unknownBeforeConfigBytes": 296
+    },
+    "15000": {
+      "documentNamesAndIdentities": 8,
+      "unknownBeforeConfigBytes": 296
+    },
+    "16000": {
+      "documentNamesAndIdentities": 2,
+      "unknownBeforeConfigBytes": 74
+    }
+  },
+  "counts": {
+    "direct": 293,
+    "expanded": 129,
+    "laterClassRemovedAmbiguity": 42,
+    "literalFeatureDocumentHandles": 443,
+    "matchedConfigurationAndFeature": 422,
+    "missingOrAmbiguousConfigurationAndFeature": 21,
+    "shiftedConfigurationMatches": 0,
+    "shiftedIdentityMatches": 0,
+    "twoHandleStrings": 443
+  },
+  "rangesSHA256": "21ab9703a5f5f021f9a5a35fcc05beadd0ffb166c123418d4f92be78bff38ad4"
+}
