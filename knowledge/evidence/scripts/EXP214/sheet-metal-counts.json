@@ -1,0 +1,77 @@
+{
+  "bySaveCode": {
+    "16000": {
+      "declarations": 25,
+      "read": 25
+    }
+  },
+  "circles": {
+    "15/1": {
+      "checked": 4,
+      "matchesDiameter": 0,
+      "matchesRadius": 0
+    },
+    "3/1": {
+      "checked": 1,
+      "matchesDiameter": 0,
+      "matchesRadius": 0
+    }
+  },
+  "counts": {
+    "sgAnglDim": {
+      "declarations": 2,
+      "read": 2
+    },
+    "sgCircleDim": {
+      "comparable1": 5,
+      "declarations": 5,
+      "matches1": 0,
+      "read": 5
+    },
+    "sgLLDist": {
+      "comparable1": 4,
+      "declarations": 4,
+      "matches1": 1,
+      "read": 4
+    },
+    "sgPntLineDist": {
+      "comparable1": 5,
+      "declarations": 5,
+      "matches1": 0,
+      "read": 5
+    },
+    "sgPntPntDist": {
+      "comparable1": 5,
+      "declarations": 5,
+      "matches1": 1,
+      "read": 5
+    },
+    "sgPntPntHorDist": {
+      "comparable0": 1,
+      "comparable1": 2,
+      "declarations": 3,
+      "matches0": 1,
+      "matches1": 0,
+      "read": 3
+    },
+    "sgPntPntVertDist": {
+      "comparable0": 1,
+      "declarations": 1,
+      "matches0": 1,
+      "read": 1
+    }
+  },
+  "errors": [],
+  "rangesSHA256": "811c0e2fafc7743b925f5d7be194c820f4983b83d28733f685d2b45ea3b8b956",
+  "repeats": {
+    "sgLLDist": {
+      "pair10": 4,
+      "pairsMatch10:01": 3,
+      "pairsMatch10:11": 1
+    },
+    "sgPntLineDist": {
+      "pair10": 4,
+      "pairsMatch10:01": 4
+    }
+  }
+}

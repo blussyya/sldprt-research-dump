@@ -1,0 +1,122 @@
+{
+  "bySaveCode": {
+    "9000": {
+      "declarations": 506,
+      "read": 506
+    },
+    "10000": {
+      "declarations": 80,
+      "read": 80
+    },
+    "11000": {
+      "declarations": 289,
+      "read": 289
+    },
+    "14000": {
+      "declarations": 11,
+      "read": 11
+    }
+  },
+  "circles": {
+    "15/0": {
+      "checked": 1,
+      "matchesDiameter": 1,
+      "matchesRadius": 0
+    },
+    "15/1": {
+      "checked": 197,
+      "matchesDiameter": 0,
+      "matchesRadius": 0
+    },
+    "3/0": {
+      "checked": 3,
+      "matchesDiameter": 0,
+      "matchesRadius": 3
+    },
+    "3/1": {
+      "checked": 37,
+      "matchesDiameter": 0,
+      "matchesRadius": 3
+    }
+  },
+  "counts": {
+    "sgAnglDim": {
+      "declarations": 49,
+      "read": 49
+    },
+    "sgCircleDim": {
+      "comparable0": 4,
+      "comparable1": 234,
+      "declarations": 248,
+      "matches0": 4,
+      "matches1": 3,
+      "read": 248
+    },
+    "sgLLDist": {
+      "comparable1": 24,
+      "declarations": 35,
+      "matches1": 8,
+      "read": 35
+    },
+    "sgPntLineDist": {
+      "comparable1": 248,
+      "declarations": 250,
+      "matches1": 2,
+      "read": 250
+    },
+    "sgPntPntDist": {
+      "comparable1": 248,
+      "declarations": 250,
+      "matches1": 2,
+      "read": 250
+    },
+    "sgPntPntHorDist": {
+      "comparable0": 6,
+      "comparable1": 35,
+      "declarations": 42,
+      "matches0": 6,
+      "matches1": 0,
+      "read": 42
+    },
+    "sgPntPntVertDist": {
+      "comparable0": 4,
+      "comparable1": 7,
+      "declarations": 12,
+      "matches0": 4,
+      "matches1": 2,
+      "read": 12
+    }
+  },
+  "errors": [],
+  "rangesSHA256": "af6db87a4c5af06aa5255f090c9a2b9d653618ecff8b4d97540fef3fb552f35f",
+  "repeats": {
+    "sgLLDist": {
+      "pair10": 14,
+      "pair11": 1,
+      "pairsMatch10:01": 14,
+      "pairsMatch11:00": 1
+    },
+    "sgPntLineDist": {
+      "pair10": 96,
+      "pair11": 2,
+      "pairsMatch10:01": 95,
+      "pairsMatch10:11": 1,
+      "pairsMatch11:00": 1,
+      "pairsMatch11:01": 1
+    },
+    "sgPntPntDist": {
+      "pair10": 94,
+      "pairsMatch10:01": 94
+    },
+    "sgPntPntHorDist": {
+      "pair10": 9,
+      "pair11": 9,
+      "pairsMatch10:00": 9,
+      "pairsMatch11:00": 9
+    },
+    "sgPntPntVertDist": {
+      "pair10": 1,
+      "pairsMatch10:01": 1
+    }
+  }
+}
