@@ -101,6 +101,10 @@ two in 16. The duplicate contour and geometry for 56 unmatched boxes remain open
 [EXP-723](evidence/2026-12-17_v0.5-EXP723.md) reads ten paired angular records in the other five
 sketches and reaches their contour boxes. Eight values match the supplementary line angle.
 Both records in `2e72e8a6` request an absent local line slot. Keep that geometry unassigned.
+[EXP-724](evidence/2026-12-17_v0.5-EXP724.md) reaches the indexed profile owner in all 173 parts.
+Its matrix and translation repeat the hidden plane numerically, but the signed-zero bits differ.
+The chooser copies 285 boxes; selector 100001 reverses the two saved contours in 57 checked parts.
+After the exact owner words the following profile payload still requires a checked reader.
 
 These results do not verify conversion without a display mesh on arbitrary parts. Use existing same-configuration SolidWorks exports first. STEP can test solid geometry, but it cannot establish the sequence of SolidWorks' display triangles. No assembly results are included.
 
