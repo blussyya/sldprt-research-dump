@@ -2151,3 +2151,8 @@ inside named records.
 
 [Two sets of parts](evidence/2026-12-17_v0.5-EXP196.md) contain matching
 bend-line arrays with different point-use words. All other bytes agree.
+
+## EXP-197, 2026-12-17. Ellipse arcs with external objects
+
+[Six skipped lists](evidence/2026-12-17_v0.5-EXP197.md) read once the
+external objects' variable lengths count toward the ellipse stride.
