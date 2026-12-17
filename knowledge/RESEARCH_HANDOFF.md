@@ -119,8 +119,10 @@ IDs that select different lines fail geometrically. [EXP-730](evidence/2026-12-1
 narrows all 61 remaining P8 cases to one native face and state by their four FIN neighbors.
 [EXP-731](evidence/2026-12-17_v0.5-EXP731.md) reads 13 hidden support objects in each of 173
 planes, with an extra class index in the literal form. This gives 1,660 direct grouped chooser
-references without adjusting indices. The four derived-name continuations and the next
-enclosing archive objects remain open.
+references without adjusting indices. [EXP-732](evidence/2026-12-17_v0.5-EXP732.md)
+reads the additional 40 references in the four derived names and reaches the next indexed
+sketch in 169 parts. The four derived cases still stop after the grouped names. The containing
+archive and the rest of the original-corpus ranges remain open.
 [EXP-728](evidence/2026-12-17_v0.5-EXP728.md) adds the 260 outside bytes of
 20 verified literal ICE declarations to the original atlas. Its body and geometry labels
 are unchanged.

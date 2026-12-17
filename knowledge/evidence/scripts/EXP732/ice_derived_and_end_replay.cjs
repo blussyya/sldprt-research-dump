@@ -1,0 +1,273 @@
+'use strict';
+const fs=require('node:fs');
+const {createRequire}=require('node:module');
+const vm=require('node:vm');
+const path=require.resolve('../EXP729/ice_side_name_replay.cjs');
+let source=fs.readFileSync(path,'utf8');
+const start=source.indexOf('const reader=');
+const end=source.indexOf('\nconst scope=',start);
+if(start<0||end<0)throw Error('ICE chooser reader boundaries');
+const checked=String.raw`
+READ['@observedIceScope']=(r,o)=>{
+ const start=r.p;
+ o.comp=r.objectAs('@comp','ICE scope component');
+ if(o.comp?.class!=='@comp'||o.comp.kind!==101||o.comp.kind2!==101)
+  throw Error('ICE scope component shape at '+start);
+ const p=r.p;
+ const tags=[];
+ for(let j=0;j<48;j+=2){
+  const at=p+j,t=r.b.readUInt16LE(at);
+  let n=t>=0x8000?r.classes.get(t&0x7fff)?.name??r.pre[t&0x7fff]:r.objects.get(t)?.class;
+  if(t===65535&&r.b.readUInt16LE(at+2)===1&&r.b.readUInt16LE(at+4)<64)
+   n=r.b.subarray(at+6,at+6+r.b.readUInt16LE(at+4)).toString('ascii');
+  if(n)tags.push([j,n,t]);
+ }
+ r.edgeEnds.push(['iceScopePrefix',r.currDigest.slice(0,8),r.saveCode,o.at,start,p,
+      r.iceBodyProof?.node?.id??null,tags,r.b.subarray(p,p+44).toString('hex'),
+      r.iceBodyProof?.h1??null,r.next,r.start]);
+ r.scopeFaceMode=true;
+ try{o.face=r.object('ICE scoped face');}finally{r.scopeFaceMode=false;}
+ if(o.face?.class!=='@shortChooserFace')throw Error('unchecked ICE scoped face class at '+p);
+ r.edgeEnds.push(['iceScopeBodyEnd',r.currDigest.slice(0,8),r.saveCode,o.at,r.p,o.face.at,
+                 r.b.subarray(r.p,r.p+52).toString('hex')]);
+};
+
+const selectorChooser=READ.moPerBodyChooserData_c;
+READ.moPerBodyChooserData_c=(r,o)=>{
+ if(!r.iceBodyProof)return selectorChooser(r,o);
+ r.iceSelectingBody=true;
+ try{selectorChooser(r,o);}finally{r.iceSelectingBody=false;}
+};
+const scopeFirstName=READ['@shortChooserFirst'];
+READ['@shortChooserFirst']=(r,o)=>{
+ if(!r.iceSelectingBody)return scopeFirstName(r,o);
+ const a=r.p;
+ r.expect(0,r.u16(),'ICE chooser name context');
+ o.frame=r.objectAs('@shortChooserLink','chooser feature link');
+ if(o.frame?.class!=='@shortChooserLink')throw Error('ICE chooser feature link at '+a);
+ o.ordinal=r.u32();
+ o.trailer=r.u32();
+ if(o.trailer!==0&&o.trailer!==0xffffffff)throw Error('ICE chooser name trailer at '+r.p);
+ r.edgeEnds.push(['iceChooserLongName',r.currDigest.slice(0,8),r.saveCode,o.at,r.p,
+     o.frame.id,o.frame.second,o.ordinal,o.trailer]);
+};
+
+const oldPlaneData=READ.moFaceRefPlnData_c;
+READ.moFaceRefPlnData_c=(r,o)=>{
+ const before=r.next;
+ oldPlaneData(r,o);
+ if(!r.vertexTail||process.env.HIDDEN_PLANE_FACE!=='1'||o.ref?.class||r.next!==before||
+     ![9000,11000].includes(r.saveCode))return;
+ const end=r.p,site=o.at+235+Number(process.env.HIDDEN_FACE_SHIFT??0);
+ if(end-o.at!==461)return;
+ const t=r.b.readUInt16LE(site);
+ const comp=(t&0x8000)&&t!==0xffff?(r.classes.get(t&0x7fff)?.name??r.pre[t&0x7fff]):null;
+ const def=Buffer.from('ffff01000c006d6f436f6d70466163655f63','hex');
+ if(t===0xffff?!r.b.subarray(site,site+def.length).equals(def):
+     (!(t&0x8000)||(comp&&comp!=='moCompFace_c')||(!comp&&(t&0x7fff)>=r.start)))
+  throw Error('hidden plane component tag at '+site);
+ r.p=site;
+ r.hiddenPlaneProbe=true;
+ try{o.ref=r.objectAs('moCompFace_c','hidden plane support component');}
+ finally{r.hiddenPlaneProbe=false;}
+ if(o.ref?.class!=='moCompFace_c'||r.p>end+44||r.p<end-40)
+  throw Error('hidden support component end at '+r.p);
+ r.edgeEnds.push(['hiddenTypedPlaneSupport',r.currDigest.slice(0,8),r.saveCode,o.at,site,r.p,end,
+   t,before,r.next,o.ref.index,o.ref.face?.index,o.ref.face?.names??null]);
+ r.p=end;
+};
+const oldCompFace=READ.moCompFace_c;
+READ.moCompFace_c=(r,o)=>{
+ if(!r.hiddenPlaneProbe)return oldCompFace(r,o);
+ o.comp=r.objectAs('@comp','hidden support component data');
+ if(o.comp?.class!=='@comp'||o.comp.kind!==101||o.comp.kind2!==101)
+  throw Error('hidden plane component data at '+r.p);
+ r.expect(0,r.u8(),'hidden support component separator');
+ r.scopeFaceMode=true;
+ try{o.face=r.object('hidden support face');}finally{r.scopeFaceMode=false;}
+ if(o.face?.class!=='@shortChooserFace'||o.face.names?.length!==5)
+  throw Error('hidden plane support face names at '+r.p);
+ if(r.object('hidden support additional face')!==null)
+  throw Error('hidden support additional face is not null at '+r.p);
+};
+const originalScopeFace=READ['@shortChooserFace'];
+READ['@shortChooserFace']=(r,o)=>{
+ if(!r.scopeFaceMode&&!r.iceSelectingBody)return originalScopeFace(r,o);
+ const a=r.p,h=r.bytes(38);
+ if(h.readUInt32LE(0)!==1||h.readUInt32LE(4)!==0||h.readUInt32LE(8)!==6||!h.subarray(20,36).equals(S))
+  throw Error('ICE scoped face prefix at '+a);
+ if(r.iceSelectingBody&&r.repChains&&process.env.ICE_GROUP_REFS==='1'){
+
+  const p=r.p;
+  r.edgeEnds.push(['iceChooserGroupPrefix',r.currDigest.slice(0,8),r.saveCode,o.at,h.readUInt32LE(16),
+    h.subarray(0,20).toString('hex'),p,r.next]);
+  const names=[],chains=[];
+  const next=r.next;
+  let done=false;
+  for(let j=0;j<8&&!done;j++){
+   const chain=[];
+   for(let k=0;k<20;k++){
+    const a=r.p,q=r.object('ICE group name reference');
+    if(q===null)break;
+    const ref=r.objects.get(q?.ref);
+    const near=[-2,-1,0,1,2].map(j=>{
+      const t=(q?.ref??0)+j,v=r.objects.get(t);
+      return [j,v?.class??r.classes.get(t)?.name??null,v?.at??null,v?.frame?.id??v?.id??null,v?.ordinal??null];
+    });
+    r.edgeEnds.push(['iceGroupRawReference',r.currDigest.slice(0,8),r.saveCode,a,q?.ref??null,near,next]);
+    if(!['@shortChooserFirst','@shortChooserNext','moFromSktEnt3IntSurfIdRep_c','moEndFace3IntSurfIdRep_c'].includes(ref?.class)||!q?.ref||q.ref>=r.next)
+     throw Error('ICE group reference absent from archive at '+a);
+    const row=[a,q.ref,ref.at,ref.class,ref.frame?.id??ref.fr?.id??ref.fr?.feature??ref.id??null,ref.ordinal??ref.ints?.[0]??null,ref.trailer??null];
+    chain.push(row);names.push(row);
+    if(k===19)throw Error('ICE group name list too long at '+a);
+   }
+   if(!chain.length){done=true;break;}
+   chains.push(chain.length);
+  }
+  if(!done||!chains.length)throw Error('ICE group has no verified chain at '+p);
+  r.expect(next,r.next,'ICE group reference allocation counter');
+  const end=r.p,width=r.saveCode===9000?6:10;
+  if(r.bytes(width).some(Boolean))throw Error('ICE group name trailing zeros at '+end);
+  o.references=names;
+  const group=r.iceBodyProof.nameGroupIndex??0;
+  const expected=r.iceBodyProof.nameGroups?.[group];
+  if(!expected||names.length!==expected[1].length||names.some((e,j)=>e[1]!==expected[1][j]))
+   throw Error('ICE group references differ from earlier names at '+p);
+  r.iceBodyProof.nameGroupIndex=group+1;
+  r.edgeEnds.push(['iceChooserGroupRefs',r.currDigest.slice(0,8),r.saveCode,o.at,p,end,r.p,names,
+      r.iceBodyProof?.id??null,h.readUInt32LE(16),r.next,chains,expected[0]]);
+  return;
+ }
+ if(r.iceSelectingBody){
+  const p=r.p,t=r.b.readUInt16LE(p),kind=r.classes.get(t&0x7fff)?.name??r.pre[t&0x7fff]??null;
+  const checked=['moFromSktEnt3IntSurfIdRep_c','@shortChooserFirst','@shortChooserNext'];
+  const q=checked.includes(kind)?r.object('ICE chooser face name'):
+    r.objectAs('@shortChooserFirst','ICE chooser face name');
+  const qend=r.p;
+  if(q?.class==='@shortChooserFirst'&&q.trailer===0xffffffff)r.expect(0,r.u32(),'ICE side chooser name separator');
+  const sub=[];
+  for(let j=0;j<16;j++){
+   const p=r.p,t=r.b.readUInt16LE(p),kind=r.classes.get(t&0x7fff)?.name??r.pre[t&0x7fff]??null;
+   if(!(t&0x8000)||!['@shortChooserFirst','@shortChooserNext','moFromSktEnt3IntSurfIdRep_c','moEndFace3IntSurfIdRep_c'].includes(kind))break;
+   const next=r.object('ICE chooser surrounding face name');
+   if(next?.class==='@shortChooserFirst'&&next.trailer===0xffffffff)
+    r.expect(0,r.u32(),'ICE signed surrounding name separator');
+   sub.push([p,r.p,next?.class??null,next?.frame?.id??next?.fr?.id??next?.fr?.feature??null,
+      next?.frame?.second??next?.fr?.second??next?.fr?.stamp??null,next?.ordinal??null,next?.ints??null,next?.trailer??null]);
+  }
+  r.edgeEnds.push(['iceActualChooserName',r.currDigest.slice(0,8),r.saveCode,o.at,p,qend,r.p,
+                    q?.class??null,q?.frame?.id??q?.fr?.id??q?.fr?.feature??null,
+                    q?.frame?.second??q?.fr?.second??q?.fr?.stamp??null,
+                    q?.ordinal??null,q?.trailer??null,q?.ints??null,q?.child?.class??null,
+                    r.b.subarray(r.p,r.p+52).toString('hex'),r.iceBodyProof?.node?.id??null,sub]);
+  if(q?.class==='moFromSktEnt3IntSurfIdRep_c'){
+   if(process.env.ICE_DERIVED_CHOOSER!=='1')
+    throw Error('unchecked derived ICE chooser continuation at '+r.p);
+   if(!q.ints||q.ints[1]!==-1||q.ints[2]!==0||!sub.length)
+    throw Error('unsupported derived ICE chooser frame at '+p);
+  }
+  const width=r.saveCode===9000?10:14;
+  if(r.bytes(width).some(Boolean))throw Error('unchecked ICE chooser face zero trailer at '+r.p);
+  const refClasses=new Set(['@shortChooserFirst','@shortChooserNext','moFromSktEnt3IntSurfIdRep_c','moEndFace3IntSurfIdRep_c']);
+  const flatten=(name,seen=new Set())=>{
+   const row=name?.ref?r.objects.get(name.ref):name;
+   if(!row?.index||!refClasses.has(row.class)||seen.has(row.index))
+    throw Error('unverified chooser naming child at '+p);
+   seen.add(row.index);
+   return row.child?[row.index,...flatten(row.child,seen)]:[row.index];
+  };
+  const refs=[q,...sub.map(v=>[...r.objects.values()].find(t=>t.at===v[0]))].flatMap(v=>flatten(v));
+  r.edgeEnds.push(['iceChooserFaceIndices',r.currDigest.slice(0,8),r.saveCode,o.at,
+    h.readUInt32LE(16),h.subarray(0,20).toString('hex'),refs,r.p,this?.next??r.next]);
+  o.faceNames=[q,sub];
+  if(r.iceBodyProof&&r.iceSelectingBody){
+   r.iceBodyProof.nameGroups??=[];
+   r.iceBodyProof.nameGroups.push([o.at,refs]);
+  }
+  r.edgeEnds.push(['iceChooserFaceEnd',r.currDigest.slice(0,8),r.saveCode,o.at,r.p,width,
+                   r.b.readUInt16LE(r.p),h.readUInt32LE(16)]);
+  return;
+ }
+ o.names=[];
+ for(let j=0;j<10;j++){
+  const p=r.p,tag=r.b.readUInt16LE(p),k=r.classes.get(tag&0x7fff)?.name??r.pre[tag&0x7fff]??null;
+  let q;
+  if(r.iceSelectingBody&&j<2){
+   q=r.objectAs(j===0?'@shortChooserFirst':'@shortChooserNext','ICE chooser seeded name role');
+  }else{
+   if(!(tag&0x8000)||!['@shortChooserFirst','@shortChooserNext'].includes(k))break;
+   q=r.object('ICE scope face name');
+  }
+  if(r.iceSelectingBody)r.edgeEnds.push(['iceChooserNameRow',r.currDigest.slice(0,8),r.saveCode,o.at,p,r.p,j,
+   q?.class??null,q?.ref??null,q?.frame?.id??null,q?.frame?.second??null,q?.ordinal??null,q?.trailer??null]);
+  if(!Number.isInteger(q?.frame?.id))throw Error('ICE face name link at '+p);
+  o.names.push([p,r.p,q.class,q.frame.id,q.frame.second,q.ordinal,r.b.readUInt16LE(p+6),q.trailer??null]);
+ }
+ if(!o.names.length)throw Error('ICE scope face without names at '+a);
+ const end=r.p;
+ r.edgeEnds.push([r.scopeFaceMode?'iceScopeFaceNames':'iceChosenFaceNames',r.currDigest.slice(0,8),r.saveCode,o.at,a,end,o.names,
+                 r.b.subarray(end,end+52).toString('hex'),r.next,h.readUInt32LE(16)]);
+ if(r.iceSelectingBody&&process.env.ICE_NEXT_TEST==='1')throw Error('observed all typed ICE chooser names at '+r.p);
+ const n=r.saveCode===9000?10:14;
+ if(r.bytes(n).some(Boolean))throw Error('ICE scope face end differs at '+r.p);
+};
+
+
+const oldFromObject=Reader.prototype.object;
+Reader.prototype.object=function(where){
+ if(where!=='from end spec'||!this.iceBodyProof||this.saveCode!==9000||
+    process.env.ICE_FROM_WIDTH!=='1')
+  return oldFromObject.call(this,where);
+ const o=this.iceBodyProof,old=this.p,site=old-4+Number(process.env.ICE_FROM_SHIFT??0);
+ const tag=this.b.readUInt16LE(site),short=tag&0x7fff;
+ const type=tag>=0x8000&&tag!==0xffff?(this.classes.get(short)?.name??this.pre[short]):null;
+ if(type!=='moFromEndSpec_c'||this.b.readUInt16LE(old)!==0||o.x8?.length!==16)
+  throw Error('unverified preceding ICE from-end form at '+site);
+ const first=this.next;
+ o.x8=o.x8.slice(0,8);
+ this.p=site;
+ const v=oldFromObject.call(this,where);
+ if(v?.class!=='moFromEndSpec_c'||this.p!==site+34||this.next!==first+1)
+  throw Error('incorrect ICE from-end object at '+site);
+ this.edgeEnds.push(['iceTrueFromEnd',this.currDigest.slice(0,8),this.saveCode,o.at,old,site,this.p,
+  first,v.index,this.b.subarray(site+2,this.p).every(x=>x===0)]);
+ return v;
+};
+const previousICE=READ.moICE_c;
+READ.moICE_c=(r,o)=>{
+ if(!r.lastTypedProfile||r.lastTypedProfile[3]!==o.at){
+  if(previousICE)return previousICE(r,o);
+  throw Error('ICE outside the checked typed profile header at '+o.at);
+ }
+ if(process.env.ICE_BODY_TEST==='1'){
+  r.iceBodyProof=o;
+  try{previousICE(r,o);}
+  catch(e){
+   r.edgeEnds.push(['iceBodyStop',r.currDigest.slice(0,8),r.saveCode,o.at,r.p,e.message.split(' at ')[0],
+     Object.keys(o),o.node?.id??null,o.scope?.length??null,r.next]);
+   throw e;
+  }finally{r.iceBodyProof=null;}
+  r.edgeEnds.push(['iceBodyClosed',r.currDigest.slice(0,8),r.saveCode,o.at,r.p,o.node?.id??null,
+    o.scope?.length??null,o.spec?.class??null,o.from?.class??null,r.next]);
+  return;
+ }
+ const start=r.p;
+ const frame=r.object('ICE feature node');
+ if(frame?.class!=='@node'||!frame.id||frame.id===0xffffffff)
+   throw Error('ICE does not have the checked feature node at '+start);
+ o.node=frame;
+ const p=r.p;
+ const tags=[];
+ for(let j=0;j<62;j+=2){
+   const w=r.b.readUInt16LE(p+j);
+   const k=w<0x8000?r.objects.get(w)?.class:r.classes.get(w&0x7fff)?.name??r.pre[w&0x7fff];
+   if(k)tags.push([j,k,w]);
+ }
+ r.edgeEnds.push(['iceNodeRead',r.currDigest.slice(0,8),r.saveCode,o.at,start,frame.at,p,
+  frame.id,frame.created?.version??null,frame.children?.map(x=>[x?.class??null,x?.ref??null])??null,
+  r.lastTypedProfile,tags,r.next]);
+ throw Error('diagnostic checked ICE node ends at '+p);
+};
+`;
+source=source.slice(0,start)+'const reader='+JSON.stringify(checked)+';'+source.slice(end);
+vm.compileFunction(source,['require'])(createRequire(path));
