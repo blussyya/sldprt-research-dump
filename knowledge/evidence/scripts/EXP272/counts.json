@@ -1,0 +1,61 @@
+{
+  "byCode": {
+    "7000": {
+      "compared": 8,
+      "points": 104,
+      "tailAtHalfPlusOne": 8
+    },
+    "12000": {
+      "compared": 4,
+      "points": 30,
+      "tailAtHalfPlusOne": 0
+    },
+    "14000": {
+      "compared": 2,
+      "points": 16,
+      "tailAtHalfPlusOne": 0
+    },
+    "18000": {
+      "compared": 3,
+      "points": 6,
+      "tailAtHalfPlusOne": 3
+    }
+  },
+  "counts": {
+    "bend": {
+      "arcIdWordNextAfterMax": 17,
+      "compared": 17,
+      "counter42BytesAfterEmptyCString": 17,
+      "halfPlusOneInMismatchArrays": 7,
+      "lineIdWordNextAfterMax": 16,
+      "mismatchArrays": 13,
+      "pointIdWordNextAfterMax": 17,
+      "sameWordAtEveryPoint": 9,
+      "shiftedTailAtHalfPlusOne": 0,
+      "tailAtHalfActiveAndFlaggedPlusOne": 4,
+      "tailAtHalfActiveUsesPlusOne": 4,
+      "tailAtHalfPlusOne": 11
+    },
+    "other": {
+      "compared": 448,
+      "shiftedTailAtHalfPlusOne": 20,
+      "skippedOtherTail": 768,
+      "tailAtHalfPlusOne": 21
+    }
+  },
+  "pairs": [
+    [
+      "86514282",
+      9,
+      489580,
+      506632,
+      1768,
+      1776,
+      933,
+      937,
+      96,
+      96
+    ]
+  ],
+  "rangesSHA256": "dfeb5a2f0d5c056db4830e674560b072f0306e7c517e78f012da974fdd31e43d"
+}

@@ -1,0 +1,46 @@
+{
+  "byCode": {
+    "16000": {
+      "compared": 19,
+      "points": 152,
+      "tailAtHalfPlusOne": 19
+    }
+  },
+  "counts": {
+    "bend": {
+      "arcIdWordNextAfterMax": 19,
+      "compared": 19,
+      "counter42BytesAfterEmptyCString": 19,
+      "halfPlusOneInMismatchArrays": 16,
+      "lineIdWordNextAfterMax": 19,
+      "mismatchArrays": 16,
+      "pointIdWordNextAfterMax": 19,
+      "sameWordAtEveryPoint": 7,
+      "shiftedTailAtHalfPlusOne": 0,
+      "tailAtHalfActiveAndFlaggedPlusOne": 3,
+      "tailAtHalfActiveUsesPlusOne": 3,
+      "tailAtHalfPlusOne": 19
+    },
+    "other": {
+      "compared": 17,
+      "shiftedTailAtHalfPlusOne": 0,
+      "skippedOtherTail": 37,
+      "tailAtHalfPlusOne": 0
+    }
+  },
+  "pairs": [
+    [
+      "16cf9b74",
+      9,
+      288741,
+      302035,
+      16,
+      24,
+      9,
+      13,
+      0,
+      0
+    ]
+  ],
+  "rangesSHA256": "ace1218254aa992291b30bb655c1aba7a235940672a8f5c334ae2723d38da8f6"
+}
