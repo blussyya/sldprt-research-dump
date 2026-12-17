@@ -1,0 +1,39 @@
+{
+  "counts": {
+    "allFFLastFourBeforeName": 736,
+    "distinctIdAndSecondPairs": 2,
+    "locatedBytes": 58960,
+    "parts": 217,
+    "rows": 737,
+    "secondWordBeforeEveryNode": 737,
+    "secondWordMatchesFeatureCreation": 0,
+    "secondWordMatchesHistory": 0,
+    "secondWordMatchesNode": 0,
+    "shiftedIdMatches": 0
+  },
+  "rangesSHA256": "3a7e0fad5a13cf916f7c22ff565b18065ae2633a22c4d271a612a47ad9e44b04",
+  "signatureOccurrences": {
+    "CMgr": 1,
+    "Config-N-ModelHeader": 1,
+    "Config-N-ResolvedFeatures": 737,
+    "Header2": 1
+  },
+  "splitRuns": [
+    [
+      "50af9019",
+      10,
+      40,
+      368,
+      [
+        126179,
+        169235,
+        170703,
+        213568
+      ],
+      116,
+      368,
+      89,
+      89
+    ]
+  ]
+}
