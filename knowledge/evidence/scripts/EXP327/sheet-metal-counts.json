@@ -1,0 +1,80 @@
+{
+  "byCode": {
+    "16000": {
+      "compact": 34,
+      "confirmedBodies": 66,
+      "extended": 32,
+      "literalClass": 20,
+      "locatedBodyBytes": 44716,
+      "prefixes": 66,
+      "sameRGB": 54,
+      "shiftedName": 0,
+      "shiftedPrefix": 0
+    }
+  },
+  "byFamily": {
+    "CMgr": {
+      "compact": 10,
+      "confirmedBodies": 18,
+      "extended": 8,
+      "literalClass": 5,
+      "locatedBodyBytes": 12090,
+      "prefixes": 18,
+      "sameRGB": 15,
+      "shiftedName": 0,
+      "shiftedPrefix": 0
+    },
+    "Config-N": {
+      "compact": 5,
+      "confirmedBodies": 13,
+      "extended": 8,
+      "literalClass": 5,
+      "locatedBodyBytes": 9623,
+      "prefixes": 13,
+      "sameRGB": 10,
+      "shiftedName": 0,
+      "shiftedPrefix": 0
+    },
+    "DisplayLists": {
+      "compact": 14,
+      "confirmedBodies": 22,
+      "extended": 8,
+      "literalClass": 5,
+      "locatedBodyBytes": 13710,
+      "prefixes": 22,
+      "sameRGB": 19,
+      "shiftedName": 0,
+      "shiftedPrefix": 0
+    },
+    "VisualStates": {
+      "compact": 5,
+      "confirmedBodies": 13,
+      "extended": 8,
+      "literalClass": 5,
+      "locatedBodyBytes": 9293,
+      "prefixes": 13,
+      "sameRGB": 10,
+      "shiftedName": 0,
+      "shiftedPrefix": 0
+    }
+  },
+  "crossArchiveChecks": {
+    "bodiesInAllFourFamilies": 5,
+    "bodiesInMultipleFamilies": 22,
+    "distinctBodies": 23,
+    "files": 5,
+    "instancesInMultipleFamilies": 65
+  },
+  "rangesSHA256": "27da1a0c546142d81253dc527789a26e6111d389f9501d331268c521f485336d",
+  "totals": {
+    "compact": 34,
+    "confirmedBodies": 66,
+    "extended": 32,
+    "literalClass": 20,
+    "locatedBodyBytes": 44716,
+    "prefixes": 66,
+    "sameRGB": 54,
+    "shiftedName": 0,
+    "shiftedPrefix": 0
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "byCode": {
+    "9000": {
+      "compact": 2211,
+      "confirmedBodies": 3211,
+      "extended": 1000,
+      "literalClass": 596,
+      "locatedBodyBytes": 1935815,
+      "prefixes": 3214,
+      "sameRGB": 3169,
+      "shiftedName": 0,
+      "shiftedPrefix": 0
+    },
+    "10000": {
+      "compact": 183,
+      "confirmedBodies": 183,
+      "literalClass": 92,
+      "locatedBodyBytes": 80125,
+      "prefixes": 183,
+      "sameRGB": 183,
+      "shiftedName": 0,
+      "shiftedPrefix": 0
+    },
+    "11000": {
+      "compact": 1457,
+      "confirmedBodies": 1890,
+      "extended": 433,
+      "literalClass": 300,
+      "locatedBodyBytes": 1032688,
+      "prefixes": 1924,
+      "sameRGB": 1890,
+      "shiftedName": 0,
+      "shiftedPrefix": 0
+    },
+    "14000": {
+      "compact": 21,
+      "confirmedBodies": 21,
+      "literalClass": 12,
+      "locatedBodyBytes": 9219,
+      "prefixes": 22,
+      "sameRGB": 21,
+      "shiftedName": 0,
+      "shiftedPrefix": 0
+    }
+  },
+  "byFamily": {
+    "CMgr": {
+      "compact": 796,
+      "confirmedBodies": 902,
+      "extended": 106,
+      "literalClass": 250,
+      "locatedBodyBytes": 478996,
+      "prefixes": 903,
+      "sameRGB": 888,
+      "shiftedName": 0,
+      "shiftedPrefix": 0
+    },
+    "Config-N": {
+      "compact": 928,
+      "confirmedBodies": 1420,
+      "extended": 492,
+      "literalClass": 250,
+      "locatedBodyBytes": 853234,
+      "prefixes": 1429,
+      "sameRGB": 1410,
+      "shiftedName": 0,
+      "shiftedPrefix": 0
+    },
+    "DisplayLists": {
+      "compact": 1325,
+      "confirmedBodies": 1644,
+      "extended": 319,
+      "literalClass": 250,
+      "locatedBodyBytes": 906118,
+      "prefixes": 1659,
+      "sameRGB": 1642,
+      "shiftedName": 0,
+      "shiftedPrefix": 0
+    },
+    "VisualStates": {
+      "compact": 823,
+      "confirmedBodies": 1339,
+      "extended": 516,
+      "literalClass": 250,
+      "locatedBodyBytes": 819499,
+      "prefixes": 1352,
+      "sameRGB": 1323,
+      "shiftedName": 0,
+      "shiftedPrefix": 0
+    }
+  },
+  "crossArchiveChecks": {
+    "bodiesInAllFourFamilies": 295,
+    "bodiesInMultipleFamilies": 1484,
+    "distinctBodies": 1944,
+    "files": 250,
+    "instancesInMultipleFamilies": 4787
+  },
+  "rangesSHA256": "c946efe1ae0b15d35e7142084374caf60e6aed559744b3c09ff23b9ebb1e6b9f",
+  "totals": {
+    "compact": 3872,
+    "confirmedBodies": 5305,
+    "extended": 1433,
+    "literalClass": 1000,
+    "locatedBodyBytes": 3057847,
+    "prefixes": 5343,
+    "sameRGB": 5263,
+    "shiftedName": 0,
+    "shiftedPrefix": 0
+  }
+}
