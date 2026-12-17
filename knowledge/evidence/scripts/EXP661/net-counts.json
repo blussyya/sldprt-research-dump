@@ -1,0 +1,52 @@
+{
+  "byClass": {
+    "moEndFace3IntSurfIdRep_c": {
+      "forms.null": 4,
+      "targetClass.null": 4,
+      "typedContextObjects": 4,
+      "withOrderedSourceFeature": 4,
+      "withSourceFeature": 4
+    },
+    "moEndFaceSurfIdRep_c": {
+      "forms.null": 5,
+      "targetClass.null": 5,
+      "typedContextObjects": 5,
+      "withOrderedSourceFeature": 5,
+      "withSourceFeature": 5
+    },
+    "moFromSktEnt3IntSurfIdRep_c": {
+      "forms.null": 6,
+      "targetClass.null": 6,
+      "typedContextObjects": 6,
+      "withOrderedSourceFeature": 6,
+      "withSourceFeature": 6
+    },
+    "moFromSktEntSurfIdRep_c": {
+      "forms.null": 11,
+      "targetClass.null": 11,
+      "typedContextObjects": 11,
+      "withOrderedSourceFeature": 11,
+      "withSourceFeature": 11
+    }
+  },
+  "counts": {
+    "archiveStopped": 215,
+    "contextsInPartialArchives": 26,
+    "featureNodesInPartialArchives": 21422,
+    "forms.null": 26,
+    "indexedFeatureNodes": 28279,
+    "indexedStreams": 879,
+    "partialArchives": 664,
+    "partsWithEnclosing": 0,
+    "partsWithNullOrEnclosing": 4,
+    "targetClass.null": 26,
+    "typedContextObjects": 26,
+    "validatedReleases": [
+      13000,
+      14000,
+      15000
+    ],
+    "withOrderedSourceFeature": 26,
+    "withSourceFeature": 26
+  }
+}

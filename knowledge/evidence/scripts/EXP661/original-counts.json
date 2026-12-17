@@ -1,0 +1,105 @@
+{
+  "byClass": {
+    "moCirPatternSurfIdRep2_c": {
+      "forms.null": 4,
+      "targetClass.null": 4,
+      "typedContextObjects": 4,
+      "withOrderedSourceFeature": 4,
+      "withSourceFeature": 4
+    },
+    "moEndFace3IntSurfIdRep_c": {
+      "forms.null": 9,
+      "targetClass.null": 9,
+      "typedContextObjects": 9,
+      "withOrderedSourceFeature": 9,
+      "withSourceFeature": 9
+    },
+    "moEndFaceSurfIdRep_c": {
+      "forms.null": 416,
+      "targetClass.null": 416,
+      "typedContextObjects": 416,
+      "withOrderedSourceFeature": 416,
+      "withSourceFeature": 416
+    },
+    "moFilletSurfIdRep_c": {
+      "contextTargetAgreesWithKeywords": 15,
+      "forms.enclosing": 15,
+      "forms.null": 8,
+      "shiftedExactContext": 0,
+      "sourceIDDiffersFromContextOwner": 0,
+      "targetClass.Chamfer_c": 7,
+      "targetClass.Fillet_c": 8,
+      "targetClass.null": 8,
+      "typedContextObjects": 23,
+      "withOrderedSourceFeature": 23,
+      "withSourceFeature": 23
+    },
+    "moFromSktEnt3IntSurfIdRep_c": {
+      "forms.null": 59,
+      "targetClass.null": 59,
+      "typedContextObjects": 59,
+      "withOrderedSourceFeature": 59,
+      "withSourceFeature": 59
+    },
+    "moFromSktEntSurfIdRep_c": {
+      "forms.null": 933,
+      "targetClass.null": 933,
+      "typedContextObjects": 933,
+      "withOrderedSourceFeature": 933,
+      "withSourceFeature": 933
+    },
+    "moPLineSurfIdRep_c": {
+      "contextTargetAgreesWithKeywords": 8,
+      "forms.enclosing": 8,
+      "forms.null": 4,
+      "shiftedExactContext": 0,
+      "sourceIDDiffersFromContextOwner": 0,
+      "targetClass.moPLine_c": 8,
+      "targetClass.null": 4,
+      "typedContextObjects": 12,
+      "withOrderedSourceFeature": 12,
+      "withSourceFeature": 12
+    },
+    "moSimpleSurfIdRep_c": {
+      "contextTargetAgreesWithKeywords": 2,
+      "forms.enclosing": 2,
+      "forms.null": 7,
+      "shiftedExactContext": 0,
+      "sourceIDDiffersFromContextOwner": 0,
+      "targetClass.moProfileFeature_c": 2,
+      "targetClass.null": 7,
+      "typedContextObjects": 9,
+      "withOrderedSourceFeature": 9,
+      "withSourceFeature": 9
+    }
+  },
+  "counts": {
+    "archiveStopped": 8,
+    "closedArchives": 63,
+    "contextTargetAgreesWithKeywords": 25,
+    "contextsInPartialArchives": 43,
+    "featureNodesInClosedArchives": 1191,
+    "featureNodesInPartialArchives": 6440,
+    "forms.enclosing": 25,
+    "forms.null": 1440,
+    "indexedFeatureNodes": 8022,
+    "indexedStreams": 250,
+    "partialArchives": 179,
+    "partsWithEnclosing": 15,
+    "partsWithNullOrEnclosing": 65,
+    "shiftedExactContext": 0,
+    "sourceIDDiffersFromContextOwner": 0,
+    "targetClass.Chamfer_c": 7,
+    "targetClass.Fillet_c": 8,
+    "targetClass.moPLine_c": 8,
+    "targetClass.moProfileFeature_c": 2,
+    "targetClass.null": 1440,
+    "typedContextObjects": 1465,
+    "validatedReleases": [
+      4700,
+      15000
+    ],
+    "withOrderedSourceFeature": 1465,
+    "withSourceFeature": 1465
+  }
+}
