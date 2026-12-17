@@ -1,0 +1,55 @@
+{
+  "byCode": {
+    "16000": {
+      "adjacentWordEqualsFirstNameId": 5,
+      "bothFeatureNames": 4,
+      "complete": 4,
+      "completeBytes": 1876,
+      "configurationStrings": 44,
+      "emptyInitialStrings": 5,
+      "firstNameInConfigurationHeader": 5,
+      "leadingWordCountsKnownConfigurations": 4,
+      "oneFeatureName": 4,
+      "secondFeatureName": 4,
+      "streamBytes": 5565,
+      "streams": 5,
+      "string7Empty": 4,
+      "timeWordInClockWindow": 5,
+      "timeWordMatchesHistory": 0,
+      "trailerZero": 4,
+      "wholeWalkShift-2": 0,
+      "wholeWalkShift2": 0
+    }
+  },
+  "counts": {
+    "adjacentWordEqualsFirstNameId": 5,
+    "bothFeatureNames": 4,
+    "complete": 4,
+    "completeBytes": 1876,
+    "configurationStrings": 44,
+    "emptyInitialStrings": 5,
+    "firstNameInConfigurationHeader": 5,
+    "leadingWordCountsKnownConfigurations": 4,
+    "oneFeatureName": 4,
+    "secondFeatureName": 4,
+    "streamBytes": 5565,
+    "streams": 5,
+    "string7Empty": 4,
+    "timeWordInClockWindow": 5,
+    "timeWordMatchesHistory": 0,
+    "trailerZero": 4,
+    "wholeWalkShift-2": 0,
+    "wholeWalkShift2": 0
+  },
+  "rangesSHA256": "4e7b317907f727181ede7b03680bf87d24cabbc496b2e61d25b5f4f6a530887f",
+  "rejected": [
+    [
+      "4e624b14",
+      21,
+      16000,
+      3689,
+      4,
+      204
+    ]
+  ]
+}
