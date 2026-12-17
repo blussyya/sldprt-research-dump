@@ -1,0 +1,478 @@
+{
+  "byRelease": {
+    "4700": {
+      "classDeclarations": 136,
+      "classSchema1": 136
+    },
+    "7000": {
+      "classDeclarations": 54,
+      "classSchema1": 54
+    },
+    "8000": {
+      "classDeclarations": 25,
+      "classSchema1": 25
+    },
+    "9000": {
+      "classDeclarations": 519,
+      "classSchema1": 519
+    },
+    "10000": {
+      "classDeclarations": 48,
+      "classSchema1": 48
+    },
+    "11000": {
+      "classDeclarations": 153,
+      "classSchema1": 153
+    },
+    "12000": {
+      "classDeclarations": 296,
+      "classSchema1": 296
+    },
+    "13000": {
+      "classDeclarations": 218,
+      "classSchema1": 218
+    },
+    "14000": {
+      "classDeclarations": 148,
+      "classSchema1": 148
+    },
+    "15000": {
+      "classDeclarations": 1093,
+      "classSchema1": 1093
+    },
+    "16000": {
+      "classDeclarations": 313,
+      "classSchema1": 313
+    },
+    "17000": {
+      "classDeclarations": 372,
+      "classSchema1": 372
+    },
+    "18000": {
+      "classDeclarations": 398,
+      "classSchema1": 398
+    },
+    "19000": {
+      "classDeclarations": 267,
+      "classSchema1": 267
+    }
+  },
+  "classCounts": {
+    "Chamfer_c": 30,
+    "Fillet_c": 73,
+    "VarFillet_c": 2,
+    "mo3DProfileFeature_c": 7,
+    "moAPattern_c": 1,
+    "moAdvHoleWzd_c": 1,
+    "moAttribute_c": 2,
+    "moBaseBody_c": 21,
+    "moBlendCut_c": 1,
+    "moBlend_c": 2,
+    "moBossThin_c": 3,
+    "moBoss_c": 3,
+    "moCirPattern_c": 7,
+    "moCombineBodies_c": 2,
+    "moCommentsFolder_c": 208,
+    "moConfigTableFolder_c": 38,
+    "moCoordSys_c": 1,
+    "moCornerFeat_c": 1,
+    "moCosmeticThread_c": 5,
+    "moCurveFtrFolder_c": 10,
+    "moCurvePattern_c": 1,
+    "moCutListFolder_c": 5,
+    "moCutThin_c": 2,
+    "moCut_c": 9,
+    "moDelFace_c": 3,
+    "moDeleteBody_c": 8,
+    "moDesignTableFeature_c": 22,
+    "moDetailCabinet_c": 208,
+    "moDetailFolder_c": 1,
+    "moDocsFolder_c": 208,
+    "moDome_c": 2,
+    "moDraft_c": 6,
+    "moEdgeFlange_c": 4,
+    "moEmboss_c": 2,
+    "moEqnFolder_c": 208,
+    "moExtrusion_c": 142,
+    "moFavoriteFolder_c": 194,
+    "moFeatGraphicsBodyFolder_c": 10,
+    "moFeatSolidBodyFolder_c": 13,
+    "moFeatSurfaceBodyFolder_c": 13,
+    "moFlatPattern_c": 5,
+    "moFlattenBends_c": 2,
+    "moFoldUpDownSketchFolder_c": 5,
+    "moFtrFolder_c": 34,
+    "moHelix_c": 3,
+    "moHistoryFolder_c": 194,
+    "moHoleWzd_c": 13,
+    "moICE_c": 115,
+    "moInkMarkupFolder_c": 157,
+    "moLPattern_c": 9,
+    "moMBimport_c": 10,
+    "moMateCoincident": 3,
+    "moMaterialFolder_c": 208,
+    "moMirrorPattern_c": 11,
+    "moMirrorSolid_c": 1,
+    "moMirrorStock_c": 1,
+    "moMoveCopyBody_c": 4,
+    "moMoveFace_c": 3,
+    "moNativeConfigurationTableFeature_c": 10,
+    "moNetBlend_c": 1,
+    "moNotesAreaFtrFolder_c": 166,
+    "moOffsetRefSurface_c": 1,
+    "moOneBend_c": 7,
+    "moOriginProfileFeature_c": 208,
+    "moPLine_c": 5,
+    "moProcessBends_c": 2,
+    "moProfileFeature_c": 174,
+    "moProfileFtrFolder_c": 13,
+    "moRefAxisFtrFolder_c": 13,
+    "moRefAxis_c": 30,
+    "moRefCurve_c": 1,
+    "moRefPlaneFtrFolder_c": 13,
+    "moRefPlane_c": 207,
+    "moRefPointFtrFolder_c": 1,
+    "moRefPoint_c": 1,
+    "moRefSurface_c": 5,
+    "moRevCut_c": 3,
+    "moRevolution_c": 46,
+    "moSMBaseFlange_c": 4,
+    "moSavedExtBody_c": 2,
+    "moScale_c": 3,
+    "moSelectionSetFolder_c": 192,
+    "moSensorFolder_c": 205,
+    "moSheetMetal_c": 7,
+    "moShell_c": 8,
+    "moSketchBend_c": 3,
+    "moSketchPattern_c": 1,
+    "moSolidBodyFolder_c": 208,
+    "moSolidToSheetMetal_c": 1,
+    "moSplitBody_c": 1,
+    "moSplit_c": 3,
+    "moStock_c": 2,
+    "moSubAtomFolder_c": 4,
+    "moSurfaceBodyFolder_c": 208,
+    "moSweepCut_c": 3,
+    "moSweepThread_c": 2,
+    "moSweep_c": 3,
+    "moTemplateFlatPattern_c": 5,
+    "moTemplateSheetMetal_c": 5,
+    "moUiBend_c": 5,
+    "moUnFold_c": 1
+  },
+  "counts": {
+    "classesDeclaredMoreThanOnceInStream": 0,
+    "differentClassNames": 101,
+    "filesWithLiteralFeatureClasses": 179,
+    "literalDeclarationsAtIndexedNames": 4040,
+    "otherLiteralClassDeclarations": 9459,
+    "shiftedIndexedNames": 0,
+    "streamsWithIndexedNames": 250
+  },
+  "indexedRoles": {
+    "Chamfer_c": {
+      "Feature": 30
+    },
+    "Fillet_c": {
+      "Feature": 73
+    },
+    "VarFillet_c": {
+      "Feature": 2
+    },
+    "mo3DProfileFeature_c": {
+      "Sketch": 7
+    },
+    "moAPattern_c": {
+      "Feature": 1
+    },
+    "moAdvHoleWzd_c": {
+      "Feature": 1
+    },
+    "moAttribute_c": {
+      "Feature": 2
+    },
+    "moBaseBody_c": {
+      "Feature": 21
+    },
+    "moBlendCut_c": {
+      "Feature": 1
+    },
+    "moBlend_c": {
+      "Feature": 2
+    },
+    "moBossThin_c": {
+      "Extrusion": 3
+    },
+    "moBoss_c": {
+      "Extrusion": 3
+    },
+    "moCirPattern_c": {
+      "Feature": 7
+    },
+    "moCombineBodies_c": {
+      "Feature": 2
+    },
+    "moCommentsFolder_c": {
+      "Feature": 208
+    },
+    "moConfigTableFolder_c": {
+      "Feature": 38
+    },
+    "moCoordSys_c": {
+      "Feature": 1
+    },
+    "moCornerFeat_c": {
+      "Feature": 1
+    },
+    "moCosmeticThread_c": {
+      "Feature": 5
+    },
+    "moCurveFtrFolder_c": {
+      "Feature": 10
+    },
+    "moCurvePattern_c": {
+      "Feature": 1
+    },
+    "moCutListFolder_c": {
+      "Feature": 5
+    },
+    "moCutThin_c": {
+      "Extrusion": 2
+    },
+    "moCut_c": {
+      "Cut": 9
+    },
+    "moDelFace_c": {
+      "Feature": 3
+    },
+    "moDeleteBody_c": {
+      "Feature": 8
+    },
+    "moDesignTableFeature_c": {
+      "Feature": 22
+    },
+    "moDetailCabinet_c": {
+      "Feature": 208
+    },
+    "moDetailFolder_c": {
+      "Feature": 1
+    },
+    "moDocsFolder_c": {
+      "Feature": 208
+    },
+    "moDome_c": {
+      "Feature": 2
+    },
+    "moDraft_c": {
+      "Feature": 6
+    },
+    "moEdgeFlange_c": {
+      "Feature": 4
+    },
+    "moEmboss_c": {
+      "Feature": 2
+    },
+    "moEqnFolder_c": {
+      "Feature": 208
+    },
+    "moExtrusion_c": {
+      "Extrusion": 142
+    },
+    "moFavoriteFolder_c": {
+      "Feature": 194
+    },
+    "moFeatGraphicsBodyFolder_c": {
+      "Feature": 10
+    },
+    "moFeatSolidBodyFolder_c": {
+      "Feature": 13
+    },
+    "moFeatSurfaceBodyFolder_c": {
+      "Feature": 13
+    },
+    "moFlatPattern_c": {
+      "Feature": 5
+    },
+    "moFlattenBends_c": {
+      "Feature": 2
+    },
+    "moFoldUpDownSketchFolder_c": {
+      "Feature": 5
+    },
+    "moFtrFolder_c": {
+      "Feature": 34
+    },
+    "moHelix_c": {
+      "Feature": 3
+    },
+    "moHistoryFolder_c": {
+      "Feature": 194
+    },
+    "moHoleWzd_c": {
+      "HoleWizard": 13
+    },
+    "moICE_c": {
+      "Extrusion": 115
+    },
+    "moInkMarkupFolder_c": {
+      "Feature": 157
+    },
+    "moLPattern_c": {
+      "Feature": 9
+    },
+    "moMBimport_c": {
+      "Feature": 10
+    },
+    "moMateCoincident": {
+      "Feature": 3
+    },
+    "moMaterialFolder_c": {
+      "Feature": 208
+    },
+    "moMirrorPattern_c": {
+      "Feature": 11
+    },
+    "moMirrorSolid_c": {
+      "Feature": 1
+    },
+    "moMirrorStock_c": {
+      "Feature": 1
+    },
+    "moMoveCopyBody_c": {
+      "Feature": 4
+    },
+    "moMoveFace_c": {
+      "Feature": 3
+    },
+    "moNativeConfigurationTableFeature_c": {
+      "Feature": 10
+    },
+    "moNetBlend_c": {
+      "Feature": 1
+    },
+    "moNotesAreaFtrFolder_c": {
+      "Feature": 166
+    },
+    "moOffsetRefSurface_c": {
+      "Feature": 1
+    },
+    "moOneBend_c": {
+      "Feature": 7
+    },
+    "moOriginProfileFeature_c": {
+      "Sketch": 208
+    },
+    "moPLine_c": {
+      "Feature": 5
+    },
+    "moProcessBends_c": {
+      "Feature": 2
+    },
+    "moProfileFeature_c": {
+      "Sketch": 174
+    },
+    "moProfileFtrFolder_c": {
+      "Feature": 13
+    },
+    "moRefAxisFtrFolder_c": {
+      "Feature": 13
+    },
+    "moRefAxis_c": {
+      "Feature": 30
+    },
+    "moRefCurve_c": {
+      "Feature": 1
+    },
+    "moRefPlaneFtrFolder_c": {
+      "Feature": 13
+    },
+    "moRefPlane_c": {
+      "Feature": 207
+    },
+    "moRefPointFtrFolder_c": {
+      "Feature": 1
+    },
+    "moRefPoint_c": {
+      "Feature": 1
+    },
+    "moRefSurface_c": {
+      "Feature": 5
+    },
+    "moRevCut_c": {
+      "Feature": 3
+    },
+    "moRevolution_c": {
+      "Feature": 46
+    },
+    "moSMBaseFlange_c": {
+      "Feature": 4
+    },
+    "moSavedExtBody_c": {
+      "Feature": 2
+    },
+    "moScale_c": {
+      "Feature": 3
+    },
+    "moSelectionSetFolder_c": {
+      "Feature": 192
+    },
+    "moSensorFolder_c": {
+      "Feature": 205
+    },
+    "moSheetMetal_c": {
+      "Feature": 7
+    },
+    "moShell_c": {
+      "Feature": 8
+    },
+    "moSketchBend_c": {
+      "Feature": 3
+    },
+    "moSketchPattern_c": {
+      "Feature": 1
+    },
+    "moSolidBodyFolder_c": {
+      "Feature": 208
+    },
+    "moSolidToSheetMetal_c": {
+      "Feature": 1
+    },
+    "moSplitBody_c": {
+      "Feature": 1
+    },
+    "moSplit_c": {
+      "Feature": 3
+    },
+    "moStock_c": {
+      "Feature": 2
+    },
+    "moSubAtomFolder_c": {
+      "Feature": 4
+    },
+    "moSurfaceBodyFolder_c": {
+      "Feature": 208
+    },
+    "moSweepCut_c": {
+      "Feature": 3
+    },
+    "moSweepThread_c": {
+      "Feature": 2
+    },
+    "moSweep_c": {
+      "Feature": 3
+    },
+    "moTemplateFlatPattern_c": {
+      "Feature": 5
+    },
+    "moTemplateSheetMetal_c": {
+      "Feature": 5
+    },
+    "moUiBend_c": {
+      "Feature": 5
+    },
+    "moUnFold_c": {
+      "Feature": 1
+    }
+  },
+  "rangesSHA256": "6ce1e02e921d7b9522f06cf4e7d717e5c622dddfcd13a85642ef6b2383474b7c"
+}
