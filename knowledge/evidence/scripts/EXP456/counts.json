@@ -1,0 +1,61 @@
+{
+  "edgeKinds": {
+    "seam/circle/torus": 88,
+    "seam/line/cylinder": 3
+  },
+  "failures": [
+    [
+      "014236",
+      "8579d521da547896a5e1378e48048f3fddf8968f779865f53703bf6855835dbd",
+      0,
+      56,
+      0,
+      56,
+      [
+        1,
+        0
+      ]
+    ],
+    [
+      "037570",
+      "119b4a1af7285c5c3cf949e5a21d38bae157014f54b170a1b560da4e0cffaddf",
+      0,
+      3,
+      0,
+      3,
+      [
+        1,
+        0
+      ]
+    ],
+    [
+      "095320",
+      "13821a96ae6c9863c317a4f4170db9ce0886b58893102217f4b3bd39b56659c7",
+      0,
+      2,
+      0,
+      2,
+      [
+        6,
+        5
+      ]
+    ],
+    [
+      "241720",
+      "0c3b6118cc6049c6819e60a477c6329f5239295b180089191a8a2d502bf68693",
+      0,
+      30,
+      0,
+      30,
+      [
+        3,
+        1
+      ]
+    ]
+  ],
+  "stats": {
+    "inputExports": 987,
+    "nativeClosedIncidence": 987,
+    "splitClosedIncidence": 983
+  }
+}
