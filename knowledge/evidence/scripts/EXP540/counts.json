@@ -1,0 +1,155 @@
+{
+  "counts": {
+    "1950": {
+      "f64AfterRadius": 189,
+      "faces": 189,
+      "minusOne": 0,
+      "prefixTwoEarlyMatches": 0,
+      "prefixTwoLateMatches": 0,
+      "rightShiftTwiceRadiusWithin1nm": 0,
+      "twiceRadiusRawBits": 189,
+      "twiceRadiusWithin1nm": 189
+    },
+    "3400": {
+      "f64AfterRadius": 13,
+      "faces": 13,
+      "fourFloatsFinite": 12,
+      "frameWords0_3_4Boolean": 13,
+      "frameWords1And9BothOne": 13,
+      "minusOne": 0,
+      "opaqueFourWordsAllZero": 2,
+      "opaqueWordAt8Nonzero": 13,
+      "prefixTwoEarlyMatches": 0,
+      "prefixTwoLateMatches": 0,
+      "rightShiftTwiceRadiusWithin1nm": 0,
+      "shiftedOneMarkers": 0,
+      "twiceRadiusRawBits": 13,
+      "twiceRadiusWithin1nm": 13,
+      "wordFrames": 13
+    },
+    "4400": {
+      "f64AfterRadius": 13,
+      "faces": 13,
+      "fourFloatsFinite": 13,
+      "frameWords0_3_4Boolean": 13,
+      "frameWords1And9BothOne": 13,
+      "minusOne": 13,
+      "opaqueFourWordsAllZero": 2,
+      "opaqueWordAt8Nonzero": 13,
+      "prefixTwoEarlyMatches": 0,
+      "prefixTwoLateMatches": 0,
+      "rightShiftTwiceRadiusWithin1nm": 0,
+      "shiftedOneMarkers": 0,
+      "twiceRadiusRawBits": 0,
+      "twiceRadiusWithin1nm": 0,
+      "wordFrames": 13
+    },
+    "4700": {
+      "f64AfterRadius": 15,
+      "faces": 174,
+      "firstThreeFloatUnit": 1,
+      "fourFloatsFinite": 174,
+      "frameWords0_3_4Boolean": 174,
+      "frameWords1And9BothOne": 174,
+      "minusOne": 0,
+      "opaqueFourWordsAllZero": 86,
+      "opaqueWordAt8Nonzero": 174,
+      "prefixTwoEarlyMatches": 0,
+      "prefixTwoLateMatches": 0,
+      "rightShiftTwiceRadiusWithin1nm": 0,
+      "shiftedOneMarkers": 0,
+      "twiceRadiusRawBits": 15,
+      "twiceRadiusWithin1nm": 15,
+      "unitFirstThreeParallelToSavedNormals": 0,
+      "unitPlaneMinusWithin1um": 0,
+      "unitPlanePlusWithin1um": 0,
+      "wordFrames": 174
+    },
+    "6000": {
+      "faces": 1380,
+      "firstThreeFloatUnit": 6,
+      "fourFloatsFinite": 1366,
+      "frameWords0_3_4Boolean": 1380,
+      "frameWords1And9BothOne": 1380,
+      "opaqueFourWordsAllZero": 186,
+      "opaqueWordAt8Nonzero": 1380,
+      "prefixTwoEarlyMatches": 0,
+      "prefixTwoLateMatches": 0,
+      "shiftedOneMarkers": 0,
+      "unitFirstThreeParallelToSavedNormals": 0,
+      "unitPlaneMinusWithin1um": 0,
+      "unitPlanePlusWithin1um": 0,
+      "wordFrames": 1380
+    },
+    "7000": {
+      "compareLongFooter": 118,
+      "faces": 118,
+      "firstThreeFloatUnit": 2,
+      "flagAt12AgreesWithLongFooter": 86,
+      "fourFloatsFinite": 118,
+      "frameWords0_3_4Boolean": 118,
+      "frameWords1And9BothOne": 118,
+      "opaqueFourWordsAllZero": 28,
+      "opaqueWordAt8Nonzero": 118,
+      "prefixTwoEarlyMatches": 0,
+      "prefixTwoLateMatches": 0,
+      "shiftedOneMarkers": 0,
+      "unitFirstThreeParallelToSavedNormals": 0,
+      "unitPlaneMinusWithin1um": 0,
+      "unitPlanePlusWithin1um": 0,
+      "wordFrames": 118
+    }
+  },
+  "prefixWords": [
+    [
+      1950,
+      0,
+      0,
+      1,
+      3
+    ],
+    [
+      1950,
+      0,
+      1,
+      1,
+      186
+    ],
+    [
+      3400,
+      0,
+      0,
+      1,
+      13
+    ],
+    [
+      4400,
+      0,
+      0,
+      1,
+      13
+    ],
+    [
+      4700,
+      0,
+      0,
+      1,
+      174
+    ],
+    [
+      6000,
+      0,
+      0,
+      1,
+      1380
+    ],
+    [
+      7000,
+      0,
+      0,
+      1,
+      118
+    ]
+  ],
+  "rangesSHA256": "c51ccf2fe5a97356b70277bfec2cb0d4d803a0b22374f584dd5452a1839dd3c5"
+}
