@@ -1,0 +1,102 @@
+{
+  "byCode": {
+    "5000": {
+      "ghostPartitions": 7,
+      "ghostSectionsParsed": 7,
+      "ghostBodyAttributes": 25,
+      "positiveCandidates": 15,
+      "compared": 15,
+      "sameConfigExact": 12,
+      "sameConfigOneHigher": 6,
+      "anotherConfigExact": 0,
+      "onlyOtherConfigExact": 0,
+      "uniqueToSameConfig": 12
+    },
+    "6000": {
+      "ghostPartitions": 2,
+      "ghostSectionsParsed": 2,
+      "ghostBodyAttributes": 8,
+      "positiveCandidates": 3,
+      "compared": 3,
+      "sameConfigExact": 2,
+      "sameConfigOneHigher": 2,
+      "anotherConfigExact": 0,
+      "onlyOtherConfigExact": 0,
+      "uniqueToSameConfig": 2
+    },
+    "7000": {
+      "ghostPartitions": 3,
+      "ghostSectionsParsed": 3,
+      "ghostBodyAttributes": 6,
+      "positiveCandidates": 7,
+      "compared": 7,
+      "sameConfigExact": 2,
+      "sameConfigOneHigher": 0,
+      "anotherConfigExact": 0,
+      "onlyOtherConfigExact": 0,
+      "uniqueToSameConfig": 2
+    },
+    "9000": {
+      "ghostPartitions": 7,
+      "ghostSectionsParsed": 7,
+      "ghostBodyAttributes": 28,
+      "positiveCandidates": 11,
+      "compared": 11,
+      "sameConfigExact": 5,
+      "sameConfigOneHigher": 1,
+      "anotherConfigExact": 0,
+      "onlyOtherConfigExact": 0,
+      "uniqueToSameConfig": 5
+    },
+    "10000": {
+      "positiveCandidates": 2,
+      "withoutPairedGhostPartition": 1,
+      "ghostPartitions": 1,
+      "ghostSectionsParsed": 1,
+      "ghostBodyAttributes": 3,
+      "compared": 1,
+      "sameConfigExact": 0,
+      "sameConfigOneHigher": 0,
+      "anotherConfigExact": 0,
+      "onlyOtherConfigExact": 0,
+      "uniqueToSameConfig": 0
+    },
+    "11000": {
+      "ghostPartitions": 1,
+      "ghostSectionsParsed": 1,
+      "ghostBodyAttributes": 1,
+      "positiveCandidates": 3,
+      "compared": 1,
+      "sameConfigExact": 0,
+      "sameConfigOneHigher": 0,
+      "anotherConfigExact": 0,
+      "onlyOtherConfigExact": 0,
+      "uniqueToSameConfig": 0,
+      "withoutPairedGhostPartition": 2
+    },
+    "13000": {
+      "ghostPartitions": 1,
+      "ghostSectionsParsed": 1,
+      "ghostBodyAttributes": 4,
+      "positiveCandidates": 2,
+      "compared": 2,
+      "sameConfigExact": 2,
+      "sameConfigOneHigher": 1,
+      "anotherConfigExact": 0,
+      "onlyOtherConfigExact": 0,
+      "uniqueToSameConfig": 2
+    },
+    "17000": {
+      "ghostPartitions": 1,
+      "ghostSectionsParsed": 1,
+      "ghostBodyAttributes": 1,
+      "positiveCandidates": 1,
+      "compared": 1,
+      "sameConfigExact": 0,
+      "sameConfigOneHigher": 0,
+      "anotherConfigExact": 0,
+      "onlyOtherConfigExact": 0,
+      "uniqueToSameConfig": 0
+    }
+  }
+}

@@ -1,0 +1,239 @@
+{
+  "byCode": {
+    "4700": {
+      "bodies": 239,
+      "byte6Zero": 239,
+      "literal": 25,
+      "marker43": 0,
+      "positiveGhostCandidate": 0,
+      "words7And11Equal": 216
+    },
+    "5000": {
+      "bodies": 2311,
+      "byte6Zero": 2311,
+      "literal": 167,
+      "marker43": 0,
+      "positiveGhostCandidate": 15,
+      "words7And11Equal": 2187
+    },
+    "6000": {
+      "bodies": 1386,
+      "byte6Zero": 1386,
+      "literal": 82,
+      "marker43": 0,
+      "positiveGhostCandidate": 3,
+      "words7And11Equal": 1355
+    },
+    "7000": {
+      "bodies": 1680,
+      "byte6Zero": 1680,
+      "literal": 102,
+      "marker43": 0,
+      "positiveGhostCandidate": 7,
+      "words7And11Equal": 1591
+    },
+    "8000": {
+      "bodies": 568,
+      "byte6Zero": 568,
+      "literal": 44,
+      "marker43": 0,
+      "positiveGhostCandidate": 0,
+      "words7And11Equal": 556
+    },
+    "9000": {
+      "bodies": 3908,
+      "byte6Zero": 3908,
+      "literal": 221,
+      "marker43": 0,
+      "positiveGhostCandidate": 11,
+      "words7And11Equal": 3725
+    },
+    "10000": {
+      "bodies": 2250,
+      "byte6Zero": 2250,
+      "literal": 121,
+      "marker43": 0,
+      "positiveGhostCandidate": 2,
+      "words7And11Equal": 2168
+    },
+    "11000": {
+      "bodies": 4728,
+      "byte6Zero": 4728,
+      "literal": 261,
+      "marker43": 4728,
+      "positiveGhostCandidate": 3,
+      "words7And11Equal": 4563
+    },
+    "12000": {
+      "bodies": 376,
+      "byte6Zero": 376,
+      "literal": 29,
+      "marker43": 376,
+      "positiveGhostCandidate": 0,
+      "words7And11Equal": 376
+    },
+    "13000": {
+      "bodies": 3011,
+      "byte6Zero": 3011,
+      "literal": 93,
+      "marker43": 3011,
+      "positiveGhostCandidate": 2,
+      "words7And11Equal": 2976
+    },
+    "14000": {
+      "bodies": 317,
+      "byte6Zero": 317,
+      "literal": 21,
+      "marker43": 317,
+      "positiveGhostCandidate": 0,
+      "words7And11Equal": 303
+    },
+    "15000": {
+      "bodies": 254,
+      "byte6Zero": 254,
+      "literal": 19,
+      "marker43": 254,
+      "positiveGhostCandidate": 0,
+      "words7And11Equal": 238
+    },
+    "16000": {
+      "bodies": 122,
+      "byte6Zero": 122,
+      "literal": 9,
+      "marker43": 122,
+      "positiveGhostCandidate": 0,
+      "words7And11Equal": 114
+    },
+    "17000": {
+      "bodies": 104,
+      "byte6Zero": 104,
+      "field79Other": 0,
+      "field79Present": 104,
+      "field79SaveCode": 104,
+      "field79Zero": 0,
+      "literal": 7,
+      "marker43": 104,
+      "positiveGhostCandidate": 1,
+      "shiftMinusFourSaveCode": 0,
+      "shiftMinusTwoSaveCode": 0,
+      "shiftPlusOneSaveCode": 0,
+      "words7And11Equal": 95
+    }
+  },
+  "extension": [
+    [
+      11000,
+      67,
+      [
+        0,
+        0
+      ],
+      4728
+    ],
+    [
+      12000,
+      75,
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      376
+    ],
+    [
+      13000,
+      79,
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      3011
+    ],
+    [
+      14000,
+      79,
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      317
+    ],
+    [
+      15000,
+      79,
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      254
+    ],
+    [
+      16000,
+      79,
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      122
+    ],
+    [
+      17000,
+      83,
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        17000
+      ],
+      104
+    ]
+  ],
+  "rangesSHA256": "9129ab05d8f3cf3d0038b8e0ea564298f9de88a93e256767d27f724b4f810e3d",
+  "totals": {
+    "bodies": 21254,
+    "byte6Zero": 21254,
+    "field79Present": 104,
+    "field79SaveCode": 104,
+    "literal": 1201,
+    "marker43": 8912,
+    "positiveGhostCandidate": 44,
+    "words7And11Equal": 20463
+  },
+  "words19to39": {
+    "19": {
+      "0": 21254
+    },
+    "23": {
+      "0": 20923,
+      "1": 331
+    },
+    "27": {
+      "0": 21254
+    },
+    "31": {
+      "0": 20739,
+      "1": 515
+    },
+    "35": {
+      "0": 21254
+    },
+    "39": {
+      "0": 21254
+    }
+  }
+}

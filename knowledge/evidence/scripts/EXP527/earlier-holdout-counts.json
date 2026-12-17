@@ -1,0 +1,89 @@
+{
+  "byCode": {
+    "9000": {
+      "bodies": 10720,
+      "byte6Zero": 10720,
+      "literal": 369,
+      "marker43": 0,
+      "positiveGhostCandidate": 22,
+      "words7And11Equal": 8897
+    },
+    "10000": {
+      "bodies": 1593,
+      "byte6Zero": 1593,
+      "literal": 68,
+      "marker43": 0,
+      "positiveGhostCandidate": 0,
+      "words7And11Equal": 1341
+    },
+    "11000": {
+      "bodies": 8917,
+      "byte6Zero": 8917,
+      "literal": 175,
+      "marker43": 8917,
+      "positiveGhostCandidate": 13,
+      "words7And11Equal": 7911
+    },
+    "14000": {
+      "bodies": 318,
+      "byte6Zero": 318,
+      "literal": 9,
+      "marker43": 318,
+      "positiveGhostCandidate": 0,
+      "words7And11Equal": 290
+    }
+  },
+  "extension": [
+    [
+      11000,
+      67,
+      [
+        0,
+        0
+      ],
+      8917
+    ],
+    [
+      14000,
+      79,
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      318
+    ]
+  ],
+  "rangesSHA256": "3b0424116b75f45fc7977993625904195060a2679e0f7a11039bcc95b426a516",
+  "totals": {
+    "bodies": 21548,
+    "byte6Zero": 21548,
+    "literal": 621,
+    "marker43": 9235,
+    "positiveGhostCandidate": 35,
+    "words7And11Equal": 18439
+  },
+  "words19to39": {
+    "19": {
+      "0": 21548
+    },
+    "23": {
+      "0": 21548
+    },
+    "27": {
+      "0": 21548
+    },
+    "31": {
+      "0": 20613,
+      "1": 935
+    },
+    "35": {
+      "0": 21548
+    },
+    "39": {
+      "0": 21548
+    }
+  }
+}

@@ -1,0 +1,293 @@
+{
+  "byCode": {
+    "4700": {
+      "bodies": 54,
+      "byte6Zero": 54,
+      "literal": 9,
+      "marker43": 0,
+      "positiveGhostCandidate": 0,
+      "words7And11Equal": 54
+    },
+    "7000": {
+      "bodies": 111,
+      "byte6Zero": 111,
+      "literal": 8,
+      "marker43": 0,
+      "positiveGhostCandidate": 0,
+      "words7And11Equal": 105
+    },
+    "8000": {
+      "bodies": 1875,
+      "byte6Zero": 1875,
+      "literal": 2,
+      "marker43": 0,
+      "positiveGhostCandidate": 2,
+      "words7And11Equal": 1842
+    },
+    "9000": {
+      "bodies": 1441,
+      "byte6Zero": 1441,
+      "literal": 84,
+      "marker43": 0,
+      "positiveGhostCandidate": 55,
+      "words7And11Equal": 1320
+    },
+    "10000": {
+      "bodies": 43,
+      "byte6Zero": 43,
+      "literal": 4,
+      "marker43": 0,
+      "positiveGhostCandidate": 0,
+      "words7And11Equal": 40
+    },
+    "11000": {
+      "bodies": 901,
+      "byte6Zero": 901,
+      "literal": 7,
+      "marker43": 901,
+      "positiveGhostCandidate": 0,
+      "words7And11Equal": 859
+    },
+    "12000": {
+      "bodies": 887,
+      "byte6Zero": 887,
+      "literal": 20,
+      "marker43": 887,
+      "positiveGhostCandidate": 0,
+      "words7And11Equal": 824
+    },
+    "13000": {
+      "bodies": 414,
+      "byte6Zero": 414,
+      "literal": 13,
+      "marker43": 414,
+      "positiveGhostCandidate": 0,
+      "words7And11Equal": 405
+    },
+    "14000": {
+      "bodies": 28,
+      "byte6Zero": 28,
+      "literal": 1,
+      "marker43": 28,
+      "positiveGhostCandidate": 0,
+      "words7And11Equal": 28
+    },
+    "15000": {
+      "bodies": 351,
+      "byte6Zero": 351,
+      "literal": 41,
+      "marker43": 351,
+      "positiveGhostCandidate": 2,
+      "words7And11Equal": 336
+    },
+    "16000": {
+      "bodies": 2961,
+      "byte6Zero": 2961,
+      "literal": 27,
+      "marker43": 2961,
+      "positiveGhostCandidate": 2,
+      "words7And11Equal": 2759
+    },
+    "17000": {
+      "bodies": 1174,
+      "byte6Zero": 1174,
+      "field79Other": 0,
+      "field79Present": 1174,
+      "field79SaveCode": 1174,
+      "field79Zero": 0,
+      "literal": 19,
+      "marker43": 1174,
+      "positiveGhostCandidate": 0,
+      "shiftMinusFourSaveCode": 0,
+      "shiftMinusTwoSaveCode": 0,
+      "shiftPlusOneSaveCode": 0,
+      "words7And11Equal": 1165
+    },
+    "18000": {
+      "bodies": 1063,
+      "byte6Zero": 1063,
+      "field79Other": 5,
+      "field79Present": 1063,
+      "field79SaveCode": 1058,
+      "field79Zero": 0,
+      "literal": 37,
+      "marker43": 1063,
+      "positiveGhostCandidate": 1,
+      "shiftMinusFourSaveCode": 0,
+      "shiftMinusTwoSaveCode": 0,
+      "shiftPlusOneSaveCode": 0,
+      "words7And11Equal": 897
+    },
+    "19000": {
+      "bodies": 162,
+      "byte6Zero": 162,
+      "field79Other": 0,
+      "field79Present": 162,
+      "field79SaveCode": 162,
+      "field79Zero": 0,
+      "literal": 7,
+      "marker43": 162,
+      "positiveGhostCandidate": 0,
+      "shiftMinusFourSaveCode": 0,
+      "shiftMinusTwoSaveCode": 0,
+      "shiftPlusOneSaveCode": 0,
+      "words7And11Equal": 159
+    }
+  },
+  "extension": [
+    [
+      11000,
+      67,
+      [
+        0,
+        0
+      ],
+      901
+    ],
+    [
+      12000,
+      75,
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      887
+    ],
+    [
+      13000,
+      79,
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      414
+    ],
+    [
+      14000,
+      79,
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      28
+    ],
+    [
+      15000,
+      79,
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      351
+    ],
+    [
+      16000,
+      79,
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      2961
+    ],
+    [
+      17000,
+      83,
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        17000
+      ],
+      1174
+    ],
+    [
+      18000,
+      83,
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        18000
+      ],
+      1058
+    ],
+    [
+      18000,
+      83,
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        19000
+      ],
+      5
+    ],
+    [
+      19000,
+      83,
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        19000
+      ],
+      162
+    ]
+  ],
+  "rangesSHA256": "d80cc51405dfbf2a2455845c273f427fdbed0f8f4f746961051c50c0135f1c23",
+  "totals": {
+    "bodies": 11465,
+    "byte6Zero": 11465,
+    "field79Other": 5,
+    "field79Present": 2399,
+    "field79SaveCode": 2394,
+    "literal": 279,
+    "marker43": 7941,
+    "positiveGhostCandidate": 62,
+    "words7And11Equal": 10793
+  },
+  "words19to39": {
+    "19": {
+      "0": 11465
+    },
+    "23": {
+      "0": 11456,
+      "1": 9
+    },
+    "27": {
+      "0": 11465
+    },
+    "31": {
+      "0": 11239,
+      "1": 226
+    },
+    "35": {
+      "0": 11465
+    },
+    "39": {
+      "0": 11465
+    }
+  }
+}

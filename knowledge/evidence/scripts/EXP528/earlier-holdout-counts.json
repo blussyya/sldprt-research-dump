@@ -1,0 +1,28 @@
+{
+  "byCode": {
+    "9000": {
+      "ghostPartitions": 13,
+      "ghostSectionsParsed": 13,
+      "ghostBodyAttributes": 134,
+      "positiveCandidates": 22,
+      "compared": 22,
+      "sameConfigExact": 21,
+      "sameConfigOneHigher": 0,
+      "anotherConfigExact": 0,
+      "onlyOtherConfigExact": 0,
+      "uniqueToSameConfig": 21
+    },
+    "11000": {
+      "ghostPartitions": 10,
+      "ghostSectionsParsed": 10,
+      "ghostBodyAttributes": 104,
+      "positiveCandidates": 13,
+      "compared": 13,
+      "sameConfigExact": 9,
+      "sameConfigOneHigher": 0,
+      "anotherConfigExact": 0,
+      "onlyOtherConfigExact": 0,
+      "uniqueToSameConfig": 9
+    }
+  }
+}
