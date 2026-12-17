@@ -1,0 +1,91 @@
+{
+  "bySaveCode": {
+    "9000": {
+      "Header2": 149,
+      "bytes": 665276
+    },
+    "10000": {
+      "Header2": 23,
+      "bytes": 88252
+    },
+    "11000": {
+      "Config-N-ModelHeader": 75,
+      "Header2": 75,
+      "bytes": 1286372
+    },
+    "14000": {
+      "Config-N-ModelHeader": 3,
+      "Header2": 3,
+      "bytes": 23412
+    }
+  },
+  "bytesByField": {
+    "afterLogWordsUnknown": 2624,
+    "beforeExternalObjectUnknown": 1968,
+    "classDeclaration": 40016,
+    "classReference": 125144,
+    "eventCode": 73086,
+    "eventName": 670314,
+    "featureName": 632978,
+    "fileDefinitionString": 53510,
+    "logCount": 656,
+    "logWord": 105428,
+    "stampCount": 52714,
+    "stampSeconds": 146172,
+    "stampWordsUnknown": 146172,
+    "string": 11218,
+    "stringCount": 1312
+  },
+  "counts": {
+    "activeHeaderPairs": 78,
+    "activeHeaderPairsLogPrefixEqual": 78,
+    "activeHeaderPairsWholeEqual": 78,
+    "files": 250,
+    "logSectionBytes": 1991434,
+    "logWordAndNameInKeywords": 15372,
+    "logWordsNonZero": 26029,
+    "logs": 26357,
+    "logsMultipleCreated": 0,
+    "logsWithKeywords": 26357,
+    "logsWithoutCreated": 2,
+    "mappedBytes": 2063312,
+    "nameInKeywords": 16793,
+    "streams": 328,
+    "unmappedTail": 69706
+  },
+  "differentActivePairs": [],
+  "events": {
+    "Created": {
+      "afterLastHistoryTime": 5780,
+      "followingWordMatches": 26355,
+      "highWordMatches": 19078,
+      "inObservedTimeRange": 26355,
+      "lowWordMatches": 26355,
+      "matchesFeatureRecordTime": 1274,
+      "matchesSaveHistory": 5745,
+      "stamps": 26355
+    },
+    "Deleted": {
+      "afterLastHistoryTime": 1236,
+      "followingWordMatches": 0,
+      "highWordMatches": 534,
+      "inObservedTimeRange": 3918,
+      "lowWordMatches": 3918,
+      "matchesFeatureRecordTime": 0,
+      "matchesSaveHistory": 0,
+      "stamps": 3918
+    },
+    "Modified": {
+      "afterLastHistoryTime": 2328,
+      "followingWordMatches": 0,
+      "highWordMatches": 1332,
+      "inObservedTimeRange": 6270,
+      "lowWordMatches": 6270,
+      "matchesFeatureRecordTime": 0,
+      "matchesSaveHistory": 1262,
+      "stamps": 6270
+    }
+  },
+  "mismatches": [],
+  "rangesSHA256": "329481a2a15fa2dc3de6e57b7c07ac56327df2cf83c929eeeda78ddca1a92690"
+}

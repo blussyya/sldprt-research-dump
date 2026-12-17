@@ -1,0 +1,563 @@
+{
+  "bySaveCode": {
+    "3400": {
+      "Header2": 1,
+      "bytes": 1631
+    },
+    "4400": {
+      "Header2": 2,
+      "bytes": 3324
+    },
+    "4700": {
+      "Header2": 27,
+      "bytes": 49056
+    },
+    "6000": {
+      "Header2": 3,
+      "bytes": 5511
+    },
+    "7000": {
+      "Header2": 2,
+      "bytes": 9013
+    },
+    "8000": {
+      "Header2": 2,
+      "bytes": 32510
+    },
+    "9000": {
+      "Header2": 4,
+      "bytes": 14164
+    },
+    "10000": {
+      "Header2": 7,
+      "bytes": 21996
+    },
+    "11000": {
+      "Config-N-ModelHeader": 7,
+      "Header2": 7,
+      "bytes": 91580
+    },
+    "12000": {
+      "Config-N-ModelHeader": 15,
+      "Header2": 15,
+      "bytes": 102122
+    },
+    "13000": {
+      "Config-N-ModelHeader": 11,
+      "Header2": 11,
+      "bytes": 71216
+    },
+    "14000": {
+      "Config-N-ModelHeader": 6,
+      "Header2": 6,
+      "bytes": 207954
+    },
+    "15000": {
+      "Config-N-ModelHeader": 64,
+      "Header2": 64,
+      "bytes": 362302
+    },
+    "16000": {
+      "Config-N-ModelHeader": 15,
+      "Header2": 15,
+      "bytes": 192436
+    },
+    "17000": {
+      "Config-N-ModelHeader": 19,
+      "Header2": 18,
+      "bytes": 128968
+    },
+    "18000": {
+      "Config-N-ModelHeader": 19,
+      "Header2": 16,
+      "bytes": 145301
+    },
+    "19000": {
+      "Config-N-ModelHeader": 14,
+      "Header2": 14,
+      "bytes": 83722
+    }
+  },
+  "bytesByField": {
+    "afterLogWordsUnknown": 3072,
+    "beforeExternalObjectUnknown": 1824,
+    "classDeclaration": 48708,
+    "classReference": 87266,
+    "eventCode": 51668,
+    "eventName": 474422,
+    "externalObjectCount": 160,
+    "featureName": 471456,
+    "fileDefinitionString": 41522,
+    "headerWordUnknown": 1032,
+    "logCount": 768,
+    "logWord": 72732,
+    "stampCount": 36366,
+    "stampSeconds": 103336,
+    "stampWordsUnknown": 103336,
+    "string": 23602,
+    "stringCount": 1536
+  },
+  "counts": {
+    "activeHeaderPairs": 163,
+    "activeHeaderPairsLogPrefixEqual": 163,
+    "activeHeaderPairsWholeEqual": 122,
+    "files": 217,
+    "logSectionBytes": 1458240,
+    "logWordAndNameInKeywords": 13150,
+    "logWordsNonZero": 17799,
+    "logs": 18183,
+    "logsMultipleCreated": 0,
+    "logsWithKeywords": 17901,
+    "logsWithoutCreated": 0,
+    "mappedBytes": 1522806,
+    "nameInKeywords": 13691,
+    "streams": 384,
+    "unmappedTail": 126465
+  },
+  "differentActivePairs": [
+    [
+      "ecef0ce6",
+      15000,
+      0,
+      2307,
+      2307,
+      1982,
+      1982,
+      2048
+    ],
+    [
+      "894f7195",
+      15000,
+      0,
+      2307,
+      2307,
+      1982,
+      1982,
+      2048
+    ],
+    [
+      "ec86dbb8",
+      15000,
+      0,
+      2307,
+      2307,
+      1982,
+      1982,
+      2048
+    ],
+    [
+      "66d39285",
+      15000,
+      0,
+      2365,
+      2363,
+      2038,
+      2038,
+      2103
+    ],
+    [
+      "e9e28586",
+      15000,
+      0,
+      2463,
+      2461,
+      2136,
+      2136,
+      2201
+    ],
+    [
+      "a6b03cf8",
+      15000,
+      0,
+      2463,
+      2461,
+      2136,
+      2136,
+      2201
+    ],
+    [
+      "79d429ac",
+      15000,
+      0,
+      2463,
+      2461,
+      2136,
+      2136,
+      2201
+    ],
+    [
+      "f839f6af",
+      15000,
+      0,
+      2463,
+      2461,
+      2136,
+      2136,
+      2201
+    ],
+    [
+      "aa82e4cc",
+      15000,
+      0,
+      2367,
+      2365,
+      2040,
+      2040,
+      2105
+    ],
+    [
+      "158442be",
+      15000,
+      0,
+      2363,
+      2361,
+      2036,
+      2036,
+      2101
+    ],
+    [
+      "b836bf47",
+      15000,
+      0,
+      2463,
+      2461,
+      2136,
+      2136,
+      2201
+    ],
+    [
+      "61ea5810",
+      15000,
+      0,
+      2365,
+      2363,
+      2038,
+      2038,
+      2103
+    ],
+    [
+      "6c0a13ca",
+      15000,
+      0,
+      2299,
+      2297,
+      1972,
+      1972,
+      2037
+    ],
+    [
+      "03b72028",
+      15000,
+      0,
+      2299,
+      2297,
+      1972,
+      1972,
+      2037
+    ],
+    [
+      "f2981cb6",
+      15000,
+      0,
+      2299,
+      2297,
+      1972,
+      1972,
+      2037
+    ],
+    [
+      "3ec02e9b",
+      15000,
+      0,
+      2435,
+      2433,
+      2108,
+      2108,
+      2173
+    ],
+    [
+      "ebb542a6",
+      15000,
+      0,
+      2299,
+      2297,
+      1972,
+      1972,
+      2037
+    ],
+    [
+      "9fb2105a",
+      15000,
+      0,
+      2463,
+      2459,
+      2134,
+      2134,
+      2199
+    ],
+    [
+      "6c850643",
+      15000,
+      0,
+      2309,
+      2307,
+      1982,
+      1982,
+      2047
+    ],
+    [
+      "eeb0d04f",
+      15000,
+      0,
+      2465,
+      2463,
+      2138,
+      2138,
+      2203
+    ],
+    [
+      "c8a83ed6",
+      15000,
+      0,
+      2365,
+      2363,
+      2038,
+      2038,
+      2103
+    ],
+    [
+      "9d50b4a4",
+      15000,
+      0,
+      2309,
+      2307,
+      1982,
+      1982,
+      2047
+    ],
+    [
+      "273a8d53",
+      15000,
+      0,
+      4033,
+      4029,
+      3704,
+      3704,
+      3769
+    ],
+    [
+      "40e79d45",
+      15000,
+      0,
+      2407,
+      2405,
+      2082,
+      2082,
+      2147
+    ],
+    [
+      "9cc04b03",
+      15000,
+      0,
+      4103,
+      4099,
+      3774,
+      3774,
+      3839
+    ],
+    [
+      "db8a97e2",
+      15000,
+      0,
+      2809,
+      2825,
+      2480,
+      2480,
+      2545
+    ],
+    [
+      "8afc9212",
+      18000,
+      0,
+      4099,
+      4085,
+      3008,
+      3008,
+      3421
+    ],
+    [
+      "89ad8d93",
+      15000,
+      0,
+      2291,
+      2291,
+      1966,
+      1966,
+      2032
+    ],
+    [
+      "1da2b075",
+      15000,
+      0,
+      2291,
+      2291,
+      1966,
+      1966,
+      2032
+    ],
+    [
+      "cc73f8cb",
+      15000,
+      0,
+      2291,
+      2291,
+      1966,
+      1966,
+      2032
+    ],
+    [
+      "a14df008",
+      15000,
+      0,
+      2347,
+      2347,
+      2022,
+      2022,
+      2088
+    ],
+    [
+      "38ff0e82",
+      15000,
+      0,
+      2445,
+      2445,
+      2120,
+      2120,
+      2186
+    ],
+    [
+      "3dd9eaf8",
+      15000,
+      0,
+      2445,
+      2445,
+      2120,
+      2120,
+      2186
+    ],
+    [
+      "b4880b5a",
+      15000,
+      0,
+      2447,
+      2445,
+      2120,
+      2120,
+      2185
+    ],
+    [
+      "1fca948b",
+      15000,
+      0,
+      2601,
+      2599,
+      2274,
+      2274,
+      2339
+    ],
+    [
+      "0213ffbc",
+      15000,
+      0,
+      2601,
+      2599,
+      2274,
+      2274,
+      2339
+    ],
+    [
+      "a7690207",
+      15000,
+      0,
+      2351,
+      2349,
+      2024,
+      2024,
+      2089
+    ],
+    [
+      "12668ec6",
+      15000,
+      0,
+      2347,
+      2345,
+      2020,
+      2020,
+      2085
+    ],
+    [
+      "fb78c483",
+      15000,
+      0,
+      2445,
+      2445,
+      2120,
+      2120,
+      2186
+    ],
+    [
+      "8c835c79",
+      15000,
+      0,
+      2347,
+      2347,
+      2022,
+      2022,
+      2088
+    ],
+    [
+      "e002c483",
+      15000,
+      0,
+      2289,
+      2287,
+      1964,
+      1964,
+      2029
+    ]
+  ],
+  "events": {
+    "Created": {
+      "afterLastHistoryTime": 8246,
+      "followingWordMatches": 18183,
+      "highWordMatches": 14357,
+      "inObservedTimeRange": 18183,
+      "lowWordMatches": 18183,
+      "matchesFeatureRecordTime": 2387,
+      "matchesSaveHistory": 4771,
+      "stamps": 18183
+    },
+    "Deleted": {
+      "afterLastHistoryTime": 1857,
+      "followingWordMatches": 0,
+      "highWordMatches": 8,
+      "inObservedTimeRange": 2946,
+      "lowWordMatches": 2946,
+      "matchesFeatureRecordTime": 16,
+      "matchesSaveHistory": 0,
+      "stamps": 2946
+    },
+    "Modified": {
+      "afterLastHistoryTime": 2362,
+      "followingWordMatches": 0,
+      "highWordMatches": 251,
+      "inObservedTimeRange": 4705,
+      "lowWordMatches": 4705,
+      "matchesFeatureRecordTime": 185,
+      "matchesSaveHistory": 1162,
+      "stamps": 4705
+    }
+  },
+  "mismatches": [],
+  "rangesSHA256": "cdc79dbd3b906f22484d0d853a1213e43a121beb9c3499b6d4408f2699741f89"
+}

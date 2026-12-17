@@ -1,0 +1,79 @@
+{
+  "bySaveCode": {
+    "16000": {
+      "Config-N-ModelHeader": 5,
+      "Header2": 5,
+      "bytes": 77844
+    }
+  },
+  "bytesByField": {
+    "afterLogWordsUnknown": 80,
+    "beforeExternalObjectUnknown": 60,
+    "classDeclaration": 1220,
+    "classReference": 4404,
+    "eventCode": 2392,
+    "eventName": 21828,
+    "featureName": 31120,
+    "fileDefinitionString": 856,
+    "headerWordUnknown": 40,
+    "logCount": 20,
+    "logWord": 4064,
+    "stampCount": 2032,
+    "stampSeconds": 4784,
+    "stampWordsUnknown": 4784,
+    "string": 120,
+    "stringCount": 40
+  },
+  "counts": {
+    "activeHeaderPairs": 5,
+    "activeHeaderPairsLogPrefixEqual": 5,
+    "activeHeaderPairsWholeEqual": 5,
+    "files": 5,
+    "logSectionBytes": 76428,
+    "logWordAndNameInKeywords": 982,
+    "logWordsNonZero": 1006,
+    "logs": 1016,
+    "logsMultipleCreated": 0,
+    "logsWithKeywords": 1016,
+    "logsWithoutCreated": 0,
+    "mappedBytes": 77844,
+    "nameInKeywords": 994,
+    "streams": 10,
+    "unmappedTail": 3046
+  },
+  "differentActivePairs": [],
+  "events": {
+    "Created": {
+      "afterLastHistoryTime": 846,
+      "followingWordMatches": 1016,
+      "highWordMatches": 1016,
+      "inObservedTimeRange": 1016,
+      "lowWordMatches": 1016,
+      "matchesFeatureRecordTime": 70,
+      "matchesSaveHistory": 0,
+      "stamps": 1016
+    },
+    "Deleted": {
+      "afterLastHistoryTime": 30,
+      "followingWordMatches": 0,
+      "highWordMatches": 0,
+      "inObservedTimeRange": 30,
+      "lowWordMatches": 30,
+      "matchesFeatureRecordTime": 0,
+      "matchesSaveHistory": 0,
+      "stamps": 30
+    },
+    "Modified": {
+      "afterLastHistoryTime": 100,
+      "followingWordMatches": 0,
+      "highWordMatches": 0,
+      "inObservedTimeRange": 150,
+      "lowWordMatches": 150,
+      "matchesFeatureRecordTime": 0,
+      "matchesSaveHistory": 0,
+      "stamps": 150
+    }
+  },
+  "mismatches": [],
+  "rangesSHA256": "aab52e53d2168bc152927779dbc8422b4beb93f67345a51c9923c1c9d41f14e2"
+}
