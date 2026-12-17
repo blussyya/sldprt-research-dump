@@ -1,0 +1,44 @@
+{
+  "byCode": {
+    "9000": {
+      "candidates": 1083,
+      "closedWithoutTolerance": 28,
+      "sameOld": 1055
+    },
+    "10000": {
+      "candidates": 155,
+      "closedWithoutTolerance": 6,
+      "sameOld": 149
+    },
+    "11000": {
+      "candidates": 680,
+      "closedWithoutTolerance": 34,
+      "sameOld": 571
+    },
+    "14000": {
+      "candidates": 19,
+      "closedWithoutTolerance": 1,
+      "sameOld": 18
+    }
+  },
+  "failures": [
+    [
+      11000,
+      false,
+      "",
+      65
+    ],
+    [
+      11000,
+      false,
+      "tolerance suffix strings",
+      10
+    ]
+  ],
+  "totals": {
+    "candidates": 1937,
+    "closedWithoutTolerance": 69,
+    "sameOld": 1793
+  },
+  "types": []
+}

@@ -1,0 +1,58 @@
+{
+  "byCode": {
+    "16000": {
+      "bothF64Finite": 2,
+      "bytesWalked": 1832,
+      "candidateMode0": 2,
+      "candidates": 27,
+      "closedWithoutTolerance": 2,
+      "literalTolerance": 1,
+      "new": 1,
+      "nonzeroFirstOrSecondF64": 0,
+      "oppositeNonzeroF64": 0,
+      "relations": 14,
+      "sameOld": 22,
+      "toleranceBodyWidth107": 2,
+      "toleranceRows": 2,
+      "withoutToleranceRejected": 1
+    }
+  },
+  "failures": [
+    [
+      16000,
+      false,
+      "handle header",
+      1
+    ],
+    [
+      16000,
+      false,
+      "pattern trailer",
+      1
+    ]
+  ],
+  "totals": {
+    "bothF64Finite": 2,
+    "bytesWalked": 1832,
+    "candidateMode0": 2,
+    "candidates": 27,
+    "closedWithoutTolerance": 2,
+    "literalTolerance": 1,
+    "new": 1,
+    "relations": 14,
+    "sameOld": 22,
+    "toleranceBodyWidth107": 2,
+    "toleranceRows": 2,
+    "withoutToleranceRejected": 1
+  },
+  "types": [
+    [
+      16000,
+      "?",
+      15,
+      2,
+      "standard",
+      2
+    ]
+  ]
+}

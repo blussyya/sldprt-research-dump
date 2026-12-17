@@ -1,0 +1,63 @@
+{
+  "counts": {
+    "active": 50,
+    "labelMatches": 1,
+    "nonzeroOppositeLowerDirection": 0,
+    "nonzeroShiftedMatch": 0,
+    "nonzeroStoredDirection": 0,
+    "nonzeroSwappedDirection": 0,
+    "oldNonzeroVariance": 0,
+    "oppositeLowerDirection": 1,
+    "parsedModeMatches": 1,
+    "pmiNonzeroVariance": 0,
+    "sameExactScalar": 1,
+    "seen": 50,
+    "storedDirection": 1,
+    "swappedDirection": 1,
+    "variationComparable": 1
+  },
+  "mode": [
+    [
+      0,
+      false,
+      false,
+      false,
+      1
+    ],
+    [
+      0,
+      true,
+      true,
+      true,
+      34
+    ],
+    [
+      2,
+      false,
+      false,
+      false,
+      3
+    ],
+    [
+      2,
+      false,
+      true,
+      false,
+      7
+    ],
+    [
+      2,
+      true,
+      true,
+      true,
+      4
+    ],
+    [
+      4,
+      false,
+      true,
+      false,
+      1
+    ]
+  ]
+}
