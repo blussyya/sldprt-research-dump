@@ -1,0 +1,84 @@
+{
+  "counts": {
+    "Animator": {
+      "bodyF64After42MinusOne": 142,
+      "completeBoundaries": 155,
+      "duplicateNameCloses": 155,
+      "form6": 155,
+      "headersRead": 157,
+      "sections": 157,
+      "shiftedHeaderSentinelMatches": 0,
+      "unclosedPayload": 2,
+      "versionAgreesWithFile": 143
+    },
+    "Animator__ZLB": {
+      "bodyF64After42MinusOne": 11,
+      "completeBoundaries": 15,
+      "duplicateNameCloses": 12,
+      "form2": 4,
+      "form6": 11,
+      "headersRead": 15,
+      "sections": 15,
+      "shiftedHeaderSentinelMatches": 0,
+      "versionAgreesWithFile": 8
+    }
+  },
+  "forms": [
+    [
+      "Animator",
+      3,
+      6,
+      131,
+      48
+    ],
+    [
+      "Animator",
+      3,
+      6,
+      135,
+      107
+    ],
+    [
+      "Animator__ZLB",
+      1,
+      2,
+      66,
+      3
+    ],
+    [
+      "Animator__ZLB",
+      1,
+      2,
+      80,
+      1
+    ],
+    [
+      "Animator__ZLB",
+      1,
+      6,
+      111,
+      2
+    ],
+    [
+      "Animator__ZLB",
+      1,
+      6,
+      115,
+      1
+    ],
+    [
+      "Animator__ZLB",
+      3,
+      6,
+      123,
+      5
+    ],
+    [
+      "Animator__ZLB",
+      3,
+      6,
+      131,
+      3
+    ]
+  ]
+}

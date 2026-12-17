@@ -1,0 +1,58 @@
+{
+  "byLabel": {
+    "expanded": {
+      "animation.afterTypeUnknown": 148,
+      "animation.afterWordsUnknown": 126,
+      "animation.beforeF64Unknown": 286,
+      "animation.beforeTypeUnknown": 48,
+      "animation.emptyCString": 32,
+      "animation.fourWordUnknown": 44,
+      "animation.guidString": 640,
+      "animation.keyClass": 315,
+      "animation.managerClass": 390,
+      "animation.middleFieldsUnknown": 363,
+      "animation.minusOneF64": 88,
+      "animation.nextScalarF64Unknown": 88,
+      "animation.oneWordUnknown": 84,
+      "animation.releaseCode": 60,
+      "animation.repeatedStudyName": 388,
+      "animation.signedSentinel": 136,
+      "animation.studyName": 468,
+      "animation.thousandF64Unknown": 32,
+      "animation.typeWord": 60,
+      "animation.zeroPrefixUnknown": 240
+    },
+    "extracted": {
+      "animation.afterWordsUnknown": 3218,
+      "animation.beforeF64Unknown": 4030,
+      "animation.emptyCString": 628,
+      "animation.fourWordUnknown": 620,
+      "animation.guidString": 12560,
+      "animation.keyClass": 3297,
+      "animation.managerClass": 4082,
+      "animation.middleFieldsUnknown": 5115,
+      "animation.minusOneF64": 1240,
+      "animation.nextScalarF64Unknown": 1240,
+      "animation.oneWordUnknown": 938,
+      "animation.releaseCode": 628,
+      "animation.repeatedStudyName": 4866,
+      "animation.signedSentinel": 1248,
+      "animation.studyName": 4930,
+      "animation.typeWord": 620,
+      "animation.zeroPrefixUnknown": 3720
+    }
+  },
+  "conflicts": {},
+  "deltaSHA256": "c726a0003f8f8c4a2c8f2b1e8951e6c9a873e5a6140e1fed2f7b20584a61db30",
+  "expandedExplicitUnknown": 137668,
+  "extractedExplicitUnknown": 9926882,
+  "newBytes": {
+    "expanded": 4036,
+    "extracted": 52980
+  },
+  "remainingBytes": {
+    "expanded": 91345,
+    "extracted": 17794454
+  },
+  "remainingResolvedFeatures": 9356763
+}
