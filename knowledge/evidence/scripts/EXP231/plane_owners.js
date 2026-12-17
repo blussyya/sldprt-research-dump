@@ -65,6 +65,7 @@ function limits(t,q){
  return vals.flatMap(x=>[Math.max(...x),Math.min(...x)]);
 }
 
+function main(){
 const stats={}, rows=[], stopped=[], seen=new Set();
 const record=(key,n=1)=>{stats[key]=(stats[key]??0)+n;};
 for(const dir of ['test files new','test files original']){
@@ -120,3 +121,7 @@ for(const dir of ['test files new','test files original']){
  }
 }
 process.stdout.write(JSON.stringify({counts:stats,rows,stopped},null,2)+'\n');
+}
+
+module.exports={open};
+if(require.main===module)main();
