@@ -1,0 +1,49 @@
+{
+  "byCode": {
+    "15000": {
+      "centresWithSeveralCircleAxes": 0,
+      "circleCentres": 5,
+      "circleCentresOfOtherRadius": 0,
+      "cylinderAxisOnly": 0,
+      "equalRadiusCircularEdge": 5,
+      "equalRadiusCylinder": 4,
+      "exactCopies": 5,
+      "maxCentreErrorMetres": 2.4532694666933987e-18,
+      "noVerifiedGeometry": 0,
+      "pairedScalars": 5,
+      "shiftedPointMatches": 0,
+      "toleranceBranch": 0
+    },
+    "4700": {
+      "centresWithSeveralCircleAxes": 0,
+      "circleCentres": 3,
+      "circleCentresOfOtherRadius": 0,
+      "cylinderAxisOnly": 0,
+      "equalRadiusCircularEdge": 3,
+      "equalRadiusCylinder": 2,
+      "exactCopies": 3,
+      "maxCentreErrorMetres": 2.4532694666933987e-18,
+      "noVerifiedGeometry": 0,
+      "pairedScalars": 3,
+      "shiftedPointMatches": 0,
+      "toleranceBranch": 0
+    }
+  },
+  "counts": {
+    "centresWithSeveralCircleAxes": 0,
+    "circleCentres": 8,
+    "circleCentresOfOtherRadius": 0,
+    "cylinderAxisOnly": 0,
+    "distinctPartsWithAxisOnly": 0,
+    "distinctPartsWithCentre": 8,
+    "equalRadiusCircularEdge": 8,
+    "equalRadiusCylinder": 6,
+    "exactCopies": 8,
+    "maxCentreErrorMetres": 2.4532694666933987e-18,
+    "noVerifiedGeometry": 0,
+    "pairedScalars": 8,
+    "partsWithoutStep": 50,
+    "shiftedPointMatches": 0,
+    "toleranceBranch": 0
+  }
+}
