@@ -2123,3 +2123,9 @@ triangle and strip counts. Read the body face counts to group the records.
 
 The [active row](evidence/2026-12-17_v0.5-EXP191.md) matches the first named
 configuration in CMgr. Two configurations share one change stamp in one part.
+
+## EXP-192, 2026-12-17. Sketch arrays with virtual sharps
+
+[Walking alternative record boundaries](evidence/2026-12-17_v0.5-EXP192.md)
+recovers skipped point and segment lists. Two extended lines meet at the
+stored coordinates of each virtual sharp.

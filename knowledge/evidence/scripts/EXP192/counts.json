@@ -1,0 +1,218 @@
+{
+  "byCode": {
+    "4700": {
+      "alternativePathsRejected": 2,
+      "ambiguousBeforeProof": 1,
+      "arcs": 3,
+      "arrays": 4,
+      "bytes": 6974,
+      "handles": 11,
+      "later": 0,
+      "lines": 10,
+      "points": 25
+    },
+    "7000": {
+      "alternativePathsRejected": 0,
+      "ambiguousBeforeProof": 0,
+      "arcRadii": 2,
+      "arcs": 2,
+      "arrays": 2,
+      "bytes": 4454,
+      "handles": 12,
+      "later": 0,
+      "lines": 6,
+      "points": 16
+    },
+    "8000": {
+      "alternativePathsRejected": 10,
+      "ambiguousBeforeProof": 4,
+      "arcRadii": 3,
+      "arcs": 3,
+      "arrays": 15,
+      "bytes": 45585,
+      "endpoints": 2,
+      "handles": 94,
+      "later": 0,
+      "lines": 94,
+      "points": 182,
+      "sharp": 1
+    },
+    "9000": {
+      "alternativePathsRejected": 74,
+      "ambiguousBeforeProof": 25,
+      "arcs": 0,
+      "arrays": 43,
+      "bytes": 96718,
+      "handles": 326,
+      "later": 0,
+      "lines": 258,
+      "points": 330
+    },
+    "10000": {
+      "alternativePathsRejected": 0,
+      "ambiguousBeforeProof": 0,
+      "arcRadii": 4,
+      "arcs": 7,
+      "arrays": 3,
+      "bytes": 12846,
+      "handles": 48,
+      "later": 0,
+      "lines": 32,
+      "points": 50
+    },
+    "11000": {
+      "alternativePathsRejected": 0,
+      "ambiguousBeforeProof": 0,
+      "arcRadii": 4,
+      "arcs": 18,
+      "arrays": 10,
+      "bytes": 195839,
+      "handles": 127,
+      "later": 5,
+      "lines": 958,
+      "points": 714
+    },
+    "12000": {
+      "alternativePathsRejected": 0,
+      "ambiguousBeforeProof": 0,
+      "arcRadii": 6,
+      "arcs": 28,
+      "arrays": 8,
+      "bytes": 48510,
+      "endpoints": 4,
+      "handles": 131,
+      "later": 0,
+      "lines": 111,
+      "points": 176,
+      "sharp": 2
+    },
+    "13000": {
+      "alternativePathsRejected": 0,
+      "ambiguousBeforeProof": 0,
+      "arcRadii": 3,
+      "arcs": 3,
+      "arrays": 3,
+      "bytes": 9884,
+      "endpoints": 2,
+      "handles": 35,
+      "later": 0,
+      "lines": 22,
+      "points": 38,
+      "sharp": 1
+    },
+    "15000": {
+      "alternativePathsRejected": 0,
+      "ambiguousBeforeProof": 0,
+      "arcRadii": 32,
+      "arcs": 41,
+      "arrays": 4,
+      "bytes": 27322,
+      "handles": 88,
+      "later": 0,
+      "lines": 34,
+      "points": 128
+    },
+    "16000": {
+      "alternativePathsRejected": 0,
+      "ambiguousBeforeProof": 0,
+      "arcRadii": 90,
+      "arcs": 171,
+      "arrays": 15,
+      "bytes": 156425,
+      "endpoints": 8,
+      "handles": 437,
+      "later": 0,
+      "lines": 276,
+      "points": 659,
+      "sharp": 4
+    },
+    "17000": {
+      "alternativePathsRejected": 0,
+      "ambiguousBeforeProof": 0,
+      "arcRadii": 49,
+      "arcs": 59,
+      "arrays": 7,
+      "bytes": 61953,
+      "endpoints": 56,
+      "handles": 217,
+      "later": 0,
+      "lines": 86,
+      "points": 265,
+      "sharp": 28
+    },
+    "18000": {
+      "alternativePathsRejected": 0,
+      "ambiguousBeforeProof": 0,
+      "arcRadii": 125,
+      "arcs": 535,
+      "arrays": 34,
+      "bytes": 417548,
+      "handles": 651,
+      "later": 0,
+      "lines": 433,
+      "points": 1808
+    },
+    "19000": {
+      "alternativePathsRejected": 0,
+      "ambiguousBeforeProof": 0,
+      "arcRadii": 2,
+      "arcs": 2,
+      "arrays": 1,
+      "bytes": 3412,
+      "endpoints": 2,
+      "handles": 18,
+      "later": 0,
+      "lines": 7,
+      "points": 14,
+      "sharp": 1
+    }
+  },
+  "pending": [
+    [
+      "0739c559",
+      7,
+      8000,
+      642941,
+      14,
+      0,
+      0
+    ],
+    [
+      "54b05886",
+      8,
+      12000,
+      86777,
+      63,
+      1,
+      0
+    ],
+    [
+      "d381ebab",
+      8,
+      12000,
+      84463,
+      63,
+      1,
+      0
+    ],
+    [
+      "7841a106",
+      9,
+      13000,
+      6248,
+      68,
+      0,
+      0
+    ],
+    [
+      "51f01927",
+      10,
+      18000,
+      218495,
+      12,
+      0,
+      0
+    ]
+  ],
+  "rangesSHA256": "3305db109de3a6f92f3ed3d29911e1c8adf90317d522e4c05b9083063f7f5f21"
+}
