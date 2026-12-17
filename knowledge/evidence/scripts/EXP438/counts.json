@@ -1,0 +1,113 @@
+{
+  "faces": [
+    [
+      "8c323b93",
+      17,
+      0,
+      259,
+      183,
+      {
+        "positions": 29,
+        "gridTargets": 10,
+        "anchorCandidates": 19,
+        "nativeChart": 8,
+        "chartExact": 8,
+        "chartWithin1um": 8,
+        "chartMaxErrorMetres": 2.543628099617757e-9,
+        "planeMaxErrorMetres": 2.536582943675762e-9,
+        "startTests": [
+          [
+            218,
+            true
+          ]
+        ],
+        "counts": {
+          "V": {
+            "n": 9,
+            "exact": 0,
+            "linear1nm": 0,
+            "maxError": 0.000002547595442028568,
+            "maxParamError": 0.000010462106681319305,
+            "gridPositions": 9,
+            "chordWithin1nm": 9,
+            "nativeExact": 1,
+            "savedUVExact": 7,
+            "chordErrorMetres": 3.6702194335420797e-10,
+            "nativeProjectedErrorMetres": 4.540667540985388e-8,
+            "savedUVProjectedErrorMetres": 3.7178328554885665e-10
+          },
+          "U": {
+            "n": 1,
+            "exact": 0,
+            "linear1nm": 0,
+            "maxError": 0.000001602781147637352,
+            "maxParamError": 2.397395493236587e-8,
+            "gridPositions": 1,
+            "chordWithin1nm": 1,
+            "nativeExact": 0,
+            "savedUVExact": 0,
+            "chordErrorMetres": 1.6723140232395174e-10,
+            "nativeProjectedErrorMetres": 0.0000020094453824099185,
+            "savedUVProjectedErrorMetres": 2.2193246631342507e-8
+          }
+        },
+        "tests": 10
+      }
+    ],
+    [
+      "8c323b93",
+      17,
+      0,
+      265,
+      181,
+      {
+        "positions": 28,
+        "gridTargets": 10,
+        "anchorCandidates": 18,
+        "nativeChart": 7,
+        "chartExact": 6,
+        "chartWithin1um": 7,
+        "chartMaxErrorMetres": 2.5400665837247603e-9,
+        "planeMaxErrorMetres": 2.536582943690746e-9,
+        "startTests": [
+          [
+            224,
+            true
+          ]
+        ],
+        "counts": {
+          "V": {
+            "n": 9,
+            "exact": 0,
+            "linear1nm": 0,
+            "maxError": 0.000001231343085729923,
+            "maxParamError": 0.000009548619832155936,
+            "gridPositions": 9,
+            "chordWithin1nm": 9,
+            "nativeExact": 1,
+            "savedUVExact": 5,
+            "chordErrorMetres": 2.7470118813320517e-10,
+            "nativeProjectedErrorMetres": 3.774665262697076e-8,
+            "savedUVProjectedErrorMetres": 2.747014000424199e-10
+          },
+          "U": {
+            "n": 1,
+            "exact": 0,
+            "linear1nm": 0,
+            "maxError": 8.90276572827528e-7,
+            "maxParamError": 2.4120175079467288e-8,
+            "gridPositions": 1,
+            "chordWithin1nm": 1,
+            "nativeExact": 0,
+            "savedUVExact": 0,
+            "chordErrorMetres": 2.3062607077232233e-11,
+            "nativeProjectedErrorMetres": 0.0000019142971386667602,
+            "savedUVProjectedErrorMetres": 1.690157689657041e-8
+          }
+        },
+        "tests": 10
+      }
+    ]
+  ],
+  "rangesSHA256": "3d64f06d59d46d8815228bcafd0ccd5ef5efcfd42b539e270916c46141b84b97"
+}
