@@ -1,0 +1,37 @@
+{
+  "checks": [
+    [
+      "8c323b93",
+      17,
+      0,
+      768766,
+      259,
+      {
+        "predicted": 1591,
+        "observed": 1591,
+        "paired": 1591,
+        "uvExact": 1591,
+        "xyzExact": 1590,
+        "missedPrediction": 0,
+        "maxErrorMetres": 5.820766091346741e-11
+      }
+    ],
+    [
+      "8c323b93",
+      17,
+      0,
+      1359968,
+      265,
+      {
+        "predicted": 1606,
+        "observed": 1606,
+        "paired": 1606,
+        "uvExact": 1606,
+        "xyzExact": 1601,
+        "missedPrediction": 0,
+        "maxErrorMetres": 2.3283064365386963e-10
+      }
+    ]
+  ],
+  "rangesSHA256": "9442ae9f9f13c4774b4be6e6aeacae4e7023f6d25de9cfc1f98f9284dc213681"
+}
