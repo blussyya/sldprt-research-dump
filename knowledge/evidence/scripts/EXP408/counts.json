@@ -1,0 +1,36 @@
+{
+  "byType": {
+    "blend": {
+      "faces": 2,
+      "vertices": 3303,
+      "unsupported": 3303
+    },
+    "bspline": {
+      "faces": 6,
+      "vertices": 28472,
+      "offFace": 4711,
+      "edgeEvaluated": 4711,
+      "bestEdge.bspline": 4655,
+      "edgeWithin1um": 0,
+      "edgeWithin10um": 0,
+      "edgeBetterThanFace": 56,
+      "edgeAlreadyTolerant": 0,
+      "bestEdge.trimmed": 56
+    }
+  },
+  "byFile": {
+    "b8fa3e6c": {
+      "faces": 2,
+      "vertices": 3303
+    },
+    "8c323b93": {
+      "faces": 2,
+      "vertices": 28368
+    },
+    "03d40c03": {
+      "faces": 4,
+      "vertices": 104
+    }
+  },
+  "rangesSHA256": "2639af381b1f96f4de4e53947e9aaf44eecf7ee1c184c700a71a392045224e84"
+}

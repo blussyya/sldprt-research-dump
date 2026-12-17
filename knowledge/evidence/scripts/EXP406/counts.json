@@ -1,0 +1,79 @@
+{
+  "byCode": {
+    "4700": {
+      "oldOmitted": 4
+    },
+    "7000": {
+      "oldOmitted": 2
+    },
+    "8000": {
+      "oldOmitted": 13
+    },
+    "9000": {
+      "oldOmitted": 25
+    },
+    "12000": {
+      "alternateMarkerArc": 0,
+      "alternateMarkerLine": 2,
+      "alternateMarkerPoint": 0,
+      "alternatePointPayload": 0,
+      "arcs": 4,
+      "bytes": 8590,
+      "externalNameBounded": 5,
+      "externalObjects": 5,
+      "lines": 18,
+      "lists": 2,
+      "oldOmitted": 2,
+      "points": 32
+    },
+    "13000": {
+      "alternateMarkerArc": 22,
+      "alternateMarkerLine": 0,
+      "alternateMarkerPoint": 0,
+      "alternatePointPayload": 0,
+      "arcs": 25,
+      "bytes": 47811,
+      "equalArcRadii1nm": 2,
+      "externalNameBounded": 5,
+      "externalObjects": 5,
+      "lines": 143,
+      "lists": 4,
+      "oldOmitted": 1,
+      "points": 175,
+      "shiftedCentreEqual1nm": 0,
+      "shiftedCentreTested": 4,
+      "testedArcRadii": 2
+    },
+    "15000": {
+      "oldOmitted": 1
+    },
+    "16000": {
+      "oldOmitted": 2
+    },
+    "17000": {
+      "oldOmitted": 2
+    },
+    "18000": {
+      "oldOmitted": 1
+    }
+  },
+  "rangesSHA256": "540cd1abb4566c2c01c5d7ac81b993d543994de78e93aa921923cec9701fa127",
+  "totals": {
+    "alternateMarkerArc": 22,
+    "alternateMarkerLine": 2,
+    "alternateMarkerPoint": 0,
+    "alternatePointPayload": 0,
+    "arcs": 29,
+    "bytes": 56401,
+    "equalArcRadii1nm": 2,
+    "externalNameBounded": 10,
+    "externalObjects": 10,
+    "lines": 161,
+    "lists": 6,
+    "oldOmitted": 53,
+    "points": 207,
+    "shiftedCentreEqual1nm": 0,
+    "shiftedCentreTested": 4,
+    "testedArcRadii": 2
+  }
+}

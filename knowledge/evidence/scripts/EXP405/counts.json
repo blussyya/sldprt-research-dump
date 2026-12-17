@@ -1,0 +1,37 @@
+{
+  "byType": {
+    "blend": {
+      "faces": 2,
+      "vertices": 3303,
+      "unsupported": 3303
+    },
+    "bspline": {
+      "faces": 6,
+      "vertices": 28472,
+      "evaluated": 28472,
+      "directNear1um": 19732,
+      "directNear10um": 23761,
+      "f32CornersNear1um": 19732,
+      "f32CornersNear10um": 23761,
+      "projectedNear1um": 19735,
+      "projectedNear10um": 23761,
+      "rescuedFromOver10um": 0,
+      "stillOver10um": 4711
+    }
+  },
+  "byFile": {
+    "b8fa3e6c": {
+      "faces": 2,
+      "vertices": 3303
+    },
+    "8c323b93": {
+      "faces": 2,
+      "vertices": 28368
+    },
+    "03d40c03": {
+      "faces": 4,
+      "vertices": 104
+    }
+  },
+  "rangesSHA256": "94a29154078245382786febd6e42f7fc84321cf40c5a6297da10f00b35adce31"
+}

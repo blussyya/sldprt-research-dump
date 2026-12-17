@@ -1,0 +1,42 @@
+{
+  "byType": {
+    "blend": {
+      "faces": 2,
+      "vertices": 3303,
+      "unsupported": 3303
+    },
+    "bspline": {
+      "faces": 6,
+      "vertices": 28472,
+      "labelledPosition": 18299,
+      "directlyIndexedLabel": 18211,
+      "labelledPositionOver10um": 4711,
+      "labelledPositionNear1um": 9559,
+      "outsideDomain": 8984,
+      "outsideDomainOver10um": 1999,
+      "farOutsideDomain": 4429,
+      "farOutsideDomainOver10um": 1999,
+      "normalTested": 4711,
+      "mostlyNormal": 4711,
+      "mostlyNormalPositive": 4711,
+      "unlabelledPosition": 10173,
+      "unlabelledPositionOver10um": 0,
+      "unlabelledPositionNear1um": 10173
+    }
+  },
+  "byFile": {
+    "b8fa3e6c": {
+      "faces": 2,
+      "vertices": 3303
+    },
+    "8c323b93": {
+      "faces": 2,
+      "vertices": 28368
+    },
+    "03d40c03": {
+      "faces": 4,
+      "vertices": 104
+    }
+  },
+  "rangesSHA256": "990fe13ca9a4664c62d037e9dfdbf20ad46730932096e22ba6ea71d403d75326"
+}
