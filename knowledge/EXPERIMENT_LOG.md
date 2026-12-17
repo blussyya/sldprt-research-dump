@@ -2162,3 +2162,9 @@ external objects' variable lengths count toward the ellipse stride.
 [Configuration appearance bytes](evidence/2026-12-17_v0.5-EXP198.md) match
 the manager on 207 original and 255 later parts. The display-state copy
 differs on many of the same parts.
+
+## EXP-199, 2026-12-17. Source slots in external sketch references
+
+[Versioned component widths](evidence/2026-12-17_v0.5-EXP199.md) locate the
+owning feature ID. The handle slot and the digits in the saved entity name
+can differ because the latter give the entity ID.

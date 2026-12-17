@@ -1,0 +1,73 @@
+{
+  "entity": {
+    "line": {
+      "checked": 5,
+      "entityID": 5,
+      "entityIDPlusOne": 0,
+      "nextSlot": 0,
+      "slotPlusOne": 5
+    },
+    "point": {
+      "checked": 860,
+      "entityID": 860,
+      "entityIDPlusOne": 0,
+      "nextSlot": 0,
+      "slotPlusOne": 859
+    }
+  },
+  "files": 250,
+  "groups": {
+    "9000": {
+      "comparableFeature": 494,
+      "featureMatch": 494,
+      "featureShift+2": 0,
+      "featureShift+4": 0,
+      "featureShift-2": 0,
+      "featureShift-4": 0,
+      "namedEntity": 494,
+      "sampled": 3185
+    },
+    "10000": {
+      "comparableFeature": 75,
+      "featureMatch": 75,
+      "featureShift+2": 0,
+      "featureShift+4": 0,
+      "featureShift-2": 0,
+      "featureShift-4": 0,
+      "namedEntity": 75,
+      "sampled": 482
+    },
+    "11000": {
+      "comparableFeature": 286,
+      "featureMatch": 286,
+      "featureShift+2": 0,
+      "featureShift+4": 0,
+      "featureShift-2": 0,
+      "featureShift-4": 0,
+      "namedEntity": 286,
+      "sampled": 1796
+    },
+    "14000": {
+      "comparableFeature": 10,
+      "featureMatch": 10,
+      "featureShift+2": 0,
+      "featureShift+4": 0,
+      "featureShift-2": 0,
+      "featureShift-4": 0,
+      "namedEntity": 10,
+      "sampled": 59
+    }
+  },
+  "rangesSHA256": "a4e84c99823e6ba7f0d3f1c5b706b2c97a37d1cf8261d951e5ab1c72cdc74025",
+  "results": {},
+  "totals": {
+    "comparableFeature": 865,
+    "featureMatch": 865,
+    "featureShift+2": 0,
+    "featureShift+4": 0,
+    "featureShift-2": 0,
+    "featureShift-4": 0,
+    "namedEntity": 865,
+    "sampled": 5522
+  }
+}

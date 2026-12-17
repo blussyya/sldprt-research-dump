@@ -1,0 +1,43 @@
+{
+  "entity": {
+    "line": {
+      "checked": 15,
+      "entityID": 15,
+      "entityIDPlusOne": 0,
+      "nextSlot": 0,
+      "slotPlusOne": 14
+    },
+    "point": {
+      "checked": 9,
+      "entityID": 9,
+      "entityIDPlusOne": 0,
+      "nextSlot": 0,
+      "slotPlusOne": 9
+    }
+  },
+  "files": 5,
+  "groups": {
+    "16000": {
+      "comparableFeature": 24,
+      "featureMatch": 24,
+      "featureShift+2": 0,
+      "featureShift+4": 0,
+      "featureShift-2": 0,
+      "featureShift-4": 0,
+      "namedEntity": 24,
+      "sampled": 84
+    }
+  },
+  "rangesSHA256": "0bf02288e3035d24e665b6e72b845527389b6318d3e0df5736f53518e25ab86b",
+  "results": {},
+  "totals": {
+    "comparableFeature": 24,
+    "featureMatch": 24,
+    "featureShift+2": 0,
+    "featureShift+4": 0,
+    "featureShift-2": 0,
+    "featureShift-4": 0,
+    "namedEntity": 24,
+    "sampled": 84
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "entity": {
+    "arc": {
+      "checked": 15,
+      "entityID": 15,
+      "entityIDPlusOne": 0,
+      "nextSlot": 0,
+      "slotPlusOne": 15
+    },
+    "line": {
+      "checked": 67,
+      "entityID": 67,
+      "entityIDPlusOne": 0,
+      "nextSlot": 0,
+      "slotPlusOne": 24
+    },
+    "point": {
+      "checked": 353,
+      "entityID": 353,
+      "entityIDPlusOne": 0,
+      "nextSlot": 0,
+      "slotPlusOne": 348
+    }
+  },
+  "files": 217,
+  "groups": {
+    "629": {},
+    "1500": {},
+    "1950": {},
+    "3400": {},
+    "4400": {},
+    "4700": {
+      "comparableFeature": 31,
+      "featureMatch": 31,
+      "featureShift+2": 0,
+      "featureShift+4": 0,
+      "featureShift-2": 0,
+      "featureShift-4": 0,
+      "namedEntity": 31,
+      "sampled": 35
+    },
+    "6000": {},
+    "7000": {
+      "comparableFeature": 14,
+      "featureMatch": 14,
+      "featureShift+2": 0,
+      "featureShift+4": 0,
+      "featureShift-2": 0,
+      "featureShift-4": 0,
+      "namedEntity": 14,
+      "sampled": 52
+    },
+    "8000": {
+      "comparableFeature": 8,
+      "featureMatch": 8,
+      "featureShift+2": 0,
+      "featureShift+4": 0,
+      "featureShift-2": 0,
+      "featureShift-4": 0,
+      "namedEntity": 8,
+      "sampled": 44
+    },
+    "9000": {
+      "comparableFeature": 99,
+      "featureMatch": 99,
+      "featureShift+2": 0,
+      "featureShift+4": 0,
+      "featureShift-2": 0,
+      "featureShift-4": 0,
+      "namedEntity": 99,
+      "sampled": 441
+    },
+    "10000": {
+      "comparableFeature": 6,
+      "featureMatch": 6,
+      "featureShift+2": 0,
+      "featureShift+4": 0,
+      "featureShift-2": 0,
+      "featureShift-4": 0,
+      "namedEntity": 7,
+      "noOneSourceArray": 4,
+      "sampled": 12,
+      "unmatchedName": 1
+    },
+    "11000": {
+      "comparableFeature": 73,
+      "featureMatch": 73,
+      "featureShift+2": 0,
+      "featureShift+4": 0,
+      "featureShift-2": 0,
+      "featureShift-4": 0,
+      "namedEntity": 74,
+      "noOneSourceArray": 2,
+      "sampled": 118,
+      "unmatchedName": 1
+    },
+    "12000": {
+      "comparableFeature": 10,
+      "featureMatch": 10,
+      "featureShift+2": 0,
+      "featureShift+4": 0,
+      "featureShift-2": 0,
+      "featureShift-4": 0,
+      "namedEntity": 10,
+      "sampled": 107
+    },
+    "13000": {
+      "comparableFeature": 22,
+      "featureMatch": 22,
+      "featureShift+2": 0,
+      "featureShift+4": 0,
+      "featureShift-2": 0,
+      "featureShift-4": 0,
+      "namedEntity": 22,
+      "noOneSourceArray": 2,
+      "sampled": 68
+    },
+    "14000": {
+      "comparableFeature": 1,
+      "featureMatch": 1,
+      "featureShift+2": 0,
+      "featureShift+4": 0,
+      "featureShift-2": 0,
+      "featureShift-4": 0,
+      "namedEntity": 1,
+      "sampled": 5
+    },
+    "15000": {
+      "comparableFeature": 65,
+      "featureMatch": 65,
+      "featureShift+2": 0,
+      "featureShift+4": 0,
+      "featureShift-2": 0,
+      "featureShift-4": 0,
+      "namedEntity": 65,
+      "noOneSourceArray": 8,
+      "sampled": 124
+    },
+    "16000": {
+      "comparableFeature": 83,
+      "featureMatch": 83,
+      "featureShift+2": 0,
+      "featureShift+4": 0,
+      "featureShift-2": 0,
+      "featureShift-4": 0,
+      "namedEntity": 83,
+      "sampled": 435
+    },
+    "17000": {
+      "comparableFeature": 18,
+      "featureMatch": 18,
+      "featureShift+2": 0,
+      "featureShift+4": 0,
+      "featureShift-2": 0,
+      "featureShift-4": 0,
+      "namedEntity": 18,
+      "sampled": 66
+    },
+    "18000": {
+      "comparableFeature": 16,
+      "featureMatch": 16,
+      "featureShift+2": 0,
+      "featureShift+4": 0,
+      "featureShift-2": 0,
+      "featureShift-4": 0,
+      "namedEntity": 16,
+      "noOneSourceArray": 2,
+      "sampled": 83
+    },
+    "19000": {
+      "comparableFeature": 7,
+      "featureMatch": 7,
+      "featureShift+2": 0,
+      "featureShift+4": 0,
+      "featureShift-2": 0,
+      "featureShift-4": 0,
+      "namedEntity": 7,
+      "sampled": 23
+    }
+  },
+  "rangesSHA256": "28ad40a517a6f755271e6d799a03664768502ac7ee45ea239f95ba7219e7cf73",
+  "results": {},
+  "totals": {
+    "comparableFeature": 453,
+    "featureMatch": 453,
+    "featureShift+2": 0,
+    "featureShift+4": 0,
+    "featureShift-2": 0,
+    "featureShift-4": 0,
+    "namedEntity": 455,
+    "noOneSourceArray": 18,
+    "sampled": 1613,
+    "unmatchedName": 2
+  }
+}
