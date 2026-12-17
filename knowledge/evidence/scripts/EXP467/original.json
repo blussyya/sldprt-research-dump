@@ -1,0 +1,238 @@
+{
+  "byCode": {
+    "18000": {
+      "GroupsOfFour": 23,
+      "GroupsOfFourSameShift": 18,
+      "bytes": 20838,
+      "groups": 5,
+      "lineGroupsOfOneAngle": 2,
+      "nextArcPairs": 64,
+      "nextArcSameRadius": 33,
+      "nextBothClosed": 33,
+      "nextPairs": 99,
+      "nextParallel": 9,
+      "nextSameLength": 89,
+      "previousArcPairs": 67,
+      "previousArcSameRadius": 37,
+      "previousBothClosed": 37,
+      "previousPairs": 103,
+      "previousParallel": 15,
+      "previousSameLength": 93,
+      "reciprocal": 164,
+      "relations": 164,
+      "storedArcPairs": 68,
+      "storedArcSameRadius": 67,
+      "storedBothClosed": 36,
+      "storedPairs": 107,
+      "storedParallel": 97,
+      "storedSameLength": 93
+    }
+  },
+  "offsets": [
+    [
+      "50af90196a9f5329af5a1a5afaf7c13ec3d78a9dca1f20dfeabbc65ec05a36da",
+      18000,
+      10,
+      24683,
+      24685,
+      28114,
+      27,
+      [
+        5755,
+        20477,
+        69,
+        11,
+        28
+      ],
+      27,
+      [
+        6,
+        21
+      ],
+      {
+        "nextArcPairs": 26,
+        "nextArcSameRadius": 26,
+        "nextBothClosed": 26,
+        "nextPairs": 9,
+        "nextParallel": 5,
+        "nextSameLength": 5,
+        "previousArcPairs": 27,
+        "previousArcSameRadius": 27,
+        "previousBothClosed": 27,
+        "previousPairs": 11,
+        "previousParallel": 6,
+        "previousSameLength": 7,
+        "storedArcPairs": 27,
+        "storedArcSameRadius": 27,
+        "storedBothClosed": 27,
+        "storedPairs": 10,
+        "storedParallel": 5,
+        "storedSameLength": 6
+      }
+    ],
+    [
+      "50af90196a9f5329af5a1a5afaf7c13ec3d78a9dca1f20dfeabbc65ec05a36da",
+      18000,
+      10,
+      91678,
+      91680,
+      103364,
+      92,
+      [
+        47913,
+        80068,
+        120,
+        128,
+        0
+      ],
+      92,
+      [
+        28,
+        64
+      ],
+      {
+        "GroupsOfFour": 23,
+        "GroupsOfFourSameShift": 18,
+        "lineGroupsOfOneAngle": 1,
+        "nextPairs": 86,
+        "nextParallel": 4,
+        "nextSameLength": 80,
+        "previousPairs": 88,
+        "previousParallel": 5,
+        "previousSameLength": 82,
+        "storedPairs": 92,
+        "storedParallel": 92,
+        "storedSameLength": 82
+      }
+    ],
+    [
+      "51f01927dee8da9c693e59021d3369b29a463619c6c8e298c420298d9472388d",
+      18000,
+      10,
+      10792,
+      10794,
+      11429,
+      5,
+      [
+        6852,
+        9590,
+        10,
+        6,
+        3
+      ],
+      5,
+      [
+        5
+      ],
+      {
+        "lineGroupsOfOneAngle": 1,
+        "nextPairs": 4,
+        "nextParallel": 0,
+        "nextSameLength": 4,
+        "previousArcPairs": 2,
+        "previousArcSameRadius": 2,
+        "previousBothClosed": 2,
+        "previousPairs": 4,
+        "previousParallel": 4,
+        "previousSameLength": 4,
+        "storedArcPairs": 1,
+        "storedArcSameRadius": 0,
+        "storedBothClosed": 1,
+        "storedPairs": 5,
+        "storedParallel": 0,
+        "storedSameLength": 5
+      }
+    ],
+    [
+      "8aaecde60a6c0b0647452025e9963c8b334481dc4b56ac0b44afe90e7245ee70",
+      18000,
+      10,
+      14936,
+      14938,
+      15954,
+      8,
+      [
+        6722,
+        11712,
+        23,
+        1,
+        11
+      ],
+      8,
+      [
+        8
+      ],
+      {
+        "nextArcPairs": 7,
+        "nextArcSameRadius": 7,
+        "nextBothClosed": 7,
+        "previousArcPairs": 8,
+        "previousArcSameRadius": 8,
+        "previousBothClosed": 8,
+        "storedArcPairs": 8,
+        "storedArcSameRadius": 8,
+        "storedBothClosed": 8
+      }
+    ],
+    [
+      "8aaecde60a6c0b0647452025e9963c8b334481dc4b56ac0b44afe90e7245ee70",
+      18000,
+      10,
+      63829,
+      63831,
+      67895,
+      32,
+      [
+        38039,
+        58470,
+        80,
+        1,
+        50
+      ],
+      32,
+      [
+        32
+      ],
+      {
+        "nextArcPairs": 31,
+        "nextArcSameRadius": 0,
+        "nextBothClosed": 0,
+        "previousArcPairs": 30,
+        "previousArcSameRadius": 0,
+        "previousBothClosed": 0,
+        "storedArcPairs": 32,
+        "storedArcSameRadius": 32,
+        "storedBothClosed": 0
+      }
+    ]
+  ],
+  "totals": {
+    "GroupsOfFour": 23,
+    "GroupsOfFourSameShift": 18,
+    "bytes": 20838,
+    "files": 217,
+    "groups": 5,
+    "lineGroupsOfOneAngle": 2,
+    "nextArcPairs": 64,
+    "nextArcSameRadius": 33,
+    "nextBothClosed": 33,
+    "nextPairs": 99,
+    "nextParallel": 9,
+    "nextSameLength": 89,
+    "previousArcPairs": 67,
+    "previousArcSameRadius": 37,
+    "previousBothClosed": 37,
+    "previousPairs": 103,
+    "previousParallel": 15,
+    "previousSameLength": 93,
+    "reciprocal": 164,
+    "relations": 164,
+    "storedArcPairs": 68,
+    "storedArcSameRadius": 67,
+    "storedBothClosed": 36,
+    "storedPairs": 107,
+    "storedParallel": 97,
+    "storedSameLength": 93,
+    "streams": 254
+  }
+}
