@@ -1,0 +1,70 @@
+{
+  "totals": {
+    "checked": 35,
+    "uniform": 29
+  },
+  "bySlice": {
+    "f8a08f0aec952d1b0ffe0fed9ea3aa25fbde7d42e2312beb8fbbf52b4a0b3e24": {
+      "byN": {
+        "36": 1
+      },
+      "maxLowerBound": 0.000012081833558707894,
+      "minUpperBound": 0.000012781616565115958
+    },
+    "0367cac7219df16058e715a45ecfb931a5940a234e725901f3bfe76568520093": {
+      "byN": {
+        "24": 2
+      },
+      "maxLowerBound": 0.000021838702371074238,
+      "minUpperBound": null
+    },
+    "02ff20f214228af459f2e10b4f056c8b4c47093b78c798f3bc96e25686dd288e": {
+      "byN": {
+        "24": 2,
+        "32": 1
+      },
+      "maxLowerBound": 0.00004815273327803071,
+      "minUpperBound": 0.00005130676608104845
+    },
+    "673eb73cc9ed05f29be86d7877cc8228def0fc53c37c922af4a99eac1e501ffe": {
+      "byN": {
+        "24": 1,
+        "32": 1
+      },
+      "maxLowerBound": 0.0000305769856315495,
+      "minUpperBound": 0.000032579796461465764
+    },
+    "1dbca857655560f0b6b0a22bfb16be1c0070220945cdeaa767f3b19b156ba6ca": {
+      "byN": {
+        "24": 6
+      },
+      "maxLowerBound": 0.000027162565138152047,
+      "minUpperBound": null
+    },
+    "5e343f74e81c652dd48aedc44106f63072a540b1746465897455bc4498279236": {
+      "byN": {
+        "35": 1,
+        "43": 2,
+        "65": 2,
+        "69": 1
+      },
+      "maxLowerBound": 0.00005264537874624011,
+      "minUpperBound": 0.00005326766369851854
+    },
+    "b8fa3e6c3ea8ac52070c05b7765e568ca9d5ec1e40da8294e3b31180901fa5d5": {
+      "byN": {
+        "24": 8
+      },
+      "maxLowerBound": 0.00002716256513815202,
+      "minUpperBound": null
+    },
+    "8c323b9387b0776905d9376973cdde97973e7b24ab474180f44b15d82f9a2c16": {
+      "byN": {
+        "24": 1
+      },
+      "maxLowerBound": 0.00002716256513815202,
+      "minUpperBound": null
+    }
+  },
+  "rangesSHA256": "ca95970fd858222b7042e1ff7e742082b3b40a3a538a7dd6d729cf6456f8d0fa"
+}

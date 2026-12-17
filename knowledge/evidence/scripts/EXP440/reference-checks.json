@@ -1,0 +1,254 @@
+{
+  "ak_axle": {
+    "areaErrorRelative": 0.0,
+    "faceCentresWithin10nm": 10,
+    "leftFaces": 10,
+    "leftSolids": 1,
+    "leftValid": true,
+    "maxBBoxErrorMm": 0.0,
+    "maxFaceCentreMm": 0.0,
+    "maxFaceRelativeAreaError": 0.0,
+    "maxVertexErrorMm": 3.673940397442063e-16,
+    "rightFaces": 10,
+    "rightSolids": 1,
+    "rightValid": true,
+    "surfaceTypesAgree": true,
+    "vertexCounts": [
+      16,
+      16
+    ],
+    "vertexWithin10nm": 16,
+    "volumeErrorRelative": 0.0
+  },
+  "ak_knuckle": {
+    "areaErrorRelative": 1.5549403218567744e-16,
+    "faceCentresWithin10nm": 32,
+    "leftFaces": 32,
+    "leftSolids": 1,
+    "leftValid": true,
+    "maxBBoxErrorMm": 0.0,
+    "maxFaceCentreMm": 9.930136612989092e-16,
+    "maxFaceRelativeAreaError": 3.7803328741643735e-16,
+    "maxVertexErrorMm": 3.67394039744206e-16,
+    "rightFaces": 32,
+    "rightSolids": 1,
+    "rightValid": true,
+    "surfaceTypesAgree": true,
+    "vertexCounts": [
+      60,
+      60
+    ],
+    "vertexWithin10nm": 60,
+    "volumeErrorRelative": 0.0
+  },
+  "ak_pin12": {
+    "areaErrorRelative": 0.0,
+    "faceCentresWithin10nm": 4,
+    "leftFaces": 4,
+    "leftSolids": 1,
+    "leftValid": true,
+    "maxBBoxErrorMm": 0.0,
+    "maxFaceCentreMm": 0.0,
+    "maxFaceRelativeAreaError": 0.0,
+    "maxVertexErrorMm": 3.67394039744206e-16,
+    "rightFaces": 4,
+    "rightSolids": 1,
+    "rightValid": true,
+    "surfaceTypesAgree": true,
+    "vertexCounts": [
+      4,
+      4
+    ],
+    "vertexWithin10nm": 4,
+    "volumeErrorRelative": 0.0
+  },
+  "ak_pin14": {
+    "areaErrorRelative": 1.7739041360667978e-16,
+    "faceCentresWithin10nm": 4,
+    "leftFaces": 4,
+    "leftSolids": 1,
+    "leftValid": true,
+    "maxBBoxErrorMm": 0.0,
+    "maxFaceCentreMm": 0.0,
+    "maxFaceRelativeAreaError": 0.0,
+    "maxVertexErrorMm": 3.67394039744206e-16,
+    "rightFaces": 4,
+    "rightSolids": 1,
+    "rightValid": true,
+    "surfaceTypesAgree": true,
+    "vertexCounts": [
+      4,
+      4
+    ],
+    "vertexWithin10nm": 4,
+    "volumeErrorRelative": 0.0
+  },
+  "ak_tie_rod": {
+    "areaErrorRelative": 0.0,
+    "faceCentresWithin10nm": 32,
+    "leftFaces": 32,
+    "leftSolids": 1,
+    "leftValid": true,
+    "maxBBoxErrorMm": 0.0,
+    "maxFaceCentreMm": 4.965068306494546e-16,
+    "maxFaceRelativeAreaError": 3.40229958674793e-16,
+    "maxVertexErrorMm": 3.673940397442063e-16,
+    "rightFaces": 32,
+    "rightSolids": 1,
+    "rightValid": true,
+    "surfaceTypesAgree": true,
+    "vertexCounts": [
+      60,
+      60
+    ],
+    "vertexWithin10nm": 60,
+    "volumeErrorRelative": 0.0
+  },
+  "ck_cannon_pinion": {
+    "areaErrorRelative": 1.209859368259996e-16,
+    "faceCentresWithin10nm": 244,
+    "leftFaces": 244,
+    "leftSolids": 1,
+    "leftValid": true,
+    "maxBBoxErrorMm": 0.0,
+    "maxFaceCentreMm": 1.7763568394002505e-15,
+    "maxFaceRelativeAreaError": 1.5284278860978388e-15,
+    "maxVertexErrorMm": 2.4492935982947064e-16,
+    "rightFaces": 244,
+    "rightSolids": 1,
+    "rightValid": true,
+    "surfaceTypesAgree": true,
+    "vertexCounts": [
+      484,
+      484
+    ],
+    "vertexWithin10nm": 484,
+    "volumeErrorRelative": 1.2057912148964637e-16
+  },
+  "ck_frame": {
+    "areaErrorRelative": 1.9116271970814066e-16,
+    "faceCentresWithin10nm": 10,
+    "leftFaces": 10,
+    "leftSolids": 1,
+    "leftValid": true,
+    "maxBBoxErrorMm": 0.0,
+    "maxFaceCentreMm": 0.0,
+    "maxFaceRelativeAreaError": 0.0,
+    "maxVertexErrorMm": 2.449293598294709e-16,
+    "rightFaces": 10,
+    "rightSolids": 1,
+    "rightValid": true,
+    "surfaceTypesAgree": true,
+    "vertexCounts": [
+      16,
+      16
+    ],
+    "vertexWithin10nm": 16,
+    "volumeErrorRelative": 0.0
+  },
+  "ck_hour_hand": {
+    "areaErrorRelative": 1.8507674369254493e-16,
+    "faceCentresWithin10nm": 30,
+    "leftFaces": 30,
+    "leftSolids": 1,
+    "leftValid": true,
+    "maxBBoxErrorMm": 0.0,
+    "maxFaceCentreMm": 1.1102230246251565e-16,
+    "maxFaceRelativeAreaError": 2.835249655623278e-16,
+    "maxVertexErrorMm": 4.898587196589413e-16,
+    "rightFaces": 30,
+    "rightSolids": 1,
+    "rightValid": true,
+    "surfaceTypesAgree": true,
+    "vertexCounts": [
+      56,
+      56
+    ],
+    "vertexWithin10nm": 56,
+    "volumeErrorRelative": 0.0
+  },
+  "ck_hour_tube": {
+    "areaErrorRelative": 0.0,
+    "faceCentresWithin10nm": 6,
+    "leftFaces": 6,
+    "leftSolids": 1,
+    "leftValid": true,
+    "maxBBoxErrorMm": 0.0,
+    "maxFaceCentreMm": 1.0785207688568521e-32,
+    "maxFaceRelativeAreaError": 0.0,
+    "maxVertexErrorMm": 4.898587196589413e-16,
+    "rightFaces": 6,
+    "rightSolids": 1,
+    "rightValid": true,
+    "surfaceTypesAgree": true,
+    "vertexCounts": [
+      8,
+      8
+    ],
+    "vertexWithin10nm": 8,
+    "volumeErrorRelative": 1.8847731445709732e-16
+  },
+  "ck_hour_wheel": {
+    "areaErrorRelative": 1.5383131809439754e-15,
+    "faceCentresWithin10nm": 708,
+    "leftFaces": 708,
+    "leftSolids": 1,
+    "leftValid": true,
+    "maxBBoxErrorMm": 0.0,
+    "maxFaceCentreMm": 1.0667388882858398e-14,
+    "maxFaceRelativeAreaError": 6.293142256202969e-16,
+    "maxVertexErrorMm": 4.898587196589413e-16,
+    "rightFaces": 708,
+    "rightSolids": 1,
+    "rightValid": true,
+    "surfaceTypesAgree": true,
+    "vertexCounts": [
+      1412,
+      1412
+    ],
+    "vertexWithin10nm": 1412,
+    "volumeErrorRelative": 1.7324134332333998e-16
+  },
+  "ck_minute_arbor": {
+    "areaErrorRelative": 1.7397905949885904e-16,
+    "faceCentresWithin10nm": 4,
+    "leftFaces": 4,
+    "leftSolids": 1,
+    "leftValid": true,
+    "maxBBoxErrorMm": 0.0,
+    "maxFaceCentreMm": 0.0,
+    "maxFaceRelativeAreaError": 0.0,
+    "maxVertexErrorMm": 2.4492935982947064e-16,
+    "rightFaces": 4,
+    "rightSolids": 1,
+    "rightValid": true,
+    "surfaceTypesAgree": true,
+    "vertexCounts": [
+      4,
+      4
+    ],
+    "vertexWithin10nm": 4,
+    "volumeErrorRelative": 0.0
+  },
+  "ck_minute_hand": {
+    "areaErrorRelative": 1.9780076560833986e-16,
+    "faceCentresWithin10nm": 30,
+    "leftFaces": 30,
+    "leftSolids": 1,
+    "leftValid": true,
+    "maxBBoxErrorMm": 0.0,
+    "maxFaceCentreMm": 2.220446049250313e-16,
+    "maxFaceRelativeAreaError": 2.600774314070173e-16,
+    "maxVertexErrorMm": 2.4492935982947064e-16,
+    "rightFaces": 30,
+    "rightSolids": 1,
+    "rightValid": true,
+    "surfaceTypesAgree": true,
+    "vertexCounts": [
+      56,
+      56
+    ],
+    "vertexWithin10nm": 56,
+    "volumeErrorRelative": 0.0
+  }
+}
