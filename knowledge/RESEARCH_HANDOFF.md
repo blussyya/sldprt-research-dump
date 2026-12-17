@@ -110,7 +110,10 @@ a complete copy of either source segment-number column. The reader reaches the l
 `moICE_c` object in all 173 checked profiles. [EXP-726](evidence/2026-12-17_v0.5-EXP726.md)
 locates the exact indexed extrusion node in 1,004 ICE declarations across 16 save codes.
 All 173 sequential child links resolve to the immediately preceding typed profile.
-The body scope after this node is the next unverified payload.
+[EXP-727](evidence/2026-12-17_v0.5-EXP727.md) reads the body-scope wrapper in all 173 parts.
+Its five names select one earlier side opposite the sketch support in 169 parts. Four names
+remain unmatched, nearest to the expected star if P4 is changed to P2. Do not make that a
+reader rule. The following per-body chooser is the next unverified payload.
 
 These results do not verify conversion without a display mesh on arbitrary parts. Use existing same-configuration SolidWorks exports first. STEP can test solid geometry, but it cannot establish the sequence of SolidWorks' display triangles. No assembly results are included.
 
