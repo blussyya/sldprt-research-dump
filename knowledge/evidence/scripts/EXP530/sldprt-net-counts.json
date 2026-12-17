@@ -1,0 +1,1813 @@
+{
+  "byCode": {
+    "4700": {
+      "bytesWalked": 2821,
+      "candidates": 74,
+      "new": 1,
+      "relations": 21,
+      "sameOld": 35,
+      "useWordRejected": 1,
+      "useWordTested": 1
+    },
+    "5000": {
+      "bytesWalked": 51188,
+      "candidates": 533,
+      "longOffsetRejected": 8,
+      "longOffsetTested": 8,
+      "new": 25,
+      "relations": 249,
+      "sameOld": 239,
+      "shortOffsetRejected": 8,
+      "shortOffsetTested": 8,
+      "useWordRejected": 18,
+      "useWordTested": 18
+    },
+    "6000": {
+      "candidates": 276
+    },
+    "7000": {
+      "bytesWalked": 34781,
+      "candidates": 371,
+      "longOffsetRejected": 5,
+      "longOffsetTested": 5,
+      "new": 13,
+      "relations": 193,
+      "sameOld": 223,
+      "shortOffsetRejected": 5,
+      "shortOffsetTested": 5,
+      "useWordRejected": 8,
+      "useWordTested": 8
+    },
+    "8000": {
+      "bytesWalked": 26688,
+      "candidates": 97,
+      "longOffsetRejected": 4,
+      "longOffsetTested": 4,
+      "new": 8,
+      "relations": 155,
+      "sameOld": 64,
+      "shortOffsetRejected": 4,
+      "shortOffsetTested": 4,
+      "useWordRejected": 4,
+      "useWordTested": 4
+    },
+    "9000": {
+      "bytesWalked": 114249,
+      "candidates": 778,
+      "longOffsetRejected": 22,
+      "longOffsetTested": 22,
+      "new": 42,
+      "relations": 474,
+      "sameOld": 470,
+      "shortOffsetRejected": 22,
+      "shortOffsetTested": 22,
+      "useWordRejected": 19,
+      "useWordTested": 19
+    },
+    "10000": {
+      "bytesWalked": 102148,
+      "candidates": 434,
+      "longOffsetRejected": 13,
+      "longOffsetTested": 13,
+      "new": 30,
+      "relations": 478,
+      "sameOld": 275,
+      "shortOffsetRejected": 13,
+      "shortOffsetTested": 13,
+      "useWordRejected": 15,
+      "useWordTested": 15
+    },
+    "11000": {
+      "bytesWalked": 149055,
+      "candidates": 820,
+      "longOffsetRejected": 19,
+      "longOffsetTested": 19,
+      "new": 50,
+      "relations": 579,
+      "sameOld": 531,
+      "shortOffsetRejected": 19,
+      "shortOffsetTested": 19,
+      "useWordRejected": 29,
+      "useWordTested": 29
+    },
+    "12000": {
+      "bytesWalked": 25304,
+      "candidates": 91,
+      "longOffsetRejected": 2,
+      "longOffsetTested": 2,
+      "new": 7,
+      "relations": 105,
+      "sameOld": 50,
+      "shortOffsetRejected": 2,
+      "shortOffsetTested": 2,
+      "useWordRejected": 7,
+      "useWordTested": 7
+    },
+    "13000": {
+      "bytesWalked": 56246,
+      "candidates": 433,
+      "longOffsetRejected": 11,
+      "longOffsetTested": 11,
+      "new": 19,
+      "relations": 414,
+      "sameOld": 216,
+      "shortOffsetRejected": 11,
+      "shortOffsetTested": 11,
+      "useWordRejected": 8,
+      "useWordTested": 8
+    },
+    "14000": {
+      "bytesWalked": 22727,
+      "candidates": 67,
+      "longOffsetRejected": 1,
+      "longOffsetTested": 1,
+      "new": 6,
+      "relations": 102,
+      "sameOld": 34,
+      "shortOffsetRejected": 1,
+      "shortOffsetTested": 1,
+      "useWordRejected": 3,
+      "useWordTested": 3
+    },
+    "15000": {
+      "bytesWalked": 10679,
+      "candidates": 70,
+      "longOffsetRejected": 2,
+      "longOffsetTested": 2,
+      "new": 4,
+      "relations": 37,
+      "sameOld": 41,
+      "shortOffsetRejected": 2,
+      "shortOffsetTested": 2,
+      "useWordRejected": 2,
+      "useWordTested": 2
+    },
+    "16000": {
+      "bytesWalked": 8592,
+      "candidates": 32,
+      "longOffsetRejected": 2,
+      "longOffsetTested": 2,
+      "new": 2,
+      "relations": 54,
+      "sameOld": 21,
+      "shortOffsetRejected": 2,
+      "shortOffsetTested": 2
+    },
+    "17000": {
+      "bytesWalked": 8722,
+      "candidates": 17,
+      "new": 1,
+      "relations": 30,
+      "sameOld": 11,
+      "useWordRejected": 1,
+      "useWordTested": 1
+    }
+  },
+  "failures": [
+    [
+      4700,
+      false,
+      "",
+      15
+    ],
+    [
+      4700,
+      false,
+      "object word",
+      23
+    ],
+    [
+      5000,
+      false,
+      "",
+      124
+    ],
+    [
+      5000,
+      false,
+      "dimension count",
+      4
+    ],
+    [
+      5000,
+      false,
+      "handle header",
+      6
+    ],
+    [
+      5000,
+      false,
+      "object word",
+      132
+    ],
+    [
+      5000,
+      false,
+      "pattern trailer",
+      2
+    ],
+    [
+      5000,
+      false,
+      "untyped object reference",
+      1
+    ],
+    [
+      6000,
+      false,
+      "handle header",
+      276
+    ],
+    [
+      7000,
+      false,
+      "",
+      110
+    ],
+    [
+      7000,
+      false,
+      "handle header",
+      17
+    ],
+    [
+      7000,
+      false,
+      "pattern trailer",
+      5
+    ],
+    [
+      7000,
+      false,
+      "untyped object reference",
+      3
+    ],
+    [
+      8000,
+      false,
+      "",
+      22
+    ],
+    [
+      8000,
+      false,
+      "handle header",
+      3
+    ],
+    [
+      9000,
+      false,
+      "",
+      206
+    ],
+    [
+      9000,
+      false,
+      "handle header",
+      42
+    ],
+    [
+      9000,
+      false,
+      "pattern trailer",
+      17
+    ],
+    [
+      9000,
+      false,
+      "sgValG3Dim",
+      1
+    ],
+    [
+      10000,
+      false,
+      "",
+      104
+    ],
+    [
+      10000,
+      false,
+      "handle header",
+      16
+    ],
+    [
+      10000,
+      false,
+      "pattern trailer",
+      7
+    ],
+    [
+      10000,
+      false,
+      "sgValG3Dim",
+      1
+    ],
+    [
+      10000,
+      false,
+      "untyped object reference",
+      1
+    ],
+    [
+      11000,
+      false,
+      "",
+      186
+    ],
+    [
+      11000,
+      false,
+      "handle header",
+      31
+    ],
+    [
+      11000,
+      false,
+      "offset sentinels",
+      1
+    ],
+    [
+      11000,
+      false,
+      "pattern trailer",
+      19
+    ],
+    [
+      11000,
+      false,
+      "sgValG3Dim",
+      1
+    ],
+    [
+      11000,
+      false,
+      "untyped object reference",
+      1
+    ],
+    [
+      12000,
+      false,
+      "",
+      20
+    ],
+    [
+      12000,
+      false,
+      "handle header",
+      13
+    ],
+    [
+      12000,
+      false,
+      "sgArcLenDist",
+      1
+    ],
+    [
+      13000,
+      false,
+      "",
+      62
+    ],
+    [
+      13000,
+      false,
+      "handle header",
+      131
+    ],
+    [
+      13000,
+      false,
+      "pattern trailer",
+      5
+    ],
+    [
+      14000,
+      false,
+      "",
+      8
+    ],
+    [
+      14000,
+      false,
+      "handle header",
+      17
+    ],
+    [
+      14000,
+      false,
+      "pattern trailer",
+      1
+    ],
+    [
+      14000,
+      false,
+      "untyped object reference",
+      1
+    ],
+    [
+      15000,
+      false,
+      "",
+      19
+    ],
+    [
+      15000,
+      false,
+      "handle header",
+      4
+    ],
+    [
+      15000,
+      false,
+      "pattern trailer",
+      2
+    ],
+    [
+      16000,
+      false,
+      "",
+      5
+    ],
+    [
+      16000,
+      false,
+      "handle header",
+      2
+    ],
+    [
+      16000,
+      false,
+      "pattern trailer",
+      1
+    ],
+    [
+      16000,
+      false,
+      "sgBsOrdVDim",
+      1
+    ],
+    [
+      17000,
+      false,
+      "",
+      3
+    ],
+    [
+      17000,
+      false,
+      "handle header",
+      2
+    ]
+  ],
+  "totals": {
+    "bytesWalked": 613200,
+    "candidates": 4093,
+    "longOffsetRejected": 89,
+    "longOffsetTested": 89,
+    "new": 208,
+    "relations": 2891,
+    "sameOld": 2210,
+    "shortOffsetRejected": 89,
+    "shortOffsetTested": 89,
+    "useWordRejected": 115,
+    "useWordTested": 115
+  },
+  "types": [
+    [
+      4700,
+      "?",
+      1,
+      2,
+      "standard",
+      10
+    ],
+    [
+      4700,
+      "?",
+      1,
+      3,
+      "wordThree",
+      2
+    ],
+    [
+      4700,
+      "sgPntPntDist",
+      1,
+      2,
+      "standard",
+      1
+    ],
+    [
+      5000,
+      "?",
+      1,
+      2,
+      "standard",
+      231
+    ],
+    [
+      5000,
+      "?",
+      1,
+      3,
+      "wordThree",
+      20
+    ],
+    [
+      5000,
+      "?",
+      2,
+      2,
+      "standard",
+      22
+    ],
+    [
+      5000,
+      "?",
+      16,
+      2,
+      "offset",
+      4
+    ],
+    [
+      5000,
+      "?",
+      41,
+      2,
+      "standard",
+      13
+    ],
+    [
+      5000,
+      "?",
+      41,
+      3,
+      "wordThree",
+      1
+    ],
+    [
+      5000,
+      "sgAnglDim",
+      2,
+      2,
+      "standard",
+      1
+    ],
+    [
+      5000,
+      "sgLLDist",
+      1,
+      2,
+      "standard",
+      2
+    ],
+    [
+      5000,
+      "sgLLDist",
+      41,
+      2,
+      "standard",
+      1
+    ],
+    [
+      5000,
+      "sgOffsetDim",
+      16,
+      2,
+      "offset",
+      3
+    ],
+    [
+      5000,
+      "sgPntLineDist",
+      1,
+      2,
+      "standard",
+      2
+    ],
+    [
+      5000,
+      "sgPntPntDist",
+      1,
+      2,
+      "standard",
+      2
+    ],
+    [
+      5000,
+      "sgPntPntVertDist",
+      1,
+      2,
+      "standard",
+      2
+    ],
+    [
+      5000,
+      "sgSkOffsetDim",
+      47,
+      2,
+      "offset",
+      1
+    ],
+    [
+      7000,
+      "?",
+      1,
+      2,
+      "standard",
+      102
+    ],
+    [
+      7000,
+      "?",
+      1,
+      3,
+      "wordThree",
+      10
+    ],
+    [
+      7000,
+      "?",
+      3,
+      2,
+      "standard",
+      1
+    ],
+    [
+      7000,
+      "?",
+      15,
+      2,
+      "standard",
+      11
+    ],
+    [
+      7000,
+      "?",
+      16,
+      2,
+      "offset",
+      1
+    ],
+    [
+      7000,
+      "?",
+      47,
+      2,
+      "offset",
+      5
+    ],
+    [
+      7000,
+      "sgAnglDim",
+      2,
+      2,
+      "standard",
+      1
+    ],
+    [
+      7000,
+      "sgCircleDim",
+      3,
+      2,
+      "standard",
+      1
+    ],
+    [
+      7000,
+      "sgLLDist",
+      1,
+      2,
+      "standard",
+      4
+    ],
+    [
+      7000,
+      "sgOffsetDim",
+      16,
+      2,
+      "offset",
+      3
+    ],
+    [
+      7000,
+      "sgPntLineDist",
+      1,
+      2,
+      "standard",
+      3
+    ],
+    [
+      7000,
+      "sgPntPntDist",
+      1,
+      2,
+      "standard",
+      4
+    ],
+    [
+      7000,
+      "sgSkOffsetDim",
+      47,
+      2,
+      "offset",
+      2
+    ],
+    [
+      8000,
+      "?",
+      1,
+      2,
+      "standard",
+      42
+    ],
+    [
+      8000,
+      "?",
+      1,
+      3,
+      "wordThree",
+      4
+    ],
+    [
+      8000,
+      "?",
+      3,
+      2,
+      "standard",
+      1
+    ],
+    [
+      8000,
+      "?",
+      15,
+      2,
+      "standard",
+      16
+    ],
+    [
+      8000,
+      "?",
+      15,
+      3,
+      "wordThree",
+      1
+    ],
+    [
+      8000,
+      "?",
+      47,
+      2,
+      "offset",
+      1
+    ],
+    [
+      8000,
+      "sgCircleDim",
+      3,
+      2,
+      "standard",
+      3
+    ],
+    [
+      8000,
+      "sgCircleDim",
+      15,
+      2,
+      "standard",
+      3
+    ],
+    [
+      8000,
+      "sgLLDist",
+      1,
+      2,
+      "standard",
+      3
+    ],
+    [
+      8000,
+      "sgPntLineDist",
+      1,
+      2,
+      "standard",
+      3
+    ],
+    [
+      8000,
+      "sgPntPntDist",
+      1,
+      2,
+      "standard",
+      5
+    ],
+    [
+      8000,
+      "sgSkOffsetDim",
+      47,
+      2,
+      "offset",
+      4
+    ],
+    [
+      9000,
+      "?",
+      1,
+      2,
+      "standard",
+      406
+    ],
+    [
+      9000,
+      "?",
+      1,
+      3,
+      "wordThree",
+      18
+    ],
+    [
+      9000,
+      "?",
+      2,
+      2,
+      "standard",
+      4
+    ],
+    [
+      9000,
+      "?",
+      3,
+      2,
+      "standard",
+      2
+    ],
+    [
+      9000,
+      "?",
+      15,
+      2,
+      "standard",
+      10
+    ],
+    [
+      9000,
+      "?",
+      15,
+      3,
+      "wordThree",
+      1
+    ],
+    [
+      9000,
+      "?",
+      16,
+      2,
+      "offset",
+      2
+    ],
+    [
+      9000,
+      "?",
+      41,
+      2,
+      "standard",
+      8
+    ],
+    [
+      9000,
+      "?",
+      41,
+      3,
+      "wordThree",
+      1
+    ],
+    [
+      9000,
+      "?",
+      47,
+      2,
+      "offset",
+      3
+    ],
+    [
+      9000,
+      "sgAnglDim",
+      2,
+      2,
+      "standard",
+      4
+    ],
+    [
+      9000,
+      "sgCircleDim",
+      3,
+      2,
+      "standard",
+      2
+    ],
+    [
+      9000,
+      "sgCircleDim",
+      15,
+      2,
+      "standard",
+      5
+    ],
+    [
+      9000,
+      "sgLLDist",
+      1,
+      2,
+      "standard",
+      10
+    ],
+    [
+      9000,
+      "sgLLDist",
+      41,
+      2,
+      "standard",
+      1
+    ],
+    [
+      9000,
+      "sgOffsetDim",
+      16,
+      2,
+      "offset",
+      9
+    ],
+    [
+      9000,
+      "sgPntLineDist",
+      1,
+      2,
+      "standard",
+      7
+    ],
+    [
+      9000,
+      "sgPntLineDist",
+      41,
+      2,
+      "standard",
+      1
+    ],
+    [
+      9000,
+      "sgPntPntDist",
+      1,
+      2,
+      "standard",
+      17
+    ],
+    [
+      9000,
+      "sgPntPntVertDist",
+      1,
+      2,
+      "standard",
+      1
+    ],
+    [
+      9000,
+      "sgPntPntVertDist",
+      1,
+      3,
+      "wordThree",
+      1
+    ],
+    [
+      9000,
+      "sgSkOffsetDim",
+      47,
+      2,
+      "offset",
+      12
+    ],
+    [
+      10000,
+      "?",
+      1,
+      2,
+      "standard",
+      316
+    ],
+    [
+      10000,
+      "?",
+      1,
+      3,
+      "wordThree",
+      22
+    ],
+    [
+      10000,
+      "?",
+      2,
+      2,
+      "standard",
+      2
+    ],
+    [
+      10000,
+      "?",
+      3,
+      2,
+      "standard",
+      5
+    ],
+    [
+      10000,
+      "?",
+      15,
+      2,
+      "standard",
+      19
+    ],
+    [
+      10000,
+      "?",
+      15,
+      3,
+      "wordThree",
+      2
+    ],
+    [
+      10000,
+      "?",
+      47,
+      2,
+      "offset",
+      2
+    ],
+    [
+      10000,
+      "sgAnglDim",
+      2,
+      2,
+      "standard",
+      1
+    ],
+    [
+      10000,
+      "sgCircleDim",
+      3,
+      2,
+      "standard",
+      3
+    ],
+    [
+      10000,
+      "sgCircleDim",
+      15,
+      2,
+      "standard",
+      5
+    ],
+    [
+      10000,
+      "sgLLDist",
+      1,
+      2,
+      "standard",
+      6
+    ],
+    [
+      10000,
+      "sgOffsetDim",
+      16,
+      2,
+      "offset",
+      6
+    ],
+    [
+      10000,
+      "sgPntLineDist",
+      1,
+      2,
+      "standard",
+      4
+    ],
+    [
+      10000,
+      "sgPntPntDist",
+      1,
+      2,
+      "standard",
+      8
+    ],
+    [
+      10000,
+      "sgPntPntHorDist",
+      1,
+      2,
+      "standard",
+      1
+    ],
+    [
+      10000,
+      "sgPntPntHorDist",
+      1,
+      3,
+      "wordThree",
+      1
+    ],
+    [
+      10000,
+      "sgPntPntVertDist",
+      1,
+      2,
+      "standard",
+      1
+    ],
+    [
+      10000,
+      "sgPntPntVertDist",
+      1,
+      3,
+      "wordThree",
+      1
+    ],
+    [
+      10000,
+      "sgSkOffsetDim",
+      47,
+      2,
+      "offset",
+      7
+    ],
+    [
+      11000,
+      "?",
+      1,
+      2,
+      "standard",
+      426
+    ],
+    [
+      11000,
+      "?",
+      1,
+      3,
+      "wordThree",
+      23
+    ],
+    [
+      11000,
+      "?",
+      2,
+      2,
+      "standard",
+      15
+    ],
+    [
+      11000,
+      "?",
+      2,
+      3,
+      "wordThree",
+      3
+    ],
+    [
+      11000,
+      "?",
+      3,
+      2,
+      "standard",
+      9
+    ],
+    [
+      11000,
+      "?",
+      3,
+      3,
+      "wordThree",
+      2
+    ],
+    [
+      11000,
+      "?",
+      15,
+      2,
+      "standard",
+      113
+    ],
+    [
+      11000,
+      "?",
+      15,
+      3,
+      "wordThree",
+      6
+    ],
+    [
+      11000,
+      "?",
+      16,
+      2,
+      "offset",
+      3
+    ],
+    [
+      11000,
+      "?",
+      41,
+      2,
+      "standard",
+      11
+    ],
+    [
+      11000,
+      "?",
+      41,
+      3,
+      "wordThree",
+      1
+    ],
+    [
+      11000,
+      "?",
+      47,
+      2,
+      "offset",
+      2
+    ],
+    [
+      11000,
+      "sgAnglDim",
+      2,
+      2,
+      "standard",
+      2
+    ],
+    [
+      11000,
+      "sgCircleDim",
+      3,
+      2,
+      "standard",
+      4
+    ],
+    [
+      11000,
+      "sgCircleDim",
+      15,
+      2,
+      "standard",
+      7
+    ],
+    [
+      11000,
+      "sgLLDist",
+      1,
+      2,
+      "standard",
+      8
+    ],
+    [
+      11000,
+      "sgOffsetDim",
+      16,
+      2,
+      "offset",
+      13
+    ],
+    [
+      11000,
+      "sgPntLineDist",
+      1,
+      2,
+      "standard",
+      12
+    ],
+    [
+      11000,
+      "sgPntPntDist",
+      1,
+      2,
+      "standard",
+      11
+    ],
+    [
+      11000,
+      "sgPntPntHorDist",
+      1,
+      2,
+      "standard",
+      1
+    ],
+    [
+      11000,
+      "sgPntPntVertDist",
+      1,
+      2,
+      "standard",
+      3
+    ],
+    [
+      11000,
+      "sgPntPntVertDist",
+      1,
+      3,
+      "wordThree",
+      1
+    ],
+    [
+      11000,
+      "sgSkOffsetDim",
+      47,
+      2,
+      "offset",
+      7
+    ],
+    [
+      12000,
+      "?",
+      1,
+      2,
+      "standard",
+      80
+    ],
+    [
+      12000,
+      "?",
+      1,
+      3,
+      "wordThree",
+      7
+    ],
+    [
+      12000,
+      "?",
+      3,
+      2,
+      "standard",
+      2
+    ],
+    [
+      12000,
+      "?",
+      15,
+      3,
+      "wordThree",
+      2
+    ],
+    [
+      12000,
+      "?",
+      41,
+      2,
+      "standard",
+      7
+    ],
+    [
+      12000,
+      "?",
+      41,
+      3,
+      "wordThree",
+      1
+    ],
+    [
+      12000,
+      "sgCircleDim",
+      3,
+      2,
+      "standard",
+      1
+    ],
+    [
+      12000,
+      "sgCircleDim",
+      15,
+      2,
+      "standard",
+      2
+    ],
+    [
+      12000,
+      "sgLLDist",
+      1,
+      2,
+      "standard",
+      3
+    ],
+    [
+      12000,
+      "sgLLDist",
+      41,
+      2,
+      "standard",
+      1
+    ],
+    [
+      12000,
+      "sgPntLineDist",
+      1,
+      2,
+      "standard",
+      1
+    ],
+    [
+      12000,
+      "sgPntPntDist",
+      1,
+      2,
+      "standard",
+      5
+    ],
+    [
+      12000,
+      "sgSkOffsetDim",
+      47,
+      2,
+      "offset",
+      2
+    ],
+    [
+      13000,
+      "?",
+      1,
+      2,
+      "standard",
+      80
+    ],
+    [
+      13000,
+      "?",
+      1,
+      3,
+      "wordThree",
+      14
+    ],
+    [
+      13000,
+      "?",
+      3,
+      2,
+      "standard",
+      1
+    ],
+    [
+      13000,
+      "?",
+      15,
+      2,
+      "standard",
+      17
+    ],
+    [
+      13000,
+      "?",
+      16,
+      2,
+      "offset",
+      4
+    ],
+    [
+      13000,
+      "?",
+      47,
+      2,
+      "offset",
+      6
+    ],
+    [
+      13000,
+      "sgCircleDim",
+      3,
+      2,
+      "standard",
+      1
+    ],
+    [
+      13000,
+      "sgCircleDim",
+      15,
+      2,
+      "standard",
+      2
+    ],
+    [
+      13000,
+      "sgLLDist",
+      1,
+      2,
+      "standard",
+      1
+    ],
+    [
+      13000,
+      "sgOffsetDim",
+      16,
+      2,
+      "offset",
+      5
+    ],
+    [
+      13000,
+      "sgPntLineDist",
+      1,
+      2,
+      "standard",
+      1
+    ],
+    [
+      13000,
+      "sgPntPntDist",
+      1,
+      2,
+      "standard",
+      2
+    ],
+    [
+      13000,
+      "sgPntPntHorDist",
+      1,
+      3,
+      "wordThree",
+      1
+    ],
+    [
+      13000,
+      "sgPntPntVertDist",
+      1,
+      3,
+      "wordThree",
+      1
+    ],
+    [
+      13000,
+      "sgSkOffsetDim",
+      47,
+      2,
+      "offset",
+      5
+    ],
+    [
+      14000,
+      "?",
+      1,
+      2,
+      "standard",
+      79
+    ],
+    [
+      14000,
+      "?",
+      1,
+      3,
+      "wordThree",
+      3
+    ],
+    [
+      14000,
+      "?",
+      3,
+      2,
+      "standard",
+      2
+    ],
+    [
+      14000,
+      "?",
+      15,
+      2,
+      "standard",
+      5
+    ],
+    [
+      14000,
+      "sgCircleDim",
+      3,
+      2,
+      "standard",
+      1
+    ],
+    [
+      14000,
+      "sgCircleDim",
+      15,
+      2,
+      "standard",
+      1
+    ],
+    [
+      14000,
+      "sgLLDist",
+      1,
+      2,
+      "standard",
+      2
+    ],
+    [
+      14000,
+      "sgOffsetDim",
+      16,
+      2,
+      "offset",
+      1
+    ],
+    [
+      14000,
+      "sgPntLineDist",
+      1,
+      2,
+      "standard",
+      2
+    ],
+    [
+      14000,
+      "sgPntPntDist",
+      1,
+      2,
+      "standard",
+      2
+    ],
+    [
+      15000,
+      "?",
+      1,
+      2,
+      "standard",
+      30
+    ],
+    [
+      15000,
+      "?",
+      1,
+      3,
+      "wordThree",
+      7
+    ],
+    [
+      15000,
+      "?",
+      15,
+      2,
+      "standard",
+      7
+    ],
+    [
+      15000,
+      "sgCircleDim",
+      15,
+      2,
+      "standard",
+      1
+    ],
+    [
+      15000,
+      "sgLLDist",
+      1,
+      2,
+      "standard",
+      1
+    ],
+    [
+      15000,
+      "sgOffsetDim",
+      16,
+      2,
+      "offset",
+      2
+    ],
+    [
+      15000,
+      "sgPntLineDist",
+      1,
+      2,
+      "standard",
+      2
+    ],
+    [
+      15000,
+      "sgPntPntDist",
+      1,
+      2,
+      "standard",
+      1
+    ],
+    [
+      16000,
+      "?",
+      1,
+      2,
+      "standard",
+      17
+    ],
+    [
+      16000,
+      "?",
+      3,
+      2,
+      "standard",
+      5
+    ],
+    [
+      16000,
+      "?",
+      47,
+      2,
+      "offset",
+      2
+    ],
+    [
+      16000,
+      "sgLLDist",
+      1,
+      2,
+      "standard",
+      1
+    ],
+    [
+      16000,
+      "sgOffsetDim",
+      16,
+      2,
+      "offset",
+      1
+    ],
+    [
+      16000,
+      "sgPntPntDist",
+      1,
+      2,
+      "standard",
+      1
+    ],
+    [
+      16000,
+      "sgSkOffsetDim",
+      47,
+      2,
+      "offset",
+      1
+    ],
+    [
+      17000,
+      "?",
+      1,
+      2,
+      "standard",
+      30
+    ],
+    [
+      17000,
+      "?",
+      1,
+      3,
+      "wordThree",
+      1
+    ],
+    [
+      17000,
+      "?",
+      2,
+      2,
+      "standard",
+      3
+    ],
+    [
+      17000,
+      "?",
+      15,
+      2,
+      "standard",
+      2
+    ],
+    [
+      17000,
+      "?",
+      41,
+      2,
+      "standard",
+      2
+    ],
+    [
+      17000,
+      "sgAnglDim",
+      2,
+      2,
+      "standard",
+      1
+    ],
+    [
+      17000,
+      "sgCircleDim",
+      15,
+      2,
+      "standard",
+      1
+    ],
+    [
+      17000,
+      "sgPntLineDist",
+      1,
+      2,
+      "standard",
+      1
+    ]
+  ]
+}
