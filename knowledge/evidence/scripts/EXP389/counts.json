@@ -1,0 +1,183 @@
+{
+  "files": [
+    {
+      "sha": "42fd5a58d5534a5a3437bbb8ee1bf012a613128a37757903f20c397a43a67bb2",
+      "saveCode": 9000,
+      "displayFaces": 51,
+      "native": {
+        "vertices": {
+          "sha256": "07b794adf1938bc80b2b253c56f2c74e7514fa636f4d51006e05fbbd6f11a393",
+          "count": 101
+        },
+        "edges": {
+          "sha256": "f5addd58fa7e56c0bbdccc91f2d3bc6b5bdd9a8f4c74ca775ee8b800e6e6432f",
+          "count": 147
+        },
+        "faces": {
+          "sha256": "6da020b55debc7ac69f82061cb4a6298e91e0bd08015a34957a069ef1be552f8",
+          "count": 51
+        },
+        "bodies": {
+          "sha256": "665fd6a53f9cf98ef8eb0f990f12708bfe78162932ac42928c8d4cdab9b451fe",
+          "count": 1
+        }
+      }
+    },
+    {
+      "sha": "e9fcd7bb6e3fc7df4d6b101284b9ef2eef4b15c1bbd974911018e1ae66273871",
+      "saveCode": 9000,
+      "displayFaces": 51,
+      "native": {
+        "vertices": {
+          "sha256": "0a735231d9ac7f4b7aae3c73450e6a150ddbdbbf818a5bdd32351dfddcbbcd30",
+          "count": 101
+        },
+        "edges": {
+          "sha256": "2d36cce5537086b7b012d991ebb8f2019dc183ef1b2f63010c0e615cb7f8837d",
+          "count": 147
+        },
+        "faces": {
+          "sha256": "6da020b55debc7ac69f82061cb4a6298e91e0bd08015a34957a069ef1be552f8",
+          "count": 51
+        },
+        "bodies": {
+          "sha256": "665fd6a53f9cf98ef8eb0f990f12708bfe78162932ac42928c8d4cdab9b451fe",
+          "count": 1
+        }
+      }
+    }
+  ],
+  "sameBuiltGeometry": false,
+  "fieldDifferences": {
+    "vertices.*.p.*": 99,
+    "edges.*.curve.c2.ctrl.*.*": 132
+  },
+  "maxVertexDifferenceMetres": 0.005893410214592706,
+  "meshCounts": [
+    {
+      "grid": 0,
+      "mode": "stored",
+      "left": 2412,
+      "right": 2412,
+      "common": 2277,
+      "sameAtIndex": 2266,
+      "leftSHA256": "180f4109fc60828f50b70269dd79ed15253db77826198629da882b1d437048db",
+      "rightSHA256": "47946a5e4b3b03165a4557bb91c042760d0bd9e140a400f2d729eebb2cc992c2"
+    },
+    {
+      "grid": 0,
+      "mode": "cyclic",
+      "left": 2412,
+      "right": 2412,
+      "common": 2279,
+      "sameAtIndex": null,
+      "leftSHA256": "e7d363e0196b47829ce99c649c13c7ca01e0cc26b8477aa56dd85a88fcf937eb",
+      "rightSHA256": "c22c7d3b8abf0d32353bfd0fc3fa172e56c5a70a97fa3ea27e6c10c17728ea49"
+    },
+    {
+      "grid": 0,
+      "mode": "unoriented",
+      "left": 2412,
+      "right": 2412,
+      "common": 2279,
+      "sameAtIndex": null,
+      "leftSHA256": "d147fb8b8412eb0a28cb940d7e441b78f1e5f3bdbc7e859243322c02f3193946",
+      "rightSHA256": "2325f0cc54e0c61bc136eb7617b137f1694787c9b8ab99d73c31797cfeef4cbd"
+    },
+    {
+      "grid": 1e-9,
+      "mode": "stored",
+      "left": 2412,
+      "right": 2412,
+      "common": 2277,
+      "sameAtIndex": 2266,
+      "leftSHA256": "ab47443fcd700d6c0c3a0368b3c5f87a4105baad2eec3b47cca2b518cc7bf75f",
+      "rightSHA256": "41663e65d8114538e2c1ca308f3c7c7d860d7c696e89c106cdb9edb7ef5af084"
+    },
+    {
+      "grid": 1e-9,
+      "mode": "cyclic",
+      "left": 2412,
+      "right": 2412,
+      "common": 2279,
+      "sameAtIndex": null,
+      "leftSHA256": "07940b7ebf3250c0f7817df5026b124bfa8cd2bf36775a7e608e5ab81e476cdf",
+      "rightSHA256": "25978d88fb267bbf026652f7da640c00e9808642b4b233d6e02e3911ff48305f"
+    },
+    {
+      "grid": 1e-9,
+      "mode": "unoriented",
+      "left": 2412,
+      "right": 2412,
+      "common": 2279,
+      "sameAtIndex": null,
+      "leftSHA256": "d2fb7f9827f085d49e24197ebb1e01ce7a8446d718fcf7c0a9335067837ffa9d",
+      "rightSHA256": "b2e18a3d34332f7d8116870afc070b26d86c0e2a2e5b596dc036186a60c2174e"
+    },
+    {
+      "grid": 0.000001,
+      "mode": "stored",
+      "left": 2412,
+      "right": 2412,
+      "common": 2277,
+      "sameAtIndex": 2266,
+      "leftSHA256": "9e38e2183b501feb8270ae6f7f492d39b75aafeb2c7fd5d82d2ea04abc7f2c3e",
+      "rightSHA256": "ec5fcb3b4176fba095379a2554a17325e33d20d986ed732d087a5bb723df7975"
+    },
+    {
+      "grid": 0.000001,
+      "mode": "cyclic",
+      "left": 2412,
+      "right": 2412,
+      "common": 2279,
+      "sameAtIndex": null,
+      "leftSHA256": "35f723c495ceef510b9be1063e8858e9aa91aa7087e5f4f3fa7e5660704cdd0d",
+      "rightSHA256": "f046f5bf93999ce4b1f99dab7767091d7e2aa9c2f79d8fcb07b94a60448a3708"
+    },
+    {
+      "grid": 0.000001,
+      "mode": "unoriented",
+      "left": 2412,
+      "right": 2412,
+      "common": 2279,
+      "sameAtIndex": null,
+      "leftSHA256": "69365a7865ff3f745c16cd3a5ce32e35a38838b85a28d33fa08a49f1b149c32e",
+      "rightSHA256": "6a1f16b55ad4142e0bedb15757f78d9e8a37f4da5d32fa8c5a984ac1085e594d"
+    }
+  ],
+  "distinctPoints": [
+    {
+      "grid": 0,
+      "left": 1210,
+      "right": 1210,
+      "common": 1159
+    },
+    {
+      "grid": 1e-9,
+      "left": 1208,
+      "right": 1208,
+      "common": 1157
+    },
+    {
+      "grid": 0.000001,
+      "left": 1208,
+      "right": 1208,
+      "common": 1157
+    }
+  ],
+  "changedFaceSlots": [
+    [
+      0,
+      49,
+      49,
+      0
+    ],
+    [
+      11,
+      122,
+      122,
+      38
+    ]
+  ],
+  "note": "Display face slots are local to stored order, not native face IDs."
+}
