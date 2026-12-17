@@ -1,0 +1,81 @@
+{
+  "byCode": {
+    "9000": {
+      "emptySecondListValues": 0,
+      "firstLists": 149,
+      "firstListsWithMultiplePairs": 0,
+      "firstPairNamesUnique": 149,
+      "firstPairs": 149,
+      "firstPairsWithIndexedFeatureName": 149,
+      "nextCStringIsConfiguration": 149,
+      "nextWordEqualsConfigurationCount": 149,
+      "secondCountEqualsConfigurationCount": 149,
+      "secondLists": 149,
+      "secondPairNamesUnique": 149,
+      "secondPairs": 149,
+      "streams": 149
+    },
+    "10000": {
+      "emptySecondListValues": 0,
+      "firstLists": 23,
+      "firstListsWithMultiplePairs": 0,
+      "firstPairNamesUnique": 23,
+      "firstPairs": 23,
+      "firstPairsWithIndexedFeatureName": 23,
+      "nextCStringIsConfiguration": 23,
+      "nextWordEqualsConfigurationCount": 23,
+      "secondCountEqualsConfigurationCount": 23,
+      "secondLists": 23,
+      "secondPairNamesUnique": 23,
+      "secondPairs": 23,
+      "streams": 23
+    },
+    "11000": {
+      "emptySecondListValues": 4,
+      "firstLists": 75,
+      "firstListsWithMultiplePairs": 0,
+      "firstPairNamesUnique": 75,
+      "firstPairs": 75,
+      "firstPairsWithIndexedFeatureName": 75,
+      "nextCStringIsConfiguration": 75,
+      "nextWordEqualsConfigurationCount": 75,
+      "secondCountEqualsConfigurationCount": 75,
+      "secondLists": 75,
+      "secondPairNamesUnique": 75,
+      "secondPairs": 75,
+      "streams": 75
+    },
+    "14000": {
+      "emptySecondListValues": 0,
+      "firstLists": 3,
+      "firstListsWithMultiplePairs": 0,
+      "firstPairNamesUnique": 3,
+      "firstPairs": 3,
+      "firstPairsWithIndexedFeatureName": 3,
+      "nextCStringIsConfiguration": 3,
+      "nextWordEqualsConfigurationCount": 3,
+      "secondCountEqualsConfigurationCount": 3,
+      "secondLists": 3,
+      "secondPairNamesUnique": 3,
+      "secondPairs": 3,
+      "streams": 3
+    }
+  },
+  "counts": {
+    "emptySecondListValues": 4,
+    "firstLists": 250,
+    "firstListsWithMultiplePairs": 0,
+    "firstPairNamesUnique": 250,
+    "firstPairs": 250,
+    "firstPairsWithIndexedFeatureName": 250,
+    "nextCStringIsConfiguration": 250,
+    "nextWordEqualsConfigurationCount": 250,
+    "secondCountEqualsConfigurationCount": 250,
+    "secondLists": 250,
+    "secondPairNamesUnique": 250,
+    "secondPairs": 250,
+    "streams": 250
+  },
+  "exceptions": [],
+  "rangesSHA256": "759db6795cab15e09021356be928d8ca20814d46a401ad2d039c8b610aa750fe"
+}
