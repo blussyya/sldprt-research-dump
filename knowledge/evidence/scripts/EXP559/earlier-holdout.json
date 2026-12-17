@@ -1,0 +1,64 @@
+{
+  "counts": {
+    "parts": 250,
+    "parsed": 250,
+    "twoCylinderIntersections": 251,
+    "perpendicular": 248,
+    "withinMicrometreOfTangency": 4,
+    "withinRoundoff": 4,
+    "roundoffGuardedCharts": 4,
+    "guardedMatchesAt1nm": 4,
+    "guardedOppositeMatchesAt1nm": 0,
+    "guardedOneBranch": 4
+  },
+  "items": [
+    {
+      "part": "0557f86a",
+      "edge": 3137,
+      "vertexForm": "distinct",
+      "chartPoints": 5,
+      "angleSumRadians": -1.569106017740076,
+      "withinRoundoff": true,
+      "oneBranch": true,
+      "maxSelectedGapMetres": 1.8207657603852567e-14,
+      "maxOppositeGapMetres": 0.04000000000000001,
+      "tangencyGapMetres": 2.2551405187698492e-17
+    },
+    {
+      "part": "0557f86a",
+      "edge": 3141,
+      "vertexForm": "distinct",
+      "chartPoints": 5,
+      "angleSumRadians": -1.569106017737818,
+      "withinRoundoff": true,
+      "oneBranch": true,
+      "maxSelectedGapMetres": 3.172462292866385e-14,
+      "maxOppositeGapMetres": 0.04000000000000001,
+      "tangencyGapMetres": -3.2959746043559335e-17
+    },
+    {
+      "part": "0557f86a",
+      "edge": 3149,
+      "vertexForm": "distinct",
+      "chartPoints": 5,
+      "angleSumRadians": -1.5691060177396443,
+      "withinRoundoff": true,
+      "oneBranch": true,
+      "maxSelectedGapMetres": 8.743006318923108e-15,
+      "maxOppositeGapMetres": 0.04000000000000001,
+      "tangencyGapMetres": 8.673617379884035e-18
+    },
+    {
+      "part": "0557f86a",
+      "edge": 3157,
+      "vertexForm": "distinct",
+      "chartPoints": 5,
+      "angleSumRadians": -1.5691060177396443,
+      "withinRoundoff": true,
+      "oneBranch": true,
+      "maxSelectedGapMetres": 8.743006318923108e-15,
+      "maxOppositeGapMetres": 0.04000000000000001,
+      "tangencyGapMetres": 8.673617379884035e-18
+    }
+  ]
+}

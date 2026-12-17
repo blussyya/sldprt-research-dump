@@ -1,0 +1,114 @@
+{
+  "counts": {
+    "parts": 217,
+    "parsed": 207,
+    "twoCylinderIntersections": 219,
+    "perpendicular": 215,
+    "withinMicrometreOfTangency": 8,
+    "nearButOutsideRoundoff": 8,
+    "uncheckedNearCharts": 8,
+    "nearMatchesAt1nm": 8,
+    "nearOppositeMatchesAt1nm": 0,
+    "nearOneBranch": 8,
+    "ambiguousPartition": 7,
+    "notParsed": 3
+  },
+  "items": [
+    {
+      "part": "f666f342",
+      "edge": 8280,
+      "vertexForm": "distinct",
+      "chartPoints": 2,
+      "angleSumRadians": -0.41672802465241143,
+      "withinRoundoff": false,
+      "oneBranch": true,
+      "maxSelectedGapMetres": 1.426799292804014e-12,
+      "maxOppositeGapMetres": 0.0005885621721749516,
+      "tangencyGapMetres": 9.280011654955178e-15
+    },
+    {
+      "part": "f666f342",
+      "edge": 8295,
+      "vertexForm": "distinct",
+      "chartPoints": 2,
+      "angleSumRadians": 0.41672802359792005,
+      "withinRoundoff": false,
+      "oneBranch": true,
+      "maxSelectedGapMetres": 3.035959012575606e-13,
+      "maxOppositeGapMetres": 0.0005885621717105936,
+      "tangencyGapMetres": 7.484247596667437e-15
+    },
+    {
+      "part": "f666f342",
+      "edge": 8359,
+      "vertexForm": "distinct",
+      "chartPoints": 2,
+      "angleSumRadians": 0.4167280213015844,
+      "withinRoundoff": false,
+      "oneBranch": true,
+      "maxSelectedGapMetres": 2.2423981659124734e-12,
+      "maxOppositeGapMetres": 0.0005885621722840214,
+      "tangencyGapMetres": -9.660132936628596e-15
+    },
+    {
+      "part": "f666f342",
+      "edge": 8372,
+      "vertexForm": "distinct",
+      "chartPoints": 2,
+      "angleSumRadians": -0.4167280224316716,
+      "withinRoundoff": false,
+      "oneBranch": true,
+      "maxSelectedGapMetres": 1.3914544610458991e-12,
+      "maxOppositeGapMetres": 0.0005885621720936431,
+      "tangencyGapMetres": -2.8689073686138933e-15
+    },
+    {
+      "part": "f666f342",
+      "edge": 11876,
+      "vertexForm": "distinct",
+      "chartPoints": 2,
+      "angleSumRadians": -0.41672802465241143,
+      "withinRoundoff": false,
+      "oneBranch": true,
+      "maxSelectedGapMetres": 1.426799292804014e-12,
+      "maxOppositeGapMetres": 0.0005885621721749516,
+      "tangencyGapMetres": 9.280011654955178e-15
+    },
+    {
+      "part": "f666f342",
+      "edge": 11878,
+      "vertexForm": "distinct",
+      "chartPoints": 2,
+      "angleSumRadians": 0.41672802359792005,
+      "withinRoundoff": false,
+      "oneBranch": true,
+      "maxSelectedGapMetres": 3.035959012575606e-13,
+      "maxOppositeGapMetres": 0.0005885621717105936,
+      "tangencyGapMetres": 7.484247596667437e-15
+    },
+    {
+      "part": "f666f342",
+      "edge": 11884,
+      "vertexForm": "distinct",
+      "chartPoints": 2,
+      "angleSumRadians": 0.4167280213015844,
+      "withinRoundoff": false,
+      "oneBranch": true,
+      "maxSelectedGapMetres": 2.2423981659124734e-12,
+      "maxOppositeGapMetres": 0.0005885621722840214,
+      "tangencyGapMetres": -9.660132936628596e-15
+    },
+    {
+      "part": "f666f342",
+      "edge": 11886,
+      "vertexForm": "distinct",
+      "chartPoints": 2,
+      "angleSumRadians": -0.4167280224316716,
+      "withinRoundoff": false,
+      "oneBranch": true,
+      "maxSelectedGapMetres": 1.3914544610458991e-12,
+      "maxOppositeGapMetres": 0.0005885621720936431,
+      "tangencyGapMetres": -2.8689073686138933e-15
+    }
+  ]
+}

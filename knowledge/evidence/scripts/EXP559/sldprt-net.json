@@ -1,0 +1,89 @@
+{
+  "counts": {
+    "parts": 1000,
+    "parsed": 993,
+    "twoCylinderIntersections": 642,
+    "perpendicular": 638,
+    "ambiguousPartition": 7,
+    "withinMicrometreOfTangency": 6,
+    "withinRoundoff": 6,
+    "roundoffGuardedCharts": 6,
+    "guardedMatchesAt1nm": 6,
+    "guardedOppositeMatchesAt1nm": 0,
+    "guardedOneBranch": 6
+  },
+  "items": [
+    {
+      "part": "1832acd8",
+      "edge": 349,
+      "vertexForm": "distinct",
+      "chartPoints": 3,
+      "angleSumRadians": -1.566532307463227,
+      "withinRoundoff": true,
+      "oneBranch": true,
+      "maxSelectedGapMetres": 8.335107838885308e-14,
+      "maxOppositeGapMetres": 0.01743559577416271,
+      "tangencyGapMetres": -6.938893903907228e-18
+    },
+    {
+      "part": "3d3b65c2",
+      "edge": 4822,
+      "vertexForm": "distinct",
+      "chartPoints": 5,
+      "angleSumRadians": -1.5676823276999174,
+      "withinRoundoff": true,
+      "oneBranch": true,
+      "maxSelectedGapMetres": 8.812408917191563e-15,
+      "maxOppositeGapMetres": 0.01248999599679684,
+      "tangencyGapMetres": -4.336808689942018e-18
+    },
+    {
+      "part": "3d3b65c2",
+      "edge": 4826,
+      "vertexForm": "distinct",
+      "chartPoints": 5,
+      "angleSumRadians": 1.567682327699915,
+      "withinRoundoff": true,
+      "oneBranch": true,
+      "maxSelectedGapMetres": 8.78468352990792e-15,
+      "maxOppositeGapMetres": 0.012489995996796809,
+      "tangencyGapMetres": -4.336808689942018e-18
+    },
+    {
+      "part": "4e9cf194",
+      "edge": 1444,
+      "vertexForm": "shared",
+      "chartPoints": 20,
+      "angleSumRadians": -6.275378088893647,
+      "withinRoundoff": true,
+      "oneBranch": true,
+      "maxSelectedGapMetres": 1.8318680419668376e-15,
+      "maxOppositeGapMetres": 0.003996920319310104,
+      "tangencyGapMetres": 6.288372600415926e-18
+    },
+    {
+      "part": "895ed7e6",
+      "edge": 1129,
+      "vertexForm": "distinct",
+      "chartPoints": 7,
+      "angleSumRadians": -1.8225143313514225,
+      "withinRoundoff": true,
+      "oneBranch": true,
+      "maxSelectedGapMetres": 3.7803218806959257e-14,
+      "maxOppositeGapMetres": 0.060000000000000026,
+      "tangencyGapMetres": 0
+    },
+    {
+      "part": "895ed7e6",
+      "edge": 1134,
+      "vertexForm": "distinct",
+      "chartPoints": 7,
+      "angleSumRadians": 1.8225143313514225,
+      "withinRoundoff": true,
+      "oneBranch": true,
+      "maxSelectedGapMetres": 3.7803218806959257e-14,
+      "maxOppositeGapMetres": 0.060000000000000026,
+      "tangencyGapMetres": 0
+    }
+  ]
+}
