@@ -1,0 +1,34 @@
+{
+  "native": {
+    "embeddedFaces.1": 29,
+    "embeddedSurface.plane": 29,
+    "analyticInput.plane": 29,
+    "comparedSupportedScope": 29,
+    "finalStates": 29,
+    "finalCompleteMatches": 0,
+    "finalPlanes": 27,
+    "finalRingMatches": 0,
+    "mainStates": 211,
+    "mainCompleteMatches": 30,
+    "mainPlanes": 206,
+    "mainRingMatches": 31,
+    "scopesWithAnyExactMatch": 26,
+    "scopesWithHistoricalExact": 26,
+    "scopesWithExactOnlyInHistory": 26,
+    "uniqueEmbeddedPayloads": 29
+  },
+  "sources": {
+    "componentWord17Nonzero": 2,
+    "componentWord17Zero": 27,
+    "exactFace": 26,
+    "indexedCutBeforeFrame": 0,
+    "namedRole.Extrusion": 25,
+    "namedRole.Feature": 2,
+    "namedSource": 27,
+    "namedSourceClockMatches": 2,
+    "namedSourceWithExactFace": 26,
+    "namedSourceWithNoExactFace": 1,
+    "receiverContext.Extrusion": 1,
+    "receiverContext.Sketch": 28
+  }
+}
