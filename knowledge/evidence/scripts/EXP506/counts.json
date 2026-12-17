@@ -1,0 +1,47 @@
+{
+  "addedByLabel": {
+    "sketchDisplayFooter.beforeCStringUnknown": 1296,
+    "sketchDisplayFooter.betweenCStringAndRegionsUnknown": 1404,
+    "sketchDisplayFooter.directionFlags": 40,
+    "sketchDisplayFooter.directionTrailerUnknown": 32,
+    "sketchDisplayFooter.emptyCString": 552,
+    "sketchDisplayFooter.footerUnknown": 5443,
+    "sketchDisplayFooter.fourDoublesUnknown": 256,
+    "sketchDisplayFooter.identityMatrix": 1080,
+    "sketchDisplayFooter.leadingZeroWord": 72,
+    "sketchDisplayFooter.preSignatureUnknown": 144,
+    "sketchDisplayFooter.regionCount": 8,
+    "sketchDisplayFooter.regionNullTag": 8,
+    "sketchDisplayFooter.regionTag": 8,
+    "sketchDisplayFooter.twoThenOneU16": 72,
+    "sketchDisplayFooter.unitDirections": 384
+  },
+  "conflicts": {
+    "505": {
+      "dimensionTail.directionFlags": 15,
+      "dimensionTail.directionTrailerUnknown": 12,
+      "dimensionTail.emptyCString": 448,
+      "dimensionTail.fourDoublesUnknown": 96,
+      "dimensionTail.identityMatrix": 1008,
+      "dimensionTail.leadingF64": 112,
+      "dimensionTail.unassignedFieldsUnknown": 1572,
+      "dimensionTail.unitDirections": 144,
+      "sketchDisplayList.siblingFooterUnknown": 14080,
+      "sketchRegion.outerListTag": 20,
+      "sketchRegion.regionCount": 20
+    }
+  },
+  "deltaSHA256": "196df5ed410bd5d727bfc16c7229ae2600b823db99abaeca155149fc4eab4265",
+  "extractedExplicitUnknown": 9207798,
+  "newExtractedBytes": 10799,
+  "refinedUnknownByOldLabel": {
+    "sketchDisplayList.extraSettingsUnknown": 210,
+    "sketchDisplayList.settingsUnknown": 126,
+    "sketchDisplayList.siblingFooterUnknown": 4111
+  },
+  "remainingBytes": {
+    "expanded": 187785,
+    "extracted": 18858707
+  },
+  "remainingResolvedFeatures": 10368036
+}

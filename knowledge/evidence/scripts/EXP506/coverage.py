@@ -1,0 +1,77 @@
+"""EXP-506. Count original-corpus byte coverage through EXP-506."""
+import json
+import sys
+from collections import Counter, defaultdict
+from pathlib import Path
+
+BASE = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(BASE/'EXP200'))
+from extend import checked, merge, read
+
+sys.path.insert(0,str(BASE/'EXP380'))
+from lookup_atlas import ATLAS_DELTAS as EARLIER, labelled_unknown
+
+ATLAS_DELTAS = (*EARLIER, 387, 391, 396, 398, 401, 410, 418, 425, 431, 445, 459, 466, 468, 470, 472, 475, 477, 479, 482, 484, 487, 490, 494, 496, 498, 500, 502, 504, 506)
+
+
+def main():
+    files = read(186, 'atlas')
+    ledger = {(d, i): rows for d, i, rows in read(186, 'ledger')}
+    deltas = [{(d, i, j): rows for d, i, j, rows in checked(n, 'delta')}
+              for n in ATLAS_DELTAS]
+    by_version = defaultdict(Counter)
+    by_family = defaultdict(lambda: defaultdict(Counter))
+    labels = defaultdict(Counter)
+
+    def count(code, family, scale, rows, expected):
+        r = by_version[code]
+        r[scale+'Count'] += 1
+        r[scale+'Bytes'] += expected
+        p = 0
+        has_gap = False
+        for a, z, label, *_ in rows:
+            assert a == p < z <= expected
+            p = z
+            n = z - a
+            if label == 'outside':
+                r[scale+'Outside'] += n
+                r[scale+'GapCount'] += 1
+                by_family[code][scale][family] += n
+                has_gap = True
+            elif labelled_unknown(label):
+                r[scale+'ExplicitUnknown'] += n
+            labels[scale][label] += n
+        r[scale+'WithGaps'] += has_gap
+        assert p == expected
+
+    def layer(sha, i, j, start, size):
+        key = (sha[:8], i, j)
+        for delta in deltas:
+            patch = delta.pop(key, None)
+            if patch:
+                start = merge(start, patch, size)
+        return start
+
+    for sha, (code, container, size, physical, streams) in files.items():
+        count(code, container, 'physical', physical, size)
+        for i, (kind, n, parts) in enumerate(streams):
+            prior = ledger.pop((sha[:8], i))
+            count(code, kind, 'extracted', layer(sha, i, None, prior, n), n)
+            for j, part in enumerate(parts):
+                size = part[4]
+                count(code, kind, 'expanded', layer(sha, i, j, part[-1], size), size)
+    assert not ledger and all(not delta for delta in deltas)
+    totals = sum(by_version.values(), Counter())
+    assert totals['physicalCount'] == len(files)
+    for scale, values in labels.items():
+        assert sum(values.values()) == totals[scale+'Bytes']
+    status = json.loads((BASE/'EXP506/counts.json').read_text())
+    for scale in ('extracted', 'expanded'):
+        assert totals[scale+'Outside'] == status['remainingBytes'][scale]
+        assert sum(sum(x[scale].values()) for x in by_family.values()) == totals[scale+'Outside']
+    print(json.dumps(dict(totals=totals, versions=by_version, residualByFamily=by_family,
+                          labels=labels), sort_keys=True, indent=2))
+
+
+if __name__ == '__main__':
+    main()
