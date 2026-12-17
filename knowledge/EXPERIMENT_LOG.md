@@ -2183,3 +2183,8 @@ Parasolid NURBS weights on all 23 non-unit lists.
 
 [Three nearby frames](evidence/2026-12-17_v0.5-EXP202.md) carry curves
 that meet endpoints missed by the corresponding raw spline arrays.
+
+## EXP-203, 2026-12-17. Version and time fields in feature nodes
+
+[Named leaf records](evidence/2026-12-17_v0.5-EXP203.md) carry version
+pairs checked against History and timestamps with the high word first.

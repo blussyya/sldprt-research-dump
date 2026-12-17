@@ -1,0 +1,65 @@
+{
+  "byCode": {
+    "16000": {
+      "badChildCount": 65,
+      "bytesAfterId": 60439,
+      "childReferences": 13,
+      "featureCreationFlippedExact": 0,
+      "featureCreationSecondExact": 20,
+      "firstPairExact": 90,
+      "firstPairPresent": 90,
+      "flippedDatesBetween1992And2033": 0,
+      "historyFlippedExact": 0,
+      "historySecondExact": 0,
+      "indexedNameNodes": 581,
+      "knownDatesBetween1992And2033": 491,
+      "lastPairExact": 489,
+      "lastVersionAfterLastSave": 0,
+      "lastVersionKnownHistory": 489,
+      "nestedChildTag": 25,
+      "nodesRead": 491,
+      "zeroTime": 0
+    }
+  },
+  "errors": [
+    [
+      "4e624b14566f685e6b7b3112a52f9af033691179d41266473486707059962f62",
+      9,
+      68620,
+      1399,
+      2000095
+    ],
+    [
+      "4e624b14566f685e6b7b3112a52f9af033691179d41266473486707059962f62",
+      9,
+      88865,
+      2411,
+      2003120
+    ]
+  ],
+  "fields": {
+    "sameVersionPair": 88
+  },
+  "files": 5,
+  "rangesSHA256": "f504e6c5d62835986f2e196607f96faa5569b8c1b189175f110521698733e337",
+  "totals": {
+    "badChildCount": 65,
+    "bytesAfterId": 60439,
+    "childReferences": 13,
+    "featureCreationFlippedExact": 0,
+    "featureCreationSecondExact": 20,
+    "firstPairExact": 90,
+    "firstPairPresent": 90,
+    "flippedDatesBetween1992And2033": 0,
+    "historyFlippedExact": 0,
+    "historySecondExact": 0,
+    "indexedNameNodes": 581,
+    "knownDatesBetween1992And2033": 491,
+    "lastPairExact": 489,
+    "lastVersionAfterLastSave": 0,
+    "lastVersionKnownHistory": 489,
+    "nestedChildTag": 25,
+    "nodesRead": 491,
+    "zeroTime": 0
+  }
+}
