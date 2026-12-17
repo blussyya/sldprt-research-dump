@@ -2090,3 +2090,7 @@ The [handle test](evidence/2026-12-17_v0.5-EXP183.md) distinguishes a segment's 
 ## EXP-184, 2026-12-17. Later lists
 
 The [next records](evidence/2026-12-17_v0.5-EXP184.md) after the arcs explain every unmatched slot in EXP-183. Two endpoint indices still exceed the point list.
+
+## EXP-185, 2026-12-17. Sketch reference flags
+
+[Bit 0 after the external object](evidence/2026-12-17_v0.5-EXP185.md) marks every record with an out-of-range endpoint or centre. The kept records reproduce the stored centre count on every point.
