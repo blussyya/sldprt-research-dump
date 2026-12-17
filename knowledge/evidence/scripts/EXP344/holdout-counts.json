@@ -1,0 +1,56 @@
+{
+  "parts": [
+    [
+      "24f3c433",
+      14000,
+      {
+        "equalNativeVertex": 394,
+        "hasNativeNodeID": 440,
+        "multipleNativeCandidates": 40,
+        "nativeArrayIndexMatches": 0,
+        "nativeNodeIDMatches": 0,
+        "nearNativeVertex": 440,
+        "partitions": 6,
+        "positions": 464
+      }
+    ],
+    [
+      "644e08bf",
+      14000,
+      {
+        "equalNativeVertex": 394,
+        "hasNativeNodeID": 442,
+        "multipleNativeCandidates": 34,
+        "nativeArrayIndexMatches": 0,
+        "nativeNodeIDMatches": 0,
+        "nearNativeVertex": 442,
+        "partitions": 10,
+        "positions": 464
+      }
+    ],
+    [
+      "eedc81b3",
+      14000,
+      {
+        "equalNativeVertex": 394,
+        "hasNativeNodeID": 442,
+        "multipleNativeCandidates": 36,
+        "nativeArrayIndexMatches": 0,
+        "nativeNodeIDMatches": 0,
+        "nearNativeVertex": 442,
+        "partitions": 8,
+        "positions": 464
+      }
+    ]
+  ],
+  "totals": {
+    "equalNativeVertex": 1182,
+    "hasNativeNodeID": 1324,
+    "multipleNativeCandidates": 110,
+    "nativeArrayIndexMatches": 0,
+    "nativeNodeIDMatches": 0,
+    "nearNativeVertex": 1324,
+    "partitions": 24,
+    "positions": 1392
+  }
+}
