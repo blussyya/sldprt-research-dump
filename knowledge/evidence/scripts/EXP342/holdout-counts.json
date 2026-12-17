@@ -1,0 +1,50 @@
+{
+  "byCode": {
+    "9000": {
+      "commonTails": 1638
+    },
+    "10000": {
+      "commonTails": 264,
+      "directionForms": 3,
+      "directionNextMatches": 1,
+      "directionShiftMinus2": 0,
+      "directionShiftPlus2": 0
+    },
+    "11000": {
+      "commonTails": 1038,
+      "directionForms": 20,
+      "directionNextMatches": 10,
+      "directionShiftMinus2": 0,
+      "directionShiftPlus2": 0,
+      "longForms": 23,
+      "longNextMatches": 16,
+      "notAllSixZero": 15,
+      "stringShiftMinus2": 0,
+      "stringShiftPlus2": 0,
+      "twoZeroZFields": 23
+    },
+    "14000": {
+      "commonTails": 34,
+      "longForms": 1,
+      "longNextMatches": 1,
+      "notAllSixZero": 0,
+      "stringShiftMinus2": 0,
+      "stringShiftPlus2": 0,
+      "twoZeroZFields": 1
+    }
+  },
+  "rangesSHA256": "bfafacd987de6e82d83cefbc897e1558c3822e9f2ab78a10aa9a99e75412088d",
+  "totals": {
+    "commonTails": 2974,
+    "directionForms": 23,
+    "directionNextMatches": 11,
+    "directionShiftMinus2": 0,
+    "directionShiftPlus2": 0,
+    "longForms": 24,
+    "longNextMatches": 17,
+    "notAllSixZero": 15,
+    "stringShiftMinus2": 0,
+    "stringShiftPlus2": 0,
+    "twoZeroZFields": 24
+  }
+}
