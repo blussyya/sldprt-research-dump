@@ -1,0 +1,65 @@
+{
+  "counts": {
+    "20": {
+      "frames": 2720,
+      "matchesMetadataId": 1,
+      "matchesMetadataIdPlusOne": 1,
+      "metadataIdNonzero": 2720,
+      "shiftedMarker": 0,
+      "edgeOwned": 2394,
+      "matchesIndependentOwner": 0,
+      "matchesIndependentOwnerPlusOne": 1,
+      "metadataMatchesIndependentOwner": 2391,
+      "firstF64Finite": 2720,
+      "firstF64Zero": 2702
+    },
+    "22": {
+      "frames": 1892,
+      "matchesMetadataId": 1892,
+      "matchesMetadataIdPlusOne": 0,
+      "metadataIdNonzero": 1892,
+      "shiftedMarker": 0,
+      "edgeOwned": 1633,
+      "matchesIndependentOwner": 1630,
+      "matchesIndependentOwnerPlusOne": 0,
+      "metadataMatchesIndependentOwner": 1630
+    },
+    "30": {
+      "frames": 300,
+      "matchesMetadataId": 300,
+      "matchesMetadataIdPlusOne": 0,
+      "metadataIdNonzero": 300,
+      "shiftedMarker": 0,
+      "edgeOwned": 270,
+      "matchesIndependentOwner": 270,
+      "matchesIndependentOwnerPlusOne": 0,
+      "metadataMatchesIndependentOwner": 270
+    }
+  },
+  "multiBodyCases": [
+    [
+      "200baff9",
+      2,
+      1,
+      2,
+      1,
+      1
+    ],
+    [
+      "e913e4ed",
+      2,
+      1,
+      2,
+      1,
+      1
+    ],
+    [
+      "ea51ae34",
+      2,
+      1,
+      2,
+      1,
+      1
+    ]
+  ]
+}
