@@ -1,0 +1,103 @@
+{
+  "faces": [
+    [
+      "8c323b93",
+      17,
+      0,
+      259,
+      {
+        "postHocStepIndex": 168,
+        "boundaries": [
+          {
+            "edge": 220,
+            "adjacentCylinder": 79,
+            "coarseObserved": 1588,
+            "coarsePredicted": 1588,
+            "gridExact": 1588,
+            "fullExact": 1588,
+            "topologicalStartExact": true,
+            "topologicalEndExact": true,
+            "surfaceStartExact": true,
+            "surfaceEndExact": true,
+            "subdivisionsObserved": 1418,
+            "subdivisionsPredicted": 1418,
+            "subdivisionsExact": 1418,
+            "subdivisionsNear1nm": 1418
+          },
+          {
+            "edge": 229,
+            "adjacentCylinder": 268,
+            "coarseObserved": 1597,
+            "coarsePredicted": 1597,
+            "gridExact": 1597,
+            "fullExact": 1597,
+            "topologicalStartExact": true,
+            "topologicalEndExact": true,
+            "surfaceStartExact": true,
+            "surfaceEndExact": true,
+            "subdivisionsObserved": 1426,
+            "subdivisionsPredicted": 1426,
+            "subdivisionsExact": 1426,
+            "subdivisionsNear1nm": 1426
+          }
+        ],
+        "interior": {
+          "predicted": 1591,
+          "observed": 1591,
+          "xyzExact": 1591,
+          "uvExact": 1591
+        }
+      }
+    ],
+    [
+      "8c323b93",
+      17,
+      0,
+      265,
+      {
+        "postHocStepIndex": 6,
+        "boundaries": [
+          {
+            "edge": 226,
+            "adjacentCylinder": 268,
+            "coarseObserved": 1603,
+            "coarsePredicted": 1603,
+            "gridExact": 1603,
+            "fullExact": 1603,
+            "topologicalStartExact": true,
+            "topologicalEndExact": true,
+            "surfaceStartExact": true,
+            "surfaceEndExact": true,
+            "subdivisionsObserved": 1431,
+            "subdivisionsPredicted": 1431,
+            "subdivisionsExact": 1431,
+            "subdivisionsNear1nm": 1431
+          },
+          {
+            "edge": 223,
+            "adjacentCylinder": 79,
+            "coarseObserved": 1612,
+            "coarsePredicted": 1612,
+            "gridExact": 1612,
+            "fullExact": 1612,
+            "topologicalStartExact": true,
+            "topologicalEndExact": false,
+            "surfaceStartExact": true,
+            "surfaceEndExact": true,
+            "subdivisionsObserved": 1438,
+            "subdivisionsPredicted": 1438,
+            "subdivisionsExact": 1438,
+            "subdivisionsNear1nm": 1438
+          }
+        ],
+        "interior": {
+          "predicted": 1606,
+          "observed": 1606,
+          "xyzExact": 1606,
+          "uvExact": 1606
+        }
+      }
+    ]
+  ],
+  "rangesSHA256": "4bc562d72052e07a6385af4f36d90d17ccc0d518b1cecfcc4bd0373024772df7"
+}
