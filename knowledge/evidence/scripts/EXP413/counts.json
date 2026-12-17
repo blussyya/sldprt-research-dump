@@ -1,0 +1,37 @@
+{
+  "byType": {
+    "blend": {
+      "faces": 2,
+      "vertices": 3303,
+      "unsupported": 3303
+    },
+    "bspline": {
+      "faces": 6,
+      "vertices": 28472,
+      "offSurface": 4711,
+      "nonBoundaryNeighbour": 4652,
+      "UExactNeighbour": 0,
+      "UCloseNeighbour": 0,
+      "UShiftedExactNeighbour": 1800,
+      "VExactNeighbour": 0,
+      "VCloseNeighbour": 0,
+      "VShiftedExactNeighbour": 1146,
+      "eitherAxisExactNeighbour": 0
+    }
+  },
+  "byFile": {
+    "b8fa3e6c": {
+      "faces": 2,
+      "vertices": 3303
+    },
+    "8c323b93": {
+      "faces": 2,
+      "vertices": 28368
+    },
+    "03d40c03": {
+      "faces": 4,
+      "vertices": 104
+    }
+  },
+  "rangesSHA256": "0b5dcaeb22ac5138d03333eb4c10dcd58794cc2b41d599b4c40a8c41fae61957"
+}
