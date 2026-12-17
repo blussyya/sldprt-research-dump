@@ -1,0 +1,66 @@
+{
+  "deltaSHA256": "0db7ea5b8d3206d2267bd601ae72f6533f23f903dd1204ec69e571c64a192c40",
+  "newBytesBySaveCode": {
+    "18000": 338
+  },
+  "overlap": {
+    "355": {
+      "contextChain.chainCount": 4,
+      "contextChain.componentMarker": 4,
+      "contextChain.contextComponentDeclaration": 31,
+      "contextChain.externalFeatureCount": 6,
+      "contextChain.externalFeatureDeclaration": 40,
+      "contextChain.featureListDeclaration": 48,
+      "contextChain.referenceChainDeclaration": 48,
+      "external.class": 8,
+      "external.declaration": 143
+    }
+  },
+  "refinedBytesBySaveCode": {
+    "3400": 384,
+    "4700": 230,
+    "13000": 686,
+    "15000": 306,
+    "16000": 441
+  },
+  "remainingBytes": {
+    "expanded": 263797,
+    "extracted": 21685710
+  },
+  "remainingExtracted": {
+    "3DViewMetaData": 4,
+    "Animator": 60020,
+    "AssyVisualData": 340,
+    "CMMotionLoadMapU": 9470,
+    "CMgr": 1074055,
+    "CMgrHdr": 148,
+    "CnfgObjs": 350493,
+    "Config-N": 3215669,
+    "Config-N-CnfgObjs": 16298,
+    "Config-N-DownstreamIdData": 100547,
+    "Config-N-ModelHeader": 59089,
+    "Config-N-ResolvedFeatures": 11040913,
+    "Config0-Schema1": 17163,
+    "CusProps": 102540,
+    "DLUpdateStamp": 1272,
+    "Definition": 189281,
+    "DisplayLists": 2011707,
+    "GSSLMachineWorks": 1527353,
+    "Header": 3963,
+    "Header2": 67376,
+    "MATERIALTREE": 169872,
+    "MBLinkData": 131013,
+    "MOLDFLOWXpress": 3360,
+    "ModelStamps": 2520,
+    "OLE_Item_Data": 496,
+    "OleItems": 261127,
+    "PBPDF": 222,
+    "Printing": 2806,
+    "TextureNameMap": 236,
+    "ThirdPtySTGStore": 946,
+    "View Orientation Data": 1872,
+    "VisualStates": 1262683,
+    "VisualStates_DisplayPane": 16,
+    "eModelLic": 840
+  }
+}

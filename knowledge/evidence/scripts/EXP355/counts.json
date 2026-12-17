@@ -1,0 +1,55 @@
+{
+  "byCode": {
+    "3400": {
+      "context": 1,
+      "edgeRead": 1,
+      "edgeWrappers": 1,
+      "shiftedInnerMatches": 0
+    },
+    "4700": {
+      "edgeRead": 2,
+      "edgeWrappers": 2,
+      "ordinary": 2,
+      "shiftedInnerMatches": 0
+    },
+    "13000": {
+      "context": 1,
+      "shiftedInnerMatches": 0,
+      "vertexRead": 1,
+      "vertexWrappers": 1
+    },
+    "15000": {
+      "edgeRead": 1,
+      "edgeWrappers": 1,
+      "ordinary": 2,
+      "shiftedInnerMatches": 0,
+      "vertexRead": 1,
+      "vertexWrappers": 1
+    },
+    "16000": {
+      "edgeRead": 3,
+      "edgeWrappers": 3,
+      "ordinary": 3,
+      "shiftedInnerMatches": 0
+    },
+    "18000": {
+      "edgeRead": 1,
+      "edgeWrappers": 1,
+      "ordinary": 2,
+      "shiftedInnerMatches": 0,
+      "vertexRead": 1,
+      "vertexWrappers": 1
+    }
+  },
+  "distinctPrefixes": 1,
+  "rangesSHA256": "4c436b06630c0d1ea13b4572eaf7bb36608b69d37c272e73e874565f45d26070",
+  "totals": {
+    "context": 2,
+    "edgeRead": 8,
+    "edgeWrappers": 8,
+    "ordinary": 9,
+    "shiftedInnerMatches": 0,
+    "vertexRead": 3,
+    "vertexWrappers": 3
+  }
+}
