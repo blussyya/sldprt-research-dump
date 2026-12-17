@@ -1,0 +1,58 @@
+{
+  "byCode": {
+    "4700": {
+      "nameCandidates": 24
+    },
+    "6000": {
+      "nameCandidates": 2
+    },
+    "8000": {
+      "nameCandidates": 4
+    },
+    "10000": {
+      "nameCandidates": 8
+    },
+    "11000": {
+      "boundsOrdered": 60,
+      "earlierCandidateExactLW": 2,
+      "earlierCandidateNamed": 13,
+      "introCandidates": 62,
+      "matchingLW": 27,
+      "nameCandidates": 67,
+      "nonzeroTranslation": 49,
+      "placements": 60,
+      "rotationPresent": 52,
+      "sameValidatedSpacing": 58,
+      "shiftedEarlierCandidateNamed": 0,
+      "shiftedPosePasses": 0,
+      "tailConstant": 60,
+      "uniqueLW": 13,
+      "wrongNormalAsRow": 10,
+      "wrongProjection": 19
+    },
+    "12000": {
+      "nameCandidates": 70
+    },
+    "13000": {
+      "nameCandidates": 366
+    },
+    "15000": {
+      "nameCandidates": 54
+    },
+    "16000": {
+      "nameCandidates": 40
+    },
+    "17000": {
+      "nameCandidates": 11
+    },
+    "18000": {
+      "introCandidates": 2,
+      "nameCandidates": 748
+    },
+    "19000": {
+      "nameCandidates": 8
+    }
+  },
+  "maxTranslationError": 0.0,
+  "rangesSHA256": "d5d28b523012a7d834e74cc20b695bab29eee6704c84cad81efa6e7b96eaa904"
+}
