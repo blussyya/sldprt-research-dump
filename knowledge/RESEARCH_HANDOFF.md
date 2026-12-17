@@ -85,6 +85,13 @@ differs in one component. Embedded vertex IDs did not map directly, and no copie
 selects that scope. Use exact ordered geometry as a witness where it distinguishes a state,
 not as a general rule. The remaining scopes need curve-parameter or archive state evidence.
 
+[EXP-719](evidence/2026-12-17_v0.5-EXP719.md) resolves the +2/+4 index discrepancy.
+The feature-dimension header takes 67 or 91 bytes, not 103, before its nested literal. The
+actual object and parameter reads allocate the four slots naturally and match 173 independent
+far-cap depths by bits. All 234 later wrapped vertices now replay without an index patch.
+Compare the subsequent sketch external-reference reads against the independent point, line
+and arc boundaries; the first later failures still prevent a full archive replay.
+
 These results do not verify conversion without a display mesh on arbitrary parts. Use existing same-configuration SolidWorks exports first. STEP can test solid geometry, but it cannot establish the sequence of SolidWorks' display triangles. No assembly results are included.
 
 
