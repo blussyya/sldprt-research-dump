@@ -1,0 +1,52 @@
+{
+  "byCode": {
+    "16000": {
+      "archiveFeaturePairs": 25,
+      "archiveFeaturePairsWithOneNamingSecond": 25,
+      "archives": 5,
+      "earlierThanAllOwnNodes": 87,
+      "equalToNodeSecond": 308,
+      "inClockWindow": 395,
+      "laterThanAllOwnNodes": 0,
+      "laterThanSomeOwnNodes": 0,
+      "olderRowsWithSameTagAndRepeatedSecond": 86,
+      "shiftId-1Comparable": 60,
+      "shiftId-1LaterThanAll": 60,
+      "shiftId-2Comparable": 294,
+      "shiftId-2LaterThanAll": 35,
+      "shiftId1Comparable": 318,
+      "shiftId1LaterThanAll": 0,
+      "shiftId2Comparable": 346,
+      "shiftId2LaterThanAll": 0,
+      "withNode": 395
+    }
+  },
+  "counts": {
+    "archiveFeaturePairs": 25,
+    "archiveFeaturePairsWithOneNamingSecond": 25,
+    "archives": 5,
+    "earlierThanAllOwnNodes": 87,
+    "equalToNodeSecond": 308,
+    "inClockWindow": 395,
+    "laterThanAllOwnNodes": 0,
+    "laterThanSomeOwnNodes": 0,
+    "olderRowsWithSameTagAndRepeatedSecond": 86,
+    "shiftId-1Comparable": 60,
+    "shiftId-1LaterThanAll": 60,
+    "shiftId-2Comparable": 294,
+    "shiftId-2LaterThanAll": 35,
+    "shiftId1Comparable": 318,
+    "shiftId1LaterThanAll": 0,
+    "shiftId2Comparable": 346,
+    "shiftId2LaterThanAll": 0,
+    "withNode": 395
+  },
+  "earlierLagSeconds": {
+    "0": 1,
+    "0.25": 63,
+    "0.5": 134,
+    "0.75": 665,
+    "1": 727
+  },
+  "multipleNamedSeconds": []
+}
