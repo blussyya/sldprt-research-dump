@@ -1,0 +1,39 @@
+{
+  "byType": {
+    "blend": {
+      "faces": 2,
+      "vertices": 3303,
+      "unsupported": 3303
+    },
+    "bspline": {
+      "faces": 6,
+      "vertices": 28472,
+      "tested": 3248,
+      "surfaceEvaluatedPointWithin1umOfEdge": 56,
+      "parameterNear1um": 789,
+      "parameterNear10nm": 8,
+      "parameterExactF32": 0,
+      "geometricNear1um": 1915,
+      "geometricNear10nm": 19,
+      "geometricExactF32": 14,
+      "surfacePointNear1um": 3248,
+      "surfacePointNear10nm": 65,
+      "surfacePointExactF32": 14
+    }
+  },
+  "byFile": {
+    "b8fa3e6c": {
+      "faces": 2,
+      "vertices": 3303
+    },
+    "8c323b93": {
+      "faces": 2,
+      "vertices": 28368
+    },
+    "03d40c03": {
+      "faces": 4,
+      "vertices": 104
+    }
+  },
+  "rangesSHA256": "6f1874c81214fa0ff156724dd5858054bf56d3f2f5f56f00835898661dccbeb6"
+}

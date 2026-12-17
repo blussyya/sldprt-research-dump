@@ -1,0 +1,94 @@
+{
+  "counts": {
+    "followingThreeEntityRecords": 0,
+    "helperSecondZero": 2,
+    "listsVerified": 1,
+    "newBoundedBytes": 3270,
+    "nonNullHelpers": 2,
+    "pairRecords": 30,
+    "runsWithVariant": 2,
+    "withoutLiteralHelperControls": 1
+  },
+  "lists": [
+    [
+      "86514282",
+      9,
+      14000,
+      438957,
+      442225,
+      442227,
+      30,
+      0,
+      [
+        [
+          438959,
+          439127,
+          9,
+          2,
+          [
+            439025,
+            439029,
+            439044,
+            439093,
+            [
+              [
+                439046,
+                439073,
+                439091,
+                65535,
+                null,
+                "sgDimEntityHelpData_c"
+              ],
+              [
+                439091,
+                439093,
+                439093,
+                0,
+                null,
+                null
+              ]
+            ],
+            "suObArray",
+            65535
+          ]
+        ],
+        [
+          439657,
+          439787,
+          9,
+          2,
+          [
+            439723,
+            439727,
+            439729,
+            439753,
+            [
+              [
+                439731,
+                439733,
+                439751,
+                36646,
+                null,
+                null
+              ],
+              [
+                439751,
+                439753,
+                439753,
+                0,
+                null,
+                null
+              ]
+            ],
+            null,
+            36644
+          ]
+        ]
+      ]
+    ]
+  ],
+  "rangesSHA256": "db29aa7d746201294a1314097da058b34409a8007f71d6c56d41a07e90e1dec9",
+  "variants": {
+    "9": 2
+  }
+}
