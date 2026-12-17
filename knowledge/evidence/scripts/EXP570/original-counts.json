@@ -1,0 +1,192 @@
+{
+  "files": {
+    "1e794aad": {
+      "checked": {
+        "completeOneBasedIdRun": 1,
+        "edgeOrdinalPermutation": 1,
+        "faceOrdinalPermutation": 1,
+        "headerRowCountMatches": 1,
+        "shiftedTable-2": 0,
+        "shiftedTable2": 0,
+        "uniqueGlobalIds": 427
+      },
+      "edgeRows": 310,
+      "faceRows": 117,
+      "incidence": {
+        "allFourMatchNativeOrder": 310,
+        "checked": 310,
+        "cornerHasSingleOtherFace": 480,
+        "cornerPicksSingleOtherFace": 480,
+        "cornersBothVisitEdgeEndpointFaces": 310,
+        "cornersFollowFinOrder": 6,
+        "cornersFollowFirstFaceOrder": 6,
+        "cornersReverseFinOrder": 310,
+        "cornersReverseFirstFaceOrder": 310,
+        "differentTwoFinFaces": 310,
+        "firstRowSameAsFirstFin": 310,
+        "firstTwoEqualEdgeFaces": 310,
+        "oppositeFinNeighborsFit": 226,
+        "shifted-1Checked": 309,
+        "shifted-1Fit": 0,
+        "shifted1Checked": 309,
+        "shifted1Fit": 0,
+        "swappedNeighborOrderFits": 6
+      },
+      "lastTableOffset": 122151,
+      "notCompared": [],
+      "sameBody": [
+        {
+          "completeTypeBijection": true,
+          "counts": {
+            "edgeChecked": 310,
+            "edgeDistinctIds": 310,
+            "edgeNativeCount": 310,
+            "edgeSameTypeId": 310,
+            "edgeSameTypePtr": 39,
+            "edgeShiftedIdMinusOne": 268,
+            "edgeShiftedIdPlusOne": 268,
+            "faceChecked": 117,
+            "faceDistinctIds": 117,
+            "faceNativeCount": 117,
+            "faceSameTypeId": 117,
+            "faceSameTypePtr": 0,
+            "faceShiftedIdMinusOne": 0,
+            "faceShiftedIdPlusOne": 0
+          },
+          "nativeStream": "Contents/Config-0-Partition",
+          "offset": 0,
+          "sameConfiguration": true
+        }
+      ],
+      "saveCode": 17000,
+      "suffixClosed": true
+    },
+    "3e41786b": {
+      "checked": {
+        "completeOneBasedIdRun": 1,
+        "edgeOrdinalPermutation": 1,
+        "faceOrdinalPermutation": 1,
+        "headerRowCountMatches": 1,
+        "shiftedTable-2": 0,
+        "shiftedTable2": 0,
+        "uniqueGlobalIds": 46
+      },
+      "edgeRows": 28,
+      "faceRows": 18,
+      "incidence": {},
+      "lastTableOffset": 13107,
+      "notCompared": [],
+      "sameBody": [
+        {
+          "completeTypeBijection": false,
+          "counts": {
+            "edgeChecked": 28,
+            "edgeDistinctIds": 28,
+            "edgeNativeCount": 28,
+            "edgeSameTypeId": 24,
+            "edgeSameTypePtr": 0,
+            "edgeShiftedIdMinusOne": 19,
+            "edgeShiftedIdPlusOne": 11,
+            "faceChecked": 18,
+            "faceDistinctIds": 18,
+            "faceNativeCount": 18,
+            "faceSameTypeId": 6,
+            "faceSameTypePtr": 3,
+            "faceShiftedIdMinusOne": 12,
+            "faceShiftedIdPlusOne": 0
+          },
+          "nativeStream": "Contents/Config-0-Partition",
+          "offset": 0,
+          "sameConfiguration": true
+        }
+      ],
+      "saveCode": 18000,
+      "suffixClosed": true
+    },
+    "6ccc1814": {
+      "checked": {
+        "completeOneBasedIdRun": 1,
+        "edgeOrdinalPermutation": 1,
+        "faceOrdinalPermutation": 1,
+        "headerRowCountMatches": 1,
+        "shiftedTable-2": 0,
+        "shiftedTable2": 0,
+        "uniqueGlobalIds": 18
+      },
+      "edgeRows": 9,
+      "faceRows": 9,
+      "incidence": {},
+      "lastTableOffset": 6083,
+      "notCompared": [],
+      "sameBody": [
+        {
+          "completeTypeBijection": false,
+          "counts": {
+            "edgeChecked": 9,
+            "edgeDistinctIds": 9,
+            "edgeNativeCount": 9,
+            "edgeSameTypeId": 6,
+            "edgeSameTypePtr": 0,
+            "edgeShiftedIdMinusOne": 6,
+            "edgeShiftedIdPlusOne": 2,
+            "faceChecked": 9,
+            "faceDistinctIds": 9,
+            "faceNativeCount": 9,
+            "faceSameTypeId": 5,
+            "faceSameTypePtr": 0,
+            "faceShiftedIdMinusOne": 4,
+            "faceShiftedIdPlusOne": 0
+          },
+          "nativeStream": "Contents/Config-0-Partition",
+          "offset": 0,
+          "sameConfiguration": true
+        }
+      ],
+      "saveCode": 15000,
+      "suffixClosed": true
+    },
+    "a0ab30c8": {
+      "checked": {
+        "completeOneBasedIdRun": 0,
+        "edgeOrdinalPermutation": 1,
+        "faceOrdinalPermutation": 1,
+        "headerRowCountMatches": 0,
+        "shiftedTable-2": 0,
+        "shiftedTable2": 0,
+        "uniqueGlobalIds": 129
+      },
+      "edgeRows": 92,
+      "faceRows": 37,
+      "incidence": {},
+      "lastTableOffset": 37932,
+      "notCompared": [],
+      "sameBody": [
+        {
+          "completeTypeBijection": false,
+          "counts": {
+            "edgeChecked": 92,
+            "edgeDistinctIds": 92,
+            "edgeNativeCount": 92,
+            "edgeSameTypeId": 15,
+            "edgeSameTypePtr": 5,
+            "edgeShiftedIdMinusOne": 8,
+            "edgeShiftedIdPlusOne": 9,
+            "faceChecked": 37,
+            "faceDistinctIds": 37,
+            "faceNativeCount": 37,
+            "faceSameTypeId": 10,
+            "faceSameTypePtr": 1,
+            "faceShiftedIdMinusOne": 2,
+            "faceShiftedIdPlusOne": 0
+          },
+          "nativeStream": "Contents/Config-0-Partition",
+          "offset": 0,
+          "sameConfiguration": true
+        }
+      ],
+      "saveCode": 15000,
+      "suffixClosed": false
+    }
+  },
+  "rangesSHA256": "637589cfa07032a289db4315ad5e653b5e6369dc6e2a1985cbc17fff56274cda"
+}

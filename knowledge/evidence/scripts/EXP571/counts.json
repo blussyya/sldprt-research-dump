@@ -1,0 +1,58 @@
+{
+  "byLabel": {
+    "downstreamIds.classTag": 1232,
+    "downstreamIds.declaredClass": 80,
+    "downstreamIds.edgeCount": 16,
+    "downstreamIds.faceCount": 16,
+    "downstreamIds.lookupId": 2480,
+    "downstreamIds.roleOrdinal": 2480,
+    "downstreamIds.savedNodeId": 1708,
+    "downstreamIds.savedNodeIdUnknown": 772,
+    "downstreamIds.sharedKeyUnknown": 4960,
+    "downstreamIds.sharedWordUnknown": 2480,
+    "downstreamIds.tailAfterTotalZeroUnknown": 16,
+    "downstreamIds.tailFinalZero": 12,
+    "downstreamIds.tailInitialZero": 12,
+    "downstreamIds.tailKeyUnknown": 24,
+    "downstreamIds.tailTotalWord": 12,
+    "downstreamIds.tailTotalWordUnknown": 4,
+    "downstreamIds.tailWordCount": 12,
+    "downstreamIds.tailWordsUnknown": 12,
+    "downstreamIds.tailZeroRunUnknown": 108,
+    "downstreamItems.afterPairsZerosUnknown": 39582,
+    "downstreamItems.beforeReleaseZerosUnknown": 5128,
+    "downstreamItems.itemDocumentWordUnknown": 18,
+    "downstreamItems.itemFeatureId": 36,
+    "downstreamItems.itemFeatureTag": 18,
+    "downstreamItems.itemLinkOrdinalUnknown": 36,
+    "downstreamItems.itemLinkTag": 18,
+    "downstreamItems.itemLinkTailUnknown": 44,
+    "downstreamItems.itemLinkZeroContext": 18,
+    "downstreamItems.itemSavedSecond": 36,
+    "downstreamItems.itemSlot": 6172,
+    "downstreamItems.pairCount": 2564,
+    "downstreamItems.pairItemIndex": 8948,
+    "downstreamItems.pairLocalId": 8948,
+    "downstreamItems.releaseCode": 2564,
+    "downstreamItems.releaseOneWord": 2564
+  },
+  "conflicts": {
+    "570": {
+      "key.string": 228
+    }
+  },
+  "deltaSHA256": "2d9ce16f04cc77b94403e5d958f70573677fcf7239b070779e3ee5cd50f9bf82",
+  "expandedExplicitUnknown": 146433,
+  "extractedExplicitUnknown": 11889611,
+  "newExtractedBytes": 93130,
+  "refinedByLabel": {
+    "downstreamItems.itemCount": 2564
+  },
+  "refinedExtractedBytes": 2564,
+  "remainingBytes": {
+    "expanded": 77519,
+    "extracted": 14583704
+  },
+  "remainingDownstreamIdData": 7417,
+  "remainingResolvedFeatures": 7469775
+}

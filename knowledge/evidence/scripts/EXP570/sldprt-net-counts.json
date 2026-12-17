@@ -1,0 +1,192 @@
+{
+  "files": {
+    "0e58185e": {
+      "checked": {
+        "completeOneBasedIdRun": 0,
+        "edgeOrdinalPermutation": 1,
+        "faceOrdinalPermutation": 1,
+        "headerRowCountMatches": 1,
+        "shiftedTable-2": 0,
+        "shiftedTable2": 0,
+        "uniqueGlobalIds": 98
+      },
+      "edgeRows": 64,
+      "faceRows": 34,
+      "incidence": {
+        "allFourMatchNativeOrder": 62,
+        "checked": 62,
+        "cornerHasSingleOtherFace": 70,
+        "cornerPicksSingleOtherFace": 70,
+        "cornersBothVisitEdgeEndpointFaces": 62,
+        "cornersFollowFinOrder": 27,
+        "cornersFollowFirstFaceOrder": 27,
+        "cornersReverseFinOrder": 62,
+        "cornersReverseFirstFaceOrder": 62,
+        "differentTwoFinFaces": 62,
+        "firstRowSameAsFirstFin": 62,
+        "firstTwoEqualEdgeFaces": 62,
+        "missingEdgeHasUniqueFourFaceCandidate": 2,
+        "oppositeFinNeighborsFit": 35,
+        "shifted-1Checked": 61,
+        "shifted-1Fit": 0,
+        "shifted1Checked": 59,
+        "shifted1Fit": 0,
+        "swappedNeighborOrderFits": 27,
+        "unresolved": 2
+      },
+      "lastTableOffset": 28175,
+      "notCompared": [
+        [
+          19869,
+          77,
+          false,
+          4,
+          4,
+          [
+            1387
+          ]
+        ],
+        [
+          20933,
+          221,
+          false,
+          4,
+          4,
+          [
+            1061
+          ]
+        ]
+      ],
+      "sameBody": [
+        {
+          "completeTypeBijection": true,
+          "counts": {
+            "edgeChecked": 64,
+            "edgeDistinctIds": 64,
+            "edgeNativeCount": 64,
+            "edgeSameTypeId": 64,
+            "edgeSameTypePtr": 2,
+            "edgeShiftedIdMinusOne": 14,
+            "edgeShiftedIdPlusOne": 14,
+            "faceChecked": 34,
+            "faceDistinctIds": 34,
+            "faceNativeCount": 34,
+            "faceSameTypeId": 34,
+            "faceSameTypePtr": 0,
+            "faceShiftedIdMinusOne": 0,
+            "faceShiftedIdPlusOne": 0
+          },
+          "nativeStream": "Contents/Config-0-Partition",
+          "offset": 0,
+          "sameConfiguration": true
+        }
+      ],
+      "saveCode": 14000,
+      "suffixClosed": true
+    },
+    "6662835c": {
+      "checked": {
+        "completeOneBasedIdRun": 1,
+        "edgeOrdinalPermutation": 1,
+        "faceOrdinalPermutation": 1,
+        "headerRowCountMatches": 1,
+        "shiftedTable-2": 0,
+        "shiftedTable2": 0,
+        "uniqueGlobalIds": 373
+      },
+      "edgeRows": 246,
+      "faceRows": 127,
+      "incidence": {},
+      "lastTableOffset": 111315,
+      "notCompared": [],
+      "sameBody": [
+        {
+          "completeTypeBijection": false,
+          "counts": {
+            "edgeChecked": 246,
+            "edgeDistinctIds": 246,
+            "edgeNativeCount": 238,
+            "edgeSameTypeId": 43,
+            "edgeSameTypePtr": 6,
+            "edgeShiftedIdMinusOne": 8,
+            "edgeShiftedIdPlusOne": 9,
+            "faceChecked": 127,
+            "faceDistinctIds": 127,
+            "faceNativeCount": 123,
+            "faceSameTypeId": 15,
+            "faceSameTypePtr": 2,
+            "faceShiftedIdMinusOne": 2,
+            "faceShiftedIdPlusOne": 2
+          },
+          "nativeStream": "Contents/Config-0-Partition",
+          "offset": 0,
+          "sameConfiguration": true
+        }
+      ],
+      "saveCode": 14000,
+      "suffixClosed": true
+    },
+    "691c128c": {
+      "checked": {
+        "completeOneBasedIdRun": 1,
+        "edgeOrdinalPermutation": 1,
+        "faceOrdinalPermutation": 1,
+        "headerRowCountMatches": 1,
+        "shiftedTable-2": 0,
+        "shiftedTable2": 0,
+        "uniqueGlobalIds": 242
+      },
+      "edgeRows": 162,
+      "faceRows": 80,
+      "incidence": {
+        "allFourMatchNativeOrder": 162,
+        "checked": 162,
+        "cornerHasSingleOtherFace": 180,
+        "cornerPicksSingleOtherFace": 180,
+        "cornersBothVisitEdgeEndpointFaces": 162,
+        "cornersFollowFinOrder": 72,
+        "cornersFollowFirstFaceOrder": 72,
+        "cornersReverseFinOrder": 162,
+        "cornersReverseFirstFaceOrder": 162,
+        "differentTwoFinFaces": 162,
+        "firstRowSameAsFirstFin": 162,
+        "firstTwoEqualEdgeFaces": 162,
+        "oppositeFinNeighborsFit": 90,
+        "shifted-1Checked": 161,
+        "shifted-1Fit": 0,
+        "shifted1Checked": 161,
+        "shifted1Fit": 0,
+        "swappedNeighborOrderFits": 72
+      },
+      "lastTableOffset": 72785,
+      "notCompared": [],
+      "sameBody": [
+        {
+          "completeTypeBijection": true,
+          "counts": {
+            "edgeChecked": 162,
+            "edgeDistinctIds": 162,
+            "edgeNativeCount": 162,
+            "edgeSameTypeId": 162,
+            "edgeSameTypePtr": 8,
+            "edgeShiftedIdMinusOne": 57,
+            "edgeShiftedIdPlusOne": 57,
+            "faceChecked": 80,
+            "faceDistinctIds": 80,
+            "faceNativeCount": 80,
+            "faceSameTypeId": 80,
+            "faceSameTypePtr": 1,
+            "faceShiftedIdMinusOne": 0,
+            "faceShiftedIdPlusOne": 0
+          },
+          "nativeStream": "Contents/Config-0-Partition",
+          "offset": 0,
+          "sameConfiguration": true
+        }
+      ],
+      "saveCode": 16000,
+      "suffixClosed": true
+    }
+  },
+  "rangesSHA256": "c0cc0956604438c94e41bd123c775c88bef2e1e5bcb0bb7e963adc94c584d398"
+}
