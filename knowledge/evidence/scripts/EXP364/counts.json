@@ -1,0 +1,124 @@
+{
+  "archives": [
+    [
+      "24344735",
+      2,
+      15000,
+      {
+        "entries": 675,
+        "firstToFourthPositionalMatches": 2,
+        "firstTwoPositionalMatches": 0,
+        "fourthClassTagWidths": [
+          [
+            2,
+            2,
+            675
+          ]
+        ],
+        "fourthSuffixVariants": 1,
+        "knownFeatureIDIntersection": 26,
+        "numbersAbsentFromKeywords": 649,
+        "secondToFourthPositionalMatches": 3,
+        "thirdRowVariants": [
+          [
+            1,
+            101,
+            675
+          ]
+        ]
+      }
+    ],
+    [
+      "3980555c",
+      2,
+      15000,
+      {
+        "entries": 30,
+        "firstToFourthPositionalMatches": 1,
+        "firstTwoPositionalMatches": 0,
+        "fourthClassTagWidths": [
+          [
+            2,
+            2,
+            29
+          ],
+          [
+            25,
+            12,
+            1
+          ]
+        ],
+        "fourthSuffixVariants": 1,
+        "knownFeatureIDIntersection": 25,
+        "numbersAbsentFromKeywords": 5,
+        "secondToFourthPositionalMatches": 0,
+        "thirdRowVariants": [
+          [
+            1,
+            101,
+            30
+          ]
+        ]
+      }
+    ],
+    [
+      "d0d61cde",
+      2,
+      16000,
+      {
+        "entries": 540,
+        "firstToFourthPositionalMatches": 3,
+        "firstTwoPositionalMatches": 0,
+        "fourthClassTagWidths": [
+          [
+            2,
+            2,
+            540
+          ]
+        ],
+        "fourthSuffixVariants": 3,
+        "knownFeatureIDIntersection": 45,
+        "numbersAbsentFromKeywords": 495,
+        "secondToFourthPositionalMatches": 0,
+        "thirdRowVariants": [
+          [
+            1,
+            106,
+            212
+          ],
+          [
+            1,
+            107,
+            84
+          ],
+          [
+            1,
+            108,
+            244
+          ]
+        ]
+      }
+    ]
+  ],
+  "byCode": {
+    "15000": {
+      "declarations": 2,
+      "entriesPerTable": 705,
+      "readThroughStreamEnd": 2,
+      "shiftedStartAccepted": 0
+    },
+    "16000": {
+      "declarations": 1,
+      "entriesPerTable": 540,
+      "readThroughStreamEnd": 1,
+      "shiftedStartAccepted": 0
+    }
+  },
+  "rangesSHA256": "65e66086f0d8632aeee3c4a471d69dc9d5bb6980e221313bd1547bddb9ae3e8d",
+  "totals": {
+    "declarations": 3,
+    "entriesPerTable": 1245,
+    "readThroughStreamEnd": 3,
+    "shiftedStartAccepted": 0
+  }
+}
