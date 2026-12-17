@@ -1,0 +1,61 @@
+{
+  "axisMismatches": [],
+  "bySaveCode": {
+    "9000": {
+      "axisChecked": 894,
+      "axisColumnMatches": 894,
+      "axisRowMatches": 298,
+      "groups": 149,
+      "isometricOffDiagonal": 149,
+      "nonzeroVector": 0,
+      "records": 1490,
+      "withRotation": 1192
+    },
+    "10000": {
+      "axisChecked": 138,
+      "axisColumnMatches": 138,
+      "axisRowMatches": 46,
+      "groups": 23,
+      "isometricOffDiagonal": 23,
+      "nonzeroVector": 0,
+      "records": 230,
+      "withRotation": 184
+    },
+    "11000": {
+      "axisChecked": 450,
+      "axisColumnMatches": 450,
+      "axisRowMatches": 150,
+      "groups": 75,
+      "isometricOffDiagonal": 75,
+      "nonzeroVector": 0,
+      "records": 750,
+      "withRotation": 600
+    },
+    "14000": {
+      "axisChecked": 18,
+      "axisColumnMatches": 18,
+      "axisRowMatches": 6,
+      "groups": 3,
+      "isometricOffDiagonal": 3,
+      "nonzeroVector": 0,
+      "records": 30,
+      "withRotation": 24
+    }
+  },
+  "counts": {
+    "axisChecked": 1500,
+    "axisColumnMatches": 1500,
+    "axisRowMatches": 500,
+    "groups": 250,
+    "isometricOffDiagonal": 250,
+    "nonzeroVector": 0,
+    "records": 2500,
+    "withRotation": 2000
+  },
+  "failures": [],
+  "followingWords": {
+    "12800": 250
+  },
+  "maximumIsoAngleRad": 7.661441557559268e-05,
+  "rangesSHA256": "1bebdf2eca65234ddd0fd6cbb7f7b1dc8b8f491c39adc55d7fc43cb9897dae4e"
+}
