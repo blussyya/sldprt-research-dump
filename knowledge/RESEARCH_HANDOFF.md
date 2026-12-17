@@ -107,7 +107,10 @@ The chooser copies 285 boxes; selector 100001 reverses the two saved contours in
 [EXP-725](evidence/2026-12-17_v0.5-EXP725.md) reads the next 2,018 trim objects.
 All 285 left keys select the stored contour keys in chooser order. The right-key list is not
 a complete copy of either source segment-number column. The reader reaches the literal
-`moICE_c` object in all 173 checked profiles.
+`moICE_c` object in all 173 checked profiles. [EXP-726](evidence/2026-12-17_v0.5-EXP726.md)
+locates the exact indexed extrusion node in 1,004 ICE declarations across 16 save codes.
+All 173 sequential child links resolve to the immediately preceding typed profile.
+The body scope after this node is the next unverified payload.
 
 These results do not verify conversion without a display mesh on arbitrary parts. Use existing same-configuration SolidWorks exports first. STEP can test solid geometry, but it cannot establish the sequence of SolidWorks' display triangles. No assembly results are included.
 
