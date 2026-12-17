@@ -1,0 +1,31 @@
+{
+  "byRelease": {
+    "9000": {
+      "checked": 150
+    }
+  },
+  "counts": {
+    "axisGeometryCandidates": 155,
+    "checkedCylinderSources": 150,
+    "literalCylinderReference": 25,
+    "matchedLiteral": 25,
+    "matchedShort": 125,
+    "nextPrefixAtShift": 0,
+    "sameCopyAtShift": 0,
+    "sourceClockInFeatureNode": 0,
+    "sourceNameOutsideAxis": 150,
+    "verifiedFiles": 1
+  },
+  "rangesSHA256": "a0e07073fca6d0c12ffe81b2dc0bdce9c404698259100c897adcba7947d2f3af",
+  "relativeOffsets": {
+    "copiedLinkOffset": {
+      "70": 150
+    },
+    "differentShortTagsInStream": {
+      "1": 25
+    },
+    "topologyOffset": {
+      "50": 150
+    }
+  }
+}
