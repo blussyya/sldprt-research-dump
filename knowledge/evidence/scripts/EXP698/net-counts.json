@@ -1,0 +1,73 @@
+{
+  "axes": {
+    "duplicatePlaneControl": 0,
+    "firstPose": 651,
+    "firstPoseShiftControl": 0,
+    "firstReferences": 651,
+    "reversedPlaneControl": 0,
+    "secondLinkShift+2Control": 0,
+    "secondLinkShift+8Control": 0,
+    "secondLinkShift-2Control": 0,
+    "secondPose": 651,
+    "secondPoseShiftControl": 0,
+    "secondShortNotInFirstReferences": 3,
+    "secondShortPreviouslySeen": 648,
+    "signedTwoPlaneAxis": 651,
+    "twoPlaneAxisWithFirstRotation": 586,
+    "twoPlaneAxisWithSecondRotation": 608
+  },
+  "byRelease": [
+    [
+      5000,
+      78,
+      54
+    ],
+    [
+      6000,
+      78,
+      123
+    ],
+    [
+      7000,
+      78,
+      54
+    ],
+    [
+      8000,
+      78,
+      42
+    ],
+    [
+      9000,
+      86,
+      177
+    ],
+    [
+      10000,
+      86,
+      80
+    ],
+    [
+      11000,
+      86,
+      93
+    ],
+    [
+      13000,
+      94,
+      22
+    ],
+    [
+      14000,
+      94,
+      6
+    ]
+  ],
+  "exit": {
+    "firstTailTripleAllZero": 651,
+    "secondTailTripleAllZero": 651,
+    "immediateShortTag": 566,
+    "immediateLiteral": 84,
+    "otherTrailer": 1
+  }
+}
