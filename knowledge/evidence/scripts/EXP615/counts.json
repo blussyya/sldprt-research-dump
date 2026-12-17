@@ -1,0 +1,64 @@
+{
+  "byLabel": {
+    "expanded": {
+      "visualFaceWrapper.faceDeclaration": 36,
+      "visualFaceWrapper.faceReferenceDeclaration": 51,
+      "visualFaceWrapper.faceZeroSeparatorUnknown": 2,
+      "visualFaceWrapper.referenceInitialWordUnknown": 12,
+      "visualFaceWrapper.referenceSentinels": 48,
+      "visualFaceWrapper.referenceVariant": 12,
+      "visualFaceWrapper.referenceWordsUnknown": 24,
+      "visualFaceWrapper.referenceZeroSuffixUnknown": 6,
+      "visualFaceWrapper.referenceZeroWordUnknown": 12,
+      "visualFaceWrapper.solidBodyDeclaration": 23,
+      "visualFaceWrapper.unitBeforeTailUnknown": 60,
+      "visualFaceWrapper.unitFirstWordUnknown": 12,
+      "visualFaceWrapper.unitPrefixUnknown": 21,
+      "visualFaceWrapper.unitSecondWordUnknown": 12,
+      "visualFaceWrapper.unitShortClass": 6,
+      "visualFaceWrapper.unitTailUnknown": 24
+    },
+    "extracted": {
+      "visualFaceWrapper.faceDeclaration": 234,
+      "visualFaceWrapper.faceReferenceDeclaration": 782,
+      "visualFaceWrapper.faceZeroSeparatorUnknown": 13,
+      "visualFaceWrapper.referenceInitialWordUnknown": 184,
+      "visualFaceWrapper.referenceSentinels": 736,
+      "visualFaceWrapper.referenceVariant": 184,
+      "visualFaceWrapper.referenceWordsUnknown": 368,
+      "visualFaceWrapper.referenceZeroSuffixUnknown": 92,
+      "visualFaceWrapper.referenceZeroWordUnknown": 184,
+      "visualFaceWrapper.solidBodyDeclaration": 759,
+      "visualFaceWrapper.unitBeforeSentinelUnknown": 344,
+      "visualFaceWrapper.unitBeforeTailUnknown": 920,
+      "visualFaceWrapper.unitFirstWordUnknown": 184,
+      "visualFaceWrapper.unitPrefixUnknown": 322,
+      "visualFaceWrapper.unitSecondWordUnknown": 184,
+      "visualFaceWrapper.unitShortClass": 92,
+      "visualFaceWrapper.unitSixteenFFBytesUnknown": 688,
+      "visualFaceWrapper.unitTailUnknown": 872
+    }
+  },
+  "conflicts": {},
+  "deltaSHA256": "3ebadb29099bcbbf6f84b5f8470b74c4c9db6b26de87b4cae422060e9d4baa49",
+  "expandedExplicitUnknown": 179158,
+  "extractedExplicitUnknown": 12551978,
+  "newBytes": {
+    "expanded": 361,
+    "extracted": 7142
+  },
+  "remainingBytes": {
+    "expanded": 14828,
+    "extracted": 13659914
+  },
+  "remainingCMgr": 634859,
+  "remainingDisplayLists": 763357,
+  "remainingDownstreamIdData": 0,
+  "remainingExpanded": {
+    "DisplayLists__ZLB": 5338,
+    "DisplayLists__Zip": 410,
+    "VisualStates__ZLB": 9080
+  },
+  "remainingResolvedFeatures": 6997450,
+  "remainingVisualStates": 649889
+}

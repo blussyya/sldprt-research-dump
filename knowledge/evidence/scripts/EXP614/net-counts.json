@@ -1,0 +1,97 @@
+{
+  "byRelease": {
+    "4400": {
+      "face": 1,
+      "solidBody": 1
+    },
+    "4700": {
+      "face": 8
+    },
+    "5000": {
+      "face": 46,
+      "solidBody": 8
+    },
+    "6000": {
+      "face": 31
+    },
+    "7000": {
+      "face": 39,
+      "solidBody": 1
+    },
+    "8000": {
+      "face": 9,
+      "solidBody": 2
+    },
+    "9000": {
+      "face": 74,
+      "solidBody": 3
+    },
+    "10000": {
+      "face": 48,
+      "solidBody": 3
+    },
+    "11000": {
+      "face": 90,
+      "solidBody": 3
+    },
+    "12000": {
+      "face": 12
+    },
+    "13000": {
+      "face": 34,
+      "solidBody": 8
+    },
+    "14000": {
+      "face": 6,
+      "solidBody": 3
+    },
+    "15000": {
+      "face": 8
+    },
+    "16000": {
+      "face": 3
+    },
+    "17000": {
+      "face": 1
+    }
+  },
+  "counts": {
+    "directStreams": 661,
+    "directWrappers": 307,
+    "expandedSections": 313,
+    "expandedWrappers": 135,
+    "faceAccepted": 410,
+    "faceLiteralCandidates": 427,
+    "faceUnitWordPairEqual": 410,
+    "faceUnitWordPairNonzero": 405,
+    "literalUnitClass": 1,
+    "shiftedFacePrefixes": 0,
+    "shortUnitClass": 441,
+    "solidBodyAccepted": 32,
+    "solidBodyLiteralCandidates": 36,
+    "solidBodyUnitWordPairEqual": 20,
+    "solidBodyUnitWordPairNonzero": 32
+  },
+  "fieldBytes": {
+    "faceDeclaration": 7380,
+    "faceReferenceDeclaration": 7514,
+    "faceZeroSeparatorUnknown": 410,
+    "referenceInitialWordUnknown": 1768,
+    "referenceSentinels": 7072,
+    "referenceVariant": 1768,
+    "referenceWordsUnknown": 3536,
+    "referenceZeroSuffixUnknown": 884,
+    "referenceZeroWordUnknown": 1768,
+    "solidBodyDeclaration": 736,
+    "unitBeforeSentinelUnknown": 1344,
+    "unitBeforeTailUnknown": 8840,
+    "unitFirstWordUnknown": 1768,
+    "unitLiteralDeclaration": 23,
+    "unitPrefixUnknown": 3094,
+    "unitSecondWordUnknown": 1768,
+    "unitShortClass": 882,
+    "unitSixteenFFBytesUnknown": 2688,
+    "unitTailUnknown": 4384
+  },
+  "rangesSHA256": "939e79a941f5da05b85b2a0e68d64802023262261a1d0154e6dd9e98f5ca668c"
+}

@@ -1,0 +1,82 @@
+{
+  "byRelease": {
+    "4700": {
+      "face": 2
+    },
+    "7000": {
+      "solidBody": 1
+    },
+    "8000": {
+      "solidBody": 1
+    },
+    "10000": {
+      "solidBody": 2
+    },
+    "11000": {
+      "solidBody": 3
+    },
+    "12000": {
+      "face": 1,
+      "solidBody": 5
+    },
+    "13000": {
+      "face": 2,
+      "solidBody": 2
+    },
+    "14000": {
+      "solidBody": 3
+    },
+    "15000": {
+      "face": 2,
+      "solidBody": 3
+    },
+    "16000": {
+      "face": 4,
+      "solidBody": 6
+    },
+    "17000": {
+      "face": 4,
+      "solidBody": 2
+    },
+    "18000": {
+      "solidBody": 6
+    }
+  },
+  "counts": {
+    "directStreams": 178,
+    "directWrappers": 46,
+    "expandedSections": 35,
+    "expandedWrappers": 3,
+    "faceAccepted": 15,
+    "faceLiteralCandidates": 27,
+    "faceUnitWordPairEqual": 15,
+    "faceUnitWordPairNonzero": 14,
+    "shiftedFacePrefixes": 0,
+    "shortUnitClass": 49,
+    "solidBodyAccepted": 34,
+    "solidBodyLiteralCandidates": 34,
+    "solidBodyUnitWordPairEqual": 20,
+    "solidBodyUnitWordPairNonzero": 34
+  },
+  "fieldBytes": {
+    "faceDeclaration": 270,
+    "faceReferenceDeclaration": 833,
+    "faceZeroSeparatorUnknown": 15,
+    "referenceInitialWordUnknown": 196,
+    "referenceSentinels": 784,
+    "referenceVariant": 196,
+    "referenceWordsUnknown": 392,
+    "referenceZeroSuffixUnknown": 98,
+    "referenceZeroWordUnknown": 196,
+    "solidBodyDeclaration": 782,
+    "unitBeforeSentinelUnknown": 344,
+    "unitBeforeTailUnknown": 980,
+    "unitFirstWordUnknown": 196,
+    "unitPrefixUnknown": 343,
+    "unitSecondWordUnknown": 196,
+    "unitShortClass": 98,
+    "unitSixteenFFBytesUnknown": 688,
+    "unitTailUnknown": 896
+  },
+  "rangesSHA256": "9e989c3bd5f393d770821b59579f0d881abb9eb7d440bf3a091dd1dc4a758d84"
+}
