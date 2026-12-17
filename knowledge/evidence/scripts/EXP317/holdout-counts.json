@@ -1,0 +1,154 @@
+{
+  "byCode": {
+    "9000": {
+      "afterPrefixBytes": 123128,
+      "checked": 204,
+      "compact": 100,
+      "extended": 104,
+      "extendedWithAddedWord": 0,
+      "firstAndFifthF32One": 101,
+      "nonemptyAppearanceStrings": 204,
+      "paintTag2": 100,
+      "paintTag3": 1,
+      "paintTag4": 103,
+      "rows": 205,
+      "sameRGB": 196,
+      "shiftedNameMarkers": 0
+    },
+    "10000": {
+      "afterPrefixBytes": 389,
+      "checked": 1,
+      "compact": 1,
+      "extendedWithAddedWord": 0,
+      "firstAndFifthF32One": 1,
+      "nonemptyAppearanceStrings": 1,
+      "paintTag2": 1,
+      "rows": 1,
+      "sameRGB": 1,
+      "shiftedNameMarkers": 0
+    },
+    "11000": {
+      "afterPrefixBytes": 82315,
+      "checked": 173,
+      "compact": 138,
+      "extended": 35,
+      "extendedWithAddedWord": 0,
+      "firstAndFifthF32One": 140,
+      "nonemptyAppearanceStrings": 173,
+      "paintTag2": 138,
+      "paintTag3": 2,
+      "paintTag4": 33,
+      "rows": 180,
+      "sameRGB": 173,
+      "shiftedNameMarkers": 0
+    },
+    "14000": {}
+  },
+  "rangesSHA256": "a79f97849c315840bba7d00fd6952850036fd777f6aeb0cfe8db1e64a7a0c6f2",
+  "rejected": [
+    [
+      "dc651da5",
+      3,
+      9000,
+      6862,
+      6932,
+      8031
+    ],
+    [
+      "eebfaa9b",
+      3,
+      11000,
+      2270,
+      2348,
+      3231
+    ],
+    [
+      "eebfaa9b",
+      3,
+      11000,
+      3231,
+      3309,
+      3749
+    ],
+    [
+      "eebfaa9b",
+      3,
+      11000,
+      3749,
+      3827,
+      4267
+    ],
+    [
+      "eebfaa9b",
+      3,
+      11000,
+      4267,
+      4345,
+      4785
+    ],
+    [
+      "eebfaa9b",
+      3,
+      11000,
+      4785,
+      4863,
+      5303
+    ],
+    [
+      "eebfaa9b",
+      3,
+      11000,
+      5303,
+      5381,
+      5826
+    ],
+    [
+      "f82fa0aa",
+      3,
+      11000,
+      2362,
+      2440,
+      3328
+    ]
+  ],
+  "totals": {
+    "afterPrefixBytes": 205832,
+    "checked": 378,
+    "compact": 239,
+    "extended": 139,
+    "extendedWithAddedWord": 0,
+    "firstAndFifthF32One": 242,
+    "nonemptyAppearanceStrings": 378,
+    "paintTag2": 239,
+    "paintTag3": 3,
+    "paintTag4": 136,
+    "rows": 386,
+    "sameRGB": 370,
+    "shiftedNameMarkers": 0
+  },
+  "widths": {
+    "351": 5,
+    "355": 2,
+    "359": 4,
+    "361": 21,
+    "389": 25,
+    "417": 7,
+    "421": 2,
+    "425": 3,
+    "427": 3,
+    "435": 17,
+    "443": 6,
+    "445": 61,
+    "451": 34,
+    "473": 6,
+    "507": 1,
+    "509": 1,
+    "511": 14,
+    "517": 22,
+    "525": 3,
+    "531": 3,
+    "597": 7,
+    "709": 107,
+    "841": 24
+  }
+}
