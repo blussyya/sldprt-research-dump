@@ -2082,3 +2082,11 @@ The [block replay](evidence/2026-12-17_v0.5-EXP181.md) matches every byte of the
 ## EXP-182, 2026-12-17. Filler and modification time
 
 The [latest XML modification time](evidence/2026-12-17_v0.5-EXP182.md) predicts the start of the filler sequence except on two of the files with a time.
+
+## EXP-183, 2026-12-17. Sketch handles
+
+The [handle test](evidence/2026-12-17_v0.5-EXP183.md) distinguishes a segment's slot from its ID. It fails on sketches with nonzero data just after the arcs.
+
+## EXP-184, 2026-12-17. Later lists
+
+The [next records](evidence/2026-12-17_v0.5-EXP184.md) after the arcs explain every unmatched slot in EXP-183. Two endpoint indices still exceed the point list.

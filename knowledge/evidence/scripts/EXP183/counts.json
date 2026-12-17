@@ -1,0 +1,431 @@
+{
+  "byCode": {
+    "4700": {
+      "arcs": 22,
+      "arrays": 69,
+      "bytes": 53499,
+      "declaration": 27,
+      "lines": 126,
+      "points": 220
+    },
+    "6000": {
+      "arcs": 0,
+      "arrays": 3,
+      "bytes": 468,
+      "declaration": 3,
+      "lines": 0,
+      "points": 3
+    },
+    "7000": {
+      "arcs": 15,
+      "arrays": 34,
+      "bytes": 82605,
+      "declaration": 3,
+      "lines": 230,
+      "points": 341
+    },
+    "8000": {
+      "arcs": 21,
+      "arrays": 24,
+      "bytes": 69162,
+      "declaration": 2,
+      "lines": 186,
+      "points": 266
+    },
+    "9000": {
+      "arcs": 232,
+      "arrays": 345,
+      "bytes": 655751,
+      "declaration": 40,
+      "lines": 1883,
+      "points": 2409
+    },
+    "10000": {
+      "arcs": 6,
+      "arrays": 13,
+      "bytes": 11315,
+      "declaration": 8,
+      "lines": 14,
+      "points": 47
+    },
+    "11000": {
+      "arcs": 31,
+      "arrays": 83,
+      "bytes": 336033,
+      "declaration": 7,
+      "lines": 1006,
+      "points": 1369
+    },
+    "12000": {
+      "arcs": 77,
+      "arrays": 65,
+      "bytes": 261675,
+      "declaration": 12,
+      "lines": 712,
+      "points": 961
+    },
+    "13000": {
+      "arcs": 58,
+      "arrays": 54,
+      "bytes": 125228,
+      "declaration": 11,
+      "lines": 258,
+      "points": 443
+    },
+    "14000": {
+      "arcs": 0,
+      "arrays": 14,
+      "bytes": 72682,
+      "declaration": 6,
+      "lines": 85,
+      "points": 387
+    },
+    "15000": {
+      "arcs": 269,
+      "arrays": 204,
+      "bytes": 371029,
+      "declaration": 63,
+      "lines": 601,
+      "points": 1572
+    },
+    "16000": {
+      "arcs": 408,
+      "arrays": 170,
+      "bytes": 818497,
+      "declaration": 15,
+      "lines": 1614,
+      "points": 3020
+    },
+    "17000": {
+      "arcs": 63,
+      "arrays": 56,
+      "bytes": 114796,
+      "declaration": 17,
+      "lines": 197,
+      "points": 404
+    },
+    "18000": {
+      "arcs": 229,
+      "arrays": 71,
+      "bytes": 245999,
+      "declaration": 17,
+      "lines": 531,
+      "points": 907
+    },
+    "19000": {
+      "arcs": 39,
+      "arrays": 28,
+      "bytes": 47750,
+      "declaration": 14,
+      "lines": 61,
+      "points": 187
+    }
+  },
+  "exceptions": {
+    "0132519a:8:109362": {
+      "indices": 1
+    },
+    "0132519a:8:68381": {
+      "indices": 1
+    },
+    "06b5063b:8:6382": {
+      "indices": 1
+    },
+    "06b5063b:8:68779": {
+      "handles": 7
+    },
+    "0739c559:7:178303": {
+      "indices": 3
+    },
+    "0739c559:7:665222": {
+      "indices": 3
+    },
+    "118a3cb0:12:27661": {
+      "indices": 4
+    },
+    "118a3cb0:138:27087": {
+      "indices": 4
+    },
+    "118a3cb0:143:27810": {
+      "indices": 4
+    },
+    "118a3cb0:148:27672": {
+      "indices": 4
+    },
+    "118a3cb0:153:27674": {
+      "indices": 4
+    },
+    "118a3cb0:158:27661": {
+      "indices": 4
+    },
+    "118a3cb0:163:27663": {
+      "indices": 4
+    },
+    "118a3cb0:168:27661": {
+      "indices": 4
+    },
+    "118a3cb0:173:27661": {
+      "indices": 4
+    },
+    "118a3cb0:178:27661": {
+      "indices": 4
+    },
+    "118a3cb0:183:27658": {
+      "indices": 4
+    },
+    "118a3cb0:188:27658": {
+      "indices": 4
+    },
+    "118a3cb0:193:27821": {
+      "indices": 4
+    },
+    "118a3cb0:198:27675": {
+      "indices": 4
+    },
+    "118a3cb0:203:27671": {
+      "indices": 4
+    },
+    "118a3cb0:208:27675": {
+      "indices": 4
+    },
+    "118a3cb0:213:27660": {
+      "indices": 4
+    },
+    "118a3cb0:218:27675": {
+      "indices": 4
+    },
+    "118a3cb0:223:27673": {
+      "indices": 4
+    },
+    "118a3cb0:228:27664": {
+      "indices": 4
+    },
+    "118a3cb0:233:27660": {
+      "indices": 4
+    },
+    "118a3cb0:238:27491": {
+      "indices": 4
+    },
+    "118a3cb0:243:27810": {
+      "indices": 4
+    },
+    "118a3cb0:248:26593": {
+      "indices": 4
+    },
+    "118a3cb0:7:27769": {
+      "indices": 4
+    },
+    "15567d51:7:536546": {
+      "handles": 1
+    },
+    "273a8d53:8:32966": {
+      "handles": 43
+    },
+    "2f121983:9:271724": {
+      "handles": 2
+    },
+    "2f121983:9:316790": {
+      "indices": 3
+    },
+    "2f121983:9:342643": {
+      "handles": 2,
+      "indices": 6
+    },
+    "2f121983:9:357644": {
+      "radii": 1
+    },
+    "2f121983:9:44303": {
+      "radii": 1
+    },
+    "2fd21507:9:31623": {
+      "indices": 3
+    },
+    "300d7f07:8:102532": {
+      "indices": 3
+    },
+    "300d7f07:8:124189": {
+      "indices": 1
+    },
+    "300f9732:24:10187": {
+      "indices": 1
+    },
+    "300f9732:38:10187": {
+      "indices": 1
+    },
+    "361e7dbb:8:18814": {
+      "indices": 1
+    },
+    "3e41786b:10:28478": {
+      "indices": 2
+    },
+    "4803f393:9:101875": {
+      "handles": 8,
+      "indices": 2
+    },
+    "4803f393:9:1101877": {
+      "indices": 3,
+      "radii": 6
+    },
+    "4803f393:9:1469028": {
+      "radii": 1
+    },
+    "4803f393:9:1578016": {
+      "radii": 1
+    },
+    "4803f393:9:251835": {
+      "radii": 8
+    },
+    "4803f393:9:67228": {
+      "radii": 2
+    },
+    "636b653d:8:107109": {
+      "indices": 1
+    },
+    "678a73af:9:421044": {
+      "indices": 1
+    },
+    "678a73af:9:666005": {
+      "indices": 2
+    },
+    "678a73af:9:6710": {
+      "radii": 5
+    },
+    "6ccc1814:9:32622": {
+      "indices": 2
+    },
+    "70477058:47:20340": {
+      "indices": 1
+    },
+    "70477058:52:20412": {
+      "indices": 1
+    },
+    "70477058:57:20412": {
+      "indices": 1
+    },
+    "70477058:62:20412": {
+      "indices": 1
+    },
+    "70477058:67:20412": {
+      "indices": 1
+    },
+    "70477058:72:20412": {
+      "indices": 1
+    },
+    "70477058:7:20412": {
+      "indices": 1
+    },
+    "822f5572:10:101507": {
+      "indices": 12
+    },
+    "822f5572:10:140731": {
+      "indices": 10
+    },
+    "851f3852:9:6272": {
+      "indices": 1
+    },
+    "86514282:9:183691": {
+      "handles": 628
+    },
+    "9cc04b03:8:112445": {
+      "handles": 31
+    },
+    "9cc04b03:8:32970": {
+      "handles": 20
+    },
+    "9cc04b03:8:54060": {
+      "handles": 16
+    },
+    "9cc04b03:8:69805": {
+      "handles": 51
+    },
+    "a0ab30c8:9:17576": {
+      "indices": 2
+    },
+    "a3a44709:7:23460": {
+      "indices": 1
+    },
+    "c613782b:12:118853": {
+      "radii": 4
+    },
+    "c613782b:12:12244": {
+      "radii": 4
+    },
+    "c613782b:18:118853": {
+      "radii": 4
+    },
+    "c613782b:18:12244": {
+      "radii": 4
+    },
+    "c613782b:24:120134": {
+      "radii": 4
+    },
+    "c613782b:24:12244": {
+      "radii": 4
+    },
+    "c613782b:30:120134": {
+      "radii": 4
+    },
+    "c613782b:30:12244": {
+      "radii": 4
+    },
+    "ca465363:8:109362": {
+      "indices": 1
+    },
+    "ca465363:8:68381": {
+      "indices": 1
+    },
+    "d0d61cde:10:103298": {
+      "indices": 2
+    },
+    "d0d61cde:10:91821": {
+      "indices": 2
+    },
+    "d694ebd1:9:108360": {
+      "indices": 12,
+      "radii": 22
+    },
+    "d694ebd1:9:71530": {
+      "indices": 12,
+      "radii": 23
+    },
+    "d77ec77a:9:52467": {
+      "indices": 13
+    },
+    "daa6e9e9:10:226131": {
+      "indices": 1
+    },
+    "daa6e9e9:10:23348": {
+      "indices": 1
+    }
+  },
+  "rangesSHA256": "e4d493935dfc04a699159e36d1ecaf834294ce6cba4c2cef18186a752e8183a6",
+  "remainingSHA256": "503998de6ffe1acd7f267fc3044a1947923d98c97880cf453309003a7d79c821",
+  "stats": {
+    "arcs": 1470,
+    "arrays": 1233,
+    "badArcs": 50,
+    "badLines": 169,
+    "bytes": 3266489,
+    "declaration": 245,
+    "equalRadii": 586,
+    "filesMatched": 211,
+    "idHits": 4055,
+    "lines": 7504,
+    "marks": 29599,
+    "moreArrays": 13,
+    "moreHandles": 945,
+    "moreMisses": 809,
+    "nonclosedArcs": 688,
+    "oneBasedIDHits": 7536,
+    "opaqueBytes": 538881,
+    "opaqueReferences": 1609,
+    "outside": 43389866,
+    "points": 12536,
+    "shiftedSlotHits": 2940,
+    "streamsMatched": 254,
+    "streamsTested": 254,
+    "zeroArrays": 1220,
+    "zeroHandles": 10365,
+    "zeroMisses": 0
+  }
+}
