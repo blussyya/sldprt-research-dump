@@ -1,0 +1,48 @@
+{
+  "byRelease": {
+    "8000": {
+      "headers": 2
+    },
+    "9000": {
+      "headers": 50
+    }
+  },
+  "counts": {
+    "allListWordsConsecutive": 52,
+    "checkedTransitionalNodeTail": 79,
+    "declaredSweepFeatureHeads": 314,
+    "headersWithMoreThanOneListWord": 0,
+    "includesCurrentFeatureId": 0,
+    "oneScopeHasLiteralSolidBodyReference": 26,
+    "shiftedHeaderMatches": 0,
+    "startsAt101": 26,
+    "verifiedFiles": 2,
+    "verifiedHeaders": 52,
+    "zeroScopeHasLiteralChooser": 26
+  },
+  "fields": {
+    "firstWordAgainstClass": {
+      "101/moExtrusion_c": 26,
+      "102/moICE_c": 26
+    },
+    "indexedClass": {
+      "moExtrusion_c": 26,
+      "moICE_c": 26
+    },
+    "keywordRole": {
+      "Extrusion": 52
+    },
+    "listWordCount": {
+      "1": 52
+    },
+    "nextScopeCount": {
+      "0": 26,
+      "1": 26
+    },
+    "taggedKeyCount": {
+      "0": 26,
+      "1": 26
+    }
+  },
+  "rangesSHA256": "dcccc193f8db4671db174fb12fc74ebc6320331a41fb9a6743e1a8a2edaafb40"
+}

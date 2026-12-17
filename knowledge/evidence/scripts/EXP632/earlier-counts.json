@@ -1,0 +1,45 @@
+{
+  "byRelease": {
+    "9000": {
+      "headers": 155
+    }
+  },
+  "counts": {
+    "allListWordsConsecutive": 155,
+    "checkedTransitionalNodeTail": 299,
+    "declaredSweepFeatureHeads": 487,
+    "headersWithMoreThanOneListWord": 0,
+    "includesCurrentFeatureId": 0,
+    "oneScopeHasLiteralSolidBodyReference": 6,
+    "shiftedHeaderMatches": 0,
+    "startsAt101": 149,
+    "verifiedFiles": 149,
+    "verifiedHeaders": 155,
+    "zeroScopeHasLiteralChooser": 149
+  },
+  "fields": {
+    "firstWordAgainstClass": {
+      "101/moExtrusion_c": 149,
+      "102/moICE_c": 6
+    },
+    "indexedClass": {
+      "moExtrusion_c": 149,
+      "moICE_c": 6
+    },
+    "keywordRole": {
+      "Extrusion": 155
+    },
+    "listWordCount": {
+      "1": 155
+    },
+    "nextScopeCount": {
+      "0": 149,
+      "1": 6
+    },
+    "taggedKeyCount": {
+      "0": 149,
+      "1": 6
+    }
+  },
+  "rangesSHA256": "74b0089f6aa6764adb9d3f61e2d332a3ce19719cf867d9f9c33e2047cb596801"
+}

@@ -1,0 +1,37 @@
+{
+  "counts": {
+    "confirmedScopeSources": 343,
+    "exactNameAgainstOnePose": 2,
+    "inStreamWithCheckedPose": 42,
+    "matchesByFirstNamedItem": 8,
+    "nativeAmbiguousCoplanar": 0,
+    "nativeCoplanar": 2,
+    "nativePlaneListPresent": 2,
+    "nativeUniqueCoplanar": 2,
+    "sameEightyNamingBytes": 2,
+    "sameTwentyBytePrefix": 0,
+    "tenNanometreShiftMatches": 0
+  },
+  "results": [
+    [
+      "456e1daa",
+      27,
+      6000,
+      37063,
+      35983,
+      22,
+      1,
+      0
+    ],
+    [
+      "76c4ed40",
+      9,
+      13000,
+      29993,
+      29117,
+      14,
+      1,
+      0
+    ]
+  ]
+}
