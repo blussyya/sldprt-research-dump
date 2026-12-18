@@ -1,0 +1,121 @@
+{
+  "counts": {
+    "axisAngleEdges": 36,
+    "knownSourceOnlyStates": 1,
+    "matrixEdges": 36,
+    "nativeStates": 9,
+    "nativeStatesWithCopies": 3,
+    "reverseAngleCopies": 3,
+    "shiftedAxisCopies": 0,
+    "wrongMatrixCopies": 0
+  },
+  "fields": {
+    "angle": 80763,
+    "atomCount": 78308,
+    "atomIds": [
+      119,
+      120,
+      121
+    ],
+    "axis": 80260,
+    "matrixOrdinals": 81047,
+    "rotation": 80615,
+    "translation": 80695
+  },
+  "rows": [
+    [
+      "final",
+      null,
+      3096,
+      [
+        [
+          0,
+          1,
+          119,
+          3027,
+          5,
+          4
+        ],
+        [
+          1,
+          2,
+          120,
+          79,
+          5,
+          4
+        ],
+        [
+          2,
+          3,
+          121,
+          7,
+          5,
+          4
+        ]
+      ]
+    ],
+    [
+      "main",
+      3302,
+      3096,
+      [
+        [
+          0,
+          1,
+          119,
+          3027,
+          5,
+          4
+        ],
+        [
+          1,
+          2,
+          120,
+          79,
+          5,
+          4
+        ],
+        [
+          2,
+          3,
+          121,
+          7,
+          5,
+          4
+        ]
+      ]
+    ],
+    [
+      "main",
+      3303,
+      3096,
+      [
+        [
+          0,
+          1,
+          119,
+          3027,
+          5,
+          4
+        ],
+        [
+          1,
+          2,
+          120,
+          79,
+          5,
+          4
+        ],
+        [
+          2,
+          3,
+          121,
+          7,
+          5,
+          4
+        ]
+      ]
+    ]
+  ],
+  "stream": 10
+}
