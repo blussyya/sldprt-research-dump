@@ -218,7 +218,7 @@ READ.moPart_c=(r,o)=>{
  const p=r.object('legacy following style');
  if(p?.class!=='moLengthParameter_c')throw Error('legacy style parameter class');
  r.styleProof=[style.at,style.end,style.index,style.objects.map(x=>[x.at,x.end,x.index]),off,r.p,p.index];
- const mid=r.bytes(5);if(!r.b.subarray(r.p,r.p+19).equals(decl('moEnvFolder_c')))throw Error('legacy environment boundary');
+ const mid=r.bytes(r.styleTail7000??5);if(!r.b.subarray(r.p,r.p+19).equals(decl('moEnvFolder_c')))throw Error('legacy environment boundary');
  const env=r.object('legacy environment');
  if(env?.class!=='moEnvFolder_c')throw Error('legacy environment class '+r.p);
  r.envProof=[env.at,env.end,env.index];
