@@ -1,0 +1,346 @@
+{
+ "used": 314,
+ "checked": [
+  {
+   "code": 4400,
+   "kind": "CMgr",
+   "counts": {
+    "12": 2,
+    "24": 8
+   },
+   "anchors": 6,
+   "compared": {
+    "firstPass": 27
+   },
+   "hits": []
+  },
+  {
+   "code": 4400,
+   "kind": "CnfgObjs",
+   "counts": {
+    "12": 2,
+    "24": 8
+   },
+   "anchors": 0,
+   "compared": {},
+   "hits": []
+  },
+  {
+   "code": 4400,
+   "kind": "Config-N",
+   "counts": {
+    "12": 2,
+    "24": 8
+   },
+   "anchors": 72,
+   "compared": {
+    "firstPass": 464
+   },
+   "hits": []
+  },
+  {
+   "code": 4400,
+   "kind": "Config-N-LWDATA",
+   "counts": {
+    "12": 2,
+    "24": 8
+   },
+   "anchors": 2,
+   "compared": {
+    "firstPass": 10
+   },
+   "hits": []
+  },
+  {
+   "code": 4400,
+   "kind": "Header2",
+   "counts": {
+    "12": 2,
+    "24": 8
+   },
+   "anchors": 5,
+   "compared": {
+    "firstPass": 25
+   },
+   "hits": []
+  },
+  {
+   "code": 11000,
+   "kind": "CMgr",
+   "counts": {
+    "24": 61,
+    "12": 2
+   },
+   "anchors": 6,
+   "compared": {
+    "firstPass": 17
+   },
+   "hits": []
+  },
+  {
+   "code": 11000,
+   "kind": "CnfgObjs",
+   "counts": {
+    "24": 61,
+    "12": 2
+   },
+   "anchors": 0,
+   "compared": {},
+   "hits": []
+  },
+  {
+   "code": 11000,
+   "kind": "Header2",
+   "counts": {
+    "24": 61,
+    "12": 2
+   },
+   "anchors": 5,
+   "compared": {
+    "firstPass": 41
+   },
+   "hits": []
+  },
+  {
+   "code": 9000,
+   "kind": "CMgr",
+   "counts": {
+    "24": 53,
+    "12": 5
+   },
+   "anchors": 6,
+   "compared": {
+    "firstPass": 15
+   },
+   "hits": []
+  },
+  {
+   "code": 9000,
+   "kind": "CnfgObjs",
+   "counts": {
+    "24": 53,
+    "12": 5
+   },
+   "anchors": 0,
+   "compared": {},
+   "hits": []
+  },
+  {
+   "code": 9000,
+   "kind": "Config-N",
+   "counts": {
+    "24": 53,
+    "12": 5
+   },
+   "anchors": 41,
+   "compared": {
+    "firstPass": 219
+   },
+   "hits": []
+  },
+  {
+   "code": 9000,
+   "kind": "Config-N-LWDATA",
+   "counts": {
+    "24": 53,
+    "12": 5
+   },
+   "anchors": 2,
+   "compared": {
+    "firstPass": 5
+   },
+   "hits": []
+  },
+  {
+   "code": 9000,
+   "kind": "Config-N-ResolvedFeatures",
+   "counts": {
+    "24": 53,
+    "12": 5
+   },
+   "anchors": 18,
+   "compared": {
+    "firstPass": 311
+   },
+   "hits": []
+  },
+  {
+   "code": 9000,
+   "kind": "Header2",
+   "counts": {
+    "24": 53,
+    "12": 5
+   },
+   "anchors": 5,
+   "compared": {
+    "firstPass": 20
+   },
+   "hits": []
+  },
+  {
+   "code": 5000,
+   "kind": "CMgr",
+   "counts": {
+    "24": 45,
+    "12": 2
+   },
+   "anchors": 6,
+   "compared": {
+    "firstPass": 21
+   },
+   "hits": []
+  },
+  {
+   "code": 5000,
+   "kind": "CnfgObjs",
+   "counts": {
+    "24": 45,
+    "12": 2
+   },
+   "anchors": 0,
+   "compared": {},
+   "hits": []
+  },
+  {
+   "code": 5000,
+   "kind": "Config-N",
+   "counts": {
+    "24": 45,
+    "12": 2
+   },
+   "anchors": 43,
+   "compared": {
+    "firstPass": 132
+   },
+   "hits": []
+  },
+  {
+   "code": 5000,
+   "kind": "Header2",
+   "counts": {
+    "24": 45,
+    "12": 2
+   },
+   "anchors": 5,
+   "compared": {
+    "firstPass": 11
+   },
+   "hits": []
+  },
+  {
+   "code": 13000,
+   "kind": "CMgr",
+   "counts": {
+    "24": 19,
+    "12": 2
+   },
+   "anchors": 6,
+   "compared": {
+    "firstPass": 25
+   },
+   "hits": []
+  },
+  {
+   "code": 13000,
+   "kind": "CnfgObjs",
+   "counts": {
+    "24": 19,
+    "12": 2
+   },
+   "anchors": 0,
+   "compared": {},
+   "hits": []
+  },
+  {
+   "code": 13000,
+   "kind": "Config-N",
+   "counts": {
+    "24": 19,
+    "12": 2
+   },
+   "anchors": 38,
+   "compared": {
+    "firstPass": 89
+   },
+   "hits": []
+  },
+  {
+   "code": 13000,
+   "kind": "Config-N-LWDATA",
+   "counts": {
+    "24": 19,
+    "12": 2
+   },
+   "anchors": 2,
+   "compared": {
+    "firstPass": 17
+   },
+   "hits": []
+  },
+  {
+   "code": 13000,
+   "kind": "Config-N-ModelHeader",
+   "counts": {
+    "24": 19,
+    "12": 2
+   },
+   "anchors": 5,
+   "compared": {
+    "firstPass": 19
+   },
+   "hits": []
+  },
+  {
+   "code": 13000,
+   "kind": "Config-N-ResolvedFeatures",
+   "counts": {
+    "24": 19,
+    "12": 2
+   },
+   "anchors": 31,
+   "compared": {
+    "firstPass": 288
+   },
+   "hits": []
+  },
+  {
+   "code": 13000,
+   "kind": "Header2",
+   "counts": {
+    "24": 19,
+    "12": 2
+   },
+   "anchors": 5,
+   "compared": {
+    "firstPass": 19
+   },
+   "hits": []
+  },
+  {
+   "code": "all",
+   "kind": "CMgr",
+   "counts": {
+    "24": 297,
+    "12": 17
+   },
+   "anchors": 5,
+   "compared": {
+    "firstPass": 17
+   },
+   "hits": []
+  },
+  {
+   "code": "all",
+   "kind": "Header2",
+   "counts": {
+    "24": 297,
+    "12": 17
+   },
+   "anchors": 5,
+   "compared": {
+    "firstPass": 11
+   },
+   "hits": []
+  }
+ ]
+}
