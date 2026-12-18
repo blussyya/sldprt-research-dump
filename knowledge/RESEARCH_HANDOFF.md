@@ -111,9 +111,10 @@ a complete copy of either source segment-number column. The reader reaches the l
 locates the exact indexed extrusion node in 1,004 ICE declarations across 16 save codes.
 All 173 sequential child links resolve to the immediately preceding typed profile.
 [EXP-727](evidence/2026-12-17_v0.5-EXP727.md) reads the body-scope wrapper in all 173 parts.
-Its five names select one earlier side opposite the sketch support in 169 parts. Four names
-remain unmatched, nearest to the expected star if P4 is changed to P2. Do not make that a
-reader rule. [EXP-729](evidence/2026-12-17_v0.5-EXP729.md) identifies the per-body
+Matching its five names by P number gives an earlier side opposite the sketch support in
+169 cases. [EXP-736](evidence/2026-12-18_v0.5-EXP736.md) finds a secondary-ID match for the
+four previous misses. Another 108 pass both identifier checks and give different faces on the
+same body. Both preserve forward FIN order, so the scope's face remains ambiguous in those cases. [EXP-729](evidence/2026-12-17_v0.5-EXP729.md) identifies the per-body
 chooser's primary P number by exact native projections in all 173. The 16 competing segment
 IDs that select different lines fail geometrically. [EXP-730](evidence/2026-12-17_v0.5-EXP730.md)
 narrows all 61 remaining P8 cases to one native face and state by their four FIN neighbors.
