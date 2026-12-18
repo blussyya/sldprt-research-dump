@@ -1,0 +1,67 @@
+{
+  "byLabel": {
+    "plateFillet.bodyAtom": 112,
+    "plateFillet.componentLeadUnknown": 196,
+    "plateFillet.componentSentinel": 448,
+    "plateFillet.componentShortTag": 56,
+    "plateFillet.componentTrailerUnknown": 1736,
+    "plateFillet.componentWordsUnknown": 896,
+    "plateFillet.copiedSaveCode": 112,
+    "plateFillet.edgeComponentShortTag": 56,
+    "plateFillet.inputCount": 2,
+    "plateFillet.listShortTag": 2,
+    "plateFillet.localEdgeReference": 56,
+    "plateFillet.measurementCentreCopyMetres": 24,
+    "plateFillet.measurementCentreMetres": 24,
+    "plateFillet.otherNeighbourOrArcP": 8,
+    "plateFillet.preReleaseWordsUnknown": 560,
+    "plateFillet.referenceLeadUnknown": 28,
+    "plateFillet.reusedClassTag": 2
+  },
+  "conflicts": {
+    "813": {
+      "copiedNamingLink.documentSlot": 180,
+      "copiedNamingLink.featureId": 360,
+      "copiedNamingLink.savedSecond": 360,
+      "copiedNamingLink.shortTag": 180,
+      "topologyComponentPrelude.beforeReleaseWordsUnknown": 4,
+      "topologyReference.doubleSentinel": 480,
+      "topologyReference.firstWordUnknown": 120,
+      "topologyReference.namingDocumentWordUnknown": 60,
+      "topologyReference.namingFeatureId": 120,
+      "topologyReference.namingFeatureTag": 60,
+      "topologyReference.namingSavedSecond": 120,
+      "topologyReference.notNativeIdUnknown": 120,
+      "topologyReference.prefixFlagsUnknown": 120,
+      "topologyReference.prefixVariant": 120,
+      "topologyReference.secondWordUnknown": 120,
+      "topologyReference.shortTag": 60
+    }
+  },
+  "deltaSHA256": "a5304ccaedeed35b3c99475112f02e79064878d2718e866ed6ae67e2e85a1c97",
+  "expandedExplicitUnknown": 179266,
+  "extractedExplicitUnknown": 12856132,
+  "newExtractedBytes": 4318,
+  "refinedByLabel": {
+    "plateFillet.bodyAtom": 8,
+    "plateFillet.capLevelKey": 128,
+    "plateFillet.neighbourOrArcP": 128,
+    "plateFillet.otherNeighbourOrArcP": 116,
+    "plateFillet.sourceSideP": 128
+  },
+  "refinedExtractedBytes": 508,
+  "remainingBytes": {
+    "expanded": 13994,
+    "extracted": 12916728
+  },
+  "remainingCMgr": 634859,
+  "remainingDisplayLists": 763357,
+  "remainingDownstreamIdData": 0,
+  "remainingExpanded": {
+    "DisplayLists__ZLB": 5338,
+    "DisplayLists__Zip": 410,
+    "VisualStates__ZLB": 8246
+  },
+  "remainingResolvedFeatures": 6262804,
+  "remainingVisualStates": 641423
+}
