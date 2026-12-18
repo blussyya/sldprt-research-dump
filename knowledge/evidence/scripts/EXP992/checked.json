@@ -1,0 +1,72 @@
+{
+  "file": "696d56a5ff27e978475e4caf2941cd32d381d7a513400a82d57841aeeaccac33",
+  "code": 19000,
+  "cylinder": 27,
+  "torus": 79,
+  "edge": 66,
+  "radiusMetres": 0.07806854727462467,
+  "cylOffset": 5636,
+  "torusOffset": 24462,
+  "nativeTorusPhaseRadians": 3.141592653589793,
+  "nativeTorusAxisDot": -1,
+  "interiorTorusRingCount": 6,
+  "observedCylinderCount": 53,
+  "observedTorusCount": 75,
+  "interiorTorusRingMaxErrorsRadians": [
+    4.200622250039032e-8,
+    3.068684684137679e-8,
+    3.7926726648152e-8,
+    2.5547559623362304e-8,
+    4.16280041548589e-8,
+    3.094165634820456e-8
+  ],
+  "omittedCylinderStations": [
+    6,
+    47
+  ],
+  "largestOmittedSeparationMetres": 0.00006170052030467808,
+  "nearestRetainedSeparationMetres": 0.00018510152237380588,
+  "computedChordDeviationRangeMetres": [
+    0.00013710930978399157,
+    0.0001424318313669274
+  ],
+  "cylinderRing": {
+    "observed": 126,
+    "predicted": 126,
+    "both": 126,
+    "covered": 126,
+    "maxErrorRadians": 4.2031688352039964e-8
+  },
+  "torusRing": {
+    "observed": 126,
+    "predicted": 126,
+    "both": 126,
+    "covered": 126,
+    "maxErrorRadians": 4.2031688352039964e-8
+  },
+  "controls": {
+    "noOmissions": {
+      "observed": 126,
+      "predicted": 128,
+      "both": 126,
+      "covered": 126,
+      "maxErrorRadians": 4.2031688352039964e-8
+    },
+    "torusPhaseHalfStep": {
+      "observed": 126,
+      "predicted": 125,
+      "both": 49,
+      "covered": 49,
+      "maxErrorRadians": 0.041887902047864856
+    },
+    "nextTorusCount": {
+      "observed": 126,
+      "predicted": 126,
+      "both": 50,
+      "covered": 50,
+      "maxErrorRadians": 0.04078559066395737
+    }
+  },
+  "bitExactSharedPositions": 125,
+  "largestBetweenFaceErrorMetres": 9.5606395466716e-18
+}
