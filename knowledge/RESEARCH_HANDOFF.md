@@ -127,7 +127,10 @@ sketch in the other four cases by reading a shorter face ending and two bitwise 
 copies. [EXP-734](evidence/2026-12-18_v0.5-EXP734.md) then verifies 511 receiving points on
 native support loops. All 216 negative-trailer rows name the preceding ICE feature.
 [EXP-737](evidence/2026-12-18_v0.5-EXP737.md) reads the shorter derived receivers and verifies
-12 more native point matches. Later wrapped edges and the individual incident face names remain open.
+12 more native point matches. [EXP-738](evidence/2026-12-18_v0.5-EXP738.md) assigns all three
+original names to distinct incident faces in 702 native states. The result is unique across
+states for 328 vertices; 183 still admit different face pointers in two states. The later wrapped
+edges and the 12 new vertices' face names remain open.
 The containing archive and the rest of the original-corpus ranges remain open.
 [EXP-728](evidence/2026-12-17_v0.5-EXP728.md) adds the 260 outside bytes of
 20 verified literal ICE declarations to the original atlas. Its body and geometry labels
