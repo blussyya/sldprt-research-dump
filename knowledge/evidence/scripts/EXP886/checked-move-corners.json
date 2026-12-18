@@ -1,0 +1,652 @@
+[
+  {
+    "file": "51065319ae7c9ced693198ff7e4531b117f21bab03d03d1b17a4f15a1790c25f",
+    "stream": 8,
+    "owner": 40,
+    "name": "Move Face1",
+    "featureAt": 21528,
+    "d1At": 23244,
+    "d1": 0.00041999999999999996,
+    "placementAt": 23400,
+    "fields": [
+      [
+        23244,
+        23252,
+        "distanceMetres"
+      ],
+      [
+        23400,
+        23472,
+        "rotation"
+      ],
+      [
+        23472,
+        23496,
+        "translationMetres"
+      ],
+      [
+        23496,
+        23504,
+        "unitScale"
+      ]
+    ],
+    "body": 2,
+    "earlier": {
+      "state": 1207,
+      "atom": 104,
+      "owner": 38
+    },
+    "later": {
+      "state": 1185,
+      "atom": 106,
+      "owner": 40
+    },
+    "plane": 96,
+    "sourcePlaneError": 0,
+    "displacementError": 3.198396408832238e-18,
+    "unchangedVertices": 6,
+    "linear": true,
+    "moved": [
+      {
+        "vertex": 13,
+        "otherFaces": [
+          2,
+          75
+        ],
+        "cornerError": 1.6996749443881478e-17,
+        "offsetControlError": 0.0000010000000000057666,
+        "pureTranslationError": 1.059903267549013e-15
+      },
+      {
+        "vertex": 9,
+        "otherFaces": [
+          2,
+          125
+        ],
+        "cornerError": 5.2958809290937725e-17,
+        "offsetControlError": 0.0000010000000000057666,
+        "pureTranslationError": 1.0650919610496981e-15
+      },
+      {
+        "vertex": 109,
+        "otherFaces": [
+          146,
+          167
+        ],
+        "cornerError": 4.16405908106037e-16,
+        "offsetControlError": 0.0000010000000000057666,
+        "pureTranslationError": 2.5517776435209326e-15
+      },
+      {
+        "vertex": 110,
+        "otherFaces": [
+          146,
+          188
+        ],
+        "cornerError": 2.25647452688342e-16,
+        "offsetControlError": 0.0000010000000000106732,
+        "pureTranslationError": 3.598607650214744e-15
+      },
+      {
+        "vertex": 105,
+        "otherFaces": [
+          125,
+          188
+        ],
+        "cornerError": 2.710866090924205e-15,
+        "offsetControlError": 9.999999999959535e-7,
+        "pureTranslationError": 9.65890542031281e-16
+      },
+      {
+        "vertex": 84,
+        "otherFaces": [
+          75,
+          167
+        ],
+        "cornerError": 2.6667592042044666e-15,
+        "offsetControlError": 0.0000010000000000008601,
+        "pureTranslationError": 9.481243792904467e-16
+      }
+    ]
+  },
+  {
+    "file": "51065319ae7c9ced693198ff7e4531b117f21bab03d03d1b17a4f15a1790c25f",
+    "stream": 8,
+    "owner": 51,
+    "name": "Move Face2",
+    "featureAt": 57828,
+    "d1At": 59914,
+    "d1": 0.00049,
+    "placementAt": 60070,
+    "fields": [
+      [
+        59914,
+        59922,
+        "distanceMetres"
+      ],
+      [
+        60070,
+        60142,
+        "rotation"
+      ],
+      [
+        60142,
+        60166,
+        "translationMetres"
+      ],
+      [
+        60166,
+        60174,
+        "unitScale"
+      ]
+    ],
+    "body": 2,
+    "earlier": {
+      "state": 1163,
+      "atom": 106,
+      "owner": 40
+    },
+    "later": {
+      "state": 1141,
+      "atom": 112,
+      "owner": 51
+    },
+    "plane": 75,
+    "sourcePlaneError": 0,
+    "displacementError": 4.336808689942018e-18,
+    "unchangedVertices": 8,
+    "linear": true,
+    "moved": [
+      {
+        "vertex": 13,
+        "otherFaces": [
+          2,
+          96
+        ],
+        "cornerError": 9.813077866773595e-18,
+        "offsetControlError": 0.000001000000000001,
+        "pureTranslationError": 1.3877787807814457e-17
+      },
+      {
+        "vertex": 17,
+        "otherFaces": [
+          2,
+          46
+        ],
+        "cornerError": 1.4247395430224857e-15,
+        "offsetControlError": 0.000001000000000001,
+        "pureTranslationError": 2.1566779996620525e-15
+      },
+      {
+        "vertex": 57,
+        "otherFaces": [
+          46,
+          167
+        ],
+        "cornerError": 2.146847686021355e-15,
+        "offsetControlError": 0.0000014142135623969618,
+        "pureTranslationError": 0.0004899999999996266
+      },
+      {
+        "vertex": 84,
+        "otherFaces": [
+          96,
+          167
+        ],
+        "cornerError": 1.2509268882771005e-17,
+        "offsetControlError": 0.0000014142135623848185,
+        "pureTranslationError": 0.0004899999999973769
+      }
+    ]
+  },
+  {
+    "file": "51065319ae7c9ced693198ff7e4531b117f21bab03d03d1b17a4f15a1790c25f",
+    "stream": 8,
+    "owner": 55,
+    "name": "Move Face4",
+    "featureAt": 61201,
+    "d1At": 63249,
+    "d1": 0.00029,
+    "placementAt": 63405,
+    "fields": [
+      [
+        63249,
+        63257,
+        "distanceMetres"
+      ],
+      [
+        63405,
+        63477,
+        "rotation"
+      ],
+      [
+        63477,
+        63501,
+        "translationMetres"
+      ],
+      [
+        63501,
+        63509,
+        "unitScale"
+      ]
+    ],
+    "body": 2,
+    "earlier": {
+      "state": 1141,
+      "atom": 112,
+      "owner": 51
+    },
+    "later": {
+      "state": 450,
+      "atom": 114,
+      "owner": 55
+    },
+    "plane": 125,
+    "sourcePlaneError": 3.469446951953614e-18,
+    "displacementError": 2.0599841277224584e-18,
+    "unchangedVertices": 8,
+    "linear": true,
+    "moved": [
+      {
+        "vertex": 7,
+        "otherFaces": [
+          2,
+          46
+        ],
+        "cornerError": 1.4247437673189076e-15,
+        "offsetControlError": 0.0000010000000000044695,
+        "pureTranslationError": 1.7708886604023998e-15
+      },
+      {
+        "vertex": 9,
+        "otherFaces": [
+          2,
+          96
+        ],
+        "cornerError": 1.0408340855860843e-17,
+        "offsetControlError": 0.0000010000000000044695,
+        "pureTranslationError": 5.551115123125783e-17
+      },
+      {
+        "vertex": 60,
+        "otherFaces": [
+          46,
+          188
+        ],
+        "cornerError": 6.906138739779882e-16,
+        "offsetControlError": 0.0000014142135623693549,
+        "pureTranslationError": 0.00029000000000008625
+      },
+      {
+        "vertex": 105,
+        "otherFaces": [
+          96,
+          188
+        ],
+        "cornerError": 7.757919228897728e-18,
+        "offsetControlError": 0.0000014142135623702224,
+        "pureTranslationError": 0.0002899999999972687
+      }
+    ]
+  },
+  {
+    "file": "51065319ae7c9ced693198ff7e4531b117f21bab03d03d1b17a4f15a1790c25f",
+    "stream": 8,
+    "owner": 71,
+    "name": "Move Face5",
+    "featureAt": 64536,
+    "d1At": 66500,
+    "d1": 0.0002,
+    "placementAt": 66656,
+    "fields": [
+      [
+        66500,
+        66508,
+        "distanceMetres"
+      ],
+      [
+        66656,
+        66728,
+        "rotation"
+      ],
+      [
+        66728,
+        66752,
+        "translationMetres"
+      ],
+      [
+        66752,
+        66760,
+        "unitScale"
+      ]
+    ],
+    "body": 2,
+    "earlier": {
+      "state": 450,
+      "atom": 114,
+      "owner": 55
+    },
+    "later": {
+      "state": 405,
+      "atom": 119,
+      "owner": 71
+    },
+    "plane": 75,
+    "sourcePlaneError": 0,
+    "displacementError": 5.719166459861036e-18,
+    "unchangedVertices": 8,
+    "linear": true,
+    "moved": [
+      {
+        "vertex": 13,
+        "otherFaces": [
+          2,
+          96
+        ],
+        "cornerError": 9.813077866773595e-18,
+        "offsetControlError": 0.000001000000000001,
+        "pureTranslationError": 0
+      },
+      {
+        "vertex": 17,
+        "otherFaces": [
+          2,
+          46
+        ],
+        "cornerError": 1.4247395430224857e-15,
+        "offsetControlError": 0.000001000000000001,
+        "pureTranslationError": 0
+      },
+      {
+        "vertex": 57,
+        "otherFaces": [
+          46,
+          167
+        ],
+        "cornerError": 1.5567739408898861e-15,
+        "offsetControlError": 0.0000014142135623677436,
+        "pureTranslationError": 0.0002000000000000199
+      },
+      {
+        "vertex": 84,
+        "otherFaces": [
+          96,
+          167
+        ],
+        "cornerError": 6.938893903907228e-18,
+        "offsetControlError": 0.000001414213562373815,
+        "pureTranslationError": 0.0002000000000000248
+      }
+    ]
+  },
+  {
+    "file": "51065319ae7c9ced693198ff7e4531b117f21bab03d03d1b17a4f15a1790c25f",
+    "stream": 8,
+    "owner": 81,
+    "name": "Move Face6",
+    "featureAt": 69921,
+    "d1At": 71713,
+    "d1": 0.00023999999999999998,
+    "placementAt": 71869,
+    "fields": [
+      [
+        71713,
+        71721,
+        "distanceMetres"
+      ],
+      [
+        71869,
+        71941,
+        "rotation"
+      ],
+      [
+        71941,
+        71965,
+        "translationMetres"
+      ],
+      [
+        71965,
+        71973,
+        "unitScale"
+      ]
+    ],
+    "body": 2,
+    "earlier": {
+      "state": 316,
+      "atom": 121,
+      "owner": 80
+    },
+    "later": {
+      "state": 293,
+      "atom": 122,
+      "owner": 81
+    },
+    "plane": 75,
+    "sourcePlaneError": 0,
+    "displacementError": 4.119968255444917e-18,
+    "unchangedVertices": 4,
+    "linear": true,
+    "moved": [
+      {
+        "vertex": 13,
+        "otherFaces": [
+          2,
+          96
+        ],
+        "cornerError": 9.813077866773595e-18,
+        "offsetControlError": 0.000001000000000001,
+        "pureTranslationError": 0
+      },
+      {
+        "vertex": 17,
+        "otherFaces": [
+          2,
+          46
+        ],
+        "cornerError": 1.4247395430224857e-15,
+        "offsetControlError": 0.000001000000000001,
+        "pureTranslationError": 0
+      },
+      {
+        "vertex": 19948,
+        "otherFaces": [
+          46,
+          146
+        ],
+        "cornerError": 2.1134920015153387e-15,
+        "offsetControlError": 0.000001000000000001,
+        "pureTranslationError": 2.1147410483292478e-15
+      },
+      {
+        "vertex": 19940,
+        "otherFaces": [
+          146,
+          96
+        ],
+        "cornerError": 1.2509268882771005e-17,
+        "offsetControlError": 0.000001000000000001,
+        "pureTranslationError": 0
+      }
+    ]
+  },
+  {
+    "file": "51065319ae7c9ced693198ff7e4531b117f21bab03d03d1b17a4f15a1790c25f",
+    "stream": 8,
+    "owner": 83,
+    "name": "Move Face7",
+    "featureAt": 73000,
+    "d1At": 74792,
+    "d1": 0.00008999999999999999,
+    "placementAt": 74948,
+    "fields": [
+      [
+        74792,
+        74800,
+        "distanceMetres"
+      ],
+      [
+        74948,
+        75020,
+        "rotation"
+      ],
+      [
+        75020,
+        75044,
+        "translationMetres"
+      ],
+      [
+        75044,
+        75052,
+        "unitScale"
+      ]
+    ],
+    "body": 2,
+    "earlier": {
+      "state": 293,
+      "atom": 122,
+      "owner": 81
+    },
+    "later": {
+      "state": 235,
+      "atom": 123,
+      "owner": 83
+    },
+    "plane": 125,
+    "sourcePlaneError": 3.469446951953614e-18,
+    "displacementError": 3.6591823321385775e-18,
+    "unchangedVertices": 4,
+    "linear": true,
+    "moved": [
+      {
+        "vertex": 7,
+        "otherFaces": [
+          2,
+          46
+        ],
+        "cornerError": 1.4247437673189076e-15,
+        "offsetControlError": 9.999999999975306e-7,
+        "pureTranslationError": 6.938893903907228e-18
+      },
+      {
+        "vertex": 9,
+        "otherFaces": [
+          2,
+          96
+        ],
+        "cornerError": 1.0408340855860843e-17,
+        "offsetControlError": 9.999999999975306e-7,
+        "pureTranslationError": 6.938893903907228e-18
+      },
+      {
+        "vertex": 19903,
+        "otherFaces": [
+          46,
+          146
+        ],
+        "cornerError": 2.113494849184985e-15,
+        "offsetControlError": 9.999999999975306e-7,
+        "pureTranslationError": 2.11472966434012e-15
+      },
+      {
+        "vertex": 19911,
+        "otherFaces": [
+          146,
+          96
+        ],
+        "cornerError": 1.2981481815797575e-17,
+        "offsetControlError": 9.999999999975306e-7,
+        "pureTranslationError": 1.2018516789897274e-17
+      }
+    ]
+  },
+  {
+    "file": "51065319ae7c9ced693198ff7e4531b117f21bab03d03d1b17a4f15a1790c25f",
+    "stream": 8,
+    "owner": 85,
+    "name": "Move Face8",
+    "featureAt": 76079,
+    "d1At": 78487,
+    "d1": 0.000095,
+    "placementAt": 78643,
+    "fields": [
+      [
+        78487,
+        78495,
+        "distanceMetres"
+      ],
+      [
+        78643,
+        78715,
+        "rotation"
+      ],
+      [
+        78715,
+        78739,
+        "translationMetres"
+      ],
+      [
+        78739,
+        78747,
+        "unitScale"
+      ]
+    ],
+    "body": 2,
+    "earlier": {
+      "state": 235,
+      "atom": 123,
+      "owner": 83
+    },
+    "later": {
+      "state": 234,
+      "atom": 124,
+      "owner": 85
+    },
+    "plane": 46,
+    "sourcePlaneError": 1.0408340855860843e-17,
+    "displacementError": 1.0814916670542907e-17,
+    "unchangedVertices": 4,
+    "linear": true,
+    "moved": [
+      {
+        "vertex": 17,
+        "otherFaces": [
+          2,
+          75
+        ],
+        "cornerError": 1.5993360207877823e-17,
+        "offsetControlError": 0.000001000000000016193,
+        "pureTranslationError": 1.441296333654504e-15
+      },
+      {
+        "vertex": 7,
+        "otherFaces": [
+          2,
+          125
+        ],
+        "cornerError": 3.469446951953614e-18,
+        "offsetControlError": 9.999999999977934e-7,
+        "pureTranslationError": 1.422900520450827e-15
+      },
+      {
+        "vertex": 19948,
+        "otherFaces": [
+          146,
+          75
+        ],
+        "cornerError": 1.1107649934270853e-17,
+        "offsetControlError": 0.0000010000000000118997,
+        "pureTranslationError": 2.118415586011194e-15
+      },
+      {
+        "vertex": 19903,
+        "otherFaces": [
+          146,
+          125
+        ],
+        "cornerError": 1.734723475976807e-18,
+        "offsetControlError": 0.0000010000000000020866,
+        "pureTranslationError": 2.1184013806982823e-15
+      }
+    ]
+  }
+]
