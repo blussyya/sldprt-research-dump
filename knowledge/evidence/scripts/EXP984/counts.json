@@ -1,0 +1,51 @@
+{
+  "byLabel": {
+    "slotSelection.emptyCString": 16,
+    "slotSelection.groupFlagUnknown": 8,
+    "slotSelection.groupIndex": 16,
+    "slotSelection.groupWordUnknown": 16,
+    "slotSelection.keyCount": 8,
+    "slotSelection.memberPermutation": 64,
+    "slotSelection.minusOne": 32,
+    "slotSelection.prefixWordsUnknown": 32,
+    "slotSelection.selectorCount": 16,
+    "slotSelection.shortClassTag": 8,
+    "slotSelection.tailRepeatedWordsUnknown": 32,
+    "slotSelection.tailShortZeroUnknown": 8,
+    "slotSelection.tailZeroUnknown": 112
+  },
+  "conflicts": {
+    "984": {
+      "sketchChain.count": 56,
+      "sketchChain.orderedPNumbers": 112,
+      "sketchChain.tag": 56,
+      "sketchChain.tailFlag": 56,
+      "sketchChain.tailUnknown": 1176
+    }
+  },
+  "deltaSHA256": "dcb379cce2507a3f8a3db41d56cabbdf107dc32ee4f9e3c956b4d653d95be3ae",
+  "expandedExplicitUnknown": 179266,
+  "extractedExplicitUnknown": 12946765,
+  "newExtractedBytes": 368,
+  "refinedByLabel": {
+    "slotSelection.emptyCString": 112,
+    "slotSelection.groupIndex": 112,
+    "slotSelection.minusOne": 224
+  },
+  "refinedExtractedBytes": 448,
+  "remainingBytes": {
+    "expanded": 13994,
+    "extracted": 12253297
+  },
+  "remainingCAMStream": 477508,
+  "remainingCMgr": 634859,
+  "remainingDisplayLists": 763357,
+  "remainingDownstreamIdData": 0,
+  "remainingExpanded": {
+    "DisplayLists__ZLB": 5338,
+    "DisplayLists__Zip": 410,
+    "VisualStates__ZLB": 8246
+  },
+  "remainingResolvedFeatures": 6046035,
+  "remainingVisualStates": 641423
+}
