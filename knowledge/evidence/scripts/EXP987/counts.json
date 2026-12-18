@@ -1,0 +1,48 @@
+{
+  "byLabel": {
+    "featureNativeCache.frameFlagUnknown": 518,
+    "featureNativeCache.outerFlagUnknown": 548,
+    "featureNativeCache.outerSize": 2072
+  },
+  "conflicts": {
+    "987": {
+      "componentBodyCopy.componentTailUnknown": 6,
+      "singleFaceReference.frameByteCount": 116,
+      "singleFaceReference.frameLeadUnknown": 29,
+      "spline.frameLengthPlusOne": 4,
+      "spline.framePrefixFlagUnknown": 4,
+      "spline.framePrefixUnknown": 4,
+      "spline.localFrameLengthWord": 12,
+      "surfaceOffsetReference.frameFlagUnknown": 1,
+      "surfaceOffsetReference.frameSizePlusOne": 4
+    }
+  },
+  "deltaSHA256": "fc28c00e8cec02065fc6abb919cd1621bea0219e559df1a4d876a2e98dcc90f3",
+  "expandedExplicitUnknown": 179266,
+  "extractedExplicitUnknown": 12947831,
+  "newExtractedBytes": 3138,
+  "refinedByLabel": {
+    "featureNativeCache.compressedSize": 3076,
+    "featureNativeCache.compressedXT": 8587402,
+    "featureNativeCache.expandedSize": 3076,
+    "featureNativeCache.frameSize": 2212,
+    "featureNativeCache.guid": 8848,
+    "featureNativeCache.zeroTerminator": 4424
+  },
+  "refinedExtractedBytes": 8609038,
+  "remainingBytes": {
+    "expanded": 13994,
+    "extracted": 12250159
+  },
+  "remainingCAMStream": 477508,
+  "remainingCMgr": 634859,
+  "remainingDisplayLists": 763357,
+  "remainingDownstreamIdData": 0,
+  "remainingExpanded": {
+    "DisplayLists__ZLB": 5338,
+    "DisplayLists__Zip": 410,
+    "VisualStates__ZLB": 8246
+  },
+  "remainingResolvedFeatures": 6042897,
+  "remainingVisualStates": 641423
+}
