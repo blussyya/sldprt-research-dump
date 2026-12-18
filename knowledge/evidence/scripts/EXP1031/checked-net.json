@@ -1,0 +1,873 @@
+{
+ "counts": {
+  "files": 1000,
+  "sharedNativePairs": 115,
+  "independentGrids": 20,
+  "noUniqueDisplayJoin": 87,
+  "ambiguous": 7,
+  "noDisplayFaces": 7,
+  "noRegularUnsharedGrid": 1
+ },
+ "rows": [
+  {
+   "file": "0314b4842cb6cf7cc0a136643605b297d2e75a1c68b05987b17a92738ae1de89",
+   "code": 9000,
+   "cylinder": 25,
+   "torus": 112,
+   "edge": 94,
+   "join": [
+    "geometry",
+    "geometry"
+   ],
+   "counts": [
+    17,
+    34,
+    34,
+    34
+   ],
+   "phases": [
+    0,
+    3.141592653589793,
+    3.141592653589793
+   ],
+   "sharedSame": true,
+   "cylinderOnly": false,
+   "torusOnly": true,
+   "union": true,
+   "minimalSagMerge": true,
+   "kept": [
+    17,
+    34
+   ],
+   "bodyFaces": 6,
+   "nativeOwners": [
+    [
+     87,
+     false
+    ]
+   ],
+   "torusOwners": [
+    100
+   ],
+   "curveRatio": 4,
+   "hasOnlyPredicted": true
+  },
+  {
+   "file": "2247fb9f124b7eb63738f6bd69075c708a2024381613c8585b6dbe98cb19541b",
+   "code": 9000,
+   "cylinder": 610,
+   "torus": 614,
+   "edge": 593,
+   "join": [
+    "geometry",
+    "geometry"
+   ],
+   "counts": [
+    14,
+    28,
+    28,
+    28
+   ],
+   "phases": [
+    0,
+    0,
+    0
+   ],
+   "sharedSame": true,
+   "cylinderOnly": false,
+   "torusOnly": true,
+   "union": true,
+   "minimalSagMerge": true,
+   "kept": [
+    14,
+    28
+   ],
+   "bodyFaces": 63,
+   "nativeOwners": [
+    [
+     40,
+     true
+    ]
+   ],
+   "torusOwners": [
+    40
+   ],
+   "curveRatio": 11.666666666666384,
+   "hasOnlyPredicted": true
+  },
+  {
+   "file": "2247fb9f124b7eb63738f6bd69075c708a2024381613c8585b6dbe98cb19541b",
+   "code": 9000,
+   "cylinder": 687,
+   "torus": 691,
+   "edge": 670,
+   "join": [
+    "geometry",
+    "geometry"
+   ],
+   "counts": [
+    14,
+    28,
+    28,
+    28
+   ],
+   "phases": [
+    0,
+    0,
+    0
+   ],
+   "sharedSame": true,
+   "cylinderOnly": false,
+   "torusOnly": true,
+   "union": true,
+   "minimalSagMerge": true,
+   "kept": [
+    14,
+    28
+   ],
+   "bodyFaces": 63,
+   "nativeOwners": [
+    [
+     56,
+     true
+    ]
+   ],
+   "torusOwners": [
+    56
+   ],
+   "curveRatio": 11.666666666666464,
+   "hasOnlyPredicted": true
+  },
+  {
+   "file": "2247fb9f124b7eb63738f6bd69075c708a2024381613c8585b6dbe98cb19541b",
+   "code": 9000,
+   "cylinder": 764,
+   "torus": 768,
+   "edge": 747,
+   "join": [
+    "geometry",
+    "geometry"
+   ],
+   "counts": [
+    14,
+    28,
+    28,
+    28
+   ],
+   "phases": [
+    0,
+    0,
+    0
+   ],
+   "sharedSame": true,
+   "cylinderOnly": false,
+   "torusOnly": true,
+   "union": true,
+   "minimalSagMerge": true,
+   "kept": [
+    14,
+    28
+   ],
+   "bodyFaces": 63,
+   "nativeOwners": [
+    [
+     61,
+     true
+    ]
+   ],
+   "torusOwners": [
+    61
+   ],
+   "curveRatio": 11.666666666666458,
+   "hasOnlyPredicted": true
+  },
+  {
+   "file": "2247fb9f124b7eb63738f6bd69075c708a2024381613c8585b6dbe98cb19541b",
+   "code": 9000,
+   "cylinder": 841,
+   "torus": 845,
+   "edge": 824,
+   "join": [
+    "geometry",
+    "geometry"
+   ],
+   "counts": [
+    14,
+    28,
+    28,
+    28
+   ],
+   "phases": [
+    0,
+    0,
+    0
+   ],
+   "sharedSame": true,
+   "cylinderOnly": false,
+   "torusOnly": true,
+   "union": true,
+   "minimalSagMerge": true,
+   "kept": [
+    14,
+    28
+   ],
+   "bodyFaces": 63,
+   "nativeOwners": [
+    [
+     66,
+     true
+    ]
+   ],
+   "torusOwners": [
+    66
+   ],
+   "curveRatio": 11.666666666666467,
+   "hasOnlyPredicted": true
+  },
+  {
+   "file": "254343d5dd60b6cb43d624a83ec32757987c292004a0e140f3a7ef57a300bef5",
+   "code": 11000,
+   "cylinder": 72,
+   "torus": 67,
+   "edge": 64,
+   "join": [
+    "named",
+    "named"
+   ],
+   "counts": [
+    74,
+    74,
+    74,
+    74
+   ],
+   "phases": [
+    0,
+    0,
+    0
+   ],
+   "sharedSame": true,
+   "cylinderOnly": true,
+   "torusOnly": true,
+   "union": true,
+   "minimalSagMerge": true,
+   "kept": [
+    74,
+    74
+   ],
+   "bodyFaces": 6,
+   "nativeOwners": [
+    [
+     112,
+     true
+    ]
+   ],
+   "torusOwners": [
+    112
+   ],
+   "curveRatio": 1.1999999999999995,
+   "hasOnlyPredicted": true
+  },
+  {
+   "file": "254343d5dd60b6cb43d624a83ec32757987c292004a0e140f3a7ef57a300bef5",
+   "code": 11000,
+   "cylinder": 72,
+   "torus": 75,
+   "edge": 69,
+   "join": [
+    "named",
+    "named"
+   ],
+   "counts": [
+    74,
+    74,
+    74,
+    74
+   ],
+   "phases": [
+    0,
+    0,
+    0
+   ],
+   "sharedSame": true,
+   "cylinderOnly": true,
+   "torusOnly": true,
+   "union": true,
+   "minimalSagMerge": true,
+   "kept": [
+    74,
+    74
+   ],
+   "bodyFaces": 6,
+   "nativeOwners": [
+    [
+     112,
+     true
+    ]
+   ],
+   "torusOwners": [
+    112
+   ],
+   "curveRatio": 1.1999999999999997,
+   "hasOnlyPredicted": true
+  },
+  {
+   "file": "2f0a03a8381515f417c6cf36ecd7437649a3847b4dabd3767d2109402c607617",
+   "code": 11000,
+   "cylinder": 25,
+   "torus": 143,
+   "edge": 99,
+   "join": [
+    "named",
+    "named"
+   ],
+   "counts": [
+    74,
+    74,
+    74,
+    74
+   ],
+   "phases": [
+    0,
+    3.141592653589793,
+    3.141592653589793
+   ],
+   "sharedSame": true,
+   "cylinderOnly": true,
+   "torusOnly": true,
+   "union": true,
+   "minimalSagMerge": true,
+   "kept": [
+    74,
+    74
+   ],
+   "bodyFaces": 6,
+   "nativeOwners": [
+    [
+     78,
+     false
+    ]
+   ],
+   "torusOwners": [
+    89
+   ],
+   "curveRatio": 3.7500000000000004,
+   "hasOnlyPredicted": true
+  },
+  {
+   "file": "2f0a03a8381515f417c6cf36ecd7437649a3847b4dabd3767d2109402c607617",
+   "code": 11000,
+   "cylinder": 25,
+   "torus": 130,
+   "edge": 105,
+   "join": [
+    "named",
+    "named"
+   ],
+   "counts": [
+    74,
+    74,
+    74,
+    74
+   ],
+   "phases": [
+    0,
+    3.141592653589793,
+    3.141592653589793
+   ],
+   "sharedSame": true,
+   "cylinderOnly": true,
+   "torusOnly": true,
+   "union": true,
+   "minimalSagMerge": true,
+   "kept": [
+    74,
+    74
+   ],
+   "bodyFaces": 6,
+   "nativeOwners": [
+    [
+     78,
+     false
+    ]
+   ],
+   "torusOwners": [
+    89
+   ],
+   "curveRatio": 3.7500000000000004,
+   "hasOnlyPredicted": true
+  },
+  {
+   "file": "3d3b65c2a54be0301af216f11f55ca7d538cf4f714c1619ef2918cc9e2dafab2",
+   "code": 11000,
+   "cylinder": 6267,
+   "torus": 6313,
+   "edge": 6301,
+   "join": [
+    "named",
+    "named"
+   ],
+   "counts": [
+    24,
+    24,
+    24,
+    24
+   ],
+   "phases": [
+    0,
+    3.141592653589793,
+    3.141592653589793
+   ],
+   "sharedSame": true,
+   "cylinderOnly": true,
+   "torusOnly": true,
+   "union": true,
+   "minimalSagMerge": true,
+   "kept": [
+    24,
+    24
+   ],
+   "bodyFaces": 209,
+   "nativeOwners": [
+    [
+     390,
+     false
+    ]
+   ],
+   "torusOwners": [
+    392
+   ],
+   "curveRatio": 3.3333333333333317,
+   "hasOnlyPredicted": true
+  },
+  {
+   "file": "4405154dd2b44d753489e5d1cde21e95429af560314e3c508994ce7bf1f7f3cc",
+   "code": 11000,
+   "cylinder": 95,
+   "torus": 207,
+   "edge": 195,
+   "join": [
+    "named",
+    "named"
+   ],
+   "counts": [
+    24,
+    24,
+    24,
+    24
+   ],
+   "phases": [
+    0,
+    3.141592653589793,
+    3.141592653589793
+   ],
+   "sharedSame": true,
+   "cylinderOnly": true,
+   "torusOnly": true,
+   "union": true,
+   "minimalSagMerge": true,
+   "kept": [
+    24,
+    24
+   ],
+   "bodyFaces": 12,
+   "nativeOwners": [
+    [
+     89,
+     false
+    ]
+   ],
+   "torusOwners": [
+    96
+   ],
+   "curveRatio": 1.3333333333333341,
+   "hasOnlyPredicted": true
+  },
+  {
+   "file": "4405154dd2b44d753489e5d1cde21e95429af560314e3c508994ce7bf1f7f3cc",
+   "code": 11000,
+   "cylinder": 85,
+   "torus": 241,
+   "edge": 222,
+   "join": [
+    "named",
+    "named"
+   ],
+   "counts": [
+    24,
+    24,
+    24,
+    24
+   ],
+   "phases": [
+    0,
+    3.141592653589793,
+    3.141592653589793
+   ],
+   "sharedSame": true,
+   "cylinderOnly": true,
+   "torusOnly": true,
+   "union": true,
+   "minimalSagMerge": true,
+   "kept": [
+    24,
+    24
+   ],
+   "bodyFaces": 12,
+   "nativeOwners": [
+    [
+     89,
+     false
+    ]
+   ],
+   "torusOwners": [
+    99
+   ],
+   "curveRatio": 4.000000000000002,
+   "hasOnlyPredicted": true
+  },
+  {
+   "file": "93740db9b992c452a7c0c3a51fcaf03e1c0e14670ddb86b033c2ec74453dd268",
+   "code": 4400,
+   "cylinder": 214,
+   "torus": 209,
+   "edge": 206,
+   "join": [
+    "geometry",
+    "geometry"
+   ],
+   "counts": [
+    24,
+    24,
+    24,
+    24
+   ],
+   "phases": [
+    0,
+    0,
+    0
+   ],
+   "sharedSame": true,
+   "cylinderOnly": true,
+   "torusOnly": true,
+   "union": true,
+   "minimalSagMerge": true,
+   "kept": [
+    24,
+    24
+   ],
+   "bodyFaces": 31,
+   "nativeOwners": [
+    [
+     21,
+     true
+    ]
+   ],
+   "torusOwners": [
+    21
+   ],
+   "curveRatio": 71.69999999997744,
+   "hasOnlyPredicted": true
+  },
+  {
+   "file": "cb6390ce356c8fee2a8ad3ada9aa171a72d9a7f900b5b389f949ee14304a7370",
+   "code": 7000,
+   "cylinder": 3010,
+   "torus": 3014,
+   "edge": 2948,
+   "join": [
+    "geometry",
+    "geometry"
+   ],
+   "counts": [
+    12,
+    12,
+    12,
+    12
+   ],
+   "phases": [
+    0,
+    0,
+    0
+   ],
+   "sharedSame": true,
+   "cylinderOnly": true,
+   "torusOnly": true,
+   "union": true,
+   "minimalSagMerge": true,
+   "kept": [
+    12,
+    12
+   ],
+   "bodyFaces": 50,
+   "nativeOwners": [
+    [
+     64,
+     true
+    ]
+   ],
+   "torusOwners": [
+    64
+   ],
+   "curveRatio": 6.666666666666944,
+   "hasOnlyPredicted": true
+  },
+  {
+   "file": "cf0cd62d3c2b4a5d091d14852b853461ee633d6568889901a95162db75443605",
+   "code": 11000,
+   "cylinder": 212,
+   "torus": 217,
+   "edge": 209,
+   "join": [
+    "geometry",
+    "geometry"
+   ],
+   "counts": [
+    24,
+    24,
+    24,
+    24
+   ],
+   "phases": [
+    0,
+    0,
+    0
+   ],
+   "sharedSame": true,
+   "cylinderOnly": true,
+   "torusOnly": true,
+   "union": true,
+   "minimalSagMerge": true,
+   "kept": [
+    24,
+    24
+   ],
+   "bodyFaces": 41,
+   "nativeOwners": [
+    [
+     98,
+     true
+    ]
+   ],
+   "torusOwners": [
+    98
+   ],
+   "curveRatio": 22.499999999999257,
+   "hasOnlyPredicted": true
+  },
+  {
+   "file": "cf0cd62d3c2b4a5d091d14852b853461ee633d6568889901a95162db75443605",
+   "code": 11000,
+   "cylinder": 232,
+   "torus": 227,
+   "edge": 224,
+   "join": [
+    "geometry",
+    "geometry"
+   ],
+   "counts": [
+    24,
+    24,
+    24,
+    24
+   ],
+   "phases": [
+    0,
+    0,
+    0
+   ],
+   "sharedSame": true,
+   "cylinderOnly": true,
+   "torusOnly": true,
+   "union": true,
+   "minimalSagMerge": true,
+   "kept": [
+    24,
+    24
+   ],
+   "bodyFaces": 41,
+   "nativeOwners": [
+    [
+     98,
+     true
+    ]
+   ],
+   "torusOwners": [
+    98
+   ],
+   "curveRatio": 20.000000000000163,
+   "hasOnlyPredicted": true
+  },
+  {
+   "file": "cf0cd62d3c2b4a5d091d14852b853461ee633d6568889901a95162db75443605",
+   "code": 11000,
+   "cylinder": 232,
+   "torus": 237,
+   "edge": 229,
+   "join": [
+    "geometry",
+    "geometry"
+   ],
+   "counts": [
+    24,
+    24,
+    24,
+    24
+   ],
+   "phases": [
+    0,
+    0,
+    0
+   ],
+   "sharedSame": true,
+   "cylinderOnly": true,
+   "torusOnly": true,
+   "union": true,
+   "minimalSagMerge": true,
+   "kept": [
+    24,
+    24
+   ],
+   "bodyFaces": 41,
+   "nativeOwners": [
+    [
+     98,
+     true
+    ]
+   ],
+   "torusOwners": [
+    98
+   ],
+   "curveRatio": 19.999999999999385,
+   "hasOnlyPredicted": true
+  },
+  {
+   "file": "cf0cd62d3c2b4a5d091d14852b853461ee633d6568889901a95162db75443605",
+   "code": 11000,
+   "cylinder": 252,
+   "torus": 247,
+   "edge": 244,
+   "join": [
+    "geometry",
+    "geometry"
+   ],
+   "counts": [
+    24,
+    24,
+    24,
+    24
+   ],
+   "phases": [
+    0,
+    0,
+    0
+   ],
+   "sharedSame": true,
+   "cylinderOnly": true,
+   "torusOnly": true,
+   "union": true,
+   "minimalSagMerge": true,
+   "kept": [
+    24,
+    24
+   ],
+   "bodyFaces": 41,
+   "nativeOwners": [
+    [
+     98,
+     true
+    ]
+   ],
+   "torusOwners": [
+    98
+   ],
+   "curveRatio": 22.499999999999698,
+   "hasOnlyPredicted": true
+  },
+  {
+   "file": "f3a60520744b061f614cd48278c8bb8372b8382994ec1095a1008feb623167fa",
+   "code": 10000,
+   "cylinder": 282,
+   "torus": 277,
+   "edge": 274,
+   "join": [
+    "geometry",
+    "geometry"
+   ],
+   "counts": [
+    24,
+    24,
+    24,
+    24
+   ],
+   "phases": [
+    0,
+    0,
+    0
+   ],
+   "sharedSame": true,
+   "cylinderOnly": true,
+   "torusOnly": true,
+   "union": true,
+   "minimalSagMerge": true,
+   "kept": [
+    24,
+    24
+   ],
+   "bodyFaces": 53,
+   "nativeOwners": [
+    [
+     22,
+     true
+    ]
+   ],
+   "torusOwners": [
+    22
+   ],
+   "curveRatio": 1.599999999999567,
+   "hasOnlyPredicted": true
+  },
+  {
+   "file": "f3a60520744b061f614cd48278c8bb8372b8382994ec1095a1008feb623167fa",
+   "code": 10000,
+   "cylinder": 412,
+   "torus": 417,
+   "edge": 409,
+   "join": [
+    "geometry",
+    "geometry"
+   ],
+   "counts": [
+    24,
+    24,
+    24,
+    24
+   ],
+   "phases": [
+    0,
+    0,
+    0
+   ],
+   "sharedSame": true,
+   "cylinderOnly": true,
+   "torusOnly": true,
+   "union": true,
+   "minimalSagMerge": true,
+   "kept": [
+    24,
+    24
+   ],
+   "bodyFaces": 53,
+   "nativeOwners": [
+    [
+     22,
+     true
+    ]
+   ],
+   "torusOwners": [
+    22
+   ],
+   "curveRatio": 1.5999999999997987,
+   "hasOnlyPredicted": true
+  }
+ ]
+}
