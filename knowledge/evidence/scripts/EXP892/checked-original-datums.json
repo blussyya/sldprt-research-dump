@@ -1,0 +1,330 @@
+[
+  {
+    "file": "0132519a6ffea9eb8a746237520fc23e3e52b976bba50ab736b0715c79a3699a",
+    "stream": 8,
+    "version": 11000,
+    "feature": 122,
+    "role": "moveCopyDatums",
+    "moveData": 162464,
+    "moveTranslationAt": 162586,
+    "moveTranslationNormMetres": 0.0,
+    "records": [
+      {
+        "id": 108,
+        "rotationAt": 164031,
+        "adjustedErrorMetres": 0.0,
+        "unadjustedErrorMetres": 0.0,
+        "wrongSignErrorMetres": 0.0
+      },
+      {
+        "id": 109,
+        "rotationAt": 164464,
+        "adjustedErrorMetres": 0.0,
+        "unadjustedErrorMetres": 0.0,
+        "wrongSignErrorMetres": 0.0
+      },
+      {
+        "id": 110,
+        "rotationAt": 164897,
+        "adjustedErrorMetres": 0.0,
+        "unadjustedErrorMetres": 0.0,
+        "wrongSignErrorMetres": 0.0
+      },
+      {
+        "id": 111,
+        "rotationAt": 165330,
+        "adjustedErrorMetres": 0.0,
+        "unadjustedErrorMetres": 0.0,
+        "wrongSignErrorMetres": 0.0
+      },
+      {
+        "id": 112,
+        "rotationAt": 165763,
+        "adjustedErrorMetres": 0.0,
+        "unadjustedErrorMetres": 0.0,
+        "wrongSignErrorMetres": 0.0
+      }
+    ],
+    "fields": [
+      [
+        162506,
+        162578,
+        "moveRotation"
+      ],
+      [
+        162586,
+        162610,
+        "moveTranslationMetres"
+      ],
+      [
+        162610,
+        162618,
+        "moveOneScalar"
+      ],
+      [
+        163968,
+        163972,
+        "indexedDatumId"
+      ],
+      [
+        164031,
+        164103,
+        "savedRotation"
+      ],
+      [
+        164103,
+        164127,
+        "savedPlaneParameterMetres"
+      ],
+      [
+        164127,
+        164135,
+        "planeOneScalar"
+      ],
+      [
+        164401,
+        164405,
+        "indexedDatumId"
+      ],
+      [
+        164464,
+        164536,
+        "savedRotation"
+      ],
+      [
+        164536,
+        164560,
+        "savedPlaneParameterMetres"
+      ],
+      [
+        164560,
+        164568,
+        "planeOneScalar"
+      ],
+      [
+        164834,
+        164838,
+        "indexedDatumId"
+      ],
+      [
+        164897,
+        164969,
+        "savedRotation"
+      ],
+      [
+        164969,
+        164993,
+        "savedPlaneParameterMetres"
+      ],
+      [
+        164993,
+        165001,
+        "planeOneScalar"
+      ],
+      [
+        165267,
+        165271,
+        "indexedDatumId"
+      ],
+      [
+        165330,
+        165402,
+        "savedRotation"
+      ],
+      [
+        165402,
+        165426,
+        "savedPlaneParameterMetres"
+      ],
+      [
+        165426,
+        165434,
+        "planeOneScalar"
+      ],
+      [
+        165700,
+        165704,
+        "indexedDatumId"
+      ],
+      [
+        165763,
+        165835,
+        "savedRotation"
+      ],
+      [
+        165835,
+        165859,
+        "savedPlaneParameterMetres"
+      ],
+      [
+        165859,
+        165867,
+        "planeOneScalar"
+      ]
+    ]
+  },
+  {
+    "file": "ca46536374cc668871629a1ff1b1d5388dc5fc0948eb1e377a8a2da47adafd50",
+    "stream": 8,
+    "version": 11000,
+    "feature": 50,
+    "role": "moveCopyDatums",
+    "moveData": 162464,
+    "moveTranslationAt": 162586,
+    "moveTranslationNormMetres": 0.046645100837052145,
+    "records": [
+      {
+        "id": 39,
+        "rotationAt": 164035,
+        "adjustedErrorMetres": 0.0,
+        "unadjustedErrorMetres": 0.046645100837052145,
+        "wrongSignErrorMetres": 0.09329020167410429
+      },
+      {
+        "id": 40,
+        "rotationAt": 164468,
+        "adjustedErrorMetres": 0.0,
+        "unadjustedErrorMetres": 0.046645100837052145,
+        "wrongSignErrorMetres": 0.09329020167410429
+      },
+      {
+        "id": 41,
+        "rotationAt": 164901,
+        "adjustedErrorMetres": 0.0,
+        "unadjustedErrorMetres": 0.046645100837052145,
+        "wrongSignErrorMetres": 0.09329020167410429
+      },
+      {
+        "id": 42,
+        "rotationAt": 165334,
+        "adjustedErrorMetres": 0.0,
+        "unadjustedErrorMetres": 0.046645100837052145,
+        "wrongSignErrorMetres": 0.09329020167410429
+      },
+      {
+        "id": 43,
+        "rotationAt": 165767,
+        "adjustedErrorMetres": 0.0,
+        "unadjustedErrorMetres": 0.046645100837052145,
+        "wrongSignErrorMetres": 0.09329020167410429
+      }
+    ],
+    "fields": [
+      [
+        162506,
+        162578,
+        "moveRotation"
+      ],
+      [
+        162586,
+        162610,
+        "moveTranslationMetres"
+      ],
+      [
+        162610,
+        162618,
+        "moveOneScalar"
+      ],
+      [
+        163972,
+        163976,
+        "indexedDatumId"
+      ],
+      [
+        164035,
+        164107,
+        "savedRotation"
+      ],
+      [
+        164107,
+        164131,
+        "savedPlaneParameterMetres"
+      ],
+      [
+        164131,
+        164139,
+        "planeOneScalar"
+      ],
+      [
+        164405,
+        164409,
+        "indexedDatumId"
+      ],
+      [
+        164468,
+        164540,
+        "savedRotation"
+      ],
+      [
+        164540,
+        164564,
+        "savedPlaneParameterMetres"
+      ],
+      [
+        164564,
+        164572,
+        "planeOneScalar"
+      ],
+      [
+        164838,
+        164842,
+        "indexedDatumId"
+      ],
+      [
+        164901,
+        164973,
+        "savedRotation"
+      ],
+      [
+        164973,
+        164997,
+        "savedPlaneParameterMetres"
+      ],
+      [
+        164997,
+        165005,
+        "planeOneScalar"
+      ],
+      [
+        165271,
+        165275,
+        "indexedDatumId"
+      ],
+      [
+        165334,
+        165406,
+        "savedRotation"
+      ],
+      [
+        165406,
+        165430,
+        "savedPlaneParameterMetres"
+      ],
+      [
+        165430,
+        165438,
+        "planeOneScalar"
+      ],
+      [
+        165704,
+        165708,
+        "indexedDatumId"
+      ],
+      [
+        165767,
+        165839,
+        "savedRotation"
+      ],
+      [
+        165839,
+        165863,
+        "savedPlaneParameterMetres"
+      ],
+      [
+        165863,
+        165871,
+        "planeOneScalar"
+      ]
+    ]
+  }
+]

@@ -1,0 +1,456 @@
+[
+  {
+    "file": "0132519a6ffea9eb8a746237520fc23e3e52b976bba50ab736b0715c79a3699a",
+    "version": 11000,
+    "stream": 8,
+    "states": 33,
+    "statesWithFeature": 0,
+    "cases": [
+      {
+        "id": 108,
+        "at": 164031,
+        "signed": [],
+        "opposite": [],
+        "shifted": []
+      },
+      {
+        "id": 109,
+        "at": 164464,
+        "signed": [],
+        "opposite": [],
+        "shifted": []
+      },
+      {
+        "id": 110,
+        "at": 164897,
+        "signed": [],
+        "opposite": [],
+        "shifted": []
+      },
+      {
+        "id": 111,
+        "at": 165330,
+        "signed": [
+          {
+            "state": "saved:0",
+            "face": 237,
+            "bodyAtom": 121,
+            "lastModifier": 501,
+            "errorMetres": 0
+          },
+          {
+            "state": 4297,
+            "face": 237,
+            "bodyAtom": 121,
+            "lastModifier": 499,
+            "errorMetres": 0
+          },
+          {
+            "state": 4298,
+            "face": 237,
+            "bodyAtom": 121,
+            "lastModifier": 492,
+            "errorMetres": 0
+          },
+          {
+            "state": 4494,
+            "face": 237,
+            "bodyAtom": 117,
+            "lastModifier": 441,
+            "errorMetres": 0
+          },
+          {
+            "state": 4514,
+            "face": 237,
+            "bodyAtom": 117,
+            "lastModifier": 402,
+            "errorMetres": 0
+          },
+          {
+            "state": 4586,
+            "face": 237,
+            "bodyAtom": 115,
+            "lastModifier": 347,
+            "errorMetres": 0
+          },
+          {
+            "state": 4765,
+            "face": 237,
+            "bodyAtom": 115,
+            "lastModifier": 344,
+            "errorMetres": 0
+          },
+          {
+            "state": 4788,
+            "face": 237,
+            "bodyAtom": 113,
+            "lastModifier": 328,
+            "errorMetres": 0
+          },
+          {
+            "state": 4803,
+            "face": 237,
+            "bodyAtom": 113,
+            "lastModifier": 312,
+            "errorMetres": 0
+          },
+          {
+            "state": 4826,
+            "face": 237,
+            "bodyAtom": 113,
+            "lastModifier": 309,
+            "errorMetres": 0
+          },
+          {
+            "state": 4839,
+            "face": 237,
+            "bodyAtom": 113,
+            "lastModifier": 306,
+            "errorMetres": 0
+          },
+          {
+            "state": 4979,
+            "face": 237,
+            "bodyAtom": 113,
+            "lastModifier": 299,
+            "errorMetres": 0
+          },
+          {
+            "state": 5061,
+            "face": 237,
+            "bodyAtom": 113,
+            "lastModifier": 294,
+            "errorMetres": 0
+          },
+          {
+            "state": 5145,
+            "face": 237,
+            "bodyAtom": 113,
+            "lastModifier": 292,
+            "errorMetres": 0
+          },
+          {
+            "state": 5227,
+            "face": 237,
+            "bodyAtom": 112,
+            "lastModifier": 291,
+            "errorMetres": 0
+          },
+          {
+            "state": 5304,
+            "face": 237,
+            "bodyAtom": 111,
+            "lastModifier": 290,
+            "errorMetres": 0
+          },
+          {
+            "state": 5321,
+            "face": 237,
+            "bodyAtom": 107,
+            "lastModifier": 246,
+            "errorMetres": 0
+          },
+          {
+            "state": 5338,
+            "face": 237,
+            "bodyAtom": 107,
+            "lastModifier": 244,
+            "errorMetres": 0
+          },
+          {
+            "state": 5356,
+            "face": 237,
+            "bodyAtom": 107,
+            "lastModifier": 158,
+            "errorMetres": 0
+          },
+          {
+            "state": 5377,
+            "face": 237,
+            "bodyAtom": 116,
+            "lastModifier": 98,
+            "errorMetres": 0
+          },
+          {
+            "state": 5398,
+            "face": 237,
+            "bodyAtom": 116,
+            "lastModifier": 98,
+            "errorMetres": 0
+          },
+          {
+            "state": 5411,
+            "face": 237,
+            "bodyAtom": 116,
+            "lastModifier": 370,
+            "errorMetres": 0
+          },
+          {
+            "state": 5414,
+            "face": 237,
+            "bodyAtom": 119,
+            "lastModifier": 431,
+            "errorMetres": 0
+          },
+          {
+            "state": 5485,
+            "face": 237,
+            "bodyAtom": 118,
+            "lastModifier": 433,
+            "errorMetres": 0
+          },
+          {
+            "state": 5538,
+            "face": 237,
+            "bodyAtom": 118,
+            "lastModifier": 424,
+            "errorMetres": 0
+          },
+          {
+            "state": 5548,
+            "face": 237,
+            "bodyAtom": 114,
+            "lastModifier": 326,
+            "errorMetres": 0
+          },
+          {
+            "state": 5615,
+            "face": 237,
+            "bodyAtom": 104,
+            "lastModifier": 75,
+            "errorMetres": 0
+          },
+          {
+            "state": 5632,
+            "face": 237,
+            "bodyAtom": 103,
+            "lastModifier": 63,
+            "errorMetres": 0
+          },
+          {
+            "state": 5637,
+            "face": 43,
+            "bodyAtom": 102,
+            "lastModifier": 47,
+            "errorMetres": 0
+          },
+          {
+            "state": 5642,
+            "face": 43,
+            "bodyAtom": 101,
+            "lastModifier": 35,
+            "errorMetres": 0
+          }
+        ],
+        "opposite": [],
+        "shifted": []
+      },
+      {
+        "id": 112,
+        "at": 165763,
+        "signed": [],
+        "opposite": [],
+        "shifted": []
+      }
+    ]
+  },
+  {
+    "file": "ca46536374cc668871629a1ff1b1d5388dc5fc0948eb1e377a8a2da47adafd50",
+    "version": 11000,
+    "stream": 8,
+    "states": 26,
+    "statesWithFeature": 0,
+    "cases": [
+      {
+        "id": 39,
+        "at": 164035,
+        "signed": [],
+        "opposite": [],
+        "shifted": []
+      },
+      {
+        "id": 40,
+        "at": 164468,
+        "signed": [],
+        "opposite": [],
+        "shifted": []
+      },
+      {
+        "id": 41,
+        "at": 164901,
+        "signed": [],
+        "opposite": [],
+        "shifted": []
+      },
+      {
+        "id": 42,
+        "at": 165334,
+        "signed": [
+          {
+            "state": "saved:0",
+            "face": 611,
+            "bodyAtom": 112,
+            "lastModifier": 349,
+            "errorMetres": 1.9949319973733282e-17
+          },
+          {
+            "state": 3126,
+            "face": 611,
+            "bodyAtom": 111,
+            "lastModifier": 320,
+            "errorMetres": 1.9949319973733282e-17
+          },
+          {
+            "state": 3127,
+            "face": 611,
+            "bodyAtom": 111,
+            "lastModifier": 318,
+            "errorMetres": 1.9949319973733282e-17
+          },
+          {
+            "state": 3203,
+            "face": 611,
+            "bodyAtom": 111,
+            "lastModifier": 314,
+            "errorMetres": 1.9949319973733282e-17
+          },
+          {
+            "state": 3418,
+            "face": 611,
+            "bodyAtom": 109,
+            "lastModifier": 284,
+            "errorMetres": 1.9949319973733282e-17
+          },
+          {
+            "state": 3468,
+            "face": 611,
+            "bodyAtom": 106,
+            "lastModifier": 233,
+            "errorMetres": 1.9949319973733282e-17
+          },
+          {
+            "state": 3508,
+            "face": 611,
+            "bodyAtom": 107,
+            "lastModifier": 258,
+            "errorMetres": 1.9949319973733282e-17
+          },
+          {
+            "state": 3517,
+            "face": 611,
+            "bodyAtom": 107,
+            "lastModifier": 255,
+            "errorMetres": 1.9949319973733282e-17
+          },
+          {
+            "state": 3539,
+            "face": 611,
+            "bodyAtom": 107,
+            "lastModifier": 253,
+            "errorMetres": 1.9949319973733282e-17
+          },
+          {
+            "state": 3578,
+            "face": 611,
+            "bodyAtom": 107,
+            "lastModifier": 245,
+            "errorMetres": 1.9949319973733282e-17
+          },
+          {
+            "state": 3595,
+            "face": 611,
+            "bodyAtom": 104,
+            "lastModifier": 240,
+            "errorMetres": 1.9949319973733282e-17
+          },
+          {
+            "state": 3612,
+            "face": 611,
+            "bodyAtom": 104,
+            "lastModifier": 178,
+            "errorMetres": 1.9949319973733282e-17
+          },
+          {
+            "state": 3624,
+            "face": 611,
+            "bodyAtom": 105,
+            "lastModifier": 211,
+            "errorMetres": 1.9949319973733282e-17
+          },
+          {
+            "state": 3649,
+            "face": 611,
+            "bodyAtom": 105,
+            "lastModifier": 209,
+            "errorMetres": 1.9949319973733282e-17
+          },
+          {
+            "state": 3660,
+            "face": 611,
+            "bodyAtom": 105,
+            "lastModifier": 197,
+            "errorMetres": 1.9949319973733282e-17
+          },
+          {
+            "state": 3801,
+            "face": 611,
+            "bodyAtom": 103,
+            "lastModifier": 148,
+            "errorMetres": 1.9949319973733282e-17
+          },
+          {
+            "state": 3946,
+            "face": 611,
+            "bodyAtom": 103,
+            "lastModifier": 143,
+            "errorMetres": 1.9949319973733282e-17
+          },
+          {
+            "state": 4035,
+            "face": 611,
+            "bodyAtom": 102,
+            "lastModifier": 108,
+            "errorMetres": 1.9949319973733282e-17
+          },
+          {
+            "state": 4094,
+            "face": 33,
+            "bodyAtom": 101,
+            "lastModifier": 84,
+            "errorMetres": 1.9949319973733282e-17
+          },
+          {
+            "state": 4243,
+            "face": 33,
+            "bodyAtom": 101,
+            "lastModifier": 94,
+            "errorMetres": 1.9949319973733282e-17
+          },
+          {
+            "state": 4258,
+            "face": 33,
+            "bodyAtom": 101,
+            "lastModifier": 92,
+            "errorMetres": 1.9949319973733282e-17
+          },
+          {
+            "state": 4263,
+            "face": 33,
+            "bodyAtom": 101,
+            "lastModifier": 62,
+            "errorMetres": 1.9949319973733282e-17
+          }
+        ],
+        "opposite": [],
+        "shifted": []
+      },
+      {
+        "id": 43,
+        "at": 165767,
+        "signed": [],
+        "opposite": [],
+        "shifted": []
+      }
+    ]
+  }
+]

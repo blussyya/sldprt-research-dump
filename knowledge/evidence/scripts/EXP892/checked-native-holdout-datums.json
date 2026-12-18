@@ -1,0 +1,62 @@
+[
+  {
+    "file": "88bb2b2ed77b05d4c35e257887f57be4a4f3e6e652929ff13bf07132345615ee",
+    "version": 10000,
+    "stream": 7,
+    "states": 5,
+    "statesWithFeature": 0,
+    "cases": [
+      {
+        "id": null,
+        "at": 53100,
+        "signed": [
+          {
+            "state": "saved:0",
+            "face": 83,
+            "bodyAtom": 103,
+            "lastModifier": 48,
+            "errorMetres": 1.734723475976807e-18
+          },
+          {
+            "state": 284,
+            "face": 83,
+            "bodyAtom": 102,
+            "lastModifier": 47,
+            "errorMetres": 1.734723475976807e-18
+          },
+          {
+            "state": 285,
+            "face": 83,
+            "bodyAtom": 101,
+            "lastModifier": 37,
+            "errorMetres": 1.734723475976807e-18
+          }
+        ],
+        "opposite": [
+          {
+            "state": "saved:0",
+            "face": 79,
+            "bodyAtom": 103,
+            "lastModifier": 48,
+            "errorMetres": 0
+          },
+          {
+            "state": 284,
+            "face": 79,
+            "bodyAtom": 102,
+            "lastModifier": 47,
+            "errorMetres": 0
+          },
+          {
+            "state": 285,
+            "face": 79,
+            "bodyAtom": 101,
+            "lastModifier": 37,
+            "errorMetres": 0
+          }
+        ],
+        "shifted": []
+      }
+    ]
+  }
+]
