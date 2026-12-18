@@ -1,0 +1,139 @@
+{
+  "below24Parts": 9,
+  "byCode": {
+    "3400": {
+      "below24": 0,
+      "falling": 1,
+      "rising": 1,
+      "senseRuleMatch": 2,
+      "senseRuleMismatch": 0
+    },
+    "3800": {
+      "below24": 0
+    },
+    "4100": {
+      "below24": 0,
+      "falling": 1,
+      "rising": 1,
+      "senseRuleMatch": 2,
+      "senseRuleMismatch": 0
+    },
+    "4400": {
+      "below24": 0,
+      "falling": 4,
+      "rising": 7,
+      "senseRuleMatch": 11,
+      "senseRuleMismatch": 0
+    },
+    "4700": {
+      "below24": 0,
+      "rising": 6,
+      "senseRuleMatch": 6,
+      "senseRuleMismatch": 0
+    },
+    "5000": {
+      "below24": 1,
+      "falling": 43,
+      "rising": 30,
+      "senseRuleMatch": 73,
+      "senseRuleMismatch": 0
+    },
+    "6000": {
+      "below24": 1,
+      "falling": 21,
+      "rising": 14,
+      "senseRuleMatch": 35,
+      "senseRuleMismatch": 0
+    },
+    "7000": {
+      "below24": 2,
+      "falling": 18,
+      "rising": 15,
+      "senseRuleMatch": 33,
+      "senseRuleMismatch": 0
+    },
+    "8000": {
+      "below24": 2,
+      "falling": 6,
+      "rising": 5,
+      "senseRuleMatch": 9,
+      "senseRuleMismatch": 2
+    },
+    "9000": {
+      "below24": 14,
+      "falling": 36,
+      "rising": 62,
+      "senseRuleMatch": 88,
+      "senseRuleMismatch": 10
+    },
+    "10000": {
+      "below24": 0,
+      "falling": 28,
+      "rising": 36,
+      "senseRuleMatch": 57,
+      "senseRuleMismatch": 7
+    },
+    "11000": {
+      "below24": 0,
+      "falling": 109,
+      "rising": 52,
+      "senseRuleMatch": 134,
+      "senseRuleMismatch": 27
+    },
+    "12000": {
+      "below24": 0,
+      "falling": 7,
+      "rising": 13,
+      "senseRuleMatch": 16,
+      "senseRuleMismatch": 4
+    },
+    "13000": {
+      "below24": 6,
+      "falling": 16,
+      "rising": 20,
+      "senseRuleMatch": 26,
+      "senseRuleMismatch": 10
+    },
+    "14000": {
+      "below24": 0,
+      "falling": 3,
+      "rising": 4,
+      "senseRuleMatch": 6,
+      "senseRuleMismatch": 1
+    },
+    "15000": {
+      "below24": 2,
+      "falling": 4,
+      "rising": 5,
+      "senseRuleMatch": 3,
+      "senseRuleMismatch": 6
+    },
+    "16000": {
+      "below24": 0
+    },
+    "17000": {
+      "below24": 0
+    }
+  },
+  "checked": {
+    "apexFans": 688,
+    "below24": 28,
+    "halfSectorShiftRejected": 1824,
+    "ringPhasePass": 1824,
+    "triangles": 45045,
+    "twoRingGrids": 568
+  },
+  "corpus": {
+    "ambiguous": 7,
+    "fullConeFaces": 1614,
+    "native": 993,
+    "nativeConeFaces": 2184,
+    "partsWithCones": 386,
+    "partsWithFullCones": 355,
+    "partsWithoutDisplay": 4,
+    "uniqueUniformRing": 1256
+  },
+  "maxNativePhaseError": 4.265863774222112e-05,
+  "maxSupportError": 1.0553414396931651e-07,
+  "parts": 280
+}
