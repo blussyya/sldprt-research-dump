@@ -125,5 +125,5 @@ def study(root):
     assert seen==W.keys(), W.keys()-seen
     return results
 
-D=study(sys.argv[1])
-print(json.dumps(D,indent=1))
+if __name__=='__main__':
+    print(json.dumps(study(sys.argv[1]),indent=1))
