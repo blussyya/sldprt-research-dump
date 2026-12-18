@@ -1,0 +1,157 @@
+[
+  {
+    "file": "4811427e99a684c8076a502f433c06c6887e1205bbe836d7c9acceb226471ca7",
+    "schema": "SCH_2201236_20000_13006",
+    "rising": true,
+    "observedStrips": 198,
+    "measuredSeeds": 198,
+    "seedDigest": "45efc99ac08f6c0193fa2d64841c4ff3669193f0f223b61c79c11a0b9645cd28",
+    "observedVertices": 4884,
+    "observedTriangles": 4488,
+    "tests": {
+      "reversePoleAndMiddle": {
+        "matchStrips": 198,
+        "matchLengths": 198,
+        "matchVertexRecords": 4884,
+        "matchOrderedTriples": 4488,
+        "predictedTriangleCoverage": 4488
+      },
+      "reverseFinalPoleOnly": {
+        "matchStrips": 161,
+        "matchLengths": 161,
+        "matchVertexRecords": 3814,
+        "matchOrderedTriples": 3486,
+        "predictedTriangleCoverage": 3676
+      },
+      "reverseNoPoleStop": {
+        "matchStrips": 122,
+        "matchLengths": 122,
+        "matchVertexRecords": 3355,
+        "matchOrderedTriples": 3105,
+        "predictedTriangleCoverage": 3368
+      },
+      "emittedOrder": {
+        "matchStrips": 67,
+        "matchLengths": 67,
+        "matchVertexRecords": 2448,
+        "matchOrderedTriples": 2188,
+        "predictedTriangleCoverage": 4290
+      },
+      "wrongDiagonal": {
+        "matchStrips": 7,
+        "matchLengths": 8,
+        "matchVertexRecords": 31,
+        "matchOrderedTriples": 10,
+        "predictedTriangleCoverage": 204
+      }
+    }
+  },
+  {
+    "file": "03b72028c5a3169a2af63cb3da896f5df1546641f6a660f583d27e39431a36a1",
+    "schema": "SCH_3301247_33103_13006",
+    "rising": false,
+    "observedStrips": 258,
+    "measuredSeeds": 258,
+    "seedDigest": "20119a14bbb5f38f84009cec1369df2617344be11b6afcb47687188050de69a6",
+    "observedVertices": 5004,
+    "observedTriangles": 4488,
+    "tests": {
+      "reversePoleAndMiddle": {
+        "matchStrips": 258,
+        "matchLengths": 258,
+        "matchVertexRecords": 5004,
+        "matchOrderedTriples": 4488,
+        "predictedTriangleCoverage": 4488
+      },
+      "reverseFinalPoleOnly": {
+        "matchStrips": 167,
+        "matchLengths": 167,
+        "matchVertexRecords": 3900,
+        "matchOrderedTriples": 3504,
+        "predictedTriangleCoverage": 4488
+      },
+      "reverseNoPoleStop": {
+        "matchStrips": 112,
+        "matchLengths": 112,
+        "matchVertexRecords": 2587,
+        "matchOrderedTriples": 2205,
+        "predictedTriangleCoverage": 3309
+      },
+      "emittedOrder": {
+        "matchStrips": 88,
+        "matchLengths": 88,
+        "matchVertexRecords": 2232,
+        "matchOrderedTriples": 1972,
+        "predictedTriangleCoverage": 2546
+      },
+      "wrongDiagonal": {
+        "matchStrips": 62,
+        "matchLengths": 64,
+        "matchVertexRecords": 197,
+        "matchOrderedTriples": 65,
+        "predictedTriangleCoverage": 260
+      }
+    }
+  },
+  {
+    "file": "55877f0df36b5bd8d2951d16d3263e65a12b7eac2094bb8374131783242b7805",
+    "schema": "SCH_2800224_28002_13006",
+    "rising": true,
+    "observedStrips": 198,
+    "measuredSeeds": 198,
+    "seedDigest": "45efc99ac08f6c0193fa2d64841c4ff3669193f0f223b61c79c11a0b9645cd28",
+    "observedVertices": 4884,
+    "observedTriangles": 4488,
+    "tests": {
+      "reversePoleAndMiddle": {
+        "matchStrips": 198,
+        "matchLengths": 198,
+        "matchVertexRecords": 4884,
+        "matchOrderedTriples": 4488,
+        "predictedTriangleCoverage": 4488
+      },
+      "reverseFinalPoleOnly": {
+        "matchStrips": 161,
+        "matchLengths": 161,
+        "matchVertexRecords": 3814,
+        "matchOrderedTriples": 3486,
+        "predictedTriangleCoverage": 3676
+      },
+      "reverseNoPoleStop": {
+        "matchStrips": 122,
+        "matchLengths": 122,
+        "matchVertexRecords": 3355,
+        "matchOrderedTriples": 3105,
+        "predictedTriangleCoverage": 3368
+      },
+      "emittedOrder": {
+        "matchStrips": 67,
+        "matchLengths": 67,
+        "matchVertexRecords": 2448,
+        "matchOrderedTriples": 2188,
+        "predictedTriangleCoverage": 4290
+      },
+      "wrongDiagonal": {
+        "matchStrips": 7,
+        "matchLengths": 8,
+        "matchVertexRecords": 31,
+        "matchOrderedTriples": 10,
+        "predictedTriangleCoverage": 204
+      },
+      "seedsFromFirstSave": {
+        "matchStrips": 198,
+        "matchLengths": 198,
+        "matchVertexRecords": 4884,
+        "matchOrderedTriples": 4488,
+        "predictedTriangleCoverage": 4488
+      },
+      "shiftedFirstSaveSeeds": {
+        "matchStrips": 0,
+        "matchLengths": 198,
+        "matchVertexRecords": 136,
+        "matchOrderedTriples": 0,
+        "predictedTriangleCoverage": 4488
+      }
+    }
+  }
+]
