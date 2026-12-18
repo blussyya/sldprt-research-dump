@@ -1,0 +1,774 @@
+{
+  "limits": {
+    "originalParts": 217,
+    "independentParts": 1000
+  },
+  "rows": [
+    {
+      "file": "11fd8e7350f65c8b274d7ad101fe985717052983788852c3a00e03cc01c2073a",
+      "code": 13000,
+      "source": "independent",
+      "stream": null,
+      "points": [],
+      "planes": [
+        {
+          "start": 25593,
+          "body": 25614,
+          "variant": 0,
+          "linked": false,
+          "form": "shortHandle",
+          "end": 25632,
+          "slot": 0
+        }
+      ],
+      "cylinders": []
+    },
+    {
+      "file": "1547eec8ce9c2bcaf3730cd3ed8fbd4a7689282e27e23451c02a4e796e08769a",
+      "code": 12000,
+      "source": "independent",
+      "stream": null,
+      "points": [],
+      "planes": [
+        {
+          "start": 101110,
+          "body": 101131,
+          "variant": 0,
+          "linked": false,
+          "form": "shortHandle",
+          "end": 101149,
+          "slot": 0
+        }
+      ],
+      "cylinders": []
+    },
+    {
+      "file": "200baff9907af29eb49a3f9443113c3d65a83b98760f48c5ec1f78b6f1dba164",
+      "code": 12000,
+      "source": "independent",
+      "stream": null,
+      "points": [],
+      "planes": [
+        {
+          "start": 31881,
+          "body": 31902,
+          "variant": 0,
+          "linked": false,
+          "form": "shortHandle",
+          "end": 31920,
+          "slot": 0
+        }
+      ],
+      "cylinders": []
+    },
+    {
+      "file": "22d7a4f861ce0804939b61532159e54c13c365029322ff1a7c4166fb7cae93ef",
+      "code": 10000,
+      "source": "independent",
+      "stream": null,
+      "points": [],
+      "planes": [
+        {
+          "start": 28056,
+          "body": 28077,
+          "variant": 0,
+          "linked": false,
+          "form": "shortHandle",
+          "end": 28095,
+          "slot": 0
+        }
+      ],
+      "cylinders": []
+    },
+    {
+      "file": "26fc6ebb75aaa9800fa4ce5643b0967a33e67eb1e660b193e6fd26f906e70a11",
+      "code": 5000,
+      "source": "independent",
+      "stream": null,
+      "points": [],
+      "planes": [
+        {
+          "start": 219456,
+          "body": 219477,
+          "variant": 0,
+          "linked": false,
+          "form": "shortHandle",
+          "end": 219491,
+          "slot": 0
+        }
+      ],
+      "cylinders": []
+    },
+    {
+      "file": "300f9732b9e3cb01531e721c620e079c68397c9f144c9dd9bc332d74bc7ff677",
+      "code": 7000,
+      "source": "original",
+      "stream": 24,
+      "points": [
+        {
+          "start": 211262,
+          "checked": true,
+          "body": 211286,
+          "name": "D1",
+          "scalar": 211320,
+          "scalarWidthAfterName": 18,
+          "quantity": 0.006830188937959003,
+          "namedWord": 331,
+          "point": 211363,
+          "pointSlot": 0,
+          "plane": 211375,
+          "shifted": [
+            false,
+            false
+          ]
+        }
+      ],
+      "planes": [
+        {
+          "start": 211375,
+          "body": 211396,
+          "variant": 2,
+          "linked": true,
+          "form": "tuple",
+          "end": 211416
+        }
+      ],
+      "cylinders": [
+        {
+          "start": 218581,
+          "variant": 0,
+          "sentinel": true,
+          "nextShort": true,
+          "nextTagOffset": 218615,
+          "body": 218605
+        }
+      ]
+    },
+    {
+      "file": "300f9732b9e3cb01531e721c620e079c68397c9f144c9dd9bc332d74bc7ff677",
+      "code": 7000,
+      "source": "original",
+      "stream": 38,
+      "points": [
+        {
+          "start": 213956,
+          "checked": true,
+          "body": 213980,
+          "name": "D1",
+          "scalar": 214014,
+          "scalarWidthAfterName": 18,
+          "quantity": 0.006830188937959003,
+          "namedWord": 331,
+          "point": 214057,
+          "pointSlot": 0,
+          "plane": 214069,
+          "shifted": [
+            false,
+            false
+          ]
+        }
+      ],
+      "planes": [
+        {
+          "start": 214069,
+          "body": 214090,
+          "variant": 2,
+          "linked": true,
+          "form": "tuple",
+          "end": 214110
+        }
+      ],
+      "cylinders": [
+        {
+          "start": 221275,
+          "variant": 0,
+          "sentinel": true,
+          "nextShort": true,
+          "nextTagOffset": 221309,
+          "body": 221299
+        }
+      ]
+    },
+    {
+      "file": "3334321b5acfffbd3c55d1aee419d6f5ffde6da43b66ec28b778004291d4ad22",
+      "code": 6000,
+      "source": "independent",
+      "stream": null,
+      "points": [
+        {
+          "start": 14518,
+          "checked": true,
+          "body": 14542,
+          "name": "D1",
+          "scalar": 14576,
+          "scalarWidthAfterName": 18,
+          "quantity": 0.08418283924186035,
+          "namedWord": 37,
+          "point": 14619,
+          "pointSlot": 0,
+          "plane": 14627,
+          "shifted": [
+            false,
+            false
+          ]
+        }
+      ],
+      "planes": [
+        {
+          "start": 14627,
+          "body": 14648,
+          "variant": 1,
+          "linked": true,
+          "form": "tuple",
+          "end": 14664
+        }
+      ],
+      "cylinders": []
+    },
+    {
+      "file": "34493fcd466fd5d215b9fa457f186264e0a703fa7f725fa8d9f4289306cab91f",
+      "code": 11000,
+      "source": "independent",
+      "stream": null,
+      "points": [
+        {
+          "start": 16459,
+          "checked": true,
+          "body": 16483,
+          "name": "D1",
+          "scalar": 16521,
+          "scalarWidthAfterName": 22,
+          "quantity": 0.023444308024867046,
+          "namedWord": 32,
+          "point": 16564,
+          "pointSlot": 0,
+          "plane": 16576,
+          "shifted": [
+            false,
+            false
+          ]
+        }
+      ],
+      "planes": [
+        {
+          "start": 16576,
+          "body": 16597,
+          "variant": 3,
+          "linked": true,
+          "form": "tuple",
+          "end": 16617
+        }
+      ],
+      "cylinders": []
+    },
+    {
+      "file": "3fcff643960e7e9df3be30c181e2b14302d7e2df9be05febd1abe43ca9c85825",
+      "code": 11000,
+      "source": "independent",
+      "stream": null,
+      "points": [],
+      "planes": [
+        {
+          "start": 84760,
+          "body": 84781,
+          "variant": 0,
+          "linked": false,
+          "form": "shortHandle",
+          "end": 84799,
+          "slot": 0
+        }
+      ],
+      "cylinders": []
+    },
+    {
+      "file": "484d3dcc3bc5f163d4986b5abaf840ca48a786ef33bc077eed22851b725dc501",
+      "code": 16000,
+      "source": "independent",
+      "stream": null,
+      "points": [],
+      "planes": [
+        {
+          "start": 21536,
+          "body": 21557,
+          "variant": 0,
+          "linked": false,
+          "form": "shortHandle",
+          "end": 21575,
+          "slot": 0
+        }
+      ],
+      "cylinders": []
+    },
+    {
+      "file": "580d8676bc302e12213cc8f3fc2e7252dfe18f5466d85e7a3a2f3070ee442866",
+      "code": 11000,
+      "source": "independent",
+      "stream": null,
+      "points": [],
+      "planes": [
+        {
+          "start": 17455,
+          "body": 17476,
+          "variant": 0,
+          "linked": false,
+          "form": "shortHandle",
+          "end": 17494,
+          "slot": 0
+        }
+      ],
+      "cylinders": []
+    },
+    {
+      "file": "6118420f1c537040369a4fdfa39d81eda458a29ae5165444ac539b4871ebf0d7",
+      "code": 11000,
+      "source": "independent",
+      "stream": null,
+      "points": [],
+      "planes": [],
+      "cylinders": [
+        {
+          "start": 38140,
+          "variant": 0,
+          "sentinel": true,
+          "nextShort": true,
+          "nextTagOffset": 38174,
+          "body": 38164
+        }
+      ]
+    },
+    {
+      "file": "62f8cf07d285d7953781bcba5952fbe4fbc6af72d2ca99448fa64d5930e475c1",
+      "code": 9000,
+      "source": "independent",
+      "stream": null,
+      "points": [],
+      "planes": [
+        {
+          "start": 264788,
+          "body": 264809,
+          "variant": 0,
+          "linked": false,
+          "form": "shortHandle",
+          "end": 264827,
+          "slot": 0
+        }
+      ],
+      "cylinders": []
+    },
+    {
+      "file": "698f81f9a0a598cfd445307c9d026b778be615c217bce1ccaf2670f3af34f60b",
+      "code": 9000,
+      "source": "independent",
+      "stream": null,
+      "points": [],
+      "planes": [
+        {
+          "start": 44184,
+          "body": 44205,
+          "variant": 0,
+          "linked": false,
+          "form": "shortHandle",
+          "end": 44223,
+          "slot": 0
+        }
+      ],
+      "cylinders": []
+    },
+    {
+      "file": "6c5a963bf29d6da3b65922273bdff744ca022856fe58ee952aa95709c1c8ec6b",
+      "code": 5000,
+      "source": "independent",
+      "stream": null,
+      "points": [
+        {
+          "start": 13917,
+          "checked": true,
+          "body": 13941,
+          "name": "D1",
+          "scalar": 13971,
+          "scalarWidthAfterName": 14,
+          "quantity": 0.009635326159260833,
+          "namedWord": 83,
+          "point": 14014,
+          "pointSlot": 0,
+          "plane": 14022,
+          "shifted": [
+            false,
+            false
+          ]
+        }
+      ],
+      "planes": [
+        {
+          "start": 14022,
+          "body": 14043,
+          "variant": 1,
+          "linked": true,
+          "form": "tuple",
+          "end": 14059
+        }
+      ],
+      "cylinders": []
+    },
+    {
+      "file": "70dfdfe5ad62614a6d9c0b65de0e8fa5bea6c1d0805f94ab07345ec63a203a8b",
+      "code": 7000,
+      "source": "independent",
+      "stream": null,
+      "points": [
+        {
+          "start": 22811,
+          "checked": true,
+          "body": 22835,
+          "name": "D1",
+          "scalar": 22869,
+          "scalarWidthAfterName": 18,
+          "quantity": 0.008631931827322008,
+          "namedWord": 60,
+          "point": 22912,
+          "pointSlot": 0,
+          "plane": 22924,
+          "shifted": [
+            false,
+            false
+          ]
+        }
+      ],
+      "planes": [
+        {
+          "start": 22924,
+          "body": 22945,
+          "variant": 2,
+          "linked": true,
+          "form": "tuple",
+          "end": 22965
+        }
+      ],
+      "cylinders": []
+    },
+    {
+      "file": "71f5a8435ae93fb439dbed28932beb6d8f7987304b537307587c4b1558f4472b",
+      "code": 6000,
+      "source": "independent",
+      "stream": null,
+      "points": [
+        {
+          "start": 65057,
+          "checked": true,
+          "body": 65081,
+          "name": "D1",
+          "scalar": 65115,
+          "scalarWidthAfterName": 18,
+          "quantity": 0.022503892845772932,
+          "namedWord": 145,
+          "point": 65158,
+          "pointSlot": 0,
+          "plane": 65166,
+          "shifted": [
+            false,
+            false
+          ]
+        }
+      ],
+      "planes": [
+        {
+          "start": 65166,
+          "body": 65187,
+          "variant": 1,
+          "linked": true,
+          "form": "tuple",
+          "end": 65203
+        }
+      ],
+      "cylinders": []
+    },
+    {
+      "file": "75c4b3234b5805839642492f7b38c377fe00408e9fb590853090602ca5cef509",
+      "code": 11000,
+      "source": "independent",
+      "stream": null,
+      "points": [],
+      "planes": [
+        {
+          "start": 60207,
+          "body": 60228,
+          "variant": 0,
+          "linked": false,
+          "form": "shortHandle",
+          "end": 60246,
+          "slot": 0
+        }
+      ],
+      "cylinders": []
+    },
+    {
+      "file": "7bce29e7c9482b0187481bdb750795f989d65c43b47aa003c80991b8aad0e030",
+      "code": 4700,
+      "source": "independent",
+      "stream": null,
+      "points": [
+        {
+          "start": 44698,
+          "checked": true,
+          "body": 44722,
+          "name": "D1",
+          "scalar": 44752,
+          "scalarWidthAfterName": 14,
+          "quantity": 0.00577392255028826,
+          "namedWord": 221,
+          "point": 44795,
+          "pointSlot": 0,
+          "plane": 44803,
+          "shifted": [
+            false,
+            false
+          ]
+        }
+      ],
+      "planes": [
+        {
+          "start": 44803,
+          "body": 44824,
+          "variant": 1,
+          "linked": true,
+          "form": "tuple",
+          "end": 44840
+        }
+      ],
+      "cylinders": [
+        {
+          "start": 44999,
+          "variant": 0,
+          "sentinel": true,
+          "nextShort": false,
+          "nextTagOffset": 45029,
+          "body": 45023
+        }
+      ]
+    },
+    {
+      "file": "804a0b52ce3577f2c443227196a5f3a028c189576d4c0859a12deb9660a3a7d6",
+      "code": 8000,
+      "source": "independent",
+      "stream": null,
+      "points": [],
+      "planes": [
+        {
+          "start": 23885,
+          "body": 23906,
+          "variant": 0,
+          "linked": false,
+          "form": "shortHandle",
+          "end": 23924,
+          "slot": 0
+        }
+      ],
+      "cylinders": []
+    },
+    {
+      "file": "8167b17c4452afcd4f8006dbf58fcda86fb43185d4237e958a0d181c5f77a781",
+      "code": 11000,
+      "source": "independent",
+      "stream": null,
+      "points": [],
+      "planes": [
+        {
+          "start": 74686,
+          "body": 74707,
+          "variant": 0,
+          "linked": false,
+          "form": "shortHandle",
+          "end": 74725,
+          "slot": 0
+        }
+      ],
+      "cylinders": []
+    },
+    {
+      "file": "88bb2b2ed77b05d4c35e257887f57be4a4f3e6e652929ff13bf07132345615ee",
+      "code": 10000,
+      "source": "independent",
+      "stream": null,
+      "points": [],
+      "planes": [
+        {
+          "start": 19240,
+          "body": 19261,
+          "variant": 0,
+          "linked": false,
+          "form": "shortHandle",
+          "end": 19279,
+          "slot": 0
+        }
+      ],
+      "cylinders": []
+    },
+    {
+      "file": "90fa3a7089061ba9efe453d273cea88f909f9f6be7d97019f17aa99ff79b4d89",
+      "code": 11000,
+      "source": "independent",
+      "stream": null,
+      "points": [],
+      "planes": [
+        {
+          "start": 17523,
+          "body": 17544,
+          "variant": 0,
+          "linked": false,
+          "form": "shortHandle",
+          "end": 17562,
+          "slot": 0
+        }
+      ],
+      "cylinders": []
+    },
+    {
+      "file": "9a34118208edecd79df8fe37714c4b3ead8eb175b57ae63e758c94e7c658a612",
+      "code": 5000,
+      "source": "independent",
+      "stream": null,
+      "points": [],
+      "planes": [
+        {
+          "start": 184929,
+          "body": 184950,
+          "variant": 0,
+          "linked": false,
+          "form": "shortHandle",
+          "end": 184964,
+          "slot": 0
+        }
+      ],
+      "cylinders": []
+    },
+    {
+      "file": "9c3198d119c119bb163eb1516c6de40361e8fcd3c0b1aa075aadcd49e551a677",
+      "code": 9000,
+      "source": "independent",
+      "stream": null,
+      "points": [],
+      "planes": [
+        {
+          "start": 52269,
+          "body": 52290,
+          "variant": 0,
+          "linked": false,
+          "form": "shortHandle",
+          "end": 52308,
+          "slot": 0
+        }
+      ],
+      "cylinders": []
+    },
+    {
+      "file": "af23e3087b2adf741101b5c5bc4373746318dbf77de5220e95f7a5bfe7ab705e",
+      "code": 10000,
+      "source": "independent",
+      "stream": null,
+      "points": [],
+      "planes": [
+        {
+          "start": 37753,
+          "body": 37774,
+          "variant": 0,
+          "linked": false,
+          "form": "shortHandle",
+          "end": 37792,
+          "slot": 0
+        }
+      ],
+      "cylinders": []
+    },
+    {
+      "file": "c9aafd2e48725c3a0e7b8f7cd199403965ac03c4e247f8cd1f45b27b6fd76b4c",
+      "code": 13000,
+      "source": "independent",
+      "stream": null,
+      "points": [],
+      "planes": [
+        {
+          "start": 62648,
+          "body": 62669,
+          "variant": 0,
+          "linked": false,
+          "form": "shortHandle",
+          "end": 62687,
+          "slot": 0
+        }
+      ],
+      "cylinders": []
+    },
+    {
+      "file": "d0d61cde5ca6de6dea4b86c5d2ed56979a4b072034ef76e193af2d0bb7c0f43a",
+      "code": 16000,
+      "source": "original",
+      "stream": 10,
+      "points": [],
+      "planes": [
+        {
+          "start": 61796,
+          "body": 61817,
+          "variant": 0,
+          "linked": false,
+          "form": "unknown"
+        }
+      ],
+      "cylinders": []
+    },
+    {
+      "file": "e436d6d1726fd0e7fb7dcf589c0f35a50f0641f003e5895af815bf4ad1ca7890",
+      "code": 11000,
+      "source": "independent",
+      "stream": null,
+      "points": [
+        {
+          "start": 60772,
+          "checked": true,
+          "body": 60796,
+          "name": "D5",
+          "scalar": 60834,
+          "scalarWidthAfterName": 22,
+          "quantity": 0,
+          "namedWord": 134,
+          "point": 60877,
+          "pointSlot": 2,
+          "plane": 60889,
+          "shifted": [
+            false,
+            false
+          ]
+        }
+      ],
+      "planes": [
+        {
+          "start": 60889,
+          "body": 60910,
+          "variant": 0,
+          "linked": true,
+          "form": "tuple",
+          "end": 60930
+        }
+      ],
+      "cylinders": []
+    },
+    {
+      "file": "ebf07ede9bb99dc5338521dbb20bc2172037903e497c1529377af8b017ba9a4a",
+      "code": 10000,
+      "source": "independent",
+      "stream": null,
+      "points": [],
+      "planes": [
+        {
+          "start": 91098,
+          "body": 91119,
+          "variant": 0,
+          "linked": false,
+          "form": "shortHandle",
+          "end": 91137,
+          "slot": 0
+        }
+      ],
+      "cylinders": []
+    }
+  ]
+}
