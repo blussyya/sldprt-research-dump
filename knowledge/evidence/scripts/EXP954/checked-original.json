@@ -1,0 +1,632 @@
+[
+  {
+    "file": "0d68d32df4721e0f8c092a7ee104359aac8b69741e39835335baba46201799aa",
+    "code": 15000,
+    "stream": 9,
+    "position": 171851,
+    "zero": true,
+    "sharedClass": true,
+    "tag": 32889,
+    "doc": 2491,
+    "owner": 931,
+    "seed": 923,
+    "ownerWord": 1382384123,
+    "seedWord": 1382383747,
+    "ownerInNamedTree": true,
+    "seedInNamedTree": true,
+    "ownerInKeywords": true,
+    "seedInKeywords": true,
+    "ownerRoles": [
+      "Feature"
+    ],
+    "seedRoles": [
+      "Feature"
+    ],
+    "nearestNamedID": 893,
+    "nearestDistance": 1452,
+    "nearerTypedPattern": 1066,
+    "alternate-2": 0,
+    "alternate2": 0,
+    "alternate-4": 0,
+    "alternate4": 0,
+    "native": {
+      "states": 27,
+      "fail": [],
+      "counts": {
+        "patternBodyStates": 0,
+        "copyStates": 2,
+        "copyFaces": 16
+      },
+      "bySeed": [
+        [
+          919,
+          8,
+          8,
+          [
+            1
+          ],
+          [
+            1382384123
+          ],
+          [
+            1382383536
+          ]
+        ],
+        [
+          923,
+          8,
+          8,
+          [
+            1
+          ],
+          [
+            1382384123
+          ],
+          [
+            1382383747
+          ]
+        ]
+      ]
+    },
+    "links": [
+      {
+        "seed": 919,
+        "offsets": [
+          34,
+          102,
+          170,
+          250,
+          298,
+          346
+        ],
+        "initial": false
+      },
+      {
+        "seed": 923,
+        "offsets": [
+          18,
+          86,
+          154
+        ],
+        "initial": true
+      }
+    ]
+  },
+  {
+    "file": "4803f393c2928c7ea77815e6bda2b3feb954190fb1f4b2448858d1b890ce6101",
+    "code": 16000,
+    "stream": 9,
+    "position": 1493844,
+    "zero": true,
+    "sharedClass": true,
+    "tag": 32834,
+    "doc": 69,
+    "owner": 1487,
+    "seed": 1471,
+    "ownerWord": 1771015949,
+    "seedWord": 1771015861,
+    "ownerInNamedTree": true,
+    "seedInNamedTree": true,
+    "ownerInKeywords": true,
+    "seedInKeywords": true,
+    "ownerRoles": [
+      "Feature"
+    ],
+    "seedRoles": [
+      "Extrusion"
+    ],
+    "nearestNamedID": 1487,
+    "nearestDistance": 689,
+    "nearerTypedPattern": 1487,
+    "alternate-2": 0,
+    "alternate2": 0,
+    "alternate-4": 0,
+    "alternate4": 0,
+    "native": {
+      "states": 81,
+      "fail": [],
+      "counts": {
+        "patternBodyStates": 1,
+        "copyStates": 7,
+        "copyFaces": 120
+      },
+      "bySeed": [
+        [
+          1471,
+          1110,
+          150,
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          [
+            1771015949
+          ],
+          [
+            1771015861
+          ]
+        ]
+      ]
+    },
+    "links": [
+      {
+        "seed": 1471,
+        "offsets": [
+          18,
+          166,
+          214,
+          258,
+          302,
+          346,
+          390,
+          434
+        ],
+        "initial": true
+      }
+    ]
+  },
+  {
+    "file": "c613782bfd23016198567037c323ae95adf4b5f1fe8bfc4df20ea5392f201782",
+    "code": 18000,
+    "stream": 12,
+    "position": 4063,
+    "zero": true,
+    "sharedClass": true,
+    "tag": 32833,
+    "doc": 224,
+    "owner": 163,
+    "seed": 139,
+    "ownerWord": 1778501337,
+    "seedWord": 1778500870,
+    "ownerInNamedTree": true,
+    "seedInNamedTree": true,
+    "ownerInKeywords": true,
+    "seedInKeywords": true,
+    "ownerRoles": [
+      "Feature"
+    ],
+    "seedRoles": [
+      "Extrusion"
+    ],
+    "nearestNamedID": 230,
+    "nearestDistance": 697,
+    "nearerTypedPattern": null,
+    "alternate-2": 0,
+    "alternate2": 0,
+    "alternate-4": 0,
+    "alternate4": 0,
+    "native": {
+      "states": 11,
+      "fail": [],
+      "counts": {
+        "patternBodyStates": 2,
+        "copyStates": 2,
+        "copyFaces": 130
+      },
+      "bySeed": [
+        [
+          139,
+          260,
+          130,
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          [
+            1778501337
+          ],
+          [
+            1778500870
+          ]
+        ]
+      ]
+    },
+    "links": [
+      {
+        "seed": 139,
+        "offsets": [
+          18,
+          70,
+          122,
+          174,
+          226,
+          447,
+          499
+        ],
+        "initial": true
+      }
+    ]
+  },
+  {
+    "file": "c613782bfd23016198567037c323ae95adf4b5f1fe8bfc4df20ea5392f201782",
+    "code": 18000,
+    "stream": 18,
+    "position": 4063,
+    "zero": true,
+    "sharedClass": true,
+    "tag": 32833,
+    "doc": 222,
+    "owner": 163,
+    "seed": 139,
+    "ownerWord": 1778501337,
+    "seedWord": 1778500870,
+    "ownerInNamedTree": true,
+    "seedInNamedTree": true,
+    "ownerInKeywords": true,
+    "seedInKeywords": true,
+    "ownerRoles": [
+      "Feature"
+    ],
+    "seedRoles": [
+      "Extrusion"
+    ],
+    "nearestNamedID": 230,
+    "nearestDistance": 697,
+    "nearerTypedPattern": null,
+    "alternate-2": 0,
+    "alternate2": 0,
+    "alternate-4": 0,
+    "alternate4": 0,
+    "native": {
+      "states": 11,
+      "fail": [],
+      "counts": {
+        "patternBodyStates": 2,
+        "copyStates": 2,
+        "copyFaces": 104
+      },
+      "bySeed": [
+        [
+          139,
+          208,
+          104,
+          [
+            1,
+            2,
+            3,
+            4
+          ],
+          [
+            1778501337
+          ],
+          [
+            1778500870
+          ]
+        ]
+      ]
+    },
+    "links": [
+      {
+        "seed": 139,
+        "offsets": [
+          18,
+          70,
+          122,
+          174,
+          226,
+          447,
+          499
+        ],
+        "initial": true
+      }
+    ]
+  },
+  {
+    "file": "c613782bfd23016198567037c323ae95adf4b5f1fe8bfc4df20ea5392f201782",
+    "code": 18000,
+    "stream": 24,
+    "position": 4063,
+    "zero": true,
+    "sharedClass": true,
+    "tag": 32833,
+    "doc": 242,
+    "owner": 163,
+    "seed": 139,
+    "ownerWord": 1778501337,
+    "seedWord": 1778500870,
+    "ownerInNamedTree": true,
+    "seedInNamedTree": true,
+    "ownerInKeywords": true,
+    "seedInKeywords": true,
+    "ownerRoles": [
+      "Feature"
+    ],
+    "seedRoles": [
+      "Extrusion"
+    ],
+    "nearestNamedID": 230,
+    "nearestDistance": 697,
+    "nearerTypedPattern": null,
+    "alternate-2": 0,
+    "alternate2": 0,
+    "alternate-4": 0,
+    "alternate4": 0,
+    "native": {
+      "states": 15,
+      "fail": [],
+      "counts": {
+        "patternBodyStates": 6,
+        "copyStates": 6,
+        "copyFaces": 286
+      },
+      "bySeed": [
+        [
+          139,
+          1716,
+          286,
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          [
+            1778501337
+          ],
+          [
+            1778500870
+          ]
+        ]
+      ]
+    },
+    "links": [
+      {
+        "seed": 139,
+        "offsets": [
+          18,
+          70,
+          122,
+          174,
+          226,
+          447,
+          499
+        ],
+        "initial": true
+      }
+    ]
+  },
+  {
+    "file": "c613782bfd23016198567037c323ae95adf4b5f1fe8bfc4df20ea5392f201782",
+    "code": 18000,
+    "stream": 30,
+    "position": 4063,
+    "zero": true,
+    "sharedClass": true,
+    "tag": 32833,
+    "doc": 242,
+    "owner": 163,
+    "seed": 139,
+    "ownerWord": 1778501337,
+    "seedWord": 1778500870,
+    "ownerInNamedTree": true,
+    "seedInNamedTree": true,
+    "ownerInKeywords": true,
+    "seedInKeywords": true,
+    "ownerRoles": [
+      "Feature"
+    ],
+    "seedRoles": [
+      "Extrusion"
+    ],
+    "nearestNamedID": 230,
+    "nearestDistance": 697,
+    "nearerTypedPattern": null,
+    "alternate-2": 0,
+    "alternate2": 0,
+    "alternate-4": 0,
+    "alternate4": 0,
+    "native": {
+      "states": 16,
+      "fail": [],
+      "counts": {
+        "patternBodyStates": 6,
+        "copyStates": 6,
+        "copyFaces": 286
+      },
+      "bySeed": [
+        [
+          139,
+          1716,
+          286,
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          [
+            1778501337
+          ],
+          [
+            1778500870
+          ]
+        ]
+      ]
+    },
+    "links": [
+      {
+        "seed": 139,
+        "offsets": [
+          18,
+          70,
+          122,
+          174,
+          226,
+          447,
+          499
+        ],
+        "initial": true
+      }
+    ]
+  },
+  {
+    "file": "d753195d19e6f649876fa93d6caed5249a31ba5c9e0375f2d5cabfbee9a40aff",
+    "code": 15000,
+    "stream": 8,
+    "position": 67156,
+    "zero": true,
+    "sharedClass": true,
+    "tag": 33078,
+    "doc": 313,
+    "owner": 72,
+    "seed": 65,
+    "ownerWord": 1680109588,
+    "seedWord": 1680109536,
+    "ownerInNamedTree": true,
+    "seedInNamedTree": true,
+    "ownerInKeywords": true,
+    "seedInKeywords": true,
+    "ownerRoles": [
+      "Feature"
+    ],
+    "seedRoles": [
+      "Extrusion"
+    ],
+    "nearestNamedID": 81,
+    "nearestDistance": 381,
+    "nearerTypedPattern": 72,
+    "alternate-2": 0,
+    "alternate2": 0,
+    "alternate-4": 0,
+    "alternate4": 0,
+    "native": {
+      "states": 23,
+      "fail": [],
+      "counts": {
+        "patternBodyStates": 1,
+        "copyStates": 16,
+        "copyFaces": 10
+      },
+      "bySeed": [
+        [
+          65,
+          160,
+          10,
+          [
+            1,
+            2
+          ],
+          [
+            1680109588
+          ],
+          [
+            1680109536
+          ]
+        ]
+      ]
+    },
+    "links": [
+      {
+        "seed": 65,
+        "offsets": [
+          18,
+          282
+        ],
+        "initial": true
+      }
+    ]
+  },
+  {
+    "file": "daa6e9e989448bdb42a5a33c3a6f29fa1689fe733d92f3044727289c4e8be1bf",
+    "code": 19000,
+    "stream": 10,
+    "position": 77759,
+    "zero": true,
+    "sharedClass": true,
+    "tag": 33303,
+    "doc": 560,
+    "owner": 244,
+    "seed": 229,
+    "ownerWord": 1768683263,
+    "seedWord": 1768679946,
+    "ownerInNamedTree": true,
+    "seedInNamedTree": true,
+    "ownerInKeywords": true,
+    "seedInKeywords": true,
+    "ownerRoles": [
+      "Feature"
+    ],
+    "seedRoles": [
+      "Extrusion"
+    ],
+    "nearestNamedID": 349,
+    "nearestDistance": 3129,
+    "nearerTypedPattern": 244,
+    "alternate-2": 0,
+    "alternate2": 0,
+    "alternate-4": 0,
+    "alternate4": 0,
+    "native": {
+      "states": 10,
+      "fail": [],
+      "counts": {
+        "patternBodyStates": 1,
+        "copyStates": 6,
+        "copyFaces": 54
+      },
+      "bySeed": [
+        [
+          229,
+          162,
+          54,
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          [
+            1768683263
+          ],
+          [
+            1768679946
+          ]
+        ]
+      ]
+    },
+    "links": [
+      {
+        "seed": 229,
+        "offsets": [
+          18
+        ],
+        "initial": true
+      }
+    ]
+  }
+]
