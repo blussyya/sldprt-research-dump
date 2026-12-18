@@ -1,0 +1,504 @@
+{
+  "file": "0739c559259803a1fcaa83be72e5af51e634eb228517e153e2df73b5eb48c61b",
+  "owner": 914,
+  "out": [
+    {
+      "n": 5,
+      "role": 16,
+      "edge": 4170,
+      "type": "ellipse",
+      "trimmed": true,
+      "results": [
+        {
+          "face": 2991,
+          "centre": 1.939479807224432e-18,
+          "normal": 0,
+          "axis": 1.0053184182934491e-14,
+          "radius": 4.336808689942018e-19,
+          "innerRadius": 0.0012700000000000031,
+          "majorRadius": 0.0012848246676623273
+        },
+        {
+          "face": 3284,
+          "centre": 1.939479807224432e-18,
+          "normal": 0,
+          "axis": 1.0053184182934491e-14,
+          "radius": 4.336808689942018e-19,
+          "innerRadius": 0.0012700000000000031,
+          "majorRadius": 0.0012848246676623273
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "role": 16,
+      "edge": 4159,
+      "type": "ellipse",
+      "trimmed": false,
+      "results": [
+        {
+          "face": 3267,
+          "centre": 4.9065389333867974e-18,
+          "normal": 0,
+          "axis": 1.0053184182934496e-14,
+          "radius": 4.336808689942018e-19,
+          "innerRadius": 0.0012700000000000031,
+          "majorRadius": 0.0012848246676623273
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "role": 16,
+      "edge": 4158,
+      "type": "intersection",
+      "stock": [
+        2390
+      ],
+      "oldIndex": 1,
+      "opposite": 0,
+      "storedSurfaceError": 1.431146867680866e-17,
+      "sourceSurfaceError": 1.713039432527097e-17,
+      "widths": {
+        "3": 8
+      },
+      "uv": [
+        0,
+        0
+      ],
+      "maxParameterPositionError": [
+        0,
+        0
+      ],
+      "directionError": 0,
+      "tangentReversedError": 0,
+      "tangents": 0,
+      "missUV": [
+        0,
+        0
+      ],
+      "lastStoredScalarNonzero": 0,
+      "swappedParameterHits": 0,
+      "reversedTangentHits": 0
+    },
+    {
+      "n": 5,
+      "role": 16,
+      "edge": 4169,
+      "type": "intersection",
+      "stock": [
+        1208
+      ],
+      "oldIndex": 0,
+      "opposite": 8,
+      "storedSurfaceError": 5.637851296924623e-18,
+      "sourceSurfaceError": 1.1275702593849246e-17,
+      "widths": {
+        "11": 17
+      },
+      "uv": [
+        10,
+        3
+      ],
+      "maxParameterPositionError": [
+        1.717836144195444e-17,
+        1.4152887951938213e-17
+      ],
+      "directionError": 9.019463859535702e-16,
+      "tangentReversedError": 2.0000000000000004,
+      "tangents": 17,
+      "missUV": [
+        7,
+        14
+      ],
+      "lastStoredScalarNonzero": 16,
+      "swappedParameterHits": 0,
+      "reversedTangentHits": 0
+    },
+    {
+      "n": 5,
+      "role": 18,
+      "edge": 4164,
+      "type": "ellipse",
+      "trimmed": true,
+      "results": [
+        {
+          "face": 2991,
+          "centre": 1.4409695421113136e-17,
+          "normal": 0,
+          "axis": 1.0053184182934491e-14,
+          "radius": 6.505213034913027e-19,
+          "innerRadius": 0.0012699999999999962,
+          "majorRadius": 0.0012848246676623203
+        },
+        {
+          "face": 3284,
+          "centre": 1.4409695421113136e-17,
+          "normal": 0,
+          "axis": 1.0053184182934491e-14,
+          "radius": 6.505213034913027e-19,
+          "innerRadius": 0.0012699999999999962,
+          "majorRadius": 0.0012848246676623203
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "role": 18,
+      "edge": 4165,
+      "type": "intersection",
+      "stock": [
+        1208
+      ],
+      "oldIndex": 0,
+      "opposite": 9,
+      "storedSurfaceError": 6.071532165918825e-18,
+      "sourceSurfaceError": 1.929879867024198e-17,
+      "widths": {
+        "11": 20
+      },
+      "uv": [
+        9,
+        2
+      ],
+      "maxParameterPositionError": [
+        1.5515838457795457e-17,
+        2.6020852139652106e-18
+      ],
+      "directionError": 8.923997258773188e-16,
+      "tangentReversedError": 2.0000000000000004,
+      "tangents": 20,
+      "missUV": [
+        11,
+        18
+      ],
+      "lastStoredScalarNonzero": 19,
+      "swappedParameterHits": 0,
+      "reversedTangentHits": 0
+    },
+    {
+      "n": 5,
+      "role": 18,
+      "edge": 4154,
+      "type": "intersection",
+      "stock": [
+        2390
+      ],
+      "oldIndex": 1,
+      "opposite": 0,
+      "storedSurfaceError": 4.336808689942018e-18,
+      "sourceSurfaceError": 1.6696713456276768e-17,
+      "widths": {
+        "3": 8
+      },
+      "uv": [
+        0,
+        0
+      ],
+      "maxParameterPositionError": [
+        0,
+        0
+      ],
+      "directionError": 0,
+      "tangentReversedError": 0,
+      "tangents": 0,
+      "missUV": [
+        0,
+        0
+      ],
+      "lastStoredScalarNonzero": 0,
+      "swappedParameterHits": 0,
+      "reversedTangentHits": 0
+    },
+    {
+      "n": 5,
+      "role": 18,
+      "edge": 4153,
+      "type": "ellipse",
+      "trimmed": false,
+      "results": [
+        {
+          "face": 3267,
+          "centre": 1.471961680016039e-17,
+          "normal": 0,
+          "axis": 1.0053184182934496e-14,
+          "radius": 6.505213034913027e-19,
+          "innerRadius": 0.0012699999999999962,
+          "majorRadius": 0.0012848246676623203
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "role": 16,
+      "edge": 4390,
+      "type": "intersection",
+      "stock": [
+        1208
+      ],
+      "oldIndex": 0,
+      "opposite": 0,
+      "storedSurfaceError": 9.324138683375338e-18,
+      "sourceSurfaceError": 4.401860820291148e-17,
+      "widths": {
+        "11": 11
+      },
+      "uv": [
+        11,
+        3
+      ],
+      "maxParameterPositionError": [
+        1.0152208857194486e-17,
+        6.938893903907228e-18
+      ],
+      "directionError": 8.989550626504553e-16,
+      "tangentReversedError": 2,
+      "tangents": 11,
+      "missUV": [
+        0,
+        8
+      ],
+      "lastStoredScalarNonzero": 10,
+      "swappedParameterHits": 0,
+      "reversedTangentHits": 0
+    },
+    {
+      "n": 6,
+      "role": 16,
+      "edge": 4382,
+      "type": "intersection",
+      "stock": [
+        2390
+      ],
+      "oldIndex": 1,
+      "opposite": 0,
+      "storedSurfaceError": 3.2959746043559335e-17,
+      "sourceSurfaceError": 4.141652298894627e-17,
+      "widths": {
+        "3": 11
+      },
+      "uv": [
+        0,
+        0
+      ],
+      "maxParameterPositionError": [
+        0,
+        0
+      ],
+      "directionError": 0,
+      "tangentReversedError": 0,
+      "tangents": 0,
+      "missUV": [
+        0,
+        0
+      ],
+      "lastStoredScalarNonzero": 0,
+      "swappedParameterHits": 0,
+      "reversedTangentHits": 0
+    },
+    {
+      "n": 6,
+      "role": 18,
+      "edge": 4386,
+      "type": "intersection",
+      "stock": [
+        1208
+      ],
+      "oldIndex": 0,
+      "opposite": 0,
+      "storedSurfaceError": 1.1058862159352145e-17,
+      "sourceSurfaceError": 6.114900252818245e-17,
+      "widths": {
+        "11": 11
+      },
+      "uv": [
+        11,
+        3
+      ],
+      "maxParameterPositionError": [
+        1.5899003276961254e-17,
+        1.4821483875836085e-17
+      ],
+      "directionError": 8.908860867319726e-16,
+      "tangentReversedError": 2,
+      "tangents": 11,
+      "missUV": [
+        0,
+        8
+      ],
+      "lastStoredScalarNonzero": 10,
+      "swappedParameterHits": 0,
+      "reversedTangentHits": 0
+    },
+    {
+      "n": 6,
+      "role": 18,
+      "edge": 4378,
+      "type": "intersection",
+      "stock": [
+        2390
+      ],
+      "oldIndex": 1,
+      "opposite": 0,
+      "storedSurfaceError": 2.2551405187698492e-17,
+      "sourceSurfaceError": 5.160802341031001e-17,
+      "widths": {
+        "3": 11
+      },
+      "uv": [
+        0,
+        0
+      ],
+      "maxParameterPositionError": [
+        0,
+        0
+      ],
+      "directionError": 0,
+      "tangentReversedError": 0,
+      "tangents": 0,
+      "missUV": [
+        0,
+        0
+      ],
+      "lastStoredScalarNonzero": 0,
+      "swappedParameterHits": 0,
+      "reversedTangentHits": 0
+    },
+    {
+      "n": 7,
+      "role": 16,
+      "edge": 4547,
+      "type": "intersection",
+      "stock": [
+        1208
+      ],
+      "oldIndex": 0,
+      "opposite": 9,
+      "storedSurfaceError": 1.0408340855860843e-17,
+      "sourceSurfaceError": 8.825405684032006e-17,
+      "widths": {
+        "11": 20
+      },
+      "uv": [
+        11,
+        2
+      ],
+      "maxParameterPositionError": [
+        1.570858918313846e-17,
+        8.673617379884035e-18
+      ],
+      "directionError": 8.81259713602611e-16,
+      "tangentReversedError": 2,
+      "tangents": 20,
+      "missUV": [
+        9,
+        18
+      ],
+      "lastStoredScalarNonzero": 19,
+      "swappedParameterHits": 0,
+      "reversedTangentHits": 0
+    },
+    {
+      "n": 7,
+      "role": 16,
+      "edge": 4539,
+      "type": "intersection",
+      "stock": [
+        2390
+      ],
+      "oldIndex": 1,
+      "opposite": 0,
+      "storedSurfaceError": 1.5612511283791264e-17,
+      "sourceSurfaceError": 9.215718466126788e-17,
+      "widths": {
+        "3": 11
+      },
+      "uv": [
+        0,
+        0
+      ],
+      "maxParameterPositionError": [
+        0,
+        0
+      ],
+      "directionError": 0,
+      "tangentReversedError": 0,
+      "tangents": 0,
+      "missUV": [
+        0,
+        0
+      ],
+      "lastStoredScalarNonzero": 0,
+      "swappedParameterHits": 0,
+      "reversedTangentHits": 0
+    },
+    {
+      "n": 7,
+      "role": 18,
+      "edge": 4543,
+      "type": "intersection",
+      "stock": [
+        1208
+      ],
+      "oldIndex": 0,
+      "opposite": 9,
+      "storedSurfaceError": 6.938893903907228e-18,
+      "sourceSurfaceError": 6.331740687315346e-17,
+      "widths": {
+        "11": 20
+      },
+      "uv": [
+        10,
+        2
+      ],
+      "maxParameterPositionError": [
+        1.7690777709386487e-17,
+        5.204170427930421e-18
+      ],
+      "directionError": 8.882255538223587e-16,
+      "tangentReversedError": 2,
+      "tangents": 20,
+      "missUV": [
+        10,
+        18
+      ],
+      "lastStoredScalarNonzero": 19,
+      "swappedParameterHits": 0,
+      "reversedTangentHits": 0
+    },
+    {
+      "n": 7,
+      "role": 18,
+      "edge": 4535,
+      "type": "intersection",
+      "stock": [
+        2390
+      ],
+      "oldIndex": 1,
+      "opposite": 0,
+      "storedSurfaceError": 2.949029909160572e-17,
+      "sourceSurfaceError": 6.657001339060997e-17,
+      "widths": {
+        "3": 11
+      },
+      "uv": [
+        0,
+        0
+      ],
+      "maxParameterPositionError": [
+        0,
+        0
+      ],
+      "directionError": 0,
+      "tangentReversedError": 0,
+      "tangents": 0,
+      "missUV": [
+        0,
+        0
+      ],
+      "lastStoredScalarNonzero": 0,
+      "swappedParameterHits": 0,
+      "reversedTangentHits": 0
+    }
+  ]
+}
