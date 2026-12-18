@@ -1,0 +1,46 @@
+{
+  "byLabel": {
+    "legacy.baseFlangeDepthMetres": 32,
+    "legacy.flangeSourceSketchHandle": 56,
+    "legacy.flangeSourceSketchHandleGroup": 48,
+    "legacy.sheetmetalComponentAtom": 8,
+    "legacy.sheetmetalComponentBends": 16,
+    "legacy.sheetmetalComponentProfile": 4
+  },
+  "conflicts": {
+    "788": {
+      "copiedNamingLink.featureId": 8,
+      "copiedNamingLink.otherConfigDocumentRef": 2,
+      "copiedNamingLink.owningConfigDocumentRef": 2,
+      "copiedNamingLink.shortTag": 4,
+      "external.marker": 32,
+      "external.versionWord": 16,
+      "refPlanePose.rotationMatrix": 144,
+      "sketch.object": 8,
+      "sketch.pointData": 128,
+      "sketchChain.orderedPNumbers": 24
+    }
+  },
+  "deltaSHA256": "569f2885fdd3bb09251c457961bba99defc0bcc550aabd2197c4ee3f14fbefd2",
+  "expandedExplicitUnknown": 179266,
+  "extractedExplicitUnknown": 12759837,
+  "newExtractedBytes": 164,
+  "refinedByLabel": {
+    "legacy.baseFlangeDepthMetres": 32
+  },
+  "refinedExtractedBytes": 32,
+  "remainingBytes": {
+    "expanded": 13994,
+    "extracted": 13091342
+  },
+  "remainingCMgr": 634859,
+  "remainingDisplayLists": 763357,
+  "remainingDownstreamIdData": 0,
+  "remainingExpanded": {
+    "DisplayLists__ZLB": 5338,
+    "DisplayLists__Zip": 410,
+    "VisualStates__ZLB": 8246
+  },
+  "remainingResolvedFeatures": 6437418,
+  "remainingVisualStates": 641423
+}
