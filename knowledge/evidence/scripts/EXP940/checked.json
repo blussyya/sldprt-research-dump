@@ -1,0 +1,1318 @@
+{
+  "file": "0739c559259803a1fcaa83be72e5af51e634eb228517e153e2df73b5eb48c61b",
+  "owner": 914,
+  "atom": 130,
+  "state": 10773,
+  "prior": 10780,
+  "sketch": 909,
+  "profileWord": 973327,
+  "planeWord": 896086,
+  "planeID": 876,
+  "lineLabels": [
+    9,
+    11,
+    14
+  ],
+  "arcLabels": [
+    7,
+    9,
+    10
+  ],
+  "lineSlots": [
+    1,
+    0
+  ],
+  "arcSlots": [
+    0,
+    4,
+    2
+  ],
+  "step": 0.00635,
+  "pathLineLength": 0.029336108462101263,
+  "pathArcRadius": 0.015875,
+  "fullArcAngle": 1.0821041362364863,
+  "seedRadius": 0.0012700000000000031,
+  "out": [
+    {
+      "ordinal": 1,
+      "angle": 0,
+      "tangentCorrection": 0,
+      "faces": [
+        {
+          "seed": 3328,
+          "face": 3523,
+          "type": "cylinder",
+          "role": 18,
+          "fit": {
+            "direction": 0,
+            "flip": false,
+            "dist": 0,
+            "radiusError": 0
+          },
+          "uncorrected": {
+            "direction": 0,
+            "flip": false,
+            "dist": 0,
+            "radiusError": 0
+          },
+          "reversed": {
+            "direction": 0,
+            "flip": false,
+            "dist": 0,
+            "radiusError": 0
+          },
+          "wrongRadius": {
+            "direction": 0,
+            "flip": false,
+            "dist": 0,
+            "radiusError": 0
+          },
+          "opposite": {
+            "direction": 0,
+            "flip": false,
+            "dist": 0,
+            "radiusError": 0
+          },
+          "otherShift": {
+            "direction": 0,
+            "flip": false,
+            "dist": 0,
+            "radiusError": 0
+          },
+          "vertices": 1.3985787785349405e-17,
+          "otherShiftVertices": 1.3985787785349405e-17
+        },
+        {
+          "seed": 3332,
+          "face": 3527,
+          "type": "plane",
+          "role": 17,
+          "fit": {
+            "direction": 0,
+            "flip": false,
+            "dist": 0,
+            "radiusError": 0
+          },
+          "uncorrected": {
+            "direction": 0,
+            "flip": false,
+            "dist": 0,
+            "radiusError": 0
+          },
+          "reversed": {
+            "direction": 0,
+            "flip": false,
+            "dist": 0,
+            "radiusError": 0
+          },
+          "wrongRadius": {
+            "direction": 0,
+            "flip": false,
+            "dist": 0,
+            "radiusError": 0
+          },
+          "opposite": {
+            "direction": 0,
+            "flip": false,
+            "dist": 0,
+            "radiusError": 0
+          },
+          "otherShift": {
+            "direction": 0,
+            "flip": false,
+            "dist": 0,
+            "radiusError": 0
+          },
+          "vertices": 1.3985787785349405e-17,
+          "otherShiftVertices": 1.3985787785349405e-17
+        },
+        {
+          "seed": 3336,
+          "face": 3531,
+          "type": "cylinder",
+          "role": 16,
+          "fit": {
+            "direction": 0,
+            "flip": false,
+            "dist": 0,
+            "radiusError": 0
+          },
+          "uncorrected": {
+            "direction": 0,
+            "flip": false,
+            "dist": 0,
+            "radiusError": 0
+          },
+          "reversed": {
+            "direction": 0,
+            "flip": false,
+            "dist": 0,
+            "radiusError": 0
+          },
+          "wrongRadius": {
+            "direction": 0,
+            "flip": false,
+            "dist": 0,
+            "radiusError": 0
+          },
+          "opposite": {
+            "direction": 0,
+            "flip": false,
+            "dist": 0,
+            "radiusError": 0
+          },
+          "otherShift": {
+            "direction": 0,
+            "flip": false,
+            "dist": 0,
+            "radiusError": 0
+          },
+          "vertices": 2.0906836666740363e-17,
+          "otherShiftVertices": 2.0906836666740363e-17
+        },
+        {
+          "seed": 3340,
+          "face": 3535,
+          "type": "plane",
+          "role": 3,
+          "fit": {
+            "direction": 0,
+            "flip": false,
+            "dist": 0,
+            "radiusError": 0
+          },
+          "uncorrected": {
+            "direction": 0,
+            "flip": false,
+            "dist": 0,
+            "radiusError": 0
+          },
+          "reversed": {
+            "direction": 0,
+            "flip": false,
+            "dist": 0,
+            "radiusError": 0
+          },
+          "wrongRadius": {
+            "direction": 0,
+            "flip": false,
+            "dist": 0,
+            "radiusError": 0
+          },
+          "opposite": {
+            "direction": 0,
+            "flip": false,
+            "dist": 0,
+            "radiusError": 0
+          },
+          "otherShift": {
+            "direction": 0,
+            "flip": false,
+            "dist": 0,
+            "radiusError": 0
+          },
+          "vertices": 2.0906836666740363e-17,
+          "otherShiftVertices": 2.0906836666740363e-17
+        }
+      ]
+    },
+    {
+      "ordinal": 2,
+      "angle": 0,
+      "tangentCorrection": 0,
+      "faces": [
+        {
+          "seed": 3328,
+          "face": 3680,
+          "type": "cylinder",
+          "role": 18,
+          "fit": {
+            "direction": 0,
+            "flip": false,
+            "dist": 1.3778522370102826e-17,
+            "radiusError": 0
+          },
+          "uncorrected": {
+            "direction": 0,
+            "flip": false,
+            "dist": 1.3778522370102826e-17,
+            "radiusError": 0
+          },
+          "reversed": {
+            "direction": 0,
+            "flip": false,
+            "dist": 1.3778522370102826e-17,
+            "radiusError": 0
+          },
+          "wrongRadius": {
+            "direction": 0,
+            "flip": false,
+            "dist": 1.3778522370102826e-17,
+            "radiusError": 0
+          },
+          "opposite": {
+            "direction": 0,
+            "flip": false,
+            "dist": 1.3778522370102826e-17,
+            "radiusError": 0
+          },
+          "otherShift": {
+            "direction": 0,
+            "flip": false,
+            "dist": 1.3778522370102826e-17,
+            "radiusError": 0
+          },
+          "vertices": 2.797157557069881e-17,
+          "otherShiftVertices": 2.797157557069881e-17
+        },
+        {
+          "seed": 3332,
+          "face": 3684,
+          "type": "plane",
+          "role": 17,
+          "fit": {
+            "direction": 0,
+            "flip": false,
+            "dist": 1.3778522370102826e-17,
+            "radiusError": 0
+          },
+          "uncorrected": {
+            "direction": 0,
+            "flip": false,
+            "dist": 1.3778522370102826e-17,
+            "radiusError": 0
+          },
+          "reversed": {
+            "direction": 0,
+            "flip": false,
+            "dist": 1.3778522370102826e-17,
+            "radiusError": 0
+          },
+          "wrongRadius": {
+            "direction": 0,
+            "flip": false,
+            "dist": 1.3778522370102826e-17,
+            "radiusError": 0
+          },
+          "opposite": {
+            "direction": 0,
+            "flip": false,
+            "dist": 1.3778522370102826e-17,
+            "radiusError": 0
+          },
+          "otherShift": {
+            "direction": 0,
+            "flip": false,
+            "dist": 1.3778522370102826e-17,
+            "radiusError": 0
+          },
+          "vertices": 2.797157557069881e-17,
+          "otherShiftVertices": 2.797157557069881e-17
+        },
+        {
+          "seed": 3336,
+          "face": 3688,
+          "type": "cylinder",
+          "role": 16,
+          "fit": {
+            "direction": 0,
+            "flip": false,
+            "dist": 1.3778522370102826e-17,
+            "radiusError": 0
+          },
+          "uncorrected": {
+            "direction": 0,
+            "flip": false,
+            "dist": 1.3778522370102826e-17,
+            "radiusError": 0
+          },
+          "reversed": {
+            "direction": 0,
+            "flip": false,
+            "dist": 1.3778522370102826e-17,
+            "radiusError": 0
+          },
+          "wrongRadius": {
+            "direction": 0,
+            "flip": false,
+            "dist": 1.3778522370102826e-17,
+            "radiusError": 0
+          },
+          "opposite": {
+            "direction": 0,
+            "flip": false,
+            "dist": 1.3778522370102826e-17,
+            "radiusError": 0
+          },
+          "otherShift": {
+            "direction": 0,
+            "flip": false,
+            "dist": 1.3778522370102826e-17,
+            "radiusError": 0
+          },
+          "vertices": 3.274218758650567e-17,
+          "otherShiftVertices": 3.274218758650567e-17
+        },
+        {
+          "seed": 3340,
+          "face": 3692,
+          "type": "plane",
+          "role": 3,
+          "fit": {
+            "direction": 9.865574965202886e-32,
+            "flip": false,
+            "dist": 1.3778522370102826e-17,
+            "radiusError": 0
+          },
+          "uncorrected": {
+            "direction": 9.865574965202886e-32,
+            "flip": false,
+            "dist": 1.3778522370102826e-17,
+            "radiusError": 0
+          },
+          "reversed": {
+            "direction": 9.865574965202886e-32,
+            "flip": false,
+            "dist": 1.3778522370102826e-17,
+            "radiusError": 0
+          },
+          "wrongRadius": {
+            "direction": 9.865574965202886e-32,
+            "flip": false,
+            "dist": 1.3778522370102826e-17,
+            "radiusError": 0
+          },
+          "opposite": {
+            "direction": 9.865574965202886e-32,
+            "flip": false,
+            "dist": 1.3778522370102826e-17,
+            "radiusError": 0
+          },
+          "otherShift": {
+            "direction": 9.865574965202886e-32,
+            "flip": false,
+            "dist": 1.3778522370102826e-17,
+            "radiusError": 0
+          },
+          "vertices": 3.274218758650567e-17,
+          "otherShiftVertices": 3.274218758650567e-17
+        }
+      ]
+    },
+    {
+      "ordinal": 3,
+      "angle": 0,
+      "tangentCorrection": 0,
+      "faces": [
+        {
+          "seed": 3328,
+          "face": 3837,
+          "type": "cylinder",
+          "role": 18,
+          "fit": {
+            "direction": 0,
+            "flip": false,
+            "dist": 9.081146434438783e-20,
+            "radiusError": 0
+          },
+          "uncorrected": {
+            "direction": 0,
+            "flip": false,
+            "dist": 9.081146434438783e-20,
+            "radiusError": 0
+          },
+          "reversed": {
+            "direction": 0,
+            "flip": false,
+            "dist": 9.081146434438783e-20,
+            "radiusError": 0
+          },
+          "wrongRadius": {
+            "direction": 0,
+            "flip": false,
+            "dist": 9.081146434438783e-20,
+            "radiusError": 0
+          },
+          "opposite": {
+            "direction": 0,
+            "flip": false,
+            "dist": 9.081146434438783e-20,
+            "radiusError": 0
+          },
+          "otherShift": {
+            "direction": 0,
+            "flip": false,
+            "dist": 9.081146434438783e-20,
+            "radiusError": 0
+          },
+          "vertices": 1.4821483875836085e-17,
+          "otherShiftVertices": 1.4821483875836085e-17
+        },
+        {
+          "seed": 3332,
+          "face": 3841,
+          "type": "plane",
+          "role": 17,
+          "fit": {
+            "direction": 0,
+            "flip": false,
+            "dist": 9.081146434438783e-20,
+            "radiusError": 0
+          },
+          "uncorrected": {
+            "direction": 0,
+            "flip": false,
+            "dist": 9.081146434438783e-20,
+            "radiusError": 0
+          },
+          "reversed": {
+            "direction": 0,
+            "flip": false,
+            "dist": 9.081146434438783e-20,
+            "radiusError": 0
+          },
+          "wrongRadius": {
+            "direction": 0,
+            "flip": false,
+            "dist": 9.081146434438783e-20,
+            "radiusError": 0
+          },
+          "opposite": {
+            "direction": 0,
+            "flip": false,
+            "dist": 9.081146434438783e-20,
+            "radiusError": 0
+          },
+          "otherShift": {
+            "direction": 0,
+            "flip": false,
+            "dist": 9.081146434438783e-20,
+            "radiusError": 0
+          },
+          "vertices": 1.4821483875836085e-17,
+          "otherShiftVertices": 1.4821483875836085e-17
+        },
+        {
+          "seed": 3336,
+          "face": 3845,
+          "type": "cylinder",
+          "role": 16,
+          "fit": {
+            "direction": 0,
+            "flip": false,
+            "dist": 9.081146434438783e-20,
+            "radiusError": 0
+          },
+          "uncorrected": {
+            "direction": 0,
+            "flip": false,
+            "dist": 9.081146434438783e-20,
+            "radiusError": 0
+          },
+          "reversed": {
+            "direction": 0,
+            "flip": false,
+            "dist": 9.081146434438783e-20,
+            "radiusError": 0
+          },
+          "wrongRadius": {
+            "direction": 0,
+            "flip": false,
+            "dist": 9.081146434438783e-20,
+            "radiusError": 0
+          },
+          "opposite": {
+            "direction": 0,
+            "flip": false,
+            "dist": 9.081146434438783e-20,
+            "radiusError": 0
+          },
+          "otherShift": {
+            "direction": 0,
+            "flip": false,
+            "dist": 9.081146434438783e-20,
+            "radiusError": 0
+          },
+          "vertices": 1.8460750856625458e-17,
+          "otherShiftVertices": 1.8460750856625458e-17
+        },
+        {
+          "seed": 3340,
+          "face": 3849,
+          "type": "plane",
+          "role": 3,
+          "fit": {
+            "direction": 3.0814879110195774e-33,
+            "flip": false,
+            "dist": 9.081146434438783e-20,
+            "radiusError": 0
+          },
+          "uncorrected": {
+            "direction": 3.0814879110195774e-33,
+            "flip": false,
+            "dist": 9.081146434438783e-20,
+            "radiusError": 0
+          },
+          "reversed": {
+            "direction": 3.0814879110195774e-33,
+            "flip": false,
+            "dist": 9.081146434438783e-20,
+            "radiusError": 0
+          },
+          "wrongRadius": {
+            "direction": 3.0814879110195774e-33,
+            "flip": false,
+            "dist": 9.081146434438783e-20,
+            "radiusError": 0
+          },
+          "opposite": {
+            "direction": 3.0814879110195774e-33,
+            "flip": false,
+            "dist": 9.081146434438783e-20,
+            "radiusError": 0
+          },
+          "otherShift": {
+            "direction": 3.0814879110195774e-33,
+            "flip": false,
+            "dist": 9.081146434438783e-20,
+            "radiusError": 0
+          },
+          "vertices": 1.8460750856625458e-17,
+          "otherShiftVertices": 1.8460750856625458e-17
+        }
+      ]
+    },
+    {
+      "ordinal": 4,
+      "angle": 0,
+      "tangentCorrection": 0,
+      "faces": [
+        {
+          "seed": 3328,
+          "face": 3994,
+          "type": "cylinder",
+          "role": 18,
+          "fit": {
+            "direction": 6.938893903907228e-18,
+            "flip": false,
+            "dist": 1.5135244057397968e-19,
+            "radiusError": 0
+          },
+          "uncorrected": {
+            "direction": 6.938893903907228e-18,
+            "flip": false,
+            "dist": 1.5135244057397968e-19,
+            "radiusError": 0
+          },
+          "reversed": {
+            "direction": 6.938893903907228e-18,
+            "flip": false,
+            "dist": 1.5135244057397968e-19,
+            "radiusError": 0
+          },
+          "wrongRadius": {
+            "direction": 6.938893903907228e-18,
+            "flip": false,
+            "dist": 1.5135244057397968e-19,
+            "radiusError": 0
+          },
+          "opposite": {
+            "direction": 6.938893903907228e-18,
+            "flip": false,
+            "dist": 1.5135244057397968e-19,
+            "radiusError": 0
+          },
+          "otherShift": {
+            "direction": 6.938893903907228e-18,
+            "flip": false,
+            "dist": 1.5135244057397968e-19,
+            "radiusError": 0
+          },
+          "vertices": 1.3877787807814457e-17,
+          "otherShiftVertices": 1.3877787807814457e-17
+        },
+        {
+          "seed": 3332,
+          "face": 3998,
+          "type": "plane",
+          "role": 17,
+          "fit": {
+            "direction": 6.938893903907228e-18,
+            "flip": false,
+            "dist": 1.5135244057397968e-19,
+            "radiusError": 0
+          },
+          "uncorrected": {
+            "direction": 6.938893903907228e-18,
+            "flip": false,
+            "dist": 1.5135244057397968e-19,
+            "radiusError": 0
+          },
+          "reversed": {
+            "direction": 6.938893903907228e-18,
+            "flip": false,
+            "dist": 1.5135244057397968e-19,
+            "radiusError": 0
+          },
+          "wrongRadius": {
+            "direction": 6.938893903907228e-18,
+            "flip": false,
+            "dist": 1.5135244057397968e-19,
+            "radiusError": 0
+          },
+          "opposite": {
+            "direction": 6.938893903907228e-18,
+            "flip": false,
+            "dist": 1.5135244057397968e-19,
+            "radiusError": 0
+          },
+          "otherShift": {
+            "direction": 6.938893903907228e-18,
+            "flip": false,
+            "dist": 1.5135244057397968e-19,
+            "radiusError": 0
+          },
+          "vertices": 1.3877787807814457e-17,
+          "otherShiftVertices": 1.3877787807814457e-17
+        },
+        {
+          "seed": 3336,
+          "face": 4002,
+          "type": "cylinder",
+          "role": 16,
+          "fit": {
+            "direction": 6.938893903907228e-18,
+            "flip": false,
+            "dist": 1.5135244057397968e-19,
+            "radiusError": 0
+          },
+          "uncorrected": {
+            "direction": 6.938893903907228e-18,
+            "flip": false,
+            "dist": 1.5135244057397968e-19,
+            "radiusError": 0
+          },
+          "reversed": {
+            "direction": 6.938893903907228e-18,
+            "flip": false,
+            "dist": 1.5135244057397968e-19,
+            "radiusError": 0
+          },
+          "wrongRadius": {
+            "direction": 6.938893903907228e-18,
+            "flip": false,
+            "dist": 1.5135244057397968e-19,
+            "radiusError": 0
+          },
+          "opposite": {
+            "direction": 6.938893903907228e-18,
+            "flip": false,
+            "dist": 1.5135244057397968e-19,
+            "radiusError": 0
+          },
+          "otherShift": {
+            "direction": 6.938893903907228e-18,
+            "flip": false,
+            "dist": 1.5135244057397968e-19,
+            "radiusError": 0
+          },
+          "vertices": 1.9645312551903404e-17,
+          "otherShiftVertices": 1.9645312551903404e-17
+        },
+        {
+          "seed": 3340,
+          "face": 4006,
+          "type": "plane",
+          "role": 3,
+          "fit": {
+            "direction": 6.938893903907228e-18,
+            "flip": false,
+            "dist": 1.5135244057397968e-19,
+            "radiusError": 0
+          },
+          "uncorrected": {
+            "direction": 6.938893903907228e-18,
+            "flip": false,
+            "dist": 1.5135244057397968e-19,
+            "radiusError": 0
+          },
+          "reversed": {
+            "direction": 6.938893903907228e-18,
+            "flip": false,
+            "dist": 1.5135244057397968e-19,
+            "radiusError": 0
+          },
+          "wrongRadius": {
+            "direction": 6.938893903907228e-18,
+            "flip": false,
+            "dist": 1.5135244057397968e-19,
+            "radiusError": 0
+          },
+          "opposite": {
+            "direction": 6.938893903907228e-18,
+            "flip": false,
+            "dist": 1.5135244057397968e-19,
+            "radiusError": 0
+          },
+          "otherShift": {
+            "direction": 6.938893903907228e-18,
+            "flip": false,
+            "dist": 1.5135244057397968e-19,
+            "radiusError": 0
+          },
+          "vertices": 1.9645312551903404e-17,
+          "otherShiftVertices": 1.9645312551903404e-17
+        }
+      ]
+    },
+    {
+      "ordinal": 5,
+      "angle": 0.152056159867637,
+      "tangentCorrection": 0.00001465361648559149,
+      "faces": [
+        {
+          "seed": 3328,
+          "face": 4218,
+          "type": "cylinder",
+          "role": 18,
+          "fit": {
+            "direction": 1.7274893949605312e-15,
+            "flip": false,
+            "dist": 1.7539542409596466e-17,
+            "radiusError": 0
+          },
+          "uncorrected": {
+            "direction": 1.7274893949605312e-15,
+            "flip": false,
+            "dist": 0.00001465361648559033,
+            "radiusError": 0
+          },
+          "reversed": {
+            "direction": 0.2994463458931592,
+            "flip": false,
+            "dist": 0.006929076479372609,
+            "radiusError": 0
+          },
+          "wrongRadius": {
+            "direction": 0.004642919497998582,
+            "flip": false,
+            "dist": 0.00010919464893391286,
+            "radiusError": 0
+          },
+          "opposite": {
+            "direction": 1.7274893949605312e-15,
+            "flip": false,
+            "dist": 0.000029307232971187923,
+            "radiusError": 0
+          },
+          "otherShift": {
+            "direction": 1.7274893949605312e-15,
+            "flip": false,
+            "dist": 1.567771071175816e-17,
+            "radiusError": 0
+          },
+          "vertices": 0.0009719259468448069,
+          "otherShiftVertices": 0.0009582382479521598
+        },
+        {
+          "seed": 3332,
+          "face": 4222,
+          "type": "plane",
+          "role": 17,
+          "fit": {
+            "direction": 1.269979418888469e-15,
+            "flip": false,
+            "dist": 6.7220534694101275e-18,
+            "radiusError": 0
+          },
+          "uncorrected": {
+            "direction": 1.269979418888469e-15,
+            "flip": false,
+            "dist": 0.00001465361648559098,
+            "radiusError": 0
+          },
+          "reversed": {
+            "direction": 0.2994463458931592,
+            "flip": false,
+            "dist": 0.0069873527902344894,
+            "radiusError": 0
+          },
+          "wrongRadius": {
+            "direction": 0.004642919497998582,
+            "flip": false,
+            "dist": 0.00010920833751311334,
+            "radiusError": 0
+          },
+          "opposite": {
+            "direction": 1.269979418888469e-15,
+            "flip": false,
+            "dist": 0.000029307232971188574,
+            "radiusError": 0
+          },
+          "otherShift": {
+            "direction": 1.269979418888469e-15,
+            "flip": false,
+            "dist": 6.505213034913027e-19,
+            "radiusError": 0
+          },
+          "vertices": 7.514559318604349e-9,
+          "otherShiftVertices": 0.0001923612628193836
+        },
+        {
+          "seed": 3336,
+          "face": 4226,
+          "type": "cylinder",
+          "role": 16,
+          "fit": {
+            "direction": 1.7274893949605312e-15,
+            "flip": false,
+            "dist": 1.611055959497744e-17,
+            "radiusError": 0
+          },
+          "uncorrected": {
+            "direction": 1.7274893949605312e-15,
+            "flip": false,
+            "dist": 0.000014653616485609628,
+            "radiusError": 0
+          },
+          "reversed": {
+            "direction": 0.2994463458931592,
+            "flip": false,
+            "dist": 0.006929076479372627,
+            "radiusError": 0
+          },
+          "wrongRadius": {
+            "direction": 0.004642919497998582,
+            "flip": false,
+            "dist": 0.00010919464893393237,
+            "radiusError": 0
+          },
+          "opposite": {
+            "direction": 1.7274893949605312e-15,
+            "flip": false,
+            "dist": 0.00002930723297120744,
+            "radiusError": 0
+          },
+          "otherShift": {
+            "direction": 1.7274893949605312e-15,
+            "flip": false,
+            "dist": 2.0890160728002334e-17,
+            "radiusError": 0
+          },
+          "vertices": 0.000971925946844836,
+          "otherShiftVertices": 0.0009582382479521919
+        },
+        {
+          "seed": 3340,
+          "face": 4255,
+          "type": "plane",
+          "role": 3,
+          "fit": {
+            "direction": 1.2342951733603783e-15,
+            "flip": true,
+            "dist": 1.0408340855860843e-17,
+            "radiusError": 0
+          },
+          "uncorrected": {
+            "direction": 1.2342951733603783e-15,
+            "flip": true,
+            "dist": 0.000014653616485588161,
+            "radiusError": 0
+          },
+          "reversed": {
+            "direction": 0.29944634589315916,
+            "flip": true,
+            "dist": 0.006870800168510725,
+            "radiusError": 0
+          },
+          "wrongRadius": {
+            "direction": 0.004642919497998527,
+            "flip": true,
+            "dist": 0.0001091809603546972,
+            "radiusError": 0
+          },
+          "opposite": {
+            "direction": 1.2342951733603783e-15,
+            "flip": true,
+            "dist": 0.000029307232971184996,
+            "radiusError": 0
+          },
+          "otherShift": {
+            "direction": 1.2342951733603783e-15,
+            "flip": true,
+            "dist": 5.204170427930421e-18,
+            "radiusError": 0
+          },
+          "vertices": 0.00022020404619740584,
+          "otherShiftVertices": 0.00002783602027496642
+        }
+      ]
+    },
+    {
+      "ordinal": 6,
+      "angle": 0.5520561598676367,
+      "tangentCorrection": 0.00018866104995019512,
+      "faces": [
+        {
+          "seed": 3328,
+          "face": 4417,
+          "type": "cylinder",
+          "role": 18,
+          "fit": {
+            "direction": 4.679077179751022e-15,
+            "flip": false,
+            "dist": 5.635321980706497e-17,
+            "radiusError": 0
+          },
+          "uncorrected": {
+            "direction": 4.679077179751022e-15,
+            "flip": false,
+            "dist": 0.00018866104995014614,
+            "radiusError": 0
+          },
+          "reversed": {
+            "direction": 0.8930651514153564,
+            "flip": false,
+            "dist": 0.02024217589838083,
+            "radiusError": 0
+          },
+          "wrongRadius": {
+            "direction": 0.016855878351301756,
+            "flip": false,
+            "dist": 0.00040419907754833066,
+            "radiusError": 0
+          },
+          "opposite": {
+            "direction": 4.679077179751022e-15,
+            "flip": false,
+            "dist": 0.0003773220999003374,
+            "radiusError": 0
+          },
+          "otherShift": {
+            "direction": 4.679077179751022e-15,
+            "flip": false,
+            "dist": 5.535618416672795e-17,
+            "radiusError": 0
+          },
+          "vertices": 0.00019481177553483012,
+          "otherShiftVertices": 0.0006649165141662212
+        },
+        {
+          "seed": 3332,
+          "face": 4421,
+          "type": "plane",
+          "role": 17,
+          "fit": {
+            "direction": 4.492760215405204e-15,
+            "flip": false,
+            "dist": 3.122502256758253e-17,
+            "radiusError": 0
+          },
+          "uncorrected": {
+            "direction": 4.492760215405204e-15,
+            "flip": false,
+            "dist": 0.00018866104995016002,
+            "radiusError": 0
+          },
+          "reversed": {
+            "direction": 0.8930651514153564,
+            "flip": false,
+            "dist": 0.020940768142640967,
+            "radiusError": 0
+          },
+          "wrongRadius": {
+            "direction": 0.016855878351301756,
+            "flip": false,
+            "dist": 0.00040437950696839767,
+            "radiusError": 0
+          },
+          "opposite": {
+            "direction": 4.492760215405204e-15,
+            "flip": false,
+            "dist": 0.00037732209990035126,
+            "radiusError": 0
+          },
+          "otherShift": {
+            "direction": 4.492760215405204e-15,
+            "flip": false,
+            "dist": 3.2959746043559335e-17,
+            "radiusError": 0
+          },
+          "vertices": 0.0000012456533130457147,
+          "otherShiftVertices": 0.0006649165141662212
+        },
+        {
+          "seed": 3336,
+          "face": 4425,
+          "type": "cylinder",
+          "role": 16,
+          "fit": {
+            "direction": 4.679077179751022e-15,
+            "flip": false,
+            "dist": 5.3734468372199243e-17,
+            "radiusError": 0
+          },
+          "uncorrected": {
+            "direction": 4.679077179751022e-15,
+            "flip": false,
+            "dist": 0.00018866104995023027,
+            "radiusError": 0
+          },
+          "reversed": {
+            "direction": 0.8930651514153564,
+            "flip": false,
+            "dist": 0.020242175898380912,
+            "radiusError": 0
+          },
+          "wrongRadius": {
+            "direction": 0.016855878351301756,
+            "flip": false,
+            "dist": 0.00040419907754841566,
+            "radiusError": 0
+          },
+          "opposite": {
+            "direction": 4.679077179751022e-15,
+            "flip": false,
+            "dist": 0.0003773220999004215,
+            "radiusError": 0
+          },
+          "otherShift": {
+            "direction": 4.679077179751022e-15,
+            "flip": false,
+            "dist": 4.972285939822514e-17,
+            "radiusError": 0
+          },
+          "vertices": 0.0001948117755348016,
+          "otherShiftVertices": 0.0006649165141662147
+        },
+        {
+          "seed": 3340,
+          "face": 4429,
+          "type": "plane",
+          "role": 3,
+          "fit": {
+            "direction": 4.492760215405204e-15,
+            "flip": false,
+            "dist": 4.423544863740858e-17,
+            "radiusError": 0
+          },
+          "uncorrected": {
+            "direction": 4.492760215405204e-15,
+            "flip": false,
+            "dist": 0.00018866104995014787,
+            "radiusError": 0
+          },
+          "reversed": {
+            "direction": 0.8930651514153564,
+            "flip": false,
+            "dist": 0.019543583654120684,
+            "radiusError": 0
+          },
+          "wrongRadius": {
+            "direction": 0.016855878351301756,
+            "flip": false,
+            "dist": 0.00040401864812825714,
+            "radiusError": 0
+          },
+          "opposite": {
+            "direction": 4.492760215405204e-15,
+            "flip": false,
+            "dist": 0.0003773220999003387,
+            "radiusError": 0
+          },
+          "otherShift": {
+            "direction": 4.492760215405204e-15,
+            "flip": false,
+            "dist": 4.597017211338539e-17,
+            "radiusError": 0
+          },
+          "vertices": 0.00019481177553483012,
+          "otherShiftVertices": 0.0004909366416449081
+        }
+      ]
+    },
+    {
+      "ordinal": 7,
+      "angle": 0.9520561598676367,
+      "tangentCorrection": 0.0005333881271405905,
+      "faces": [
+        {
+          "seed": 3328,
+          "face": 4574,
+          "type": "cylinder",
+          "role": 18,
+          "fit": {
+            "direction": 6.182894251670367e-15,
+            "flip": false,
+            "dist": 7.355356754923602e-17,
+            "radiusError": 0
+          },
+          "uncorrected": {
+            "direction": 6.182894251670367e-15,
+            "flip": false,
+            "dist": 0.0005333881271405356,
+            "radiusError": 0
+          },
+          "reversed": {
+            "direction": 0.9449626198572836,
+            "flip": true,
+            "dist": 0.02107024698950407,
+            "radiusError": 0
+          },
+          "wrongRadius": {
+            "direction": 0.02906632275252441,
+            "flip": false,
+            "dist": 0.0007076109329827119,
+            "radiusError": 0
+          },
+          "opposite": {
+            "direction": 6.182894251670367e-15,
+            "flip": false,
+            "dist": 0.0010667762542811272,
+            "radiusError": 0
+          },
+          "otherShift": {
+            "direction": 6.182894251670367e-15,
+            "flip": false,
+            "dist": 6.816362658487999e-17,
+            "radiusError": 0
+          },
+          "vertices": 0.00014161137320455549,
+          "otherShiftVertices": 0.001025591217260594
+        },
+        {
+          "seed": 3332,
+          "face": 4578,
+          "type": "plane",
+          "role": 17,
+          "fit": {
+            "direction": 8.902012446624433e-15,
+            "flip": false,
+            "dist": 7.37257477290143e-17,
+            "radiusError": 0
+          },
+          "uncorrected": {
+            "direction": 8.902012446624433e-15,
+            "flip": false,
+            "dist": 0.000533388127140517,
+            "radiusError": 0
+          },
+          "reversed": {
+            "direction": 0.9449626198572836,
+            "flip": true,
+            "dist": 0.022755763444248223,
+            "radiusError": 0
+          },
+          "wrongRadius": {
+            "direction": 0.02906632275252441,
+            "flip": false,
+            "dist": 0.0007081475268022747,
+            "radiusError": 0
+          },
+          "opposite": {
+            "direction": 8.902012446624433e-15,
+            "flip": false,
+            "dist": 0.0010667762542811085,
+            "radiusError": 0
+          },
+          "otherShift": {
+            "direction": 8.902012446624433e-15,
+            "flip": false,
+            "dist": 7.19910242530375e-17,
+            "radiusError": 0
+          },
+          "vertices": 0.000009959828253851979,
+          "otherShiftVertices": 0.001025591217260594
+        },
+        {
+          "seed": 3336,
+          "face": 4582,
+          "type": "cylinder",
+          "role": 16,
+          "fit": {
+            "direction": 6.182894251670367e-15,
+            "flip": false,
+            "dist": 1.0506935549699438e-16,
+            "radiusError": 0
+          },
+          "uncorrected": {
+            "direction": 6.182894251670367e-15,
+            "flip": false,
+            "dist": 0.0005333881271406822,
+            "radiusError": 0
+          },
+          "reversed": {
+            "direction": 0.9449626198572836,
+            "flip": true,
+            "dist": 0.021070246989504215,
+            "radiusError": 0
+          },
+          "wrongRadius": {
+            "direction": 0.02906632275252441,
+            "flip": false,
+            "dist": 0.0007076109329828594,
+            "radiusError": 0
+          },
+          "opposite": {
+            "direction": 6.182894251670367e-15,
+            "flip": false,
+            "dist": 0.0010667762542812737,
+            "radiusError": 0
+          },
+          "otherShift": {
+            "direction": 6.182894251670367e-15,
+            "flip": false,
+            "dist": 1.0291936174625414e-16,
+            "radiusError": 0
+          },
+          "vertices": 0.0001416113732045421,
+          "otherShiftVertices": 0.00102559121726059
+        },
+        {
+          "seed": 3340,
+          "face": 4586,
+          "type": "plane",
+          "role": 3,
+          "fit": {
+            "direction": 8.902012446624433e-15,
+            "flip": false,
+            "dist": 8.066464163292153e-17,
+            "radiusError": 0
+          },
+          "uncorrected": {
+            "direction": 8.902012446624433e-15,
+            "flip": false,
+            "dist": 0.0005333881271405105,
+            "radiusError": 0
+          },
+          "reversed": {
+            "direction": 0.9449626198572836,
+            "flip": true,
+            "dist": 0.019384730534759885,
+            "radiusError": 0
+          },
+          "wrongRadius": {
+            "direction": 0.02906632275252441,
+            "flip": false,
+            "dist": 0.0007070743391631253,
+            "radiusError": 0
+          },
+          "opposite": {
+            "direction": 8.902012446624433e-15,
+            "flip": false,
+            "dist": 0.001066776254281102,
+            "radiusError": 0
+          },
+          "otherShift": {
+            "direction": 8.902012446624433e-15,
+            "flip": false,
+            "dist": 7.892991815694472e-17,
+            "radiusError": 0
+          },
+          "vertices": 0.00014161137320455549,
+          "otherShiftVertices": 0.000907225210512718
+        }
+      ]
+    }
+  ]
+}
