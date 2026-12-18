@@ -1,0 +1,51 @@
+{
+  "byLabel": {
+    "pointParallelPlane.baseInverseOriginMetres": 24,
+    "pointParallelPlane.baseNormal": 24,
+    "pointParallelPlane.baseOriginMetres": 24,
+    "pointParallelPlane.basePlaneId": 4,
+    "pointParallelPlane.baseRotation": 72,
+    "pointParallelPlane.baseRotationPresent": 1,
+    "pointParallelPlane.baseUnitScale": 8,
+    "pointParallelPlane.planeDataDeclaration": 26,
+    "pointParallelPlane.pointHandleTag": 2,
+    "pointParallelPlane.pointRefDeclaration": 18,
+    "pointParallelPlane.pointWorldMetres": 24,
+    "pointParallelPlane.sourcePointSlot": 2,
+    "pointParallelPlane.sourceSketchId": 4,
+    "pointParallelPlane.sourceSketchInverseOriginCopyMetres": 24,
+    "pointParallelPlane.sourceSketchRotationCopy": 72,
+    "pointParallelPlane.targetInverseOriginMetres": 24,
+    "pointParallelPlane.targetNormal": 24,
+    "pointParallelPlane.targetOriginMetres": 24,
+    "pointParallelPlane.targetRotation": 72,
+    "pointParallelPlane.targetRotationPresent": 1,
+    "pointParallelPlane.targetUnitScale": 8
+  },
+  "conflicts": {
+    "828": {
+      "facePlanePose.rotationMatrix": 72,
+      "facePlanePose.translation": 24
+    }
+  },
+  "deltaSHA256": "1ee4bf437d7e27d3365b4330cde11f639d5d5825994595bf6c26d5e7ba171be6",
+  "expandedExplicitUnknown": 179266,
+  "extractedExplicitUnknown": 12888116,
+  "newExtractedBytes": 482,
+  "refinedByLabel": {},
+  "refinedExtractedBytes": 0,
+  "remainingBytes": {
+    "expanded": 13994,
+    "extracted": 12872605
+  },
+  "remainingCMgr": 634859,
+  "remainingDisplayLists": 763357,
+  "remainingDownstreamIdData": 0,
+  "remainingExpanded": {
+    "DisplayLists__ZLB": 5338,
+    "DisplayLists__Zip": 410,
+    "VisualStates__ZLB": 8246
+  },
+  "remainingResolvedFeatures": 6218681,
+  "remainingVisualStates": 641423
+}
