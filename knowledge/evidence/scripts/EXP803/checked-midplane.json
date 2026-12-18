@@ -1,0 +1,92 @@
+{
+  "arcSpans": [
+    [
+      1.168080485214,
+      4
+    ],
+    [
+      1.570796326795,
+      4
+    ],
+    [
+      3.14159265359,
+      4
+    ]
+  ],
+  "controls": [
+    {
+      "shift": 1e-06
+    },
+    {
+      "fulldepth": true
+    },
+    {
+      "flip": true
+    },
+    {
+      "flip_semicircle": true
+    },
+    {
+      "blind": true
+    },
+    {
+      "shift_depth": 1e-06
+    },
+    {
+      "drop_inner": true
+    }
+  ],
+  "fields": [
+    "5b4e6bab",
+    13000,
+    8,
+    37226,
+    37838,
+    38215,
+    3,
+    5674,
+    [
+      38346,
+      38382
+    ],
+    39436,
+    40075,
+    0.498
+  ],
+  "native": [
+    8,
+    0,
+    "final",
+    101,
+    30
+  ],
+  "result": {
+    "counts": {
+      "capFaces": 2,
+      "capLoops": 4,
+      "cylinderSides": 12,
+      "planeSides": 36
+    },
+    "maxErrorMetres": 7.37257477290143e-18
+  },
+  "step": [
+    "2ede7680427a4fa01cd11957a93a2b36eb6b6de9da1272f1057412877d4fdde6",
+    {
+      "capArcJoins": 6,
+      "cylinderSeams": 3,
+      "normalizedFaces": 50,
+      "rawFaces": 53,
+      "sideArcJoins": 6,
+      "splitCylinderSupports": 3
+    },
+    {
+      "counts": {
+        "capFaces": 2,
+        "capLoops": 4,
+        "cylinderSides": 12,
+        "planeSides": 36
+      },
+      "maxErrorMetres": 7.672597805774792e-18
+    }
+  ]
+}
