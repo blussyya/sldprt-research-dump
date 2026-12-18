@@ -1,0 +1,1051 @@
+{
+ "net": {
+  "bySaveCode": {
+   "6000": {
+    "countOneRows": 1,
+    "stopBeforeReferenceOrOther": 1
+   },
+   "7000": {
+    "copyTokenList": 12,
+    "countOneRows": 12,
+    "literalSideMatchesAfterTrim": 12,
+    "shiftedReadExact": 0,
+    "valueTextExact": 12,
+    "valueliteral": 3,
+    "valueshort": 9,
+    "wholeSide": 12
+   },
+   "9000": {
+    "copyTokenList": 1,
+    "countOneRows": 22,
+    "literalSideMatchesAfterTrim": 0,
+    "shiftedReadExact": 0,
+    "stopBeforeReferenceOrOther": 21,
+    "valueTextExact": 1,
+    "valueliteral": 1,
+    "wholeSide": 1
+   },
+   "10000": {
+    "countOneRows": 21,
+    "operatorTextExact": 1,
+    "operatorshort": 1,
+    "shiftedReadExact": 0,
+    "stopBeforeReferenceOrOther": 21
+   },
+   "11000": {
+    "countOneRows": 17,
+    "operatorTextExact": 1,
+    "operatorshort": 1,
+    "shiftedReadExact": 0,
+    "stopBeforeReferenceOrOther": 17,
+    "valueTextExact": 1,
+    "valueliteral": 1
+   },
+   "12000": {
+    "countOneRows": 1,
+    "stopBeforeReferenceOrOther": 1
+   },
+   "13000": {
+    "copyTokenList": 1,
+    "countOneRows": 5,
+    "literalSideMatchesAfterTrim": 0,
+    "shiftedReadExact": 0,
+    "stopBeforeReferenceOrOther": 4,
+    "valueTextExact": 1,
+    "valueliteral": 1,
+    "wholeSide": 1
+   },
+   "16000": {
+    "copyTokenList": 4,
+    "countOneRows": 4,
+    "literalSideMatchesAfterTrim": 4,
+    "shiftedReadExact": 0,
+    "valueTextExact": 4,
+    "valueliteral": 1,
+    "valueshort": 3,
+    "wholeSide": 4
+   }
+  },
+  "counts": {
+   "copyTokenList": 18,
+   "countOneRows": 83,
+   "literalSideMatchesAfterTrim": 16,
+   "operatorTextExact": 2,
+   "operatorshort": 2,
+   "shiftedReadExact": 0,
+   "stopBeforeReferenceOrOther": 65,
+   "streamsSharingValueAndOperatorShortTag": 0,
+   "streamsWithCompetingShortTags": 0,
+   "valueTextExact": 19,
+   "valueliteral": 7,
+   "valueshort": 12,
+   "wholeSide": 18
+  },
+  "followWords": [
+   [
+    "operator",
+    [
+     8,
+     0,
+     1,
+     3
+    ],
+    1
+   ],
+   [
+    "operator",
+    [
+     8,
+     2,
+     6,
+     2
+    ],
+    1
+   ],
+   [
+    "value",
+    [
+     8,
+     0,
+     1,
+     3
+    ],
+    7
+   ],
+   [
+    "value",
+    [
+     8,
+     3,
+     3,
+     3
+    ],
+    3
+   ],
+   [
+    "value",
+    [
+     8,
+     4,
+     4,
+     3
+    ],
+    9
+   ]
+  ],
+  "ranges": [
+   [
+    "05f2db1722dafa9ade700d63dc1046f98fcbb798451ffd068aec84353b7b92a0",
+    7000,
+    0,
+    7983,
+    [
+     [
+      8137,
+      8153,
+      8171,
+      8177,
+      "value",
+      "literal"
+     ],
+     [
+      8177,
+      8193,
+      8205,
+      "sideCopy"
+     ]
+    ]
+   ],
+   [
+    "05f2db1722dafa9ade700d63dc1046f98fcbb798451ffd068aec84353b7b92a0",
+    7000,
+    0,
+    8247,
+    [
+     [
+      8323,
+      8339,
+      8341,
+      8347,
+      "value",
+      "short"
+     ],
+     [
+      8347,
+      8363,
+      8375,
+      "sideCopy"
+     ]
+    ]
+   ],
+   [
+    "05f2db1722dafa9ade700d63dc1046f98fcbb798451ffd068aec84353b7b92a0",
+    7000,
+    0,
+    8417,
+    [
+     [
+      8493,
+      8509,
+      8511,
+      8517,
+      "value",
+      "short"
+     ],
+     [
+      8517,
+      8533,
+      8545,
+      "sideCopy"
+     ]
+    ]
+   ],
+   [
+    "05f2db1722dafa9ade700d63dc1046f98fcbb798451ffd068aec84353b7b92a0",
+    7000,
+    0,
+    8587,
+    [
+     [
+      8663,
+      8679,
+      8681,
+      8687,
+      "value",
+      "short"
+     ],
+     [
+      8687,
+      8703,
+      8715,
+      "sideCopy"
+     ]
+    ]
+   ],
+   [
+    "219ad47d57b85c44599c166c346148fd0846b62f2dda845f609a29ba032ff8f8",
+    7000,
+    0,
+    8659,
+    [
+     [
+      8821,
+      8837,
+      8855,
+      8869,
+      "value",
+      "literal"
+     ],
+     [
+      8869,
+      8885,
+      8905,
+      "sideCopy"
+     ]
+    ]
+   ],
+   [
+    "219ad47d57b85c44599c166c346148fd0846b62f2dda845f609a29ba032ff8f8",
+    7000,
+    0,
+    8947,
+    [
+     [
+      9033,
+      9049,
+      9051,
+      9067,
+      "value",
+      "short"
+     ],
+     [
+      9067,
+      9083,
+      9105,
+      "sideCopy"
+     ]
+    ]
+   ],
+   [
+    "219ad47d57b85c44599c166c346148fd0846b62f2dda845f609a29ba032ff8f8",
+    7000,
+    0,
+    9147,
+    [
+     [
+      9229,
+      9245,
+      9247,
+      9259,
+      "value",
+      "short"
+     ],
+     [
+      9259,
+      9275,
+      9293,
+      "sideCopy"
+     ]
+    ]
+   ],
+   [
+    "219ad47d57b85c44599c166c346148fd0846b62f2dda845f609a29ba032ff8f8",
+    7000,
+    0,
+    9335,
+    [
+     [
+      9421,
+      9437,
+      9439,
+      9455,
+      "value",
+      "short"
+     ],
+     [
+      9455,
+      9471,
+      9493,
+      "sideCopy"
+     ]
+    ]
+   ],
+   [
+    "5f50a7102dd8ec5f0e02181e4d4aef3a6e4008c5b4d9dd2218089ee9bba9b69c",
+    9000,
+    0,
+    135013,
+    [
+     [
+      135342,
+      135358,
+      135376,
+      135386,
+      "value",
+      "literal"
+     ],
+     [
+      135386,
+      135402,
+      135418,
+      "sideCopy"
+     ]
+    ]
+   ],
+   [
+    "691c128cc5e8b6aea8f993dfa0dc6a6e4034e7a5f4dbece266a52767cffae0de",
+    16000,
+    0,
+    12395,
+    [
+     [
+      12772,
+      12788,
+      12806,
+      12820,
+      "value",
+      "literal"
+     ],
+     [
+      12820,
+      12836,
+      12856,
+      "sideCopy"
+     ]
+    ]
+   ],
+   [
+    "691c128cc5e8b6aea8f993dfa0dc6a6e4034e7a5f4dbece266a52767cffae0de",
+    16000,
+    0,
+    12912,
+    [
+     [
+      13165,
+      13181,
+      13183,
+      13199,
+      "value",
+      "short"
+     ],
+     [
+      13199,
+      13215,
+      13237,
+      "sideCopy"
+     ]
+    ]
+   ],
+   [
+    "691c128cc5e8b6aea8f993dfa0dc6a6e4034e7a5f4dbece266a52767cffae0de",
+    16000,
+    0,
+    13293,
+    [
+     [
+      13542,
+      13558,
+      13560,
+      13572,
+      "value",
+      "short"
+     ],
+     [
+      13572,
+      13588,
+      13606,
+      "sideCopy"
+     ]
+    ]
+   ],
+   [
+    "691c128cc5e8b6aea8f993dfa0dc6a6e4034e7a5f4dbece266a52767cffae0de",
+    16000,
+    0,
+    13662,
+    [
+     [
+      13915,
+      13931,
+      13933,
+      13949,
+      "value",
+      "short"
+     ],
+     [
+      13949,
+      13965,
+      13987,
+      "sideCopy"
+     ]
+    ]
+   ],
+   [
+    "7263a35b47a69e71739c998a315ae2f06d9a4ba2be8fd7b95d812abd2d4f1f22",
+    11000,
+    0,
+    29813,
+    [
+     [
+      30415,
+      30431,
+      30449,
+      30461,
+      "value",
+      "literal"
+     ],
+     [
+      30461,
+      30477,
+      30479,
+      30485,
+      "operator",
+      "short"
+     ]
+    ]
+   ],
+   [
+    "7caa9d223681a97a51ef8a70392ec2f1cebace75fb5a76ea9a42fae1c39183a6",
+    13000,
+    0,
+    4871,
+    [
+     [
+      5258,
+      5274,
+      5292,
+      5298,
+      "value",
+      "literal"
+     ],
+     [
+      5298,
+      5314,
+      5326,
+      "sideCopy"
+     ]
+    ]
+   ],
+   [
+    "94da00f01cd5ecee956a63eb8b7e0864133c76f7c2672410f1a1dc56582b292f",
+    7000,
+    0,
+    6230,
+    [
+     [
+      6392,
+      6408,
+      6426,
+      6440,
+      "value",
+      "literal"
+     ],
+     [
+      6440,
+      6456,
+      6476,
+      "sideCopy"
+     ]
+    ]
+   ],
+   [
+    "94da00f01cd5ecee956a63eb8b7e0864133c76f7c2672410f1a1dc56582b292f",
+    7000,
+    0,
+    6518,
+    [
+     [
+      6604,
+      6620,
+      6622,
+      6638,
+      "value",
+      "short"
+     ],
+     [
+      6638,
+      6654,
+      6676,
+      "sideCopy"
+     ]
+    ]
+   ],
+   [
+    "94da00f01cd5ecee956a63eb8b7e0864133c76f7c2672410f1a1dc56582b292f",
+    7000,
+    0,
+    6718,
+    [
+     [
+      6800,
+      6816,
+      6818,
+      6830,
+      "value",
+      "short"
+     ],
+     [
+      6830,
+      6846,
+      6864,
+      "sideCopy"
+     ]
+    ]
+   ],
+   [
+    "94da00f01cd5ecee956a63eb8b7e0864133c76f7c2672410f1a1dc56582b292f",
+    7000,
+    0,
+    6906,
+    [
+     [
+      6992,
+      7008,
+      7010,
+      7026,
+      "value",
+      "short"
+     ],
+     [
+      7026,
+      7042,
+      7064,
+      "sideCopy"
+     ]
+    ]
+   ],
+   [
+    "b6dbc22a4b191d1b8cb8a1e276309bfcb23f14f26ec0db0abfad82eccb2c71ed",
+    10000,
+    1,
+    55401,
+    [
+     [
+      55717,
+      55733,
+      55735,
+      55741,
+      "operator",
+      "short"
+     ]
+    ]
+   ]
+  ]
+ },
+ "original": {
+  "bySaveCode": {
+   "1950": {},
+   "3400": {},
+   "10000": {
+    "countOneRows": 10,
+    "stopBeforeReferenceOrOther": 10
+   },
+   "12000": {
+    "copyTokenList": 9,
+    "countOneRows": 26,
+    "literalSideMatchesAfterTrim": 8,
+    "shiftedReadExact": 0,
+    "stopBeforeReferenceOrOther": 17,
+    "valueTextExact": 9,
+    "valueliteral": 2,
+    "valueshort": 7,
+    "wholeSide": 9
+   },
+   "15000": {
+    "countOneRows": 17,
+    "stopBeforeReferenceOrOther": 17
+   },
+   "17000": {
+    "copyTokenList": 1,
+    "countOneRows": 1,
+    "literalSideMatchesAfterTrim": 0,
+    "shiftedReadExact": 0,
+    "valueTextExact": 1,
+    "valueliteral": 1,
+    "wholeSide": 1
+   },
+   "18000": {
+    "copyTokenList": 5,
+    "countOneRows": 17,
+    "literalSideMatchesAfterTrim": 5,
+    "operatorTextExact": 2,
+    "operatorshort": 2,
+    "shiftedReadExact": 0,
+    "stopBeforeReferenceOrOther": 12,
+    "valueTextExact": 7,
+    "valueliteral": 2,
+    "valueshort": 5,
+    "wholeSide": 5
+   }
+  },
+  "counts": {
+   "copyTokenList": 15,
+   "countOneRows": 71,
+   "literalSideMatchesAfterTrim": 13,
+   "operatorTextExact": 2,
+   "operatorshort": 2,
+   "shiftedReadExact": 0,
+   "stopBeforeReferenceOrOther": 56,
+   "streamsSharingValueAndOperatorShortTag": 0,
+   "streamsWithCompetingShortTags": 0,
+   "valueTextExact": 17,
+   "valueliteral": 5,
+   "valueshort": 12,
+   "wholeSide": 15
+  },
+  "followWords": [
+   [
+    "operator",
+    [
+     8,
+     2,
+     5,
+     2
+    ],
+    1
+   ],
+   [
+    "operator",
+    [
+     8,
+     2,
+     7,
+     2
+    ],
+    1
+   ],
+   [
+    "value",
+    [
+     8,
+     0,
+     1,
+     3
+    ],
+    16
+   ],
+   [
+    "value",
+    [
+     8,
+     6,
+     7,
+     3
+    ],
+    1
+   ]
+  ],
+  "ranges": [
+   [
+    "096d0504e46564c2e68f28e6f20bfe8dac7276aadf31c2536af211f54ad720cf",
+    12000,
+    3,
+    3346,
+    [
+     [
+      3765,
+      3781,
+      3799,
+      3817,
+      "value",
+      "literal"
+     ],
+     [
+      3817,
+      3833,
+      3857,
+      "sideCopy"
+     ]
+    ]
+   ],
+   [
+    "096d0504e46564c2e68f28e6f20bfe8dac7276aadf31c2536af211f54ad720cf",
+    12000,
+    3,
+    3899,
+    [
+     [
+      4200,
+      4216,
+      4218,
+      4238,
+      "value",
+      "short"
+     ],
+     [
+      4238,
+      4254,
+      4280,
+      "sideCopy"
+     ]
+    ]
+   ],
+   [
+    "096d0504e46564c2e68f28e6f20bfe8dac7276aadf31c2536af211f54ad720cf",
+    12000,
+    3,
+    4322,
+    [
+     [
+      4663,
+      4679,
+      4681,
+      4699,
+      "value",
+      "short"
+     ],
+     [
+      4699,
+      4715,
+      4739,
+      "sideCopy"
+     ]
+    ]
+   ],
+   [
+    "096d0504e46564c2e68f28e6f20bfe8dac7276aadf31c2536af211f54ad720cf",
+    12000,
+    3,
+    4781,
+    [
+     [
+      5128,
+      5144,
+      5146,
+      5164,
+      "value",
+      "short"
+     ],
+     [
+      5164,
+      5180,
+      5204,
+      "sideCopy"
+     ]
+    ]
+   ],
+   [
+    "096d0504e46564c2e68f28e6f20bfe8dac7276aadf31c2536af211f54ad720cf",
+    12000,
+    3,
+    5246,
+    [
+     [
+      5575,
+      5591,
+      5593,
+      5607,
+      "value",
+      "short"
+     ],
+     [
+      5607,
+      5623,
+      5643,
+      "sideCopy"
+     ]
+    ]
+   ],
+   [
+    "096d0504e46564c2e68f28e6f20bfe8dac7276aadf31c2536af211f54ad720cf",
+    12000,
+    3,
+    5685,
+    [
+     [
+      5962,
+      5978,
+      5980,
+      5990,
+      "value",
+      "short"
+     ],
+     [
+      5990,
+      6006,
+      6022,
+      "sideCopy"
+     ]
+    ]
+   ],
+   [
+    "096d0504e46564c2e68f28e6f20bfe8dac7276aadf31c2536af211f54ad720cf",
+    12000,
+    3,
+    41147,
+    [
+     [
+      41470,
+      41486,
+      41488,
+      41502,
+      "value",
+      "short"
+     ],
+     [
+      41502,
+      41518,
+      41538,
+      "sideCopy"
+     ]
+    ]
+   ],
+   [
+    "09d353a9b1b0d5bca7ab5ffd6191badb4e517e20173708b3aa250fda8751509f",
+    17000,
+    5,
+    3714,
+    [
+     [
+      4093,
+      4109,
+      4127,
+      4135,
+      "value",
+      "literal"
+     ],
+     [
+      4135,
+      4151,
+      4165,
+      "sideCopy"
+     ]
+    ]
+   ],
+   [
+    "44afdb7c9818058f479fc805b900e8a39dbb9122a44209487fa8c066c9349811",
+    12000,
+    3,
+    3034,
+    [
+     [
+      3425,
+      3441,
+      3459,
+      3471,
+      "value",
+      "literal"
+     ],
+     [
+      3471,
+      3487,
+      3505,
+      "sideCopy"
+     ]
+    ]
+   ],
+   [
+    "44afdb7c9818058f479fc805b900e8a39dbb9122a44209487fa8c066c9349811",
+    12000,
+    3,
+    9727,
+    [
+     [
+      9992,
+      10008,
+      10010,
+      10020,
+      "value",
+      "short"
+     ],
+     [
+      10020,
+      10036,
+      10052,
+      "sideCopy"
+     ]
+    ]
+   ],
+   [
+    "51f01927dee8da9c693e59021d3369b29a463619c6c8e298c420298d9472388d",
+    18000,
+    5,
+    4426,
+    [
+     [
+      5207,
+      5223,
+      5241,
+      5251,
+      "value",
+      "literal"
+     ],
+     [
+      5251,
+      5267,
+      5269,
+      5275,
+      "operator",
+      "short"
+     ],
+     [
+      5275,
+      5291,
+      5293,
+      5299,
+      "value",
+      "short"
+     ],
+     [
+      5299,
+      5315,
+      5339,
+      "sideCopy"
+     ]
+    ]
+   ],
+   [
+    "51f01927dee8da9c693e59021d3369b29a463619c6c8e298c420298d9472388d",
+    18000,
+    5,
+    5395,
+    [
+     [
+      5786,
+      5802,
+      5804,
+      5814,
+      "value",
+      "short"
+     ],
+     [
+      5814,
+      5830,
+      5846,
+      "sideCopy"
+     ]
+    ]
+   ],
+   [
+    "51f01927dee8da9c693e59021d3369b29a463619c6c8e298c420298d9472388d",
+    18000,
+    5,
+    24653,
+    [
+     [
+      25006,
+      25022,
+      25024,
+      25034,
+      "value",
+      "short"
+     ],
+     [
+      25034,
+      25050,
+      25066,
+      "sideCopy"
+     ]
+    ]
+   ],
+   [
+    "f0b9a118ca105d6a430b5017210202017a93ea687e034472d683c9e784f4ffc0",
+    18000,
+    5,
+    9445,
+    [
+     [
+      9904,
+      9920,
+      9938,
+      9952,
+      "value",
+      "literal"
+     ],
+     [
+      9952,
+      9968,
+      9988,
+      "sideCopy"
+     ]
+    ]
+   ],
+   [
+    "f0b9a118ca105d6a430b5017210202017a93ea687e034472d683c9e784f4ffc0",
+    18000,
+    5,
+    14085,
+    [
+     [
+      14366,
+      14382,
+      14384,
+      14400,
+      "value",
+      "short"
+     ],
+     [
+      14400,
+      14416,
+      14438,
+      "sideCopy"
+     ]
+    ]
+   ],
+   [
+    "f0b9a118ca105d6a430b5017210202017a93ea687e034472d683c9e784f4ffc0",
+    18000,
+    5,
+    14480,
+    [
+     [
+      14755,
+      14771,
+      14773,
+      14787,
+      "value",
+      "short"
+     ],
+     [
+      14787,
+      14803,
+      14805,
+      14811,
+      "operator",
+      "short"
+     ]
+    ]
+   ]
+  ]
+ }
+}
