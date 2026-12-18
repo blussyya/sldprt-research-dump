@@ -1,0 +1,918 @@
+{
+ "net": {
+  "bySaveCode": {
+   "12000": {
+    "exactIndexedThreadSet": 4,
+    "groups": 5,
+    "holeWizardOwners": 4,
+    "indexedThreadFeatures": 9,
+    "instance": 1,
+    "instanceGroups": 1,
+    "literal": 4,
+    "managers": 4,
+    "shiftedChildIsThread": 0,
+    "shiftedOwnerIsHoleWizard": 0,
+    "short": 4,
+    "slots": 9
+   },
+   "13000": {
+    "exactIndexedThreadSet": 7,
+    "groups": 11,
+    "holeWizardOwners": 10,
+    "indexedThreadFeatures": 22,
+    "instance": 1,
+    "instanceGroups": 1,
+    "literal": 7,
+    "managers": 7,
+    "shiftedChildIsThread": 0,
+    "shiftedOwnerIsHoleWizard": 0,
+    "short": 14,
+    "slots": 22
+   },
+   "14000": {
+    "exactIndexedThreadSet": 3,
+    "groups": 9,
+    "holeWizardOwners": 9,
+    "indexedThreadFeatures": 40,
+    "literal": 3,
+    "managers": 3,
+    "shiftedChildIsThread": 0,
+    "shiftedOwnerIsHoleWizard": 0,
+    "short": 37,
+    "slots": 40
+   }
+  },
+  "counts": {
+   "exactIndexedThreadSet": 14,
+   "groups": 25,
+   "holeWizardOwners": 23,
+   "indexedThreadFeatures": 71,
+   "instance": 2,
+   "instanceGroups": 2,
+   "literal": 14,
+   "managers": 14,
+   "shiftedChildIsThread": 0,
+   "shiftedOwnerIsHoleWizard": 0,
+   "short": 55,
+   "slots": 71
+  },
+  "records": [
+   {
+    "code": 13000,
+    "file": "0c95c13a97a56daea9aae3a86c93c2eafee7311084a9ebb8d67fcdf5097e245c",
+    "payloadStart": 26029,
+    "rows": [
+     {
+      "at": 4,
+      "count": 1,
+      "owner": 124,
+      "slots": [
+       {
+        "at": 12,
+        "feature": 127,
+        "featureAt": 41,
+        "type": "literal"
+       }
+      ]
+     },
+     {
+      "at": 225,
+      "count": 2,
+      "owner": 148,
+      "slots": [
+       {
+        "at": 233,
+        "feature": 151,
+        "featureAt": 235,
+        "type": "short"
+       },
+       {
+        "at": 411,
+        "feature": 154,
+        "featureAt": 413,
+        "type": "short"
+       }
+      ]
+     }
+    ],
+    "shortTag": 32926,
+    "stream": 0
+   },
+   {
+    "code": 14000,
+    "file": "0e58185ee1c5fb36aebf48cc139b0f461e80630602bffa8bd779499feba6644b",
+    "payloadStart": 29774,
+    "rows": [
+     {
+      "at": 4,
+      "count": 3,
+      "owner": 157,
+      "slots": [
+       {
+        "at": 12,
+        "feature": 160,
+        "featureAt": 41,
+        "type": "literal"
+       },
+       {
+        "at": 219,
+        "feature": 163,
+        "featureAt": 221,
+        "type": "short"
+       },
+       {
+        "at": 399,
+        "feature": 206,
+        "featureAt": 401,
+        "type": "short"
+       }
+      ]
+     },
+     {
+      "at": 579,
+      "count": 2,
+      "owner": 223,
+      "slots": [
+       {
+        "at": 587,
+        "feature": 226,
+        "featureAt": 589,
+        "type": "short"
+       },
+       {
+        "at": 771,
+        "feature": 229,
+        "featureAt": 773,
+        "type": "short"
+       }
+      ]
+     },
+     {
+      "at": 955,
+      "count": 4,
+      "owner": 303,
+      "slots": [
+       {
+        "at": 963,
+        "feature": 307,
+        "featureAt": 965,
+        "type": "short"
+       },
+       {
+        "at": 1151,
+        "feature": 310,
+        "featureAt": 1153,
+        "type": "short"
+       },
+       {
+        "at": 1339,
+        "feature": 313,
+        "featureAt": 1341,
+        "type": "short"
+       },
+       {
+        "at": 1527,
+        "feature": 316,
+        "featureAt": 1529,
+        "type": "short"
+       }
+      ]
+     }
+    ],
+    "shortTag": 32982,
+    "stream": 0
+   },
+   {
+    "code": 13000,
+    "file": "16365eced26b86424730163c091e8f018fc40a1777bcf08ef39d5c98e059161b",
+    "payloadStart": 25881,
+    "rows": [
+     {
+      "at": 4,
+      "count": 2,
+      "owner": 211,
+      "slots": [
+       {
+        "at": 12,
+        "feature": 214,
+        "featureAt": 41,
+        "type": "literal"
+       },
+       {
+        "at": 221,
+        "feature": 217,
+        "featureAt": 223,
+        "type": "short"
+       }
+      ]
+     }
+    ],
+    "shortTag": 32916,
+    "stream": 0
+   },
+   {
+    "code": 14000,
+    "file": "1f7cf2e0b4a5b9ced22cb1c7d4bd200db1dafb2e0878e3a66bd73d5ddc5c3131",
+    "payloadStart": 24887,
+    "rows": [
+     {
+      "at": 4,
+      "count": 1,
+      "owner": 90,
+      "slots": [
+       {
+        "at": 12,
+        "feature": 93,
+        "featureAt": 41,
+        "type": "literal"
+       }
+      ]
+     }
+    ],
+    "shortTag": null,
+    "stream": 0
+   },
+   {
+    "code": 12000,
+    "file": "200baff9907af29eb49a3f9443113c3d65a83b98760f48c5ec1f78b6f1dba164",
+    "payloadStart": 24732,
+    "rows": [
+     {
+      "at": 4,
+      "count": 1,
+      "owner": 127,
+      "slots": [
+       {
+        "at": 12,
+        "feature": 130,
+        "featureAt": 41,
+        "type": "literal"
+       }
+      ]
+     }
+    ],
+    "shortTag": null,
+    "stream": 0
+   },
+   {
+    "code": 13000,
+    "file": "4986c76513cafea6dd1c845331d559e9130f77ef5977ca49a182c4771328adf3",
+    "payloadStart": 25687,
+    "rows": [
+     {
+      "at": 4,
+      "count": 4,
+      "owner": 233,
+      "slots": [
+       {
+        "at": 12,
+        "feature": 236,
+        "featureAt": 41,
+        "type": "literal"
+       },
+       {
+        "at": 240,
+        "feature": 239,
+        "featureAt": 242,
+        "type": "short"
+       },
+       {
+        "at": 418,
+        "feature": 242,
+        "featureAt": 420,
+        "type": "short"
+       },
+       {
+        "at": 596,
+        "feature": 245,
+        "featureAt": 598,
+        "type": "short"
+       }
+      ]
+     }
+    ],
+    "shortTag": 32931,
+    "stream": 0
+   },
+   {
+    "code": 14000,
+    "file": "6662835c82c2662bc11ae02d1aceb8f6d7d0ee218d3fd8f177acbc710176d14a",
+    "payloadStart": 42685,
+    "rows": [
+     {
+      "at": 4,
+      "count": 4,
+      "owner": 159,
+      "slots": [
+       {
+        "at": 12,
+        "feature": 162,
+        "featureAt": 41,
+        "type": "literal"
+       },
+       {
+        "at": 223,
+        "feature": 165,
+        "featureAt": 225,
+        "type": "short"
+       },
+       {
+        "at": 407,
+        "feature": 168,
+        "featureAt": 409,
+        "type": "short"
+       },
+       {
+        "at": 591,
+        "feature": 171,
+        "featureAt": 593,
+        "type": "short"
+       }
+      ]
+     },
+     {
+      "at": 775,
+      "count": 8,
+      "owner": 178,
+      "slots": [
+       {
+        "at": 783,
+        "feature": 181,
+        "featureAt": 785,
+        "type": "short"
+       },
+       {
+        "at": 967,
+        "feature": 184,
+        "featureAt": 969,
+        "type": "short"
+       },
+       {
+        "at": 1151,
+        "feature": 187,
+        "featureAt": 1153,
+        "type": "short"
+       },
+       {
+        "at": 1335,
+        "feature": 190,
+        "featureAt": 1337,
+        "type": "short"
+       },
+       {
+        "at": 1519,
+        "feature": 218,
+        "featureAt": 1521,
+        "type": "short"
+       },
+       {
+        "at": 1703,
+        "feature": 221,
+        "featureAt": 1705,
+        "type": "short"
+       },
+       {
+        "at": 1887,
+        "feature": 224,
+        "featureAt": 1889,
+        "type": "short"
+       },
+       {
+        "at": 2071,
+        "feature": 227,
+        "featureAt": 2073,
+        "type": "short"
+       }
+      ]
+     },
+     {
+      "at": 2255,
+      "count": 6,
+      "owner": 197,
+      "slots": [
+       {
+        "at": 2263,
+        "feature": 200,
+        "featureAt": 2265,
+        "type": "short"
+       },
+       {
+        "at": 2447,
+        "feature": 203,
+        "featureAt": 2449,
+        "type": "short"
+       },
+       {
+        "at": 2631,
+        "feature": 206,
+        "featureAt": 2633,
+        "type": "short"
+       },
+       {
+        "at": 2815,
+        "feature": 209,
+        "featureAt": 2817,
+        "type": "short"
+       },
+       {
+        "at": 2999,
+        "feature": 212,
+        "featureAt": 3001,
+        "type": "short"
+       },
+       {
+        "at": 3183,
+        "feature": 215,
+        "featureAt": 3185,
+        "type": "short"
+       }
+      ]
+     },
+     {
+      "at": 3367,
+      "count": 4,
+      "owner": 235,
+      "slots": [
+       {
+        "at": 3375,
+        "feature": 238,
+        "featureAt": 3377,
+        "type": "short"
+       },
+       {
+        "at": 3559,
+        "feature": 241,
+        "featureAt": 3561,
+        "type": "short"
+       },
+       {
+        "at": 3743,
+        "feature": 244,
+        "featureAt": 3745,
+        "type": "short"
+       },
+       {
+        "at": 3927,
+        "feature": 247,
+        "featureAt": 3929,
+        "type": "short"
+       }
+      ]
+     },
+     {
+      "at": 4111,
+      "count": 8,
+      "owner": 407,
+      "slots": [
+       {
+        "at": 4119,
+        "feature": 410,
+        "featureAt": 4121,
+        "type": "short"
+       },
+       {
+        "at": 4303,
+        "feature": 413,
+        "featureAt": 4305,
+        "type": "short"
+       },
+       {
+        "at": 4487,
+        "feature": 416,
+        "featureAt": 4489,
+        "type": "short"
+       },
+       {
+        "at": 4671,
+        "feature": 419,
+        "featureAt": 4673,
+        "type": "short"
+       },
+       {
+        "at": 4855,
+        "feature": 422,
+        "featureAt": 4857,
+        "type": "short"
+       },
+       {
+        "at": 5039,
+        "feature": 425,
+        "featureAt": 5041,
+        "type": "short"
+       },
+       {
+        "at": 5223,
+        "feature": 428,
+        "featureAt": 5225,
+        "type": "short"
+       },
+       {
+        "at": 5407,
+        "feature": 431,
+        "featureAt": 5409,
+        "type": "short"
+       }
+      ]
+     }
+    ],
+    "shortTag": 33180,
+    "stream": 0
+   },
+   {
+    "code": 13000,
+    "file": "99ec28b3b4cead06eda9679da7bed881c1ee7a5263ede33de306e7dd864c2730",
+    "payloadStart": 25892,
+    "rows": [
+     {
+      "at": 4,
+      "count": 4,
+      "owner": 64,
+      "slots": [
+       {
+        "at": 12,
+        "feature": 67,
+        "featureAt": 41,
+        "type": "literal"
+       },
+       {
+        "at": 221,
+        "feature": 70,
+        "featureAt": 223,
+        "type": "short"
+       },
+       {
+        "at": 403,
+        "feature": 73,
+        "featureAt": 405,
+        "type": "short"
+       },
+       {
+        "at": 585,
+        "feature": 76,
+        "featureAt": 587,
+        "type": "short"
+       }
+      ]
+     }
+    ],
+    "shortTag": 32929,
+    "stream": 0
+   },
+   {
+    "code": 13000,
+    "file": "9c1266de593074dd9b6afacaaf4b74f419bd56e6ab84477fcd143c6ba965488c",
+    "payloadStart": 33060,
+    "rows": [
+     {
+      "at": 4,
+      "count": 2,
+      "owner": 288,
+      "slots": [
+       {
+        "at": 12,
+        "feature": 291,
+        "featureAt": 41,
+        "type": "literal"
+       },
+       {
+        "at": 225,
+        "feature": 294,
+        "featureAt": 227,
+        "type": "short"
+       }
+      ]
+     },
+     {
+      "at": 411,
+      "count": 2,
+      "owner": 328,
+      "slots": [
+       {
+        "at": 419,
+        "feature": 331,
+        "featureAt": 421,
+        "type": "short"
+       },
+       {
+        "at": 597,
+        "feature": 334,
+        "featureAt": 599,
+        "type": "short"
+       }
+      ]
+     },
+     {
+      "at": 775,
+      "count": 2,
+      "owner": 358,
+      "slots": [
+       {
+        "at": 783,
+        "feature": 361,
+        "featureAt": 785,
+        "type": "short"
+       },
+       {
+        "at": 965,
+        "feature": 364,
+        "featureAt": 967,
+        "type": "short"
+       }
+      ]
+     }
+    ],
+    "shortTag": 33041,
+    "stream": 0
+   },
+   {
+    "code": 13000,
+    "file": "b331fc2dd76719012c206c8b27e820a42453cff3c345fe386908d0fb61ee458a",
+    "payloadStart": 26735,
+    "rows": [
+     {
+      "at": 4,
+      "count": 1,
+      "owner": 425,
+      "slots": [
+       {
+        "at": 12,
+        "feature": 428,
+        "featureAt": 41,
+        "type": "literal"
+       }
+      ]
+     },
+     {
+      "at": 233,
+      "count": 1,
+      "owner": null,
+      "slots": [
+       {
+        "at": 241,
+        "feature": 515,
+        "featureAt": 274,
+        "type": "instance"
+       }
+      ]
+     }
+    ],
+    "shortTag": null,
+    "stream": 0
+   },
+   {
+    "code": 12000,
+    "file": "b9eda3934aa839ba968e244ba97bfe8d15881b8b6b6ab3fb11a4b0cef0f74e44",
+    "payloadStart": 26339,
+    "rows": [
+     {
+      "at": 4,
+      "count": 4,
+      "owner": 116,
+      "slots": [
+       {
+        "at": 12,
+        "feature": 119,
+        "featureAt": 41,
+        "type": "literal"
+       },
+       {
+        "at": 213,
+        "feature": 122,
+        "featureAt": 215,
+        "type": "short"
+       },
+       {
+        "at": 387,
+        "feature": 125,
+        "featureAt": 389,
+        "type": "short"
+       },
+       {
+        "at": 561,
+        "feature": 128,
+        "featureAt": 563,
+        "type": "short"
+       }
+      ]
+     }
+    ],
+    "shortTag": 32930,
+    "stream": 0
+   },
+   {
+    "code": 12000,
+    "file": "cc5d861d660a802acb10c77eec1243aee6c4307e66faa9b00434ce70bd6fe852",
+    "payloadStart": 25459,
+    "rows": [
+     {
+      "at": 4,
+      "count": 2,
+      "owner": 51,
+      "slots": [
+       {
+        "at": 12,
+        "feature": 54,
+        "featureAt": 41,
+        "type": "literal"
+       },
+       {
+        "at": 213,
+        "feature": 57,
+        "featureAt": 215,
+        "type": "short"
+       }
+      ]
+     }
+    ],
+    "shortTag": 32914,
+    "stream": 0
+   },
+   {
+    "code": 12000,
+    "file": "d3c757cca1dea95ac6101f4c7ea53cda888c76d64e4f9ec0a353882340bd147c",
+    "payloadStart": 25064,
+    "rows": [
+     {
+      "at": 4,
+      "count": 1,
+      "owner": 86,
+      "slots": [
+       {
+        "at": 12,
+        "feature": 89,
+        "featureAt": 41,
+        "type": "literal"
+       }
+      ]
+     },
+     {
+      "at": 221,
+      "count": 1,
+      "owner": null,
+      "slots": [
+       {
+        "at": 229,
+        "feature": 91,
+        "featureAt": 262,
+        "type": "instance"
+       }
+      ]
+     }
+    ],
+    "shortTag": null,
+    "stream": 0
+   },
+   {
+    "code": 13000,
+    "file": "d3cef046f48c11627dd9690b499c7c5e37d205163c0737c5cbc28428c5eca408",
+    "payloadStart": 25177,
+    "rows": [
+     {
+      "at": 4,
+      "count": 1,
+      "owner": 282,
+      "slots": [
+       {
+        "at": 12,
+        "feature": 285,
+        "featureAt": 41,
+        "type": "literal"
+       }
+      ]
+     }
+    ],
+    "shortTag": null,
+    "stream": 0
+   }
+  ]
+ },
+ "original": {
+  "bySaveCode": {
+   "15000": {
+    "exactIndexedThreadSet": 1,
+    "groups": 2,
+    "holeWizardOwners": 2,
+    "indexedThreadFeatures": 4,
+    "literal": 1,
+    "managers": 1,
+    "shiftedChildIsThread": 0,
+    "shiftedOwnerIsHoleWizard": 0,
+    "short": 3,
+    "slots": 4
+   },
+   "17000": {
+    "exactIndexedThreadSet": 1,
+    "groups": 1,
+    "holeWizardOwners": 1,
+    "indexedThreadFeatures": 4,
+    "literal": 1,
+    "managers": 1,
+    "shiftedChildIsThread": 0,
+    "shiftedOwnerIsHoleWizard": 0,
+    "short": 3,
+    "slots": 4
+   }
+  },
+  "counts": {
+   "exactIndexedThreadSet": 2,
+   "groups": 3,
+   "holeWizardOwners": 3,
+   "indexedThreadFeatures": 8,
+   "literal": 2,
+   "managers": 2,
+   "shiftedChildIsThread": 0,
+   "shiftedOwnerIsHoleWizard": 0,
+   "short": 6,
+   "slots": 8
+  },
+  "records": [
+   {
+    "code": 17000,
+    "file": "72454b269924d6361d3b88a1e7f4ce217751abdf5e413580ac62d23392897711",
+    "payloadStart": 31083,
+    "rows": [
+     {
+      "at": 4,
+      "count": 4,
+      "owner": 76,
+      "slots": [
+       {
+        "at": 12,
+        "feature": 109,
+        "featureAt": 41,
+        "type": "literal"
+       },
+       {
+        "at": 251,
+        "feature": 112,
+        "featureAt": 253,
+        "type": "short"
+       },
+       {
+        "at": 463,
+        "feature": 115,
+        "featureAt": 465,
+        "type": "short"
+       },
+       {
+        "at": 675,
+        "feature": 118,
+        "featureAt": 677,
+        "type": "short"
+       }
+      ]
+     }
+    ],
+    "shortTag": 32971,
+    "stream": 5
+   },
+   {
+    "code": 15000,
+    "file": "a0ab30c8d8a4cb376205a4db213b5f487afab7bd72e9b0222c7e0d743cf58b55",
+    "payloadStart": 27853,
+    "rows": [
+     {
+      "at": 4,
+      "count": 2,
+      "owner": 116,
+      "slots": [
+       {
+        "at": 12,
+        "feature": 119,
+        "featureAt": 41,
+        "type": "literal"
+       },
+       {
+        "at": 219,
+        "feature": 122,
+        "featureAt": 221,
+        "type": "short"
+       }
+      ]
+     },
+     {
+      "at": 399,
+      "count": 2,
+      "owner": 129,
+      "slots": [
+       {
+        "at": 407,
+        "feature": 132,
+        "featureAt": 409,
+        "type": "short"
+       },
+       {
+        "at": 587,
+        "feature": 232,
+        "featureAt": 589,
+        "type": "short"
+       }
+      ]
+     }
+    ],
+    "shortTag": 32935,
+    "stream": 4
+   }
+  ]
+ }
+}
