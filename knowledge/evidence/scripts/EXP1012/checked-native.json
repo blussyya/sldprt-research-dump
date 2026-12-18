@@ -1,0 +1,224 @@
+[
+ {
+  "file": "f1c0c009bfdcd79fb88ff7160128ea1d6f41bd7940f629ccb9120202175100f8",
+  "stream": 9,
+  "code": 18000,
+  "at": 15865,
+  "sourceAt": 14472,
+  "owner": 8,
+  "name": "Base-Extrude",
+  "typedAt": 15579,
+  "typedDepthMetres": 0.15,
+  "projectedMetres": 0.15,
+  "form": "literal",
+  "shiftControl": 0,
+  "states": 2,
+  "near": [
+   {
+    "stage": "0:head",
+    "hits": [
+     {
+      "faces": [
+       1,
+       49
+      ],
+      "metres": 0.15,
+      "farCap": [
+       40,
+       8,
+       869659678,
+       0,
+       1
+      ],
+      "baseCap": [
+       40,
+       8,
+       869659678,
+       0,
+       0
+      ]
+     }
+    ]
+   }
+  ],
+  "wrongDepth": 0,
+  "wrongOwner": 0
+ },
+ {
+  "file": "f1c0c009bfdcd79fb88ff7160128ea1d6f41bd7940f629ccb9120202175100f8",
+  "stream": 9,
+  "code": 18000,
+  "at": 26982,
+  "sourceAt": 25652,
+  "owner": 10,
+  "name": "Boss-Extrude1",
+  "typedAt": 26696,
+  "typedDepthMetres": 0.075,
+  "projectedMetres": 0.07499999999999998,
+  "form": "0x80f2",
+  "shiftControl": 0,
+  "states": 2,
+  "near": [
+   {
+    "stage": "0:head",
+    "hits": [
+     {
+      "faces": [
+       220,
+       1
+      ],
+      "metres": 0.07499999999999998,
+      "farCap": [
+       40,
+       10,
+       869659788,
+       0,
+       1
+      ],
+      "baseCap": [
+       40,
+       8,
+       869659678,
+       0,
+       1
+      ]
+     },
+     {
+      "faces": [
+       161,
+       1
+      ],
+      "metres": 0.07499999999999998,
+      "farCap": [
+       40,
+       10,
+       869659788,
+       0,
+       1
+      ],
+      "baseCap": [
+       40,
+       8,
+       869659678,
+       0,
+       1
+      ]
+     }
+    ]
+   }
+  ],
+  "wrongDepth": 0,
+  "wrongOwner": 0
+ },
+ {
+  "file": "f2a1ed2a2cfc195f2460819d7776da3489fb2cc5b5655de35fee6aabde4fa014",
+  "stream": 9,
+  "code": 19000,
+  "at": 15869,
+  "sourceAt": 14476,
+  "owner": 8,
+  "name": "Base-Extrude",
+  "typedAt": 15583,
+  "typedDepthMetres": 0.15,
+  "projectedMetres": 0.15,
+  "form": "literal",
+  "shiftControl": 0,
+  "states": 2,
+  "near": [
+   {
+    "stage": "0:head",
+    "hits": [
+     {
+      "faces": [
+       1,
+       49
+      ],
+      "metres": 0.15,
+      "farCap": [
+       40,
+       8,
+       869659678,
+       0,
+       1
+      ],
+      "baseCap": [
+       40,
+       8,
+       869659678,
+       0,
+       0
+      ]
+     }
+    ]
+   }
+  ],
+  "wrongDepth": 0,
+  "wrongOwner": 0
+ },
+ {
+  "file": "f2a1ed2a2cfc195f2460819d7776da3489fb2cc5b5655de35fee6aabde4fa014",
+  "stream": 9,
+  "code": 19000,
+  "at": 27000,
+  "sourceAt": 25670,
+  "owner": 10,
+  "name": "Boss-Extrude1",
+  "typedAt": 26714,
+  "typedDepthMetres": 0.075,
+  "projectedMetres": 0.07499999999999998,
+  "form": "0x80f2",
+  "shiftControl": 0,
+  "states": 2,
+  "near": [
+   {
+    "stage": "0:head",
+    "hits": [
+     {
+      "faces": [
+       220,
+       1
+      ],
+      "metres": 0.07499999999999998,
+      "farCap": [
+       40,
+       10,
+       869659788,
+       0,
+       1
+      ],
+      "baseCap": [
+       40,
+       8,
+       869659678,
+       0,
+       1
+      ]
+     },
+     {
+      "faces": [
+       161,
+       1
+      ],
+      "metres": 0.07499999999999998,
+      "farCap": [
+       40,
+       10,
+       869659788,
+       0,
+       1
+      ],
+      "baseCap": [
+       40,
+       8,
+       869659678,
+       0,
+       1
+      ]
+     }
+    ]
+   }
+  ],
+  "wrongDepth": 0,
+  "wrongOwner": 0
+ }
+]
