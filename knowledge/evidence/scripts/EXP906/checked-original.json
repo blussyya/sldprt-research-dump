@@ -1,0 +1,511 @@
+{
+  "populations": {
+    "parts": 217,
+    "streams": 254
+  },
+  "lists": [
+    {
+      "file": "300f9732b9e3cb01531e721c620e079c68397c9f144c9dd9bc332d74bc7ff677",
+      "save": 7000,
+      "stream": 24,
+      "countAt": 279290,
+      "count": 10,
+      "firstAtomAt": 279294,
+      "firstClassEnd": 279332,
+      "childClass": 279342,
+      "classOffset": 279298,
+      "shortTags": [
+        36854,
+        36856
+      ],
+      "sameClassShiftControls": {
+        "-2": 0,
+        "+2": 0
+      },
+      "unmatchedParentAtoms": [],
+      "rows": [
+        {
+          "header": 279298,
+          "feature": 279362,
+          "template": 69,
+          "parents": [],
+          "atom": 101,
+          "owner": 80,
+          "path": "literal",
+          "ownerAt": 279338,
+          "atomAt": 279334
+        },
+        {
+          "header": 291177,
+          "feature": 291195,
+          "template": 138,
+          "parents": [
+            101
+          ],
+          "atom": 102,
+          "owner": 137,
+          "path": "short",
+          "ownerAt": 291189,
+          "atomAt": 291185
+        },
+        {
+          "header": 302883,
+          "feature": 302901,
+          "template": 151,
+          "parents": [
+            102
+          ],
+          "atom": 103,
+          "owner": 150,
+          "path": "short",
+          "ownerAt": 302895,
+          "atomAt": 302891
+        },
+        {
+          "header": 314589,
+          "feature": 314607,
+          "template": 170,
+          "parents": [
+            103
+          ],
+          "atom": 104,
+          "owner": 169,
+          "path": "short",
+          "ownerAt": 314601,
+          "atomAt": 314597
+        },
+        {
+          "header": 326295,
+          "feature": 326313,
+          "template": 183,
+          "parents": [
+            104
+          ],
+          "atom": 105,
+          "owner": 182,
+          "path": "short",
+          "ownerAt": 326307,
+          "atomAt": 326303
+        },
+        {
+          "header": 338001,
+          "feature": 338019,
+          "template": 221,
+          "parents": [
+            105
+          ],
+          "atom": 107,
+          "owner": 220,
+          "path": "short",
+          "ownerAt": 338013,
+          "atomAt": 338009
+        },
+        {
+          "header": 349707,
+          "feature": 349725,
+          "template": 243,
+          "parents": [
+            107
+          ],
+          "atom": 108,
+          "owner": 230,
+          "path": "short",
+          "ownerAt": 349719,
+          "atomAt": 349715
+        },
+        {
+          "header": 374766,
+          "feature": 374784,
+          "template": 280,
+          "parents": [
+            108
+          ],
+          "atom": 109,
+          "owner": 279,
+          "path": "short",
+          "ownerAt": 374778,
+          "atomAt": 374774
+        },
+        {
+          "header": 399800,
+          "feature": 399818,
+          "template": 299,
+          "parents": [
+            109
+          ],
+          "atom": 110,
+          "owner": 292,
+          "path": "short",
+          "ownerAt": 399812,
+          "atomAt": 399808
+        },
+        {
+          "header": 429083,
+          "feature": 429101,
+          "template": 329,
+          "parents": [
+            110
+          ],
+          "atom": 111,
+          "owner": 328,
+          "path": "short",
+          "ownerAt": 429095,
+          "atomAt": 429091
+        }
+      ]
+    },
+    {
+      "file": "300f9732b9e3cb01531e721c620e079c68397c9f144c9dd9bc332d74bc7ff677",
+      "save": 7000,
+      "stream": 38,
+      "countAt": 281988,
+      "count": 10,
+      "firstAtomAt": 281992,
+      "firstClassEnd": 282030,
+      "childClass": 282040,
+      "classOffset": 281996,
+      "shortTags": [
+        36825,
+        36827
+      ],
+      "sameClassShiftControls": {
+        "-2": 0,
+        "+2": 0
+      },
+      "unmatchedParentAtoms": [],
+      "rows": [
+        {
+          "header": 281996,
+          "feature": 282060,
+          "template": 69,
+          "parents": [],
+          "atom": 101,
+          "owner": 80,
+          "path": "literal",
+          "ownerAt": 282036,
+          "atomAt": 282032
+        },
+        {
+          "header": 293875,
+          "feature": 293893,
+          "template": 138,
+          "parents": [
+            101
+          ],
+          "atom": 102,
+          "owner": 137,
+          "path": "short",
+          "ownerAt": 293887,
+          "atomAt": 293883
+        },
+        {
+          "header": 305581,
+          "feature": 305599,
+          "template": 151,
+          "parents": [
+            102
+          ],
+          "atom": 103,
+          "owner": 150,
+          "path": "short",
+          "ownerAt": 305593,
+          "atomAt": 305589
+        },
+        {
+          "header": 317287,
+          "feature": 317305,
+          "template": 170,
+          "parents": [
+            103
+          ],
+          "atom": 104,
+          "owner": 169,
+          "path": "short",
+          "ownerAt": 317299,
+          "atomAt": 317295
+        },
+        {
+          "header": 328993,
+          "feature": 329011,
+          "template": 183,
+          "parents": [
+            104
+          ],
+          "atom": 105,
+          "owner": 182,
+          "path": "short",
+          "ownerAt": 329005,
+          "atomAt": 329001
+        },
+        {
+          "header": 340699,
+          "feature": 340717,
+          "template": 221,
+          "parents": [
+            105
+          ],
+          "atom": 107,
+          "owner": 220,
+          "path": "short",
+          "ownerAt": 340711,
+          "atomAt": 340707
+        },
+        {
+          "header": 352405,
+          "feature": 352423,
+          "template": 243,
+          "parents": [
+            107
+          ],
+          "atom": 108,
+          "owner": 230,
+          "path": "short",
+          "ownerAt": 352417,
+          "atomAt": 352413
+        },
+        {
+          "header": 377465,
+          "feature": 377483,
+          "template": 280,
+          "parents": [
+            108
+          ],
+          "atom": 109,
+          "owner": 279,
+          "path": "short",
+          "ownerAt": 377477,
+          "atomAt": 377473
+        },
+        {
+          "header": 402498,
+          "feature": 402516,
+          "template": 299,
+          "parents": [
+            109
+          ],
+          "atom": 110,
+          "owner": 292,
+          "path": "short",
+          "ownerAt": 402510,
+          "atomAt": 402506
+        },
+        {
+          "header": 431777,
+          "feature": 431795,
+          "template": 329,
+          "parents": [
+            110
+          ],
+          "atom": 111,
+          "owner": 328,
+          "path": "short",
+          "ownerAt": 431789,
+          "atomAt": 431785
+        }
+      ]
+    },
+    {
+      "file": "636b653d020890e544423e36604f432298235b56415ade5a3f1a0cef02f5f71e",
+      "save": 12000,
+      "stream": 8,
+      "countAt": 68645,
+      "count": 4,
+      "firstAtomAt": 68649,
+      "firstClassEnd": 68687,
+      "childClass": 68697,
+      "classOffset": 68653,
+      "shortTags": [
+        33900,
+        33902
+      ],
+      "sameClassShiftControls": {
+        "-2": 0,
+        "+2": 0
+      },
+      "unmatchedParentAtoms": [],
+      "rows": [
+        {
+          "header": 68653,
+          "feature": 68717,
+          "template": 69,
+          "parents": [],
+          "atom": 102,
+          "owner": 80,
+          "path": "literal",
+          "ownerAt": 68693,
+          "atomAt": 68689
+        },
+        {
+          "header": 83866,
+          "feature": 83884,
+          "template": 132,
+          "parents": [
+            105
+          ],
+          "atom": 103,
+          "owner": 131,
+          "path": "short",
+          "ownerAt": 83878,
+          "atomAt": 83874
+        },
+        {
+          "header": 99079,
+          "feature": 99097,
+          "template": 149,
+          "parents": [
+            103
+          ],
+          "atom": 104,
+          "owner": 148,
+          "path": "short",
+          "ownerAt": 99091,
+          "atomAt": 99087
+        },
+        {
+          "header": 114066,
+          "feature": 114084,
+          "template": 170,
+          "parents": [
+            102
+          ],
+          "atom": 105,
+          "owner": 163,
+          "path": "short",
+          "ownerAt": 114078,
+          "atomAt": 114074
+        }
+      ]
+    },
+    {
+      "file": "865142829c7d91aa85f65771d2a6e60dad4f58d0093422cb56c94ce6c8959c89",
+      "save": 14000,
+      "stream": 9,
+      "countAt": 467161,
+      "count": 3,
+      "firstAtomAt": 467165,
+      "firstClassEnd": 467203,
+      "childClass": 467213,
+      "classOffset": 467169,
+      "shortTags": [
+        37464,
+        37466
+      ],
+      "sameClassShiftControls": {
+        "-2": 0,
+        "+2": 0
+      },
+      "unmatchedParentAtoms": [],
+      "rows": [
+        {
+          "header": 467169,
+          "feature": 467233,
+          "template": 33,
+          "parents": [],
+          "atom": 101,
+          "owner": 44,
+          "path": "literal",
+          "ownerAt": 467209,
+          "atomAt": 467205
+        },
+        {
+          "header": 480882,
+          "feature": 480900,
+          "template": 82,
+          "parents": [
+            101
+          ],
+          "atom": 102,
+          "owner": 57,
+          "path": "short",
+          "ownerAt": 480894,
+          "atomAt": 480890
+        },
+        {
+          "header": 497930,
+          "feature": 497948,
+          "template": 3676,
+          "parents": [
+            102
+          ],
+          "atom": 426,
+          "owner": 3675,
+          "path": "short",
+          "ownerAt": 497942,
+          "atomAt": 497938
+        }
+      ]
+    },
+    {
+      "file": "f6facc431957bab228dcf6dfdde788fc900fb3c09e8371ee3df4cb0046cffc26",
+      "save": 18000,
+      "stream": 9,
+      "countAt": 76213,
+      "count": 4,
+      "firstAtomAt": 76217,
+      "firstClassEnd": 76255,
+      "childClass": 76265,
+      "classOffset": 76221,
+      "shortTags": [
+        34300,
+        34302
+      ],
+      "sameClassShiftControls": {
+        "-2": 0,
+        "+2": 0
+      },
+      "unmatchedParentAtoms": [],
+      "rows": [
+        {
+          "header": 76221,
+          "feature": 76285,
+          "template": 63,
+          "parents": [],
+          "atom": 102,
+          "owner": 74,
+          "path": "literal",
+          "ownerAt": 76261,
+          "atomAt": 76257
+        },
+        {
+          "header": 87662,
+          "feature": 87680,
+          "template": 119,
+          "parents": [
+            102
+          ],
+          "atom": 103,
+          "owner": 118,
+          "path": "short",
+          "ownerAt": 87674,
+          "atomAt": 87670
+        },
+        {
+          "header": 100693,
+          "feature": 100711,
+          "template": 129,
+          "parents": [
+            103
+          ],
+          "atom": 104,
+          "owner": 128,
+          "path": "short",
+          "ownerAt": 100705,
+          "atomAt": 100701
+        },
+        {
+          "header": 113698,
+          "feature": 113716,
+          "template": 131,
+          "parents": [
+            104
+          ],
+          "atom": 105,
+          "owner": 130,
+          "path": "short",
+          "ownerAt": 113710,
+          "atomAt": 113706
+        }
+      ]
+    }
+  ]
+}

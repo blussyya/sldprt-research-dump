@@ -1,0 +1,1202 @@
+[
+  {
+    "file": "300f9732b9e3cb01531e721c620e079c68397c9f144c9dd9bc332d74bc7ff677",
+    "stream": 24,
+    "save": 7000,
+    "states": 12,
+    "warningStates": 0,
+    "labels": [
+      {
+        "atom": 101,
+        "owner": 80,
+        "template": 69,
+        "parents": [],
+        "matches": [
+          [
+            0,
+            2648,
+            2,
+            80,
+            0
+          ]
+        ],
+        "atomOnly": [
+          [
+            0,
+            2648,
+            2,
+            80,
+            0
+          ]
+        ],
+        "ownerNext": [],
+        "atomNext": [],
+        "roleSwapped": []
+      },
+      {
+        "atom": 102,
+        "owner": 137,
+        "template": 138,
+        "parents": [
+          101
+        ],
+        "matches": [
+          [
+            0,
+            2568,
+            2,
+            137,
+            0
+          ]
+        ],
+        "atomOnly": [
+          [
+            0,
+            2568,
+            2,
+            137,
+            0
+          ]
+        ],
+        "ownerNext": [],
+        "atomNext": [],
+        "roleSwapped": []
+      },
+      {
+        "atom": 103,
+        "owner": 150,
+        "template": 151,
+        "parents": [
+          102
+        ],
+        "matches": [
+          [
+            0,
+            2528,
+            2,
+            150,
+            0
+          ]
+        ],
+        "atomOnly": [
+          [
+            0,
+            2528,
+            2,
+            150,
+            0
+          ]
+        ],
+        "ownerNext": [],
+        "atomNext": [],
+        "roleSwapped": []
+      },
+      {
+        "atom": 104,
+        "owner": 169,
+        "template": 170,
+        "parents": [
+          103
+        ],
+        "matches": [
+          [
+            0,
+            2499,
+            2,
+            169,
+            0
+          ]
+        ],
+        "atomOnly": [
+          [
+            0,
+            2499,
+            2,
+            169,
+            0
+          ]
+        ],
+        "ownerNext": [],
+        "atomNext": [],
+        "roleSwapped": []
+      },
+      {
+        "atom": 105,
+        "owner": 182,
+        "template": 183,
+        "parents": [
+          104
+        ],
+        "matches": [
+          [
+            0,
+            2463,
+            2,
+            182,
+            0
+          ]
+        ],
+        "atomOnly": [
+          [
+            0,
+            2463,
+            2,
+            182,
+            0
+          ]
+        ],
+        "ownerNext": [],
+        "atomNext": [],
+        "roleSwapped": []
+      },
+      {
+        "atom": 107,
+        "owner": 220,
+        "template": 221,
+        "parents": [
+          105
+        ],
+        "matches": [
+          [
+            0,
+            2369,
+            2,
+            220,
+            0
+          ]
+        ],
+        "atomOnly": [
+          [
+            0,
+            2369,
+            2,
+            220,
+            0
+          ]
+        ],
+        "ownerNext": [],
+        "atomNext": [],
+        "roleSwapped": []
+      },
+      {
+        "atom": 108,
+        "owner": 230,
+        "template": 243,
+        "parents": [
+          107
+        ],
+        "matches": [
+          [
+            0,
+            2335,
+            2,
+            230,
+            0
+          ]
+        ],
+        "atomOnly": [
+          [
+            0,
+            2335,
+            2,
+            230,
+            0
+          ]
+        ],
+        "ownerNext": [],
+        "atomNext": [],
+        "roleSwapped": []
+      },
+      {
+        "atom": 109,
+        "owner": 279,
+        "template": 280,
+        "parents": [
+          108
+        ],
+        "matches": [
+          [
+            0,
+            2310,
+            2,
+            279,
+            0
+          ]
+        ],
+        "atomOnly": [
+          [
+            0,
+            2310,
+            2,
+            279,
+            0
+          ]
+        ],
+        "ownerNext": [],
+        "atomNext": [],
+        "roleSwapped": []
+      },
+      {
+        "atom": 110,
+        "owner": 292,
+        "template": 299,
+        "parents": [
+          109
+        ],
+        "matches": [
+          [
+            0,
+            2309,
+            2,
+            292,
+            0
+          ]
+        ],
+        "atomOnly": [
+          [
+            0,
+            2309,
+            2,
+            292,
+            0
+          ]
+        ],
+        "ownerNext": [],
+        "atomNext": [],
+        "roleSwapped": []
+      },
+      {
+        "atom": 111,
+        "owner": 328,
+        "template": 329,
+        "parents": [
+          110
+        ],
+        "matches": [
+          [
+            0,
+            "final",
+            2,
+            328,
+            0
+          ]
+        ],
+        "atomOnly": [
+          [
+            0,
+            "final",
+            2,
+            328,
+            0
+          ]
+        ],
+        "ownerNext": [],
+        "atomNext": [],
+        "roleSwapped": []
+      }
+    ],
+    "joins": [
+      {
+        "child": 102,
+        "parent": 101,
+        "direct": [
+          [
+            0,
+            2568,
+            2648,
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "child": 103,
+        "parent": 102,
+        "direct": [
+          [
+            0,
+            2528,
+            2568,
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "child": 104,
+        "parent": 103,
+        "direct": [
+          [
+            0,
+            2499,
+            2528,
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "child": 105,
+        "parent": 104,
+        "direct": [
+          [
+            0,
+            2463,
+            2499,
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "child": 107,
+        "parent": 105,
+        "direct": [
+          [
+            0,
+            2369,
+            2463,
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "child": 108,
+        "parent": 107,
+        "direct": [
+          [
+            0,
+            2335,
+            2369,
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "child": 109,
+        "parent": 108,
+        "direct": [
+          [
+            0,
+            2310,
+            2335,
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "child": 110,
+        "parent": 109,
+        "direct": [
+          [
+            0,
+            2309,
+            2310,
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "child": 111,
+        "parent": 110,
+        "direct": [
+          [
+            0,
+            "final",
+            2309,
+            2,
+            2
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "file": "300f9732b9e3cb01531e721c620e079c68397c9f144c9dd9bc332d74bc7ff677",
+    "stream": 38,
+    "save": 7000,
+    "states": 13,
+    "warningStates": 0,
+    "labels": [
+      {
+        "atom": 101,
+        "owner": 80,
+        "template": 69,
+        "parents": [],
+        "matches": [
+          [
+            0,
+            3516,
+            2,
+            80,
+            0
+          ]
+        ],
+        "atomOnly": [
+          [
+            0,
+            3516,
+            2,
+            80,
+            0
+          ]
+        ],
+        "ownerNext": [],
+        "atomNext": [],
+        "roleSwapped": []
+      },
+      {
+        "atom": 102,
+        "owner": 137,
+        "template": 138,
+        "parents": [
+          101
+        ],
+        "matches": [
+          [
+            0,
+            3436,
+            2,
+            137,
+            0
+          ]
+        ],
+        "atomOnly": [
+          [
+            0,
+            3436,
+            2,
+            137,
+            0
+          ]
+        ],
+        "ownerNext": [],
+        "atomNext": [],
+        "roleSwapped": []
+      },
+      {
+        "atom": 103,
+        "owner": 150,
+        "template": 151,
+        "parents": [
+          102
+        ],
+        "matches": [
+          [
+            0,
+            3396,
+            2,
+            150,
+            0
+          ]
+        ],
+        "atomOnly": [
+          [
+            0,
+            3396,
+            2,
+            150,
+            0
+          ]
+        ],
+        "ownerNext": [],
+        "atomNext": [],
+        "roleSwapped": []
+      },
+      {
+        "atom": 104,
+        "owner": 169,
+        "template": 170,
+        "parents": [
+          103
+        ],
+        "matches": [
+          [
+            0,
+            3367,
+            2,
+            169,
+            0
+          ]
+        ],
+        "atomOnly": [
+          [
+            0,
+            3367,
+            2,
+            169,
+            0
+          ]
+        ],
+        "ownerNext": [],
+        "atomNext": [],
+        "roleSwapped": []
+      },
+      {
+        "atom": 105,
+        "owner": 182,
+        "template": 183,
+        "parents": [
+          104
+        ],
+        "matches": [
+          [
+            0,
+            3331,
+            2,
+            182,
+            0
+          ]
+        ],
+        "atomOnly": [
+          [
+            0,
+            3331,
+            2,
+            182,
+            0
+          ]
+        ],
+        "ownerNext": [],
+        "atomNext": [],
+        "roleSwapped": []
+      },
+      {
+        "atom": 107,
+        "owner": 220,
+        "template": 221,
+        "parents": [
+          105
+        ],
+        "matches": [
+          [
+            0,
+            3237,
+            2,
+            220,
+            0
+          ]
+        ],
+        "atomOnly": [
+          [
+            0,
+            3237,
+            2,
+            220,
+            0
+          ]
+        ],
+        "ownerNext": [],
+        "atomNext": [],
+        "roleSwapped": []
+      },
+      {
+        "atom": 108,
+        "owner": 230,
+        "template": 243,
+        "parents": [
+          107
+        ],
+        "matches": [
+          [
+            0,
+            3203,
+            2,
+            230,
+            0
+          ]
+        ],
+        "atomOnly": [
+          [
+            0,
+            3203,
+            2,
+            230,
+            0
+          ]
+        ],
+        "ownerNext": [],
+        "atomNext": [],
+        "roleSwapped": []
+      },
+      {
+        "atom": 109,
+        "owner": 279,
+        "template": 280,
+        "parents": [
+          108
+        ],
+        "matches": [
+          [
+            0,
+            3178,
+            2,
+            279,
+            0
+          ]
+        ],
+        "atomOnly": [
+          [
+            0,
+            3178,
+            2,
+            279,
+            0
+          ]
+        ],
+        "ownerNext": [],
+        "atomNext": [],
+        "roleSwapped": []
+      },
+      {
+        "atom": 110,
+        "owner": 292,
+        "template": 299,
+        "parents": [
+          109
+        ],
+        "matches": [
+          [
+            0,
+            1623,
+            2,
+            292,
+            0
+          ]
+        ],
+        "atomOnly": [
+          [
+            0,
+            1623,
+            2,
+            292,
+            0
+          ]
+        ],
+        "ownerNext": [],
+        "atomNext": [],
+        "roleSwapped": []
+      },
+      {
+        "atom": 111,
+        "owner": 328,
+        "template": 329,
+        "parents": [
+          110
+        ],
+        "matches": [
+          [
+            0,
+            1622,
+            2,
+            328,
+            0
+          ]
+        ],
+        "atomOnly": [
+          [
+            0,
+            "final",
+            2,
+            75,
+            0
+          ],
+          [
+            0,
+            1622,
+            2,
+            328,
+            0
+          ]
+        ],
+        "ownerNext": [],
+        "atomNext": [],
+        "roleSwapped": []
+      }
+    ],
+    "joins": [
+      {
+        "child": 102,
+        "parent": 101,
+        "direct": [
+          [
+            0,
+            3436,
+            3516,
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "child": 103,
+        "parent": 102,
+        "direct": [
+          [
+            0,
+            3396,
+            3436,
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "child": 104,
+        "parent": 103,
+        "direct": [
+          [
+            0,
+            3367,
+            3396,
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "child": 105,
+        "parent": 104,
+        "direct": [
+          [
+            0,
+            3331,
+            3367,
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "child": 107,
+        "parent": 105,
+        "direct": [
+          [
+            0,
+            3237,
+            3331,
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "child": 108,
+        "parent": 107,
+        "direct": [
+          [
+            0,
+            3203,
+            3237,
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "child": 109,
+        "parent": 108,
+        "direct": [
+          [
+            0,
+            3178,
+            3203,
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "child": 110,
+        "parent": 109,
+        "direct": [
+          [
+            0,
+            1623,
+            3178,
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "child": 111,
+        "parent": 110,
+        "direct": [
+          [
+            0,
+            1622,
+            1623,
+            2,
+            2
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "file": "636b653d020890e544423e36604f432298235b56415ade5a3f1a0cef02f5f71e",
+    "stream": 8,
+    "save": 12000,
+    "states": 6,
+    "warningStates": 0,
+    "labels": [
+      {
+        "atom": 102,
+        "owner": 80,
+        "template": 69,
+        "parents": [],
+        "matches": [
+          [
+            0,
+            657,
+            2,
+            80,
+            0
+          ]
+        ],
+        "atomOnly": [
+          [
+            0,
+            657,
+            2,
+            80,
+            0
+          ]
+        ],
+        "ownerNext": [],
+        "atomNext": [],
+        "roleSwapped": []
+      },
+      {
+        "atom": 103,
+        "owner": 131,
+        "template": 132,
+        "parents": [
+          105
+        ],
+        "matches": [
+          [
+            0,
+            649,
+            2,
+            131,
+            0
+          ]
+        ],
+        "atomOnly": [
+          [
+            0,
+            649,
+            2,
+            131,
+            0
+          ]
+        ],
+        "ownerNext": [],
+        "atomNext": [],
+        "roleSwapped": []
+      },
+      {
+        "atom": 104,
+        "owner": 148,
+        "template": 149,
+        "parents": [
+          103
+        ],
+        "matches": [
+          [
+            0,
+            "final",
+            2,
+            148,
+            0
+          ]
+        ],
+        "atomOnly": [
+          [
+            0,
+            "final",
+            2,
+            148,
+            0
+          ]
+        ],
+        "ownerNext": [],
+        "atomNext": [],
+        "roleSwapped": []
+      },
+      {
+        "atom": 105,
+        "owner": 163,
+        "template": 170,
+        "parents": [
+          102
+        ],
+        "matches": [
+          [
+            0,
+            650,
+            2,
+            163,
+            0
+          ]
+        ],
+        "atomOnly": [
+          [
+            0,
+            650,
+            2,
+            163,
+            0
+          ]
+        ],
+        "ownerNext": [],
+        "atomNext": [],
+        "roleSwapped": []
+      }
+    ],
+    "joins": [
+      {
+        "child": 103,
+        "parent": 105,
+        "direct": [
+          [
+            0,
+            649,
+            650,
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "child": 104,
+        "parent": 103,
+        "direct": [
+          [
+            0,
+            "final",
+            649,
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "child": 105,
+        "parent": 102,
+        "direct": [
+          [
+            0,
+            650,
+            657,
+            2,
+            2
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "file": "865142829c7d91aa85f65771d2a6e60dad4f58d0093422cb56c94ce6c8959c89",
+    "stream": 9,
+    "save": 14000,
+    "states": 6,
+    "warningStates": 0,
+    "labels": [
+      {
+        "atom": 101,
+        "owner": 44,
+        "template": 33,
+        "parents": [],
+        "matches": [
+          [
+            0,
+            16112,
+            2,
+            44,
+            0
+          ]
+        ],
+        "atomOnly": [
+          [
+            0,
+            16112,
+            2,
+            44,
+            0
+          ]
+        ],
+        "ownerNext": [],
+        "atomNext": [],
+        "roleSwapped": []
+      },
+      {
+        "atom": 102,
+        "owner": 57,
+        "template": 82,
+        "parents": [
+          101
+        ],
+        "matches": [
+          [
+            0,
+            16022,
+            2,
+            57,
+            0
+          ]
+        ],
+        "atomOnly": [
+          [
+            0,
+            16021,
+            2,
+            88,
+            0
+          ],
+          [
+            0,
+            16022,
+            2,
+            57,
+            0
+          ]
+        ],
+        "ownerNext": [],
+        "atomNext": [],
+        "roleSwapped": []
+      },
+      {
+        "atom": 426,
+        "owner": 3675,
+        "template": 3676,
+        "parents": [
+          102
+        ],
+        "matches": [
+          [
+            0,
+            "final",
+            2,
+            3675,
+            0
+          ]
+        ],
+        "atomOnly": [
+          [
+            0,
+            "final",
+            2,
+            3675,
+            0
+          ]
+        ],
+        "ownerNext": [],
+        "atomNext": [],
+        "roleSwapped": []
+      }
+    ],
+    "joins": [
+      {
+        "child": 102,
+        "parent": 101,
+        "direct": [
+          [
+            0,
+            16022,
+            16112,
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "child": 426,
+        "parent": 102,
+        "direct": []
+      }
+    ]
+  },
+  {
+    "file": "f6facc431957bab228dcf6dfdde788fc900fb3c09e8371ee3df4cb0046cffc26",
+    "stream": 9,
+    "save": 18000,
+    "states": 3,
+    "warningStates": 0,
+    "labels": [
+      {
+        "atom": 102,
+        "owner": 74,
+        "template": 63,
+        "parents": [],
+        "matches": [],
+        "atomOnly": [],
+        "ownerNext": [],
+        "atomNext": [],
+        "roleSwapped": []
+      },
+      {
+        "atom": 103,
+        "owner": 118,
+        "template": 119,
+        "parents": [
+          102
+        ],
+        "matches": [],
+        "atomOnly": [],
+        "ownerNext": [],
+        "atomNext": [],
+        "roleSwapped": []
+      },
+      {
+        "atom": 104,
+        "owner": 128,
+        "template": 129,
+        "parents": [
+          103
+        ],
+        "matches": [],
+        "atomOnly": [],
+        "ownerNext": [],
+        "atomNext": [],
+        "roleSwapped": []
+      },
+      {
+        "atom": 105,
+        "owner": 130,
+        "template": 131,
+        "parents": [
+          104
+        ],
+        "matches": [],
+        "atomOnly": [],
+        "ownerNext": [],
+        "atomNext": [],
+        "roleSwapped": []
+      }
+    ],
+    "joins": [
+      {
+        "child": 103,
+        "parent": 102,
+        "direct": []
+      },
+      {
+        "child": 104,
+        "parent": 103,
+        "direct": []
+      },
+      {
+        "child": 105,
+        "parent": 104,
+        "direct": []
+      }
+    ]
+  }
+]
