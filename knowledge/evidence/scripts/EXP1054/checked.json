@@ -1,0 +1,2435 @@
+{
+ "net": {
+  "bySaveCode": {
+   "12000": {
+    "documentRootExact": 9,
+    "emptyCStrings": 18,
+    "holdersWithAnotherOwnerWordInWindow": 4,
+    "instance": 1,
+    "laterTagStepException": 1,
+    "ownerIdExact": 9,
+    "shiftedOwnerEqual": 0,
+    "shiftedRootEqual": 0,
+    "slots": 9
+   },
+   "13000": {
+    "documentRootExact": 22,
+    "emptyCStrings": 66,
+    "holdersWithAnotherOwnerWordInWindow": 0,
+    "instance": 1,
+    "laterTagStepException": 1,
+    "ownerIdExact": 22,
+    "shiftedOwnerEqual": 0,
+    "shiftedRootEqual": 0,
+    "slots": 22
+   },
+   "14000": {
+    "documentRootExact": 40,
+    "emptyCStrings": 120,
+    "holdersWithAnotherOwnerWordInWindow": 1,
+    "instance": 0,
+    "laterTagStepException": 0,
+    "ownerIdExact": 40,
+    "shiftedOwnerEqual": 0,
+    "shiftedRootEqual": 0,
+    "slots": 40
+   }
+  },
+  "counts": {
+   "documentRootExact": 71,
+   "emptyCStrings": 204,
+   "holdersWithAnotherOwnerWordInWindow": 5,
+   "instance": 2,
+   "laterTagStepException": 2,
+   "ownerIdExact": 71,
+   "shiftedOwnerEqual": 0,
+   "shiftedRootEqual": 0,
+   "slots": 71
+  },
+  "records": [
+   {
+    "child": 127,
+    "code": 13000,
+    "file": "0c95c13a97a56daea9aae3a86c93c2eafee7311084a9ebb8d67fcdf5097e245c",
+    "laterOwnerCandidates": [],
+    "nextTagDelta": 2,
+    "owner": 124,
+    "ownerAt": 26142,
+    "stampAt": 26089,
+    "stream": 0,
+    "strings": [
+     [
+      26093,
+      26097
+     ],
+     [
+      26097,
+      26101
+     ],
+     [
+      26101,
+      26105
+     ]
+    ],
+    "type": "literal",
+    "words": [
+     26074,
+     26089
+    ]
+   },
+   {
+    "child": 151,
+    "code": 13000,
+    "file": "0c95c13a97a56daea9aae3a86c93c2eafee7311084a9ebb8d67fcdf5097e245c",
+    "laterOwnerCandidates": [],
+    "nextTagDelta": 2,
+    "owner": 148,
+    "ownerAt": 26336,
+    "stampAt": 26283,
+    "stream": 0,
+    "strings": [
+     [
+      26287,
+      26291
+     ],
+     [
+      26291,
+      26295
+     ],
+     [
+      26295,
+      26299
+     ]
+    ],
+    "type": "short",
+    "words": [
+     26268,
+     26283
+    ]
+   },
+   {
+    "child": 154,
+    "code": 13000,
+    "file": "0c95c13a97a56daea9aae3a86c93c2eafee7311084a9ebb8d67fcdf5097e245c",
+    "laterOwnerCandidates": [],
+    "nextTagDelta": 2,
+    "owner": 148,
+    "ownerAt": 26514,
+    "stampAt": 26461,
+    "stream": 0,
+    "strings": [
+     [
+      26465,
+      26469
+     ],
+     [
+      26469,
+      26473
+     ],
+     [
+      26473,
+      26477
+     ]
+    ],
+    "type": "short",
+    "words": [
+     26446,
+     26461
+    ]
+   },
+   {
+    "child": 160,
+    "code": 14000,
+    "file": "0e58185ee1c5fb36aebf48cc139b0f461e80630602bffa8bd779499feba6644b",
+    "laterOwnerCandidates": [],
+    "nextTagDelta": 2,
+    "owner": 157,
+    "ownerAt": 29888,
+    "stampAt": 29834,
+    "stream": 0,
+    "strings": [
+     [
+      29838,
+      29842
+     ],
+     [
+      29842,
+      29846
+     ],
+     [
+      29846,
+      29850
+     ]
+    ],
+    "type": "literal",
+    "words": [
+     29819,
+     29834
+    ]
+   },
+   {
+    "child": 163,
+    "code": 14000,
+    "file": "0e58185ee1c5fb36aebf48cc139b0f461e80630602bffa8bd779499feba6644b",
+    "laterOwnerCandidates": [],
+    "nextTagDelta": 2,
+    "owner": 157,
+    "ownerAt": 30068,
+    "stampAt": 30014,
+    "stream": 0,
+    "strings": [
+     [
+      30018,
+      30022
+     ],
+     [
+      30022,
+      30026
+     ],
+     [
+      30026,
+      30030
+     ]
+    ],
+    "type": "short",
+    "words": [
+     29999,
+     30014
+    ]
+   },
+   {
+    "child": 206,
+    "code": 14000,
+    "file": "0e58185ee1c5fb36aebf48cc139b0f461e80630602bffa8bd779499feba6644b",
+    "laterOwnerCandidates": [],
+    "nextTagDelta": 2,
+    "owner": 157,
+    "ownerAt": 30248,
+    "stampAt": 30194,
+    "stream": 0,
+    "strings": [
+     [
+      30198,
+      30202
+     ],
+     [
+      30202,
+      30206
+     ],
+     [
+      30206,
+      30210
+     ]
+    ],
+    "type": "short",
+    "words": [
+     30179,
+     30194
+    ]
+   },
+   {
+    "child": 226,
+    "code": 14000,
+    "file": "0e58185ee1c5fb36aebf48cc139b0f461e80630602bffa8bd779499feba6644b",
+    "laterOwnerCandidates": [],
+    "nextTagDelta": 2,
+    "owner": 223,
+    "ownerAt": 30436,
+    "stampAt": 30382,
+    "stream": 0,
+    "strings": [
+     [
+      30386,
+      30390
+     ],
+     [
+      30390,
+      30394
+     ],
+     [
+      30394,
+      30398
+     ]
+    ],
+    "type": "short",
+    "words": [
+     30367,
+     30382
+    ]
+   },
+   {
+    "child": 229,
+    "code": 14000,
+    "file": "0e58185ee1c5fb36aebf48cc139b0f461e80630602bffa8bd779499feba6644b",
+    "laterOwnerCandidates": [],
+    "nextTagDelta": 2,
+    "owner": 223,
+    "ownerAt": 30620,
+    "stampAt": 30566,
+    "stream": 0,
+    "strings": [
+     [
+      30570,
+      30574
+     ],
+     [
+      30574,
+      30578
+     ],
+     [
+      30578,
+      30582
+     ]
+    ],
+    "type": "short",
+    "words": [
+     30551,
+     30566
+    ]
+   },
+   {
+    "child": 307,
+    "code": 14000,
+    "file": "0e58185ee1c5fb36aebf48cc139b0f461e80630602bffa8bd779499feba6644b",
+    "laterOwnerCandidates": [],
+    "nextTagDelta": 2,
+    "owner": 303,
+    "ownerAt": 30812,
+    "stampAt": 30758,
+    "stream": 0,
+    "strings": [
+     [
+      30762,
+      30766
+     ],
+     [
+      30766,
+      30770
+     ],
+     [
+      30770,
+      30774
+     ]
+    ],
+    "type": "short",
+    "words": [
+     30743,
+     30758
+    ]
+   },
+   {
+    "child": 310,
+    "code": 14000,
+    "file": "0e58185ee1c5fb36aebf48cc139b0f461e80630602bffa8bd779499feba6644b",
+    "laterOwnerCandidates": [],
+    "nextTagDelta": 2,
+    "owner": 303,
+    "ownerAt": 31000,
+    "stampAt": 30946,
+    "stream": 0,
+    "strings": [
+     [
+      30950,
+      30954
+     ],
+     [
+      30954,
+      30958
+     ],
+     [
+      30958,
+      30962
+     ]
+    ],
+    "type": "short",
+    "words": [
+     30931,
+     30946
+    ]
+   },
+   {
+    "child": 313,
+    "code": 14000,
+    "file": "0e58185ee1c5fb36aebf48cc139b0f461e80630602bffa8bd779499feba6644b",
+    "laterOwnerCandidates": [],
+    "nextTagDelta": 2,
+    "owner": 303,
+    "ownerAt": 31188,
+    "stampAt": 31134,
+    "stream": 0,
+    "strings": [
+     [
+      31138,
+      31142
+     ],
+     [
+      31142,
+      31146
+     ],
+     [
+      31146,
+      31150
+     ]
+    ],
+    "type": "short",
+    "words": [
+     31119,
+     31134
+    ]
+   },
+   {
+    "child": 316,
+    "code": 14000,
+    "file": "0e58185ee1c5fb36aebf48cc139b0f461e80630602bffa8bd779499feba6644b",
+    "laterOwnerCandidates": [],
+    "nextTagDelta": 2,
+    "owner": 303,
+    "ownerAt": 31376,
+    "stampAt": 31322,
+    "stream": 0,
+    "strings": [
+     [
+      31326,
+      31330
+     ],
+     [
+      31330,
+      31334
+     ],
+     [
+      31334,
+      31338
+     ]
+    ],
+    "type": "short",
+    "words": [
+     31307,
+     31322
+    ]
+   },
+   {
+    "child": 214,
+    "code": 13000,
+    "file": "16365eced26b86424730163c091e8f018fc40a1777bcf08ef39d5c98e059161b",
+    "laterOwnerCandidates": [],
+    "nextTagDelta": 2,
+    "owner": 211,
+    "ownerAt": 25994,
+    "stampAt": 25941,
+    "stream": 0,
+    "strings": [
+     [
+      25945,
+      25949
+     ],
+     [
+      25949,
+      25953
+     ],
+     [
+      25953,
+      25957
+     ]
+    ],
+    "type": "literal",
+    "words": [
+     25926,
+     25941
+    ]
+   },
+   {
+    "child": 217,
+    "code": 13000,
+    "file": "16365eced26b86424730163c091e8f018fc40a1777bcf08ef39d5c98e059161b",
+    "laterOwnerCandidates": [],
+    "nextTagDelta": 2,
+    "owner": 211,
+    "ownerAt": 26176,
+    "stampAt": 26123,
+    "stream": 0,
+    "strings": [
+     [
+      26127,
+      26131
+     ],
+     [
+      26131,
+      26135
+     ],
+     [
+      26135,
+      26139
+     ]
+    ],
+    "type": "short",
+    "words": [
+     26108,
+     26123
+    ]
+   },
+   {
+    "child": 93,
+    "code": 14000,
+    "file": "1f7cf2e0b4a5b9ced22cb1c7d4bd200db1dafb2e0878e3a66bd73d5ddc5c3131",
+    "laterOwnerCandidates": [
+     25086
+    ],
+    "nextTagDelta": 2,
+    "owner": 90,
+    "ownerAt": 25001,
+    "stampAt": 24947,
+    "stream": 0,
+    "strings": [
+     [
+      24951,
+      24955
+     ],
+     [
+      24955,
+      24959
+     ],
+     [
+      24959,
+      24963
+     ]
+    ],
+    "type": "literal",
+    "words": [
+     24932,
+     24947
+    ]
+   },
+   {
+    "child": 130,
+    "code": 12000,
+    "file": "200baff9907af29eb49a3f9443113c3d65a83b98760f48c5ec1f78b6f1dba164",
+    "laterOwnerCandidates": [],
+    "nextTagDelta": 2,
+    "owner": 127,
+    "ownerAt": 24841,
+    "stampAt": 24792,
+    "stream": 0,
+    "strings": [
+     [
+      24796,
+      24800
+     ],
+     [
+      24800,
+      24804
+     ]
+    ],
+    "type": "literal",
+    "words": [
+     24777,
+     24792
+    ]
+   },
+   {
+    "child": 236,
+    "code": 13000,
+    "file": "4986c76513cafea6dd1c845331d559e9130f77ef5977ca49a182c4771328adf3",
+    "laterOwnerCandidates": [],
+    "nextTagDelta": 2,
+    "owner": 233,
+    "ownerAt": 25800,
+    "stampAt": 25747,
+    "stream": 0,
+    "strings": [
+     [
+      25751,
+      25755
+     ],
+     [
+      25755,
+      25759
+     ],
+     [
+      25759,
+      25763
+     ]
+    ],
+    "type": "literal",
+    "words": [
+     25732,
+     25747
+    ]
+   },
+   {
+    "child": 239,
+    "code": 13000,
+    "file": "4986c76513cafea6dd1c845331d559e9130f77ef5977ca49a182c4771328adf3",
+    "laterOwnerCandidates": [],
+    "nextTagDelta": 2,
+    "owner": 233,
+    "ownerAt": 26001,
+    "stampAt": 25948,
+    "stream": 0,
+    "strings": [
+     [
+      25952,
+      25956
+     ],
+     [
+      25956,
+      25960
+     ],
+     [
+      25960,
+      25964
+     ]
+    ],
+    "type": "short",
+    "words": [
+     25933,
+     25948
+    ]
+   },
+   {
+    "child": 242,
+    "code": 13000,
+    "file": "4986c76513cafea6dd1c845331d559e9130f77ef5977ca49a182c4771328adf3",
+    "laterOwnerCandidates": [],
+    "nextTagDelta": 2,
+    "owner": 233,
+    "ownerAt": 26179,
+    "stampAt": 26126,
+    "stream": 0,
+    "strings": [
+     [
+      26130,
+      26134
+     ],
+     [
+      26134,
+      26138
+     ],
+     [
+      26138,
+      26142
+     ]
+    ],
+    "type": "short",
+    "words": [
+     26111,
+     26126
+    ]
+   },
+   {
+    "child": 245,
+    "code": 13000,
+    "file": "4986c76513cafea6dd1c845331d559e9130f77ef5977ca49a182c4771328adf3",
+    "laterOwnerCandidates": [],
+    "nextTagDelta": 2,
+    "owner": 233,
+    "ownerAt": 26357,
+    "stampAt": 26304,
+    "stream": 0,
+    "strings": [
+     [
+      26308,
+      26312
+     ],
+     [
+      26312,
+      26316
+     ],
+     [
+      26316,
+      26320
+     ]
+    ],
+    "type": "short",
+    "words": [
+     26289,
+     26304
+    ]
+   },
+   {
+    "child": 162,
+    "code": 14000,
+    "file": "6662835c82c2662bc11ae02d1aceb8f6d7d0ee218d3fd8f177acbc710176d14a",
+    "laterOwnerCandidates": [],
+    "nextTagDelta": 2,
+    "owner": 159,
+    "ownerAt": 42799,
+    "stampAt": 42745,
+    "stream": 0,
+    "strings": [
+     [
+      42749,
+      42753
+     ],
+     [
+      42753,
+      42757
+     ],
+     [
+      42757,
+      42761
+     ]
+    ],
+    "type": "literal",
+    "words": [
+     42730,
+     42745
+    ]
+   },
+   {
+    "child": 165,
+    "code": 14000,
+    "file": "6662835c82c2662bc11ae02d1aceb8f6d7d0ee218d3fd8f177acbc710176d14a",
+    "laterOwnerCandidates": [],
+    "nextTagDelta": 2,
+    "owner": 159,
+    "ownerAt": 42983,
+    "stampAt": 42929,
+    "stream": 0,
+    "strings": [
+     [
+      42933,
+      42937
+     ],
+     [
+      42937,
+      42941
+     ],
+     [
+      42941,
+      42945
+     ]
+    ],
+    "type": "short",
+    "words": [
+     42914,
+     42929
+    ]
+   },
+   {
+    "child": 168,
+    "code": 14000,
+    "file": "6662835c82c2662bc11ae02d1aceb8f6d7d0ee218d3fd8f177acbc710176d14a",
+    "laterOwnerCandidates": [],
+    "nextTagDelta": 2,
+    "owner": 159,
+    "ownerAt": 43167,
+    "stampAt": 43113,
+    "stream": 0,
+    "strings": [
+     [
+      43117,
+      43121
+     ],
+     [
+      43121,
+      43125
+     ],
+     [
+      43125,
+      43129
+     ]
+    ],
+    "type": "short",
+    "words": [
+     43098,
+     43113
+    ]
+   },
+   {
+    "child": 171,
+    "code": 14000,
+    "file": "6662835c82c2662bc11ae02d1aceb8f6d7d0ee218d3fd8f177acbc710176d14a",
+    "laterOwnerCandidates": [],
+    "nextTagDelta": 2,
+    "owner": 159,
+    "ownerAt": 43351,
+    "stampAt": 43297,
+    "stream": 0,
+    "strings": [
+     [
+      43301,
+      43305
+     ],
+     [
+      43305,
+      43309
+     ],
+     [
+      43309,
+      43313
+     ]
+    ],
+    "type": "short",
+    "words": [
+     43282,
+     43297
+    ]
+   },
+   {
+    "child": 181,
+    "code": 14000,
+    "file": "6662835c82c2662bc11ae02d1aceb8f6d7d0ee218d3fd8f177acbc710176d14a",
+    "laterOwnerCandidates": [],
+    "nextTagDelta": 2,
+    "owner": 178,
+    "ownerAt": 43543,
+    "stampAt": 43489,
+    "stream": 0,
+    "strings": [
+     [
+      43493,
+      43497
+     ],
+     [
+      43497,
+      43501
+     ],
+     [
+      43501,
+      43505
+     ]
+    ],
+    "type": "short",
+    "words": [
+     43474,
+     43489
+    ]
+   },
+   {
+    "child": 184,
+    "code": 14000,
+    "file": "6662835c82c2662bc11ae02d1aceb8f6d7d0ee218d3fd8f177acbc710176d14a",
+    "laterOwnerCandidates": [],
+    "nextTagDelta": 2,
+    "owner": 178,
+    "ownerAt": 43727,
+    "stampAt": 43673,
+    "stream": 0,
+    "strings": [
+     [
+      43677,
+      43681
+     ],
+     [
+      43681,
+      43685
+     ],
+     [
+      43685,
+      43689
+     ]
+    ],
+    "type": "short",
+    "words": [
+     43658,
+     43673
+    ]
+   },
+   {
+    "child": 187,
+    "code": 14000,
+    "file": "6662835c82c2662bc11ae02d1aceb8f6d7d0ee218d3fd8f177acbc710176d14a",
+    "laterOwnerCandidates": [],
+    "nextTagDelta": 2,
+    "owner": 178,
+    "ownerAt": 43911,
+    "stampAt": 43857,
+    "stream": 0,
+    "strings": [
+     [
+      43861,
+      43865
+     ],
+     [
+      43865,
+      43869
+     ],
+     [
+      43869,
+      43873
+     ]
+    ],
+    "type": "short",
+    "words": [
+     43842,
+     43857
+    ]
+   },
+   {
+    "child": 190,
+    "code": 14000,
+    "file": "6662835c82c2662bc11ae02d1aceb8f6d7d0ee218d3fd8f177acbc710176d14a",
+    "laterOwnerCandidates": [],
+    "nextTagDelta": 2,
+    "owner": 178,
+    "ownerAt": 44095,
+    "stampAt": 44041,
+    "stream": 0,
+    "strings": [
+     [
+      44045,
+      44049
+     ],
+     [
+      44049,
+      44053
+     ],
+     [
+      44053,
+      44057
+     ]
+    ],
+    "type": "short",
+    "words": [
+     44026,
+     44041
+    ]
+   },
+   {
+    "child": 218,
+    "code": 14000,
+    "file": "6662835c82c2662bc11ae02d1aceb8f6d7d0ee218d3fd8f177acbc710176d14a",
+    "laterOwnerCandidates": [],
+    "nextTagDelta": 2,
+    "owner": 178,
+    "ownerAt": 44279,
+    "stampAt": 44225,
+    "stream": 0,
+    "strings": [
+     [
+      44229,
+      44233
+     ],
+     [
+      44233,
+      44237
+     ],
+     [
+      44237,
+      44241
+     ]
+    ],
+    "type": "short",
+    "words": [
+     44210,
+     44225
+    ]
+   },
+   {
+    "child": 221,
+    "code": 14000,
+    "file": "6662835c82c2662bc11ae02d1aceb8f6d7d0ee218d3fd8f177acbc710176d14a",
+    "laterOwnerCandidates": [],
+    "nextTagDelta": 2,
+    "owner": 178,
+    "ownerAt": 44463,
+    "stampAt": 44409,
+    "stream": 0,
+    "strings": [
+     [
+      44413,
+      44417
+     ],
+     [
+      44417,
+      44421
+     ],
+     [
+      44421,
+      44425
+     ]
+    ],
+    "type": "short",
+    "words": [
+     44394,
+     44409
+    ]
+   },
+   {
+    "child": 224,
+    "code": 14000,
+    "file": "6662835c82c2662bc11ae02d1aceb8f6d7d0ee218d3fd8f177acbc710176d14a",
+    "laterOwnerCandidates": [],
+    "nextTagDelta": 2,
+    "owner": 178,
+    "ownerAt": 44647,
+    "stampAt": 44593,
+    "stream": 0,
+    "strings": [
+     [
+      44597,
+      44601
+     ],
+     [
+      44601,
+      44605
+     ],
+     [
+      44605,
+      44609
+     ]
+    ],
+    "type": "short",
+    "words": [
+     44578,
+     44593
+    ]
+   },
+   {
+    "child": 227,
+    "code": 14000,
+    "file": "6662835c82c2662bc11ae02d1aceb8f6d7d0ee218d3fd8f177acbc710176d14a",
+    "laterOwnerCandidates": [],
+    "nextTagDelta": 2,
+    "owner": 178,
+    "ownerAt": 44831,
+    "stampAt": 44777,
+    "stream": 0,
+    "strings": [
+     [
+      44781,
+      44785
+     ],
+     [
+      44785,
+      44789
+     ],
+     [
+      44789,
+      44793
+     ]
+    ],
+    "type": "short",
+    "words": [
+     44762,
+     44777
+    ]
+   },
+   {
+    "child": 200,
+    "code": 14000,
+    "file": "6662835c82c2662bc11ae02d1aceb8f6d7d0ee218d3fd8f177acbc710176d14a",
+    "laterOwnerCandidates": [],
+    "nextTagDelta": 2,
+    "owner": 197,
+    "ownerAt": 45023,
+    "stampAt": 44969,
+    "stream": 0,
+    "strings": [
+     [
+      44973,
+      44977
+     ],
+     [
+      44977,
+      44981
+     ],
+     [
+      44981,
+      44985
+     ]
+    ],
+    "type": "short",
+    "words": [
+     44954,
+     44969
+    ]
+   },
+   {
+    "child": 203,
+    "code": 14000,
+    "file": "6662835c82c2662bc11ae02d1aceb8f6d7d0ee218d3fd8f177acbc710176d14a",
+    "laterOwnerCandidates": [],
+    "nextTagDelta": 2,
+    "owner": 197,
+    "ownerAt": 45207,
+    "stampAt": 45153,
+    "stream": 0,
+    "strings": [
+     [
+      45157,
+      45161
+     ],
+     [
+      45161,
+      45165
+     ],
+     [
+      45165,
+      45169
+     ]
+    ],
+    "type": "short",
+    "words": [
+     45138,
+     45153
+    ]
+   },
+   {
+    "child": 206,
+    "code": 14000,
+    "file": "6662835c82c2662bc11ae02d1aceb8f6d7d0ee218d3fd8f177acbc710176d14a",
+    "laterOwnerCandidates": [],
+    "nextTagDelta": 2,
+    "owner": 197,
+    "ownerAt": 45391,
+    "stampAt": 45337,
+    "stream": 0,
+    "strings": [
+     [
+      45341,
+      45345
+     ],
+     [
+      45345,
+      45349
+     ],
+     [
+      45349,
+      45353
+     ]
+    ],
+    "type": "short",
+    "words": [
+     45322,
+     45337
+    ]
+   },
+   {
+    "child": 209,
+    "code": 14000,
+    "file": "6662835c82c2662bc11ae02d1aceb8f6d7d0ee218d3fd8f177acbc710176d14a",
+    "laterOwnerCandidates": [],
+    "nextTagDelta": 2,
+    "owner": 197,
+    "ownerAt": 45575,
+    "stampAt": 45521,
+    "stream": 0,
+    "strings": [
+     [
+      45525,
+      45529
+     ],
+     [
+      45529,
+      45533
+     ],
+     [
+      45533,
+      45537
+     ]
+    ],
+    "type": "short",
+    "words": [
+     45506,
+     45521
+    ]
+   },
+   {
+    "child": 212,
+    "code": 14000,
+    "file": "6662835c82c2662bc11ae02d1aceb8f6d7d0ee218d3fd8f177acbc710176d14a",
+    "laterOwnerCandidates": [],
+    "nextTagDelta": 2,
+    "owner": 197,
+    "ownerAt": 45759,
+    "stampAt": 45705,
+    "stream": 0,
+    "strings": [
+     [
+      45709,
+      45713
+     ],
+     [
+      45713,
+      45717
+     ],
+     [
+      45717,
+      45721
+     ]
+    ],
+    "type": "short",
+    "words": [
+     45690,
+     45705
+    ]
+   },
+   {
+    "child": 215,
+    "code": 14000,
+    "file": "6662835c82c2662bc11ae02d1aceb8f6d7d0ee218d3fd8f177acbc710176d14a",
+    "laterOwnerCandidates": [],
+    "nextTagDelta": 2,
+    "owner": 197,
+    "ownerAt": 45943,
+    "stampAt": 45889,
+    "stream": 0,
+    "strings": [
+     [
+      45893,
+      45897
+     ],
+     [
+      45897,
+      45901
+     ],
+     [
+      45901,
+      45905
+     ]
+    ],
+    "type": "short",
+    "words": [
+     45874,
+     45889
+    ]
+   },
+   {
+    "child": 238,
+    "code": 14000,
+    "file": "6662835c82c2662bc11ae02d1aceb8f6d7d0ee218d3fd8f177acbc710176d14a",
+    "laterOwnerCandidates": [],
+    "nextTagDelta": 2,
+    "owner": 235,
+    "ownerAt": 46135,
+    "stampAt": 46081,
+    "stream": 0,
+    "strings": [
+     [
+      46085,
+      46089
+     ],
+     [
+      46089,
+      46093
+     ],
+     [
+      46093,
+      46097
+     ]
+    ],
+    "type": "short",
+    "words": [
+     46066,
+     46081
+    ]
+   },
+   {
+    "child": 241,
+    "code": 14000,
+    "file": "6662835c82c2662bc11ae02d1aceb8f6d7d0ee218d3fd8f177acbc710176d14a",
+    "laterOwnerCandidates": [],
+    "nextTagDelta": 2,
+    "owner": 235,
+    "ownerAt": 46319,
+    "stampAt": 46265,
+    "stream": 0,
+    "strings": [
+     [
+      46269,
+      46273
+     ],
+     [
+      46273,
+      46277
+     ],
+     [
+      46277,
+      46281
+     ]
+    ],
+    "type": "short",
+    "words": [
+     46250,
+     46265
+    ]
+   },
+   {
+    "child": 244,
+    "code": 14000,
+    "file": "6662835c82c2662bc11ae02d1aceb8f6d7d0ee218d3fd8f177acbc710176d14a",
+    "laterOwnerCandidates": [],
+    "nextTagDelta": 2,
+    "owner": 235,
+    "ownerAt": 46503,
+    "stampAt": 46449,
+    "stream": 0,
+    "strings": [
+     [
+      46453,
+      46457
+     ],
+     [
+      46457,
+      46461
+     ],
+     [
+      46461,
+      46465
+     ]
+    ],
+    "type": "short",
+    "words": [
+     46434,
+     46449
+    ]
+   },
+   {
+    "child": 247,
+    "code": 14000,
+    "file": "6662835c82c2662bc11ae02d1aceb8f6d7d0ee218d3fd8f177acbc710176d14a",
+    "laterOwnerCandidates": [],
+    "nextTagDelta": 2,
+    "owner": 235,
+    "ownerAt": 46687,
+    "stampAt": 46633,
+    "stream": 0,
+    "strings": [
+     [
+      46637,
+      46641
+     ],
+     [
+      46641,
+      46645
+     ],
+     [
+      46645,
+      46649
+     ]
+    ],
+    "type": "short",
+    "words": [
+     46618,
+     46633
+    ]
+   },
+   {
+    "child": 410,
+    "code": 14000,
+    "file": "6662835c82c2662bc11ae02d1aceb8f6d7d0ee218d3fd8f177acbc710176d14a",
+    "laterOwnerCandidates": [],
+    "nextTagDelta": 2,
+    "owner": 407,
+    "ownerAt": 46879,
+    "stampAt": 46825,
+    "stream": 0,
+    "strings": [
+     [
+      46829,
+      46833
+     ],
+     [
+      46833,
+      46837
+     ],
+     [
+      46837,
+      46841
+     ]
+    ],
+    "type": "short",
+    "words": [
+     46810,
+     46825
+    ]
+   },
+   {
+    "child": 413,
+    "code": 14000,
+    "file": "6662835c82c2662bc11ae02d1aceb8f6d7d0ee218d3fd8f177acbc710176d14a",
+    "laterOwnerCandidates": [],
+    "nextTagDelta": 2,
+    "owner": 407,
+    "ownerAt": 47063,
+    "stampAt": 47009,
+    "stream": 0,
+    "strings": [
+     [
+      47013,
+      47017
+     ],
+     [
+      47017,
+      47021
+     ],
+     [
+      47021,
+      47025
+     ]
+    ],
+    "type": "short",
+    "words": [
+     46994,
+     47009
+    ]
+   },
+   {
+    "child": 416,
+    "code": 14000,
+    "file": "6662835c82c2662bc11ae02d1aceb8f6d7d0ee218d3fd8f177acbc710176d14a",
+    "laterOwnerCandidates": [],
+    "nextTagDelta": 2,
+    "owner": 407,
+    "ownerAt": 47247,
+    "stampAt": 47193,
+    "stream": 0,
+    "strings": [
+     [
+      47197,
+      47201
+     ],
+     [
+      47201,
+      47205
+     ],
+     [
+      47205,
+      47209
+     ]
+    ],
+    "type": "short",
+    "words": [
+     47178,
+     47193
+    ]
+   },
+   {
+    "child": 419,
+    "code": 14000,
+    "file": "6662835c82c2662bc11ae02d1aceb8f6d7d0ee218d3fd8f177acbc710176d14a",
+    "laterOwnerCandidates": [],
+    "nextTagDelta": 2,
+    "owner": 407,
+    "ownerAt": 47431,
+    "stampAt": 47377,
+    "stream": 0,
+    "strings": [
+     [
+      47381,
+      47385
+     ],
+     [
+      47385,
+      47389
+     ],
+     [
+      47389,
+      47393
+     ]
+    ],
+    "type": "short",
+    "words": [
+     47362,
+     47377
+    ]
+   },
+   {
+    "child": 422,
+    "code": 14000,
+    "file": "6662835c82c2662bc11ae02d1aceb8f6d7d0ee218d3fd8f177acbc710176d14a",
+    "laterOwnerCandidates": [],
+    "nextTagDelta": 2,
+    "owner": 407,
+    "ownerAt": 47615,
+    "stampAt": 47561,
+    "stream": 0,
+    "strings": [
+     [
+      47565,
+      47569
+     ],
+     [
+      47569,
+      47573
+     ],
+     [
+      47573,
+      47577
+     ]
+    ],
+    "type": "short",
+    "words": [
+     47546,
+     47561
+    ]
+   },
+   {
+    "child": 425,
+    "code": 14000,
+    "file": "6662835c82c2662bc11ae02d1aceb8f6d7d0ee218d3fd8f177acbc710176d14a",
+    "laterOwnerCandidates": [],
+    "nextTagDelta": 2,
+    "owner": 407,
+    "ownerAt": 47799,
+    "stampAt": 47745,
+    "stream": 0,
+    "strings": [
+     [
+      47749,
+      47753
+     ],
+     [
+      47753,
+      47757
+     ],
+     [
+      47757,
+      47761
+     ]
+    ],
+    "type": "short",
+    "words": [
+     47730,
+     47745
+    ]
+   },
+   {
+    "child": 428,
+    "code": 14000,
+    "file": "6662835c82c2662bc11ae02d1aceb8f6d7d0ee218d3fd8f177acbc710176d14a",
+    "laterOwnerCandidates": [],
+    "nextTagDelta": 2,
+    "owner": 407,
+    "ownerAt": 47983,
+    "stampAt": 47929,
+    "stream": 0,
+    "strings": [
+     [
+      47933,
+      47937
+     ],
+     [
+      47937,
+      47941
+     ],
+     [
+      47941,
+      47945
+     ]
+    ],
+    "type": "short",
+    "words": [
+     47914,
+     47929
+    ]
+   },
+   {
+    "child": 431,
+    "code": 14000,
+    "file": "6662835c82c2662bc11ae02d1aceb8f6d7d0ee218d3fd8f177acbc710176d14a",
+    "laterOwnerCandidates": [],
+    "nextTagDelta": 2,
+    "owner": 407,
+    "ownerAt": 48167,
+    "stampAt": 48113,
+    "stream": 0,
+    "strings": [
+     [
+      48117,
+      48121
+     ],
+     [
+      48121,
+      48125
+     ],
+     [
+      48125,
+      48129
+     ]
+    ],
+    "type": "short",
+    "words": [
+     48098,
+     48113
+    ]
+   },
+   {
+    "child": 67,
+    "code": 13000,
+    "file": "99ec28b3b4cead06eda9679da7bed881c1ee7a5263ede33de306e7dd864c2730",
+    "laterOwnerCandidates": [],
+    "nextTagDelta": 2,
+    "owner": 64,
+    "ownerAt": 26005,
+    "stampAt": 25952,
+    "stream": 0,
+    "strings": [
+     [
+      25956,
+      25960
+     ],
+     [
+      25960,
+      25964
+     ],
+     [
+      25964,
+      25968
+     ]
+    ],
+    "type": "literal",
+    "words": [
+     25937,
+     25952
+    ]
+   },
+   {
+    "child": 70,
+    "code": 13000,
+    "file": "99ec28b3b4cead06eda9679da7bed881c1ee7a5263ede33de306e7dd864c2730",
+    "laterOwnerCandidates": [],
+    "nextTagDelta": 2,
+    "owner": 64,
+    "ownerAt": 26187,
+    "stampAt": 26134,
+    "stream": 0,
+    "strings": [
+     [
+      26138,
+      26142
+     ],
+     [
+      26142,
+      26146
+     ],
+     [
+      26146,
+      26150
+     ]
+    ],
+    "type": "short",
+    "words": [
+     26119,
+     26134
+    ]
+   },
+   {
+    "child": 73,
+    "code": 13000,
+    "file": "99ec28b3b4cead06eda9679da7bed881c1ee7a5263ede33de306e7dd864c2730",
+    "laterOwnerCandidates": [],
+    "nextTagDelta": 2,
+    "owner": 64,
+    "ownerAt": 26369,
+    "stampAt": 26316,
+    "stream": 0,
+    "strings": [
+     [
+      26320,
+      26324
+     ],
+     [
+      26324,
+      26328
+     ],
+     [
+      26328,
+      26332
+     ]
+    ],
+    "type": "short",
+    "words": [
+     26301,
+     26316
+    ]
+   },
+   {
+    "child": 76,
+    "code": 13000,
+    "file": "99ec28b3b4cead06eda9679da7bed881c1ee7a5263ede33de306e7dd864c2730",
+    "laterOwnerCandidates": [],
+    "nextTagDelta": 2,
+    "owner": 64,
+    "ownerAt": 26551,
+    "stampAt": 26498,
+    "stream": 0,
+    "strings": [
+     [
+      26502,
+      26506
+     ],
+     [
+      26506,
+      26510
+     ],
+     [
+      26510,
+      26514
+     ]
+    ],
+    "type": "short",
+    "words": [
+     26483,
+     26498
+    ]
+   },
+   {
+    "child": 291,
+    "code": 13000,
+    "file": "9c1266de593074dd9b6afacaaf4b74f419bd56e6ab84477fcd143c6ba965488c",
+    "laterOwnerCandidates": [],
+    "nextTagDelta": 2,
+    "owner": 288,
+    "ownerAt": 33173,
+    "stampAt": 33120,
+    "stream": 0,
+    "strings": [
+     [
+      33124,
+      33128
+     ],
+     [
+      33128,
+      33132
+     ],
+     [
+      33132,
+      33136
+     ]
+    ],
+    "type": "literal",
+    "words": [
+     33105,
+     33120
+    ]
+   },
+   {
+    "child": 294,
+    "code": 13000,
+    "file": "9c1266de593074dd9b6afacaaf4b74f419bd56e6ab84477fcd143c6ba965488c",
+    "laterOwnerCandidates": [],
+    "nextTagDelta": 2,
+    "owner": 288,
+    "ownerAt": 33359,
+    "stampAt": 33306,
+    "stream": 0,
+    "strings": [
+     [
+      33310,
+      33314
+     ],
+     [
+      33314,
+      33318
+     ],
+     [
+      33318,
+      33322
+     ]
+    ],
+    "type": "short",
+    "words": [
+     33291,
+     33306
+    ]
+   },
+   {
+    "child": 331,
+    "code": 13000,
+    "file": "9c1266de593074dd9b6afacaaf4b74f419bd56e6ab84477fcd143c6ba965488c",
+    "laterOwnerCandidates": [],
+    "nextTagDelta": 2,
+    "owner": 328,
+    "ownerAt": 33553,
+    "stampAt": 33500,
+    "stream": 0,
+    "strings": [
+     [
+      33504,
+      33508
+     ],
+     [
+      33508,
+      33512
+     ],
+     [
+      33512,
+      33516
+     ]
+    ],
+    "type": "short",
+    "words": [
+     33485,
+     33500
+    ]
+   },
+   {
+    "child": 334,
+    "code": 13000,
+    "file": "9c1266de593074dd9b6afacaaf4b74f419bd56e6ab84477fcd143c6ba965488c",
+    "laterOwnerCandidates": [],
+    "nextTagDelta": 2,
+    "owner": 328,
+    "ownerAt": 33731,
+    "stampAt": 33678,
+    "stream": 0,
+    "strings": [
+     [
+      33682,
+      33686
+     ],
+     [
+      33686,
+      33690
+     ],
+     [
+      33690,
+      33694
+     ]
+    ],
+    "type": "short",
+    "words": [
+     33663,
+     33678
+    ]
+   },
+   {
+    "child": 361,
+    "code": 13000,
+    "file": "9c1266de593074dd9b6afacaaf4b74f419bd56e6ab84477fcd143c6ba965488c",
+    "laterOwnerCandidates": [],
+    "nextTagDelta": 2,
+    "owner": 358,
+    "ownerAt": 33917,
+    "stampAt": 33864,
+    "stream": 0,
+    "strings": [
+     [
+      33868,
+      33872
+     ],
+     [
+      33872,
+      33876
+     ],
+     [
+      33876,
+      33880
+     ]
+    ],
+    "type": "short",
+    "words": [
+     33849,
+     33864
+    ]
+   },
+   {
+    "child": 364,
+    "code": 13000,
+    "file": "9c1266de593074dd9b6afacaaf4b74f419bd56e6ab84477fcd143c6ba965488c",
+    "laterOwnerCandidates": [],
+    "nextTagDelta": 2,
+    "owner": 358,
+    "ownerAt": 34099,
+    "stampAt": 34046,
+    "stream": 0,
+    "strings": [
+     [
+      34050,
+      34054
+     ],
+     [
+      34054,
+      34058
+     ],
+     [
+      34058,
+      34062
+     ]
+    ],
+    "type": "short",
+    "words": [
+     34031,
+     34046
+    ]
+   },
+   {
+    "child": 428,
+    "code": 13000,
+    "file": "b331fc2dd76719012c206c8b27e820a42453cff3c345fe386908d0fb61ee458a",
+    "laterOwnerCandidates": [],
+    "nextTagDelta": 2,
+    "owner": 425,
+    "ownerAt": 26848,
+    "stampAt": 26795,
+    "stream": 0,
+    "strings": [
+     [
+      26799,
+      26803
+     ],
+     [
+      26803,
+      26807
+     ],
+     [
+      26807,
+      26811
+     ]
+    ],
+    "type": "literal",
+    "words": [
+     26780,
+     26795
+    ]
+   },
+   {
+    "child": 515,
+    "code": 13000,
+    "file": "b331fc2dd76719012c206c8b27e820a42453cff3c345fe386908d0fb61ee458a",
+    "laterOwnerCandidates": [],
+    "nextTagDelta": -15,
+    "owner": 425,
+    "ownerAt": 27097,
+    "stampAt": 27028,
+    "stream": 0,
+    "strings": [
+     [
+      27032,
+      27036
+     ],
+     [
+      27036,
+      27040
+     ],
+     [
+      27040,
+      27044
+     ]
+    ],
+    "type": "instance",
+    "words": [
+     27013,
+     27028
+    ]
+   },
+   {
+    "child": 119,
+    "code": 12000,
+    "file": "b9eda3934aa839ba968e244ba97bfe8d15881b8b6b6ab3fb11a4b0cef0f74e44",
+    "laterOwnerCandidates": [
+     26528
+    ],
+    "nextTagDelta": 2,
+    "owner": 116,
+    "ownerAt": 26448,
+    "stampAt": 26399,
+    "stream": 0,
+    "strings": [
+     [
+      26403,
+      26407
+     ],
+     [
+      26407,
+      26411
+     ]
+    ],
+    "type": "literal",
+    "words": [
+     26384,
+     26399
+    ]
+   },
+   {
+    "child": 122,
+    "code": 12000,
+    "file": "b9eda3934aa839ba968e244ba97bfe8d15881b8b6b6ab3fb11a4b0cef0f74e44",
+    "laterOwnerCandidates": [
+     26702
+    ],
+    "nextTagDelta": 2,
+    "owner": 116,
+    "ownerAt": 26622,
+    "stampAt": 26573,
+    "stream": 0,
+    "strings": [
+     [
+      26577,
+      26581
+     ],
+     [
+      26581,
+      26585
+     ]
+    ],
+    "type": "short",
+    "words": [
+     26558,
+     26573
+    ]
+   },
+   {
+    "child": 125,
+    "code": 12000,
+    "file": "b9eda3934aa839ba968e244ba97bfe8d15881b8b6b6ab3fb11a4b0cef0f74e44",
+    "laterOwnerCandidates": [
+     26876
+    ],
+    "nextTagDelta": 2,
+    "owner": 116,
+    "ownerAt": 26796,
+    "stampAt": 26747,
+    "stream": 0,
+    "strings": [
+     [
+      26751,
+      26755
+     ],
+     [
+      26755,
+      26759
+     ]
+    ],
+    "type": "short",
+    "words": [
+     26732,
+     26747
+    ]
+   },
+   {
+    "child": 128,
+    "code": 12000,
+    "file": "b9eda3934aa839ba968e244ba97bfe8d15881b8b6b6ab3fb11a4b0cef0f74e44",
+    "laterOwnerCandidates": [
+     27050
+    ],
+    "nextTagDelta": 2,
+    "owner": 116,
+    "ownerAt": 26970,
+    "stampAt": 26921,
+    "stream": 0,
+    "strings": [
+     [
+      26925,
+      26929
+     ],
+     [
+      26929,
+      26933
+     ]
+    ],
+    "type": "short",
+    "words": [
+     26906,
+     26921
+    ]
+   },
+   {
+    "child": 54,
+    "code": 12000,
+    "file": "cc5d861d660a802acb10c77eec1243aee6c4307e66faa9b00434ce70bd6fe852",
+    "laterOwnerCandidates": [],
+    "nextTagDelta": 2,
+    "owner": 51,
+    "ownerAt": 25568,
+    "stampAt": 25519,
+    "stream": 0,
+    "strings": [
+     [
+      25523,
+      25527
+     ],
+     [
+      25527,
+      25531
+     ]
+    ],
+    "type": "literal",
+    "words": [
+     25504,
+     25519
+    ]
+   },
+   {
+    "child": 57,
+    "code": 12000,
+    "file": "cc5d861d660a802acb10c77eec1243aee6c4307e66faa9b00434ce70bd6fe852",
+    "laterOwnerCandidates": [],
+    "nextTagDelta": 2,
+    "owner": 51,
+    "ownerAt": 25742,
+    "stampAt": 25693,
+    "stream": 0,
+    "strings": [
+     [
+      25697,
+      25701
+     ],
+     [
+      25701,
+      25705
+     ]
+    ],
+    "type": "short",
+    "words": [
+     25678,
+     25693
+    ]
+   },
+   {
+    "child": 89,
+    "code": 12000,
+    "file": "d3c757cca1dea95ac6101f4c7ea53cda888c76d64e4f9ec0a353882340bd147c",
+    "laterOwnerCandidates": [],
+    "nextTagDelta": -7,
+    "owner": 86,
+    "ownerAt": 25173,
+    "stampAt": 25124,
+    "stream": 0,
+    "strings": [
+     [
+      25128,
+      25132
+     ],
+     [
+      25132,
+      25136
+     ]
+    ],
+    "type": "literal",
+    "words": [
+     25109,
+     25124
+    ]
+   },
+   {
+    "child": 91,
+    "code": 12000,
+    "file": "d3c757cca1dea95ac6101f4c7ea53cda888c76d64e4f9ec0a353882340bd147c",
+    "laterOwnerCandidates": [],
+    "nextTagDelta": 2,
+    "owner": 86,
+    "ownerAt": 25410,
+    "stampAt": 25345,
+    "stream": 0,
+    "strings": [
+     [
+      25349,
+      25353
+     ],
+     [
+      25353,
+      25357
+     ]
+    ],
+    "type": "instance",
+    "words": [
+     25330,
+     25345
+    ]
+   },
+   {
+    "child": 285,
+    "code": 13000,
+    "file": "d3cef046f48c11627dd9690b499c7c5e37d205163c0737c5cbc28428c5eca408",
+    "laterOwnerCandidates": [],
+    "nextTagDelta": 2,
+    "owner": 282,
+    "ownerAt": 25290,
+    "stampAt": 25237,
+    "stream": 0,
+    "strings": [
+     [
+      25241,
+      25245
+     ],
+     [
+      25245,
+      25249
+     ],
+     [
+      25249,
+      25253
+     ]
+    ],
+    "type": "literal",
+    "words": [
+     25222,
+     25237
+    ]
+   }
+  ]
+ },
+ "original": {
+  "bySaveCode": {
+   "15000": {
+    "documentRootExact": 4,
+    "emptyCStrings": 12,
+    "holdersWithAnotherOwnerWordInWindow": 0,
+    "instance": 0,
+    "laterTagStepException": 0,
+    "ownerIdExact": 4,
+    "shiftedOwnerEqual": 0,
+    "shiftedRootEqual": 0,
+    "slots": 4
+   },
+   "17000": {
+    "documentRootExact": 4,
+    "emptyCStrings": 12,
+    "holdersWithAnotherOwnerWordInWindow": 0,
+    "instance": 0,
+    "laterTagStepException": 0,
+    "ownerIdExact": 4,
+    "shiftedOwnerEqual": 0,
+    "shiftedRootEqual": 0,
+    "slots": 4
+   }
+  },
+  "counts": {
+   "documentRootExact": 8,
+   "emptyCStrings": 24,
+   "holdersWithAnotherOwnerWordInWindow": 0,
+   "instance": 0,
+   "laterTagStepException": 0,
+   "ownerIdExact": 8,
+   "shiftedOwnerEqual": 0,
+   "shiftedRootEqual": 0,
+   "slots": 8
+  },
+  "records": [
+   {
+    "child": 109,
+    "code": 17000,
+    "file": "72454b269924d6361d3b88a1e7f4ce217751abdf5e413580ac62d23392897711",
+    "laterOwnerCandidates": [],
+    "nextTagDelta": 2,
+    "owner": 76,
+    "ownerAt": 31211,
+    "stampAt": 31143,
+    "stream": 5,
+    "strings": [
+     [
+      31147,
+      31151
+     ],
+     [
+      31151,
+      31155
+     ],
+     [
+      31155,
+      31159
+     ]
+    ],
+    "type": "literal",
+    "words": [
+     31128,
+     31143
+    ]
+   },
+   {
+    "child": 112,
+    "code": 17000,
+    "file": "72454b269924d6361d3b88a1e7f4ce217751abdf5e413580ac62d23392897711",
+    "laterOwnerCandidates": [],
+    "nextTagDelta": 2,
+    "owner": 76,
+    "ownerAt": 31423,
+    "stampAt": 31355,
+    "stream": 5,
+    "strings": [
+     [
+      31359,
+      31363
+     ],
+     [
+      31363,
+      31367
+     ],
+     [
+      31367,
+      31371
+     ]
+    ],
+    "type": "short",
+    "words": [
+     31340,
+     31355
+    ]
+   },
+   {
+    "child": 115,
+    "code": 17000,
+    "file": "72454b269924d6361d3b88a1e7f4ce217751abdf5e413580ac62d23392897711",
+    "laterOwnerCandidates": [],
+    "nextTagDelta": 2,
+    "owner": 76,
+    "ownerAt": 31635,
+    "stampAt": 31567,
+    "stream": 5,
+    "strings": [
+     [
+      31571,
+      31575
+     ],
+     [
+      31575,
+      31579
+     ],
+     [
+      31579,
+      31583
+     ]
+    ],
+    "type": "short",
+    "words": [
+     31552,
+     31567
+    ]
+   },
+   {
+    "child": 118,
+    "code": 17000,
+    "file": "72454b269924d6361d3b88a1e7f4ce217751abdf5e413580ac62d23392897711",
+    "laterOwnerCandidates": [],
+    "nextTagDelta": 2,
+    "owner": 76,
+    "ownerAt": 31847,
+    "stampAt": 31779,
+    "stream": 5,
+    "strings": [
+     [
+      31783,
+      31787
+     ],
+     [
+      31787,
+      31791
+     ],
+     [
+      31791,
+      31795
+     ]
+    ],
+    "type": "short",
+    "words": [
+     31764,
+     31779
+    ]
+   },
+   {
+    "child": 119,
+    "code": 15000,
+    "file": "a0ab30c8d8a4cb376205a4db213b5f487afab7bd72e9b0222c7e0d743cf58b55",
+    "laterOwnerCandidates": [],
+    "nextTagDelta": 2,
+    "owner": 116,
+    "ownerAt": 27967,
+    "stampAt": 27913,
+    "stream": 4,
+    "strings": [
+     [
+      27917,
+      27921
+     ],
+     [
+      27921,
+      27925
+     ],
+     [
+      27925,
+      27929
+     ]
+    ],
+    "type": "literal",
+    "words": [
+     27898,
+     27913
+    ]
+   },
+   {
+    "child": 122,
+    "code": 15000,
+    "file": "a0ab30c8d8a4cb376205a4db213b5f487afab7bd72e9b0222c7e0d743cf58b55",
+    "laterOwnerCandidates": [],
+    "nextTagDelta": 2,
+    "owner": 116,
+    "ownerAt": 28147,
+    "stampAt": 28093,
+    "stream": 4,
+    "strings": [
+     [
+      28097,
+      28101
+     ],
+     [
+      28101,
+      28105
+     ],
+     [
+      28105,
+      28109
+     ]
+    ],
+    "type": "short",
+    "words": [
+     28078,
+     28093
+    ]
+   },
+   {
+    "child": 132,
+    "code": 15000,
+    "file": "a0ab30c8d8a4cb376205a4db213b5f487afab7bd72e9b0222c7e0d743cf58b55",
+    "laterOwnerCandidates": [],
+    "nextTagDelta": 2,
+    "owner": 129,
+    "ownerAt": 28335,
+    "stampAt": 28281,
+    "stream": 4,
+    "strings": [
+     [
+      28285,
+      28289
+     ],
+     [
+      28289,
+      28293
+     ],
+     [
+      28293,
+      28297
+     ]
+    ],
+    "type": "short",
+    "words": [
+     28266,
+     28281
+    ]
+   },
+   {
+    "child": 232,
+    "code": 15000,
+    "file": "a0ab30c8d8a4cb376205a4db213b5f487afab7bd72e9b0222c7e0d743cf58b55",
+    "laterOwnerCandidates": [],
+    "nextTagDelta": 2,
+    "owner": 129,
+    "ownerAt": 28515,
+    "stampAt": 28461,
+    "stream": 4,
+    "strings": [
+     [
+      28465,
+      28469
+     ],
+     [
+      28469,
+      28473
+     ],
+     [
+      28473,
+      28477
+     ]
+    ],
+    "type": "short",
+    "words": [
+     28446,
+     28461
+    ]
+   }
+  ]
+ }
+}
