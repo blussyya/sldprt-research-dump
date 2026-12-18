@@ -1,0 +1,630 @@
+{
+  "byCode": {
+    "11000": {
+      "axisMatched": 5,
+      "axisShiftMinusTested": 8,
+      "axisShiftPlusTested": 8,
+      "axisTested": 8,
+      "bytes": 1854,
+      "notFixedTwo": 1,
+      "relations": 23,
+      "tables": 1
+    },
+    "12000": {
+      "axisMatched": 70,
+      "axisShiftMinusMatched": 10,
+      "axisShiftMinusTested": 70,
+      "axisShiftPlusMatched": 8,
+      "axisShiftPlusTested": 72,
+      "axisTested": 76,
+      "bytes": 21960,
+      "notFixedTwo": 5,
+      "relations": 242,
+      "tables": 5,
+      "tangentMatched": 9,
+      "tangentTested": 12
+    },
+    "13000": {
+      "axisMatched": 4,
+      "axisShiftMinusTested": 3,
+      "axisShiftPlusTested": 3,
+      "axisTested": 4,
+      "bytes": 692,
+      "notFixedTwo": 1,
+      "relations": 8,
+      "tables": 1,
+      "tangentMatched": 1,
+      "tangentTested": 1
+    },
+    "16000": {
+      "axisMatched": 33,
+      "axisShiftMinusMatched": 7,
+      "axisShiftMinusTested": 34,
+      "axisShiftPlusMatched": 6,
+      "axisShiftPlusTested": 35,
+      "axisTested": 37,
+      "bytes": 12648,
+      "nonTwoWitnesses": 3,
+      "notFixedTwo": 3,
+      "relations": 136,
+      "tables": 3
+    },
+    "8000": {
+      "axisMatched": 28,
+      "axisShiftMinusMatched": 7,
+      "axisShiftMinusTested": 50,
+      "axisShiftPlusMatched": 10,
+      "axisShiftPlusTested": 53,
+      "axisTested": 56,
+      "bytes": 19502,
+      "nonTwoWitnesses": 1,
+      "notFixedTwo": 7,
+      "relations": 235,
+      "tables": 7,
+      "tangentMatched": 8,
+      "tangentTested": 11
+    }
+  },
+  "failed": [
+    [
+      18000,
+      "prefix sentinel",
+      37
+    ],
+    [
+      19000,
+      "prefix sentinel",
+      11
+    ],
+    [
+      7000,
+      "empty table",
+      125
+    ],
+    [
+      8000,
+      "empty table",
+      47
+    ],
+    [
+      9000,
+      "empty table",
+      185
+    ],
+    [
+      10000,
+      "empty table",
+      2
+    ],
+    [
+      11000,
+      "empty table",
+      108
+    ],
+    [
+      11000,
+      "prefix sentinel",
+      2
+    ],
+    [
+      12000,
+      "empty table",
+      77
+    ],
+    [
+      13000,
+      "empty table",
+      78
+    ],
+    [
+      15000,
+      "prefix sentinel",
+      29
+    ],
+    [
+      15000,
+      "empty table",
+      41
+    ],
+    [
+      16000,
+      "prefix sentinel",
+      144
+    ],
+    [
+      16000,
+      "empty table",
+      34
+    ],
+    [
+      17000,
+      "prefix sentinel",
+      42
+    ],
+    [
+      17000,
+      "empty table",
+      34
+    ],
+    [
+      18000,
+      "empty table",
+      136
+    ],
+    [
+      19000,
+      "empty table",
+      8
+    ],
+    [
+      14000,
+      "empty table",
+      40
+    ]
+  ],
+  "rows": [
+    [
+      "0739c559",
+      8000,
+      7,
+      484135,
+      487313,
+      "variantDimensionHandleBody.threeFooterWordsUnknown",
+      "displayDimension.displayTag",
+      false,
+      [
+        20,
+        9,
+        13
+      ],
+      {
+        "axisMatched": 6,
+        "axisShiftMinusMatched": 1,
+        "axisShiftMinusTested": 11,
+        "axisShiftPlusMatched": 2,
+        "axisShiftPlusTested": 12,
+        "axisTested": 12
+      }
+    ],
+    [
+      "0739c559",
+      8000,
+      7,
+      650418,
+      651958,
+      "dimensionHandleBody.threeOneWords",
+      "displayedDimensionRepeat.shortTag",
+      false,
+      [
+        4,
+        12,
+        0
+      ],
+      {
+        "axisMatched": 1,
+        "axisShiftMinusMatched": 1,
+        "axisShiftMinusTested": 3,
+        "axisShiftPlusMatched": 1,
+        "axisShiftPlusTested": 2,
+        "axisTested": 3,
+        "tangentMatched": 2,
+        "tangentTested": 3
+      }
+    ],
+    [
+      "0739c559",
+      8000,
+      7,
+      688335,
+      692629,
+      "dimensionHandleBody.threeOneWords",
+      "displayedDimensionRepeat.shortTag",
+      false,
+      [
+        2,
+        39,
+        0
+      ],
+      {
+        "axisShiftMinusTested": 1,
+        "axisShiftPlusTested": 1,
+        "axisTested": 2,
+        "tangentMatched": 6,
+        "tangentTested": 8
+      }
+    ],
+    [
+      "0739c559",
+      8000,
+      7,
+      853743,
+      854699,
+      "variantDimensionHandleBody.threeFooterWordsUnknown",
+      "displayedDimensionRepeat.shortTag",
+      false,
+      [
+        3,
+        7,
+        0
+      ],
+      {
+        "axisMatched": 3,
+        "axisShiftMinusMatched": 2,
+        "axisShiftMinusTested": 2,
+        "axisShiftPlusMatched": 1,
+        "axisShiftPlusTested": 2,
+        "axisTested": 3
+      }
+    ],
+    [
+      "0739c559",
+      8000,
+      7,
+      1104532,
+      1107710,
+      "variantDimensionHandleBody.threeFooterWordsUnknown",
+      "archiveDisplay.displayClassTag",
+      false,
+      [
+        20,
+        9,
+        13
+      ],
+      {
+        "axisMatched": 6,
+        "axisShiftMinusMatched": 1,
+        "axisShiftMinusTested": 11,
+        "axisShiftPlusMatched": 2,
+        "axisShiftPlusTested": 12,
+        "axisTested": 12
+      }
+    ],
+    [
+      "0739c559",
+      8000,
+      7,
+      1145030,
+      1148208,
+      "variantDimensionHandleBody.threeFooterWordsUnknown",
+      "archiveDisplay.displayClassTag",
+      false,
+      [
+        20,
+        9,
+        13
+      ],
+      {
+        "axisMatched": 6,
+        "axisShiftMinusMatched": 1,
+        "axisShiftMinusTested": 11,
+        "axisShiftPlusMatched": 2,
+        "axisShiftPlusTested": 12,
+        "axisTested": 12
+      }
+    ],
+    [
+      "0739c559",
+      8000,
+      7,
+      1186999,
+      1190177,
+      "variantDimensionHandleBody.threeFooterWordsUnknown",
+      "archiveDisplay.displayClassTag",
+      false,
+      [
+        20,
+        9,
+        13
+      ],
+      {
+        "axisMatched": 6,
+        "axisShiftMinusMatched": 1,
+        "axisShiftMinusTested": 11,
+        "axisShiftPlusMatched": 2,
+        "axisShiftPlusTested": 12,
+        "axisTested": 12
+      }
+    ],
+    [
+      "ca465363",
+      11000,
+      8,
+      377874,
+      379728,
+      "dimensionHandleBody.threeOneWords",
+      "displayedDimensionRepeat.shortTag",
+      false,
+      [
+        8,
+        5,
+        10
+      ],
+      {
+        "axisMatched": 5,
+        "axisShiftMinusTested": 8,
+        "axisShiftPlusTested": 8,
+        "axisTested": 8
+      }
+    ],
+    [
+      "54b05886",
+      12000,
+      8,
+      53751,
+      57527,
+      "dimensionHandleBody.threeOneWords",
+      "displayedDimensionRepeat.shortTag",
+      false,
+      [
+        14,
+        28,
+        0
+      ],
+      {
+        "axisMatched": 14,
+        "axisShiftMinusMatched": 4,
+        "axisShiftMinusTested": 13,
+        "axisShiftPlusMatched": 3,
+        "axisShiftPlusTested": 13,
+        "axisTested": 14
+      }
+    ],
+    [
+      "54b05886",
+      12000,
+      8,
+      237187,
+      243089,
+      "dimensionHandleBody.threeOneWords",
+      "displayedDimensionRepeat.shortTag",
+      false,
+      [
+        20,
+        45,
+        0
+      ],
+      {
+        "axisMatched": 17,
+        "axisShiftMinusMatched": 1,
+        "axisShiftMinusTested": 19,
+        "axisShiftPlusMatched": 1,
+        "axisShiftPlusTested": 20,
+        "axisTested": 20
+      }
+    ],
+    [
+      "a3a44709",
+      12000,
+      7,
+      30679,
+      33389,
+      "dimensionHandleBody.threeOneWords",
+      "reverseDimension.displayClassTag",
+      false,
+      [
+        8,
+        21,
+        0
+      ],
+      {
+        "axisMatched": 8,
+        "axisShiftMinusTested": 6,
+        "axisShiftPlusTested": 6,
+        "axisTested": 8,
+        "tangentMatched": 9,
+        "tangentTested": 12
+      }
+    ],
+    [
+      "d381ebab",
+      12000,
+      8,
+      53094,
+      56764,
+      "dimensionHandleBody.threeOneWords",
+      "displayedDimensionRepeat.shortTag",
+      false,
+      [
+        14,
+        27,
+        0
+      ],
+      {
+        "axisMatched": 14,
+        "axisShiftMinusMatched": 4,
+        "axisShiftMinusTested": 13,
+        "axisShiftPlusMatched": 3,
+        "axisShiftPlusTested": 13,
+        "axisTested": 14
+      }
+    ],
+    [
+      "d381ebab",
+      12000,
+      8,
+      219105,
+      225007,
+      "dimensionHandleBody.threeOneWords",
+      "displayedDimensionRepeat.shortTag",
+      false,
+      [
+        20,
+        45,
+        0
+      ],
+      {
+        "axisMatched": 17,
+        "axisShiftMinusMatched": 1,
+        "axisShiftMinusTested": 19,
+        "axisShiftPlusMatched": 1,
+        "axisShiftPlusTested": 20,
+        "axisTested": 20
+      }
+    ],
+    [
+      "543861c9",
+      13000,
+      9,
+      34721,
+      35413,
+      "dimensionHandleBody.threeOneWords",
+      "displayedDimensionRepeat.shortTag",
+      false,
+      [
+        4,
+        4,
+        0
+      ],
+      {
+        "axisMatched": 4,
+        "axisShiftMinusTested": 3,
+        "axisShiftPlusTested": 3,
+        "axisTested": 4,
+        "tangentMatched": 1,
+        "tangentTested": 1
+      }
+    ],
+    [
+      "3edbf014",
+      16000,
+      9,
+      100898,
+      102914,
+      "dimensionHandleBody.threeOneWords",
+      "displayedDimensionRepeat.shortTag",
+      false,
+      [
+        3,
+        17,
+        0
+      ],
+      {
+        "axisMatched": 3,
+        "axisShiftMinusMatched": 1,
+        "axisShiftMinusTested": 2,
+        "axisShiftPlusMatched": 1,
+        "axisShiftPlusTested": 2,
+        "axisTested": 3
+      }
+    ],
+    [
+      "3edbf014",
+      16000,
+      9,
+      485168,
+      489328,
+      "variantDimensionHandleBody.threeFooterWordsUnknown",
+      "displayedDimensionRepeat.shortTag",
+      false,
+      [
+        27,
+        25,
+        0
+      ],
+      {
+        "axisMatched": 24,
+        "axisShiftMinusMatched": 4,
+        "axisShiftMinusTested": 26,
+        "axisShiftPlusMatched": 3,
+        "axisShiftPlusTested": 27,
+        "axisTested": 27
+      }
+    ],
+    [
+      "4803f393",
+      16000,
+      9,
+      603279,
+      609751,
+      "dimensionHandleBody.threeOneWords",
+      "displayedDimensionRepeat.shortTag",
+      false,
+      [
+        7,
+        57,
+        0
+      ],
+      {
+        "axisMatched": 6,
+        "axisShiftMinusMatched": 2,
+        "axisShiftMinusTested": 6,
+        "axisShiftPlusMatched": 2,
+        "axisShiftPlusTested": 6,
+        "axisTested": 7
+      }
+    ]
+  ],
+  "scan": {
+    "zeroPrefixTested": 1197
+  },
+  "totals": {
+    "axisMatched": 140,
+    "axisShiftMinusMatched": 24,
+    "axisShiftMinusTested": 165,
+    "axisShiftPlusMatched": 24,
+    "axisShiftPlusTested": 171,
+    "axisTested": 181,
+    "bytes": 56656,
+    "distinctParts": 8,
+    "nonTwoWitnesses": 4,
+    "notFixedTwo": 17,
+    "relations": 644,
+    "tables": 17,
+    "tangentMatched": 18,
+    "tangentTested": 24
+  },
+  "witnesses": [
+    [
+      "0739c559",
+      8000,
+      7,
+      690917,
+      6,
+      6,
+      "tangent",
+      3.469446951953614e-18,
+      [
+        0.0050800000000010715
+      ]
+    ],
+    [
+      "4803f393",
+      16000,
+      9,
+      603693,
+      12,
+      3,
+      "pointOnLine",
+      1.439980797627623e-17,
+      [
+        0.003799910883179221,
+        0.10500000000000001
+      ]
+    ],
+    [
+      "4803f393",
+      16000,
+      9,
+      603799,
+      12,
+      3,
+      "pointOnLine",
+      0.0,
+      [
+        0.105,
+        0.105
+      ]
+    ],
+    [
+      "4803f393",
+      16000,
+      9,
+      607191,
+      9,
+      3,
+      "notCoincident",
+      0.001838477631085018,
+      []
+    ]
+  ]
+}
