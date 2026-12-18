@@ -1,0 +1,1972 @@
+[
+  {
+    "file": "2f1219832c5082e99bb06ea5180191972b2d8dcbf0d3fc8e3e22d580fde7d78d",
+    "version": 16000,
+    "stream": 9,
+    "archiveRecords": [
+      {
+        "at": 47381,
+        "distinct": true,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 92385,
+        "distinct": false,
+        "circleStateMatches": 1,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 1,
+        "maxErrorMetres": 0,
+        "firstWitness": {
+          "phase": 6910,
+          "kind": "fullTurn",
+          "coveredRadians": 6.283185307179586,
+          "edges": [
+            [
+              776,
+              [
+                574
+              ]
+            ]
+          ]
+        }
+      }
+    ],
+    "visited": 25,
+    "noFaceStates": 2,
+    "topologyFailures": 0,
+    "nativeBuildFailures": 0,
+    "replayClosureFailures": 0,
+    "hasNativePartition": true
+  },
+  {
+    "file": "3edbf01444b9e0819f78c9c6b2872241da0efdae4b26cd0fef24f87fd19c11d8",
+    "version": 16000,
+    "stream": 9,
+    "archiveRecords": [
+      {
+        "at": 539777,
+        "distinct": true,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 540361,
+        "distinct": true,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 540945,
+        "distinct": true,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      }
+    ],
+    "visited": 32,
+    "noFaceStates": 2,
+    "topologyFailures": 0,
+    "nativeBuildFailures": 0,
+    "replayClosureFailures": 0,
+    "hasNativePartition": true
+  },
+  {
+    "file": "4803f393c2928c7ea77815e6bda2b3feb954190fb1f4b2448858d1b890ce6101",
+    "version": 16000,
+    "stream": 9,
+    "archiveRecords": [
+      {
+        "at": 98651,
+        "distinct": true,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 99072,
+        "distinct": true,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 99493,
+        "distinct": true,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 168906,
+        "distinct": true,
+        "circleStateMatches": 73,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 1.3877787807814457e-17,
+        "firstWitness": {
+          "phase": "saved:0",
+          "kind": "circleOnly",
+          "coveredRadians": 0.8869495166136883,
+          "edges": [
+            [
+              1020,
+              [
+                1693
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "at": 169768,
+        "distinct": true,
+        "circleStateMatches": 73,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 1.3877787807814457e-17,
+        "firstWitness": {
+          "phase": "saved:0",
+          "kind": "circleOnly",
+          "coveredRadians": 0.8869495166136847,
+          "edges": [
+            [
+              28590,
+              [
+                1693
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "at": 170630,
+        "distinct": true,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 171492,
+        "distinct": true,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 189047,
+        "distinct": false,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 189468,
+        "distinct": false,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 189889,
+        "distinct": false,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 190310,
+        "distinct": false,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 190731,
+        "distinct": false,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 191152,
+        "distinct": false,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 220373,
+        "distinct": true,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 220983,
+        "distinct": true,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 265610,
+        "distinct": true,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 266114,
+        "distinct": true,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 266618,
+        "distinct": true,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 267122,
+        "distinct": true,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 277309,
+        "distinct": false,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 278143,
+        "distinct": false,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 279201,
+        "distinct": false,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 807978,
+        "distinct": false,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 836439,
+        "distinct": false,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 860510,
+        "distinct": false,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 944770,
+        "distinct": true,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 945688,
+        "distinct": true,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 946606,
+        "distinct": true,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 947524,
+        "distinct": true,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 1044140,
+        "distinct": true,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 1045050,
+        "distinct": true,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 1045960,
+        "distinct": true,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 1046870,
+        "distinct": true,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 1063799,
+        "distinct": true,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 1064409,
+        "distinct": true,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 1065243,
+        "distinct": true,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 1065965,
+        "distinct": true,
+        "circleStateMatches": 50,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 1.3877787807814457e-17,
+        "firstWitness": {
+          "phase": "saved:0",
+          "kind": "circleOnly",
+          "coveredRadians": 0.714549410168206,
+          "edges": [
+            [
+              28584,
+              [
+                1693
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "at": 1084809,
+        "distinct": true,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 1085419,
+        "distinct": true,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 1086029,
+        "distinct": true,
+        "circleStateMatches": 50,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 1.3877787807814457e-17,
+        "firstWitness": {
+          "phase": "saved:0",
+          "kind": "circleOnly",
+          "coveredRadians": 0.714549410168206,
+          "edges": [
+            [
+              28584,
+              [
+                1693
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "at": 1086639,
+        "distinct": true,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 1122071,
+        "distinct": true,
+        "circleStateMatches": 50,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 1.3877787807814457e-17,
+        "firstWitness": {
+          "phase": "saved:0",
+          "kind": "circleOnly",
+          "coveredRadians": 0.714549410168206,
+          "edges": [
+            [
+              28584,
+              [
+                1693
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "at": 1122989,
+        "distinct": true,
+        "circleStateMatches": 50,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 1.3877787807814457e-17,
+        "firstWitness": {
+          "phase": "saved:0",
+          "kind": "circleOnly",
+          "coveredRadians": 0.7145494101682024,
+          "edges": [
+            [
+              5763,
+              [
+                1693
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "at": 1123907,
+        "distinct": true,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 1124825,
+        "distinct": true,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 1274047,
+        "distinct": true,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 1330097,
+        "distinct": true,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 1330520,
+        "distinct": true,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 1450608,
+        "distinct": false,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 1451218,
+        "distinct": false,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 1474684,
+        "distinct": true,
+        "circleStateMatches": 73,
+        "trimmedStateMatches": 73,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": {
+          "phase": "saved:0",
+          "kind": "exactTrim",
+          "coveredRadians": 0.8869495166136847,
+          "edges": [
+            [
+              28590,
+              [
+                1693
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "at": 1475378,
+        "distinct": true,
+        "circleStateMatches": 73,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 3.469446951953614e-18,
+        "firstWitness": {
+          "phase": "saved:0",
+          "kind": "circleOnly",
+          "coveredRadians": 0.8869495166136847,
+          "edges": [
+            [
+              28590,
+              [
+                1693
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "at": 1475964,
+        "distinct": true,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 1612205,
+        "distinct": true,
+        "circleStateMatches": 73,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 3.469446951953614e-18,
+        "firstWitness": {
+          "phase": "saved:0",
+          "kind": "circleOnly",
+          "coveredRadians": 0.8869495166136891,
+          "edges": [
+            [
+              1020,
+              [
+                1693
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "at": 1612787,
+        "distinct": true,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      }
+    ],
+    "visited": 79,
+    "noFaceStates": 2,
+    "topologyFailures": 0,
+    "nativeBuildFailures": 0,
+    "replayClosureFailures": 0,
+    "hasNativePartition": true
+  },
+  {
+    "file": "543861c928eabfda0949d4ae21430815e4e33ecc7d83fee20178b3505e73201a",
+    "version": 13000,
+    "stream": 9,
+    "archiveRecords": [
+      {
+        "at": 87527,
+        "distinct": false,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 88061,
+        "distinct": false,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      }
+    ],
+    "visited": 10,
+    "noFaceStates": 2,
+    "topologyFailures": 0,
+    "nativeBuildFailures": 0,
+    "replayClosureFailures": 0,
+    "hasNativePartition": true
+  },
+  {
+    "file": "678a73af7c6eca8b5e6df60905a96f437bd5d1f85a2eed19277332c25629bb8c",
+    "version": 16000,
+    "stream": 9,
+    "archiveRecords": [
+      {
+        "at": 159752,
+        "distinct": false,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 423791,
+        "distinct": true,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 507012,
+        "distinct": true,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 507421,
+        "distinct": true,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 508469,
+        "distinct": true,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 509057,
+        "distinct": true,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 509902,
+        "distinct": true,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 510311,
+        "distinct": true,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      }
+    ],
+    "visited": 6,
+    "noFaceStates": 2,
+    "topologyFailures": 0,
+    "nativeBuildFailures": 0,
+    "replayClosureFailures": 0,
+    "hasNativePartition": true
+  },
+  {
+    "file": "822f5572acff1139678bc9474933ce43f974240bd7bc1ec365f20173b3458416",
+    "version": 18000,
+    "stream": 10,
+    "archiveRecords": [
+      {
+        "at": 120301,
+        "distinct": true,
+        "circleStateMatches": 7,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 6.938893903907228e-18,
+        "firstWitness": {
+          "phase": "saved:0",
+          "kind": "circleOnly",
+          "coveredRadians": 0.5235987755983,
+          "edges": [
+            [
+              658,
+              [
+                195
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "at": 120771,
+        "distinct": true,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 121233,
+        "distinct": true,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 121703,
+        "distinct": true,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 122165,
+        "distinct": true,
+        "circleStateMatches": 7,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": {
+          "phase": "saved:0",
+          "kind": "circleOnly",
+          "coveredRadians": 0.5235987755983,
+          "edges": [
+            [
+              658,
+              [
+                195
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "at": 122635,
+        "distinct": true,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 123097,
+        "distinct": true,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 123567,
+        "distinct": true,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 124029,
+        "distinct": true,
+        "circleStateMatches": 7,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": {
+          "phase": "saved:0",
+          "kind": "circleOnly",
+          "coveredRadians": 0.5235987755983,
+          "edges": [
+            [
+              658,
+              [
+                195
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "at": 124935,
+        "distinct": true,
+        "circleStateMatches": 7,
+        "trimmedStateMatches": 6,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 8.673617379884035e-19,
+        "firstWitness": {
+          "phase": 507,
+          "kind": "exactTrim",
+          "coveredRadians": 0.8354211893021404,
+          "edges": [
+            [
+              203,
+              [
+                164
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "at": 125841,
+        "distinct": true,
+        "circleStateMatches": 5,
+        "trimmedStateMatches": 5,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": {
+          "phase": "saved:0",
+          "kind": "exactTrim",
+          "coveredRadians": 1.623452235056467,
+          "edges": [
+            [
+              912,
+              [
+                195
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "at": 126307,
+        "distinct": true,
+        "circleStateMatches": 8,
+        "trimmedStateMatches": 5,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": {
+          "phase": "saved:0",
+          "kind": "exactTrim",
+          "coveredRadians": 0.418286959075159,
+          "edges": [
+            [
+              883,
+              [
+                195
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "at": 126777,
+        "distinct": true,
+        "circleStateMatches": 5,
+        "trimmedStateMatches": 5,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 4.336808689942018e-18,
+        "firstWitness": {
+          "phase": "saved:0",
+          "kind": "exactTrim",
+          "coveredRadians": 1.6234522350564662,
+          "edges": [
+            [
+              903,
+              [
+                195
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "at": 127687,
+        "distinct": true,
+        "circleStateMatches": 7,
+        "trimmedStateMatches": 6,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": {
+          "phase": 507,
+          "kind": "exactTrim",
+          "coveredRadians": 0.8354211893016403,
+          "edges": [
+            [
+              374,
+              [
+                164
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "at": 154328,
+        "distinct": true,
+        "circleStateMatches": 7,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": {
+          "phase": "saved:0",
+          "kind": "circleOnly",
+          "coveredRadians": 0.5235987755983,
+          "edges": [
+            [
+              658,
+              [
+                195
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "at": 155214,
+        "distinct": true,
+        "circleStateMatches": 5,
+        "trimmedStateMatches": 5,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": {
+          "phase": "saved:0",
+          "kind": "exactTrim",
+          "coveredRadians": 1.623452235056467,
+          "edges": [
+            [
+              912,
+              [
+                195
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "at": 155680,
+        "distinct": true,
+        "circleStateMatches": 8,
+        "trimmedStateMatches": 5,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": {
+          "phase": "saved:0",
+          "kind": "exactTrim",
+          "coveredRadians": 0.418286959075159,
+          "edges": [
+            [
+              883,
+              [
+                195
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "at": 156142,
+        "distinct": true,
+        "circleStateMatches": 5,
+        "trimmedStateMatches": 5,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 4.336808689942018e-18,
+        "firstWitness": {
+          "phase": "saved:0",
+          "kind": "exactTrim",
+          "coveredRadians": 1.6234522350564662,
+          "edges": [
+            [
+              903,
+              [
+                195
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "at": 157028,
+        "distinct": true,
+        "circleStateMatches": 7,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 6.938893903907228e-18,
+        "firstWitness": {
+          "phase": "saved:0",
+          "kind": "circleOnly",
+          "coveredRadians": 0.5235987755983,
+          "edges": [
+            [
+              658,
+              [
+                195
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "at": 157498,
+        "distinct": true,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 157960,
+        "distinct": true,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 158430,
+        "distinct": true,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 158892,
+        "distinct": true,
+        "circleStateMatches": 7,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": {
+          "phase": "saved:0",
+          "kind": "circleOnly",
+          "coveredRadians": 0.5235987755983,
+          "edges": [
+            [
+              658,
+              [
+                195
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "at": 159362,
+        "distinct": true,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 159824,
+        "distinct": true,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 160294,
+        "distinct": true,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      }
+    ],
+    "visited": 10,
+    "noFaceStates": 2,
+    "topologyFailures": 0,
+    "nativeBuildFailures": 0,
+    "replayClosureFailures": 0,
+    "hasNativePartition": true
+  },
+  {
+    "file": "8aaecde60a6c0b0647452025e9963c8b334481dc4b56ac0b44afe90e7245ee70",
+    "version": 18000,
+    "stream": 10,
+    "archiveRecords": [
+      {
+        "at": 50694,
+        "distinct": false,
+        "circleStateMatches": 1,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 1,
+        "maxErrorMetres": 4.336808689942018e-19,
+        "firstWitness": {
+          "phase": "saved:0",
+          "kind": "fullTurn",
+          "coveredRadians": 6.283185307179586,
+          "edges": [
+            [
+              700,
+              [
+                116
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "at": 51107,
+        "distinct": false,
+        "circleStateMatches": 1,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 1,
+        "maxErrorMetres": 6.245698675651501e-18,
+        "firstWitness": {
+          "phase": "saved:0",
+          "kind": "fullTurn",
+          "coveredRadians": 6.283185307179586,
+          "edges": [
+            [
+              718,
+              [
+                116
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "at": 51520,
+        "distinct": false,
+        "circleStateMatches": 1,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 1,
+        "maxErrorMetres": 4.9065389333867974e-18,
+        "firstWitness": {
+          "phase": "saved:0",
+          "kind": "fullTurn",
+          "coveredRadians": 6.283185307179586,
+          "edges": [
+            [
+              736,
+              [
+                116
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "at": 51931,
+        "distinct": false,
+        "circleStateMatches": 1,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 1,
+        "maxErrorMetres": 6.245698675651501e-18,
+        "firstWitness": {
+          "phase": "saved:0",
+          "kind": "fullTurn",
+          "coveredRadians": 6.283185307179586,
+          "edges": [
+            [
+              754,
+              [
+                116
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "at": 52342,
+        "distinct": false,
+        "circleStateMatches": 1,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 1,
+        "maxErrorMetres": 5.204170427930421e-18,
+        "firstWitness": {
+          "phase": "saved:0",
+          "kind": "fullTurn",
+          "coveredRadians": 6.283185307179586,
+          "edges": [
+            [
+              772,
+              [
+                116
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "at": 52753,
+        "distinct": false,
+        "circleStateMatches": 1,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 1,
+        "maxErrorMetres": 6.245698675651501e-18,
+        "firstWitness": {
+          "phase": "saved:0",
+          "kind": "fullTurn",
+          "coveredRadians": 6.283185307179586,
+          "edges": [
+            [
+              790,
+              [
+                116
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "at": 53164,
+        "distinct": false,
+        "circleStateMatches": 1,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 1,
+        "maxErrorMetres": 4.336808689942018e-19,
+        "firstWitness": {
+          "phase": "saved:0",
+          "kind": "fullTurn",
+          "coveredRadians": 6.283185307179586,
+          "edges": [
+            [
+              1221,
+              [
+                116
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "at": 53575,
+        "distinct": false,
+        "circleStateMatches": 1,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 1,
+        "maxErrorMetres": 4.336808689942018e-19,
+        "firstWitness": {
+          "phase": "saved:0",
+          "kind": "fullTurn",
+          "coveredRadians": 6.283185307179586,
+          "edges": [
+            [
+              682,
+              [
+                116
+              ]
+            ]
+          ]
+        }
+      }
+    ],
+    "visited": 3,
+    "noFaceStates": 2,
+    "topologyFailures": 0,
+    "nativeBuildFailures": 0,
+    "replayClosureFailures": 0,
+    "hasNativePartition": true
+  },
+  {
+    "file": "9494d95913f971c637c993274d74cc1208f9b735617e7b8dd52c960f488e06de",
+    "version": 13000,
+    "stream": 9,
+    "archiveRecords": [
+      {
+        "at": 20904,
+        "distinct": false,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      }
+    ],
+    "visited": 3,
+    "noFaceStates": 2,
+    "topologyFailures": 0,
+    "nativeBuildFailures": 0,
+    "replayClosureFailures": 0,
+    "hasNativePartition": true
+  },
+  {
+    "file": "b2928e16b72dd92f085e5d3cb83c101777acf075d2abf1b268563fdd564c14fc",
+    "version": 13000,
+    "stream": 9,
+    "archiveRecords": [
+      {
+        "at": 133712,
+        "distinct": false,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      }
+    ],
+    "visited": 14,
+    "noFaceStates": 2,
+    "topologyFailures": 0,
+    "nativeBuildFailures": 0,
+    "replayClosureFailures": 0,
+    "hasNativePartition": true
+  },
+  {
+    "file": "c613782bfd23016198567037c323ae95adf4b5f1fe8bfc4df20ea5392f201782",
+    "version": 18000,
+    "stream": 12,
+    "archiveRecords": [
+      {
+        "at": 140889,
+        "distinct": true,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 143591,
+        "distinct": true,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 144517,
+        "distinct": true,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 335707,
+        "distinct": true,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      }
+    ],
+    "visited": 9,
+    "noFaceStates": 2,
+    "topologyFailures": 0,
+    "nativeBuildFailures": 0,
+    "replayClosureFailures": 0,
+    "hasNativePartition": true
+  },
+  {
+    "file": "c613782bfd23016198567037c323ae95adf4b5f1fe8bfc4df20ea5392f201782",
+    "version": 18000,
+    "stream": 18,
+    "archiveRecords": [
+      {
+        "at": 140889,
+        "distinct": true,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 143591,
+        "distinct": true,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 144517,
+        "distinct": true,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 335913,
+        "distinct": true,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      }
+    ],
+    "visited": 9,
+    "noFaceStates": 2,
+    "topologyFailures": 0,
+    "nativeBuildFailures": 0,
+    "replayClosureFailures": 0,
+    "hasNativePartition": true
+  },
+  {
+    "file": "c613782bfd23016198567037c323ae95adf4b5f1fe8bfc4df20ea5392f201782",
+    "version": 18000,
+    "stream": 24,
+    "archiveRecords": [
+      {
+        "at": 142170,
+        "distinct": true,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 144872,
+        "distinct": true,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 145798,
+        "distinct": true,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 344359,
+        "distinct": true,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      }
+    ],
+    "visited": 13,
+    "noFaceStates": 2,
+    "topologyFailures": 0,
+    "nativeBuildFailures": 0,
+    "replayClosureFailures": 0,
+    "hasNativePartition": true
+  },
+  {
+    "file": "c613782bfd23016198567037c323ae95adf4b5f1fe8bfc4df20ea5392f201782",
+    "version": 18000,
+    "stream": 30,
+    "archiveRecords": [
+      {
+        "at": 142170,
+        "distinct": true,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 144872,
+        "distinct": true,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 145798,
+        "distinct": true,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 340602,
+        "distinct": true,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      }
+    ],
+    "visited": 14,
+    "noFaceStates": 2,
+    "topologyFailures": 0,
+    "nativeBuildFailures": 0,
+    "replayClosureFailures": 0,
+    "hasNativePartition": true
+  },
+  {
+    "file": "d0d61cde5ca6de6dea4b86c5d2ed56979a4b072034ef76e193af2d0bb7c0f43a",
+    "version": 16000,
+    "stream": 10,
+    "archiveRecords": [
+      {
+        "at": 96098,
+        "distinct": true,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 107050,
+        "distinct": true,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 107512,
+        "distinct": true,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      }
+    ],
+    "visited": 4,
+    "noFaceStates": 5,
+    "topologyFailures": 0,
+    "nativeBuildFailures": 0,
+    "replayClosureFailures": 0,
+    "hasNativePartition": true
+  },
+  {
+    "file": "d77ec77a9cff6e0c71086e375f0d265ce6980a447d0785707532ca8ab27da874",
+    "version": 16000,
+    "stream": 9,
+    "archiveRecords": [
+      {
+        "at": 191313,
+        "distinct": false,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      },
+      {
+        "at": 192021,
+        "distinct": false,
+        "circleStateMatches": 0,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 0,
+        "maxErrorMetres": 0,
+        "firstWitness": null
+      }
+    ],
+    "visited": 10,
+    "noFaceStates": 2,
+    "topologyFailures": 0,
+    "nativeBuildFailures": 0,
+    "replayClosureFailures": 0,
+    "hasNativePartition": true
+  },
+  {
+    "file": "f0b9a118ca105d6a430b5017210202017a93ea687e034472d683c9e784f4ffc0",
+    "version": 18000,
+    "stream": 10,
+    "archiveRecords": [
+      {
+        "at": 21597,
+        "distinct": false,
+        "circleStateMatches": 5,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 5,
+        "maxErrorMetres": 0,
+        "firstWitness": {
+          "phase": "saved:0",
+          "kind": "fullTurn",
+          "coveredRadians": 6.283185307179586,
+          "edges": [
+            [
+              402,
+              [
+                135
+              ]
+            ],
+            [
+              399,
+              [
+                135
+              ]
+            ],
+            [
+              393,
+              [
+                135
+              ]
+            ],
+            [
+              396,
+              [
+                135
+              ]
+            ],
+            [
+              387,
+              [
+                135
+              ]
+            ],
+            [
+              390,
+              [
+                135
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "at": 39705,
+        "distinct": false,
+        "circleStateMatches": 6,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 6,
+        "maxErrorMetres": 0,
+        "firstWitness": {
+          "phase": "saved:0",
+          "kind": "fullTurn",
+          "coveredRadians": 6.283185307179586,
+          "edges": [
+            [
+              20,
+              [
+                84
+              ]
+            ],
+            [
+              171,
+              [
+                135
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "at": 63431,
+        "distinct": false,
+        "circleStateMatches": 6,
+        "trimmedStateMatches": 0,
+        "compositeTrimStateMatches": 0,
+        "fullTurnStateMatches": 6,
+        "maxErrorMetres": 0,
+        "firstWitness": {
+          "phase": "saved:0",
+          "kind": "fullTurn",
+          "coveredRadians": 6.283185307179586,
+          "edges": [
+            [
+              20,
+              [
+                84
+              ]
+            ],
+            [
+              171,
+              [
+                135
+              ]
+            ]
+          ]
+        }
+      }
+    ],
+    "visited": 6,
+    "noFaceStates": 2,
+    "topologyFailures": 0,
+    "nativeBuildFailures": 0,
+    "replayClosureFailures": 0,
+    "hasNativePartition": true
+  }
+]

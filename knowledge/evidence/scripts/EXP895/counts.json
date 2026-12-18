@@ -1,0 +1,62 @@
+{
+  "byLabel": {
+    "shortArcBackup.arcLabel": 403,
+    "shortArcBackup.arcTailUnknown": 316,
+    "shortArcBackup.nullNext": 240,
+    "shortArcBackup.pointClassTag": 360,
+    "shortArcBackup.pointLabel": 180,
+    "shortArcBackup.pointMetres": 4320,
+    "shortArcBackup.pointWordUnknown": 720,
+    "shortArcBackup.shortArcClassTag": 120
+  },
+  "conflicts": {
+    "895": {
+      "componentBody.markerU16": 104,
+      "externalCache.arcWordsUnknown": 564,
+      "externalCache.centreXYZ": 1128,
+      "externalCache.embeddedClassTag": 188,
+      "externalCache.endXYZ": 1128,
+      "externalCache.startXYZ": 1128,
+      "externalCache.zeroWordsUnknown": 658,
+      "roundedBackup.arcBackupTag": 8,
+      "roundedBackup.arcCentreMetres": 96,
+      "roundedBackup.backupPointTag": 24,
+      "roundedBackup.backupTailUnknown": 32,
+      "roundedBackup.endPointMetres": 192,
+      "roundedBackup.nextEightWordsUnknown": 7,
+      "roundedBackup.pointBridgeUnknown": 48,
+      "roundedBackup.referenceHeaderWordsUnknown": 27,
+      "topologyComponent.bodyUnknown": 52,
+      "topologyComponent.innerTag": 104
+    }
+  },
+  "deltaSHA256": "fc512fb71d6f0e88c22417dc01e23355227980fb6244f9293a7f4437920b6c62",
+  "expandedExplicitUnknown": 179266,
+  "extractedExplicitUnknown": 12944794,
+  "newExtractedBytes": 6659,
+  "refinedByLabel": {
+    "shortArcBackup.arcLabel": 1168,
+    "shortArcBackup.arcTailUnknown": 133,
+    "shortArcBackup.nullNext": 76,
+    "shortArcBackup.pointClassTag": 208,
+    "shortArcBackup.pointLabel": 57,
+    "shortArcBackup.pointMetres": 1368,
+    "shortArcBackup.pointWordUnknown": 228,
+    "shortArcBackup.shortArcClassTag": 132
+  },
+  "refinedExtractedBytes": 3370,
+  "remainingBytes": {
+    "expanded": 13994,
+    "extracted": 12768408
+  },
+  "remainingCMgr": 634859,
+  "remainingDisplayLists": 763357,
+  "remainingDownstreamIdData": 0,
+  "remainingExpanded": {
+    "DisplayLists__ZLB": 5338,
+    "DisplayLists__Zip": 410,
+    "VisualStates__ZLB": 8246
+  },
+  "remainingResolvedFeatures": 6114536,
+  "remainingVisualStates": 641423
+}
