@@ -1,0 +1,614 @@
+{
+  "missingFiles": 0,
+  "counts": {
+    "sharedNativeTorusEdges": 18,
+    "noIndependentTorusGrid": 2,
+    "noOppositeCylinderBase": 1,
+    "oneGridControl": 14,
+    "ambiguousTorus": 1
+  },
+  "rows": [
+    {
+      "file": "cf0cd62d3c2b4a5d091d14852b853461ee633d6568889901a95162db75443605",
+      "code": 11000,
+      "cylinder": 212,
+      "torus": 217,
+      "edge": 209,
+      "cylDisplay": 77169,
+      "torusDisplay": 66661,
+      "cCount": 24,
+      "tCount": 24,
+      "independentTorusRows": 6,
+      "torusPhase": 0,
+      "cylTrimPhase": 0,
+      "cylOppositeCount": 24,
+      "onlyCylinder": {
+        "predicted": 24,
+        "observed": 24,
+        "observedMatched": 24,
+        "predictedMatched": 24
+      },
+      "onlyTorus": {
+        "predicted": 24,
+        "observed": 24,
+        "observedMatched": 24,
+        "predictedMatched": 24
+      },
+      "mergedLow": {
+        "predicted": 24,
+        "observed": 24,
+        "observedMatched": 24,
+        "predictedMatched": 24
+      },
+      "mergedHigh": {
+        "predicted": 24,
+        "observed": 24,
+        "observedMatched": 24,
+        "predictedMatched": 24
+      },
+      "single": true,
+      "pred": true,
+      "nearControl": true,
+      "retainedCylinderStations": 0
+    },
+    {
+      "file": "cf0cd62d3c2b4a5d091d14852b853461ee633d6568889901a95162db75443605",
+      "code": 11000,
+      "cylinder": 232,
+      "torus": 227,
+      "edge": 224,
+      "cylDisplay": 50419,
+      "torusDisplay": 52437,
+      "cCount": 24,
+      "tCount": 24,
+      "independentTorusRows": 7,
+      "torusPhase": 0,
+      "cylTrimPhase": 0,
+      "cylOppositeCount": 24,
+      "onlyCylinder": {
+        "predicted": 24,
+        "observed": 24,
+        "observedMatched": 24,
+        "predictedMatched": 24
+      },
+      "onlyTorus": {
+        "predicted": 24,
+        "observed": 24,
+        "observedMatched": 24,
+        "predictedMatched": 24
+      },
+      "mergedLow": {
+        "predicted": 24,
+        "observed": 24,
+        "observedMatched": 24,
+        "predictedMatched": 24
+      },
+      "mergedHigh": {
+        "predicted": 24,
+        "observed": 24,
+        "observedMatched": 24,
+        "predictedMatched": 24
+      },
+      "single": true,
+      "pred": true,
+      "nearControl": true,
+      "retainedCylinderStations": 0
+    },
+    {
+      "file": "cf0cd62d3c2b4a5d091d14852b853461ee633d6568889901a95162db75443605",
+      "code": 11000,
+      "cylinder": 232,
+      "torus": 237,
+      "edge": 229,
+      "cylDisplay": 50419,
+      "torusDisplay": 39911,
+      "cCount": 24,
+      "tCount": 24,
+      "independentTorusRows": 6,
+      "torusPhase": 0,
+      "cylTrimPhase": 0,
+      "cylOppositeCount": 24,
+      "onlyCylinder": {
+        "predicted": 24,
+        "observed": 24,
+        "observedMatched": 24,
+        "predictedMatched": 24
+      },
+      "onlyTorus": {
+        "predicted": 24,
+        "observed": 24,
+        "observedMatched": 24,
+        "predictedMatched": 24
+      },
+      "mergedLow": {
+        "predicted": 24,
+        "observed": 24,
+        "observedMatched": 24,
+        "predictedMatched": 24
+      },
+      "mergedHigh": {
+        "predicted": 24,
+        "observed": 24,
+        "observedMatched": 24,
+        "predictedMatched": 24
+      },
+      "single": true,
+      "pred": true,
+      "nearControl": true,
+      "retainedCylinderStations": 0
+    },
+    {
+      "file": "cf0cd62d3c2b4a5d091d14852b853461ee633d6568889901a95162db75443605",
+      "code": 11000,
+      "cylinder": 252,
+      "torus": 247,
+      "edge": 244,
+      "cylDisplay": 25367,
+      "torusDisplay": 27385,
+      "cCount": 24,
+      "tCount": 24,
+      "independentTorusRows": 6,
+      "torusPhase": 0,
+      "cylTrimPhase": 0,
+      "cylOppositeCount": 24,
+      "onlyCylinder": {
+        "predicted": 24,
+        "observed": 24,
+        "observedMatched": 24,
+        "predictedMatched": 24
+      },
+      "onlyTorus": {
+        "predicted": 24,
+        "observed": 24,
+        "observedMatched": 24,
+        "predictedMatched": 24
+      },
+      "mergedLow": {
+        "predicted": 24,
+        "observed": 24,
+        "observedMatched": 24,
+        "predictedMatched": 24
+      },
+      "mergedHigh": {
+        "predicted": 24,
+        "observed": 24,
+        "observedMatched": 24,
+        "predictedMatched": 24
+      },
+      "single": true,
+      "pred": true,
+      "nearControl": true,
+      "retainedCylinderStations": 0
+    },
+    {
+      "file": "2247fb9f124b7eb63738f6bd69075c708a2024381613c8585b6dbe98cb19541b",
+      "code": 9000,
+      "cylinder": 610,
+      "torus": 614,
+      "edge": 593,
+      "cylDisplay": 26058,
+      "torusDisplay": 28744,
+      "cCount": 14,
+      "tCount": 28,
+      "independentTorusRows": 3,
+      "torusPhase": 0,
+      "cylTrimPhase": 0,
+      "cylOppositeCount": 14,
+      "onlyCylinder": {
+        "predicted": 14,
+        "observed": 28,
+        "observedMatched": 14,
+        "predictedMatched": 14
+      },
+      "onlyTorus": {
+        "predicted": 28,
+        "observed": 28,
+        "observedMatched": 28,
+        "predictedMatched": 28
+      },
+      "mergedLow": {
+        "predicted": 28,
+        "observed": 28,
+        "observedMatched": 28,
+        "predictedMatched": 28
+      },
+      "mergedHigh": {
+        "predicted": 28,
+        "observed": 28,
+        "observedMatched": 28,
+        "predictedMatched": 28
+      },
+      "single": true,
+      "pred": true,
+      "nearControl": true,
+      "retainedCylinderStations": 0
+    },
+    {
+      "file": "2247fb9f124b7eb63738f6bd69075c708a2024381613c8585b6dbe98cb19541b",
+      "code": 9000,
+      "cylinder": 687,
+      "torus": 691,
+      "edge": 670,
+      "cylDisplay": 39944,
+      "torusDisplay": 42630,
+      "cCount": 14,
+      "tCount": 28,
+      "independentTorusRows": 3,
+      "torusPhase": 0,
+      "cylTrimPhase": 0,
+      "cylOppositeCount": 14,
+      "onlyCylinder": {
+        "predicted": 14,
+        "observed": 28,
+        "observedMatched": 14,
+        "predictedMatched": 14
+      },
+      "onlyTorus": {
+        "predicted": 28,
+        "observed": 28,
+        "observedMatched": 28,
+        "predictedMatched": 28
+      },
+      "mergedLow": {
+        "predicted": 28,
+        "observed": 28,
+        "observedMatched": 28,
+        "predictedMatched": 28
+      },
+      "mergedHigh": {
+        "predicted": 28,
+        "observed": 28,
+        "observedMatched": 28,
+        "predictedMatched": 28
+      },
+      "single": true,
+      "pred": true,
+      "nearControl": true,
+      "retainedCylinderStations": 0
+    },
+    {
+      "file": "2247fb9f124b7eb63738f6bd69075c708a2024381613c8585b6dbe98cb19541b",
+      "code": 9000,
+      "cylinder": 764,
+      "torus": 768,
+      "edge": 747,
+      "cylDisplay": 53830,
+      "torusDisplay": 56516,
+      "cCount": 14,
+      "tCount": 28,
+      "independentTorusRows": 3,
+      "torusPhase": 0,
+      "cylTrimPhase": 0,
+      "cylOppositeCount": 14,
+      "onlyCylinder": {
+        "predicted": 14,
+        "observed": 28,
+        "observedMatched": 14,
+        "predictedMatched": 14
+      },
+      "onlyTorus": {
+        "predicted": 28,
+        "observed": 28,
+        "observedMatched": 28,
+        "predictedMatched": 28
+      },
+      "mergedLow": {
+        "predicted": 28,
+        "observed": 28,
+        "observedMatched": 28,
+        "predictedMatched": 28
+      },
+      "mergedHigh": {
+        "predicted": 28,
+        "observed": 28,
+        "observedMatched": 28,
+        "predictedMatched": 28
+      },
+      "single": true,
+      "pred": true,
+      "nearControl": true,
+      "retainedCylinderStations": 0
+    },
+    {
+      "file": "2247fb9f124b7eb63738f6bd69075c708a2024381613c8585b6dbe98cb19541b",
+      "code": 9000,
+      "cylinder": 841,
+      "torus": 845,
+      "edge": 824,
+      "cylDisplay": 67716,
+      "torusDisplay": 70402,
+      "cCount": 14,
+      "tCount": 28,
+      "independentTorusRows": 3,
+      "torusPhase": 0,
+      "cylTrimPhase": 0,
+      "cylOppositeCount": 14,
+      "onlyCylinder": {
+        "predicted": 14,
+        "observed": 28,
+        "observedMatched": 14,
+        "predictedMatched": 14
+      },
+      "onlyTorus": {
+        "predicted": 28,
+        "observed": 28,
+        "observedMatched": 28,
+        "predictedMatched": 28
+      },
+      "mergedLow": {
+        "predicted": 28,
+        "observed": 28,
+        "observedMatched": 28,
+        "predictedMatched": 28
+      },
+      "mergedHigh": {
+        "predicted": 28,
+        "observed": 28,
+        "observedMatched": 28,
+        "predictedMatched": 28
+      },
+      "single": true,
+      "pred": true,
+      "nearControl": true,
+      "retainedCylinderStations": 0
+    },
+    {
+      "file": "cb6390ce356c8fee2a8ad3ada9aa171a72d9a7f900b5b389f949ee14304a7370",
+      "code": 7000,
+      "cylinder": 3010,
+      "torus": 3014,
+      "edge": 2948,
+      "cylDisplay": 27074,
+      "torusDisplay": 28286,
+      "cCount": 12,
+      "tCount": 12,
+      "independentTorusRows": 4,
+      "torusPhase": 0,
+      "cylTrimPhase": 0,
+      "cylOppositeCount": 12,
+      "onlyCylinder": {
+        "predicted": 12,
+        "observed": 12,
+        "observedMatched": 12,
+        "predictedMatched": 12
+      },
+      "onlyTorus": {
+        "predicted": 12,
+        "observed": 12,
+        "observedMatched": 12,
+        "predictedMatched": 12
+      },
+      "mergedLow": {
+        "predicted": 12,
+        "observed": 12,
+        "observedMatched": 12,
+        "predictedMatched": 12
+      },
+      "mergedHigh": {
+        "predicted": 12,
+        "observed": 12,
+        "observedMatched": 12,
+        "predictedMatched": 12
+      },
+      "single": true,
+      "pred": true,
+      "nearControl": true,
+      "retainedCylinderStations": 0
+    },
+    {
+      "file": "93740db9b992c452a7c0c3a51fcaf03e1c0e14670ddb86b033c2ec74453dd268",
+      "code": 4400,
+      "cylinder": 214,
+      "torus": 209,
+      "edge": 206,
+      "cylDisplay": 62038,
+      "torusDisplay": 64056,
+      "cCount": 24,
+      "tCount": 24,
+      "independentTorusRows": 6,
+      "torusPhase": 0,
+      "cylTrimPhase": 0,
+      "cylOppositeCount": 24,
+      "onlyCylinder": {
+        "predicted": 24,
+        "observed": 24,
+        "observedMatched": 24,
+        "predictedMatched": 24
+      },
+      "onlyTorus": {
+        "predicted": 24,
+        "observed": 24,
+        "observedMatched": 24,
+        "predictedMatched": 24
+      },
+      "mergedLow": {
+        "predicted": 24,
+        "observed": 24,
+        "observedMatched": 24,
+        "predictedMatched": 24
+      },
+      "mergedHigh": {
+        "predicted": 24,
+        "observed": 24,
+        "observedMatched": 24,
+        "predictedMatched": 24
+      },
+      "single": true,
+      "pred": true,
+      "nearControl": true,
+      "retainedCylinderStations": 0
+    },
+    {
+      "file": "0314b4842cb6cf7cc0a136643605b297d2e75a1c68b05987b17a92738ae1de89",
+      "code": 9000,
+      "cylinder": 25,
+      "torus": 112,
+      "edge": 94,
+      "cylDisplay": 6506,
+      "torusDisplay": 20858,
+      "cCount": 17,
+      "tCount": 34,
+      "independentTorusRows": 3,
+      "torusPhase": 3.141592653589793,
+      "cylTrimPhase": 3.141592653589793,
+      "cylOppositeCount": 18,
+      "onlyCylinder": {
+        "predicted": 17,
+        "observed": 34,
+        "observedMatched": 17,
+        "predictedMatched": 17
+      },
+      "onlyTorus": {
+        "predicted": 34,
+        "observed": 34,
+        "observedMatched": 34,
+        "predictedMatched": 34
+      },
+      "mergedLow": {
+        "predicted": 34,
+        "observed": 34,
+        "observedMatched": 34,
+        "predictedMatched": 34
+      },
+      "mergedHigh": {
+        "predicted": 34,
+        "observed": 34,
+        "observedMatched": 34,
+        "predictedMatched": 34
+      },
+      "single": true,
+      "pred": true,
+      "nearControl": true,
+      "retainedCylinderStations": 0
+    },
+    {
+      "file": "3d3b65c2a54be0301af216f11f55ca7d538cf4f714c1619ef2918cc9e2dafab2",
+      "code": 11000,
+      "cylinder": 6267,
+      "torus": 6313,
+      "edge": 6301,
+      "cylDisplay": 496134,
+      "torusDisplay": 500096,
+      "cCount": 24,
+      "tCount": 24,
+      "independentTorusRows": 6,
+      "torusPhase": 3.141592653589793,
+      "cylTrimPhase": 3.141592653589793,
+      "cylOppositeCount": 24,
+      "onlyCylinder": {
+        "predicted": 24,
+        "observed": 24,
+        "observedMatched": 24,
+        "predictedMatched": 24
+      },
+      "onlyTorus": {
+        "predicted": 24,
+        "observed": 24,
+        "observedMatched": 24,
+        "predictedMatched": 24
+      },
+      "mergedLow": {
+        "predicted": 24,
+        "observed": 24,
+        "observedMatched": 24,
+        "predictedMatched": 24
+      },
+      "mergedHigh": {
+        "predicted": 24,
+        "observed": 24,
+        "observedMatched": 24,
+        "predictedMatched": 24
+      },
+      "single": true,
+      "pred": true,
+      "nearControl": true,
+      "retainedCylinderStations": 0
+    },
+    {
+      "file": "4405154dd2b44d753489e5d1cde21e95429af560314e3c508994ce7bf1f7f3cc",
+      "code": 11000,
+      "cylinder": 85,
+      "torus": 241,
+      "edge": 222,
+      "cylDisplay": 11924,
+      "torusDisplay": 31224,
+      "cCount": 24,
+      "tCount": 24,
+      "independentTorusRows": 6,
+      "torusPhase": 3.141592653589793,
+      "cylTrimPhase": 3.141592653589793,
+      "cylOppositeCount": 24,
+      "onlyCylinder": {
+        "predicted": 24,
+        "observed": 24,
+        "observedMatched": 24,
+        "predictedMatched": 24
+      },
+      "onlyTorus": {
+        "predicted": 24,
+        "observed": 24,
+        "observedMatched": 24,
+        "predictedMatched": 24
+      },
+      "mergedLow": {
+        "predicted": 24,
+        "observed": 24,
+        "observedMatched": 24,
+        "predictedMatched": 24
+      },
+      "mergedHigh": {
+        "predicted": 24,
+        "observed": 24,
+        "observedMatched": 24,
+        "predictedMatched": 24
+      },
+      "single": true,
+      "pred": true,
+      "nearControl": true,
+      "retainedCylinderStations": 0
+    },
+    {
+      "file": "4405154dd2b44d753489e5d1cde21e95429af560314e3c508994ce7bf1f7f3cc",
+      "code": 11000,
+      "cylinder": 95,
+      "torus": 207,
+      "edge": 195,
+      "cylDisplay": 9762,
+      "torusDisplay": 20572,
+      "cCount": 24,
+      "tCount": 24,
+      "independentTorusRows": 6,
+      "torusPhase": 3.141592653589793,
+      "cylTrimPhase": 3.141592653589793,
+      "cylOppositeCount": 24,
+      "onlyCylinder": {
+        "predicted": 24,
+        "observed": 24,
+        "observedMatched": 24,
+        "predictedMatched": 24
+      },
+      "onlyTorus": {
+        "predicted": 24,
+        "observed": 24,
+        "observedMatched": 24,
+        "predictedMatched": 24
+      },
+      "mergedLow": {
+        "predicted": 24,
+        "observed": 24,
+        "observedMatched": 24,
+        "predictedMatched": 24
+      },
+      "mergedHigh": {
+        "predicted": 24,
+        "observed": 24,
+        "observedMatched": 24,
+        "predictedMatched": 24
+      },
+      "single": true,
+      "pred": true,
+      "nearControl": true,
+      "retainedCylinderStations": 0
+    }
+  ]
+}
