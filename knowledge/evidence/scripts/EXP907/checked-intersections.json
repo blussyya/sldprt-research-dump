@@ -1,0 +1,3027 @@
+{
+  "file": "16cf9b74260683cdabc2bf8ac30d22af22979e935e011ea833aa58fb04d7d53d",
+  "stream": 9,
+  "declaration": {
+    "tag": 166390,
+    "feature": 166413,
+    "ownerAt": 166443,
+    "owner": 229
+  },
+  "targetAtom": 108,
+  "sourceAtoms": [
+    102,
+    104,
+    105,
+    106,
+    107
+  ],
+  "atMetres": 1e-9,
+  "sorted": {
+    "3264": {
+      "next": 3110,
+      "bodies": [
+        {
+          "body": 3111,
+          "atom": 102,
+          "faces": 7,
+          "vertices": 8,
+          "vols": [
+            {
+              "volume": 0.000010078539816339745,
+              "faces": 7,
+              "unsupported": []
+            },
+            {
+              "volume": 0.000010078539816339321,
+              "faces": 7,
+              "unsupported": []
+            },
+            {
+              "volume": 0.00001007853981623599,
+              "faces": 7,
+              "unsupported": []
+            }
+          ]
+        }
+      ]
+    },
+    "3295": {
+      "next": 3264,
+      "bodies": [
+        {
+          "body": 3111,
+          "atom": 102,
+          "faces": 7,
+          "vertices": 8,
+          "vols": [
+            {
+              "volume": 0.000010078539816339745,
+              "faces": 7,
+              "unsupported": []
+            },
+            {
+              "volume": 0.000010078539816339321,
+              "faces": 7,
+              "unsupported": []
+            },
+            {
+              "volume": 0.00001007853981623599,
+              "faces": 7,
+              "unsupported": []
+            }
+          ]
+        },
+        {
+          "body": 3296,
+          "atom": 103,
+          "faces": 6,
+          "vertices": 8,
+          "vols": [
+            {
+              "volume": 3.480000000000016e-7,
+              "faces": 6,
+              "unsupported": []
+            },
+            {
+              "volume": 3.4799999999999375e-7,
+              "faces": 6,
+              "unsupported": []
+            },
+            {
+              "volume": 3.480000000007224e-7,
+              "faces": 6,
+              "unsupported": []
+            }
+          ]
+        }
+      ]
+    },
+    "4058": {
+      "next": 3956,
+      "bodies": [
+        {
+          "body": 3111,
+          "atom": 102,
+          "faces": 7,
+          "vertices": 8,
+          "vols": [
+            {
+              "volume": 0.000010078539816339745,
+              "faces": 7,
+              "unsupported": []
+            },
+            {
+              "volume": 0.000010078539816339321,
+              "faces": 7,
+              "unsupported": []
+            },
+            {
+              "volume": 0.00001007853981623599,
+              "faces": 7,
+              "unsupported": []
+            }
+          ]
+        },
+        {
+          "body": 4059,
+          "atom": 105,
+          "faces": 23,
+          "vertices": 24,
+          "vols": [
+            {
+              "volume": 3.3824615980637435e-7,
+              "faces": 23,
+              "unsupported": []
+            },
+            {
+              "volume": 3.382461598063519e-7,
+              "faces": 23,
+              "unsupported": []
+            },
+            {
+              "volume": 3.3824615982252896e-7,
+              "faces": 23,
+              "unsupported": []
+            }
+          ]
+        },
+        {
+          "body": 5115,
+          "atom": 107,
+          "faces": 23,
+          "vertices": 24,
+          "vols": [
+            {
+              "volume": 3.3824615980637393e-7,
+              "faces": 23,
+              "unsupported": []
+            },
+            {
+              "volume": 3.3824615980635106e-7,
+              "faces": 23,
+              "unsupported": []
+            },
+            {
+              "volume": 3.382461597535161e-7,
+              "faces": 23,
+              "unsupported": []
+            }
+          ]
+        },
+        {
+          "body": 3451,
+          "atom": 104,
+          "faces": 23,
+          "vertices": 24,
+          "vols": [
+            {
+              "volume": 3.3824615980637605e-7,
+              "faces": 23,
+              "unsupported": []
+            },
+            {
+              "volume": 3.3824615980635233e-7,
+              "faces": 23,
+              "unsupported": []
+            },
+            {
+              "volume": 3.382461598030133e-7,
+              "faces": 23,
+              "unsupported": []
+            }
+          ]
+        },
+        {
+          "body": 4574,
+          "atom": 106,
+          "faces": 23,
+          "vertices": 24,
+          "vols": [
+            {
+              "volume": 3.3824615980637605e-7,
+              "faces": 23,
+              "unsupported": []
+            },
+            {
+              "volume": 3.3824615980635233e-7,
+              "faces": 23,
+              "unsupported": []
+            },
+            {
+              "volume": 3.3824615980951176e-7,
+              "faces": 23,
+              "unsupported": []
+            }
+          ]
+        }
+      ]
+    },
+    "5645": {
+      "next": 4058,
+      "bodies": [
+        {
+          "body": 2,
+          "atom": 108,
+          "faces": 90,
+          "vertices": 104,
+          "vols": [
+            {
+              "volume": 0.000011416020681346457,
+              "faces": 90,
+              "unsupported": []
+            },
+            {
+              "volume": 0.000011416020681346349,
+              "faces": 90,
+              "unsupported": []
+            },
+            {
+              "volume": 0.000011416020683818608,
+              "faces": 90,
+              "unsupported": []
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "cases": [
+    {
+      "body": 3111,
+      "atom": 102,
+      "faces": 7,
+      "vertices": 8,
+      "vols": [
+        {
+          "volume": 0.000010078539816339745,
+          "faces": 7,
+          "unsupported": []
+        },
+        {
+          "volume": 0.000010078539816339321,
+          "faces": 7,
+          "unsupported": []
+        },
+        {
+          "volume": 0.00001007853981623599,
+          "faces": 7,
+          "unsupported": []
+        }
+      ],
+      "planes": 5,
+      "cylinders": 2,
+      "faceHits": 7,
+      "wrongFaceHits": 0,
+      "hits": 8,
+      "wrongHits": 0
+    },
+    {
+      "body": 4059,
+      "atom": 105,
+      "faces": 23,
+      "vertices": 24,
+      "vols": [
+        {
+          "volume": 3.3824615980637435e-7,
+          "faces": 23,
+          "unsupported": []
+        },
+        {
+          "volume": 3.382461598063519e-7,
+          "faces": 23,
+          "unsupported": []
+        },
+        {
+          "volume": 3.3824615982252896e-7,
+          "faces": 23,
+          "unsupported": []
+        }
+      ],
+      "planes": 17,
+      "cylinders": 6,
+      "faceHits": 22,
+      "wrongFaceHits": 0,
+      "hits": 20,
+      "wrongHits": 0
+    },
+    {
+      "body": 5115,
+      "atom": 107,
+      "faces": 23,
+      "vertices": 24,
+      "vols": [
+        {
+          "volume": 3.3824615980637393e-7,
+          "faces": 23,
+          "unsupported": []
+        },
+        {
+          "volume": 3.3824615980635106e-7,
+          "faces": 23,
+          "unsupported": []
+        },
+        {
+          "volume": 3.382461597535161e-7,
+          "faces": 23,
+          "unsupported": []
+        }
+      ],
+      "planes": 17,
+      "cylinders": 6,
+      "faceHits": 22,
+      "wrongFaceHits": 0,
+      "hits": 20,
+      "wrongHits": 0
+    },
+    {
+      "body": 3451,
+      "atom": 104,
+      "faces": 23,
+      "vertices": 24,
+      "vols": [
+        {
+          "volume": 3.3824615980637605e-7,
+          "faces": 23,
+          "unsupported": []
+        },
+        {
+          "volume": 3.3824615980635233e-7,
+          "faces": 23,
+          "unsupported": []
+        },
+        {
+          "volume": 3.382461598030133e-7,
+          "faces": 23,
+          "unsupported": []
+        }
+      ],
+      "planes": 17,
+      "cylinders": 6,
+      "faceHits": 22,
+      "wrongFaceHits": 0,
+      "hits": 20,
+      "wrongHits": 0
+    },
+    {
+      "body": 4574,
+      "atom": 106,
+      "faces": 23,
+      "vertices": 24,
+      "vols": [
+        {
+          "volume": 3.3824615980637605e-7,
+          "faces": 23,
+          "unsupported": []
+        },
+        {
+          "volume": 3.3824615980635233e-7,
+          "faces": 23,
+          "unsupported": []
+        },
+        {
+          "volume": 3.3824615980951176e-7,
+          "faces": 23,
+          "unsupported": []
+        }
+      ],
+      "planes": 17,
+      "cylinders": 6,
+      "faceHits": 22,
+      "wrongFaceHits": 0,
+      "hits": 20,
+      "wrongHits": 0
+    }
+  ],
+  "intersections": [
+    {
+      "vertex": 2234,
+      "witnesses": [
+        {
+          "atom": 102,
+          "faces": [
+            184,
+            1
+          ],
+          "edges": [
+            [
+              177,
+              "circle",
+              null,
+              "circle"
+            ]
+          ]
+        },
+        {
+          "atom": 105,
+          "faces": [
+            1931
+          ],
+          "edges": []
+        },
+        {
+          "atom": 107,
+          "faces": [
+            1977
+          ],
+          "edges": []
+        },
+        {
+          "atom": 104,
+          "faces": [
+            652,
+            902,
+            896,
+            922,
+            1255,
+            1481
+          ],
+          "edges": []
+        },
+        {
+          "atom": 106,
+          "faces": [
+            1947,
+            1954,
+            1956,
+            1960,
+            1964,
+            1966
+          ],
+          "edges": [
+            [
+              2063,
+              "line",
+              2,
+              "line"
+            ]
+          ]
+        }
+      ],
+      "shifted": []
+    },
+    {
+      "vertex": 2015,
+      "witnesses": [
+        {
+          "atom": 102,
+          "faces": [
+            184,
+            48
+          ],
+          "edges": [
+            [
+              181,
+              "circle",
+              null,
+              "circle"
+            ]
+          ]
+        },
+        {
+          "atom": 105,
+          "faces": [
+            1929
+          ],
+          "edges": []
+        },
+        {
+          "atom": 107,
+          "faces": [
+            1975
+          ],
+          "edges": []
+        },
+        {
+          "atom": 104,
+          "faces": [
+            652,
+            908,
+            902,
+            922,
+            1255,
+            1481
+          ],
+          "edges": []
+        },
+        {
+          "atom": 106,
+          "faces": [
+            1947,
+            1952,
+            1956,
+            1960,
+            1964,
+            1966
+          ],
+          "edges": [
+            [
+              2060,
+              "line",
+              2,
+              "line"
+            ]
+          ]
+        }
+      ],
+      "shifted": []
+    },
+    {
+      "vertex": 2301,
+      "witnesses": [
+        {
+          "atom": 102,
+          "faces": [
+            184,
+            1
+          ],
+          "edges": [
+            [
+              177,
+              "circle",
+              null,
+              "circle"
+            ]
+          ]
+        },
+        {
+          "atom": 105,
+          "faces": [
+            1925,
+            1930,
+            1931,
+            1932,
+            1936,
+            1940
+          ],
+          "edges": [
+            [
+              2010,
+              "line",
+              2,
+              "line"
+            ]
+          ]
+        },
+        {
+          "atom": 107,
+          "faces": [
+            1970,
+            1977,
+            1979,
+            1983,
+            1987,
+            1989
+          ],
+          "edges": []
+        },
+        {
+          "atom": 104,
+          "faces": [
+            896
+          ],
+          "edges": []
+        },
+        {
+          "atom": 106,
+          "faces": [
+            1954
+          ],
+          "edges": []
+        }
+      ],
+      "shifted": []
+    },
+    {
+      "vertex": 2302,
+      "witnesses": [
+        {
+          "atom": 102,
+          "faces": [
+            184,
+            48
+          ],
+          "edges": [
+            [
+              181,
+              "circle",
+              null,
+              "circle"
+            ]
+          ]
+        },
+        {
+          "atom": 105,
+          "faces": [
+            1925,
+            1929,
+            1930,
+            1932,
+            1936,
+            1940
+          ],
+          "edges": [
+            [
+              2012,
+              "line",
+              2,
+              "line"
+            ]
+          ]
+        },
+        {
+          "atom": 107,
+          "faces": [
+            1970,
+            1975,
+            1979,
+            1983,
+            1987,
+            1989
+          ],
+          "edges": []
+        },
+        {
+          "atom": 104,
+          "faces": [
+            908
+          ],
+          "edges": []
+        },
+        {
+          "atom": 106,
+          "faces": [
+            1952
+          ],
+          "edges": []
+        }
+      ],
+      "shifted": []
+    },
+    {
+      "vertex": 2217,
+      "witnesses": [
+        {
+          "atom": 102,
+          "faces": [
+            184,
+            1
+          ],
+          "edges": [
+            [
+              177,
+              "circle",
+              null,
+              "circle"
+            ]
+          ]
+        },
+        {
+          "atom": 105,
+          "faces": [
+            1924,
+            1931,
+            1933,
+            1937,
+            1941,
+            1943
+          ],
+          "edges": [
+            [
+              2017,
+              "line",
+              2,
+              "line"
+            ]
+          ]
+        },
+        {
+          "atom": 107,
+          "faces": [
+            1971,
+            1976,
+            1977,
+            1978,
+            1982,
+            1986
+          ],
+          "edges": []
+        },
+        {
+          "atom": 104,
+          "faces": [
+            896
+          ],
+          "edges": []
+        },
+        {
+          "atom": 106,
+          "faces": [
+            1954
+          ],
+          "edges": []
+        }
+      ],
+      "shifted": []
+    },
+    {
+      "vertex": 2249,
+      "witnesses": [
+        {
+          "atom": 102,
+          "faces": [
+            184,
+            48
+          ],
+          "edges": [
+            [
+              181,
+              "circle",
+              null,
+              "circle"
+            ]
+          ]
+        },
+        {
+          "atom": 105,
+          "faces": [
+            1924,
+            1929,
+            1933,
+            1937,
+            1941,
+            1943
+          ],
+          "edges": [
+            [
+              2014,
+              "line",
+              2,
+              "line"
+            ]
+          ]
+        },
+        {
+          "atom": 107,
+          "faces": [
+            1971,
+            1975,
+            1976,
+            1978,
+            1982,
+            1986
+          ],
+          "edges": []
+        },
+        {
+          "atom": 104,
+          "faces": [
+            908
+          ],
+          "edges": []
+        },
+        {
+          "atom": 106,
+          "faces": [
+            1952
+          ],
+          "edges": []
+        }
+      ],
+      "shifted": []
+    },
+    {
+      "vertex": 2272,
+      "witnesses": [
+        {
+          "atom": 102,
+          "faces": [
+            184,
+            48
+          ],
+          "edges": [
+            [
+              181,
+              "circle",
+              null,
+              "circle"
+            ]
+          ]
+        },
+        {
+          "atom": 105,
+          "faces": [
+            1924,
+            1929,
+            1933,
+            1937,
+            1941,
+            1943
+          ],
+          "edges": []
+        },
+        {
+          "atom": 107,
+          "faces": [
+            1971,
+            1975,
+            1976,
+            1978,
+            1982,
+            1986
+          ],
+          "edges": [
+            [
+              2104,
+              "line",
+              2,
+              "line"
+            ]
+          ]
+        },
+        {
+          "atom": 104,
+          "faces": [
+            908
+          ],
+          "edges": []
+        },
+        {
+          "atom": 106,
+          "faces": [
+            1952
+          ],
+          "edges": []
+        }
+      ],
+      "shifted": []
+    },
+    {
+      "vertex": 2271,
+      "witnesses": [
+        {
+          "atom": 102,
+          "faces": [
+            184,
+            1
+          ],
+          "edges": [
+            [
+              177,
+              "circle",
+              null,
+              "circle"
+            ]
+          ]
+        },
+        {
+          "atom": 105,
+          "faces": [
+            1924,
+            1931,
+            1933,
+            1937,
+            1941,
+            1943
+          ],
+          "edges": []
+        },
+        {
+          "atom": 107,
+          "faces": [
+            1971,
+            1976,
+            1977,
+            1978,
+            1982,
+            1986
+          ],
+          "edges": [
+            [
+              2102,
+              "line",
+              2,
+              "line"
+            ]
+          ]
+        },
+        {
+          "atom": 104,
+          "faces": [
+            896
+          ],
+          "edges": []
+        },
+        {
+          "atom": 106,
+          "faces": [
+            1954
+          ],
+          "edges": []
+        }
+      ],
+      "shifted": []
+    },
+    {
+      "vertex": 2216,
+      "witnesses": [
+        {
+          "atom": 102,
+          "faces": [
+            184,
+            1
+          ],
+          "edges": [
+            [
+              177,
+              "circle",
+              null,
+              "circle"
+            ]
+          ]
+        },
+        {
+          "atom": 105,
+          "faces": [
+            1925,
+            1930,
+            1931,
+            1932,
+            1936,
+            1940
+          ],
+          "edges": []
+        },
+        {
+          "atom": 107,
+          "faces": [
+            1970,
+            1977,
+            1979,
+            1983,
+            1987,
+            1989
+          ],
+          "edges": [
+            [
+              2109,
+              "line",
+              2,
+              "line"
+            ]
+          ]
+        },
+        {
+          "atom": 104,
+          "faces": [
+            896
+          ],
+          "edges": []
+        },
+        {
+          "atom": 106,
+          "faces": [
+            1954
+          ],
+          "edges": []
+        }
+      ],
+      "shifted": []
+    },
+    {
+      "vertex": 2224,
+      "witnesses": [
+        {
+          "atom": 102,
+          "faces": [
+            184,
+            48
+          ],
+          "edges": [
+            [
+              181,
+              "circle",
+              null,
+              "circle"
+            ]
+          ]
+        },
+        {
+          "atom": 105,
+          "faces": [
+            1925,
+            1929,
+            1930,
+            1932,
+            1936,
+            1940
+          ],
+          "edges": []
+        },
+        {
+          "atom": 107,
+          "faces": [
+            1970,
+            1975,
+            1979,
+            1983,
+            1987,
+            1989
+          ],
+          "edges": [
+            [
+              2106,
+              "line",
+              2,
+              "line"
+            ]
+          ]
+        },
+        {
+          "atom": 104,
+          "faces": [
+            908
+          ],
+          "edges": []
+        },
+        {
+          "atom": 106,
+          "faces": [
+            1952
+          ],
+          "edges": []
+        }
+      ],
+      "shifted": []
+    },
+    {
+      "vertex": 2248,
+      "witnesses": [
+        {
+          "atom": 102,
+          "faces": [
+            184,
+            48
+          ],
+          "edges": [
+            [
+              181,
+              "circle",
+              null,
+              "circle"
+            ]
+          ]
+        },
+        {
+          "atom": 105,
+          "faces": [
+            1929
+          ],
+          "edges": []
+        },
+        {
+          "atom": 107,
+          "faces": [
+            1975
+          ],
+          "edges": []
+        },
+        {
+          "atom": 104,
+          "faces": [
+            652,
+            908,
+            902,
+            922,
+            1255,
+            1481
+          ],
+          "edges": [
+            [
+              856,
+              "line",
+              2,
+              "line"
+            ]
+          ]
+        },
+        {
+          "atom": 106,
+          "faces": [
+            1947,
+            1952,
+            1956,
+            1960,
+            1964,
+            1966
+          ],
+          "edges": []
+        }
+      ],
+      "shifted": []
+    },
+    {
+      "vertex": 2250,
+      "witnesses": [
+        {
+          "atom": 102,
+          "faces": [
+            184,
+            1
+          ],
+          "edges": [
+            [
+              177,
+              "circle",
+              null,
+              "circle"
+            ]
+          ]
+        },
+        {
+          "atom": 105,
+          "faces": [
+            1931
+          ],
+          "edges": []
+        },
+        {
+          "atom": 107,
+          "faces": [
+            1977
+          ],
+          "edges": []
+        },
+        {
+          "atom": 104,
+          "faces": [
+            652,
+            902,
+            896,
+            922,
+            1255,
+            1481
+          ],
+          "edges": [
+            [
+              852,
+              "line",
+              2,
+              "line"
+            ]
+          ]
+        },
+        {
+          "atom": 106,
+          "faces": [
+            1947,
+            1954,
+            1956,
+            1960,
+            1964,
+            1966
+          ],
+          "edges": []
+        }
+      ],
+      "shifted": []
+    },
+    {
+      "vertex": 2270,
+      "witnesses": [
+        {
+          "atom": 102,
+          "faces": [
+            184,
+            1
+          ],
+          "edges": [
+            [
+              177,
+              "circle",
+              null,
+              "circle"
+            ]
+          ]
+        },
+        {
+          "atom": 105,
+          "faces": [
+            1931
+          ],
+          "edges": []
+        },
+        {
+          "atom": 107,
+          "faces": [
+            1977
+          ],
+          "edges": []
+        },
+        {
+          "atom": 104,
+          "faces": [
+            916,
+            896,
+            927,
+            1244,
+            1363,
+            638
+          ],
+          "edges": [
+            [
+              865,
+              "line",
+              2,
+              "line"
+            ]
+          ]
+        },
+        {
+          "atom": 106,
+          "faces": [
+            1948,
+            1953,
+            1954,
+            1955,
+            1959,
+            1963
+          ],
+          "edges": []
+        }
+      ],
+      "shifted": []
+    },
+    {
+      "vertex": 2273,
+      "witnesses": [
+        {
+          "atom": 102,
+          "faces": [
+            184,
+            48
+          ],
+          "edges": [
+            [
+              181,
+              "circle",
+              null,
+              "circle"
+            ]
+          ]
+        },
+        {
+          "atom": 105,
+          "faces": [
+            1929
+          ],
+          "edges": []
+        },
+        {
+          "atom": 107,
+          "faces": [
+            1975
+          ],
+          "edges": []
+        },
+        {
+          "atom": 104,
+          "faces": [
+            916,
+            908,
+            927,
+            1244,
+            1363,
+            638
+          ],
+          "edges": [
+            [
+              860,
+              "line",
+              2,
+              "line"
+            ]
+          ]
+        },
+        {
+          "atom": 106,
+          "faces": [
+            1948,
+            1952,
+            1953,
+            1955,
+            1959,
+            1963
+          ],
+          "edges": []
+        }
+      ],
+      "shifted": []
+    },
+    {
+      "vertex": 2215,
+      "witnesses": [
+        {
+          "atom": 102,
+          "faces": [
+            184,
+            1
+          ],
+          "edges": [
+            [
+              177,
+              "circle",
+              null,
+              "circle"
+            ]
+          ]
+        },
+        {
+          "atom": 105,
+          "faces": [
+            1931
+          ],
+          "edges": []
+        },
+        {
+          "atom": 107,
+          "faces": [
+            1977
+          ],
+          "edges": []
+        },
+        {
+          "atom": 104,
+          "faces": [
+            916,
+            896,
+            927,
+            1244,
+            1363,
+            638
+          ],
+          "edges": []
+        },
+        {
+          "atom": 106,
+          "faces": [
+            1948,
+            1953,
+            1954,
+            1955,
+            1959,
+            1963
+          ],
+          "edges": [
+            [
+              2056,
+              "line",
+              2,
+              "line"
+            ]
+          ]
+        }
+      ],
+      "shifted": []
+    },
+    {
+      "vertex": 2235,
+      "witnesses": [
+        {
+          "atom": 102,
+          "faces": [
+            184,
+            48
+          ],
+          "edges": [
+            [
+              181,
+              "circle",
+              null,
+              "circle"
+            ]
+          ]
+        },
+        {
+          "atom": 105,
+          "faces": [
+            1929
+          ],
+          "edges": []
+        },
+        {
+          "atom": 107,
+          "faces": [
+            1975
+          ],
+          "edges": []
+        },
+        {
+          "atom": 104,
+          "faces": [
+            916,
+            908,
+            927,
+            1244,
+            1363,
+            638
+          ],
+          "edges": []
+        },
+        {
+          "atom": 106,
+          "faces": [
+            1948,
+            1952,
+            1953,
+            1955,
+            1959,
+            1963
+          ],
+          "edges": [
+            [
+              2058,
+              "line",
+              2,
+              "line"
+            ]
+          ]
+        }
+      ],
+      "shifted": []
+    }
+  ],
+  "predictions": [
+    {
+      "circle": 181,
+      "line": 2014,
+      "atom": 105,
+      "radial": 6.938893903907228e-18,
+      "height": 0,
+      "coplanar": true,
+      "interior": true,
+      "nearest": [
+        2249,
+        6.992893892674703e-18
+      ],
+      "atTolerance": 1
+    },
+    {
+      "circle": 177,
+      "line": 2017,
+      "atom": 105,
+      "radial": 6.938893903907228e-18,
+      "height": 8.673617379884035e-19,
+      "coplanar": true,
+      "interior": true,
+      "nearest": [
+        2217,
+        1.939479807224432e-18
+      ],
+      "atTolerance": 1
+    },
+    {
+      "circle": 181,
+      "line": 2012,
+      "atom": 105,
+      "radial": 0,
+      "height": 0,
+      "coplanar": true,
+      "interior": true,
+      "nearest": [
+        2302,
+        0
+      ],
+      "atTolerance": 1
+    },
+    {
+      "circle": 177,
+      "line": 2010,
+      "atom": 105,
+      "radial": 0,
+      "height": 4.336808689942018e-19,
+      "coplanar": true,
+      "interior": true,
+      "nearest": [
+        2301,
+        4.336808689942018e-19
+      ],
+      "atTolerance": 1
+    },
+    {
+      "circle": 181,
+      "line": 2106,
+      "atom": 107,
+      "radial": 0,
+      "height": 0,
+      "coplanar": true,
+      "interior": true,
+      "nearest": [
+        2224,
+        0
+      ],
+      "atTolerance": 1
+    },
+    {
+      "circle": 177,
+      "line": 2109,
+      "atom": 107,
+      "radial": 0,
+      "height": 8.673617379884035e-19,
+      "coplanar": true,
+      "interior": true,
+      "nearest": [
+        2216,
+        8.673617379884035e-19
+      ],
+      "atTolerance": 1
+    },
+    {
+      "circle": 181,
+      "line": 2104,
+      "atom": 107,
+      "radial": 0,
+      "height": 0,
+      "coplanar": true,
+      "interior": true,
+      "nearest": [
+        2272,
+        0
+      ],
+      "atTolerance": 1
+    },
+    {
+      "circle": 177,
+      "line": 2102,
+      "atom": 107,
+      "radial": 0,
+      "height": 4.336808689942018e-19,
+      "coplanar": true,
+      "interior": true,
+      "nearest": [
+        2271,
+        4.336808689942018e-19
+      ],
+      "atTolerance": 1
+    },
+    {
+      "circle": 181,
+      "line": 860,
+      "atom": 104,
+      "radial": 6.938893903907228e-18,
+      "height": 0,
+      "coplanar": true,
+      "interior": true,
+      "nearest": [
+        2273,
+        0
+      ],
+      "atTolerance": 1
+    },
+    {
+      "circle": 177,
+      "line": 865,
+      "atom": 104,
+      "radial": 6.938893903907228e-18,
+      "height": 8.673617379884035e-19,
+      "coplanar": true,
+      "interior": true,
+      "nearest": [
+        2270,
+        8.673617379884035e-19
+      ],
+      "atTolerance": 1
+    },
+    {
+      "circle": 181,
+      "line": 856,
+      "atom": 104,
+      "radial": 6.938893903907228e-18,
+      "height": 0,
+      "coplanar": true,
+      "interior": true,
+      "nearest": [
+        2248,
+        0
+      ],
+      "atTolerance": 1
+    },
+    {
+      "circle": 177,
+      "line": 852,
+      "atom": 104,
+      "radial": 6.938893903907228e-18,
+      "height": 4.336808689942018e-19,
+      "coplanar": true,
+      "interior": true,
+      "nearest": [
+        2250,
+        4.336808689942018e-19
+      ],
+      "atTolerance": 1
+    },
+    {
+      "circle": 181,
+      "line": 2060,
+      "atom": 106,
+      "radial": 6.938893903907228e-18,
+      "height": 0,
+      "coplanar": true,
+      "interior": true,
+      "nearest": [
+        2015,
+        0
+      ],
+      "atTolerance": 1
+    },
+    {
+      "circle": 177,
+      "line": 2063,
+      "atom": 106,
+      "radial": 6.938893903907228e-18,
+      "height": 8.673617379884035e-19,
+      "coplanar": true,
+      "interior": true,
+      "nearest": [
+        2234,
+        8.673617379884035e-19
+      ],
+      "atTolerance": 1
+    },
+    {
+      "circle": 181,
+      "line": 2058,
+      "atom": 106,
+      "radial": 6.938893903907228e-18,
+      "height": 0,
+      "coplanar": true,
+      "interior": true,
+      "nearest": [
+        2235,
+        0
+      ],
+      "atTolerance": 1
+    },
+    {
+      "circle": 177,
+      "line": 2056,
+      "atom": 106,
+      "radial": 6.938893903907228e-18,
+      "height": 4.336808689942018e-19,
+      "coplanar": true,
+      "interior": true,
+      "nearest": [
+        2215,
+        4.336808689942018e-19
+      ],
+      "atTolerance": 1
+    }
+  ],
+  "radiusPerturbed": [
+    {
+      "circle": 181,
+      "line": 2014,
+      "atom": 105,
+      "radial": 0,
+      "height": 0,
+      "coplanar": true,
+      "interior": true,
+      "nearest": [
+        2249,
+        0.0000010150254444729612
+      ],
+      "atTolerance": 0
+    },
+    {
+      "circle": 177,
+      "line": 2017,
+      "atom": 105,
+      "radial": 0,
+      "height": 8.673617379884035e-19,
+      "coplanar": true,
+      "interior": true,
+      "nearest": [
+        2217,
+        0.0000010150254444660223
+      ],
+      "atTolerance": 0
+    },
+    {
+      "circle": 181,
+      "line": 2012,
+      "atom": 105,
+      "radial": 6.938893903907228e-18,
+      "height": 0,
+      "coplanar": true,
+      "interior": true,
+      "nearest": [
+        2302,
+        0.0000010150254444660223
+      ],
+      "atTolerance": 0
+    },
+    {
+      "circle": 177,
+      "line": 2010,
+      "atom": 105,
+      "radial": 6.938893903907228e-18,
+      "height": 4.336808689942018e-19,
+      "coplanar": true,
+      "interior": true,
+      "nearest": [
+        2301,
+        0.0000010150254444660223
+      ],
+      "atTolerance": 0
+    },
+    {
+      "circle": 181,
+      "line": 2106,
+      "atom": 107,
+      "radial": 0,
+      "height": 0,
+      "coplanar": true,
+      "interior": true,
+      "nearest": [
+        2224,
+        0.0000010150254444729612
+      ],
+      "atTolerance": 0
+    },
+    {
+      "circle": 177,
+      "line": 2109,
+      "atom": 107,
+      "radial": 0,
+      "height": 8.673617379884035e-19,
+      "coplanar": true,
+      "interior": true,
+      "nearest": [
+        2216,
+        0.0000010150254444729612
+      ],
+      "atTolerance": 0
+    },
+    {
+      "circle": 181,
+      "line": 2104,
+      "atom": 107,
+      "radial": 6.938893903907228e-18,
+      "height": 0,
+      "coplanar": true,
+      "interior": true,
+      "nearest": [
+        2272,
+        0.0000010150254444729612
+      ],
+      "atTolerance": 0
+    },
+    {
+      "circle": 177,
+      "line": 2102,
+      "atom": 107,
+      "radial": 6.938893903907228e-18,
+      "height": 4.336808689942018e-19,
+      "coplanar": true,
+      "interior": true,
+      "nearest": [
+        2271,
+        0.0000010150254444729612
+      ],
+      "atTolerance": 0
+    },
+    {
+      "circle": 181,
+      "line": 860,
+      "atom": 104,
+      "radial": 0,
+      "height": 0,
+      "coplanar": true,
+      "interior": true,
+      "nearest": [
+        2273,
+        0.0000010150254444729612
+      ],
+      "atTolerance": 0
+    },
+    {
+      "circle": 177,
+      "line": 865,
+      "atom": 104,
+      "radial": 0,
+      "height": 8.673617379884035e-19,
+      "coplanar": true,
+      "interior": true,
+      "nearest": [
+        2270,
+        0.0000010150254444729612
+      ],
+      "atTolerance": 0
+    },
+    {
+      "circle": 181,
+      "line": 856,
+      "atom": 104,
+      "radial": 0,
+      "height": 0,
+      "coplanar": true,
+      "interior": true,
+      "nearest": [
+        2248,
+        0.0000010150254444729612
+      ],
+      "atTolerance": 0
+    },
+    {
+      "circle": 177,
+      "line": 852,
+      "atom": 104,
+      "radial": 0,
+      "height": 4.336808689942018e-19,
+      "coplanar": true,
+      "interior": true,
+      "nearest": [
+        2250,
+        0.0000010150254444729612
+      ],
+      "atTolerance": 0
+    },
+    {
+      "circle": 181,
+      "line": 2060,
+      "atom": 106,
+      "radial": 0,
+      "height": 0,
+      "coplanar": true,
+      "interior": true,
+      "nearest": [
+        2015,
+        0.0000010150254444729612
+      ],
+      "atTolerance": 0
+    },
+    {
+      "circle": 177,
+      "line": 2063,
+      "atom": 106,
+      "radial": 0,
+      "height": 8.673617379884035e-19,
+      "coplanar": true,
+      "interior": true,
+      "nearest": [
+        2234,
+        0.0000010150254444729612
+      ],
+      "atTolerance": 0
+    },
+    {
+      "circle": 181,
+      "line": 2058,
+      "atom": 106,
+      "radial": 0,
+      "height": 0,
+      "coplanar": true,
+      "interior": true,
+      "nearest": [
+        2235,
+        0.0000010150254444729612
+      ],
+      "atTolerance": 0
+    },
+    {
+      "circle": 177,
+      "line": 2056,
+      "atom": 106,
+      "radial": 0,
+      "height": 4.336808689942018e-19,
+      "coplanar": true,
+      "interior": true,
+      "nearest": [
+        2215,
+        0.0000010150254444729612
+      ],
+      "atTolerance": 0
+    }
+  ],
+  "infiniteLines": [
+    {
+      "circle": 181,
+      "line": 2014,
+      "atom": 105,
+      "radial": 6.938893903907228e-18,
+      "height": 0,
+      "coplanar": true,
+      "interior": false,
+      "nearest": [
+        2272,
+        2.762516498527099e-16
+      ],
+      "atTolerance": 1
+    },
+    {
+      "circle": 181,
+      "line": 2014,
+      "atom": 105,
+      "radial": 6.938893903907228e-18,
+      "height": 0,
+      "coplanar": true,
+      "interior": true,
+      "nearest": [
+        2249,
+        6.992893892674703e-18
+      ],
+      "atTolerance": 1
+    },
+    {
+      "circle": 62,
+      "line": 2014,
+      "atom": 105,
+      "radial": 6.938893903907228e-18,
+      "height": 0,
+      "coplanar": true,
+      "interior": false,
+      "nearest": [
+        2272,
+        0.015156815284830122
+      ],
+      "atTolerance": 0
+    },
+    {
+      "circle": 177,
+      "line": 2017,
+      "atom": 105,
+      "radial": 6.938893903907228e-18,
+      "height": 8.673617379884035e-19,
+      "coplanar": true,
+      "interior": false,
+      "nearest": [
+        2271,
+        2.762530114998364e-16
+      ],
+      "atTolerance": 1
+    },
+    {
+      "circle": 177,
+      "line": 2017,
+      "atom": 105,
+      "radial": 6.938893903907228e-18,
+      "height": 8.673617379884035e-19,
+      "coplanar": true,
+      "interior": true,
+      "nearest": [
+        2217,
+        1.939479807224432e-18
+      ],
+      "atTolerance": 1
+    },
+    {
+      "circle": 5,
+      "line": 2017,
+      "atom": 105,
+      "radial": 6.938893903907228e-18,
+      "height": 0,
+      "coplanar": true,
+      "interior": false,
+      "nearest": [
+        2271,
+        0.015156815284830122
+      ],
+      "atTolerance": 0
+    },
+    {
+      "circle": 181,
+      "line": 2012,
+      "atom": 105,
+      "radial": 0,
+      "height": 0,
+      "coplanar": true,
+      "interior": true,
+      "nearest": [
+        2302,
+        0
+      ],
+      "atTolerance": 1
+    },
+    {
+      "circle": 181,
+      "line": 2012,
+      "atom": 105,
+      "radial": 6.938893903907228e-18,
+      "height": 0,
+      "coplanar": true,
+      "interior": false,
+      "nearest": [
+        2224,
+        2.7494135796056405e-16
+      ],
+      "atTolerance": 1
+    },
+    {
+      "circle": 62,
+      "line": 2012,
+      "atom": 105,
+      "radial": 6.938893903907228e-18,
+      "height": 0,
+      "coplanar": true,
+      "interior": false,
+      "nearest": [
+        2224,
+        0.015156815284830046
+      ],
+      "atTolerance": 0
+    },
+    {
+      "circle": 181,
+      "line": 2013,
+      "atom": 105,
+      "radial": 0,
+      "height": 0,
+      "coplanar": true,
+      "interior": false,
+      "nearest": [
+        2302,
+        0.003420617269850733
+      ],
+      "atTolerance": 0
+    },
+    {
+      "circle": 181,
+      "line": 2013,
+      "atom": 105,
+      "radial": 0,
+      "height": 0,
+      "coplanar": true,
+      "interior": false,
+      "nearest": [
+        2249,
+        0.0034206172698507324
+      ],
+      "atTolerance": 0
+    },
+    {
+      "circle": 177,
+      "line": 2010,
+      "atom": 105,
+      "radial": 0,
+      "height": 4.336808689942018e-19,
+      "coplanar": true,
+      "interior": true,
+      "nearest": [
+        2301,
+        4.336808689942018e-19
+      ],
+      "atTolerance": 1
+    },
+    {
+      "circle": 177,
+      "line": 2010,
+      "atom": 105,
+      "radial": 6.938893903907228e-18,
+      "height": 5.2258544713801314e-17,
+      "coplanar": true,
+      "interior": false,
+      "nearest": [
+        2216,
+        2.79863727218808e-16
+      ],
+      "atTolerance": 1
+    },
+    {
+      "circle": 5,
+      "line": 2010,
+      "atom": 105,
+      "radial": 6.938893903907228e-18,
+      "height": 6.483528991463317e-17,
+      "coplanar": true,
+      "interior": false,
+      "nearest": [
+        2216,
+        0.015156815284830046
+      ],
+      "atTolerance": 0
+    },
+    {
+      "circle": 177,
+      "line": 2007,
+      "atom": 105,
+      "radial": 0,
+      "height": 4.336808689942018e-19,
+      "coplanar": true,
+      "interior": false,
+      "nearest": [
+        2301,
+        0.003420617269850733
+      ],
+      "atTolerance": 0
+    },
+    {
+      "circle": 177,
+      "line": 2007,
+      "atom": 105,
+      "radial": 0,
+      "height": 1.0842021724855044e-18,
+      "coplanar": true,
+      "interior": false,
+      "nearest": [
+        2217,
+        0.003420617269850733
+      ],
+      "atTolerance": 0
+    },
+    {
+      "circle": 181,
+      "line": 2106,
+      "atom": 107,
+      "radial": 0,
+      "height": 0,
+      "coplanar": true,
+      "interior": false,
+      "nearest": [
+        2302,
+        2.387136454958993e-16
+      ],
+      "atTolerance": 1
+    },
+    {
+      "circle": 181,
+      "line": 2106,
+      "atom": 107,
+      "radial": 0,
+      "height": 0,
+      "coplanar": true,
+      "interior": true,
+      "nearest": [
+        2224,
+        0
+      ],
+      "atTolerance": 1
+    },
+    {
+      "circle": 62,
+      "line": 2106,
+      "atom": 107,
+      "radial": 6.938893903907228e-18,
+      "height": 0,
+      "coplanar": true,
+      "interior": false,
+      "nearest": [
+        2224,
+        0.015156815284830087
+      ],
+      "atTolerance": 0
+    },
+    {
+      "circle": 177,
+      "line": 2109,
+      "atom": 107,
+      "radial": 0,
+      "height": 8.673617379884035e-19,
+      "coplanar": true,
+      "interior": false,
+      "nearest": [
+        2301,
+        2.3871522126233673e-16
+      ],
+      "atTolerance": 1
+    },
+    {
+      "circle": 177,
+      "line": 2109,
+      "atom": 107,
+      "radial": 0,
+      "height": 8.673617379884035e-19,
+      "coplanar": true,
+      "interior": true,
+      "nearest": [
+        2216,
+        8.673617379884035e-19
+      ],
+      "atTolerance": 1
+    },
+    {
+      "circle": 5,
+      "line": 2109,
+      "atom": 107,
+      "radial": 6.938893903907228e-18,
+      "height": 0,
+      "coplanar": true,
+      "interior": false,
+      "nearest": [
+        2216,
+        0.015156815284830087
+      ],
+      "atTolerance": 0
+    },
+    {
+      "circle": 181,
+      "line": 2104,
+      "atom": 107,
+      "radial": 0,
+      "height": 0,
+      "coplanar": true,
+      "interior": true,
+      "nearest": [
+        2272,
+        0
+      ],
+      "atTolerance": 1
+    },
+    {
+      "circle": 181,
+      "line": 2104,
+      "atom": 107,
+      "radial": 6.938893903907228e-18,
+      "height": 0,
+      "coplanar": true,
+      "interior": false,
+      "nearest": [
+        2249,
+        2.3845981130587425e-16
+      ],
+      "atTolerance": 1
+    },
+    {
+      "circle": 62,
+      "line": 2104,
+      "atom": 107,
+      "radial": 0,
+      "height": 0,
+      "coplanar": true,
+      "interior": false,
+      "nearest": [
+        2272,
+        0.015156815284830087
+      ],
+      "atTolerance": 0
+    },
+    {
+      "circle": 181,
+      "line": 2105,
+      "atom": 107,
+      "radial": 0,
+      "height": 0,
+      "coplanar": true,
+      "interior": false,
+      "nearest": [
+        2272,
+        0.003420617269850733
+      ],
+      "atTolerance": 0
+    },
+    {
+      "circle": 181,
+      "line": 2105,
+      "atom": 107,
+      "radial": 0,
+      "height": 0,
+      "coplanar": true,
+      "interior": false,
+      "nearest": [
+        2224,
+        0.003420617269850734
+      ],
+      "atTolerance": 0
+    },
+    {
+      "circle": 62,
+      "line": 2105,
+      "atom": 107,
+      "radial": 6.938893903907228e-18,
+      "height": 0,
+      "coplanar": true,
+      "interior": false,
+      "nearest": [
+        2273,
+        0.027837416495181608
+      ],
+      "atTolerance": 0
+    },
+    {
+      "circle": 62,
+      "line": 2105,
+      "atom": 107,
+      "radial": 0,
+      "height": 0,
+      "coplanar": true,
+      "interior": false,
+      "nearest": [
+        2235,
+        0.027837416495182305
+      ],
+      "atTolerance": 0
+    },
+    {
+      "circle": 62,
+      "line": 2107,
+      "atom": 107,
+      "radial": 6.938893903907228e-18,
+      "height": 0,
+      "coplanar": true,
+      "interior": false,
+      "nearest": [
+        2235,
+        0.029170684857068963
+      ],
+      "atTolerance": 0
+    },
+    {
+      "circle": 62,
+      "line": 2107,
+      "atom": 107,
+      "radial": 0,
+      "height": 0,
+      "coplanar": true,
+      "interior": false,
+      "nearest": [
+        2273,
+        0.029170684857068255
+      ],
+      "atTolerance": 0
+    },
+    {
+      "circle": 177,
+      "line": 2102,
+      "atom": 107,
+      "radial": 0,
+      "height": 4.336808689942018e-19,
+      "coplanar": true,
+      "interior": true,
+      "nearest": [
+        2271,
+        4.336808689942018e-19
+      ],
+      "atTolerance": 1
+    },
+    {
+      "circle": 177,
+      "line": 2102,
+      "atom": 107,
+      "radial": 6.938893903907228e-18,
+      "height": 5.2258544713801314e-17,
+      "coplanar": true,
+      "interior": false,
+      "nearest": [
+        2217,
+        2.4407112753399816e-16
+      ],
+      "atTolerance": 1
+    },
+    {
+      "circle": 5,
+      "line": 2102,
+      "atom": 107,
+      "radial": 0,
+      "height": 1.1058862159352145e-17,
+      "coplanar": true,
+      "interior": false,
+      "nearest": [
+        2271,
+        0.015156815284830087
+      ],
+      "atTolerance": 0
+    },
+    {
+      "circle": 177,
+      "line": 2099,
+      "atom": 107,
+      "radial": 0,
+      "height": 4.336808689942018e-19,
+      "coplanar": true,
+      "interior": false,
+      "nearest": [
+        2271,
+        0.003420617269850733
+      ],
+      "atTolerance": 0
+    },
+    {
+      "circle": 177,
+      "line": 2099,
+      "atom": 107,
+      "radial": 0,
+      "height": 1.0842021724855044e-18,
+      "coplanar": true,
+      "interior": false,
+      "nearest": [
+        2216,
+        0.003420617269850734
+      ],
+      "atTolerance": 0
+    },
+    {
+      "circle": 5,
+      "line": 2099,
+      "atom": 107,
+      "radial": 6.938893903907228e-18,
+      "height": 3.903127820947816e-18,
+      "coplanar": true,
+      "interior": false,
+      "nearest": [
+        2270,
+        0.027837416495181608
+      ],
+      "atTolerance": 0
+    },
+    {
+      "circle": 5,
+      "line": 2099,
+      "atom": 107,
+      "radial": 0,
+      "height": 2.8189256484623115e-18,
+      "coplanar": true,
+      "interior": false,
+      "nearest": [
+        2215,
+        0.027837416495182305
+      ],
+      "atTolerance": 0
+    },
+    {
+      "circle": 5,
+      "line": 2100,
+      "atom": 107,
+      "radial": 6.938893903907228e-18,
+      "height": 0,
+      "coplanar": true,
+      "interior": false,
+      "nearest": [
+        2215,
+        0.029170684857068963
+      ],
+      "atTolerance": 0
+    },
+    {
+      "circle": 5,
+      "line": 2100,
+      "atom": 107,
+      "radial": 0,
+      "height": 0,
+      "coplanar": true,
+      "interior": false,
+      "nearest": [
+        2270,
+        0.029170684857068255
+      ],
+      "atTolerance": 0
+    },
+    {
+      "circle": 181,
+      "line": 860,
+      "atom": 104,
+      "radial": 6.938893903907228e-18,
+      "height": 0,
+      "coplanar": true,
+      "interior": false,
+      "nearest": [
+        2235,
+        0
+      ],
+      "atTolerance": 1
+    },
+    {
+      "circle": 181,
+      "line": 860,
+      "atom": 104,
+      "radial": 6.938893903907228e-18,
+      "height": 0,
+      "coplanar": true,
+      "interior": true,
+      "nearest": [
+        2273,
+        0
+      ],
+      "atTolerance": 1
+    },
+    {
+      "circle": 62,
+      "line": 860,
+      "atom": 104,
+      "radial": 6.938893903907228e-18,
+      "height": 0,
+      "coplanar": true,
+      "interior": false,
+      "nearest": [
+        2235,
+        0.01515681528483008
+      ],
+      "atTolerance": 0
+    },
+    {
+      "circle": 62,
+      "line": 860,
+      "atom": 104,
+      "radial": 0,
+      "height": 0,
+      "coplanar": true,
+      "interior": false,
+      "nearest": [
+        2273,
+        0.015156815284830087
+      ],
+      "atTolerance": 0
+    },
+    {
+      "circle": 177,
+      "line": 865,
+      "atom": 104,
+      "radial": 6.938893903907228e-18,
+      "height": 8.673617379884035e-19,
+      "coplanar": true,
+      "interior": false,
+      "nearest": [
+        2215,
+        8.673617379884035e-19
+      ],
+      "atTolerance": 1
+    },
+    {
+      "circle": 177,
+      "line": 865,
+      "atom": 104,
+      "radial": 6.938893903907228e-18,
+      "height": 8.673617379884035e-19,
+      "coplanar": true,
+      "interior": true,
+      "nearest": [
+        2270,
+        8.673617379884035e-19
+      ],
+      "atTolerance": 1
+    },
+    {
+      "circle": 5,
+      "line": 865,
+      "atom": 104,
+      "radial": 6.938893903907228e-18,
+      "height": 0,
+      "coplanar": true,
+      "interior": false,
+      "nearest": [
+        2215,
+        0.01515681528483008
+      ],
+      "atTolerance": 0
+    },
+    {
+      "circle": 5,
+      "line": 865,
+      "atom": 104,
+      "radial": 0,
+      "height": 0,
+      "coplanar": true,
+      "interior": false,
+      "nearest": [
+        2270,
+        0.015156815284830087
+      ],
+      "atTolerance": 0
+    },
+    {
+      "circle": 181,
+      "line": 856,
+      "atom": 104,
+      "radial": 6.938893903907228e-18,
+      "height": 0,
+      "coplanar": true,
+      "interior": true,
+      "nearest": [
+        2248,
+        0
+      ],
+      "atTolerance": 1
+    },
+    {
+      "circle": 181,
+      "line": 856,
+      "atom": 104,
+      "radial": 1.3877787807814457e-17,
+      "height": 0,
+      "coplanar": true,
+      "interior": false,
+      "nearest": [
+        2015,
+        6.938893903907228e-18
+      ],
+      "atTolerance": 1
+    },
+    {
+      "circle": 181,
+      "line": 857,
+      "atom": 104,
+      "radial": 0,
+      "height": 0,
+      "coplanar": true,
+      "interior": false,
+      "nearest": [
+        2248,
+        0.003420617269850734
+      ],
+      "atTolerance": 0
+    },
+    {
+      "circle": 181,
+      "line": 857,
+      "atom": 104,
+      "radial": 0,
+      "height": 0,
+      "coplanar": true,
+      "interior": false,
+      "nearest": [
+        2273,
+        0.003420617269850734
+      ],
+      "atTolerance": 0
+    },
+    {
+      "circle": 62,
+      "line": 857,
+      "atom": 104,
+      "radial": 0,
+      "height": 0,
+      "coplanar": true,
+      "interior": false,
+      "nearest": [
+        2272,
+        0.0278374164951816
+      ],
+      "atTolerance": 0
+    },
+    {
+      "circle": 62,
+      "line": 861,
+      "atom": 104,
+      "radial": 6.938893903907228e-18,
+      "height": 0,
+      "coplanar": true,
+      "interior": false,
+      "nearest": [
+        2272,
+        0.029170684857068255
+      ],
+      "atTolerance": 0
+    },
+    {
+      "circle": 177,
+      "line": 852,
+      "atom": 104,
+      "radial": 6.938893903907228e-18,
+      "height": 4.336808689942018e-19,
+      "coplanar": true,
+      "interior": true,
+      "nearest": [
+        2250,
+        4.336808689942018e-19
+      ],
+      "atTolerance": 1
+    },
+    {
+      "circle": 177,
+      "line": 852,
+      "atom": 104,
+      "radial": 1.3877787807814457e-17,
+      "height": 5.2258544713801314e-17,
+      "coplanar": true,
+      "interior": false,
+      "nearest": [
+        2234,
+        5.271720539078349e-17
+      ],
+      "atTolerance": 1
+    },
+    {
+      "circle": 177,
+      "line": 876,
+      "atom": 104,
+      "radial": 0,
+      "height": 4.336808689942018e-19,
+      "coplanar": true,
+      "interior": false,
+      "nearest": [
+        2250,
+        0.003420617269850734
+      ],
+      "atTolerance": 0
+    },
+    {
+      "circle": 177,
+      "line": 876,
+      "atom": 104,
+      "radial": 0,
+      "height": 1.0842021724855044e-18,
+      "coplanar": true,
+      "interior": false,
+      "nearest": [
+        2270,
+        0.003420617269850734
+      ],
+      "atTolerance": 0
+    },
+    {
+      "circle": 5,
+      "line": 876,
+      "atom": 104,
+      "radial": 0,
+      "height": 2.8189256484623115e-18,
+      "coplanar": true,
+      "interior": false,
+      "nearest": [
+        2271,
+        0.0278374164951816
+      ],
+      "atTolerance": 0
+    },
+    {
+      "circle": 5,
+      "line": 850,
+      "atom": 104,
+      "radial": 6.938893903907228e-18,
+      "height": 0,
+      "coplanar": true,
+      "interior": false,
+      "nearest": [
+        2271,
+        0.029170684857068255
+      ],
+      "atTolerance": 0
+    },
+    {
+      "circle": 181,
+      "line": 2060,
+      "atom": 106,
+      "radial": 6.938893903907228e-18,
+      "height": 0,
+      "coplanar": true,
+      "interior": false,
+      "nearest": [
+        2248,
+        0
+      ],
+      "atTolerance": 1
+    },
+    {
+      "circle": 181,
+      "line": 2060,
+      "atom": 106,
+      "radial": 6.938893903907228e-18,
+      "height": 0,
+      "coplanar": true,
+      "interior": true,
+      "nearest": [
+        2015,
+        0
+      ],
+      "atTolerance": 1
+    },
+    {
+      "circle": 177,
+      "line": 2063,
+      "atom": 106,
+      "radial": 6.938893903907228e-18,
+      "height": 8.673617379884035e-19,
+      "coplanar": true,
+      "interior": false,
+      "nearest": [
+        2250,
+        8.673617379884035e-19
+      ],
+      "atTolerance": 1
+    },
+    {
+      "circle": 177,
+      "line": 2063,
+      "atom": 106,
+      "radial": 6.938893903907228e-18,
+      "height": 8.673617379884035e-19,
+      "coplanar": true,
+      "interior": true,
+      "nearest": [
+        2234,
+        8.673617379884035e-19
+      ],
+      "atTolerance": 1
+    },
+    {
+      "circle": 181,
+      "line": 2058,
+      "atom": 106,
+      "radial": 6.938893903907228e-18,
+      "height": 0,
+      "coplanar": true,
+      "interior": true,
+      "nearest": [
+        2235,
+        0
+      ],
+      "atTolerance": 1
+    },
+    {
+      "circle": 181,
+      "line": 2058,
+      "atom": 106,
+      "radial": 1.3877787807814457e-17,
+      "height": 0,
+      "coplanar": true,
+      "interior": false,
+      "nearest": [
+        2273,
+        6.938893903907228e-18
+      ],
+      "atTolerance": 1
+    },
+    {
+      "circle": 62,
+      "line": 2058,
+      "atom": 106,
+      "radial": 0,
+      "height": 0,
+      "coplanar": true,
+      "interior": false,
+      "nearest": [
+        2235,
+        0.015156815284830087
+      ],
+      "atTolerance": 0
+    },
+    {
+      "circle": 62,
+      "line": 2058,
+      "atom": 106,
+      "radial": 0,
+      "height": 0,
+      "coplanar": true,
+      "interior": false,
+      "nearest": [
+        2273,
+        0.015156815284830087
+      ],
+      "atTolerance": 0
+    },
+    {
+      "circle": 181,
+      "line": 2059,
+      "atom": 106,
+      "radial": 0,
+      "height": 0,
+      "coplanar": true,
+      "interior": false,
+      "nearest": [
+        2235,
+        0.003420617269850734
+      ],
+      "atTolerance": 0
+    },
+    {
+      "circle": 181,
+      "line": 2059,
+      "atom": 106,
+      "radial": 0,
+      "height": 0,
+      "coplanar": true,
+      "interior": false,
+      "nearest": [
+        2015,
+        0.003420617269850734
+      ],
+      "atTolerance": 0
+    },
+    {
+      "circle": 62,
+      "line": 2059,
+      "atom": 106,
+      "radial": 0,
+      "height": 0,
+      "coplanar": true,
+      "interior": false,
+      "nearest": [
+        2224,
+        0.02783741649518231
+      ],
+      "atTolerance": 0
+    },
+    {
+      "circle": 62,
+      "line": 2061,
+      "atom": 106,
+      "radial": 6.938893903907228e-18,
+      "height": 0,
+      "coplanar": true,
+      "interior": false,
+      "nearest": [
+        2224,
+        0.02917068485706897
+      ],
+      "atTolerance": 0
+    },
+    {
+      "circle": 177,
+      "line": 2056,
+      "atom": 106,
+      "radial": 6.938893903907228e-18,
+      "height": 4.336808689942018e-19,
+      "coplanar": true,
+      "interior": true,
+      "nearest": [
+        2215,
+        4.336808689942018e-19
+      ],
+      "atTolerance": 1
+    },
+    {
+      "circle": 177,
+      "line": 2056,
+      "atom": 106,
+      "radial": 1.3877787807814457e-17,
+      "height": 5.2258544713801314e-17,
+      "coplanar": true,
+      "interior": false,
+      "nearest": [
+        2270,
+        5.271720539078349e-17
+      ],
+      "atTolerance": 1
+    },
+    {
+      "circle": 5,
+      "line": 2056,
+      "atom": 106,
+      "radial": 0,
+      "height": 1.1058862159352145e-17,
+      "coplanar": true,
+      "interior": false,
+      "nearest": [
+        2215,
+        0.015156815284830087
+      ],
+      "atTolerance": 0
+    },
+    {
+      "circle": 5,
+      "line": 2056,
+      "atom": 106,
+      "radial": 0,
+      "height": 6.483528991463317e-17,
+      "coplanar": true,
+      "interior": false,
+      "nearest": [
+        2270,
+        0.015156815284830087
+      ],
+      "atTolerance": 0
+    },
+    {
+      "circle": 177,
+      "line": 2053,
+      "atom": 106,
+      "radial": 0,
+      "height": 4.336808689942018e-19,
+      "coplanar": true,
+      "interior": false,
+      "nearest": [
+        2215,
+        0.003420617269850734
+      ],
+      "atTolerance": 0
+    },
+    {
+      "circle": 177,
+      "line": 2053,
+      "atom": 106,
+      "radial": 0,
+      "height": 1.0842021724855044e-18,
+      "coplanar": true,
+      "interior": false,
+      "nearest": [
+        2234,
+        0.003420617269850734
+      ],
+      "atTolerance": 0
+    },
+    {
+      "circle": 5,
+      "line": 2053,
+      "atom": 106,
+      "radial": 0,
+      "height": 3.903127820947816e-18,
+      "coplanar": true,
+      "interior": false,
+      "nearest": [
+        2216,
+        0.02783741649518231
+      ],
+      "atTolerance": 0
+    },
+    {
+      "circle": 5,
+      "line": 2054,
+      "atom": 106,
+      "radial": 6.938893903907228e-18,
+      "height": 0,
+      "coplanar": true,
+      "interior": false,
+      "nearest": [
+        2216,
+        0.02917068485706897
+      ],
+      "atTolerance": 0
+    }
+  ]
+}
