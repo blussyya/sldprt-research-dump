@@ -1,0 +1,43 @@
+{
+  "byLabel": {
+    "receivingLinePose.facePlaneNormal": 96,
+    "receivingLinePose.facePlaneOriginMetres": 96,
+    "receivingLinePose.hasRotation": 4,
+    "receivingLinePose.oneScalar": 32,
+    "receivingLinePose.sketchRotation": 288,
+    "receivingLinePose.sketchTranslationMetres": 96
+  },
+  "conflicts": {
+    "899": {
+      "facePlanePose.normal": 2496,
+      "facePlanePose.origin": 2496,
+      "facePlanePose.rotationFlag": 104,
+      "facePlanePose.rotationMatrix": 5760,
+      "facePlanePose.scale": 832,
+      "facePlanePose.translation": 2496,
+      "refPlanePose.rotationMatrix": 72,
+      "refPlanePose.scale": 32,
+      "refPlanePose.translation": 96
+    }
+  },
+  "deltaSHA256": "82dafaef875f4e0e220ca8b17e95b9bf7cac12c4bf3ea5dbc9d7c3aa81e40678",
+  "expandedExplicitUnknown": 179266,
+  "extractedExplicitUnknown": 12937969,
+  "newExtractedBytes": 612,
+  "refinedByLabel": {},
+  "refinedExtractedBytes": 0,
+  "remainingBytes": {
+    "expanded": 13994,
+    "extracted": 12765771
+  },
+  "remainingCMgr": 634859,
+  "remainingDisplayLists": 763357,
+  "remainingDownstreamIdData": 0,
+  "remainingExpanded": {
+    "DisplayLists__ZLB": 5338,
+    "DisplayLists__Zip": 410,
+    "VisualStates__ZLB": 8246
+  },
+  "remainingResolvedFeatures": 6111899,
+  "remainingVisualStates": 641423
+}
