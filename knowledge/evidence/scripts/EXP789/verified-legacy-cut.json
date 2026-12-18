@@ -1,0 +1,171 @@
+{
+  "counts": {
+    "newDepthFaces": 14,
+    "newDepthVertices": 40,
+    "unchangedFarCapVertices": 24
+  },
+  "fields": [
+    [
+      "300f9732",
+      24,
+      75236,
+      75238,
+      "legacy.cutSourceDerivedProfile"
+    ],
+    [
+      "300f9732",
+      24,
+      75600,
+      75612,
+      "legacy.cutScopeAtomAndOwner"
+    ],
+    [
+      "300f9732",
+      24,
+      76203,
+      76205,
+      "legacy.cutBoundingBoxOwner"
+    ],
+    [
+      "300f9732",
+      24,
+      76405,
+      76407,
+      "legacy.cutGroupBoundingBoxOwner"
+    ],
+    [
+      "300f9732",
+      24,
+      77033,
+      77041,
+      "legacy.cutVerifiedDepthMetres"
+    ],
+    [
+      "300f9732",
+      24,
+      77518,
+      77526,
+      "legacy.cutVerifiedDepthMetres"
+    ],
+    [
+      "300f9732",
+      24,
+      77542,
+      77550,
+      "legacy.cutVerifiedDepthMetres"
+    ],
+    [
+      "300f9732",
+      38,
+      75236,
+      75238,
+      "legacy.cutSourceDerivedProfile"
+    ],
+    [
+      "300f9732",
+      38,
+      75600,
+      75612,
+      "legacy.cutScopeAtomAndOwner"
+    ],
+    [
+      "300f9732",
+      38,
+      76203,
+      76205,
+      "legacy.cutBoundingBoxOwner"
+    ],
+    [
+      "300f9732",
+      38,
+      76405,
+      76407,
+      "legacy.cutGroupBoundingBoxOwner"
+    ],
+    [
+      "300f9732",
+      38,
+      77033,
+      77041,
+      "legacy.cutVerifiedDepthMetres"
+    ],
+    [
+      "300f9732",
+      38,
+      77518,
+      77526,
+      "legacy.cutVerifiedDepthMetres"
+    ],
+    [
+      "300f9732",
+      38,
+      77542,
+      77550,
+      "legacy.cutVerifiedDepthMetres"
+    ]
+  ],
+  "rows": [
+    {
+      "counts": [
+        22,
+        32,
+        7,
+        20
+      ],
+      "depth": 0.01,
+      "depthOffsets": [
+        77033,
+        77518,
+        77542
+      ],
+      "end": 78057,
+      "errors": [
+        8.673617379884035e-18,
+        1.196959198423997e-16
+      ],
+      "id": "300f9732",
+      "result": [
+        102,
+        2568,
+        137
+      ],
+      "scope": [
+        101,
+        2648,
+        80
+      ],
+      "stream": 24
+    },
+    {
+      "counts": [
+        22,
+        32,
+        7,
+        20
+      ],
+      "depth": 0.01,
+      "depthOffsets": [
+        77033,
+        77518,
+        77542
+      ],
+      "end": 78057,
+      "errors": [
+        8.673617379884035e-18,
+        1.196959198423997e-16
+      ],
+      "id": "300f9732",
+      "result": [
+        102,
+        3436,
+        137
+      ],
+      "scope": [
+        101,
+        3516,
+        80
+      ],
+      "stream": 38
+    }
+  ]
+}

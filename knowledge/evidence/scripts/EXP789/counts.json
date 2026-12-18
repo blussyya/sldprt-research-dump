@@ -1,0 +1,35 @@
+{
+  "byLabel": {
+    "legacy.cutGroupBoundingBoxOwner": 4,
+    "legacy.cutScopeAtomAndOwner": 24,
+    "legacy.cutVerifiedDepthMetres": 16
+  },
+  "conflicts": {
+    "789": {
+      "featureBounds.ownerTag": 4,
+      "featureNode.childReference": 4
+    }
+  },
+  "deltaSHA256": "3499528df53666e419671bc6d18af635549537ce6ce9ce2fb0336075d7143d24",
+  "expandedExplicitUnknown": 179266,
+  "extractedExplicitUnknown": 12759805,
+  "newExtractedBytes": 44,
+  "refinedByLabel": {
+    "legacy.cutVerifiedDepthMetres": 32
+  },
+  "refinedExtractedBytes": 32,
+  "remainingBytes": {
+    "expanded": 13994,
+    "extracted": 13091298
+  },
+  "remainingCMgr": 634859,
+  "remainingDisplayLists": 763357,
+  "remainingDownstreamIdData": 0,
+  "remainingExpanded": {
+    "DisplayLists__ZLB": 5338,
+    "DisplayLists__Zip": 410,
+    "VisualStates__ZLB": 8246
+  },
+  "remainingResolvedFeatures": 6437374,
+  "remainingVisualStates": 641423
+}
