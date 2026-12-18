@@ -1,0 +1,46 @@
+{
+  "byLabel": {},
+  "conflicts": {
+    "900": {
+      "componentBody.markerFF16": 16,
+      "componentBody.markerU16": 116,
+      "roundedBackup.nextEightWordsUnknown": 1,
+      "roundedBackup.referenceHeaderWordsUnknown": 9,
+      "topologyComponent.bodyUnknown": 118,
+      "topologyComponent.innerTag": 2,
+      "topologyComponent.tailByteUnknown": 1,
+      "topologyReference.doubleSentinel": 16,
+      "topologyReference.namingFeatureTag": 2,
+      "topologyReference.namingShortTag": 2,
+      "topologyReference.namingZeroContext": 2,
+      "topologyReference.notNativeIdUnknown": 4,
+      "topologyReference.prefixFlagsUnknown": 4,
+      "topologyReference.prefixVariant": 4,
+      "topologyReference.prefixWordsUnknown": 8,
+      "topologyReference.shortTag": 2,
+      "topologyReference.zeroWordUnknown": 2
+    }
+  },
+  "deltaSHA256": "ff49f11b2748ad0dc53aae70c7f0cd51a918bc123b65cb31242199cea5c9faa8",
+  "expandedExplicitUnknown": 179266,
+  "extractedExplicitUnknown": 12938556,
+  "newExtractedBytes": 0,
+  "refinedByLabel": {
+    "arcBackup.unverifiedFooterUnknown": 587
+  },
+  "refinedExtractedBytes": 587,
+  "remainingBytes": {
+    "expanded": 13994,
+    "extracted": 12765771
+  },
+  "remainingCMgr": 634859,
+  "remainingDisplayLists": 763357,
+  "remainingDownstreamIdData": 0,
+  "remainingExpanded": {
+    "DisplayLists__ZLB": 5338,
+    "DisplayLists__Zip": 410,
+    "VisualStates__ZLB": 8246
+  },
+  "remainingResolvedFeatures": 6111899,
+  "remainingVisualStates": 641423
+}
