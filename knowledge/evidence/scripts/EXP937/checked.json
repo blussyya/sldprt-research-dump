@@ -1,0 +1,373 @@
+{
+  "file": "0739c559259803a1fcaa83be72e5af51e634eb228517e153e2df73b5eb48c61b",
+  "owner": 914,
+  "atom": 130,
+  "state": 10773,
+  "prior": 10780,
+  "oldAtom": 129,
+  "count": 8,
+  "step": 0.00635,
+  "secondCount": 1,
+  "D4": 0.05,
+  "fieldOffsets": {
+    "D1": 968451,
+    "D3": 969693,
+    "D2": 971179,
+    "D4": 972417
+  },
+  "directionOffset": 969796,
+  "addedVertices": 60,
+  "addedFaces": 32,
+  "out": [
+    {
+      "ordinal": 1,
+      "vertices": 8,
+      "faces": [
+        {
+          "seed": 3328,
+          "face": 3523,
+          "type": "cylinder",
+          "err": 1.3985787785349405e-17,
+          "opposite": 0.012699999999999993,
+          "late": 0.006350000000000024,
+          "altered": [],
+          "support": true
+        },
+        {
+          "seed": 3332,
+          "face": 3527,
+          "type": "plane",
+          "err": 1.3985787785349405e-17,
+          "opposite": 0.012699999999999993,
+          "late": 0.006350000000000024,
+          "altered": [
+            0.018033999999999994
+          ],
+          "support": true
+        },
+        {
+          "seed": 3336,
+          "face": 3531,
+          "type": "cylinder",
+          "err": 2.0888836804026048e-17,
+          "opposite": 0.012699999999999993,
+          "late": 0.006350000000000024,
+          "altered": [
+            0.018033999999999994
+          ],
+          "support": true
+        },
+        {
+          "seed": 3340,
+          "face": 3535,
+          "type": "plane",
+          "err": 2.0888836804026048e-17,
+          "opposite": 0.012699999999999993,
+          "late": 0.006350000000000024,
+          "altered": [],
+          "support": true
+        }
+      ]
+    },
+    {
+      "ordinal": 2,
+      "vertices": 8,
+      "faces": [
+        {
+          "seed": 3328,
+          "face": 3680,
+          "type": "cylinder",
+          "err": 2.797157557069881e-17,
+          "opposite": 0.0254,
+          "late": 0.006350000000000024,
+          "altered": [],
+          "support": true
+        },
+        {
+          "seed": 3332,
+          "face": 3684,
+          "type": "plane",
+          "err": 2.797157557069881e-17,
+          "opposite": 0.0254,
+          "late": 0.006350000000000024,
+          "altered": [
+            0.018033999999999994
+          ],
+          "support": true
+        },
+        {
+          "seed": 3336,
+          "face": 3688,
+          "type": "cylinder",
+          "err": 3.273069708340169e-17,
+          "opposite": 0.0254,
+          "late": 0.006350000000000024,
+          "altered": [
+            0.018033999999999994
+          ],
+          "support": true
+        },
+        {
+          "seed": 3340,
+          "face": 3692,
+          "type": "plane",
+          "err": 3.273069708340169e-17,
+          "opposite": 0.0254,
+          "late": 0.006350000000000024,
+          "altered": [],
+          "support": true
+        }
+      ]
+    },
+    {
+      "ordinal": 3,
+      "vertices": 8,
+      "faces": [
+        {
+          "seed": 3328,
+          "face": 3837,
+          "type": "cylinder",
+          "err": 1.4821483875836085e-17,
+          "opposite": 0.0381,
+          "late": 0.00635000000000001,
+          "altered": [],
+          "support": true
+        },
+        {
+          "seed": 3332,
+          "face": 3841,
+          "type": "plane",
+          "err": 1.4821483875836085e-17,
+          "opposite": 0.0381,
+          "late": 0.00635000000000001,
+          "altered": [
+            0.018033999999999994
+          ],
+          "support": true
+        },
+        {
+          "seed": 3336,
+          "face": 3845,
+          "type": "cylinder",
+          "err": 1.8440363494407353e-17,
+          "opposite": 0.0381,
+          "late": 0.00635000000000001,
+          "altered": [
+            0.018033999999999994
+          ],
+          "support": true
+        },
+        {
+          "seed": 3340,
+          "face": 3849,
+          "type": "plane",
+          "err": 1.8440363494407353e-17,
+          "opposite": 0.0381,
+          "late": 0.00635000000000001,
+          "altered": [],
+          "support": true
+        }
+      ]
+    },
+    {
+      "ordinal": 4,
+      "vertices": 8,
+      "faces": [
+        {
+          "seed": 3328,
+          "face": 3994,
+          "type": "cylinder",
+          "err": 1.3877787807814457e-17,
+          "opposite": 0.0508,
+          "late": 0.006350000000000024,
+          "altered": [],
+          "support": true
+        },
+        {
+          "seed": 3332,
+          "face": 3998,
+          "type": "plane",
+          "err": 1.3877787807814457e-17,
+          "opposite": 0.0508,
+          "late": 0.006350000000000024,
+          "altered": [
+            0.018033999999999994
+          ],
+          "support": true
+        },
+        {
+          "seed": 3336,
+          "face": 4002,
+          "type": "cylinder",
+          "err": 1.962615573354719e-17,
+          "opposite": 0.0508,
+          "late": 0.006350000000000024,
+          "altered": [
+            0.018033999999999994
+          ],
+          "support": true
+        },
+        {
+          "seed": 3340,
+          "face": 4006,
+          "type": "plane",
+          "err": 1.962615573354719e-17,
+          "opposite": 0.0508,
+          "late": 0.006350000000000024,
+          "altered": [],
+          "support": true
+        }
+      ]
+    },
+    {
+      "ordinal": 5,
+      "vertices": 0,
+      "faces": [
+        {
+          "seed": 3328,
+          "face": 4218,
+          "type": "cylinder",
+          "err": 0.0008960451868015306,
+          "opposite": 0.06350546292250649,
+          "late": 0.006589313976454891,
+          "altered": [],
+          "support": false
+        },
+        {
+          "seed": 3332,
+          "face": 4222,
+          "type": "plane",
+          "err": 0.0002885597955275992,
+          "opposite": 0.06350546292250651,
+          "late": 0.006587387068803832,
+          "altered": [
+            0.018036308456987383
+          ],
+          "support": false
+        },
+        {
+          "seed": 3336,
+          "face": 4226,
+          "type": "cylinder",
+          "err": 0.0008960451868015609,
+          "opposite": 0.06350546292250651,
+          "late": 0.0065893139764548634,
+          "altered": [
+            0.018036308456987383
+          ],
+          "support": false
+        },
+        {
+          "seed": 3340,
+          "face": 4255,
+          "type": "plane",
+          "err": 0.00023931397645489557,
+          "opposite": 0.06350395293789028,
+          "late": 0.006589313976454891,
+          "altered": [],
+          "support": false
+        }
+      ]
+    },
+    {
+      "ordinal": 6,
+      "vertices": 0,
+      "faces": [
+        {
+          "seed": 3328,
+          "face": 4417,
+          "type": "cylinder",
+          "err": 0.0024846579692381914,
+          "opposite": 0.07592661764239092,
+          "late": 0.007262243596880334,
+          "altered": [],
+          "support": false
+        },
+        {
+          "seed": 3332,
+          "face": 4421,
+          "type": "plane",
+          "err": 0.0024846579692381914,
+          "opposite": 0.07592661764239099,
+          "late": 0.007784957146827156,
+          "altered": [
+            0.018204358852321554
+          ],
+          "support": false
+        },
+        {
+          "seed": 3336,
+          "face": 4425,
+          "type": "cylinder",
+          "err": 0.002484657969238169,
+          "opposite": 0.07592661764239099,
+          "late": 0.007262243596880381,
+          "altered": [
+            0.01820288970104156
+          ],
+          "support": false
+        },
+        {
+          "seed": 3340,
+          "face": 4429,
+          "type": "plane",
+          "err": 0.0013457031746588453,
+          "opposite": 0.07620834969865727,
+          "late": 0.007262243596880381,
+          "altered": [],
+          "support": false
+        }
+      ]
+    },
+    {
+      "ordinal": 7,
+      "vertices": 0,
+      "faces": [
+        {
+          "seed": 3328,
+          "face": 4574,
+          "type": "cylinder",
+          "err": 0.006472014544459236,
+          "opposite": 0.0871949806183759,
+          "late": 0.010873883154305214,
+          "altered": [],
+          "support": false
+        },
+        {
+          "seed": 3332,
+          "face": 4578,
+          "type": "plane",
+          "err": 0.007351476367839296,
+          "opposite": 0.08719498061837601,
+          "late": 0.011497380641081951,
+          "altered": [
+            0.019160170361029887
+          ],
+          "support": false
+        },
+        {
+          "seed": 3336,
+          "face": 4582,
+          "type": "cylinder",
+          "err": 0.00647201454445899,
+          "opposite": 0.08719498061837601,
+          "late": 0.010873883154305233,
+          "altered": [
+            0.01905785432936808
+          ],
+          "support": false
+        },
+        {
+          "seed": 3340,
+          "face": 4586,
+          "type": "plane",
+          "err": 0.005186964686559935,
+          "opposite": 0.08806080544665061,
+          "late": 0.00965061466818017,
+          "altered": [],
+          "support": false
+        }
+      ]
+    }
+  ]
+}
