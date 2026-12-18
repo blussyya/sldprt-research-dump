@@ -1,0 +1,78 @@
+{
+  "file": "51065319ae7c9ced693198ff7e4531b117f21bab03d03d1b17a4f15a1790c25f",
+  "version": 10000,
+  "stream": 8,
+  "source": {
+    "stream": "Config-0-FeatureBodies/LocalBodies",
+    "offset": 36,
+    "body": 1,
+    "atom": 101,
+    "owner": 17,
+    "bodySHA256": "84eb85828206f2791fd39f6767ea321b125c112ddd4ff68f12259f3fcbd4f075"
+  },
+  "result": {
+    "state": 1207,
+    "body": 2,
+    "atom": 104,
+    "owner": 38
+  },
+  "olderNative": {
+    "state": 1208,
+    "atomOwners": [
+      [
+        103,
+        36
+      ]
+    ]
+  },
+  "exact": {
+    "vertices": 12,
+    "edges": 18,
+    "faces": 8
+  },
+  "shiftedVertexMatchesAt1nm": 0,
+  "finalVertexMatchesAt1nm": 0,
+  "archiveStart": 20922,
+  "componentAt": 20964,
+  "sourceAtomAt": 20996,
+  "resultAtomAt": 20812,
+  "rotationAt": 21206,
+  "translationAt": 21286,
+  "fields": [
+    [
+      20812,
+      20816,
+      "outputAtomWord"
+    ],
+    [
+      20922,
+      20948,
+      "copyDataClass"
+    ],
+    [
+      20964,
+      20987,
+      "solidComponentClass"
+    ],
+    [
+      20996,
+      21004,
+      "pairedSourceAtom"
+    ],
+    [
+      21206,
+      21278,
+      "identityRotation"
+    ],
+    [
+      21286,
+      21310,
+      "zeroTranslation"
+    ],
+    [
+      21310,
+      21318,
+      "oneScalar"
+    ]
+  ]
+}
