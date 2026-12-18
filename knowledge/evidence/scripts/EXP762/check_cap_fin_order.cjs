@@ -72,7 +72,7 @@ for(const dir of ['test files original','test files new','test files online']){
   seen.add(d);
   const all=streams(raw),cache=new Map();
   for(const r of W.get(d)){
-   const [_,idx,name,plane,O,N,R,T,slots,xy,edges,keys,labels,stage,knownFace,body,box]=r;
+   const [_,idx,name,plane,O,N,R,T,slots,xy,edges,keys,labels,stage,knownFace,body,box,depth]=r;
    if(!cache.has(name))cache.set(name,replay(all,name).map(([q,id,_v,nodes])=>{
     const N=new Map(nodes.map(x=>[x.index,x])),counts=new Map();
     for(const f of nodes)if(f.type===14){
@@ -103,6 +103,7 @@ for(const dir of ['test files original','test files new','test files online']){
    for(const [face,faceId,_body,loop,normal,ring] of relevant){
     if(Math.abs(Math.abs(dot(normal,N))-1)>1e-12)continue;
     const offset=dot(sub(ring[0][3],O),N);
+
     const project=v=>v.map((x,j)=>x-dot(sub(v,O),N)*N[j]);
     const finKeys=ring.map((f,j)=>{
      const a=project(f[3]), b=project(ring[(j+1)%4][3]);
@@ -110,6 +111,12 @@ for(const dir of ['test files original','test files new','test files online']){
      return hit.length===1?hit[0]:null;
     });
     if(finKeys.includes(null)||new Set(finKeys).size!==4)continue;
+    if(depth&&face!==knownFace){
+     const [saved,minus,plus]=depth,dist=Math.abs(offset);
+     add('storedDepthMagnitudeMatch',Number(dist===saved));
+     add('storedDepthSignedMatch',Number(offset===saved));
+     add('shiftedDepthCandidateMatch',Number(Math.abs(minus-dist)<=1e-9)+Number(Math.abs(plus-dist)<=1e-9));
+    }
     results.push([face,faceId,loop,Math.abs(offset)>1e-9,finKeys,labels.map(a=>orientation(a,finKeys)),face===knownFace,ring.map(x=>x[0])]);
    }
    add('scopes');
