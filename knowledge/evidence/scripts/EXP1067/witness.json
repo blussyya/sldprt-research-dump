@@ -1,0 +1,607 @@
+[
+ {
+  "file": "82981f2a219c543c44f16e96c752f734fd379bc85a0708eb61774c7d02e9c921",
+  "code": 6000,
+  "plane": 2074,
+  "edge": 640,
+  "splineNeighbor": 2094,
+  "axis": "u",
+  "triangles": {
+   "obs": [
+    [
+     5,
+     3,
+     0
+    ],
+    [
+     5,
+     0,
+     4
+    ],
+    [
+     4,
+     0,
+     1
+    ],
+    [
+     4,
+     1,
+     2
+    ]
+   ],
+   "pred": [
+    [
+     2,
+     4,
+     1
+    ],
+    [
+     4,
+     5,
+     1
+    ],
+    [
+     5,
+     3,
+     1
+    ],
+    [
+     1,
+     3,
+     0
+    ]
+   ],
+   "matched": false,
+   "exactOrder": false,
+   "allBits": true,
+   "legacyStrip": [
+    3,
+    5
+   ],
+   "refinedEdge": [
+    2,
+    3
+   ],
+   "possibleConnectivity": 4,
+   "delaunayConnectivity": 1,
+   "savedDelaunay": false,
+   "exactNormalBits": false
+  },
+  "grid8": {
+   "predicted": 2,
+   "at": [
+    [
+     3,
+     0.5741801936358877
+    ],
+    [
+     4,
+     0.10777089939137438
+    ]
+   ],
+   "compared": 2,
+   "positions": 2,
+   "signedBits": 2,
+   "maxError": 8.315330096359922e-10
+  },
+  "grid7": {
+   "predicted": 2,
+   "at": [
+    [
+     2,
+     0.9560117437184115
+    ],
+    [
+     3,
+     0.36851668958786626
+    ]
+   ],
+   "compared": 2,
+   "positions": 0,
+   "signedBits": 0,
+   "maxError": null
+  },
+  "grid9": {
+   "predicted": 2,
+   "at": [
+    [
+     3,
+     0.744240073625096
+    ],
+    [
+     4,
+     0.309555933065039
+    ]
+   ],
+   "compared": 2,
+   "positions": 0,
+   "signedBits": 0,
+   "maxError": null
+  },
+  "trimGrid8": {
+   "predicted": 7,
+   "at": [
+    [
+     1,
+     0.852889070462058
+    ],
+    [
+     2,
+     0.7165200042653815
+    ],
+    [
+     3,
+     0.5874591641065068
+    ],
+    [
+     4,
+     0.4638392415443519
+    ],
+    [
+     5,
+     0.344267102835883
+    ],
+    [
+     6,
+     0.22767998416509808
+    ],
+    [
+     7,
+     0.11315519899787499
+    ]
+   ],
+   "compared": 2,
+   "positions": 0,
+   "signedBits": 0,
+   "maxError": null
+  }
+ },
+ {
+  "file": "82981f2a219c543c44f16e96c752f734fd379bc85a0708eb61774c7d02e9c921",
+  "code": 6000,
+  "plane": 2782,
+  "edge": 1027,
+  "splineNeighbor": 2802,
+  "axis": "u",
+  "triangles": {
+   "obs": [
+    [
+     3,
+     0,
+     5
+    ],
+    [
+     5,
+     0,
+     1
+    ],
+    [
+     5,
+     1,
+     4
+    ],
+    [
+     4,
+     1,
+     2
+    ]
+   ],
+   "pred": [
+    [
+     2,
+     4,
+     1
+    ],
+    [
+     4,
+     5,
+     1
+    ],
+    [
+     5,
+     3,
+     1
+    ],
+    [
+     1,
+     3,
+     0
+    ]
+   ],
+   "matched": false,
+   "exactOrder": false,
+   "allBits": true,
+   "legacyStrip": [
+    6
+   ],
+   "refinedEdge": [
+    2,
+    3
+   ],
+   "possibleConnectivity": 4,
+   "delaunayConnectivity": 1,
+   "savedDelaunay": false,
+   "exactNormalBits": false
+  },
+  "grid8": {
+   "predicted": 2,
+   "at": [
+    [
+     3,
+     0.5741801936358877
+    ],
+    [
+     4,
+     0.10777089939137438
+    ]
+   ],
+   "compared": 2,
+   "positions": 2,
+   "signedBits": 2,
+   "maxError": 8.315330096359922e-10
+  },
+  "grid7": {
+   "predicted": 2,
+   "at": [
+    [
+     2,
+     0.9560117437184115
+    ],
+    [
+     3,
+     0.36851668958786626
+    ]
+   ],
+   "compared": 2,
+   "positions": 0,
+   "signedBits": 0,
+   "maxError": null
+  },
+  "grid9": {
+   "predicted": 2,
+   "at": [
+    [
+     3,
+     0.744240073625096
+    ],
+    [
+     4,
+     0.309555933065039
+    ]
+   ],
+   "compared": 2,
+   "positions": 0,
+   "signedBits": 0,
+   "maxError": null
+  },
+  "trimGrid8": {
+   "predicted": 7,
+   "at": [
+    [
+     1,
+     0.852889070462058
+    ],
+    [
+     2,
+     0.7165200042653815
+    ],
+    [
+     3,
+     0.5874591641065068
+    ],
+    [
+     4,
+     0.4638392415443519
+    ],
+    [
+     5,
+     0.344267102835883
+    ],
+    [
+     6,
+     0.22767998416509808
+    ],
+    [
+     7,
+     0.11315519899787499
+    ]
+   ],
+   "compared": 2,
+   "positions": 0,
+   "signedBits": 0,
+   "maxError": null
+  }
+ },
+ {
+  "file": "316fc38abe46fb08505dd526f4ae45a9c24b6736640cff9bea7b0590cc0dbc98",
+  "code": 19000,
+  "plane": 2074,
+  "edge": 640,
+  "splineNeighbor": 2094,
+  "axis": "u",
+  "triangles": {
+   "obs": [
+    [
+     2,
+     3,
+     1
+    ],
+    [
+     1,
+     3,
+     0
+    ]
+   ],
+   "pred": [
+    [
+     2,
+     4,
+     1
+    ],
+    [
+     4,
+     5,
+     1
+    ],
+    [
+     5,
+     3,
+     1
+    ],
+    [
+     1,
+     3,
+     0
+    ]
+   ],
+   "matched": false,
+   "exactOrder": false,
+   "allBits": true,
+   "legacyStrip": [
+    4
+   ],
+   "refinedEdge": [
+    2,
+    3
+   ],
+   "possibleConnectivity": 4,
+   "delaunayConnectivity": 1,
+   "savedDelaunay": false,
+   "exactNormalBits": false
+  },
+  "grid8": {
+   "predicted": 2,
+   "at": [
+    [
+     3,
+     0.5741801936358877
+    ],
+    [
+     4,
+     0.10777089939137438
+    ]
+   ],
+   "compared": 0,
+   "positions": 0,
+   "signedBits": 0,
+   "maxError": null
+  },
+  "grid7": {
+   "predicted": 2,
+   "at": [
+    [
+     2,
+     0.9560117437184115
+    ],
+    [
+     3,
+     0.36851668958786626
+    ]
+   ],
+   "compared": 0,
+   "positions": 0,
+   "signedBits": 0,
+   "maxError": null
+  },
+  "grid9": {
+   "predicted": 2,
+   "at": [
+    [
+     3,
+     0.744240073625096
+    ],
+    [
+     4,
+     0.309555933065039
+    ]
+   ],
+   "compared": 0,
+   "positions": 0,
+   "signedBits": 0,
+   "maxError": null
+  },
+  "trimGrid8": {
+   "predicted": 7,
+   "at": [
+    [
+     1,
+     0.852889070462058
+    ],
+    [
+     2,
+     0.7165200042653815
+    ],
+    [
+     3,
+     0.5874591641065068
+    ],
+    [
+     4,
+     0.4638392415443519
+    ],
+    [
+     5,
+     0.344267102835883
+    ],
+    [
+     6,
+     0.22767998416509808
+    ],
+    [
+     7,
+     0.11315519899787499
+    ]
+   ],
+   "compared": 0,
+   "positions": 0,
+   "signedBits": 0,
+   "maxError": null
+  }
+ },
+ {
+  "file": "316fc38abe46fb08505dd526f4ae45a9c24b6736640cff9bea7b0590cc0dbc98",
+  "code": 19000,
+  "plane": 2782,
+  "edge": 1027,
+  "splineNeighbor": 2802,
+  "axis": "u",
+  "triangles": {
+   "obs": [
+    [
+     2,
+     3,
+     1
+    ],
+    [
+     1,
+     3,
+     0
+    ]
+   ],
+   "pred": [
+    [
+     2,
+     4,
+     1
+    ],
+    [
+     4,
+     5,
+     1
+    ],
+    [
+     5,
+     3,
+     1
+    ],
+    [
+     1,
+     3,
+     0
+    ]
+   ],
+   "matched": false,
+   "exactOrder": false,
+   "allBits": true,
+   "legacyStrip": [
+    4
+   ],
+   "refinedEdge": [
+    2,
+    3
+   ],
+   "possibleConnectivity": 4,
+   "delaunayConnectivity": 1,
+   "savedDelaunay": false,
+   "exactNormalBits": false
+  },
+  "grid8": {
+   "predicted": 2,
+   "at": [
+    [
+     3,
+     0.5741801936358877
+    ],
+    [
+     4,
+     0.10777089939137438
+    ]
+   ],
+   "compared": 0,
+   "positions": 0,
+   "signedBits": 0,
+   "maxError": null
+  },
+  "grid7": {
+   "predicted": 2,
+   "at": [
+    [
+     2,
+     0.9560117437184115
+    ],
+    [
+     3,
+     0.36851668958786626
+    ]
+   ],
+   "compared": 0,
+   "positions": 0,
+   "signedBits": 0,
+   "maxError": null
+  },
+  "grid9": {
+   "predicted": 2,
+   "at": [
+    [
+     3,
+     0.744240073625096
+    ],
+    [
+     4,
+     0.309555933065039
+    ]
+   ],
+   "compared": 0,
+   "positions": 0,
+   "signedBits": 0,
+   "maxError": null
+  },
+  "trimGrid8": {
+   "predicted": 7,
+   "at": [
+    [
+     1,
+     0.852889070462058
+    ],
+    [
+     2,
+     0.7165200042653815
+    ],
+    [
+     3,
+     0.5874591641065068
+    ],
+    [
+     4,
+     0.4638392415443519
+    ],
+    [
+     5,
+     0.344267102835883
+    ],
+    [
+     6,
+     0.22767998416509808
+    ],
+    [
+     7,
+     0.11315519899787499
+    ]
+   ],
+   "compared": 0,
+   "positions": 0,
+   "signedBits": 0,
+   "maxError": null
+  }
+ }
+]
