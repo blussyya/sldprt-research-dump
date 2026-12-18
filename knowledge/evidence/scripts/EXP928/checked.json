@@ -1,0 +1,252 @@
+{
+  "file": "0739c559259803a1fcaa83be72e5af51e634eb228517e153e2df73b5eb48c61b",
+  "feature": 651,
+  "state": 13861,
+  "prior": 13909,
+  "patches": [
+    {
+      "rows": [
+        "D01",
+        "D08"
+      ],
+      "face": 1607,
+      "priorEdge": 1214,
+      "factor": [
+        0.999999999999999,
+        -1.0000000000000198
+      ],
+      "wrongRadius": 9.999999999999159e-7,
+      "mirroredMajor": 0.0035560000000000353,
+      "equalMinor": true,
+      "errors": {
+        "major": 3.5128150388530344e-17,
+        "minor": 0,
+        "axisError": 0,
+        "centre": 0,
+        "otherCentre": 0,
+        "otherSection": 3.5561831257524545e-17
+      },
+      "span": [
+        1.5707963267948966,
+        1.5707963267948986
+      ],
+      "trimChecks": [
+        {
+          "edge": 1636,
+          "type": "bspline",
+          "side": 1,
+          "wallError": 4.440892098500626e-16,
+          "endError": 1.9513199954744733e-15,
+          "support": 5.854691731421724e-18
+        },
+        {
+          "edge": 1473,
+          "type": "circle",
+          "side": 3,
+          "wallError": 1.9513199954744725e-15,
+          "endError": 0,
+          "support": 3.599551212651875e-17
+        },
+        {
+          "edge": 1638,
+          "type": "bspline",
+          "side": 0,
+          "wallError": 6.661338147750939e-16,
+          "endError": 2.020605904817785e-14,
+          "support": 3.5561831257524545e-17
+        },
+        {
+          "edge": 1459,
+          "type": "circle",
+          "side": 2,
+          "wallError": 1.9984014443252818e-14,
+          "endError": 2.220446049250313e-16,
+          "support": 1.734723475976807e-18
+        }
+      ]
+    },
+    {
+      "rows": [
+        "D02",
+        "D09"
+      ],
+      "face": 1601,
+      "priorEdge": 1346,
+      "factor": [
+        -1,
+        0.999999999999995
+      ],
+      "wrongRadius": 0.0000010000000000000243,
+      "mirroredMajor": 0.0015239999999999958,
+      "equalMinor": true,
+      "errors": {
+        "major": 3.469446951953614e-18,
+        "minor": 0,
+        "axisError": 0,
+        "centre": 1.1926223897340549e-18,
+        "otherCentre": 0,
+        "otherSection": 3.469446951953614e-18
+      },
+      "span": [
+        1.5707963267948966,
+        1.5707963267948966
+      ],
+      "trimChecks": [
+        {
+          "edge": 1627,
+          "type": "bspline",
+          "side": 1,
+          "wallError": 1.7763568394002505e-15,
+          "endError": 0,
+          "support": 7.047314121155779e-18
+        },
+        {
+          "edge": 1562,
+          "type": "circle",
+          "side": 3,
+          "wallError": 1.3322676295501878e-15,
+          "endError": 0,
+          "support": 6.396792817664476e-18
+        },
+        {
+          "edge": 1633,
+          "type": "circle",
+          "side": 0,
+          "wallError": 0,
+          "endError": 4.440892098500626e-15,
+          "support": 4.662069341687669e-18
+        },
+        {
+          "edge": 1489,
+          "type": "circle",
+          "side": 2,
+          "wallError": 8.881784197001252e-15,
+          "endError": 0,
+          "support": 0
+        }
+      ]
+    },
+    {
+      "rows": [
+        "D03",
+        "D06"
+      ],
+      "face": 1597,
+      "priorEdge": 1338,
+      "factor": [
+        -1,
+        0.999999999999995
+      ],
+      "wrongRadius": 0.0000010000000000000243,
+      "mirroredMajor": 0.0015239999999999958,
+      "equalMinor": true,
+      "errors": {
+        "major": 3.469446951953614e-18,
+        "minor": 0,
+        "axisError": 0,
+        "centre": 1.1926223897340549e-18,
+        "otherCentre": 0,
+        "otherSection": 3.469446951953614e-18
+      },
+      "span": [
+        1.5707963267948983,
+        1.5707963267948966
+      ],
+      "trimChecks": [
+        {
+          "edge": 1621,
+          "type": "bspline",
+          "side": 1,
+          "wallError": 2.1031989848519163e-15,
+          "endError": 0,
+          "support": 3.7947076036992655e-18
+        },
+        {
+          "edge": 1509,
+          "type": "circle",
+          "side": 3,
+          "wallError": 1.3322676295501878e-15,
+          "endError": 1.7763568394002505e-15,
+          "support": 5.9631119486702744e-18
+        },
+        {
+          "edge": 1624,
+          "type": "circle",
+          "side": 0,
+          "wallError": 1.7763568394002505e-15,
+          "endError": 1.3322676295501878e-15,
+          "support": 1.3010426069826053e-18
+        },
+        {
+          "edge": 1493,
+          "type": "circle",
+          "side": 2,
+          "wallError": 7.105427357601002e-15,
+          "endError": 2.220446049250313e-16,
+          "support": 0
+        }
+      ]
+    },
+    {
+      "rows": [
+        "D05",
+        "D07"
+      ],
+      "face": 1593,
+      "priorEdge": 1198,
+      "factor": [
+        1.0000000000000029,
+        -0.9999999999999998
+      ],
+      "wrongRadius": 9.999999999999159e-7,
+      "mirroredMajor": 0.0035559999999999997,
+      "equalMinor": true,
+      "errors": {
+        "major": 4.336808689942018e-19,
+        "minor": 0,
+        "axisError": 0,
+        "centre": 3.469446951953614e-18,
+        "otherCentre": 3.469446951953614e-18,
+        "otherSection": 0
+      },
+      "span": [
+        1.5707963267948966,
+        1.570796326794896
+      ],
+      "trimChecks": [
+        {
+          "edge": 1615,
+          "type": "bspline",
+          "side": 0,
+          "wallError": 4.999379039985801e-16,
+          "endError": 1.354472090042691e-14,
+          "support": 2.6454533008646308e-17
+        },
+        {
+          "edge": 1522,
+          "type": "circle",
+          "side": 2,
+          "wallError": 1.1102230246251565e-15,
+          "endError": 2.220446049250313e-16,
+          "support": 1.734723475976807e-18
+        },
+        {
+          "edge": 1618,
+          "type": "circle",
+          "side": 1,
+          "wallError": 2.220446049250313e-16,
+          "endError": 1.1102230246251565e-15,
+          "support": 5.204170427930421e-18
+        },
+        {
+          "edge": 1533,
+          "type": "circle",
+          "side": 3,
+          "wallError": 1.424321164579915e-16,
+          "endError": 0,
+          "support": 8.673617379884035e-19
+        }
+      ]
+    }
+  ]
+}
