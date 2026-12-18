@@ -1,0 +1,32 @@
+{
+  "heldout": {
+    "arrayRows": 0,
+    "curve": 2420,
+    "map": 1000,
+    "parsed": 1020,
+    "partitionStream": 1020,
+    "surface": 3
+  },
+  "original": {
+    "arrayRows": 86,
+    "countedKnotsCheck": 86,
+    "curve": 3681,
+    "map": 217,
+    "parsed": 257,
+    "partitionStream": 257,
+    "surface": 557,
+    "zeroTailMultiplicityRows": 86
+  },
+  "sheet": {
+    "arrayRows": 9,
+    "countedKnotsCheck": 9,
+    "curve": 229,
+    "extraControlRows": 1,
+    "map": 5,
+    "nonzeroTailMultiplicityRows": 1,
+    "parsed": 5,
+    "partitionStream": 5,
+    "surface": 29,
+    "zeroTailMultiplicityRows": 8
+  }
+}
