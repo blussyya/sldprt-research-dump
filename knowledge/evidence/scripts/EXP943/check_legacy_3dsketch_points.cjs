@@ -20,8 +20,8 @@ const S=P.streams(raw),mark=Buffer.concat([Buffer.alloc(8,255),Buffer.from('0000
 const out=[],copies=[];
 for(const config of [0,1]){
  const b=Buffer.from(S['Config-'+config+'-ResolvedFeatures']),begin=195283+config*2694;
- const head=begin-21,tag=b.readUInt16LE(head),count=b.readUInt16LE(head+2);
- assert(tag>=0x8000&&count===52&&b.readUInt32LE(head+4)===0);
+ const head=begin-21,tag=b.readUInt16LE(head),count=b.readUInt32LE(head+2);
+ assert(tag>=0x8000&&count===52&&b.readUInt16LE(head+6)===0);
  const pts=[];
  for(let a=begin;a<begin+8300&&pts.length<count;a=b.indexOf(mark,a+1)){
   if(a<0)break;
@@ -34,9 +34,11 @@ for(const config of [0,1]){
   pts.push({i:pts.length,a,id,role,p});
  }
  assert.equal(pts.length,count);
- const after=pts.at(-1).a+81;
- assert(b.readUInt16LE(after)>=0x8000&&b.readUInt16LE(after+2)===9);
- assert.equal(b.readUInt32LE(after+4),0xffffffff);
+ const lastHandle=pts.at(-1).a+81,after=lastHandle+56;
+ assert(b.readUInt16LE(lastHandle)>=0x8000&&b.readUInt16LE(lastHandle+2)===9);
+ assert.equal(b.readInt32LE(lastHandle+4),-1);assert.equal(b.readUInt32LE(lastHandle+8),0);
+ assert.equal(b.readUInt16LE(lastHandle+12),0);assert.equal(b.readInt32LE(lastHandle+16),-2);
+ assert.equal(after,203488+2694*config);
  copies.push(Buffer.concat(pts.map(q=>b.subarray(q.a+53,q.a+77))));
  const names=[];
  for(const [label,base]of [['D10',213975],['D18',217350]]){
@@ -79,7 +81,7 @@ for(const config of [0,1]){
  const matched=res.filter(r=>!r.zeros&&r.matches.length);
  assert.equal(matched.length,20);assert(matched.every(r=>!r.moved));
  assert(res.every(r=>r.matches.every(s=>s.vertices.every(q=>q.i!==r.id))));
- out.push({file:h,config,stream:config===0?24:38,head,count,after,states:st.length,names,rows:res});
+ out.push({file:h,config,stream:config===0?24:38,head,count,lastHandle,after,states:st.length,names,rows:res});
 }
 assert(copies[0].equals(copies[1]));
 console.log(JSON.stringify(out,null,2));
