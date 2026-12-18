@@ -1,0 +1,115 @@
+[
+  {
+    "file": "0d68d32df4721e0f8c092a7ee104359aac8b69741e39835335baba46201799aa",
+    "save": 15000,
+    "stream": 9,
+    "featureClass": 70916,
+    "owner": 423,
+    "resultAtom": 227,
+    "rows": [
+      [
+        72229,
+        224
+      ],
+      [
+        72484,
+        226
+      ]
+    ],
+    "exact": [
+      {
+        "after": "final",
+        "before": 3254,
+        "outputs": [
+          {
+            "body": 60,
+            "atom": 227,
+            "owner": 423
+          }
+        ],
+        "matchesStoredResult": true,
+        "shifted": [
+          false,
+          false
+        ],
+        "samePairs": false,
+        "disappearingSources": [
+          224,
+          226
+        ],
+        "beforeCount": 5,
+        "afterCount": 3,
+        "matchedEarlier": [],
+        "absentEarlier": [
+          224,
+          226
+        ],
+        "sourceCount": 2,
+        "warnings": [
+          0,
+          0
+        ]
+      }
+    ],
+    "allSourcesCoexist": [
+      [
+        5509,
+        5546,
+        3
+      ],
+      [
+        5546,
+        6105,
+        3
+      ],
+      [
+        6105,
+        6126,
+        3
+      ]
+    ],
+    "states": 27,
+    "errors": []
+  },
+  {
+    "file": "678a73af7c6eca8b5e6df60905a96f437bd5d1f85a2eed19277332c25629bb8c",
+    "save": 16000,
+    "stream": 9,
+    "featureClass": 452658,
+    "owner": 561,
+    "resultAtom": 132,
+    "rows": [],
+    "exact": [
+      {
+        "after": 11695,
+        "before": 23375,
+        "outputs": [
+          {
+            "body": 2,
+            "atom": 132,
+            "owner": 561
+          }
+        ],
+        "matchesStoredResult": true,
+        "shifted": [
+          false,
+          false
+        ],
+        "samePairs": false,
+        "disappearingSources": [],
+        "beforeCount": 2,
+        "afterCount": 1,
+        "matchedEarlier": [],
+        "absentEarlier": [],
+        "sourceCount": 0,
+        "warnings": [
+          0,
+          0
+        ]
+      }
+    ],
+    "allSourcesCoexist": [],
+    "states": 8,
+    "errors": []
+  }
+]

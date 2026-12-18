@@ -1,0 +1,217 @@
+[
+  {
+    "file": "16cf9b74260683cdabc2bf8ac30d22af22979e935e011ea833aa58fb04d7d53d",
+    "save": 16000,
+    "stream": 9,
+    "featureClass": 166390,
+    "owner": 229,
+    "resultAtom": 108,
+    "rows": [
+      [
+        167395,
+        106
+      ],
+      [
+        167812,
+        104
+      ],
+      [
+        168211,
+        107
+      ],
+      [
+        168678,
+        105
+      ],
+      [
+        169145,
+        102
+      ]
+    ],
+    "exact": [
+      {
+        "after": 5645,
+        "before": 4058,
+        "outputs": [
+          {
+            "body": 2,
+            "atom": 108,
+            "owner": 229
+          }
+        ],
+        "matchesStoredResult": true,
+        "shifted": [
+          false,
+          false
+        ],
+        "samePairs": true,
+        "disappearingSources": [
+          106,
+          104,
+          107,
+          105,
+          102
+        ],
+        "beforeCount": 5,
+        "afterCount": 1,
+        "matchedEarlier": [
+          {
+            "body": 3111,
+            "atom": 102,
+            "owner": 71
+          },
+          {
+            "body": 3451,
+            "atom": 104,
+            "owner": 148
+          },
+          {
+            "body": 4059,
+            "atom": 105,
+            "owner": 156
+          },
+          {
+            "body": 4574,
+            "atom": 106,
+            "owner": 156
+          },
+          {
+            "body": 5115,
+            "atom": 107,
+            "owner": 156
+          }
+        ],
+        "absentEarlier": [],
+        "sourceCount": 5,
+        "warnings": [
+          0,
+          0
+        ]
+      }
+    ],
+    "allSourcesCoexist": [
+      [
+        4058,
+        3956,
+        5
+      ]
+    ],
+    "states": 12,
+    "errors": []
+  },
+  {
+    "file": "4e624b14566f685e6b7b3112a52f9af033691179d41266473486707059962f62",
+    "save": 16000,
+    "stream": 9,
+    "featureClass": 312454,
+    "owner": 369,
+    "resultAtom": 169,
+    "rows": [
+      [
+        313381,
+        145
+      ],
+      [
+        313778,
+        111
+      ],
+      [
+        314145,
+        127
+      ],
+      [
+        314540,
+        141
+      ],
+      [
+        315015,
+        114
+      ],
+      [
+        315462,
+        144
+      ]
+    ],
+    "exact": [
+      {
+        "after": "final",
+        "before": 14094,
+        "outputs": [
+          {
+            "body": 2,
+            "atom": 169,
+            "owner": 369
+          }
+        ],
+        "matchesStoredResult": true,
+        "shifted": [
+          false,
+          false
+        ],
+        "samePairs": true,
+        "disappearingSources": [
+          145,
+          111,
+          127,
+          141,
+          114,
+          144
+        ],
+        "beforeCount": 68,
+        "afterCount": 63,
+        "matchedEarlier": [
+          {
+            "body": 14121,
+            "atom": 144,
+            "owner": 275
+          },
+          {
+            "body": 14510,
+            "atom": 145,
+            "owner": 275
+          },
+          {
+            "body": 14535,
+            "atom": 114,
+            "owner": 110
+          },
+          {
+            "body": 14897,
+            "atom": 111,
+            "owner": 102
+          },
+          {
+            "body": 14905,
+            "atom": 141,
+            "owner": 275
+          },
+          {
+            "body": 15063,
+            "atom": 127,
+            "owner": 124
+          }
+        ],
+        "absentEarlier": [],
+        "sourceCount": 6,
+        "warnings": [
+          0,
+          0
+        ]
+      }
+    ],
+    "allSourcesCoexist": [
+      [
+        14094,
+        14095,
+        68
+      ],
+      [
+        14095,
+        18094,
+        60
+      ]
+    ],
+    "states": 11,
+    "errors": []
+  }
+]
