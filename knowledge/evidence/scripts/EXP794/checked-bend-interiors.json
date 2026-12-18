@@ -1,0 +1,86 @@
+{
+  "id": "86514282",
+  "measurements": [
+    {
+      "counts": {
+        "adjacentFinCurves": 8,
+        "adjacentFinSamples": 120,
+        "adjacentFinWithinOneNm": 0,
+        "cylinderFinCurves": 8,
+        "cylinderFinSamples": 120,
+        "cylinderFinWithinOneNm": 0,
+        "lateChartCurves": 8,
+        "lateChartSamples": 32,
+        "lateChartWithinOneNm": 0
+      },
+      "exactSharedControlPairs": 4,
+      "residuals": {
+        "adjacentFin": [
+          7.968154774438167e-05,
+          0.0004060641142625581
+        ],
+        "cylinderFin": [
+          7.965169365520275e-05,
+          0.000406140867835747
+        ],
+        "lateChart": [
+          0.00011390891355800292,
+          0.00040166941827968206
+        ]
+      },
+      "sharedPairAngularError": 7.253725750728448e-13,
+      "sharedPairAxialError": 0.0,
+      "state": "final"
+    },
+    {
+      "counts": {
+        "adjacentFinCurves": 8,
+        "adjacentFinSamples": 120,
+        "adjacentFinWithinOneNm": 0,
+        "cylinderFinCurves": 8,
+        "cylinderFinSamples": 120,
+        "cylinderFinWithinOneNm": 0,
+        "lateChartCurves": 8,
+        "lateChartSamples": 32,
+        "lateChartWithinOneNm": 0
+      },
+      "exactSharedControlPairs": 4,
+      "residuals": {
+        "adjacentFin": [
+          7.968154774438167e-05,
+          0.0004060641142625581
+        ],
+        "cylinderFin": [
+          7.965169365520275e-05,
+          0.000406140867835747
+        ],
+        "lateChart": [
+          0.00011390891355800292,
+          0.00040166941827968206
+        ]
+      },
+      "sharedPairAngularError": 7.253725750728448e-13,
+      "sharedPairAxialError": 0.0,
+      "state": 16021
+    },
+    {
+      "counts": {
+        "earlyChartCurves": 16,
+        "earlyChartSamples": 64,
+        "earlyChartWithinOneNm": 16,
+        "sinusoidalControlsRejected": 64
+      },
+      "exactSharedControlPairs": 0,
+      "residuals": {
+        "earlyChart": [
+          4.6083270533079563e-10,
+          2.129635467973461e-09
+        ]
+      },
+      "sharedPairAngularError": null,
+      "sharedPairAxialError": null,
+      "state": 16022
+    }
+  ],
+  "stream": 9
+}
