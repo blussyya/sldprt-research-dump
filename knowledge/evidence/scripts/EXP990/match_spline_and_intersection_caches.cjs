@@ -1,7 +1,7 @@
 'use strict';
 
 const fs=require('node:fs'),p=require('node:path'),z=require('node:zlib'),{createHash}=require('node:crypto');
-const [reader,root,census,baseline]=process.argv.slice(2).map(x=>p.resolve(x));
+const [reader,root,census,baseline]=process.argv.slice(2,6).map(x=>p.resolve(x));
 const P=require(p.join(reader,'src/parasolid/partition')),XT=require(p.join(reader,'src/parasolid/xt')),
  {topology}=require(p.join(reader,'src/parasolid/topology')),{build}=require(p.join(reader,'src/brep/native')),
  {edgePath}=require(p.join(reader,'src/brep/volume')),G=require(p.join(reader,'src/geom/eval'));
@@ -9,8 +9,9 @@ const {delta}=require('../EXP659/delta_with_forks.cjs');
 const {add,sub,mul,dot,dist,norm,cross}=G,T=1e-9,A=1e-11;
 const H=require('node:child_process').execFileSync('xz',['-dc',census]);
 const selected=new Map(),rows=[],counts={};
+const ghost=process.argv[6]==='--ghost';
 const prior=JSON.parse(require('node:child_process').execFileSync('xz',['-dc',baseline],{maxBuffer:16*1024*1024}));
-const wanted=new Set(prior.rows.filter(r=>r.status==='unsupported loop').map(r=>r.file+':'+r.configuration+':'+r.at));
+const wanted=new Set(prior.rows.filter(r=>ghost?['no match','missing partition'].includes(r.status):r.status==='unsupported loop').map(r=>r.file+':'+r.configuration+':'+r.at));
 const supported=['line','circle','ellipse','bspline','spcurve','intersection'];
 const inc=(name,n=1)=>counts[name]=(counts[name]??0)+n;
 const hash=b=>createHash('sha256').update(b).digest('hex');
@@ -210,7 +211,7 @@ for(const n of fs.readdirSync(root,{recursive:true}).sort()){
    targets.push({...r,shape,row:r});
   }
   if(!targets.length)continue;
-  const native=streams[name.replace(/ResolvedFeatures$/,'Partition')];
+  const native=streams[name.replace(/ResolvedFeatures$/,ghost?'GhostPartition':'Partition')];
   if(!native){
    for(const q of targets)q.row.status='missing partition';
    continue;

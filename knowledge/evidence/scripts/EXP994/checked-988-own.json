@@ -1,0 +1,378 @@
+{
+  "counts": {
+    "singlePlaneCaches": 19,
+    "checkedNativeStates": 10,
+    "comparedNativeFaces": 5,
+    "perturbedControls": 5,
+    "partition head": 5,
+    "no match": 10,
+    "missing partition": 4
+  },
+  "rows": [
+    {
+      "file": "2f1219832c5082e99bb06ea5180191972b2d8dcbf0d3fc8e3e22d580fde7d78d",
+      "code": 16000,
+      "configuration": 0,
+      "at": 144789,
+      "payload": "21a16dba1cc0ebfee5b49ac975f66605e4ec244330d96f2889434f4b2f62d1a7",
+      "direct": [
+        {
+          "state": "0:head",
+          "face": 23,
+          "body": 7,
+          "planeDistance": 0,
+          "error": 0,
+          "displayTags": 4
+        }
+      ],
+      "shift": [],
+      "loops": [
+        4
+      ],
+      "curves": {
+        "line": 4
+      },
+      "status": "partition head"
+    },
+    {
+      "file": "2f1219832c5082e99bb06ea5180191972b2d8dcbf0d3fc8e3e22d580fde7d78d",
+      "code": 16000,
+      "configuration": 0,
+      "at": 211696,
+      "payload": "92c8a80cadccf1528a0d1a8a9cb48add720780dc6ce78e339090d4c8a85241ae",
+      "direct": [
+        {
+          "state": "0:head",
+          "face": 38,
+          "body": 2,
+          "planeDistance": 0,
+          "error": 0,
+          "displayTags": 7
+        }
+      ],
+      "shift": [],
+      "loops": [
+        7
+      ],
+      "curves": {
+        "line": 6,
+        "circle": 1
+      },
+      "status": "partition head"
+    },
+    {
+      "file": "300d7f079fc8b1ef3451343b4fc13f2fd95589b8be9b3fa7c1880bf1f07c78f3",
+      "code": 12000,
+      "configuration": 0,
+      "at": 109594,
+      "payload": "160485447211f70a4f5d800f31f7333322fcf8bc9a95f90c8a250528ee35d87e",
+      "direct": [],
+      "shift": [],
+      "loops": [
+        4
+      ],
+      "curves": {
+        "line": 4
+      },
+      "status": "no match"
+    },
+    {
+      "file": "300d7f079fc8b1ef3451343b4fc13f2fd95589b8be9b3fa7c1880bf1f07c78f3",
+      "code": 12000,
+      "configuration": 0,
+      "at": 135997,
+      "payload": "c9d39706c1fc670cc5753445ead57e5d71111b699cb255b88948e61bf9cfa69d",
+      "direct": [],
+      "shift": [],
+      "loops": [
+        4
+      ],
+      "curves": {
+        "line": 4
+      },
+      "status": "no match"
+    },
+    {
+      "file": "3edbf01444b9e0819f78c9c6b2872241da0efdae4b26cd0fef24f87fd19c11d8",
+      "code": 16000,
+      "configuration": 0,
+      "at": 115677,
+      "payload": "28b5c297079e7a0764c3c38d25a08125a4e40856d92a6f88aae4248891c4e1da",
+      "direct": [],
+      "shift": [],
+      "loops": [
+        12
+      ],
+      "curves": {
+        "line": 12
+      },
+      "status": "no match"
+    },
+    {
+      "file": "7841a106459a5e9e63064979b0e2bd829954b3ba068157c9c4f37eaf5309a0d1",
+      "code": 13000,
+      "configuration": 0,
+      "at": 139584,
+      "payload": "800a6d56b3aca8e0e0d0566e2c04404978dccef9be1bb18eb4f6ba24b10ca3a5",
+      "direct": [],
+      "shift": [],
+      "loops": [
+        22
+      ],
+      "curves": {
+        "line": 12,
+        "circle": 10
+      },
+      "status": "no match"
+    },
+    {
+      "file": "a0ab30c8d8a4cb376205a4db213b5f487afab7bd72e9b0222c7e0d743cf58b55",
+      "code": 15000,
+      "configuration": 0,
+      "at": 156640,
+      "payload": "520ec0ed763c9498a0c915dd50bc1e39a05b2677360bc1cc3f72abfee6079926",
+      "direct": [],
+      "shift": [],
+      "loops": [
+        22
+      ],
+      "curves": {
+        "line": 18,
+        "circle": 4
+      },
+      "status": "no match"
+    },
+    {
+      "file": "b32017f55577754075b5d2555b7eb980269d5ad880059be064624b45bfa819cc",
+      "code": 13000,
+      "configuration": 0,
+      "at": 24015,
+      "payload": "5a5646b817b55f0ce5574f13a12676ba6150311405b148a795b02a68e8bd61ab",
+      "direct": [],
+      "shift": [],
+      "loops": [
+        1
+      ],
+      "curves": {
+        "circle": 1
+      },
+      "status": "missing partition"
+    },
+    {
+      "file": "b32017f55577754075b5d2555b7eb980269d5ad880059be064624b45bfa819cc",
+      "code": 13000,
+      "configuration": 0,
+      "at": 25421,
+      "payload": "6c7f3e88d783b45e6b227bcb12ba1bc1cc3a9c601109b53c9232a79f263b6b4a",
+      "direct": [],
+      "shift": [],
+      "loops": [
+        1,
+        9
+      ],
+      "curves": {
+        "circle": 5,
+        "line": 5
+      },
+      "status": "missing partition"
+    },
+    {
+      "file": "b32017f55577754075b5d2555b7eb980269d5ad880059be064624b45bfa819cc",
+      "code": 13000,
+      "configuration": 0,
+      "at": 30543,
+      "payload": "4e72bf9dfd584e3a787adb500f4722dc0349fe8e6b693f20dcb87f3815a79752",
+      "direct": [],
+      "shift": [],
+      "loops": [
+        1
+      ],
+      "curves": {
+        "circle": 1
+      },
+      "status": "missing partition"
+    },
+    {
+      "file": "b32017f55577754075b5d2555b7eb980269d5ad880059be064624b45bfa819cc",
+      "code": 13000,
+      "configuration": 0,
+      "at": 31928,
+      "payload": "88d258302cdd5a3d5c488e59d11ac5fb0556657d8362242ed4b4b20fea2b3db7",
+      "direct": [],
+      "shift": [],
+      "loops": [
+        1,
+        9
+      ],
+      "curves": {
+        "circle": 5,
+        "line": 5
+      },
+      "status": "missing partition"
+    },
+    {
+      "file": "c613782bfd23016198567037c323ae95adf4b5f1fe8bfc4df20ea5392f201782",
+      "code": 18000,
+      "configuration": 0,
+      "at": 318304,
+      "payload": "a126aef63886d054695a994cb88904afdb9c5a682ef306ac14e951a510c0a157",
+      "direct": [],
+      "shift": [],
+      "loops": [
+        4
+      ],
+      "curves": {
+        "line": 4
+      },
+      "status": "no match"
+    },
+    {
+      "file": "c613782bfd23016198567037c323ae95adf4b5f1fe8bfc4df20ea5392f201782",
+      "code": 18000,
+      "configuration": 0,
+      "at": 342562,
+      "payload": "282e7e3b772686e3f4b3ddd94db75f7e0228a43a1b102297ce1cd019241145f8",
+      "direct": [],
+      "shift": [],
+      "loops": [
+        12
+      ],
+      "curves": {
+        "circle": 4,
+        "line": 8
+      },
+      "status": "no match"
+    },
+    {
+      "file": "c613782bfd23016198567037c323ae95adf4b5f1fe8bfc4df20ea5392f201782",
+      "code": 18000,
+      "configuration": 1,
+      "at": 318510,
+      "payload": "a126aef63886d054695a994cb88904afdb9c5a682ef306ac14e951a510c0a157",
+      "direct": [],
+      "shift": [],
+      "loops": [
+        4
+      ],
+      "curves": {
+        "line": 4
+      },
+      "status": "no match"
+    },
+    {
+      "file": "c613782bfd23016198567037c323ae95adf4b5f1fe8bfc4df20ea5392f201782",
+      "code": 18000,
+      "configuration": 1,
+      "at": 342768,
+      "payload": "282e7e3b772686e3f4b3ddd94db75f7e0228a43a1b102297ce1cd019241145f8",
+      "direct": [],
+      "shift": [],
+      "loops": [
+        12
+      ],
+      "curves": {
+        "circle": 4,
+        "line": 8
+      },
+      "status": "no match"
+    },
+    {
+      "file": "d0d61cde5ca6de6dea4b86c5d2ed56979a4b072034ef76e193af2d0bb7c0f43a",
+      "code": 16000,
+      "configuration": 1,
+      "at": 43763,
+      "payload": "4dee5d9ece16c2ff9f648de7f55756c5d160241276cfae245ac7e9b11a8a11f3",
+      "direct": [],
+      "shift": [],
+      "loops": [
+        8,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "curves": {
+        "circle": 16,
+        "line": 4
+      },
+      "status": "no match"
+    },
+    {
+      "file": "d799e9a30076ee13e214c0f45852f11ddfcf1123a514df7ac8790b33b2b56650",
+      "code": 10000,
+      "configuration": 5907,
+      "at": 72003,
+      "payload": "a48e45430b45706d3330591ef315bfc9aa8761c3c914aea150ce31b9031abc71",
+      "direct": [
+        {
+          "state": "0:head",
+          "face": 23,
+          "body": 6,
+          "planeDistance": 0,
+          "error": 0,
+          "displayTags": 4
+        }
+      ],
+      "shift": [],
+      "loops": [
+        4
+      ],
+      "curves": {
+        "line": 4
+      },
+      "status": "partition head"
+    },
+    {
+      "file": "f0b9a118ca105d6a430b5017210202017a93ea687e034472d683c9e784f4ffc0",
+      "code": 18000,
+      "configuration": 0,
+      "at": 58337,
+      "payload": "0cc5dd1f4ac4ef8b3d17eabc12628c73b1c4a905b99ded28cc3ad0ce305e3c06",
+      "direct": [
+        {
+          "state": "0:head",
+          "face": 28,
+          "body": 42,
+          "planeDistance": 0,
+          "error": 0,
+          "displayTags": 5
+        }
+      ],
+      "shift": [],
+      "loops": [
+        5
+      ],
+      "curves": {
+        "line": 5
+      },
+      "status": "partition head"
+    },
+    {
+      "file": "f0b9a118ca105d6a430b5017210202017a93ea687e034472d683c9e784f4ffc0",
+      "code": 18000,
+      "configuration": 0,
+      "at": 80478,
+      "payload": "b1d467c8fbbd10360aff3477c42e330e673d34e56d86631845b85617a6cf9f30",
+      "direct": [
+        {
+          "state": "0:head",
+          "face": 23,
+          "body": 6,
+          "planeDistance": 0,
+          "error": 0,
+          "displayTags": 4
+        }
+      ],
+      "shift": [],
+      "loops": [
+        4
+      ],
+      "curves": {
+        "line": 4
+      },
+      "status": "partition head"
+    }
+  ]
+}

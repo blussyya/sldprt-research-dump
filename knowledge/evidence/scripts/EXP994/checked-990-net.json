@@ -1,0 +1,32 @@
+{
+  "counts": {
+    "singlePlaneCaches": 1,
+    "checkedNativeStates": 1,
+    "no match": 1
+  },
+  "rows": [
+    {
+      "file": "b30d7ed1a06a39d6274afc437800c98fd857fa28b468883d3b1872a8929c3023",
+      "code": 10000,
+      "configuration": 0,
+      "at": 33866,
+      "payload": "f56c78c5877aa523fa4d8f0405e4ffcc852a69bedbc4ae797faf3b1cd0573ec1",
+      "direct": [],
+      "shift": [],
+      "loops": [
+        28,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "curves": {
+        "spcurve": 12,
+        "line": 15,
+        "circle": 6
+      },
+      "status": "no match"
+    }
+  ]
+}

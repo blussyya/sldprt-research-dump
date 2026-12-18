@@ -1,0 +1,47 @@
+{
+  "counts": {
+    "singlePlaneCaches": 2,
+    "checkedNativeStates": 2,
+    "no match": 2
+  },
+  "rows": [
+    {
+      "file": "2f1219832c5082e99bb06ea5180191972b2d8dcbf0d3fc8e3e22d580fde7d78d",
+      "code": 16000,
+      "configuration": 0,
+      "at": 375237,
+      "payload": "27c7c0479ab2ce3d69d9985c8cefdc39e3aef57e078e40e518b9034b3736bf7e",
+      "direct": [],
+      "shift": [],
+      "loops": [
+        6,
+        1,
+        1,
+        1,
+        1
+      ],
+      "curves": {
+        "intersection": 4,
+        "circle": 5,
+        "line": 1
+      },
+      "status": "no match"
+    },
+    {
+      "file": "4803f393c2928c7ea77815e6bda2b3feb954190fb1f4b2448858d1b890ce6101",
+      "code": 16000,
+      "configuration": 0,
+      "at": 210020,
+      "payload": "5b583bda29e30f1dfe1b098231d4d80de470c3b4bb24c0068754acd05a08ee13",
+      "direct": [],
+      "shift": [],
+      "loops": [
+        8
+      ],
+      "curves": {
+        "spcurve": 8
+      },
+      "status": "no match"
+    }
+  ]
+}

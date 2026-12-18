@@ -1,0 +1,463 @@
+{
+  "counts": {
+    "singlePlaneCaches": 22,
+    "checkedNativeStates": 12,
+    "no match": 15,
+    "missing partition": 7
+  },
+  "rows": [
+    {
+      "file": "036fa0ddbd02a5b9084388e7d5ac1184a95de4da295a20e857bdb348ed8dc565",
+      "code": 9000,
+      "configuration": 0,
+      "at": 84874,
+      "payload": "32f52a5c3049e1877ebc086da50a5eb57ed2ec395cbc8cb76eb83ee8843f0c0e",
+      "direct": [],
+      "shift": [],
+      "loops": [
+        4,
+        19
+      ],
+      "curves": {
+        "line": 19,
+        "circle": 4
+      },
+      "status": "no match"
+    },
+    {
+      "file": "0b6279c76e932829a9aad65307e1754c5aa11e8a7867fe73c2e238542c186e9f",
+      "code": 11000,
+      "configuration": 0,
+      "at": 17054,
+      "payload": "7241b61a51740d541509556d9e055e37ec623c408c47200a8d147e5639085087",
+      "direct": [],
+      "shift": [],
+      "loops": [
+        1,
+        1,
+        6
+      ],
+      "curves": {
+        "circle": 8
+      },
+      "status": "missing partition"
+    },
+    {
+      "file": "0b6279c76e932829a9aad65307e1754c5aa11e8a7867fe73c2e238542c186e9f",
+      "code": 11000,
+      "configuration": 0,
+      "at": 19199,
+      "payload": "3e5594e07be130e38534f81a90f87bc7043743c7b6ec1eaffbc2c960204d665b",
+      "direct": [],
+      "shift": [],
+      "loops": [
+        1,
+        1,
+        6
+      ],
+      "curves": {
+        "circle": 8
+      },
+      "status": "missing partition"
+    },
+    {
+      "file": "1c82e59ef444e4fa900a75d6c6e7bde8829895d0fd9d2ffbb6f9386c6a8bb1a3",
+      "code": 9000,
+      "configuration": 0,
+      "at": 221879,
+      "payload": "bb54fa370f9237478eedcde917411bf54bcd187ca13e95d57347d537a56efd95",
+      "direct": [],
+      "shift": [],
+      "loops": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        4,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "curves": {
+        "circle": 23,
+        "line": 4
+      },
+      "status": "no match"
+    },
+    {
+      "file": "281bbcb34a985c6383536aa8a0352a7888e1f3df9807d270585cc253331e8098",
+      "code": 11000,
+      "configuration": 0,
+      "at": 36620,
+      "payload": "16615f43ac4ffa8827a2371ba4489c74b5e29204f62c48594a5fad21774c9828",
+      "direct": [],
+      "shift": [],
+      "loops": [
+        4
+      ],
+      "curves": {
+        "line": 4
+      },
+      "status": "missing partition"
+    },
+    {
+      "file": "2e3df5681eeab0d002b364ea76a413f96db1a351b9c8bfdaff18f29283fc0ea2",
+      "code": 10000,
+      "configuration": 0,
+      "at": 40609,
+      "payload": "1cf8a22b30ce50c1f19d21f4535f8240c3a127dc8a70e6f59fdbd1042912d987",
+      "direct": [],
+      "shift": [],
+      "loops": [
+        8
+      ],
+      "curves": {
+        "line": 8
+      },
+      "status": "no match"
+    },
+    {
+      "file": "38b9e4e12fca3b211bcb247f855cfc4b9947778ee6c559f254046981e135086c",
+      "code": 9000,
+      "configuration": 0,
+      "at": 171004,
+      "payload": "7e5ef75e3def9a5dc7f567c092b85c119e5473b253843badc6c05c13c02d0d80",
+      "direct": [],
+      "shift": [],
+      "loops": [
+        46
+      ],
+      "curves": {
+        "line": 32,
+        "circle": 14
+      },
+      "status": "no match"
+    },
+    {
+      "file": "3b5e8b0b9525a8897ed7eee7afc3e231e6d4813dafb705accbb45d99d70237b1",
+      "code": 13000,
+      "configuration": 0,
+      "at": 35751,
+      "payload": "8f2646c3e699bdd8ca944060e7a48abec073c7ecf9dfe5be326606e5cec90e2b",
+      "direct": [],
+      "shift": [],
+      "loops": [
+        1,
+        1,
+        4
+      ],
+      "curves": {
+        "circle": 2,
+        "line": 4
+      },
+      "status": "no match"
+    },
+    {
+      "file": "3bb8edf8c51274ecfea4c1b3c9e353e7fb12b7a1c343b910acb135e217e40e00",
+      "code": 5000,
+      "configuration": 0,
+      "at": 7128,
+      "payload": "b7de51338ab01f0410545cf33192f6d6f050e0c905982022876d17584300d1a2",
+      "direct": [],
+      "shift": [],
+      "loops": [
+        1,
+        1,
+        1,
+        4
+      ],
+      "curves": {
+        "circle": 3,
+        "line": 4
+      },
+      "status": "no match"
+    },
+    {
+      "file": "55fe764cdde2fb28d8f3610d85947c6706cc2ba6d4fea36ed76304ac8e996eca",
+      "code": 9000,
+      "configuration": 0,
+      "at": 6419,
+      "payload": "b33792fab48b64b890b552d94c51f75d4f2f7e4f8d924aab5164afa5789ff63c",
+      "direct": [],
+      "shift": [],
+      "loops": [
+        1,
+        1
+      ],
+      "curves": {
+        "circle": 2
+      },
+      "status": "missing partition"
+    },
+    {
+      "file": "55fe764cdde2fb28d8f3610d85947c6706cc2ba6d4fea36ed76304ac8e996eca",
+      "code": 9000,
+      "configuration": 0,
+      "at": 26775,
+      "payload": "69ec74ce1512eb0be766f00529d97aeaa4daa2eccc1c41931d022b512bc13b1d",
+      "direct": [],
+      "shift": [],
+      "loops": [
+        1,
+        1
+      ],
+      "curves": {
+        "circle": 2
+      },
+      "status": "missing partition"
+    },
+    {
+      "file": "62f8cf07d285d7953781bcba5952fbe4fbc6af72d2ca99448fa64d5930e475c1",
+      "code": 9000,
+      "configuration": 0,
+      "at": 47739,
+      "payload": "fd16d71cc515b7ccf03472fb8332a661910e22b8792ed7d9915c9b2f85c11347",
+      "direct": [],
+      "shift": [],
+      "loops": [
+        8
+      ],
+      "curves": {
+        "line": 8
+      },
+      "status": "no match"
+    },
+    {
+      "file": "67c6a88f37b3781cc22e281189e33eb17f5c0a06f82ef979cae34be02fed8d54",
+      "code": 5000,
+      "configuration": 0,
+      "at": 51888,
+      "payload": "a1ffbcc03fee71552c6522132482161f17a1ce7efbd4bf14278e038088d9341f",
+      "direct": [],
+      "shift": [],
+      "loops": [
+        4,
+        1
+      ],
+      "curves": {
+        "line": 4,
+        "circle": 1
+      },
+      "status": "no match"
+    },
+    {
+      "file": "67c6a88f37b3781cc22e281189e33eb17f5c0a06f82ef979cae34be02fed8d54",
+      "code": 5000,
+      "configuration": 0,
+      "at": 72885,
+      "payload": "a1ffbcc03fee71552c6522132482161f17a1ce7efbd4bf14278e038088d9341f",
+      "direct": [],
+      "shift": [],
+      "loops": [
+        4,
+        1
+      ],
+      "curves": {
+        "line": 4,
+        "circle": 1
+      },
+      "status": "no match"
+    },
+    {
+      "file": "877f56b89eeac53da4b1ccb8a72a18f8da27d017b107797d41008eb6b0c42d27",
+      "code": 10000,
+      "configuration": 0,
+      "at": 19623,
+      "payload": "81906457d8dceed3dd236861970956fd645231ebbc5771402ed72fcef40cba5a",
+      "direct": [],
+      "shift": [],
+      "loops": [
+        4
+      ],
+      "curves": {
+        "line": 4
+      },
+      "status": "missing partition"
+    },
+    {
+      "file": "8b546493713d676cfe499ca7cf884c985af40012e6ffbca0a5e550ca30591c95",
+      "code": 11000,
+      "configuration": 0,
+      "at": 9546,
+      "payload": "d1e8b616192acad8a55691331e431c2f627d374d2c7e27fa8187f24decb4c33b",
+      "direct": [],
+      "shift": [],
+      "loops": [
+        1,
+        1
+      ],
+      "curves": {
+        "circle": 2
+      },
+      "status": "no match"
+    },
+    {
+      "file": "8b546493713d676cfe499ca7cf884c985af40012e6ffbca0a5e550ca30591c95",
+      "code": 11000,
+      "configuration": 0,
+      "at": 14260,
+      "payload": "c0c325b6f14199d026211b72e3df82ef29ce4549b72912d674ca32cb5199f814",
+      "direct": [],
+      "shift": [],
+      "loops": [
+        1,
+        1
+      ],
+      "curves": {
+        "circle": 2
+      },
+      "status": "no match"
+    },
+    {
+      "file": "ce779048d9729d26ab0d1ac66aeb529f420dd1e07a048924d6e65053c4b5e29b",
+      "code": 13000,
+      "configuration": 0,
+      "at": 316659,
+      "payload": "010411515a12fc96cc5d0c00936a2969d930ff26a5e7ab2999f9489ee4c4d858",
+      "direct": [],
+      "shift": [],
+      "loops": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        4
+      ],
+      "curves": {
+        "circle": 7,
+        "line": 4
+      },
+      "status": "missing partition"
+    },
+    {
+      "file": "d9f52d81750d1b87e334c76e980d533e7169c50611b1e876be551e9e23ee97bc",
+      "code": 6000,
+      "configuration": 0,
+      "at": 149225,
+      "payload": "2af639c9d72539744ab6556406deba40a3b25e4a00ab8836c8592771ab047047",
+      "direct": [],
+      "shift": [],
+      "loops": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        4
+      ],
+      "curves": {
+        "circle": 14,
+        "line": 4
+      },
+      "status": "no match"
+    },
+    {
+      "file": "dd2dae3d0ae4409c38b63674777677532c220f01522202b8a82a2dc2cce9c0f4",
+      "code": 5000,
+      "configuration": 0,
+      "at": 70954,
+      "payload": "af459aca4e748923d683c2ace9ff12cc9c47c7ea812a5b3a5bf6af3a0a31a5a5",
+      "direct": [],
+      "shift": [],
+      "loops": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        4
+      ],
+      "curves": {
+        "circle": 14,
+        "line": 4
+      },
+      "status": "no match"
+    },
+    {
+      "file": "dd2dae3d0ae4409c38b63674777677532c220f01522202b8a82a2dc2cce9c0f4",
+      "code": 5000,
+      "configuration": 0,
+      "at": 95662,
+      "payload": "f86052d1a971eba0d3f045e0609e53494f53252b8622bf31ea4280dbca993e15",
+      "direct": [],
+      "shift": [],
+      "loops": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        4
+      ],
+      "curves": {
+        "circle": 14,
+        "line": 4
+      },
+      "status": "no match"
+    },
+    {
+      "file": "e95f49908f703dae08b15d8c8deafdf81df3f0784fe8b9962264e86eb2ffdd2a",
+      "code": 5000,
+      "configuration": 0,
+      "at": 48752,
+      "payload": "c9b21894cbd9acf248074422b048061a5023dc7d20e241ea00c108939ae415ac",
+      "direct": [],
+      "shift": [],
+      "loops": [
+        1,
+        1,
+        4
+      ],
+      "curves": {
+        "circle": 2,
+        "line": 4
+      },
+      "status": "no match"
+    }
+  ]
+}
