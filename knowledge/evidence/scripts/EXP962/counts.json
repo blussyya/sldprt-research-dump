@@ -1,0 +1,50 @@
+{
+  "byLabel": {
+    "camText.unicodeCStringMarker": 55311,
+    "camText.utf16Payload": 353182,
+    "camText.utf16UnitCount": 18437
+  },
+  "conflicts": {
+    "962": {
+      "cam.dateString": 1056,
+      "cam.yearString": 576,
+      "camIndex.classNameCString": 9312,
+      "camMetadata.CString": 14220,
+      "camMetadata.configurationKey": 2608,
+      "camMetadata.configurationKeyCopy": 2608,
+      "camMetadata.displayNameCString": 1408,
+      "camMetadata.displayNameCStringCopy": 1408,
+      "camObject.classNameCString": 3072,
+      "camObject.fifthCString": 1346,
+      "camObject.firstCString": 33718,
+      "camObject.firstDateCString": 34320,
+      "camObject.secondCString": 15404,
+      "camObject.secondCStringCopy": 13760,
+      "camObject.secondDateCString": 34320,
+      "camObject.sixthCString": 8712,
+      "camSettings.CString": 2080,
+      "camSettings.settingKeyCString": 322106
+    }
+  },
+  "deltaSHA256": "95030bb95bba12054b2de04f2c6fb34ce74fa1d75b09a406ebf8563480788a60",
+  "expandedExplicitUnknown": 179266,
+  "extractedExplicitUnknown": 12935219,
+  "newExtractedBytes": 426930,
+  "refinedByLabel": {},
+  "refinedExtractedBytes": 0,
+  "remainingBytes": {
+    "expanded": 13994,
+    "extracted": 12301855
+  },
+  "remainingCAMStream": 477508,
+  "remainingCMgr": 634859,
+  "remainingDisplayLists": 763357,
+  "remainingDownstreamIdData": 0,
+  "remainingExpanded": {
+    "DisplayLists__ZLB": 5338,
+    "DisplayLists__Zip": 410,
+    "VisualStates__ZLB": 8246
+  },
+  "remainingResolvedFeatures": 6094593,
+  "remainingVisualStates": 641423
+}
