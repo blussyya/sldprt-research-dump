@@ -1,0 +1,608 @@
+{
+  "totals": {
+    "faces": 2006,
+    "edges": 4956,
+    "vertices": 2935
+  },
+  "olderLaterCopyExact": true,
+  "rows": [
+    {
+      "file": "316fc38abe46fb08505dd526f4ae45a9c24b6736640cff9bea7b0590cc0dbc98",
+      "version": 19000,
+      "stream": 9,
+      "offset": 7561,
+      "end": 1583325,
+      "expanded": 1910976,
+      "finalNative": {
+        "sha256": "cb05f6f781019b114673f42f2f38689210d6fec541980cfcb693c24d91e6304a",
+        "attrs": {
+          "2": {
+            "LAST_BODY_MODIFYING_FEATURE_ID": 21,
+            "ATOM_ID_2001": 101
+          }
+        }
+      },
+      "embedded": {
+        "sha256": "44aa86bfb94d01a36036c4eaaddc746d1b6af536b7ab88843707ad915728e3fc",
+        "attrs": {
+          "1": {
+            "ATOM_ID_2001": 779,
+            "LAST_BODY_MODIFYING_FEATURE_ID": 6767
+          }
+        }
+      },
+      "matches": {
+        "faces": 535,
+        "edges": 1308,
+        "vertices": 771
+      },
+      "wrongTranslation1umAt1nm": 0,
+      "rotationAfterCapsule": 4,
+      "numBytesAfterCapsule": 175,
+      "nonzeroLowWordAtRotationPlus76": false,
+      "fields": [
+        [
+          1583329,
+          1583401,
+          "identityMatrix"
+        ],
+        [
+          1583401,
+          1583405,
+          "placementFlagUnknown"
+        ],
+        [
+          1583405,
+          1583413,
+          "firstZeroF64"
+        ],
+        [
+          1583413,
+          1583429,
+          "twoZeroF64"
+        ],
+        [
+          1583429,
+          1583433,
+          "scaleFlagUnknown"
+        ],
+        [
+          1583433,
+          1583441,
+          "oneScalar"
+        ]
+      ]
+    },
+    {
+      "file": "3b48d9c561c12b4628d8904836b2196374b294b7785f108c023261a253065a89",
+      "version": 10000,
+      "stream": 6,
+      "offset": 5970,
+      "end": 15216,
+      "expanded": 20450,
+      "finalNative": {
+        "sha256": "a5df03ed7f1264985aa5e0f88f89a8db26fab392cff75980e288699a5af05e59",
+        "attrs": {
+          "2": {
+            "LAST_BODY_MODIFYING_FEATURE_ID": 25,
+            "ATOM_ID_2001": 101
+          }
+        }
+      },
+      "embedded": {
+        "sha256": "2d621afc893a5e24a6abcf27337ffd029a1bc26c10efc415a0396a7a90d556ff",
+        "attrs": {
+          "1": {
+            "ATOM_ID_2001": 107,
+            "LAST_BODY_MODIFYING_FEATURE_ID": 191
+          }
+        }
+      },
+      "matches": {
+        "faces": 24,
+        "edges": 62,
+        "vertices": 36
+      },
+      "wrongTranslation1umAt1nm": 0,
+      "rotationAfterCapsule": 68,
+      "numBytesAfterCapsule": 239,
+      "nonzeroLowWordAtRotationPlus76": false,
+      "fields": [
+        [
+          15284,
+          15356,
+          "identityMatrix"
+        ],
+        [
+          15356,
+          15360,
+          "placementFlagUnknown"
+        ],
+        [
+          15360,
+          15368,
+          "firstZeroF64"
+        ],
+        [
+          15368,
+          15384,
+          "twoZeroF64"
+        ],
+        [
+          15384,
+          15388,
+          "scaleFlagUnknown"
+        ],
+        [
+          15388,
+          15396,
+          "oneScalar"
+        ]
+      ]
+    },
+    {
+      "file": "516a7dc55636f4f3d7c4a641fd16e9ca1ce6cc3025390e0f67097ef8453bfce2",
+      "version": 10000,
+      "stream": 6,
+      "offset": 5966,
+      "end": 9308,
+      "expanded": 6770,
+      "finalNative": {
+        "sha256": "2aa9c4f92822faec540a7df858b10b7eb43c40ee3513f74223359a2a51a38f25",
+        "attrs": {
+          "2": {
+            "LAST_BODY_MODIFYING_FEATURE_ID": 25,
+            "ATOM_ID_2001": 101
+          }
+        }
+      },
+      "embedded": {
+        "sha256": "5e24796a5bb93409153949c54891a8abe0387c35b205fcf549b90aaf4472a6f5",
+        "attrs": {
+          "1": {
+            "ATOM_ID_2001": 102
+          }
+        }
+      },
+      "matches": {
+        "faces": 8,
+        "edges": 18,
+        "vertices": 12
+      },
+      "wrongTranslation1umAt1nm": 0,
+      "rotationAfterCapsule": 68,
+      "numBytesAfterCapsule": 239,
+      "nonzeroLowWordAtRotationPlus76": false,
+      "fields": [
+        [
+          9376,
+          9448,
+          "identityMatrix"
+        ],
+        [
+          9448,
+          9452,
+          "placementFlagUnknown"
+        ],
+        [
+          9452,
+          9460,
+          "firstZeroF64"
+        ],
+        [
+          9460,
+          9476,
+          "twoZeroF64"
+        ],
+        [
+          9476,
+          9480,
+          "scaleFlagUnknown"
+        ],
+        [
+          9480,
+          9488,
+          "oneScalar"
+        ]
+      ]
+    },
+    {
+      "file": "516a7dc55636f4f3d7c4a641fd16e9ca1ce6cc3025390e0f67097ef8453bfce2",
+      "version": 10000,
+      "stream": 10,
+      "offset": 5982,
+      "end": 9324,
+      "expanded": 6770,
+      "finalNative": {
+        "sha256": "0bf361c6afe23a33ff1782b783f06f1bc8a645672236ef260a3fbcb6d67e8b08",
+        "attrs": {
+          "2": {
+            "LAST_BODY_MODIFYING_FEATURE_ID": 25,
+            "ATOM_ID_2001": 101
+          }
+        }
+      },
+      "embedded": {
+        "sha256": "5e24796a5bb93409153949c54891a8abe0387c35b205fcf549b90aaf4472a6f5",
+        "attrs": {
+          "1": {
+            "ATOM_ID_2001": 102
+          }
+        }
+      },
+      "matches": {
+        "faces": 8,
+        "edges": 18,
+        "vertices": 12
+      },
+      "wrongTranslation1umAt1nm": 0,
+      "rotationAfterCapsule": 68,
+      "numBytesAfterCapsule": 239,
+      "nonzeroLowWordAtRotationPlus76": false,
+      "fields": [
+        [
+          9392,
+          9464,
+          "identityMatrix"
+        ],
+        [
+          9464,
+          9468,
+          "placementFlagUnknown"
+        ],
+        [
+          9468,
+          9476,
+          "firstZeroF64"
+        ],
+        [
+          9476,
+          9492,
+          "twoZeroF64"
+        ],
+        [
+          9492,
+          9496,
+          "scaleFlagUnknown"
+        ],
+        [
+          9496,
+          9504,
+          "oneScalar"
+        ]
+      ]
+    },
+    {
+      "file": "82981f2a219c543c44f16e96c752f734fd379bc85a0708eb61774c7d02e9c921",
+      "version": 6000,
+      "stream": 17,
+      "offset": 5573,
+      "end": 1490699,
+      "expanded": 1819688,
+      "finalNative": {
+        "sha256": "55ff9e97c451e5dc50ab7e580488336da956e9c15fffb9df898b942490952f4a",
+        "attrs": {
+          "2": {
+            "LAST_BODY_MODIFYING_FEATURE_ID": 21,
+            "ATOM_ID_2001": 101
+          }
+        }
+      },
+      "embedded": {
+        "sha256": "4ae99cf73cd592a4611d4ebf306faa9115d1d58f92c3c71f30614365ed52778e",
+        "attrs": {
+          "1": {
+            "ATOM_ID_2001": 779,
+            "LAST_BODY_MODIFYING_FEATURE_ID": 6767
+          }
+        }
+      },
+      "matches": {
+        "faces": 535,
+        "edges": 1308,
+        "vertices": 771
+      },
+      "wrongTranslation1umAt1nm": 0,
+      "rotationAfterCapsule": 4,
+      "numBytesAfterCapsule": 131,
+      "nonzeroLowWordAtRotationPlus76": false,
+      "fields": [
+        [
+          1490703,
+          1490775,
+          "identityMatrix"
+        ],
+        [
+          1490775,
+          1490779,
+          "placementFlagUnknown"
+        ],
+        [
+          1490779,
+          1490787,
+          "firstZeroF64"
+        ],
+        [
+          1490787,
+          1490803,
+          "twoZeroF64"
+        ],
+        [
+          1490803,
+          1490807,
+          "scaleFlagUnknown"
+        ],
+        [
+          1490807,
+          1490815,
+          "oneScalar"
+        ]
+      ]
+    },
+    {
+      "file": "92c393f419a3b611262bc1d79e5d869cffdcedf4caa9eee5223e346dd645a62d",
+      "version": 6000,
+      "stream": 17,
+      "offset": 4949,
+      "end": 49279,
+      "expanded": 93887,
+      "finalNative": {
+        "sha256": "6dc39ce118099b12922ee9714584443639d0d419e441aae66f5be8827afd5056",
+        "attrs": {
+          "2": {
+            "LAST_BODY_MODIFYING_FEATURE_ID": 21,
+            "ATOM_ID_2001": 101
+          }
+        }
+      },
+      "embedded": {
+        "sha256": "99f056595a7eba46ac8231e2f2e670d5d0fcfe4b1d5ddcff1be9c0eb5589b299",
+        "attrs": {
+          "1": {
+            "ATOM_ID_2001": 862
+          }
+        }
+      },
+      "matches": {
+        "faces": 116,
+        "edges": 308,
+        "vertices": 190
+      },
+      "wrongTranslation1umAt1nm": 0,
+      "rotationAfterCapsule": 60,
+      "numBytesAfterCapsule": 187,
+      "nonzeroLowWordAtRotationPlus76": true,
+      "fields": [
+        [
+          49339,
+          49411,
+          "identityMatrix"
+        ],
+        [
+          49411,
+          49415,
+          "placementFlagUnknown"
+        ],
+        [
+          49415,
+          49423,
+          "firstTranslationWordUnknown"
+        ],
+        [
+          49423,
+          49439,
+          "twoZeroF64"
+        ],
+        [
+          49439,
+          49443,
+          "scaleFlagUnknown"
+        ],
+        [
+          49443,
+          49451,
+          "oneScalar"
+        ]
+      ]
+    },
+    {
+      "file": "afc71d1424b5eb21e03e15a04c9c755417c9618033bc878f270ef62a3ca00eaf",
+      "version": 10000,
+      "stream": 6,
+      "offset": 5966,
+      "end": 14632,
+      "expanded": 19463,
+      "finalNative": {
+        "sha256": "8197ced392885be88f14099a853ef98486c55b4bf8ff535181a2862e5aab448a",
+        "attrs": {
+          "2": {
+            "LAST_BODY_MODIFYING_FEATURE_ID": 25,
+            "ATOM_ID_2001": 101
+          }
+        }
+      },
+      "embedded": {
+        "sha256": "d91e8ff177d60f0d72968b0d57f73f9204f9c1b2db88900ab77efc98e3761248",
+        "attrs": {
+          "1": {
+            "ATOM_ID_2001": 102
+          }
+        }
+      },
+      "matches": {
+        "faces": 24,
+        "edges": 62,
+        "vertices": 36
+      },
+      "wrongTranslation1umAt1nm": 0,
+      "rotationAfterCapsule": 68,
+      "numBytesAfterCapsule": 239,
+      "nonzeroLowWordAtRotationPlus76": false,
+      "fields": [
+        [
+          14700,
+          14772,
+          "identityMatrix"
+        ],
+        [
+          14772,
+          14776,
+          "placementFlagUnknown"
+        ],
+        [
+          14776,
+          14784,
+          "firstZeroF64"
+        ],
+        [
+          14784,
+          14800,
+          "twoZeroF64"
+        ],
+        [
+          14800,
+          14804,
+          "scaleFlagUnknown"
+        ],
+        [
+          14804,
+          14812,
+          "oneScalar"
+        ]
+      ]
+    },
+    {
+      "file": "afc71d1424b5eb21e03e15a04c9c755417c9618033bc878f270ef62a3ca00eaf",
+      "version": 10000,
+      "stream": 10,
+      "offset": 5982,
+      "end": 14648,
+      "expanded": 19463,
+      "finalNative": {
+        "sha256": "552733bc64dba1f7e06355c07bb62ec60c4248ab05dfbe03888d0422d36fc1ca",
+        "attrs": {
+          "2": {
+            "LAST_BODY_MODIFYING_FEATURE_ID": 25,
+            "ATOM_ID_2001": 101
+          }
+        }
+      },
+      "embedded": {
+        "sha256": "d91e8ff177d60f0d72968b0d57f73f9204f9c1b2db88900ab77efc98e3761248",
+        "attrs": {
+          "1": {
+            "ATOM_ID_2001": 102
+          }
+        }
+      },
+      "matches": {
+        "faces": 24,
+        "edges": 62,
+        "vertices": 36
+      },
+      "wrongTranslation1umAt1nm": 0,
+      "rotationAfterCapsule": 68,
+      "numBytesAfterCapsule": 239,
+      "nonzeroLowWordAtRotationPlus76": false,
+      "fields": [
+        [
+          14716,
+          14788,
+          "identityMatrix"
+        ],
+        [
+          14788,
+          14792,
+          "placementFlagUnknown"
+        ],
+        [
+          14792,
+          14800,
+          "firstZeroF64"
+        ],
+        [
+          14800,
+          14816,
+          "twoZeroF64"
+        ],
+        [
+          14816,
+          14820,
+          "scaleFlagUnknown"
+        ],
+        [
+          14820,
+          14828,
+          "oneScalar"
+        ]
+      ]
+    },
+    {
+      "file": "f666f3426bc6d1b371ceacff018a4a7e56fa8a6e1d916afd2353ae8be6733665",
+      "version": 6000,
+      "stream": 17,
+      "offset": 6627,
+      "end": 4278677,
+      "expanded": 4905561,
+      "finalNative": {
+        "sha256": "139fe72ac03db912c2d793dd4602c96b082b9e24dcab22619f301936d47b45d7",
+        "attrs": {
+          "2": {
+            "LAST_BODY_MODIFYING_FEATURE_ID": 21,
+            "ATOM_ID_2001": 101
+          }
+        }
+      },
+      "embedded": {
+        "sha256": "2bf22f15053f8e93be7c686a7359dc7c13a2ecd3e5467c8cedb5d189e41ded78",
+        "attrs": {
+          "1": {
+            "ATOM_ID_2001": 696,
+            "LAST_BODY_MODIFYING_FEATURE_ID": 5555
+          }
+        }
+      },
+      "matches": {
+        "faces": 732,
+        "edges": 1810,
+        "vertices": 1071
+      },
+      "wrongTranslation1umAt1nm": 0,
+      "rotationAfterCapsule": 4,
+      "numBytesAfterCapsule": 131,
+      "nonzeroLowWordAtRotationPlus76": false,
+      "fields": [
+        [
+          4278681,
+          4278753,
+          "identityMatrix"
+        ],
+        [
+          4278753,
+          4278757,
+          "placementFlagUnknown"
+        ],
+        [
+          4278757,
+          4278765,
+          "firstZeroF64"
+        ],
+        [
+          4278765,
+          4278781,
+          "twoZeroF64"
+        ],
+        [
+          4278781,
+          4278785,
+          "scaleFlagUnknown"
+        ],
+        [
+          4278785,
+          4278793,
+          "oneScalar"
+        ]
+      ]
+    }
+  ]
+}

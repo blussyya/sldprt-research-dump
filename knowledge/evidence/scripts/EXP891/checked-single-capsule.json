@@ -1,0 +1,183 @@
+{
+  "file": "f666f3426bc6d1b371ceacff018a4a7e56fa8a6e1d916afd2353ae8be6733665",
+  "version": 6000,
+  "stream": 17,
+  "capsule": {
+    "offset": 6627,
+    "end": 4278677,
+    "expanded": 4905561
+  },
+  "final": {
+    "expanded": 4965813,
+    "sha256": "139fe72ac03db912c2d793dd4602c96b082b9e24dcab22619f301936d47b45d7",
+    "nodes": 32159,
+    "attrs": {
+      "2": {
+        "LAST_BODY_MODIFYING_FEATURE_ID": 21,
+        "ATOM_ID_2001": 101
+      }
+    }
+  },
+  "embedded": {
+    "sha256": "2bf22f15053f8e93be7c686a7359dc7c13a2ecd3e5467c8cedb5d189e41ded78",
+    "nodes": 30681,
+    "attrs": {
+      "1": {
+        "ATOM_ID_2001": 696,
+        "LAST_BODY_MODIFYING_FEATURE_ID": 5555
+      }
+    }
+  },
+  "exact": {
+    "vertices": {
+      "exact": 1071,
+      "shiftedGeometry": 0
+    },
+    "edges": {
+      "exact": 1810,
+      "shiftedGeometry": 0
+    },
+    "faces": {
+      "exact": 732,
+      "shiftedGeometry": 0
+    }
+  },
+  "wrongTranslationAt1nm": 0,
+  "classRows": [
+    {
+      "at": 6160,
+      "name": "moSolidRef_w"
+    },
+    {
+      "at": 6178,
+      "name": "moCompSplitFeatBody_c"
+    },
+    {
+      "at": 6205,
+      "name": "moContextUnitComponent_c"
+    },
+    {
+      "at": 6321,
+      "name": "moBodyFeatRef_w"
+    },
+    {
+      "at": 6342,
+      "name": "moCompBodyFeature_c"
+    }
+  ],
+  "documentRows": [
+    {
+      "at": 6243,
+      "end": 6259,
+      "configuration": "Défaut"
+    },
+    {
+      "at": 6377,
+      "end": 6393,
+      "configuration": "Défaut"
+    }
+  ],
+  "observedContextClass": 365,
+  "fields": [
+    [
+      6160,
+      6178,
+      "literalClass"
+    ],
+    [
+      6178,
+      6205,
+      "literalClass"
+    ],
+    [
+      6205,
+      6235,
+      "literalClass"
+    ],
+    [
+      6235,
+      6243,
+      "contextPrefixUnknown"
+    ],
+    [
+      6243,
+      6259,
+      "contextConfiguration"
+    ],
+    [
+      6259,
+      6321,
+      "contextTailUnknown"
+    ],
+    [
+      6321,
+      6342,
+      "literalClass"
+    ],
+    [
+      6342,
+      6367,
+      "literalClass"
+    ],
+    [
+      6367,
+      6369,
+      "contextClassTag"
+    ],
+    [
+      6369,
+      6377,
+      "contextPrefixUnknown"
+    ],
+    [
+      6377,
+      6393,
+      "contextConfiguration"
+    ],
+    [
+      6393,
+      6627,
+      "componentTailUnknown"
+    ],
+    [
+      4278677,
+      4278679,
+      "postCapsuleFlagUnknown"
+    ],
+    [
+      4278679,
+      4278681,
+      "documentIndexWord"
+    ],
+    [
+      4278681,
+      4278753,
+      "identityRotation"
+    ],
+    [
+      4278753,
+      4278757,
+      "translationFlagUnknown"
+    ],
+    [
+      4278757,
+      4278781,
+      "zeroTranslation"
+    ],
+    [
+      4278781,
+      4278785,
+      "scaleFlagUnknown"
+    ],
+    [
+      4278785,
+      4278793,
+      "oneScalar"
+    ],
+    [
+      4278793,
+      4278808,
+      "postPlacementTailUnknown"
+    ]
+  ]
+}
