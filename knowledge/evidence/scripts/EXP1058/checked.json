@@ -1,0 +1,1025 @@
+[
+ {
+  "part": "b472a5bb9a1e5bfd6e210042f5d1cc0e52bc8ec5fcc819d1d652e82c7218a55e",
+  "code": 4700,
+  "upper": false,
+  "vertices": 44,
+  "triangles": 44,
+  "flippable": 8,
+  "sufficientConflictEdges": null,
+  "conflictMinSquareViolation": null,
+  "isotropicRejects": 1,
+  "fit": {
+   "1e-10": {
+    "positive": true,
+    "diskClosest": 0.06961091769422752,
+    "cellVertices": 4
+   },
+   "1e-08": {
+    "positive": true,
+    "diskClosest": 0.0696109077706006,
+    "cellVertices": 4
+   },
+   "1e-06": {
+    "positive": true,
+    "diskClosest": 0.0696099154079093,
+    "cellVertices": 4
+   }
+  },
+  "control": {
+   "positive": true,
+   "diskClosest": 0.0,
+   "cellVertices": 5
+  }
+ },
+ {
+  "part": "b9b08de9eff27b10f790f772a7b97b437133b5ba7d89d9cfd3177ef4ec97908b",
+  "code": 4700,
+  "upper": false,
+  "vertices": 42,
+  "triangles": 42,
+  "flippable": 8,
+  "sufficientConflictEdges": 2,
+  "conflictMinSquareViolation": 0.010602405165608939,
+  "isotropicRejects": 2,
+  "fit": {
+   "1e-10": {
+    "positive": false,
+    "diskClosest": null,
+    "cellVertices": 0
+   },
+   "1e-08": {
+    "positive": false,
+    "diskClosest": null,
+    "cellVertices": 0
+   },
+   "1e-06": {
+    "positive": false,
+    "diskClosest": null,
+    "cellVertices": 0
+   }
+  },
+  "control": {
+   "positive": true,
+   "diskClosest": 0.0,
+   "cellVertices": 3
+  }
+ },
+ {
+  "part": "60c71002393a2618fdda2a587bbe925592617bcaf6c4c38d5e17c713431b8ee7",
+  "code": 4700,
+  "upper": false,
+  "vertices": 44,
+  "triangles": 44,
+  "flippable": 8,
+  "sufficientConflictEdges": 3,
+  "conflictMinSquareViolation": 0.03802540952129672,
+  "isotropicRejects": 2,
+  "fit": {
+   "1e-10": {
+    "positive": false,
+    "diskClosest": null,
+    "cellVertices": 0
+   },
+   "1e-08": {
+    "positive": false,
+    "diskClosest": null,
+    "cellVertices": 0
+   },
+   "1e-06": {
+    "positive": false,
+    "diskClosest": null,
+    "cellVertices": 0
+   }
+  },
+  "control": {
+   "positive": true,
+   "diskClosest": 0.0,
+   "cellVertices": 5
+  }
+ },
+ {
+  "part": "ebcb5f13ab28f078ae9f2f8f4b4f68fa8e0bd083a655f65097a3c51b1af22cf0",
+  "code": 4700,
+  "upper": false,
+  "vertices": 84,
+  "triangles": 86,
+  "flippable": 21,
+  "sufficientConflictEdges": 2,
+  "conflictMinSquareViolation": 0.09658248261223694,
+  "isotropicRejects": 9,
+  "fit": {
+   "1e-10": {
+    "positive": false,
+    "diskClosest": null,
+    "cellVertices": 0
+   },
+   "1e-08": {
+    "positive": false,
+    "diskClosest": null,
+    "cellVertices": 0
+   },
+   "1e-06": {
+    "positive": false,
+    "diskClosest": null,
+    "cellVertices": 0
+   }
+  },
+  "control": {
+   "positive": true,
+   "diskClosest": 0.0,
+   "cellVertices": 5
+  }
+ },
+ {
+  "part": "b01658e263595eeee875a9cc1807d615ec5ae0feb4752fac6f85c3292d4a8276",
+  "code": 4700,
+  "upper": false,
+  "vertices": 82,
+  "triangles": 84,
+  "flippable": 27,
+  "sufficientConflictEdges": 3,
+  "conflictMinSquareViolation": 0.02072918379733399,
+  "isotropicRejects": 10,
+  "fit": {
+   "1e-10": {
+    "positive": false,
+    "diskClosest": null,
+    "cellVertices": 0
+   },
+   "1e-08": {
+    "positive": false,
+    "diskClosest": null,
+    "cellVertices": 0
+   },
+   "1e-06": {
+    "positive": false,
+    "diskClosest": null,
+    "cellVertices": 0
+   }
+  },
+  "control": {
+   "positive": true,
+   "diskClosest": 0.0,
+   "cellVertices": 4
+  }
+ },
+ {
+  "part": "fd324092ec6e6aa4c1fb138dd027023761420b5765fa2727c3c4cda39cf3e505",
+  "code": 4700,
+  "upper": false,
+  "vertices": 42,
+  "triangles": 42,
+  "flippable": 8,
+  "sufficientConflictEdges": null,
+  "conflictMinSquareViolation": null,
+  "isotropicRejects": 1,
+  "fit": {
+   "1e-10": {
+    "positive": true,
+    "diskClosest": 0.053840522832257494,
+    "cellVertices": 4
+   },
+   "1e-08": {
+    "positive": true,
+    "diskClosest": 0.05384051291412702,
+    "cellVertices": 4
+   },
+   "1e-06": {
+    "positive": true,
+    "diskClosest": 0.0538395211010766,
+    "cellVertices": 4
+   }
+  },
+  "control": {
+   "positive": true,
+   "diskClosest": 0.0,
+   "cellVertices": 3
+  }
+ },
+ {
+  "part": "3312824fd9748bd24e5c5c87a228825e097c6f55ea88c896703e2cdb43d45df2",
+  "code": 4700,
+  "upper": false,
+  "vertices": 44,
+  "triangles": 44,
+  "flippable": 8,
+  "sufficientConflictEdges": null,
+  "conflictMinSquareViolation": null,
+  "isotropicRejects": 1,
+  "fit": {
+   "1e-10": {
+    "positive": true,
+    "diskClosest": 0.06961091769422752,
+    "cellVertices": 4
+   },
+   "1e-08": {
+    "positive": true,
+    "diskClosest": 0.0696109077706006,
+    "cellVertices": 4
+   },
+   "1e-06": {
+    "positive": true,
+    "diskClosest": 0.0696099154079093,
+    "cellVertices": 4
+   }
+  },
+  "control": {
+   "positive": true,
+   "diskClosest": 0.0,
+   "cellVertices": 5
+  }
+ },
+ {
+  "part": "992519fdcf8c213d04c6226d19fb20a1e3ed4db3f8a86f8043c2f268b4799066",
+  "code": 15000,
+  "upper": false,
+  "vertices": 44,
+  "triangles": 44,
+  "flippable": 8,
+  "sufficientConflictEdges": null,
+  "conflictMinSquareViolation": null,
+  "isotropicRejects": 1,
+  "fit": {
+   "1e-10": {
+    "positive": true,
+    "diskClosest": 0.06961091769422752,
+    "cellVertices": 4
+   },
+   "1e-08": {
+    "positive": true,
+    "diskClosest": 0.06961090777060061,
+    "cellVertices": 4
+   },
+   "1e-06": {
+    "positive": true,
+    "diskClosest": 0.0696099154079093,
+    "cellVertices": 4
+   }
+  },
+  "control": {
+   "positive": true,
+   "diskClosest": 0.0,
+   "cellVertices": 5
+  }
+ },
+ {
+  "part": "992519fdcf8c213d04c6226d19fb20a1e3ed4db3f8a86f8043c2f268b4799066",
+  "code": 15000,
+  "upper": true,
+  "vertices": 44,
+  "triangles": 44,
+  "flippable": 8,
+  "sufficientConflictEdges": 2,
+  "conflictMinSquareViolation": 0.06944292660149845,
+  "isotropicRejects": 2,
+  "fit": {
+   "1e-10": {
+    "positive": false,
+    "diskClosest": null,
+    "cellVertices": 0
+   },
+   "1e-08": {
+    "positive": false,
+    "diskClosest": null,
+    "cellVertices": 0
+   },
+   "1e-06": {
+    "positive": false,
+    "diskClosest": null,
+    "cellVertices": 0
+   }
+  },
+  "control": {
+   "positive": true,
+   "diskClosest": 0.0,
+   "cellVertices": 5
+  }
+ },
+ {
+  "part": "e9e28586f4980b901c0e29af2927c7cf37eaad0ecda6492c045ad03d9e43eee9",
+  "code": 15000,
+  "upper": false,
+  "vertices": 42,
+  "triangles": 42,
+  "flippable": 8,
+  "sufficientConflictEdges": 2,
+  "conflictMinSquareViolation": 0.051624721976818944,
+  "isotropicRejects": 2,
+  "fit": {
+   "1e-10": {
+    "positive": false,
+    "diskClosest": null,
+    "cellVertices": 0
+   },
+   "1e-08": {
+    "positive": false,
+    "diskClosest": null,
+    "cellVertices": 0
+   },
+   "1e-06": {
+    "positive": false,
+    "diskClosest": null,
+    "cellVertices": 0
+   }
+  },
+  "control": {
+   "positive": true,
+   "diskClosest": 0.0,
+   "cellVertices": 3
+  }
+ },
+ {
+  "part": "e9e28586f4980b901c0e29af2927c7cf37eaad0ecda6492c045ad03d9e43eee9",
+  "code": 15000,
+  "upper": true,
+  "vertices": 42,
+  "triangles": 42,
+  "flippable": 8,
+  "sufficientConflictEdges": null,
+  "conflictMinSquareViolation": null,
+  "isotropicRejects": 1,
+  "fit": {
+   "1e-10": {
+    "positive": true,
+    "diskClosest": 0.041204355979382344,
+    "cellVertices": 3
+   },
+   "1e-08": {
+    "positive": true,
+    "diskClosest": 0.04120434606653495,
+    "cellVertices": 3
+   },
+   "1e-06": {
+    "positive": true,
+    "diskClosest": 0.041203354781803016,
+    "cellVertices": 3
+   }
+  },
+  "control": {
+   "positive": true,
+   "diskClosest": 0.0,
+   "cellVertices": 3
+  }
+ },
+ {
+  "part": "a6b03cf80fc1bd6e58a8dcd2cd01c0f10b24f91439a561565b9e09f42519e359",
+  "code": 15000,
+  "upper": false,
+  "vertices": 44,
+  "triangles": 44,
+  "flippable": 8,
+  "sufficientConflictEdges": 3,
+  "conflictMinSquareViolation": 0.03802540952129672,
+  "isotropicRejects": 2,
+  "fit": {
+   "1e-10": {
+    "positive": false,
+    "diskClosest": null,
+    "cellVertices": 0
+   },
+   "1e-08": {
+    "positive": false,
+    "diskClosest": null,
+    "cellVertices": 0
+   },
+   "1e-06": {
+    "positive": false,
+    "diskClosest": null,
+    "cellVertices": 0
+   }
+  },
+  "control": {
+   "positive": true,
+   "diskClosest": 0.0,
+   "cellVertices": 5
+  }
+ },
+ {
+  "part": "a6b03cf80fc1bd6e58a8dcd2cd01c0f10b24f91439a561565b9e09f42519e359",
+  "code": 15000,
+  "upper": true,
+  "vertices": 44,
+  "triangles": 44,
+  "flippable": 8,
+  "sufficientConflictEdges": null,
+  "conflictMinSquareViolation": null,
+  "isotropicRejects": 1,
+  "fit": {
+   "1e-10": {
+    "positive": true,
+    "diskClosest": 0.06200875500093011,
+    "cellVertices": 4
+   },
+   "1e-08": {
+    "positive": true,
+    "diskClosest": 0.06200874531482607,
+    "cellVertices": 4
+   },
+   "1e-06": {
+    "positive": true,
+    "diskClosest": 0.06200777670442338,
+    "cellVertices": 4
+   }
+  },
+  "control": {
+   "positive": true,
+   "diskClosest": 0.0,
+   "cellVertices": 5
+  }
+ },
+ {
+  "part": "79d429ac3fe0858fd93e49a0f36df219e7f7075db1f6f5af4ee39d709cc05afb",
+  "code": 15000,
+  "upper": false,
+  "vertices": 84,
+  "triangles": 86,
+  "flippable": 19,
+  "sufficientConflictEdges": 2,
+  "conflictMinSquareViolation": 0.09658248261223694,
+  "isotropicRejects": 9,
+  "fit": {
+   "1e-10": {
+    "positive": false,
+    "diskClosest": null,
+    "cellVertices": 0
+   },
+   "1e-08": {
+    "positive": false,
+    "diskClosest": null,
+    "cellVertices": 0
+   },
+   "1e-06": {
+    "positive": false,
+    "diskClosest": null,
+    "cellVertices": 0
+   }
+  },
+  "control": {
+   "positive": true,
+   "diskClosest": 0.0,
+   "cellVertices": 5
+  }
+ },
+ {
+  "part": "79d429ac3fe0858fd93e49a0f36df219e7f7075db1f6f5af4ee39d709cc05afb",
+  "code": 15000,
+  "upper": true,
+  "vertices": 84,
+  "triangles": 86,
+  "flippable": 21,
+  "sufficientConflictEdges": 2,
+  "conflictMinSquareViolation": 0.09821393021719901,
+  "isotropicRejects": 9,
+  "fit": {
+   "1e-10": {
+    "positive": false,
+    "diskClosest": null,
+    "cellVertices": 0
+   },
+   "1e-08": {
+    "positive": false,
+    "diskClosest": null,
+    "cellVertices": 0
+   },
+   "1e-06": {
+    "positive": false,
+    "diskClosest": null,
+    "cellVertices": 0
+   }
+  },
+  "control": {
+   "positive": true,
+   "diskClosest": 0.0,
+   "cellVertices": 5
+  }
+ },
+ {
+  "part": "f839f6afbf6067012b245e65737a5107fd03fd1acade40600c4f519e4c0904e3",
+  "code": 15000,
+  "upper": false,
+  "vertices": 82,
+  "triangles": 84,
+  "flippable": 27,
+  "sufficientConflictEdges": 2,
+  "conflictMinSquareViolation": 0.0238872047898398,
+  "isotropicRejects": 12,
+  "fit": {
+   "1e-10": {
+    "positive": false,
+    "diskClosest": null,
+    "cellVertices": 0
+   },
+   "1e-08": {
+    "positive": false,
+    "diskClosest": null,
+    "cellVertices": 0
+   },
+   "1e-06": {
+    "positive": false,
+    "diskClosest": null,
+    "cellVertices": 0
+   }
+  },
+  "control": {
+   "positive": true,
+   "diskClosest": 0.0,
+   "cellVertices": 4
+  }
+ },
+ {
+  "part": "f839f6afbf6067012b245e65737a5107fd03fd1acade40600c4f519e4c0904e3",
+  "code": 15000,
+  "upper": true,
+  "vertices": 82,
+  "triangles": 84,
+  "flippable": 21,
+  "sufficientConflictEdges": 2,
+  "conflictMinSquareViolation": 0.14159760203766558,
+  "isotropicRejects": 11,
+  "fit": {
+   "1e-10": {
+    "positive": false,
+    "diskClosest": null,
+    "cellVertices": 0
+   },
+   "1e-08": {
+    "positive": false,
+    "diskClosest": null,
+    "cellVertices": 0
+   },
+   "1e-06": {
+    "positive": false,
+    "diskClosest": null,
+    "cellVertices": 0
+   }
+  },
+  "control": {
+   "positive": true,
+   "diskClosest": 0.0,
+   "cellVertices": 4
+  }
+ },
+ {
+  "part": "b836bf47b51ee257321253a6772ad62acb4853133857d58fc6c331dcfb67b47f",
+  "code": 15000,
+  "upper": false,
+  "vertices": 42,
+  "triangles": 42,
+  "flippable": 8,
+  "sufficientConflictEdges": null,
+  "conflictMinSquareViolation": null,
+  "isotropicRejects": 1,
+  "fit": {
+   "1e-10": {
+    "positive": true,
+    "diskClosest": 0.05384052283225751,
+    "cellVertices": 4
+   },
+   "1e-08": {
+    "positive": true,
+    "diskClosest": 0.053840512914126996,
+    "cellVertices": 4
+   },
+   "1e-06": {
+    "positive": true,
+    "diskClosest": 0.05383952110107659,
+    "cellVertices": 4
+   }
+  },
+  "control": {
+   "positive": true,
+   "diskClosest": 0.0,
+   "cellVertices": 3
+  }
+ },
+ {
+  "part": "b836bf47b51ee257321253a6772ad62acb4853133857d58fc6c331dcfb67b47f",
+  "code": 15000,
+  "upper": true,
+  "vertices": 42,
+  "triangles": 42,
+  "flippable": 8,
+  "sufficientConflictEdges": null,
+  "conflictMinSquareViolation": null,
+  "isotropicRejects": 1,
+  "fit": {
+   "1e-10": {
+    "positive": true,
+    "diskClosest": 0.053839862775980275,
+    "cellVertices": 4
+   },
+   "1e-08": {
+    "positive": true,
+    "diskClosest": 0.053839852857850284,
+    "cellVertices": 4
+   },
+   "1e-06": {
+    "positive": true,
+    "diskClosest": 0.053838861044850105,
+    "cellVertices": 4
+   }
+  },
+  "control": {
+   "positive": true,
+   "diskClosest": 0.0,
+   "cellVertices": 3
+  }
+ },
+ {
+  "part": "38ff0e82f9f92002e2cb6092345bbd76b19e5a40e3d085f1e36a0d3139f4f8e3",
+  "code": 15000,
+  "upper": false,
+  "vertices": 43,
+  "triangles": 43,
+  "flippable": 8,
+  "sufficientConflictEdges": 2,
+  "conflictMinSquareViolation": 0.010037956593991492,
+  "isotropicRejects": 2,
+  "fit": {
+   "1e-10": {
+    "positive": false,
+    "diskClosest": null,
+    "cellVertices": 0
+   },
+   "1e-08": {
+    "positive": false,
+    "diskClosest": null,
+    "cellVertices": 0
+   },
+   "1e-06": {
+    "positive": false,
+    "diskClosest": null,
+    "cellVertices": 0
+   }
+  },
+  "control": {
+   "positive": true,
+   "diskClosest": 0.0,
+   "cellVertices": 4
+  }
+ },
+ {
+  "part": "38ff0e82f9f92002e2cb6092345bbd76b19e5a40e3d085f1e36a0d3139f4f8e3",
+  "code": 15000,
+  "upper": true,
+  "vertices": 43,
+  "triangles": 43,
+  "flippable": 8,
+  "sufficientConflictEdges": 2,
+  "conflictMinSquareViolation": 0.010037714879945536,
+  "isotropicRejects": 2,
+  "fit": {
+   "1e-10": {
+    "positive": false,
+    "diskClosest": null,
+    "cellVertices": 0
+   },
+   "1e-08": {
+    "positive": false,
+    "diskClosest": null,
+    "cellVertices": 0
+   },
+   "1e-06": {
+    "positive": false,
+    "diskClosest": null,
+    "cellVertices": 0
+   }
+  },
+  "control": {
+   "positive": true,
+   "diskClosest": 0.0,
+   "cellVertices": 4
+  }
+ },
+ {
+  "part": "3dd9eaf83e44f81d769e852b6468bf04de7a565e75cb49fcfc34f3aeaf6cbd96",
+  "code": 15000,
+  "upper": false,
+  "vertices": 41,
+  "triangles": 41,
+  "flippable": 8,
+  "sufficientConflictEdges": 2,
+  "conflictMinSquareViolation": 0.01060886394637492,
+  "isotropicRejects": 1,
+  "fit": {
+   "1e-10": {
+    "positive": false,
+    "diskClosest": null,
+    "cellVertices": 0
+   },
+   "1e-08": {
+    "positive": false,
+    "diskClosest": null,
+    "cellVertices": 0
+   },
+   "1e-06": {
+    "positive": false,
+    "diskClosest": null,
+    "cellVertices": 0
+   }
+  },
+  "control": {
+   "positive": true,
+   "diskClosest": 0.0,
+   "cellVertices": 4
+  }
+ },
+ {
+  "part": "3dd9eaf83e44f81d769e852b6468bf04de7a565e75cb49fcfc34f3aeaf6cbd96",
+  "code": 15000,
+  "upper": true,
+  "vertices": 41,
+  "triangles": 41,
+  "flippable": 8,
+  "sufficientConflictEdges": 2,
+  "conflictMinSquareViolation": 0.051624872105613714,
+  "isotropicRejects": 3,
+  "fit": {
+   "1e-10": {
+    "positive": false,
+    "diskClosest": null,
+    "cellVertices": 0
+   },
+   "1e-08": {
+    "positive": false,
+    "diskClosest": null,
+    "cellVertices": 0
+   },
+   "1e-06": {
+    "positive": false,
+    "diskClosest": null,
+    "cellVertices": 0
+   }
+  },
+  "control": {
+   "positive": true,
+   "diskClosest": 0.0,
+   "cellVertices": 4
+  }
+ },
+ {
+  "part": "b4880b5a192c29f52cfc2036563caad3b8ff6384a863c4ea949d3eaa1e3404ed",
+  "code": 15000,
+  "upper": false,
+  "vertices": 43,
+  "triangles": 43,
+  "flippable": 8,
+  "sufficientConflictEdges": null,
+  "conflictMinSquareViolation": null,
+  "isotropicRejects": 2,
+  "fit": {
+   "1e-10": {
+    "positive": false,
+    "diskClosest": null,
+    "cellVertices": 0
+   },
+   "1e-08": {
+    "positive": false,
+    "diskClosest": null,
+    "cellVertices": 0
+   },
+   "1e-06": {
+    "positive": true,
+    "diskClosest": 0.38404199021257923,
+    "cellVertices": 3
+   }
+  },
+  "control": {
+   "positive": true,
+   "diskClosest": 0.0,
+   "cellVertices": 4
+  }
+ },
+ {
+  "part": "b4880b5a192c29f52cfc2036563caad3b8ff6384a863c4ea949d3eaa1e3404ed",
+  "code": 15000,
+  "upper": true,
+  "vertices": 43,
+  "triangles": 43,
+  "flippable": 8,
+  "sufficientConflictEdges": null,
+  "conflictMinSquareViolation": null,
+  "isotropicRejects": 1,
+  "fit": {
+   "1e-10": {
+    "positive": true,
+    "diskClosest": 0.3840458289560136,
+    "cellVertices": 3
+   },
+   "1e-08": {
+    "positive": true,
+    "diskClosest": 0.3840457891803818,
+    "cellVertices": 3
+   },
+   "1e-06": {
+    "positive": true,
+    "diskClosest": 0.3840418116184817,
+    "cellVertices": 3
+   }
+  },
+  "control": {
+   "positive": true,
+   "diskClosest": 0.0,
+   "cellVertices": 4
+  }
+ },
+ {
+  "part": "1fca948b6ab1a3ea94eec6f1013cdf60c81dcf9a4fbdb0b2fe100afdd9ba07c9",
+  "code": 15000,
+  "upper": false,
+  "vertices": 82,
+  "triangles": 84,
+  "flippable": 23,
+  "sufficientConflictEdges": 2,
+  "conflictMinSquareViolation": 0.06138093938661307,
+  "isotropicRejects": 9,
+  "fit": {
+   "1e-10": {
+    "positive": false,
+    "diskClosest": null,
+    "cellVertices": 0
+   },
+   "1e-08": {
+    "positive": false,
+    "diskClosest": null,
+    "cellVertices": 0
+   },
+   "1e-06": {
+    "positive": false,
+    "diskClosest": null,
+    "cellVertices": 0
+   }
+  },
+  "control": {
+   "positive": true,
+   "diskClosest": 0.0,
+   "cellVertices": 6
+  }
+ },
+ {
+  "part": "1fca948b6ab1a3ea94eec6f1013cdf60c81dcf9a4fbdb0b2fe100afdd9ba07c9",
+  "code": 15000,
+  "upper": true,
+  "vertices": 82,
+  "triangles": 84,
+  "flippable": 22,
+  "sufficientConflictEdges": 2,
+  "conflictMinSquareViolation": 0.05184753723076753,
+  "isotropicRejects": 11,
+  "fit": {
+   "1e-10": {
+    "positive": false,
+    "diskClosest": null,
+    "cellVertices": 0
+   },
+   "1e-08": {
+    "positive": false,
+    "diskClosest": null,
+    "cellVertices": 0
+   },
+   "1e-06": {
+    "positive": false,
+    "diskClosest": null,
+    "cellVertices": 0
+   }
+  },
+  "control": {
+   "positive": true,
+   "diskClosest": 0.0,
+   "cellVertices": 6
+  }
+ },
+ {
+  "part": "0213ffbcba1f2d95de22445b62d35faaa2ee26d43fc644b03a91cca06159b811",
+  "code": 15000,
+  "upper": false,
+  "vertices": 80,
+  "triangles": 82,
+  "flippable": 21,
+  "sufficientConflictEdges": 2,
+  "conflictMinSquareViolation": 0.03206306238492378,
+  "isotropicRejects": 8,
+  "fit": {
+   "1e-10": {
+    "positive": false,
+    "diskClosest": null,
+    "cellVertices": 0
+   },
+   "1e-08": {
+    "positive": false,
+    "diskClosest": null,
+    "cellVertices": 0
+   },
+   "1e-06": {
+    "positive": false,
+    "diskClosest": null,
+    "cellVertices": 0
+   }
+  },
+  "control": {
+   "positive": true,
+   "diskClosest": 0.0,
+   "cellVertices": 6
+  }
+ },
+ {
+  "part": "0213ffbcba1f2d95de22445b62d35faaa2ee26d43fc644b03a91cca06159b811",
+  "code": 15000,
+  "upper": true,
+  "vertices": 80,
+  "triangles": 82,
+  "flippable": 24,
+  "sufficientConflictEdges": 2,
+  "conflictMinSquareViolation": 0.04284206046415866,
+  "isotropicRejects": 7,
+  "fit": {
+   "1e-10": {
+    "positive": false,
+    "diskClosest": null,
+    "cellVertices": 0
+   },
+   "1e-08": {
+    "positive": false,
+    "diskClosest": null,
+    "cellVertices": 0
+   },
+   "1e-06": {
+    "positive": false,
+    "diskClosest": null,
+    "cellVertices": 0
+   }
+  },
+  "control": {
+   "positive": true,
+   "diskClosest": 0.0,
+   "cellVertices": 6
+  }
+ },
+ {
+  "part": "fb78c483202368cd9d50a340be17b269048c285ae58dc1d5ca2b1f118243fa9e",
+  "code": 15000,
+  "upper": false,
+  "vertices": 41,
+  "triangles": 41,
+  "flippable": 8,
+  "sufficientConflictEdges": 2,
+  "conflictMinSquareViolation": 0.010598746734643652,
+  "isotropicRejects": 2,
+  "fit": {
+   "1e-10": {
+    "positive": false,
+    "diskClosest": null,
+    "cellVertices": 0
+   },
+   "1e-08": {
+    "positive": false,
+    "diskClosest": null,
+    "cellVertices": 0
+   },
+   "1e-06": {
+    "positive": false,
+    "diskClosest": null,
+    "cellVertices": 0
+   }
+  },
+  "control": {
+   "positive": true,
+   "diskClosest": 0.0,
+   "cellVertices": 5
+  }
+ },
+ {
+  "part": "fb78c483202368cd9d50a340be17b269048c285ae58dc1d5ca2b1f118243fa9e",
+  "code": 15000,
+  "upper": true,
+  "vertices": 41,
+  "triangles": 41,
+  "flippable": 8,
+  "sufficientConflictEdges": 2,
+  "conflictMinSquareViolation": 0.010598842643481059,
+  "isotropicRejects": 1,
+  "fit": {
+   "1e-10": {
+    "positive": false,
+    "diskClosest": null,
+    "cellVertices": 0
+   },
+   "1e-08": {
+    "positive": false,
+    "diskClosest": null,
+    "cellVertices": 0
+   },
+   "1e-06": {
+    "positive": false,
+    "diskClosest": null,
+    "cellVertices": 0
+   }
+  },
+  "control": {
+   "positive": true,
+   "diskClosest": 0.0,
+   "cellVertices": 5
+  }
+ }
+]
