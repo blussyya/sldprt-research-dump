@@ -1,0 +1,2477 @@
+{
+  "net": {
+    "byCode": {
+      "10000": {
+        "afterRoundingMetres": 1.80014742401128e-17,
+        "counts": {
+          "cylinder": [
+            20318,
+            20318,
+            21998
+          ],
+          "directTrimAnchor": [
+            20275,
+            20304,
+            21998
+          ],
+          "exactCardinal": [
+            20259,
+            20259,
+            21998
+          ],
+          "floatAngle": [
+            13520,
+            13520,
+            20470
+          ],
+          "nearWorldZero": [
+            20186,
+            20186,
+            21998
+          ],
+          "signedAngle": [
+            20308,
+            20308,
+            21998
+          ],
+          "trimCentre": [
+            20289,
+            20318,
+            21998
+          ],
+          "trimChart": [
+            20234,
+            20259,
+            21998
+          ]
+        },
+        "exactRings": 571,
+        "maxDoubleMetres": {
+          "cylinder": 2.6239111717397314e-08,
+          "directTrimAnchor": 2.6239111717397314e-08,
+          "exactCardinal": 2.6239111717397314e-08,
+          "floatAngle": 2.6341045253047667e-08,
+          "nearWorldZero": 2.6239111717397314e-08,
+          "signedAngle": 2.6239111717397314e-08,
+          "trimCentre": 2.6239111717397314e-08,
+          "trimChart": 2.6239111717397314e-08
+        },
+        "mismatchingComponentMaxMagnitude": 1.6989461807133247e-15,
+        "nonExactByFloatSteps": [
+          0,
+          0,
+          1680
+        ],
+        "rings": 860,
+        "unique": 21118,
+        "vertices": 21998,
+        "wrongProbes": 0,
+        "zeroCases": [
+          1370,
+          248,
+          75,
+          0
+        ]
+      },
+      "11000": {
+        "afterRoundingMetres": 7.50399399822651e-16,
+        "counts": {
+          "cylinder": [
+            43508,
+            43522,
+            46023
+          ],
+          "directTrimAnchor": [
+            43471,
+            43485,
+            46023
+          ],
+          "exactCardinal": [
+            43349,
+            43363,
+            46023
+          ],
+          "floatAngle": [
+            30004,
+            30004,
+            42433
+          ],
+          "nearWorldZero": [
+            43306,
+            43306,
+            46023
+          ],
+          "signedAngle": [
+            43485,
+            43499,
+            46023
+          ],
+          "trimCentre": [
+            43502,
+            43516,
+            46023
+          ],
+          "trimChart": [
+            43241,
+            43255,
+            46023
+          ]
+        },
+        "exactRings": 1264,
+        "maxDoubleMetres": {
+          "cylinder": 2.8613501560600687e-08,
+          "directTrimAnchor": 2.8613501560600687e-08,
+          "exactCardinal": 2.8613501560600687e-08,
+          "floatAngle": 2.88682849207342e-08,
+          "nearWorldZero": 2.8613501560600687e-08,
+          "signedAngle": 2.8613501560600687e-08,
+          "trimCentre": 2.8613501560600687e-08,
+          "trimChart": 2.8613501560600687e-08
+        },
+        "mismatchingComponentMaxMagnitude": 1.7843958173444042e-15,
+        "nonExactByFloatSteps": [
+          14,
+          0,
+          2501
+        ],
+        "rings": 1770,
+        "unique": 44199,
+        "vertices": 46023,
+        "wrongProbes": 0,
+        "zeroCases": [
+          1247,
+          681,
+          609,
+          16
+        ]
+      },
+      "12000": {
+        "afterRoundingMetres": 1.990014667697747e-15,
+        "counts": {
+          "cylinder": [
+            3494,
+            3494,
+            4088
+          ],
+          "directTrimAnchor": [
+            3491,
+            3491,
+            4088
+          ],
+          "exactCardinal": [
+            3467,
+            3467,
+            4088
+          ],
+          "floatAngle": [
+            2101,
+            2101,
+            3660
+          ],
+          "nearWorldZero": [
+            3803,
+            3803,
+            4088
+          ],
+          "signedAngle": [
+            3488,
+            3488,
+            4088
+          ],
+          "trimCentre": [
+            3494,
+            3494,
+            4088
+          ],
+          "trimChart": [
+            3473,
+            3473,
+            4088
+          ]
+        },
+        "exactRings": 94,
+        "maxDoubleMetres": {
+          "cylinder": 1.5201739802658634e-08,
+          "directTrimAnchor": 1.5201739802658634e-08,
+          "exactCardinal": 1.5201739802658634e-08,
+          "floatAngle": 1.560861688969114e-08,
+          "nearWorldZero": 1.5201739802658634e-08,
+          "signedAngle": 1.5201739802658634e-08,
+          "trimCentre": 1.5201739802658634e-08,
+          "trimChart": 1.5201739802658634e-08
+        },
+        "mismatchingComponentMaxMagnitude": 1.7763212640164658e-15,
+        "nonExactByFloatSteps": [
+          0,
+          0,
+          594
+        ],
+        "rings": 150,
+        "unique": 3922,
+        "vertices": 4088,
+        "wrongProbes": 0,
+        "zeroCases": [
+          207,
+          56,
+          350,
+          0
+        ]
+      },
+      "13000": {
+        "afterRoundingMetres": 4.440892098500626e-16,
+        "counts": {
+          "cylinder": [
+            17098,
+            17098,
+            18270
+          ],
+          "directTrimAnchor": [
+            17080,
+            17080,
+            18270
+          ],
+          "exactCardinal": [
+            17074,
+            17074,
+            18270
+          ],
+          "floatAngle": [
+            13296,
+            13296,
+            17092
+          ],
+          "nearWorldZero": [
+            17253,
+            17253,
+            18270
+          ],
+          "signedAngle": [
+            17093,
+            17093,
+            18270
+          ],
+          "trimCentre": [
+            17089,
+            17089,
+            18270
+          ],
+          "trimChart": [
+            17030,
+            17030,
+            18270
+          ]
+        },
+        "exactRings": 579,
+        "maxDoubleMetres": {
+          "cylinder": 2.8872233667962364e-08,
+          "directTrimAnchor": 2.8872233664303943e-08,
+          "exactCardinal": 2.8872233667962364e-08,
+          "floatAngle": 2.901611060555817e-08,
+          "nearWorldZero": 2.8872233667962364e-08,
+          "signedAngle": 2.8872233667962364e-08,
+          "trimCentre": 2.8872233664303943e-08,
+          "trimChart": 2.8872233664303943e-08
+        },
+        "mismatchingComponentMaxMagnitude": 1.1126723262712608e-15,
+        "nonExactByFloatSteps": [
+          0,
+          0,
+          1172
+        ],
+        "rings": 734,
+        "unique": 17524,
+        "vertices": 18270,
+        "wrongProbes": 0,
+        "zeroCases": [
+          481,
+          57,
+          647,
+          0
+        ]
+      },
+      "14000": {
+        "afterRoundingMetres": 1.2212452791111967e-17,
+        "counts": {
+          "cylinder": [
+            2058,
+            2058,
+            2121
+          ],
+          "directTrimAnchor": [
+            2043,
+            2043,
+            2121
+          ],
+          "exactCardinal": [
+            2021,
+            2021,
+            2121
+          ],
+          "floatAngle": [
+            607,
+            607,
+            1790
+          ],
+          "nearWorldZero": [
+            2021,
+            2021,
+            2121
+          ],
+          "signedAngle": [
+            2056,
+            2056,
+            2121
+          ],
+          "trimCentre": [
+            2058,
+            2058,
+            2121
+          ],
+          "trimChart": [
+            2012,
+            2012,
+            2121
+          ]
+        },
+        "exactRings": 39,
+        "maxDoubleMetres": {
+          "cylinder": 2.8194779375143092e-09,
+          "directTrimAnchor": 2.8194779375143092e-09,
+          "exactCardinal": 2.8194779375143092e-09,
+          "floatAngle": 8.171732728166783e-09,
+          "nearWorldZero": 2.8194779375143092e-09,
+          "signedAngle": 2.8194779375143092e-09,
+          "trimCentre": 2.8194779375143092e-09,
+          "trimChart": 2.8194779375143092e-09
+        },
+        "mismatchingComponentMaxMagnitude": 1.2862505496786258e-17,
+        "nonExactByFloatSteps": [
+          0,
+          0,
+          63
+        ],
+        "rings": 64,
+        "unique": 2037,
+        "vertices": 2121,
+        "wrongProbes": 0,
+        "zeroCases": [
+          47,
+          16,
+          0,
+          0
+        ]
+      },
+      "15000": {
+        "afterRoundingMetres": 7.549516460744765e-18,
+        "counts": {
+          "cylinder": [
+            3341,
+            3341,
+            3572
+          ],
+          "directTrimAnchor": [
+            3336,
+            3336,
+            3572
+          ],
+          "exactCardinal": [
+            3292,
+            3292,
+            3572
+          ],
+          "floatAngle": [
+            1641,
+            1641,
+            3196
+          ],
+          "nearWorldZero": [
+            3292,
+            3292,
+            3572
+          ],
+          "signedAngle": [
+            3325,
+            3325,
+            3572
+          ],
+          "trimCentre": [
+            3341,
+            3341,
+            3572
+          ],
+          "trimChart": [
+            3298,
+            3298,
+            3572
+          ]
+        },
+        "exactRings": 87,
+        "maxDoubleMetres": {
+          "cylinder": 1.3113391849958164e-08,
+          "directTrimAnchor": 1.3113391849930938e-08,
+          "exactCardinal": 1.3113391849958164e-08,
+          "floatAngle": 1.3123768875309573e-08,
+          "nearWorldZero": 1.3113391849958164e-08,
+          "signedAngle": 1.3113391849958002e-08,
+          "trimCentre": 1.3113391849930938e-08,
+          "trimChart": 1.3113391849930771e-08
+        },
+        "mismatchingComponentMaxMagnitude": 9.110941152295921e-18,
+        "nonExactByFloatSteps": [
+          0,
+          0,
+          231
+        ],
+        "rings": 128,
+        "unique": 3440,
+        "vertices": 3572,
+        "wrongProbes": 0,
+        "zeroCases": [
+          213,
+          18,
+          0,
+          0
+        ]
+      },
+      "16000": {
+        "afterRoundingMetres": 9.184850567208146e-18,
+        "counts": {
+          "cylinder": [
+            1743,
+            1743,
+            1825
+          ],
+          "directTrimAnchor": [
+            1743,
+            1743,
+            1825
+          ],
+          "exactCardinal": [
+            1725,
+            1725,
+            1825
+          ],
+          "floatAngle": [
+            978,
+            978,
+            1473
+          ],
+          "nearWorldZero": [
+            1774,
+            1774,
+            1825
+          ],
+          "signedAngle": [
+            1741,
+            1741,
+            1825
+          ],
+          "trimCentre": [
+            1743,
+            1743,
+            1825
+          ],
+          "trimChart": [
+            1724,
+            1724,
+            1825
+          ]
+        },
+        "exactRings": 44,
+        "maxDoubleMetres": {
+          "cylinder": 7.219008348301608e-09,
+          "directTrimAnchor": 7.219008348301608e-09,
+          "exactCardinal": 7.219008348301608e-09,
+          "floatAngle": 9.26816014495764e-09,
+          "nearWorldZero": 7.219008348301608e-09,
+          "signedAngle": 7.219008348301608e-09,
+          "trimCentre": 7.219008348301608e-09,
+          "trimChart": 7.219008346840665e-09
+        },
+        "mismatchingComponentMaxMagnitude": 1.3777276264402526e-17,
+        "nonExactByFloatSteps": [
+          0,
+          0,
+          82
+        ],
+        "rings": 62,
+        "unique": 1763,
+        "vertices": 1825,
+        "wrongProbes": 0,
+        "zeroCases": [
+          13,
+          19,
+          50,
+          0
+        ]
+      },
+      "17000": {
+        "afterRoundingMetres": 0,
+        "counts": {
+          "cylinder": [
+            482,
+            482,
+            482
+          ],
+          "directTrimAnchor": [
+            482,
+            482,
+            482
+          ],
+          "exactCardinal": [
+            482,
+            482,
+            482
+          ],
+          "floatAngle": [
+            358,
+            358,
+            472
+          ],
+          "nearWorldZero": [
+            482,
+            482,
+            482
+          ],
+          "signedAngle": [
+            482,
+            482,
+            482
+          ],
+          "trimCentre": [
+            482,
+            482,
+            482
+          ],
+          "trimChart": [
+            482,
+            482,
+            482
+          ]
+        },
+        "exactRings": 18,
+        "maxDoubleMetres": {
+          "cylinder": 3.5660135374327406e-09,
+          "directTrimAnchor": 3.5660135374327406e-09,
+          "exactCardinal": 3.5660135374852942e-09,
+          "floatAngle": 3.5680676837699427e-09,
+          "nearWorldZero": 3.5660135374327406e-09,
+          "signedAngle": 3.5660135374327406e-09,
+          "trimCentre": 3.5660135374327406e-09,
+          "trimChart": 3.5660135374327406e-09
+        },
+        "mismatchingComponentMaxMagnitude": 0,
+        "nonExactByFloatSteps": [
+          0,
+          0,
+          0
+        ],
+        "rings": 18,
+        "unique": 464,
+        "vertices": 482,
+        "wrongProbes": 0,
+        "zeroCases": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "3400": {
+        "afterRoundingMetres": 6.217206530005232e-18,
+        "counts": {
+          "cylinder": [
+            1763,
+            1763,
+            1794
+          ],
+          "directTrimAnchor": [
+            1763,
+            1763,
+            1794
+          ],
+          "exactCardinal": [
+            1763,
+            1763,
+            1794
+          ],
+          "floatAngle": [
+            1225,
+            1225,
+            1689
+          ],
+          "nearWorldZero": [
+            1763,
+            1763,
+            1794
+          ],
+          "signedAngle": [
+            1763,
+            1763,
+            1794
+          ],
+          "trimCentre": [
+            1763,
+            1763,
+            1794
+          ],
+          "trimChart": [
+            1760,
+            1760,
+            1794
+          ]
+        },
+        "exactRings": 58,
+        "maxDoubleMetres": {
+          "cylinder": 5.210576449638294e-09,
+          "directTrimAnchor": 5.210576449638294e-09,
+          "exactCardinal": 5.210576449638294e-09,
+          "floatAngle": 5.209528563468764e-09,
+          "nearWorldZero": 5.210576449638294e-09,
+          "signedAngle": 5.210576449638294e-09,
+          "trimCentre": 5.210576449638294e-09,
+          "trimChart": 5.210576449638294e-09
+        },
+        "mismatchingComponentMaxMagnitude": 7.788718585728895e-18,
+        "nonExactByFloatSteps": [
+          0,
+          0,
+          31
+        ],
+        "rings": 70,
+        "unique": 1724,
+        "vertices": 1794,
+        "wrongProbes": 0,
+        "zeroCases": [
+          22,
+          9,
+          0,
+          0
+        ]
+      },
+      "3800": {
+        "afterRoundingMetres": 6.367847700079714e-18,
+        "counts": {
+          "cylinder": [
+            2292,
+            2292,
+            2566
+          ],
+          "directTrimAnchor": [
+            2292,
+            2292,
+            2566
+          ],
+          "exactCardinal": [
+            2290,
+            2290,
+            2566
+          ],
+          "floatAngle": [
+            1551,
+            1551,
+            2381
+          ],
+          "nearWorldZero": [
+            2390,
+            2390,
+            2566
+          ],
+          "signedAngle": [
+            2292,
+            2292,
+            2566
+          ],
+          "trimCentre": [
+            2292,
+            2292,
+            2566
+          ],
+          "trimChart": [
+            2284,
+            2284,
+            2566
+          ]
+        },
+        "exactRings": 62,
+        "maxDoubleMetres": {
+          "cylinder": 1.8994058261205125e-08,
+          "directTrimAnchor": 1.8994058261205125e-08,
+          "exactCardinal": 1.8994058261205125e-08,
+          "floatAngle": 1.906791531745588e-08,
+          "nearWorldZero": 1.8994058261205125e-08,
+          "signedAngle": 1.8994058261205125e-08,
+          "trimCentre": 1.8994058261205125e-08,
+          "trimChart": 1.8994058261205125e-08
+        },
+        "mismatchingComponentMaxMagnitude": 1.125220073828539e-17,
+        "nonExactByFloatSteps": [
+          0,
+          0,
+          274
+        ],
+        "rings": 104,
+        "unique": 2446,
+        "vertices": 2566,
+        "wrongProbes": 0,
+        "zeroCases": [
+          60,
+          14,
+          200,
+          0
+        ]
+      },
+      "4100": {
+        "afterRoundingMetres": 7.10259997816668e-18,
+        "counts": {
+          "cylinder": [
+            1050,
+            1050,
+            1098
+          ],
+          "directTrimAnchor": [
+            1050,
+            1050,
+            1098
+          ],
+          "exactCardinal": [
+            1050,
+            1050,
+            1098
+          ],
+          "floatAngle": [
+            370,
+            370,
+            778
+          ],
+          "nearWorldZero": [
+            1050,
+            1050,
+            1098
+          ],
+          "signedAngle": [
+            1050,
+            1050,
+            1098
+          ],
+          "trimCentre": [
+            1050,
+            1050,
+            1098
+          ],
+          "trimChart": [
+            1048,
+            1048,
+            1098
+          ]
+        },
+        "exactRings": 16,
+        "maxDoubleMetres": {
+          "cylinder": 3.052890432060751e-09,
+          "directTrimAnchor": 3.052890432060751e-09,
+          "exactCardinal": 3.052890432060751e-09,
+          "floatAngle": 9.637236459942308e-09,
+          "nearWorldZero": 3.052890432060751e-09,
+          "signedAngle": 3.052890432114941e-09,
+          "trimCentre": 3.052890432060751e-09,
+          "trimChart": 3.05289043211977e-09
+        },
+        "mismatchingComponentMaxMagnitude": 1.0654075536335033e-17,
+        "nonExactByFloatSteps": [
+          0,
+          0,
+          48
+        ],
+        "rings": 34,
+        "unique": 1056,
+        "vertices": 1098,
+        "wrongProbes": 0,
+        "zeroCases": [
+          46,
+          2,
+          0,
+          0
+        ]
+      },
+      "4400": {
+        "afterRoundingMetres": 1.7763568410546117e-17,
+        "counts": {
+          "cylinder": [
+            7816,
+            7816,
+            8191
+          ],
+          "directTrimAnchor": [
+            7802,
+            7808,
+            8191
+          ],
+          "exactCardinal": [
+            7804,
+            7804,
+            8191
+          ],
+          "floatAngle": [
+            5276,
+            5276,
+            7652
+          ],
+          "nearWorldZero": [
+            7635,
+            7635,
+            8191
+          ],
+          "signedAngle": [
+            7816,
+            7816,
+            8191
+          ],
+          "trimCentre": [
+            7810,
+            7816,
+            8191
+          ],
+          "trimChart": [
+            7723,
+            7729,
+            8191
+          ]
+        },
+        "exactRings": 213,
+        "maxDoubleMetres": {
+          "cylinder": 2.6782155975598107e-08,
+          "directTrimAnchor": 2.6782155975598107e-08,
+          "exactCardinal": 2.6782155975598107e-08,
+          "floatAngle": 2.685165848066554e-08,
+          "nearWorldZero": 2.6782155975598107e-08,
+          "signedAngle": 2.6782155975598107e-08,
+          "trimCentre": 2.6782155975598107e-08,
+          "trimChart": 2.6782155975598107e-08
+        },
+        "mismatchingComponentMaxMagnitude": 2.143750888558356e-17,
+        "nonExactByFloatSteps": [
+          0,
+          0,
+          375
+        ],
+        "rings": 332,
+        "unique": 7831,
+        "vertices": 8191,
+        "wrongProbes": 0,
+        "zeroCases": [
+          260,
+          16,
+          103,
+          0
+        ]
+      },
+      "4700": {
+        "afterRoundingMetres": 3.5527136821092234e-17,
+        "counts": {
+          "cylinder": [
+            2474,
+            2474,
+            2765
+          ],
+          "directTrimAnchor": [
+            2465,
+            2465,
+            2765
+          ],
+          "exactCardinal": [
+            2457,
+            2457,
+            2765
+          ],
+          "floatAngle": [
+            1293,
+            1293,
+            2516
+          ],
+          "nearWorldZero": [
+            2411,
+            2411,
+            2765
+          ],
+          "signedAngle": [
+            2474,
+            2474,
+            2765
+          ],
+          "trimCentre": [
+            2474,
+            2474,
+            2765
+          ],
+          "trimChart": [
+            2442,
+            2442,
+            2765
+          ]
+        },
+        "exactRings": 43,
+        "maxDoubleMetres": {
+          "cylinder": 1.4708186756406536e-08,
+          "directTrimAnchor": 1.4708186756406536e-08,
+          "exactCardinal": 1.4708186756406536e-08,
+          "floatAngle": 1.4773246222757643e-08,
+          "nearWorldZero": 1.4708186756406536e-08,
+          "signedAngle": 1.4708186756406536e-08,
+          "trimCentre": 1.4708186756406536e-08,
+          "trimChart": 1.4708186756406536e-08
+        },
+        "mismatchingComponentMaxMagnitude": 4.287501777116712e-17,
+        "nonExactByFloatSteps": [
+          0,
+          0,
+          291
+        ],
+        "rings": 108,
+        "unique": 2645,
+        "vertices": 2765,
+        "wrongProbes": 0,
+        "zeroCases": [
+          229,
+          69,
+          0,
+          0
+        ]
+      },
+      "5000": {
+        "afterRoundingMetres": 5.773159433574516e-17,
+        "counts": {
+          "cylinder": [
+            27274,
+            27274,
+            29169
+          ],
+          "directTrimAnchor": [
+            27249,
+            27249,
+            29169
+          ],
+          "exactCardinal": [
+            27146,
+            27146,
+            29169
+          ],
+          "floatAngle": [
+            17109,
+            17109,
+            26787
+          ],
+          "nearWorldZero": [
+            26570,
+            26570,
+            29169
+          ],
+          "signedAngle": [
+            27245,
+            27245,
+            29169
+          ],
+          "trimCentre": [
+            27274,
+            27274,
+            29169
+          ],
+          "trimChart": [
+            27076,
+            27076,
+            29169
+          ]
+        },
+        "exactRings": 670,
+        "maxDoubleMetres": {
+          "cylinder": 1.4892458314450796e-08,
+          "directTrimAnchor": 1.4892458314450796e-08,
+          "exactCardinal": 1.4892458314450796e-08,
+          "floatAngle": 3.2298780319663504e-08,
+          "nearWorldZero": 1.4892458314450796e-08,
+          "signedAngle": 1.4892458314450796e-08,
+          "trimCentre": 1.4892458314450796e-08,
+          "trimChart": 1.4892458314450796e-08
+        },
+        "mismatchingComponentMaxMagnitude": 1.154595184380252e-14,
+        "nonExactByFloatSteps": [
+          0,
+          0,
+          1895
+        ],
+        "rings": 1136,
+        "unique": 27997,
+        "vertices": 29169,
+        "wrongProbes": 0,
+        "zeroCases": [
+          1048,
+          472,
+          404,
+          0
+        ]
+      },
+      "6000": {
+        "afterRoundingMetres": 1.3365420040950604e-15,
+        "counts": {
+          "cylinder": [
+            12287,
+            12287,
+            13349
+          ],
+          "directTrimAnchor": [
+            12269,
+            12269,
+            13349
+          ],
+          "exactCardinal": [
+            12246,
+            12246,
+            13349
+          ],
+          "floatAngle": [
+            7939,
+            7939,
+            12442
+          ],
+          "nearWorldZero": [
+            12273,
+            12273,
+            13349
+          ],
+          "signedAngle": [
+            12278,
+            12278,
+            13349
+          ],
+          "trimCentre": [
+            12283,
+            12283,
+            13349
+          ],
+          "trimChart": [
+            12254,
+            12254,
+            13349
+          ]
+        },
+        "exactRings": 315,
+        "maxDoubleMetres": {
+          "cylinder": 2.2195988499815556e-08,
+          "directTrimAnchor": 2.2195988499815556e-08,
+          "exactCardinal": 2.2195988499815556e-08,
+          "floatAngle": 2.2646710474510237e-08,
+          "nearWorldZero": 2.2195988499815556e-08,
+          "signedAngle": 2.2195988499815556e-08,
+          "trimCentre": 2.2195988499815556e-08,
+          "trimChart": 2.2195988499806625e-08
+        },
+        "mismatchingComponentMaxMagnitude": 2.8584125626347767e-13,
+        "nonExactByFloatSteps": [
+          0,
+          0,
+          1062
+        ],
+        "rings": 506,
+        "unique": 12819,
+        "vertices": 13349,
+        "wrongProbes": 0,
+        "zeroCases": [
+          711,
+          74,
+          293,
+          0
+        ]
+      },
+      "7000": {
+        "afterRoundingMetres": 1.7099863791965158e-16,
+        "counts": {
+          "cylinder": [
+            19905,
+            19905,
+            21298
+          ],
+          "directTrimAnchor": [
+            19901,
+            19901,
+            21298
+          ],
+          "exactCardinal": [
+            19859,
+            19859,
+            21298
+          ],
+          "floatAngle": [
+            13436,
+            13436,
+            19571
+          ],
+          "nearWorldZero": [
+            20397,
+            20397,
+            21298
+          ],
+          "signedAngle": [
+            19897,
+            19897,
+            21298
+          ],
+          "trimCentre": [
+            19905,
+            19905,
+            21298
+          ],
+          "trimChart": [
+            19844,
+            19844,
+            21298
+          ]
+        },
+        "exactRings": 598,
+        "maxDoubleMetres": {
+          "cylinder": 1.9364841763281235e-08,
+          "directTrimAnchor": 1.9364841763281235e-08,
+          "exactCardinal": 1.9364841763281235e-08,
+          "floatAngle": 1.9675565954179115e-08,
+          "nearWorldZero": 1.9364841763281235e-08,
+          "signedAngle": 1.9364841763281235e-08,
+          "trimCentre": 1.9364841763281235e-08,
+          "trimChart": 1.9364841763281235e-08
+        },
+        "mismatchingComponentMaxMagnitude": 1.7494576140942956e-14,
+        "nonExactByFloatSteps": [
+          0,
+          0,
+          1393
+        ],
+        "rings": 826,
+        "unique": 20472,
+        "vertices": 21298,
+        "wrongProbes": 0,
+        "zeroCases": [
+          751,
+          107,
+          566,
+          0
+        ]
+      },
+      "8000": {
+        "afterRoundingMetres": 8.881784205273058e-18,
+        "counts": {
+          "cylinder": [
+            5387,
+            5387,
+            5734
+          ],
+          "directTrimAnchor": [
+            5384,
+            5384,
+            5734
+          ],
+          "exactCardinal": [
+            5354,
+            5354,
+            5734
+          ],
+          "floatAngle": [
+            2967,
+            2967,
+            5128
+          ],
+          "nearWorldZero": [
+            5290,
+            5290,
+            5734
+          ],
+          "signedAngle": [
+            5376,
+            5376,
+            5734
+          ],
+          "trimCentre": [
+            5387,
+            5387,
+            5734
+          ],
+          "trimChart": [
+            5360,
+            5360,
+            5734
+          ]
+        },
+        "exactRings": 138,
+        "maxDoubleMetres": {
+          "cylinder": 1.120794878882089e-08,
+          "directTrimAnchor": 1.120794878882089e-08,
+          "exactCardinal": 1.120794878882089e-08,
+          "floatAngle": 1.134243429903451e-08,
+          "nearWorldZero": 1.120794878882089e-08,
+          "signedAngle": 1.120794878882089e-08,
+          "trimCentre": 1.120794878882089e-08,
+          "trimChart": 1.120794878882089e-08
+        },
+        "mismatchingComponentMaxMagnitude": 2.9095872905760835e-17,
+        "nonExactByFloatSteps": [
+          0,
+          0,
+          347
+        ],
+        "rings": 220,
+        "unique": 5510,
+        "vertices": 5734,
+        "wrongProbes": 0,
+        "zeroCases": [
+          284,
+          42,
+          33,
+          0
+        ]
+      },
+      "9000": {
+        "afterRoundingMetres": 1.4314866923290518e-16,
+        "counts": {
+          "cylinder": [
+            49557,
+            49557,
+            52493
+          ],
+          "directTrimAnchor": [
+            49463,
+            49523,
+            52493
+          ],
+          "exactCardinal": [
+            49447,
+            49447,
+            52493
+          ],
+          "floatAngle": [
+            36954,
+            36954,
+            48682
+          ],
+          "nearWorldZero": [
+            49901,
+            49901,
+            52493
+          ],
+          "signedAngle": [
+            49536,
+            49536,
+            52493
+          ],
+          "trimCentre": [
+            49494,
+            49554,
+            52493
+          ],
+          "trimChart": [
+            49310,
+            49360,
+            52493
+          ]
+        },
+        "exactRings": 1554,
+        "maxDoubleMetres": {
+          "cylinder": 2.862243520012851e-08,
+          "directTrimAnchor": 2.862243520012851e-08,
+          "exactCardinal": 2.862243520012851e-08,
+          "floatAngle": 3.027921461503532e-08,
+          "nearWorldZero": 2.862243520012851e-08,
+          "signedAngle": 2.862243520012851e-08,
+          "trimCentre": 2.862243520012851e-08,
+          "trimChart": 2.862243520012851e-08
+        },
+        "mismatchingComponentMaxMagnitude": 8.965518486035023e-15,
+        "nonExactByFloatSteps": [
+          0,
+          0,
+          2936
+        ],
+        "rings": 2075,
+        "unique": 50244,
+        "vertices": 52493,
+        "wrongProbes": 0,
+        "zeroCases": [
+          1474,
+          418,
+          1079,
+          0
+        ]
+      }
+    },
+    "coverage": {
+      "baseGridsLocated": 9197,
+      "files": 1000,
+      "fullTwoRingNativeFaces": 7243,
+      "matchedDisplayFaces": 4599,
+      "matchedRings": 9198,
+      "unclearConfiguration": 7
+    },
+    "rawSHA256": "5923918e486946f43b857b80df8e6662ff68c6af24f36f96dd46774cec57e33b",
+    "totals": {
+      "afterRoundingMetres": 1.990014667697747e-15,
+      "counts": {
+        "cylinder": [
+          221847,
+          221861,
+          236836
+        ],
+        "directTrimAnchor": [
+          221559,
+          221668,
+          236836
+        ],
+        "exactCardinal": [
+          221085,
+          221099,
+          236836
+        ],
+        "floatAngle": [
+          150625,
+          150625,
+          218212
+        ],
+        "nearWorldZero": [
+          221797,
+          221797,
+          236836
+        ],
+        "signedAngle": [
+          221705,
+          221719,
+          236836
+        ],
+        "trimCentre": [
+          221730,
+          221839,
+          236836
+        ],
+        "trimChart": [
+          220595,
+          220690,
+          236836
+        ]
+      },
+      "exactRings": 6363,
+      "maxDoubleMetres": {
+        "cylinder": 2.8872233667962364e-08,
+        "directTrimAnchor": 2.8872233664303943e-08,
+        "exactCardinal": 2.8872233667962364e-08,
+        "floatAngle": 3.2298780319663504e-08,
+        "nearWorldZero": 2.8872233667962364e-08,
+        "signedAngle": 2.8872233667962364e-08,
+        "trimCentre": 2.8872233664303943e-08,
+        "trimChart": 2.8872233664303943e-08
+      },
+      "mismatchingComponentMaxMagnitude": 2.8584125626347767e-13,
+      "nonExactByFloatSteps": [
+        14,
+        0,
+        14975
+      ],
+      "rings": 9197,
+      "unique": 227211,
+      "vertices": 236836,
+      "wrongProbes": 0,
+      "zeroCases": [
+        8463,
+        2318,
+        4409,
+        16
+      ]
+    }
+  },
+  "originalAndHeld": {
+    "byCode": {
+      "10000": {
+        "afterRoundingMetres": 0,
+        "counts": {
+          "cylinder": [
+            100,
+            100,
+            100
+          ],
+          "directTrimAnchor": [
+            100,
+            100,
+            100
+          ],
+          "exactCardinal": [
+            100,
+            100,
+            100
+          ],
+          "floatAngle": [
+            58,
+            58,
+            100
+          ],
+          "nearWorldZero": [
+            100,
+            100,
+            100
+          ],
+          "signedAngle": [
+            100,
+            100,
+            100
+          ],
+          "trimCentre": [
+            100,
+            100,
+            100
+          ],
+          "trimChart": [
+            100,
+            100,
+            100
+          ]
+        },
+        "exactRings": 4,
+        "maxDoubleMetres": {
+          "cylinder": 4.6144081552999284e-10,
+          "directTrimAnchor": 4.6144081552999284e-10,
+          "exactCardinal": 4.6144081552999284e-10,
+          "floatAngle": 5.568232831188832e-10,
+          "nearWorldZero": 4.6144081552999284e-10,
+          "signedAngle": 4.6144081552999284e-10,
+          "trimCentre": 4.6144081552999284e-10,
+          "trimChart": 4.6144081552999284e-10
+        },
+        "mismatchingComponentMaxMagnitude": 0,
+        "nonExactByFloatSteps": [
+          0,
+          0,
+          0
+        ],
+        "rings": 4,
+        "unique": 96,
+        "vertices": 100,
+        "wrongProbes": 0,
+        "zeroCases": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "11000": {
+        "afterRoundingMetres": 2.6645351168253103e-17,
+        "counts": {
+          "cylinder": [
+            12851,
+            12851,
+            13808
+          ],
+          "directTrimAnchor": [
+            12851,
+            12851,
+            13808
+          ],
+          "exactCardinal": [
+            12843,
+            12843,
+            13808
+          ],
+          "floatAngle": [
+            11322,
+            11322,
+            12825
+          ],
+          "nearWorldZero": [
+            13643,
+            13643,
+            13808
+          ],
+          "signedAngle": [
+            12849,
+            12849,
+            13808
+          ],
+          "trimCentre": [
+            12851,
+            12851,
+            13808
+          ],
+          "trimChart": [
+            12753,
+            12753,
+            13808
+          ]
+        },
+        "exactRings": 469,
+        "maxDoubleMetres": {
+          "cylinder": 2.9477886154140413e-08,
+          "directTrimAnchor": 2.947788615800908e-08,
+          "exactCardinal": 2.9477886154140413e-08,
+          "floatAngle": 2.9546414093725974e-08,
+          "nearWorldZero": 2.9477886154140413e-08,
+          "signedAngle": 2.9477886154140413e-08,
+          "trimCentre": 2.947788615800908e-08,
+          "trimChart": 2.947788615800908e-08
+        },
+        "mismatchingComponentMaxMagnitude": 3.399323211832799e-17,
+        "nonExactByFloatSteps": [
+          0,
+          0,
+          957
+        ],
+        "rings": 534,
+        "unique": 13274,
+        "vertices": 13808,
+        "wrongProbes": 0,
+        "zeroCases": [
+          38,
+          44,
+          875,
+          0
+        ]
+      },
+      "12000": {
+        "afterRoundingMetres": 6.938893903907228e-18,
+        "counts": {
+          "cylinder": [
+            2496,
+            2496,
+            2584
+          ],
+          "directTrimAnchor": [
+            2496,
+            2496,
+            2584
+          ],
+          "exactCardinal": [
+            2489,
+            2489,
+            2584
+          ],
+          "floatAngle": [
+            2033,
+            2033,
+            2486
+          ],
+          "nearWorldZero": [
+            2489,
+            2489,
+            2584
+          ],
+          "signedAngle": [
+            2495,
+            2495,
+            2584
+          ],
+          "trimCentre": [
+            2496,
+            2496,
+            2584
+          ],
+          "trimChart": [
+            2493,
+            2493,
+            2584
+          ]
+        },
+        "exactRings": 85,
+        "maxDoubleMetres": {
+          "cylinder": 1.253367411069655e-08,
+          "directTrimAnchor": 1.253367411069655e-08,
+          "exactCardinal": 1.253367411069655e-08,
+          "floatAngle": 1.2535369264125895e-08,
+          "nearWorldZero": 1.253367411069655e-08,
+          "signedAngle": 1.253367411069655e-08,
+          "trimCentre": 1.253367411069655e-08,
+          "trimChart": 1.253367411069655e-08
+        },
+        "mismatchingComponentMaxMagnitude": 9.91208542788823e-18,
+        "nonExactByFloatSteps": [
+          0,
+          0,
+          88
+        ],
+        "rings": 102,
+        "unique": 2482,
+        "vertices": 2584,
+        "wrongProbes": 0,
+        "zeroCases": [
+          24,
+          62,
+          2,
+          0
+        ]
+      },
+      "13000": {
+        "afterRoundingMetres": 3.3065464482132134e-18,
+        "counts": {
+          "cylinder": [
+            1586,
+            1586,
+            1614
+          ],
+          "directTrimAnchor": [
+            1582,
+            1582,
+            1614
+          ],
+          "exactCardinal": [
+            1568,
+            1568,
+            1614
+          ],
+          "floatAngle": [
+            922,
+            922,
+            1443
+          ],
+          "nearWorldZero": [
+            1568,
+            1568,
+            1614
+          ],
+          "signedAngle": [
+            1582,
+            1582,
+            1614
+          ],
+          "trimCentre": [
+            1586,
+            1586,
+            1614
+          ],
+          "trimChart": [
+            1567,
+            1567,
+            1614
+          ]
+        },
+        "exactRings": 39,
+        "maxDoubleMetres": {
+          "cylinder": 6.233504141026866e-09,
+          "directTrimAnchor": 6.233504141026866e-09,
+          "exactCardinal": 6.233504141026866e-09,
+          "floatAngle": 6.913480442525653e-09,
+          "nearWorldZero": 6.233504141026866e-09,
+          "signedAngle": 6.233504141026866e-09,
+          "trimCentre": 6.233504141026866e-09,
+          "trimChart": 6.233504141026866e-09
+        },
+        "mismatchingComponentMaxMagnitude": 4.959819620621032e-18,
+        "nonExactByFloatSteps": [
+          0,
+          0,
+          28
+        ],
+        "rings": 52,
+        "unique": 1558,
+        "vertices": 1614,
+        "wrongProbes": 0,
+        "zeroCases": [
+          16,
+          12,
+          0,
+          0
+        ]
+      },
+      "15000": {
+        "afterRoundingMetres": 1.5543121583746028e-17,
+        "counts": {
+          "cylinder": [
+            4027,
+            4027,
+            4179
+          ],
+          "directTrimAnchor": [
+            3959,
+            3959,
+            4179
+          ],
+          "exactCardinal": [
+            4022,
+            4022,
+            4179
+          ],
+          "floatAngle": [
+            2365,
+            2365,
+            3936
+          ],
+          "nearWorldZero": [
+            3922,
+            3922,
+            4179
+          ],
+          "signedAngle": [
+            4026,
+            4026,
+            4179
+          ],
+          "trimCentre": [
+            3962,
+            3962,
+            4179
+          ],
+          "trimChart": [
+            3916,
+            3916,
+            4179
+          ]
+        },
+        "exactRings": 109,
+        "maxDoubleMetres": {
+          "cylinder": 6.918024929894598e-09,
+          "directTrimAnchor": 6.918024929894598e-09,
+          "exactCardinal": 6.918024929894598e-09,
+          "floatAngle": 1.0223300403654778e-08,
+          "nearWorldZero": 6.918024929894598e-09,
+          "signedAngle": 6.918024929894598e-09,
+          "trimCentre": 6.918024929894598e-09,
+          "trimChart": 6.918024929894598e-09
+        },
+        "mismatchingComponentMaxMagnitude": 2.482305226102796e-16,
+        "nonExactByFloatSteps": [
+          0,
+          0,
+          152
+        ],
+        "rings": 158,
+        "unique": 4017,
+        "vertices": 4179,
+        "wrongProbes": 0,
+        "zeroCases": [
+          88,
+          65,
+          1,
+          0
+        ]
+      },
+      "16000": {
+        "afterRoundingMetres": 6.938893903907228e-18,
+        "counts": {
+          "cylinder": [
+            12004,
+            12004,
+            12102
+          ],
+          "directTrimAnchor": [
+            12000,
+            12000,
+            12102
+          ],
+          "exactCardinal": [
+            12000,
+            12000,
+            12102
+          ],
+          "floatAngle": [
+            10635,
+            10635,
+            11530
+          ],
+          "nearWorldZero": [
+            11995,
+            11995,
+            12102
+          ],
+          "signedAngle": [
+            12004,
+            12004,
+            12102
+          ],
+          "trimCentre": [
+            12004,
+            12004,
+            12102
+          ],
+          "trimChart": [
+            11995,
+            11995,
+            12102
+          ]
+        },
+        "exactRings": 179,
+        "maxDoubleMetres": {
+          "cylinder": 9.896888130734308e-09,
+          "directTrimAnchor": 9.896888130734308e-09,
+          "exactCardinal": 9.896888130734308e-09,
+          "floatAngle": 9.94439303007552e-09,
+          "nearWorldZero": 9.896888130734308e-09,
+          "signedAngle": 9.896888130734308e-09,
+          "trimCentre": 9.896888130734308e-09,
+          "trimChart": 9.896888130734308e-09
+        },
+        "mismatchingComponentMaxMagnitude": 9.605464133193603e-17,
+        "nonExactByFloatSteps": [
+          0,
+          0,
+          98
+        ],
+        "rings": 198,
+        "unique": 11832,
+        "vertices": 12102,
+        "wrongProbes": 0,
+        "zeroCases": [
+          77,
+          20,
+          1,
+          0
+        ]
+      },
+      "17000": {
+        "afterRoundingMetres": 2.6645170015698954e-17,
+        "counts": {
+          "cylinder": [
+            5429,
+            5429,
+            5732
+          ],
+          "directTrimAnchor": [
+            5427,
+            5427,
+            5732
+          ],
+          "exactCardinal": [
+            5397,
+            5397,
+            5732
+          ],
+          "floatAngle": [
+            3294,
+            3294,
+            5053
+          ],
+          "nearWorldZero": [
+            5388,
+            5388,
+            5732
+          ],
+          "signedAngle": [
+            5421,
+            5421,
+            5732
+          ],
+          "trimCentre": [
+            5429,
+            5429,
+            5732
+          ],
+          "trimChart": [
+            5415,
+            5415,
+            5732
+          ]
+        },
+        "exactRings": 127,
+        "maxDoubleMetres": {
+          "cylinder": 1.2104983536594534e-08,
+          "directTrimAnchor": 1.2104983536594534e-08,
+          "exactCardinal": 1.2104983536594534e-08,
+          "floatAngle": 2.2378346910823023e-08,
+          "nearWorldZero": 1.2104983536594534e-08,
+          "signedAngle": 1.2104983536594534e-08,
+          "trimCentre": 1.2104983536594534e-08,
+          "trimChart": 1.2104983479987366e-08
+        },
+        "mismatchingComponentMaxMagnitude": 8.330858615634886e-16,
+        "nonExactByFloatSteps": [
+          0,
+          0,
+          303
+        ],
+        "rings": 205,
+        "unique": 5471,
+        "vertices": 5732,
+        "wrongProbes": 0,
+        "zeroCases": [
+          255,
+          45,
+          3,
+          0
+        ]
+      },
+      "18000": {
+        "afterRoundingMetres": 7.960204707239714e-18,
+        "counts": {
+          "cylinder": [
+            3304,
+            3304,
+            3388
+          ],
+          "directTrimAnchor": [
+            3301,
+            3301,
+            3388
+          ],
+          "exactCardinal": [
+            3300,
+            3300,
+            3388
+          ],
+          "floatAngle": [
+            2381,
+            2381,
+            3143
+          ],
+          "nearWorldZero": [
+            3300,
+            3300,
+            3388
+          ],
+          "signedAngle": [
+            3304,
+            3304,
+            3388
+          ],
+          "trimCentre": [
+            3304,
+            3304,
+            3388
+          ],
+          "trimChart": [
+            3298,
+            3298,
+            3388
+          ]
+        },
+        "exactRings": 95,
+        "maxDoubleMetres": {
+          "cylinder": 7.392327117116735e-09,
+          "directTrimAnchor": 7.392327117116735e-09,
+          "exactCardinal": 7.392327117116735e-09,
+          "floatAngle": 8.03951032742073e-09,
+          "nearWorldZero": 7.392327117116735e-09,
+          "signedAngle": 7.392327117116735e-09,
+          "trimCentre": 7.392327117116735e-09,
+          "trimChart": 7.392327117116735e-09
+        },
+        "mismatchingComponentMaxMagnitude": 3.2347661507027656e-16,
+        "nonExactByFloatSteps": [
+          0,
+          0,
+          84
+        ],
+        "rings": 130,
+        "unique": 3246,
+        "vertices": 3388,
+        "wrongProbes": 0,
+        "zeroCases": [
+          68,
+          16,
+          0,
+          0
+        ]
+      },
+      "19000": {
+        "afterRoundingMetres": 2.9010303552934062e-18,
+        "counts": {
+          "cylinder": [
+            8824,
+            8824,
+            8828
+          ],
+          "directTrimAnchor": [
+            8823,
+            8823,
+            8828
+          ],
+          "exactCardinal": [
+            8823,
+            8823,
+            8828
+          ],
+          "floatAngle": [
+            7867,
+            7867,
+            8122
+          ],
+          "nearWorldZero": [
+            8823,
+            8823,
+            8828
+          ],
+          "signedAngle": [
+            8824,
+            8824,
+            8828
+          ],
+          "trimCentre": [
+            8824,
+            8824,
+            8828
+          ],
+          "trimChart": [
+            8821,
+            8821,
+            8828
+          ]
+        },
+        "exactRings": 347,
+        "maxDoubleMetres": {
+          "cylinder": 2.894413781511134e-08,
+          "directTrimAnchor": 2.894413781511134e-08,
+          "exactCardinal": 2.894413781511134e-08,
+          "floatAngle": 2.9410663651594507e-08,
+          "nearWorldZero": 2.894413781511134e-08,
+          "signedAngle": 2.894413781511134e-08,
+          "trimCentre": 2.894413781511134e-08,
+          "trimChart": 2.894413781511134e-08
+        },
+        "mismatchingComponentMaxMagnitude": 2.9010303552934062e-18,
+        "nonExactByFloatSteps": [
+          0,
+          0,
+          4
+        ],
+        "rings": 349,
+        "unique": 8428,
+        "vertices": 8828,
+        "wrongProbes": 0,
+        "zeroCases": [
+          0,
+          4,
+          0,
+          0
+        ]
+      },
+      "3400": {
+        "afterRoundingMetres": 9.414627356853146e-19,
+        "counts": {
+          "cylinder": [
+            268,
+            268,
+            298
+          ],
+          "directTrimAnchor": [
+            268,
+            268,
+            298
+          ],
+          "exactCardinal": [
+            268,
+            268,
+            298
+          ],
+          "floatAngle": [
+            96,
+            96,
+            298
+          ],
+          "nearWorldZero": [
+            268,
+            268,
+            298
+          ],
+          "signedAngle": [
+            268,
+            268,
+            298
+          ],
+          "trimCentre": [
+            268,
+            268,
+            298
+          ],
+          "trimChart": [
+            265,
+            265,
+            298
+          ]
+        },
+        "exactRings": 0,
+        "maxDoubleMetres": {
+          "cylinder": 8.14523566259025e-10,
+          "directTrimAnchor": 8.14523566259025e-10,
+          "exactCardinal": 8.14523566259025e-10,
+          "floatAngle": 8.492843765617719e-10,
+          "nearWorldZero": 8.14523566259025e-10,
+          "signedAngle": 8.14523566259025e-10,
+          "trimCentre": 8.14523566259025e-10,
+          "trimChart": 8.14523566259025e-10
+        },
+        "mismatchingComponentMaxMagnitude": 1.3718020147246524e-18,
+        "nonExactByFloatSteps": [
+          0,
+          0,
+          30
+        ],
+        "rings": 10,
+        "unique": 288,
+        "vertices": 298,
+        "wrongProbes": 0,
+        "zeroCases": [
+          30,
+          0,
+          0,
+          0
+        ]
+      },
+      "4700": {
+        "afterRoundingMetres": 2.5535362260556718e-18,
+        "counts": {
+          "cylinder": [
+            810,
+            810,
+            824
+          ],
+          "directTrimAnchor": [
+            810,
+            810,
+            824
+          ],
+          "exactCardinal": [
+            810,
+            810,
+            824
+          ],
+          "floatAngle": [
+            437,
+            437,
+            804
+          ],
+          "nearWorldZero": [
+            810,
+            810,
+            824
+          ],
+          "signedAngle": [
+            810,
+            810,
+            824
+          ],
+          "trimCentre": [
+            810,
+            810,
+            824
+          ],
+          "trimChart": [
+            802,
+            802,
+            824
+          ]
+        },
+        "exactRings": 18,
+        "maxDoubleMetres": {
+          "cylinder": 1.8596677331052493e-09,
+          "directTrimAnchor": 1.8596677331052493e-09,
+          "exactCardinal": 1.8596677331052493e-09,
+          "floatAngle": 2.437865732116292e-09,
+          "nearWorldZero": 1.8596677331052493e-09,
+          "signedAngle": 1.8596677330892335e-09,
+          "trimCentre": 1.8596677331052493e-09,
+          "trimChart": 1.859667733121265e-09
+        },
+        "mismatchingComponentMaxMagnitude": 2.8327492840641446e-18,
+        "nonExactByFloatSteps": [
+          0,
+          0,
+          14
+        ],
+        "rings": 24,
+        "unique": 784,
+        "vertices": 824,
+        "wrongProbes": 0,
+        "zeroCases": [
+          14,
+          0,
+          0,
+          0
+        ]
+      },
+      "6000": {
+        "afterRoundingMetres": 2.816687657779793e-19,
+        "counts": {
+          "cylinder": [
+            2346,
+            2346,
+            2350
+          ],
+          "directTrimAnchor": [
+            2346,
+            2346,
+            2350
+          ],
+          "exactCardinal": [
+            2345,
+            2345,
+            2350
+          ],
+          "floatAngle": [
+            2018,
+            2018,
+            2269
+          ],
+          "nearWorldZero": [
+            2345,
+            2345,
+            2350
+          ],
+          "signedAngle": [
+            2346,
+            2346,
+            2350
+          ],
+          "trimCentre": [
+            2346,
+            2346,
+            2350
+          ],
+          "trimChart": [
+            2345,
+            2345,
+            2350
+          ]
+        },
+        "exactRings": 92,
+        "maxDoubleMetres": {
+          "cylinder": 3.767417058165705e-09,
+          "directTrimAnchor": 3.767417058165705e-09,
+          "exactCardinal": 3.767417058165705e-09,
+          "floatAngle": 3.923400427748931e-09,
+          "nearWorldZero": 3.767417058165705e-09,
+          "signedAngle": 3.767417058165705e-09,
+          "trimCentre": 3.767417058165705e-09,
+          "trimChart": 3.767417058165705e-09
+        },
+        "mismatchingComponentMaxMagnitude": 4.225203413744832e-19,
+        "nonExactByFloatSteps": [
+          0,
+          0,
+          4
+        ],
+        "rings": 94,
+        "unique": 2256,
+        "vertices": 2350,
+        "wrongProbes": 0,
+        "zeroCases": [
+          4,
+          0,
+          0,
+          0
+        ]
+      },
+      "7000": {
+        "afterRoundingMetres": 0,
+        "counts": {
+          "cylinder": [
+            200,
+            200,
+            200
+          ],
+          "directTrimAnchor": [
+            200,
+            200,
+            200
+          ],
+          "exactCardinal": [
+            200,
+            200,
+            200
+          ],
+          "floatAngle": [
+            190,
+            190,
+            200
+          ],
+          "nearWorldZero": [
+            200,
+            200,
+            200
+          ],
+          "signedAngle": [
+            200,
+            200,
+            200
+          ],
+          "trimCentre": [
+            200,
+            200,
+            200
+          ],
+          "trimChart": [
+            200,
+            200,
+            200
+          ]
+        },
+        "exactRings": 8,
+        "maxDoubleMetres": {
+          "cylinder": 3.878950274284378e-09,
+          "directTrimAnchor": 3.878950274284378e-09,
+          "exactCardinal": 3.878950274284378e-09,
+          "floatAngle": 3.990803915936058e-09,
+          "nearWorldZero": 3.878950274284378e-09,
+          "signedAngle": 3.878950274284378e-09,
+          "trimCentre": 3.878950274284378e-09,
+          "trimChart": 3.8789502742716756e-09
+        },
+        "mismatchingComponentMaxMagnitude": 0,
+        "nonExactByFloatSteps": [
+          0,
+          0,
+          0
+        ],
+        "rings": 8,
+        "unique": 192,
+        "vertices": 200,
+        "wrongProbes": 0,
+        "zeroCases": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "8000": {
+        "afterRoundingMetres": 1.205358696420687e-17,
+        "counts": {
+          "cylinder": [
+            1063,
+            1063,
+            1080
+          ],
+          "directTrimAnchor": [
+            1060,
+            1060,
+            1080
+          ],
+          "exactCardinal": [
+            1054,
+            1054,
+            1080
+          ],
+          "floatAngle": [
+            720,
+            720,
+            865
+          ],
+          "nearWorldZero": [
+            1052,
+            1052,
+            1080
+          ],
+          "signedAngle": [
+            1061,
+            1061,
+            1080
+          ],
+          "trimCentre": [
+            1063,
+            1063,
+            1080
+          ],
+          "trimChart": [
+            1052,
+            1052,
+            1080
+          ]
+        },
+        "exactRings": 29,
+        "maxDoubleMetres": {
+          "cylinder": 5.8185512867428085e-09,
+          "directTrimAnchor": 5.8185512867428085e-09,
+          "exactCardinal": 5.8185512867428085e-09,
+          "floatAngle": 1.154718390851374e-08,
+          "nearWorldZero": 5.8185512867428085e-09,
+          "signedAngle": 5.8185512867428085e-09,
+          "trimCentre": 5.8185512867428085e-09,
+          "trimChart": 5.8185512867428085e-09
+        },
+        "mismatchingComponentMaxMagnitude": 1.8080379825924845e-17,
+        "nonExactByFloatSteps": [
+          0,
+          0,
+          17
+        ],
+        "rings": 36,
+        "unique": 1040,
+        "vertices": 1080,
+        "wrongProbes": 0,
+        "zeroCases": [
+          13,
+          4,
+          0,
+          0
+        ]
+      }
+    },
+    "coverage": {
+      "baseGridsLocated": 1904,
+      "files": 467,
+      "fullTwoRingNativeFaces": 1186,
+      "matchedDisplayFaces": 954,
+      "matchedRings": 1908,
+      "partitionFailed": 3,
+      "unclearConfiguration": 7
+    },
+    "rawSHA256": "ac41a7c9deb49ba905942444b71ab728c1091982681cab458ae64ef22c021a05",
+    "totals": {
+      "afterRoundingMetres": 2.6645351168253103e-17,
+      "counts": {
+        "cylinder": [
+          55308,
+          55308,
+          57087
+        ],
+        "directTrimAnchor": [
+          55223,
+          55223,
+          57087
+        ],
+        "exactCardinal": [
+          55219,
+          55219,
+          57087
+        ],
+        "floatAngle": [
+          44338,
+          44338,
+          53074
+        ],
+        "nearWorldZero": [
+          55903,
+          55903,
+          57087
+        ],
+        "signedAngle": [
+          55290,
+          55290,
+          57087
+        ],
+        "trimCentre": [
+          55243,
+          55243,
+          57087
+        ],
+        "trimChart": [
+          55022,
+          55022,
+          57087
+        ]
+      },
+      "exactRings": 1601,
+      "maxDoubleMetres": {
+        "cylinder": 2.9477886154140413e-08,
+        "directTrimAnchor": 2.947788615800908e-08,
+        "exactCardinal": 2.9477886154140413e-08,
+        "floatAngle": 2.9546414093725974e-08,
+        "nearWorldZero": 2.9477886154140413e-08,
+        "signedAngle": 2.9477886154140413e-08,
+        "trimCentre": 2.947788615800908e-08,
+        "trimChart": 2.947788615800908e-08
+      },
+      "mismatchingComponentMaxMagnitude": 8.330858615634886e-16,
+      "nonExactByFloatSteps": [
+        0,
+        0,
+        1779
+      ],
+      "rings": 1904,
+      "unique": 54964,
+      "vertices": 57087,
+      "wrongProbes": 0,
+      "zeroCases": [
+        627,
+        272,
+        882,
+        0
+      ]
+    }
+  }
+}
