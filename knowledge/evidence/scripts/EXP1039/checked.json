@@ -1,0 +1,641 @@
+[
+ {
+  "file": "0132519a6ffea9eb8a746237520fc23e3e52b976bba50ab736b0715c79a3699a",
+  "main": {
+   "faces": 167,
+   "surfaces": {
+    "blend": 4,
+    "cone": 18,
+    "cylinder": 41,
+    "plane": 79,
+    "sphere": 16,
+    "torus": 9
+   },
+   "fingerprint": "ed4068fac1750212b39d1b8dfdc2e4ab4b01131f6e47649ae758947acae65edc",
+   "bodies": 1,
+   "detail": {
+    "nodeValues": "c6ce99b5342b79442c9af82094afc9c60d0fc5964dc85c7695a74c86583d460c",
+    "nodeCount": 4295,
+    "boxed": true
+   }
+  },
+  "states": 33,
+  "aux": [
+   {
+    "name": "Contents/Config-0-StockBodies",
+    "a": 0,
+    "b": 251,
+    "len": 268,
+    "expectedFaces": 0,
+    "payload": "1b789f090d67126aa14e55eca5c1fcc671f982a977bd92f8be6aa15b8d980c3e",
+    "frame": "3b63a4f1374a1a6363635867ab6b62e2ddfa1b1fc7cf1b5629fc0fc56c0949d1",
+    "faces": 0,
+    "surfaces": {},
+    "fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "bodies": 0,
+    "detail": {
+     "nodeValues": "90f6c7334bf8387cf4b0c7301e9e75121df3f8514e675af069e9d46b4423fdc0",
+     "nodeCount": 1,
+     "boxed": false
+    },
+    "samePayload": [],
+    "sameNodes": [],
+    "sameExactFaceGraph": [],
+    "mainMatches": [],
+    "assembledMatch": false,
+    "vertexBoxMaxErrorMetres": null
+   }
+  ]
+ },
+ {
+  "file": "065f38b0126ecabdd041ed5b07acc697d571b9f54d6f2613eb4fba4baf8f724c",
+  "main": {
+   "faces": 6,
+   "surfaces": {
+    "bspline": 1,
+    "cylinder": 2,
+    "plane": 3
+   },
+   "fingerprint": "70aea4e2b9f3145eae7304bfc1d5522b826545b60ad9b3ebb8768378681c0d32",
+   "bodies": 1,
+   "detail": {
+    "nodeValues": "40d02460d155ebd0b57a13621fcc2588e36354ecdf9e36b1ca72149b98e44766",
+    "nodeCount": 253,
+    "boxed": true
+   }
+  },
+  "states": 5,
+  "aux": [
+   {
+    "name": "CnfgObjs",
+    "a": 196,
+    "b": 2822,
+    "len": 5275,
+    "expectedFaces": 6,
+    "payload": "46ae5e14a66564920f54b7bc8e43fb62e0d461d2782f8b1ea31c423949942ffa",
+    "frame": "573aac0f5e5d77c0d489627d4f2a345143bd2cd41c1b93204563f90ce9f119d4",
+    "faces": 6,
+    "surfaces": {
+     "cylinder": 2,
+     "plane": 4
+    },
+    "fingerprint": "22cb5d55e5ea055f929ee4f432bad3da065d085de85637555cf86825974365c9",
+    "bodies": 1,
+    "detail": {
+     "nodeValues": "2b418c0160cf699d557f30d54a38f38da9635defd224405d9f6b44457069ae1b",
+     "nodeCount": 142,
+     "boxed": true
+    },
+    "samePayload": [],
+    "sameNodes": [],
+    "sameExactFaceGraph": [
+     [
+      "Config-0",
+      9609
+     ]
+    ],
+    "mainMatches": [
+     [
+      "Config-0-Partition",
+      "0:256"
+     ]
+    ],
+    "assembledMatch": false,
+    "vertexBoxMaxErrorMetres": 0.00026794939216406854
+   },
+   {
+    "name": "Config-0",
+    "a": 9609,
+    "b": 12235,
+    "len": 5275,
+    "expectedFaces": 6,
+    "payload": "134115d32494e9610d1305e27cce039dcc05593ad492151d15f4d772ad82994a",
+    "frame": "55b7a10421221b5eb3c09301f1c95abc62081a369d293312eb1b92d9d0d4aece",
+    "faces": 6,
+    "surfaces": {
+     "cylinder": 2,
+     "plane": 4
+    },
+    "fingerprint": "22cb5d55e5ea055f929ee4f432bad3da065d085de85637555cf86825974365c9",
+    "bodies": 1,
+    "detail": {
+     "nodeValues": "a9746a87b9fe89989e86f7becfd3577800d473f04b571e6dfa6ae7ea723ffbc3",
+     "nodeCount": 142,
+     "boxed": true
+    },
+    "samePayload": [],
+    "sameNodes": [],
+    "sameExactFaceGraph": [
+     [
+      "CnfgObjs",
+      196
+     ]
+    ],
+    "mainMatches": [
+     [
+      "Config-0-Partition",
+      "0:256"
+     ]
+    ],
+    "assembledMatch": false,
+    "vertexBoxMaxErrorMetres": 0.00026794939216406854
+   }
+  ]
+ },
+ {
+  "file": "2300f35c01e201477d6a886dec2974381629cf93fa1f5fcd7cb7f34ac8c191a1",
+  "main": {
+   "faces": 172,
+   "surfaces": {
+    "bspline": 4,
+    "cone": 16,
+    "cylinder": 58,
+    "plane": 94
+   },
+   "fingerprint": "8d58a3011c3c9b1a1799e169c806026e06d8ccead1f65b9325d87605f8ac981f",
+   "bodies": 1,
+   "detail": {
+    "nodeValues": "f814e6ebbadad60f6319449c5ba2c1f1940386a12fd2b343d4f69bfba35cb117",
+    "nodeCount": 4894,
+    "boxed": true
+   }
+  },
+  "states": 3,
+  "aux": [
+   {
+    "name": "Contents/Config-0-StockBodies",
+    "a": 0,
+    "b": 94123,
+    "len": 182649,
+    "expectedFaces": 172,
+    "payload": "c4502d72ba8b18928180ef74f4e505164db1bbd3dc0d3635cd20256ef9574665",
+    "frame": "6170b146995a718ae6d06c7ef467d31d10114e13727a1b5a06ca89d6b5763e69",
+    "faces": 172,
+    "surfaces": {
+     "bspline": 4,
+     "cone": 16,
+     "cylinder": 58,
+     "plane": 94
+    },
+    "fingerprint": "4f427820cec47a79cbfd1a55f2ad9c8d9cef221c46e763169d5da6f875022ce3",
+    "bodies": 1,
+    "detail": {
+     "nodeValues": "880a8be53303fb038348f4f72efa65d866ec5e8f6ea8a6e41a6ded354398715e",
+     "nodeCount": 5067,
+     "boxed": true
+    },
+    "samePayload": [],
+    "sameNodes": [],
+    "sameExactFaceGraph": [],
+    "mainMatches": [],
+    "assembledMatch": false,
+    "vertexBoxMaxErrorMetres": 0.1
+   }
+  ]
+ },
+ {
+  "file": "516a7dc55636f4f3d7c4a641fd16e9ca1ce6cc3025390e0f67097ef8453bfce2",
+  "main": {
+   "faces": 8,
+   "surfaces": {
+    "plane": 8
+   },
+   "fingerprint": "dc5dc8324790d8cb4ccbd4408b26df7caf8addcb030d0792fdcede3b1d5cdd8a",
+   "bodies": 1,
+   "detail": {
+    "nodeValues": "69e1f6836f87302f50a16e016d3906e8a8f960f36b0ced75f8695d9aa9a38a48",
+    "nodeCount": 225,
+    "boxed": true
+   }
+  },
+  "states": 5,
+  "aux": [
+   {
+    "name": "Contents/CnfgObjs",
+    "a": 323,
+    "b": 3688,
+    "len": 6770,
+    "expectedFaces": 8,
+    "payload": "15c75eca854f56109ece9f4d253f605cf16cc0953412c6fdfcdf957809d51474",
+    "frame": "4ca58570b7c3d51bbc9c054b74aaef5b624f294ecbce848fb75744fe29cd7fcf",
+    "faces": 8,
+    "surfaces": {
+     "plane": 8
+    },
+    "fingerprint": "dc5dc8324790d8cb4ccbd4408b26df7caf8addcb030d0792fdcede3b1d5cdd8a",
+    "bodies": 1,
+    "detail": {
+     "nodeValues": "c753db98a08cecb404bef3e13717b8bd9c38cd2e88ab7ca7479bb42c6bc0c5fc",
+     "nodeCount": 180,
+     "boxed": true
+    },
+    "samePayload": [],
+    "sameNodes": [],
+    "sameExactFaceGraph": [],
+    "mainMatches": [
+     [
+      "Contents/Config-0-Partition",
+      "0:head"
+     ],
+     [
+      "Contents/Config-1-Partition",
+      "0:head"
+     ]
+    ],
+    "assembledMatch": true,
+    "vertexBoxMaxErrorMetres": 0
+   }
+  ]
+ },
+ {
+  "file": "7192bb052acedf1e63757be5ab10d6cd52d62c2e668f0756138e925825f1f2fa",
+  "main": {
+   "faces": 7,
+   "surfaces": {
+    "bspline": 2,
+    "cylinder": 2,
+    "plane": 3
+   },
+   "fingerprint": "76d82c2c4c4862d60f509cb1b38e85f8f966ca1e59b9c24ccf0fc3f8b49765a3",
+   "bodies": 1,
+   "detail": {
+    "nodeValues": "e6df53cc49905c9c57c3f8c2dc59a2696698f8cc71136f509b6abae229eae43c",
+    "nodeCount": 345,
+    "boxed": true
+   }
+  },
+  "states": 5,
+  "aux": [
+   {
+    "name": "CnfgObjs",
+    "a": 196,
+    "b": 3116,
+    "len": 6107,
+    "expectedFaces": 7,
+    "payload": "4b6efa82d68067a72d9032abade28ce54d04625ecc3290b5f4a8ad860eca8a12",
+    "frame": "58ed0263de4068f27aa098021fd427e9f5a430520129a094b831383b589a74c1",
+    "faces": 7,
+    "surfaces": {
+     "cylinder": 2,
+     "plane": 5
+    },
+    "fingerprint": "f26b8011eb85c19cbedf55e7eca25d09f33881953049820b11515e4f4d49877f",
+    "bodies": 1,
+    "detail": {
+     "nodeValues": "c767bc480a59513876ad5205e7341abfd21c1bb190804d906a1bbef1478a583f",
+     "nodeCount": 166,
+     "boxed": true
+    },
+    "samePayload": [],
+    "sameNodes": [],
+    "sameExactFaceGraph": [
+     [
+      "Config-0",
+      9329
+     ]
+    ],
+    "mainMatches": [
+     [
+      "Config-0-Partition",
+      "0:348"
+     ]
+    ],
+    "assembledMatch": false,
+    "vertexBoxMaxErrorMetres": 5.070654382199247e-10
+   },
+   {
+    "name": "Config-0",
+    "a": 9329,
+    "b": 12256,
+    "len": 6107,
+    "expectedFaces": 7,
+    "payload": "87585a4fa0d18a2496eeb1673c040c62f776338679747a2201e9a85d79863731",
+    "frame": "168d02a03ac9f78e185c49c7638591826a551b31e7e2d796c33e660618408926",
+    "faces": 7,
+    "surfaces": {
+     "cylinder": 2,
+     "plane": 5
+    },
+    "fingerprint": "f26b8011eb85c19cbedf55e7eca25d09f33881953049820b11515e4f4d49877f",
+    "bodies": 1,
+    "detail": {
+     "nodeValues": "1c893fee236c97630aebe968621901fc4dcaafceef33059b02a6661547ff257b",
+     "nodeCount": 166,
+     "boxed": true
+    },
+    "samePayload": [],
+    "sameNodes": [],
+    "sameExactFaceGraph": [
+     [
+      "CnfgObjs",
+      196
+     ]
+    ],
+    "mainMatches": [
+     [
+      "Config-0-Partition",
+      "0:348"
+     ]
+    ],
+    "assembledMatch": false,
+    "vertexBoxMaxErrorMetres": 5.070654382199247e-10
+   }
+  ]
+ },
+ {
+  "file": "8afc9212875b64efbc51e5de133e1f4a412c94f8348fd5e8a1b21d8e86d79641",
+  "main": {
+   "faces": 14,
+   "surfaces": {
+    "cylinder": 9,
+    "plane": 5
+   },
+   "fingerprint": "d3cd3252f13fd1bfe790d159cbeff60f75396376b77789213b85949efccc5419",
+   "bodies": 1,
+   "detail": {
+    "nodeValues": "01584109bf80b004704f830dbed9e75eaaa6a610bc7b4cdc90c939e4a05ecc6e",
+    "nodeCount": 361,
+    "boxed": true
+   }
+  },
+  "states": 3,
+  "aux": [
+   {
+    "name": "Contents/Config-0-StockBodies",
+    "a": 0,
+    "b": 6079,
+    "len": 13712,
+    "expectedFaces": 14,
+    "payload": "0e49499481ce8f2a6671dc930237bb49a246b8698b9d01067af506f14de4e471",
+    "frame": "ebaf9c9ac26033ed1255fa322455029bd5d99356945b7c114a76ef9876759302",
+    "faces": 14,
+    "surfaces": {
+     "cylinder": 9,
+     "plane": 5
+    },
+    "fingerprint": "d3cd3252f13fd1bfe790d159cbeff60f75396376b77789213b85949efccc5419",
+    "bodies": 1,
+    "detail": {
+     "nodeValues": "348c00aa336f66413134cc15ea6e5ffaa99fcadaf05d0e2d3739685187b48450",
+     "nodeCount": 353,
+     "boxed": true
+    },
+    "samePayload": [],
+    "sameNodes": [],
+    "sameExactFaceGraph": [],
+    "mainMatches": [
+     [
+      "Contents/Config-0-Partition",
+      "0:head"
+     ]
+    ],
+    "assembledMatch": true,
+    "vertexBoxMaxErrorMetres": 0
+   }
+  ]
+ },
+ {
+  "file": "afc71d1424b5eb21e03e15a04c9c755417c9618033bc878f270ef62a3ca00eaf",
+  "main": {
+   "faces": 24,
+   "surfaces": {
+    "cylinder": 12,
+    "plane": 12
+   },
+   "fingerprint": "f20ec88191b3a5c06764dd58fc5be8c5f065c7748403da76889aa8122a49de0f",
+   "bodies": 1,
+   "detail": {
+    "nodeValues": "a36d781249e4b55063aaf7aa6e8d7118b6508df6ad6903ccc2e7ef536a411508",
+    "nodeCount": 639,
+    "boxed": true
+   }
+  },
+  "states": 5,
+  "aux": [
+   {
+    "name": "Contents/CnfgObjs",
+    "a": 323,
+    "b": 8972,
+    "len": 19463,
+    "expectedFaces": 24,
+    "payload": "379c38c0c4ebf9f733012ba2335af8548f231e0a69bc0dc10b1be7ec2ab5aebd",
+    "frame": "934025163e8d2259722b3563881caa475a51ca11f71507da6a35b3dce0824b86",
+    "faces": 24,
+    "surfaces": {
+     "cylinder": 12,
+     "plane": 12
+    },
+    "fingerprint": "f20ec88191b3a5c06764dd58fc5be8c5f065c7748403da76889aa8122a49de0f",
+    "bodies": 1,
+    "detail": {
+     "nodeValues": "bdb17ef2834022b4c2697a1e5d85adcc000b0f20a56eeeb57706712954a4dce5",
+     "nodeCount": 522,
+     "boxed": true
+    },
+    "samePayload": [],
+    "sameNodes": [],
+    "sameExactFaceGraph": [],
+    "mainMatches": [
+     [
+      "Contents/Config-0-Partition",
+      "0:head"
+     ],
+     [
+      "Contents/Config-1-Partition",
+      "0:head"
+     ]
+    ],
+    "assembledMatch": true,
+    "vertexBoxMaxErrorMetres": 0
+   }
+  ]
+ },
+ {
+  "file": "ca46536374cc668871629a1ff1b1d5388dc5fc0948eb1e377a8a2da47adafd50",
+  "main": {
+   "faces": 118,
+   "surfaces": {
+    "cone": 4,
+    "cylinder": 14,
+    "plane": 100
+   },
+   "fingerprint": "6d6658ea3b1df8458f4d8328ca54025413451de314294fbd7c0fd45cc68bdaae",
+   "bodies": 1,
+   "detail": {
+    "nodeValues": "6a000858724e48663abccd1e59e0cfc6f29141fe470cc528490a4c8901ff4f62",
+    "nodeCount": 3124,
+    "boxed": true
+   }
+  },
+  "states": 26,
+  "aux": [
+   {
+    "name": "Contents/Config-0-StockBodies",
+    "a": 0,
+    "b": 251,
+    "len": 268,
+    "expectedFaces": 0,
+    "payload": "1b789f090d67126aa14e55eca5c1fcc671f982a977bd92f8be6aa15b8d980c3e",
+    "frame": "3b63a4f1374a1a6363635867ab6b62e2ddfa1b1fc7cf1b5629fc0fc56c0949d1",
+    "faces": 0,
+    "surfaces": {},
+    "fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "bodies": 0,
+    "detail": {
+     "nodeValues": "90f6c7334bf8387cf4b0c7301e9e75121df3f8514e675af069e9d46b4423fdc0",
+     "nodeCount": 1,
+     "boxed": false
+    },
+    "samePayload": [],
+    "sameNodes": [],
+    "sameExactFaceGraph": [],
+    "mainMatches": [],
+    "assembledMatch": false,
+    "vertexBoxMaxErrorMetres": null
+   }
+  ]
+ },
+ {
+  "file": "f6facc431957bab228dcf6dfdde788fc900fb3c09e8371ee3df4cb0046cffc26",
+  "main": {
+   "faces": 17,
+   "surfaces": {
+    "cylinder": 2,
+    "plane": 15
+   },
+   "fingerprint": "8d13aac6195996bf1f1f3c8242751e736930443ad2b248ee1cb505b953bf19f5",
+   "bodies": 1,
+   "detail": {
+    "nodeValues": "e27828ab480fa3ef8c5b8e5b503b2c64b4f47f529a2e3b60fc58b61929668885",
+    "nodeCount": 476,
+    "boxed": true
+   }
+  },
+  "states": 3,
+  "aux": [
+   {
+    "name": "Contents/CnfgObjs",
+    "a": 224,
+    "b": 7720,
+    "len": 15489,
+    "expectedFaces": 17,
+    "payload": "c31bd2e0a75522001b93864b1c8b9267f2f6c8e11c94be23035368684c7daadb",
+    "frame": "cdc756cf34228dfa45df8af68f3abbabd0ad76f431bb5e9ebfb27f24df4440a0",
+    "faces": 17,
+    "surfaces": {
+     "cylinder": 2,
+     "plane": 15
+    },
+    "fingerprint": "8d13aac6195996bf1f1f3c8242751e736930443ad2b248ee1cb505b953bf19f5",
+    "bodies": 1,
+    "detail": {
+     "nodeValues": "afc841947083a3bd629b1c9d0c2b3ae1e5fc11365978d8590be1b5a36dda72ac",
+     "nodeCount": 428,
+     "boxed": true
+    },
+    "samePayload": [],
+    "sameNodes": [],
+    "sameExactFaceGraph": [
+     [
+      "Contents/CnfgObjs",
+      9297
+     ],
+     [
+      "Contents/Config-0-StockBodies",
+      0
+     ]
+    ],
+    "mainMatches": [
+     [
+      "Contents/Config-0-Partition",
+      "0:head"
+     ]
+    ],
+    "assembledMatch": true,
+    "vertexBoxMaxErrorMetres": 0
+   },
+   {
+    "name": "Contents/CnfgObjs",
+    "a": 9297,
+    "b": 17207,
+    "len": 16385,
+    "expectedFaces": 17,
+    "payload": "1cabfcb010a9951f564fd9bbaa028a5ee69703987a60d8adf6544db97299abbf",
+    "frame": "26a9b8837ef967604b73901c57bfd3463069cded7d30d10d21031a74cc1a77c4",
+    "faces": 17,
+    "surfaces": {
+     "cylinder": 2,
+     "plane": 15
+    },
+    "fingerprint": "8d13aac6195996bf1f1f3c8242751e736930443ad2b248ee1cb505b953bf19f5",
+    "bodies": 1,
+    "detail": {
+     "nodeValues": "dcabd23c042d2f447df10e22b2acd737abc040a03daaa9102dd8c54b47e52a14",
+     "nodeCount": 458,
+     "boxed": true
+    },
+    "samePayload": [],
+    "sameNodes": [],
+    "sameExactFaceGraph": [
+     [
+      "Contents/CnfgObjs",
+      224
+     ],
+     [
+      "Contents/Config-0-StockBodies",
+      0
+     ]
+    ],
+    "mainMatches": [
+     [
+      "Contents/Config-0-Partition",
+      "0:head"
+     ]
+    ],
+    "assembledMatch": true,
+    "vertexBoxMaxErrorMetres": 0
+   },
+   {
+    "name": "Contents/Config-0-StockBodies",
+    "a": 0,
+    "b": 8126,
+    "len": 17363,
+    "expectedFaces": 17,
+    "payload": "947efff6dddcc7b6e2114908824e0c0bd6e314e6d15145426410acd2db333b16",
+    "frame": "44e01eab4d385b72c458c88d6f8c83170e11d6bdca9478a3a43d67f663276ec0",
+    "faces": 17,
+    "surfaces": {
+     "cylinder": 2,
+     "plane": 15
+    },
+    "fingerprint": "8d13aac6195996bf1f1f3c8242751e736930443ad2b248ee1cb505b953bf19f5",
+    "bodies": 1,
+    "detail": {
+     "nodeValues": "7bb5c710e21ce3b79a5b7638ca3ac77aafc0ab71cc132765824723e2e447c934",
+     "nodeCount": 464,
+     "boxed": true
+    },
+    "samePayload": [],
+    "sameNodes": [],
+    "sameExactFaceGraph": [
+     [
+      "Contents/CnfgObjs",
+      224
+     ],
+     [
+      "Contents/CnfgObjs",
+      9297
+     ]
+    ],
+    "mainMatches": [
+     [
+      "Contents/Config-0-Partition",
+      "0:head"
+     ]
+    ],
+    "assembledMatch": true,
+    "vertexBoxMaxErrorMetres": 0
+   }
+  ]
+ }
+]
