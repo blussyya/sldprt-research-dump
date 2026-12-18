@@ -1,0 +1,292 @@
+[
+  {
+    "file": "16cf9b74260683cdabc2bf8ac30d22af22979e935e011ea833aa58fb04d7d53d",
+    "stream": 9,
+    "frame": 190505,
+    "classAt": 190287,
+    "radiusAt": 173770,
+    "owner": 251,
+    "child": 257,
+    "secondAtom": 108,
+    "earlier": {
+      "state": 5645,
+      "body": 2,
+      "atom": 108,
+      "owner": 229
+    },
+    "later": {
+      "state": 3082,
+      "body": 2,
+      "atom": 109,
+      "owner": 251
+    },
+    "sideFace": 2673,
+    "thicknessFaces": [
+      908,
+      896
+    ],
+    "oldEdge": 2061,
+    "oppositeEdge": 2210,
+    "thickness": 0.001,
+    "edgeLength": 0.1,
+    "midpointError": 0,
+    "axisBasis": "U",
+    "signedAxisOffset": 0.0007366,
+    "oldBounds": [
+      {
+        "inset": 0.006626848902521451,
+        "faces": [],
+        "oldAxes": [
+          [
+            2623,
+            0.0007366,
+            4.85722573273506e-17
+          ],
+          [
+            2618,
+            0.0017366,
+            4.85722573273506e-17
+          ]
+        ],
+        "preScale": 0.06626848902521451
+      },
+      {
+        "inset": 0.0001,
+        "faces": [
+          [
+            896,
+            0.001,
+            0
+          ]
+        ],
+        "oldAxes": [],
+        "preScale": 0.001
+      }
+    ],
+    "clips": [
+      {
+        "face": 3202,
+        "radius": 0.0007366000000000039,
+        "axisError": 6.5052130349130266e-18,
+        "trimVertices": 4,
+        "axialInsets": [
+          0,
+          0
+        ]
+      },
+      {
+        "face": 3198,
+        "radius": 0.001736600000000004,
+        "axisError": 6.5052130349130266e-18,
+        "trimVertices": 4,
+        "axialInsets": [
+          0,
+          0
+        ]
+      }
+    ],
+    "controls": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "issues": {
+      "earlier": [],
+      "later": []
+    }
+  },
+  {
+    "file": "49282cec8e82a23a192753383a33305a38394c2ba287308b704bff145d510687",
+    "stream": 9,
+    "frame": 104634,
+    "classAt": 104416,
+    "radiusAt": 87858,
+    "owner": 101,
+    "child": 107,
+    "secondAtom": 101,
+    "earlier": {
+      "state": 9123,
+      "body": 2,
+      "atom": 101,
+      "owner": 94
+    },
+    "later": {
+      "state": 9667,
+      "body": 2,
+      "atom": 102,
+      "owner": 101
+    },
+    "sideFace": 86,
+    "thicknessFaces": [
+      1,
+      48
+    ],
+    "oldEdge": 13,
+    "oppositeEdge": 54,
+    "thickness": 0.0015,
+    "edgeLength": 0.15,
+    "midpointError": 0,
+    "axisBasis": "V",
+    "signedAxisOffset": 0.0007366,
+    "oldBounds": [
+      {
+        "inset": 0.00014999999999999996,
+        "faces": [
+          [
+            48,
+            0.0015,
+            4.336808689942018e-19
+          ]
+        ],
+        "oldAxes": [],
+        "preScale": 0.0014999999999999996
+      },
+      {
+        "inset": 0.024999999999999994,
+        "faces": [
+          [
+            90,
+            0.25,
+            5.551115123125783e-17
+          ]
+        ],
+        "oldAxes": [],
+        "preScale": 0.24999999999999994
+      }
+    ],
+    "clips": [
+      {
+        "face": 11726,
+        "radius": 0.0007366000000000039,
+        "axisError": 7.806255641895632e-18,
+        "trimVertices": 4,
+        "axialInsets": [
+          0,
+          0
+        ]
+      },
+      {
+        "face": 11722,
+        "radius": 0.002236600000000004,
+        "axisError": 7.806255641895632e-18,
+        "trimVertices": 4,
+        "axialInsets": [
+          0,
+          0
+        ]
+      }
+    ],
+    "controls": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "issues": {
+      "earlier": [
+        "NURBS 1823: control size",
+        "NURBS 1823: knot sizes"
+      ],
+      "later": [
+        "NURBS 1823: control size",
+        "NURBS 1823: knot sizes"
+      ]
+    }
+  },
+  {
+    "file": "f6e650c0b0095c9bb970a14994f165995ddf53db356f714aff9fe4a361cf92ba",
+    "stream": 9,
+    "frame": 52732,
+    "classAt": 52514,
+    "radiusAt": 35823,
+    "owner": 70,
+    "child": 76,
+    "secondAtom": 101,
+    "earlier": {
+      "state": 1679,
+      "body": 2,
+      "atom": 101,
+      "owner": 55
+    },
+    "later": {
+      "state": 1773,
+      "body": 2,
+      "atom": 102,
+      "owner": 70
+    },
+    "sideFace": 90,
+    "thicknessFaces": [
+      48,
+      1
+    ],
+    "oldEdge": 62,
+    "oppositeEdge": 5,
+    "thickness": 0.002,
+    "edgeLength": 0.14,
+    "midpointError": 3.469446951953614e-18,
+    "axisBasis": "U",
+    "signedAxisOffset": 0.0007366,
+    "oldBounds": [
+      {
+        "inset": 0.005999999999999998,
+        "faces": [
+          [
+            86,
+            0.05999999999999999,
+            6.938893903907228e-18
+          ]
+        ],
+        "oldAxes": [],
+        "preScale": 0.059999999999999984
+      },
+      {
+        "inset": 0.0002,
+        "faces": [
+          [
+            1,
+            0.002,
+            0
+          ]
+        ],
+        "oldAxes": [],
+        "preScale": 0.002
+      }
+    ],
+    "clips": [
+      {
+        "face": 218,
+        "radius": 0.0007366000000000004,
+        "axisError": 3.918830686758163e-18,
+        "trimVertices": 4,
+        "axialInsets": [
+          0.05000000000000002,
+          0.05
+        ]
+      },
+      {
+        "face": 214,
+        "radius": 0.0027366000000000005,
+        "axisError": 3.918830686758163e-18,
+        "trimVertices": 4,
+        "axialInsets": [
+          0.05000000000000003,
+          0.05
+        ]
+      }
+    ],
+    "controls": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "issues": {
+      "earlier": [],
+      "later": []
+    }
+  }
+]
