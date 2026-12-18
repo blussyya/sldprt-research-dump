@@ -1,0 +1,810 @@
+{
+ "file": "5842e3da4c61efde420c43aca16b340488497428cd862f9c68454ef1f03e3df3",
+ "rawIds": [
+  201,
+  121,
+  119,
+  117,
+  115,
+  113,
+  111,
+  59,
+  209,
+  276,
+  294,
+  299,
+  340,
+  358,
+  363
+ ],
+ "checks": [
+  {
+   "state": "selected",
+   "oneShell": true,
+   "chain": [
+    255,
+    201,
+    121,
+    119,
+    117,
+    115,
+    113,
+    59,
+    209,
+    275,
+    293,
+    298,
+    339,
+    357,
+    362
+   ],
+   "unique": 15,
+   "rawTagComparisons": [
+    {
+     "face": 119,
+     "loops": [
+      1,
+      1,
+      4
+     ],
+     "boundaryVertices": 52,
+     "boundaryToTrimMetres": 1.8368780444653992e-9,
+     "trimEndpointsToBoundaryMetres": 1.3836632840969394e-9,
+     "shiftedBoundaryMetres": 0.0000010003174509254336
+    },
+    null
+   ],
+   "matches": [
+    [
+     201
+    ],
+    [
+     121
+    ],
+    [
+     119
+    ],
+    [
+     117
+    ],
+    [
+     115
+    ],
+    [
+     113
+    ],
+    [
+     255
+    ],
+    [
+     59
+    ],
+    [
+     209
+    ],
+    [
+     275
+    ],
+    [
+     293
+    ],
+    [
+     298
+    ],
+    [
+     339
+    ],
+    [
+     357
+    ],
+    [
+     362
+    ]
+   ],
+   "uniqueGeometry": [
+    {
+     "face": 201,
+     "loops": [
+      6,
+      1
+     ],
+     "boundaryVertices": 30,
+     "boundaryToTrimMetres": 2.5943863302714515e-9,
+     "trimEndpointsToBoundaryMetres": 3.398510283302978e-9,
+     "shiftedBoundaryMetres": 0.0000010016093290431734
+    },
+    {
+     "face": 121,
+     "loops": [
+      4
+     ],
+     "boundaryVertices": 4,
+     "boundaryToTrimMetres": 5.960464413701239e-11,
+     "trimEndpointsToBoundaryMetres": 3.4053310334498426e-10,
+     "shiftedBoundaryMetres": 9.999403953551284e-7
+    },
+    {
+     "face": 119,
+     "loops": [
+      1,
+      1,
+      4
+     ],
+     "boundaryVertices": 52,
+     "boundaryToTrimMetres": 1.8368780444653992e-9,
+     "trimEndpointsToBoundaryMetres": 1.3836632840969394e-9,
+     "shiftedBoundaryMetres": 0.0000010003174509254336
+    },
+    {
+     "face": 117,
+     "loops": [
+      4
+     ],
+     "boundaryVertices": 4,
+     "boundaryToTrimMetres": 1.3823788808265366e-9,
+     "trimEndpointsToBoundaryMetres": 1.6129087386354195e-9,
+     "shiftedBoundaryMetres": 9.999413508973116e-7
+    },
+    {
+     "face": 115,
+     "loops": [
+      4
+     ],
+     "boundaryVertices": 4,
+     "boundaryToTrimMetres": 1.6118070249145211e-9,
+     "trimEndpointsToBoundaryMetres": 3.398510283302978e-9,
+     "shiftedBoundaryMetres": 0.000001001341503651147
+    },
+    {
+     "face": 113,
+     "loops": [
+      4
+     ],
+     "boundaryVertices": 4,
+     "boundaryToTrimMetres": 3.2787972743823387e-9,
+     "trimEndpointsToBoundaryMetres": 3.398510283302978e-9,
+     "shiftedBoundaryMetres": 9.999457691404186e-7
+    },
+    {
+     "face": 255,
+     "loops": [
+      1,
+      4,
+      1
+     ],
+     "boundaryVertices": 52,
+     "boundaryToTrimMetres": 1.817941665260836e-9,
+     "trimEndpointsToBoundaryMetres": 3.2787972743823387e-9,
+     "shiftedBoundaryMetres": 0.0000010000298023100599
+    },
+    {
+     "face": 59,
+     "loops": [
+      1,
+      6
+     ],
+     "boundaryVertices": 30,
+     "boundaryToTrimMetres": 2.59438632937373e-9,
+     "trimEndpointsToBoundaryMetres": 3.398510283302978e-9,
+     "shiftedBoundaryMetres": 0.0000010016093290431734
+    },
+    {
+     "face": 209,
+     "loops": [
+      1,
+      1
+     ],
+     "boundaryVertices": 48,
+     "boundaryToTrimMetres": 2.5943863302714515e-9,
+     "trimEndpointsToBoundaryMetres": null,
+     "shiftedBoundaryMetres": null
+    },
+    {
+     "face": 275,
+     "loops": [
+      1,
+      1
+     ],
+     "boundaryVertices": 48,
+     "boundaryToTrimMetres": 1.8368780444653992e-9,
+     "trimEndpointsToBoundaryMetres": null,
+     "shiftedBoundaryMetres": null
+    },
+    {
+     "face": 293,
+     "loops": [
+      1,
+      1
+     ],
+     "boundaryVertices": 48,
+     "boundaryToTrimMetres": 1.820175619594936e-9,
+     "trimEndpointsToBoundaryMetres": null,
+     "shiftedBoundaryMetres": 0.000001000029806093526
+    },
+    {
+     "face": 298,
+     "loops": [
+      1,
+      1
+     ],
+     "boundaryVertices": 48,
+     "boundaryToTrimMetres": 1.820175619594936e-9,
+     "trimEndpointsToBoundaryMetres": null,
+     "shiftedBoundaryMetres": null
+    },
+    {
+     "face": 339,
+     "loops": [
+      1,
+      1
+     ],
+     "boundaryVertices": 48,
+     "boundaryToTrimMetres": 7.348037335023922e-10,
+     "trimEndpointsToBoundaryMetres": null,
+     "shiftedBoundaryMetres": null
+    },
+    {
+     "face": 357,
+     "loops": [
+      1,
+      1
+     ],
+     "boundaryVertices": 48,
+     "boundaryToTrimMetres": 6.745178238997626e-10,
+     "trimEndpointsToBoundaryMetres": null,
+     "shiftedBoundaryMetres": 0.0000010000298063736329
+    },
+    {
+     "face": 362,
+     "loops": [
+      1,
+      1
+     ],
+     "boundaryVertices": 48,
+     "boundaryToTrimMetres": 6.745178238997626e-10,
+     "trimEndpointsToBoundaryMetres": null,
+     "shiftedBoundaryMetres": null
+    }
+   ]
+  },
+  {
+   "state": [
+    0,
+    "head"
+   ],
+   "oneShell": true,
+   "chain": [
+    255,
+    201,
+    121,
+    119,
+    117,
+    115,
+    113,
+    59,
+    209,
+    275,
+    293,
+    298,
+    339,
+    357,
+    362
+   ],
+   "unique": 15,
+   "rawTagComparisons": [
+    {
+     "face": 119,
+     "loops": [
+      1,
+      1,
+      4
+     ],
+     "boundaryVertices": 52,
+     "boundaryToTrimMetres": 1.8368780444653992e-9,
+     "trimEndpointsToBoundaryMetres": 1.3836632840969394e-9,
+     "shiftedBoundaryMetres": 0.0000010003174509254336
+    },
+    null
+   ],
+   "matches": [
+    [
+     201
+    ],
+    [
+     121
+    ],
+    [
+     119
+    ],
+    [
+     117
+    ],
+    [
+     115
+    ],
+    [
+     113
+    ],
+    [
+     255
+    ],
+    [
+     59
+    ],
+    [
+     209
+    ],
+    [
+     275
+    ],
+    [
+     293
+    ],
+    [
+     298
+    ],
+    [
+     339
+    ],
+    [
+     357
+    ],
+    [
+     362
+    ]
+   ],
+   "uniqueGeometry": [
+    {
+     "face": 201,
+     "loops": [
+      6,
+      1
+     ],
+     "boundaryVertices": 30,
+     "boundaryToTrimMetres": 2.5943863302714515e-9,
+     "trimEndpointsToBoundaryMetres": 3.398510283302978e-9,
+     "shiftedBoundaryMetres": 0.0000010016093290431734
+    },
+    {
+     "face": 121,
+     "loops": [
+      4
+     ],
+     "boundaryVertices": 4,
+     "boundaryToTrimMetres": 5.960464413701239e-11,
+     "trimEndpointsToBoundaryMetres": 3.4053310334498426e-10,
+     "shiftedBoundaryMetres": 9.999403953551284e-7
+    },
+    {
+     "face": 119,
+     "loops": [
+      1,
+      1,
+      4
+     ],
+     "boundaryVertices": 52,
+     "boundaryToTrimMetres": 1.8368780444653992e-9,
+     "trimEndpointsToBoundaryMetres": 1.3836632840969394e-9,
+     "shiftedBoundaryMetres": 0.0000010003174509254336
+    },
+    {
+     "face": 117,
+     "loops": [
+      4
+     ],
+     "boundaryVertices": 4,
+     "boundaryToTrimMetres": 1.3823788808265366e-9,
+     "trimEndpointsToBoundaryMetres": 1.6129087386354195e-9,
+     "shiftedBoundaryMetres": 9.999413508973116e-7
+    },
+    {
+     "face": 115,
+     "loops": [
+      4
+     ],
+     "boundaryVertices": 4,
+     "boundaryToTrimMetres": 1.6118070249145211e-9,
+     "trimEndpointsToBoundaryMetres": 3.398510283302978e-9,
+     "shiftedBoundaryMetres": 0.000001001341503651147
+    },
+    {
+     "face": 113,
+     "loops": [
+      4
+     ],
+     "boundaryVertices": 4,
+     "boundaryToTrimMetres": 3.2787972743823387e-9,
+     "trimEndpointsToBoundaryMetres": 3.398510283302978e-9,
+     "shiftedBoundaryMetres": 9.999457691404186e-7
+    },
+    {
+     "face": 255,
+     "loops": [
+      1,
+      4,
+      1
+     ],
+     "boundaryVertices": 52,
+     "boundaryToTrimMetres": 1.817941665260836e-9,
+     "trimEndpointsToBoundaryMetres": 3.2787972743823387e-9,
+     "shiftedBoundaryMetres": 0.0000010000298023100599
+    },
+    {
+     "face": 59,
+     "loops": [
+      1,
+      6
+     ],
+     "boundaryVertices": 30,
+     "boundaryToTrimMetres": 2.59438632937373e-9,
+     "trimEndpointsToBoundaryMetres": 3.398510283302978e-9,
+     "shiftedBoundaryMetres": 0.0000010016093290431734
+    },
+    {
+     "face": 209,
+     "loops": [
+      1,
+      1
+     ],
+     "boundaryVertices": 48,
+     "boundaryToTrimMetres": 2.5943863302714515e-9,
+     "trimEndpointsToBoundaryMetres": null,
+     "shiftedBoundaryMetres": null
+    },
+    {
+     "face": 275,
+     "loops": [
+      1,
+      1
+     ],
+     "boundaryVertices": 48,
+     "boundaryToTrimMetres": 1.8368780444653992e-9,
+     "trimEndpointsToBoundaryMetres": null,
+     "shiftedBoundaryMetres": null
+    },
+    {
+     "face": 293,
+     "loops": [
+      1,
+      1
+     ],
+     "boundaryVertices": 48,
+     "boundaryToTrimMetres": 1.820175619594936e-9,
+     "trimEndpointsToBoundaryMetres": null,
+     "shiftedBoundaryMetres": 0.000001000029806093526
+    },
+    {
+     "face": 298,
+     "loops": [
+      1,
+      1
+     ],
+     "boundaryVertices": 48,
+     "boundaryToTrimMetres": 1.820175619594936e-9,
+     "trimEndpointsToBoundaryMetres": null,
+     "shiftedBoundaryMetres": null
+    },
+    {
+     "face": 339,
+     "loops": [
+      1,
+      1
+     ],
+     "boundaryVertices": 48,
+     "boundaryToTrimMetres": 7.348037335023922e-10,
+     "trimEndpointsToBoundaryMetres": null,
+     "shiftedBoundaryMetres": null
+    },
+    {
+     "face": 357,
+     "loops": [
+      1,
+      1
+     ],
+     "boundaryVertices": 48,
+     "boundaryToTrimMetres": 6.745178238997626e-10,
+     "trimEndpointsToBoundaryMetres": null,
+     "shiftedBoundaryMetres": 0.0000010000298063736329
+    },
+    {
+     "face": 362,
+     "loops": [
+      1,
+      1
+     ],
+     "boundaryVertices": 48,
+     "boundaryToTrimMetres": 6.745178238997626e-10,
+     "trimEndpointsToBoundaryMetres": null,
+     "shiftedBoundaryMetres": null
+    }
+   ]
+  },
+  {
+   "state": [
+    0,
+    370
+   ],
+   "oneShell": true,
+   "chain": [
+    201,
+    121,
+    119,
+    117,
+    115,
+    113,
+    111,
+    59,
+    209
+   ],
+   "unique": 7,
+   "rawTagComparisons": [
+    {
+     "face": 119,
+     "loops": [
+      4
+     ],
+     "boundaryVertices": 52,
+     "boundaryToTrimMetres": 0.011000000000000003,
+     "trimEndpointsToBoundaryMetres": 1.3836632840969394e-9,
+     "shiftedBoundaryMetres": 0.011000000000000003
+    },
+    {
+     "face": 111,
+     "loops": [
+      4
+     ],
+     "boundaryVertices": 52,
+     "boundaryToTrimMetres": 0.010999999999999998,
+     "trimEndpointsToBoundaryMetres": 3.2787972743823387e-9,
+     "shiftedBoundaryMetres": 0.010999000000000002
+    }
+   ],
+   "matches": [
+    [
+     201
+    ],
+    [
+     121
+    ],
+    [],
+    [
+     117
+    ],
+    [
+     115
+    ],
+    [
+     113
+    ],
+    [],
+    [
+     59
+    ],
+    [
+     209
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "uniqueGeometry": [
+    {
+     "face": 201,
+     "loops": [
+      6,
+      1
+     ],
+     "boundaryVertices": 30,
+     "boundaryToTrimMetres": 2.5943863302714515e-9,
+     "trimEndpointsToBoundaryMetres": 3.398510283302978e-9,
+     "shiftedBoundaryMetres": 0.0000010016093290431734
+    },
+    {
+     "face": 121,
+     "loops": [
+      4
+     ],
+     "boundaryVertices": 4,
+     "boundaryToTrimMetres": 5.960464413701239e-11,
+     "trimEndpointsToBoundaryMetres": 3.4053310334498426e-10,
+     "shiftedBoundaryMetres": 9.999403953551284e-7
+    },
+    null,
+    {
+     "face": 117,
+     "loops": [
+      4
+     ],
+     "boundaryVertices": 4,
+     "boundaryToTrimMetres": 1.3823788808265366e-9,
+     "trimEndpointsToBoundaryMetres": 1.6129087386354195e-9,
+     "shiftedBoundaryMetres": 9.999413508973116e-7
+    },
+    {
+     "face": 115,
+     "loops": [
+      4
+     ],
+     "boundaryVertices": 4,
+     "boundaryToTrimMetres": 1.6118070249145211e-9,
+     "trimEndpointsToBoundaryMetres": 3.398510283302978e-9,
+     "shiftedBoundaryMetres": 0.000001001341503651147
+    },
+    {
+     "face": 113,
+     "loops": [
+      4
+     ],
+     "boundaryVertices": 4,
+     "boundaryToTrimMetres": 3.2787972743823387e-9,
+     "trimEndpointsToBoundaryMetres": 3.398510283302978e-9,
+     "shiftedBoundaryMetres": 9.999457691404186e-7
+    },
+    null,
+    {
+     "face": 59,
+     "loops": [
+      1,
+      6
+     ],
+     "boundaryVertices": 30,
+     "boundaryToTrimMetres": 2.59438632937373e-9,
+     "trimEndpointsToBoundaryMetres": 3.398510283302978e-9,
+     "shiftedBoundaryMetres": 0.0000010016093290431734
+    },
+    {
+     "face": 209,
+     "loops": [
+      1,
+      1
+     ],
+     "boundaryVertices": 48,
+     "boundaryToTrimMetres": 2.5943863302714515e-9,
+     "trimEndpointsToBoundaryMetres": null,
+     "shiftedBoundaryMetres": null
+    },
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "state": [
+    0,
+    371
+   ],
+   "oneShell": true,
+   "chain": [
+    121,
+    119,
+    117,
+    115,
+    113,
+    111,
+    1,
+    59
+   ],
+   "unique": 4,
+   "rawTagComparisons": [
+    {
+     "face": 119,
+     "loops": [
+      4
+     ],
+     "boundaryVertices": 52,
+     "boundaryToTrimMetres": 0.011000000000000003,
+     "trimEndpointsToBoundaryMetres": 1.3836632840969394e-9,
+     "shiftedBoundaryMetres": 0.011000000000000003
+    },
+    {
+     "face": 111,
+     "loops": [
+      4
+     ],
+     "boundaryVertices": 52,
+     "boundaryToTrimMetres": 0.010999999999999998,
+     "trimEndpointsToBoundaryMetres": 3.2787972743823387e-9,
+     "shiftedBoundaryMetres": 0.010999000000000002
+    }
+   ],
+   "matches": [
+    [],
+    [
+     121
+    ],
+    [],
+    [
+     117
+    ],
+    [
+     115
+    ],
+    [
+     113
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "uniqueGeometry": [
+    null,
+    {
+     "face": 121,
+     "loops": [
+      4
+     ],
+     "boundaryVertices": 4,
+     "boundaryToTrimMetres": 5.960464413701239e-11,
+     "trimEndpointsToBoundaryMetres": 3.4053310334498426e-10,
+     "shiftedBoundaryMetres": 9.999403953551284e-7
+    },
+    null,
+    {
+     "face": 117,
+     "loops": [
+      4
+     ],
+     "boundaryVertices": 4,
+     "boundaryToTrimMetres": 1.3823788808265366e-9,
+     "trimEndpointsToBoundaryMetres": 1.6129087386354195e-9,
+     "shiftedBoundaryMetres": 9.999413508973116e-7
+    },
+    {
+     "face": 115,
+     "loops": [
+      4
+     ],
+     "boundaryVertices": 4,
+     "boundaryToTrimMetres": 1.6118070249145211e-9,
+     "trimEndpointsToBoundaryMetres": 3.398510283302978e-9,
+     "shiftedBoundaryMetres": 0.000001001341503651147
+    },
+    {
+     "face": 113,
+     "loops": [
+      4
+     ],
+     "boundaryVertices": 4,
+     "boundaryToTrimMetres": 3.2787972743823387e-9,
+     "trimEndpointsToBoundaryMetres": 3.398510283302978e-9,
+     "shiftedBoundaryMetres": 9.999457691404186e-7
+    },
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "state": [
+    0,
+    382
+   ],
+   "oneShell": false
+  },
+  {
+   "state": [
+    0,
+    394
+   ],
+   "oneShell": false
+  }
+ ]
+}
