@@ -1,0 +1,1049 @@
+[
+  {
+    "file": "0c95c13a97a56daea9aae3a86c93c2eafee7311084a9ebb8d67fcdf5097e245c",
+    "stream": 9,
+    "version": 13000,
+    "arc": 26573,
+    "end": 26710,
+    "nativeKnown": true,
+    "nativeCircles": 42,
+    "history": {
+      "visited": 6,
+      "noFaceStates": 2,
+      "topologyFailures": 0,
+      "nativeBuildFailures": 0,
+      "replayClosureFailures": 0
+    },
+    "hits": [
+      {
+        "stage": "saved:0",
+        "matched": [
+          {
+            "edge": 150,
+            "loops": [
+              156,
+              48
+            ],
+            "owners": [
+              148
+            ],
+            "exactTrim": false,
+            "fullNative": true,
+            "centerErrorMetres": 0,
+            "radiusErrorMetres": 0,
+            "planeErrorMetres": 0,
+            "wrongCenterShift1um": false
+          }
+        ],
+        "fullCoverage": true,
+        "coveredRadians": 6.283185307179586,
+        "backupEndpointAngleRadians": null
+      },
+      {
+        "stage": 431,
+        "matched": [
+          {
+            "edge": 150,
+            "loops": [
+              156,
+              48
+            ],
+            "owners": [
+              132
+            ],
+            "exactTrim": false,
+            "fullNative": true,
+            "centerErrorMetres": 0,
+            "radiusErrorMetres": 0,
+            "planeErrorMetres": 0,
+            "wrongCenterShift1um": false
+          }
+        ],
+        "fullCoverage": true,
+        "coveredRadians": 6.283185307179586,
+        "backupEndpointAngleRadians": null
+      },
+      {
+        "stage": 432,
+        "matched": [
+          {
+            "edge": 150,
+            "loops": [
+              156,
+              48
+            ],
+            "owners": [
+              124
+            ],
+            "exactTrim": false,
+            "fullNative": true,
+            "centerErrorMetres": 0,
+            "radiusErrorMetres": 0,
+            "planeErrorMetres": 0,
+            "wrongCenterShift1um": false
+          }
+        ],
+        "fullCoverage": true,
+        "coveredRadians": 6.283185307179586,
+        "backupEndpointAngleRadians": null
+      },
+      {
+        "stage": 443,
+        "matched": [
+          {
+            "edge": 150,
+            "loops": [
+              156,
+              48
+            ],
+            "owners": [
+              117
+            ],
+            "exactTrim": false,
+            "fullNative": true,
+            "centerErrorMetres": 0,
+            "radiusErrorMetres": 0,
+            "planeErrorMetres": 0,
+            "wrongCenterShift1um": false
+          }
+        ],
+        "fullCoverage": true,
+        "coveredRadians": 6.283185307179586,
+        "backupEndpointAngleRadians": null
+      },
+      {
+        "stage": 515,
+        "matched": [
+          {
+            "edge": 150,
+            "loops": [
+              156,
+              48
+            ],
+            "owners": [
+              100
+            ],
+            "exactTrim": false,
+            "fullNative": true,
+            "centerErrorMetres": 0,
+            "radiusErrorMetres": 0,
+            "planeErrorMetres": 0,
+            "wrongCenterShift1um": false
+          }
+        ],
+        "fullCoverage": true,
+        "coveredRadians": 6.283185307179586,
+        "backupEndpointAngleRadians": null
+      }
+    ],
+    "radiusResidualMetres": 0,
+    "distinctEnds": false,
+    "fields": [
+      [
+        26573,
+        26598,
+        "arcClass"
+      ],
+      [
+        26598,
+        26600,
+        "pointClassTag"
+      ],
+      [
+        26600,
+        26624,
+        "pointMetres"
+      ],
+      [
+        26624,
+        26626,
+        "pointClassTag"
+      ],
+      [
+        26626,
+        26650,
+        "pointMetres"
+      ],
+      [
+        26650,
+        26652,
+        "nullNext"
+      ],
+      [
+        26652,
+        26656,
+        "pointWordUnknown"
+      ],
+      [
+        26656,
+        26657,
+        "pointLabel"
+      ],
+      [
+        26657,
+        26661,
+        "pointWordUnknown"
+      ],
+      [
+        26661,
+        26662,
+        "pointLabel"
+      ],
+      [
+        26662,
+        26664,
+        "pointClassTag"
+      ],
+      [
+        26664,
+        26688,
+        "pointMetres"
+      ],
+      [
+        26688,
+        26690,
+        "nullNext"
+      ],
+      [
+        26690,
+        26694,
+        "pointWordUnknown"
+      ],
+      [
+        26694,
+        26695,
+        "pointLabel"
+      ],
+      [
+        26695,
+        26702,
+        "arcTailUnknown"
+      ],
+      [
+        26702,
+        26710,
+        "arcLabel"
+      ]
+    ]
+  },
+  {
+    "file": "0e58185ee1c5fb36aebf48cc139b0f461e80630602bffa8bd779499feba6644b",
+    "stream": 10,
+    "version": 14000,
+    "arc": 177322,
+    "end": 177459,
+    "nativeKnown": true,
+    "nativeCircles": 123,
+    "history": {
+      "visited": 9,
+      "noFaceStates": 2,
+      "topologyFailures": 0,
+      "nativeBuildFailures": 0,
+      "replayClosureFailures": 0
+    },
+    "hits": [
+      {
+        "stage": "saved:0",
+        "matched": [
+          {
+            "edge": 148,
+            "loops": [
+              43,
+              154
+            ],
+            "owners": [
+              343
+            ],
+            "exactTrim": false,
+            "fullNative": true,
+            "centerErrorMetres": 0,
+            "radiusErrorMetres": 0,
+            "planeErrorMetres": 0,
+            "wrongCenterShift1um": false
+          }
+        ],
+        "fullCoverage": true,
+        "coveredRadians": 6.283185307179586,
+        "backupEndpointAngleRadians": null
+      },
+      {
+        "stage": 1072,
+        "matched": [
+          {
+            "edge": 148,
+            "loops": [
+              43,
+              154
+            ],
+            "owners": [
+              326
+            ],
+            "exactTrim": false,
+            "fullNative": true,
+            "centerErrorMetres": 0,
+            "radiusErrorMetres": 0,
+            "planeErrorMetres": 0,
+            "wrongCenterShift1um": false
+          }
+        ],
+        "fullCoverage": true,
+        "coveredRadians": 6.283185307179586,
+        "backupEndpointAngleRadians": null
+      },
+      {
+        "stage": 1073,
+        "matched": [
+          {
+            "edge": 148,
+            "loops": [
+              43,
+              154
+            ],
+            "owners": [
+              303
+            ],
+            "exactTrim": false,
+            "fullNative": true,
+            "centerErrorMetres": 0,
+            "radiusErrorMetres": 0,
+            "planeErrorMetres": 0,
+            "wrongCenterShift1um": false
+          }
+        ],
+        "fullCoverage": true,
+        "coveredRadians": 6.283185307179586,
+        "backupEndpointAngleRadians": null
+      },
+      {
+        "stage": 1078,
+        "matched": [
+          {
+            "edge": 148,
+            "loops": [
+              43,
+              154
+            ],
+            "owners": [
+              295
+            ],
+            "exactTrim": false,
+            "fullNative": true,
+            "centerErrorMetres": 0,
+            "radiusErrorMetres": 0,
+            "planeErrorMetres": 0,
+            "wrongCenterShift1um": false
+          }
+        ],
+        "fullCoverage": true,
+        "coveredRadians": 6.283185307179586,
+        "backupEndpointAngleRadians": null
+      },
+      {
+        "stage": 1159,
+        "matched": [
+          {
+            "edge": 148,
+            "loops": [
+              43,
+              154
+            ],
+            "owners": [
+              223
+            ],
+            "exactTrim": false,
+            "fullNative": true,
+            "centerErrorMetres": 0,
+            "radiusErrorMetres": 0,
+            "planeErrorMetres": 0,
+            "wrongCenterShift1um": false
+          }
+        ],
+        "fullCoverage": true,
+        "coveredRadians": 6.283185307179586,
+        "backupEndpointAngleRadians": null
+      },
+      {
+        "stage": 1166,
+        "matched": [
+          {
+            "edge": 148,
+            "loops": [
+              43,
+              154
+            ],
+            "owners": [
+              172
+            ],
+            "exactTrim": false,
+            "fullNative": true,
+            "centerErrorMetres": 0,
+            "radiusErrorMetres": 0,
+            "planeErrorMetres": 0,
+            "wrongCenterShift1um": false
+          }
+        ],
+        "fullCoverage": true,
+        "coveredRadians": 6.283185307179586,
+        "backupEndpointAngleRadians": null
+      },
+      {
+        "stage": 1215,
+        "matched": [
+          {
+            "edge": 148,
+            "loops": [
+              43,
+              154
+            ],
+            "owners": [
+              157
+            ],
+            "exactTrim": false,
+            "fullNative": true,
+            "centerErrorMetres": 0,
+            "radiusErrorMetres": 0,
+            "planeErrorMetres": 0,
+            "wrongCenterShift1um": false
+          }
+        ],
+        "fullCoverage": true,
+        "coveredRadians": 6.283185307179586,
+        "backupEndpointAngleRadians": null
+      },
+      {
+        "stage": 1222,
+        "matched": [
+          {
+            "edge": 148,
+            "loops": [
+              43,
+              154
+            ],
+            "owners": [
+              42
+            ],
+            "exactTrim": false,
+            "fullNative": true,
+            "centerErrorMetres": 0,
+            "radiusErrorMetres": 0,
+            "planeErrorMetres": 0,
+            "wrongCenterShift1um": false
+          }
+        ],
+        "fullCoverage": true,
+        "coveredRadians": 6.283185307179586,
+        "backupEndpointAngleRadians": null
+      }
+    ],
+    "radiusResidualMetres": 0,
+    "distinctEnds": false,
+    "fields": [
+      [
+        177322,
+        177347,
+        "arcClass"
+      ],
+      [
+        177347,
+        177349,
+        "pointClassTag"
+      ],
+      [
+        177349,
+        177373,
+        "pointMetres"
+      ],
+      [
+        177373,
+        177375,
+        "pointClassTag"
+      ],
+      [
+        177375,
+        177399,
+        "pointMetres"
+      ],
+      [
+        177399,
+        177401,
+        "nullNext"
+      ],
+      [
+        177401,
+        177405,
+        "pointWordUnknown"
+      ],
+      [
+        177405,
+        177406,
+        "pointLabel"
+      ],
+      [
+        177406,
+        177410,
+        "pointWordUnknown"
+      ],
+      [
+        177410,
+        177411,
+        "pointLabel"
+      ],
+      [
+        177411,
+        177413,
+        "pointClassTag"
+      ],
+      [
+        177413,
+        177437,
+        "pointMetres"
+      ],
+      [
+        177437,
+        177439,
+        "nullNext"
+      ],
+      [
+        177439,
+        177443,
+        "pointWordUnknown"
+      ],
+      [
+        177443,
+        177444,
+        "pointLabel"
+      ],
+      [
+        177444,
+        177451,
+        "arcTailUnknown"
+      ],
+      [
+        177451,
+        177459,
+        "arcLabel"
+      ]
+    ]
+  },
+  {
+    "file": "1e426b3d56707d51989f192fbff6cfda955144d760b24ff3b3996f101d1ee49a",
+    "stream": 9,
+    "version": 13000,
+    "arc": 22754,
+    "end": 22891,
+    "nativeKnown": true,
+    "nativeCircles": 179,
+    "history": {
+      "visited": 13,
+      "noFaceStates": 2,
+      "topologyFailures": 0,
+      "nativeBuildFailures": 0,
+      "replayClosureFailures": 0
+    },
+    "hits": [],
+    "radiusResidualMetres": 0,
+    "distinctEnds": false,
+    "fields": [
+      [
+        22754,
+        22779,
+        "arcClass"
+      ],
+      [
+        22779,
+        22781,
+        "pointClassTag"
+      ],
+      [
+        22781,
+        22805,
+        "pointMetres"
+      ],
+      [
+        22805,
+        22807,
+        "pointClassTag"
+      ],
+      [
+        22807,
+        22831,
+        "pointMetres"
+      ],
+      [
+        22831,
+        22833,
+        "nullNext"
+      ],
+      [
+        22833,
+        22837,
+        "pointWordUnknown"
+      ],
+      [
+        22837,
+        22838,
+        "pointLabel"
+      ],
+      [
+        22838,
+        22842,
+        "pointWordUnknown"
+      ],
+      [
+        22842,
+        22843,
+        "pointLabel"
+      ],
+      [
+        22843,
+        22845,
+        "pointClassTag"
+      ],
+      [
+        22845,
+        22869,
+        "pointMetres"
+      ],
+      [
+        22869,
+        22871,
+        "nullNext"
+      ],
+      [
+        22871,
+        22875,
+        "pointWordUnknown"
+      ],
+      [
+        22875,
+        22876,
+        "pointLabel"
+      ],
+      [
+        22876,
+        22883,
+        "arcTailUnknown"
+      ],
+      [
+        22883,
+        22891,
+        "arcLabel"
+      ]
+    ]
+  },
+  {
+    "file": "3fbf07f2245fce9782c99c6f9f47f0ba5aaa12ed08bd72da9e906c14997535ed",
+    "stream": 18,
+    "version": 13000,
+    "arc": 242868,
+    "end": 243005,
+    "nativeKnown": true,
+    "nativeCircles": 5836,
+    "history": {
+      "visited": 40,
+      "noFaceStates": 2,
+      "topologyFailures": 0,
+      "nativeBuildFailures": 0,
+      "replayClosureFailures": 0
+    },
+    "hits": [],
+    "radiusResidualMetres": 0,
+    "distinctEnds": false,
+    "fields": [
+      [
+        242868,
+        242893,
+        "arcClass"
+      ],
+      [
+        242893,
+        242895,
+        "pointClassTag"
+      ],
+      [
+        242895,
+        242919,
+        "pointMetres"
+      ],
+      [
+        242919,
+        242921,
+        "pointClassTag"
+      ],
+      [
+        242921,
+        242945,
+        "pointMetres"
+      ],
+      [
+        242945,
+        242947,
+        "nullNext"
+      ],
+      [
+        242947,
+        242951,
+        "pointWordUnknown"
+      ],
+      [
+        242951,
+        242952,
+        "pointLabel"
+      ],
+      [
+        242952,
+        242956,
+        "pointWordUnknown"
+      ],
+      [
+        242956,
+        242957,
+        "pointLabel"
+      ],
+      [
+        242957,
+        242959,
+        "pointClassTag"
+      ],
+      [
+        242959,
+        242983,
+        "pointMetres"
+      ],
+      [
+        242983,
+        242985,
+        "nullNext"
+      ],
+      [
+        242985,
+        242989,
+        "pointWordUnknown"
+      ],
+      [
+        242989,
+        242990,
+        "pointLabel"
+      ],
+      [
+        242990,
+        242997,
+        "arcTailUnknown"
+      ],
+      [
+        242997,
+        243005,
+        "arcLabel"
+      ]
+    ]
+  },
+  {
+    "file": "4986c76513cafea6dd1c845331d559e9130f77ef5977ca49a182c4771328adf3",
+    "stream": 9,
+    "version": 13000,
+    "arc": 32067,
+    "end": 32204,
+    "nativeKnown": true,
+    "nativeCircles": 108,
+    "history": {
+      "visited": 6,
+      "noFaceStates": 2,
+      "topologyFailures": 0,
+      "nativeBuildFailures": 0,
+      "replayClosureFailures": 0
+    },
+    "hits": [
+      {
+        "stage": 1329,
+        "matched": [
+          {
+            "edge": 153,
+            "loops": [
+              159,
+              48
+            ],
+            "owners": [
+              264
+            ],
+            "exactTrim": false,
+            "fullNative": true,
+            "centerErrorMetres": 0,
+            "radiusErrorMetres": 0,
+            "planeErrorMetres": 0,
+            "wrongCenterShift1um": false
+          }
+        ],
+        "fullCoverage": true,
+        "coveredRadians": 6.283185307179586,
+        "backupEndpointAngleRadians": null
+      },
+      {
+        "stage": 1330,
+        "matched": [
+          {
+            "edge": 153,
+            "loops": [
+              159,
+              48
+            ],
+            "owners": [
+              261
+            ],
+            "exactTrim": false,
+            "fullNative": true,
+            "centerErrorMetres": 0,
+            "radiusErrorMetres": 0,
+            "planeErrorMetres": 0,
+            "wrongCenterShift1um": false
+          }
+        ],
+        "fullCoverage": true,
+        "coveredRadians": 6.283185307179586,
+        "backupEndpointAngleRadians": null
+      },
+      {
+        "stage": 1626,
+        "matched": [
+          {
+            "edge": 153,
+            "loops": [
+              159,
+              48
+            ],
+            "owners": [
+              233
+            ],
+            "exactTrim": false,
+            "fullNative": true,
+            "centerErrorMetres": 0,
+            "radiusErrorMetres": 0,
+            "planeErrorMetres": 0,
+            "wrongCenterShift1um": false
+          }
+        ],
+        "fullCoverage": true,
+        "coveredRadians": 6.283185307179586,
+        "backupEndpointAngleRadians": null
+      },
+      {
+        "stage": 1697,
+        "matched": [
+          {
+            "edge": 153,
+            "loops": [
+              159,
+              48
+            ],
+            "owners": [
+              220
+            ],
+            "exactTrim": false,
+            "fullNative": true,
+            "centerErrorMetres": 0,
+            "radiusErrorMetres": 0,
+            "planeErrorMetres": 0,
+            "wrongCenterShift1um": false
+          }
+        ],
+        "fullCoverage": true,
+        "coveredRadians": 6.283185307179586,
+        "backupEndpointAngleRadians": null
+      }
+    ],
+    "radiusResidualMetres": 0,
+    "distinctEnds": false,
+    "fields": [
+      [
+        32067,
+        32092,
+        "arcClass"
+      ],
+      [
+        32092,
+        32094,
+        "pointClassTag"
+      ],
+      [
+        32094,
+        32118,
+        "pointMetres"
+      ],
+      [
+        32118,
+        32120,
+        "pointClassTag"
+      ],
+      [
+        32120,
+        32144,
+        "pointMetres"
+      ],
+      [
+        32144,
+        32146,
+        "nullNext"
+      ],
+      [
+        32146,
+        32150,
+        "pointWordUnknown"
+      ],
+      [
+        32150,
+        32151,
+        "pointLabel"
+      ],
+      [
+        32151,
+        32155,
+        "pointWordUnknown"
+      ],
+      [
+        32155,
+        32156,
+        "pointLabel"
+      ],
+      [
+        32156,
+        32158,
+        "pointClassTag"
+      ],
+      [
+        32158,
+        32182,
+        "pointMetres"
+      ],
+      [
+        32182,
+        32184,
+        "nullNext"
+      ],
+      [
+        32184,
+        32188,
+        "pointWordUnknown"
+      ],
+      [
+        32188,
+        32189,
+        "pointLabel"
+      ],
+      [
+        32189,
+        32196,
+        "arcTailUnknown"
+      ],
+      [
+        32196,
+        32204,
+        "arcLabel"
+      ]
+    ]
+  },
+  {
+    "file": "ea51ae3447dd889973581e5438b48821702df33de84e7600d016f7a4e30e6f31",
+    "stream": 8,
+    "version": 13000,
+    "arc": 76995,
+    "end": 77132,
+    "nativeKnown": true,
+    "nativeCircles": 82,
+    "history": {
+      "visited": 7,
+      "noFaceStates": 2,
+      "topologyFailures": 0,
+      "nativeBuildFailures": 0,
+      "replayClosureFailures": 0
+    },
+    "hits": [],
+    "radiusResidualMetres": 0,
+    "distinctEnds": true,
+    "fields": [
+      [
+        76995,
+        77020,
+        "arcClass"
+      ],
+      [
+        77020,
+        77022,
+        "pointClassTag"
+      ],
+      [
+        77022,
+        77046,
+        "pointMetres"
+      ],
+      [
+        77046,
+        77048,
+        "pointClassTag"
+      ],
+      [
+        77048,
+        77072,
+        "pointMetres"
+      ],
+      [
+        77072,
+        77074,
+        "nullNext"
+      ],
+      [
+        77074,
+        77078,
+        "pointWordUnknown"
+      ],
+      [
+        77078,
+        77079,
+        "pointLabel"
+      ],
+      [
+        77079,
+        77083,
+        "pointWordUnknown"
+      ],
+      [
+        77083,
+        77084,
+        "pointLabel"
+      ],
+      [
+        77084,
+        77086,
+        "pointClassTag"
+      ],
+      [
+        77086,
+        77110,
+        "pointMetres"
+      ],
+      [
+        77110,
+        77112,
+        "nullNext"
+      ],
+      [
+        77112,
+        77116,
+        "pointWordUnknown"
+      ],
+      [
+        77116,
+        77117,
+        "pointLabel"
+      ],
+      [
+        77117,
+        77124,
+        "arcTailUnknown"
+      ],
+      [
+        77124,
+        77132,
+        "arcLabel"
+      ]
+    ]
+  }
+]

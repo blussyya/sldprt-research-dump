@@ -1,0 +1,66 @@
+{
+  "byLabel": {
+    "arcBackup.arcClass": 175,
+    "arcBackup.arcLabel": 184,
+    "arcBackup.arcTailUnknown": 39,
+    "arcBackup.nullNext": 28,
+    "arcBackup.pointClassTag": 42,
+    "arcBackup.pointLabel": 21,
+    "arcBackup.pointMetres": 504,
+    "arcBackup.pointWordUnknown": 84
+  },
+  "conflicts": {
+    "894": {
+      "componentBody.markerFF16": 16,
+      "componentBody.markerU16": 12,
+      "externalCache.arcWordsUnknown": 168,
+      "externalCache.centreXYZ": 336,
+      "externalCache.embeddedClassTag": 56,
+      "externalCache.endXYZ": 336,
+      "externalCache.startXYZ": 336,
+      "externalCache.zeroWordsUnknown": 196,
+      "topologyComponent.bodyUnknown": 66,
+      "topologyComponent.innerTag": 12,
+      "topologyComponent.tailByteUnknown": 1,
+      "topologyReference.doubleSentinel": 16,
+      "topologyReference.namingFeatureTag": 2,
+      "topologyReference.namingShortTag": 2,
+      "topologyReference.namingZeroContext": 2,
+      "topologyReference.notNativeIdUnknown": 4,
+      "topologyReference.prefixFlagsUnknown": 4,
+      "topologyReference.prefixVariant": 4,
+      "topologyReference.prefixWordsUnknown": 8,
+      "topologyReference.shortTag": 2,
+      "topologyReference.zeroWordUnknown": 2
+    }
+  },
+  "deltaSHA256": "639ad9dd8110c18b706512341e0bfd2775a2d5f59b620e36d581806a95518757",
+  "expandedExplicitUnknown": 179266,
+  "extractedExplicitUnknown": 12945995,
+  "newExtractedBytes": 1077,
+  "refinedByLabel": {
+    "arcBackup.arcClass": 450,
+    "arcBackup.arcLabel": 266,
+    "arcBackup.arcTailUnknown": 28,
+    "arcBackup.nullNext": 16,
+    "arcBackup.pointClassTag": 52,
+    "arcBackup.pointLabel": 12,
+    "arcBackup.pointMetres": 288,
+    "arcBackup.pointWordUnknown": 48
+  },
+  "refinedExtractedBytes": 1160,
+  "remainingBytes": {
+    "expanded": 13994,
+    "extracted": 12775067
+  },
+  "remainingCMgr": 634859,
+  "remainingDisplayLists": 763357,
+  "remainingDownstreamIdData": 0,
+  "remainingExpanded": {
+    "DisplayLists__ZLB": 5338,
+    "DisplayLists__Zip": 410,
+    "VisualStates__ZLB": 8246
+  },
+  "remainingResolvedFeatures": 6121195,
+  "remainingVisualStates": 641423
+}
