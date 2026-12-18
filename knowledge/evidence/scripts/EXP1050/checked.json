@@ -1,0 +1,188 @@
+[
+ {
+  "file": "3a1007ea37bc19bec8a2398b83db204bc36db0c1687fba264160e898335c1ab2",
+  "code": 1500,
+  "read": "no body"
+ },
+ {
+  "file": "77b81e1ca94b266e4c977bb3ec8fbb9cac294f394ff9d5a2b2b208fb401e0f1a",
+  "code": 1950,
+  "read": "body (PKWARE implode)",
+  "nativeFaces": 189,
+  "nativeQuads": 0,
+  "savedFaces": 189,
+  "rows": []
+ },
+ {
+  "file": "ab35db15d337f808f9ce9ee8fc72cc243c2fb2d78d033cf8514ef96e0f65d399",
+  "code": 629,
+  "read": "body (bare binary)",
+  "nativeFaces": 14,
+  "nativeQuads": 11,
+  "savedFaces": 14,
+  "rows": [
+   {
+    "face": 249,
+    "errorMetres": 6.674406273984574e-9,
+    "exact": true,
+    "tuple": [
+     2,
+     3,
+     1,
+     1,
+     3,
+     0
+    ],
+    "exactTemplate": true,
+    "diagonal13": true,
+    "measuredRotation": [
+     0
+    ]
+   },
+   {
+    "face": 68,
+    "errorMetres": 6.8285699343702425e-9,
+    "exact": true,
+    "tuple": [
+     2,
+     3,
+     1,
+     1,
+     3,
+     0
+    ],
+    "exactTemplate": true,
+    "diagonal13": true,
+    "measuredRotation": [
+     0
+    ]
+   },
+   {
+    "face": 31,
+    "errorMetres": 8.554875972930668e-9,
+    "exact": true,
+    "tuple": [
+     2,
+     3,
+     1,
+     1,
+     3,
+     0
+    ],
+    "exactTemplate": true,
+    "diagonal13": true,
+    "measuredRotation": [
+     0
+    ]
+   },
+   {
+    "face": 49,
+    "errorMetres": 6.136673859514369e-9,
+    "exact": true,
+    "tuple": [
+     2,
+     3,
+     1,
+     1,
+     3,
+     0
+    ],
+    "exactTemplate": true,
+    "diagonal13": true,
+    "measuredRotation": [
+     0
+    ]
+   },
+   {
+    "face": 152,
+    "errorMetres": 1.333320878279363e-8,
+    "exact": true,
+    "tuple": [
+     1,
+     2,
+     0,
+     0,
+     2,
+     3
+    ],
+    "exactTemplate": false,
+    "diagonal13": false,
+    "measuredRotation": [
+     3
+    ]
+   },
+   {
+    "face": 158,
+    "errorMetres": 1.3490283632171577e-8,
+    "exact": true,
+    "tuple": [
+     2,
+     3,
+     1,
+     1,
+     3,
+     0
+    ],
+    "exactTemplate": true,
+    "diagonal13": true,
+    "measuredRotation": [
+     0
+    ]
+   },
+   {
+    "face": 161,
+    "errorMetres": 1.3490283632171577e-8,
+    "exact": true,
+    "tuple": [
+     0,
+     1,
+     3,
+     3,
+     1,
+     2
+    ],
+    "exactTemplate": false,
+    "diagonal13": true,
+    "measuredRotation": [
+     2
+    ]
+   },
+   {
+    "face": 359,
+    "errorMetres": 6.31499884035416e-9,
+    "exact": true,
+    "tuple": [
+     1,
+     2,
+     0,
+     0,
+     2,
+     3
+    ],
+    "exactTemplate": false,
+    "diagonal13": false,
+    "measuredRotation": [
+     3
+    ]
+   },
+   {
+    "face": 365,
+    "errorMetres": 1.3490283632171577e-8,
+    "exact": true,
+    "tuple": [
+     3,
+     0,
+     2,
+     2,
+     0,
+     1
+    ],
+    "exactTemplate": false,
+    "diagonal13": false,
+    "measuredRotation": [
+     1
+    ]
+   }
+  ]
+ }
+]
