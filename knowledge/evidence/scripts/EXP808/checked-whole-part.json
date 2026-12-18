@@ -1,0 +1,48 @@
+{
+  "earlierBaseFaces": 6,
+  "finalCapFaces": 2,
+  "finalOuterSides": 4,
+  "finalHoleSides": 1698,
+  "finalFaces": 1704,
+  "capLoops": 568,
+  "maxVertexMetres": 3.1031676915590914e-17,
+  "baseEarlier": {
+    "ids": [
+      43,
+      1,
+      83,
+      81,
+      79,
+      85
+    ],
+    "outerLoops": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "max": 0
+  },
+  "baseFinal": {
+    "ids": [
+      45281,
+      45309,
+      83,
+      81,
+      79,
+      85
+    ],
+    "outerLoops": [
+      141,
+      141,
+      0,
+      0,
+      0,
+      0
+    ],
+    "max": 0
+  },
+  "baseControlsRejected": 3
+}
