@@ -1,0 +1,268 @@
+[
+  {
+    "file": "636b653d020890e544423e36604f432298235b56415ade5a3f1a0cef02f5f71e",
+    "stream": 8,
+    "sketch": 119,
+    "owner": 131,
+    "support": 49593,
+    "compressed": 1106,
+    "expanded": 2138,
+    "poseOffsets": [
+      51812,
+      52461
+    ],
+    "referencePoints": 54564,
+    "stockOffsets": [
+      54930,
+      54954,
+      55092,
+      55116
+    ],
+    "stock": 0.0012192,
+    "d2At": 56105,
+    "d2": 0.00254,
+    "mode": 0,
+    "direction": 0,
+    "endAt": 54003,
+    "fields": [
+      [
+        54564,
+        54588,
+        "outerReferenceMetres"
+      ],
+      [
+        54588,
+        54612,
+        "innerReferenceMetres"
+      ],
+      [
+        54930,
+        54938,
+        "signedStockThicknessMetres"
+      ],
+      [
+        54954,
+        54962,
+        "signedStockThicknessMetres"
+      ],
+      [
+        55092,
+        55100,
+        "signedStockThicknessMetres"
+      ],
+      [
+        55116,
+        55124,
+        "signedStockThicknessMetres"
+      ]
+    ],
+    "dimensionLabels": [
+      [
+        "D2",
+        1
+      ],
+      [
+        "D3",
+        1
+      ]
+    ],
+    "earlier": 650,
+    "later": 649,
+    "capPair": [
+      133,
+      129
+    ],
+    "supportError": 0,
+    "outerRetention": 0,
+    "innerRetention": 0,
+    "referenceErrors": [
+      0,
+      0
+    ],
+    "sheetThickness": 0.0012192000000000001,
+    "d2ThicknessMismatch": 0.0013208000000000002,
+    "bores": [
+      {
+        "face": 612,
+        "diameter": 0.004220000000000002,
+        "rims": [
+          {
+            "edge": 606,
+            "cap": 129,
+            "levelError": 2.168404344971009e-19,
+            "referenceAxialSeparation": 0.254,
+            "referenceTransverseError": 0,
+            "centrePredictionError": 2.0816681711721685e-17,
+            "metricUnitsControl": 0.024399999999999998
+          },
+          {
+            "edge": 609,
+            "cap": 133,
+            "levelError": 0,
+            "referenceAxialSeparation": 0.254,
+            "referenceTransverseError": 0,
+            "centrePredictionError": 2.0816681711721685e-17,
+            "metricUnitsControl": 0.024399999999999998
+          }
+        ]
+      },
+      {
+        "face": 658,
+        "diameter": 0.004220000000000055,
+        "rims": [
+          {
+            "edge": 652,
+            "cap": 129,
+            "levelError": 2.168404344971009e-19,
+            "referenceAxialSeparation": 0.025399999999999978,
+            "referenceTransverseError": 0,
+            "centrePredictionError": 0,
+            "metricUnitsControl": 0.024399999999999977
+          },
+          {
+            "edge": 655,
+            "cap": 133,
+            "levelError": 0,
+            "referenceAxialSeparation": 0.025399999999999978,
+            "referenceTransverseError": 0,
+            "centrePredictionError": 0,
+            "metricUnitsControl": 0.024399999999999977
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "file": "636b653d020890e544423e36604f432298235b56415ade5a3f1a0cef02f5f71e",
+    "stream": 8,
+    "sketch": 133,
+    "owner": 148,
+    "support": 57444,
+    "compressed": 1170,
+    "expanded": 2138,
+    "poseOffsets": [
+      60297,
+      60934
+    ],
+    "referencePoints": 63012,
+    "stockOffsets": [
+      63306,
+      63330,
+      63468,
+      63492
+    ],
+    "stock": 0.0012192,
+    "d2At": 64481,
+    "d2": 0.00254,
+    "mode": 0,
+    "direction": 0,
+    "endAt": 62451,
+    "fields": [
+      [
+        63012,
+        63036,
+        "outerReferenceMetres"
+      ],
+      [
+        63036,
+        63060,
+        "innerReferenceMetres"
+      ],
+      [
+        63306,
+        63314,
+        "signedStockThicknessMetres"
+      ],
+      [
+        63330,
+        63338,
+        "signedStockThicknessMetres"
+      ],
+      [
+        63468,
+        63476,
+        "signedStockThicknessMetres"
+      ],
+      [
+        63492,
+        63500,
+        "signedStockThicknessMetres"
+      ]
+    ],
+    "dimensionLabels": [
+      [
+        "D2",
+        1
+      ],
+      [
+        "D3",
+        1
+      ]
+    ],
+    "earlier": 649,
+    "later": "final",
+    "capPair": [
+      513,
+      517
+    ],
+    "supportError": 0,
+    "outerRetention": 0,
+    "innerRetention": 0,
+    "referenceErrors": [
+      0,
+      0
+    ],
+    "sheetThickness": 0.0012192000000000001,
+    "d2ThicknessMismatch": 0.0013208000000000002,
+    "bores": [
+      {
+        "face": 725,
+        "diameter": 0.0042200000000000544,
+        "rims": [
+          {
+            "edge": 719,
+            "cap": 517,
+            "levelError": 2.168404344971009e-19,
+            "referenceAxialSeparation": 0.025399999999999978,
+            "referenceTransverseError": 3.469446951953614e-18,
+            "centrePredictionError": 3.469446951953614e-18,
+            "metricUnitsControl": 0.024399999999999977
+          },
+          {
+            "edge": 722,
+            "cap": 513,
+            "levelError": 0,
+            "referenceAxialSeparation": 0.025399999999999978,
+            "referenceTransverseError": 3.469446951953614e-18,
+            "centrePredictionError": 3.469446951953614e-18,
+            "metricUnitsControl": 0.024399999999999977
+          }
+        ]
+      },
+      {
+        "face": 771,
+        "diameter": 0.0042200000000000085,
+        "rims": [
+          {
+            "edge": 765,
+            "cap": 517,
+            "levelError": 2.168404344971009e-19,
+            "referenceAxialSeparation": 0.254,
+            "referenceTransverseError": 3.2959746043559335e-17,
+            "centrePredictionError": 3.8983061664562125e-17,
+            "metricUnitsControl": 0.024399999999999998
+          },
+          {
+            "edge": 768,
+            "cap": 513,
+            "levelError": 0,
+            "referenceAxialSeparation": 0.254,
+            "referenceTransverseError": 3.2959746043559335e-17,
+            "centrePredictionError": 3.8983061664562125e-17,
+            "metricUnitsControl": 0.024399999999999998
+          }
+        ]
+      }
+    ]
+  }
+]
