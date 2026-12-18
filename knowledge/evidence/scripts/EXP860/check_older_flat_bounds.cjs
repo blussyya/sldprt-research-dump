@@ -124,7 +124,8 @@ for(const row of archive.rows.filter(q=>cases[q.file.slice(0,8)])){
   if(!check.keep.includes(id))return;
   assert.deepEqual(topology(parsed).errors,[]);
   const M=build(parsed);
-  const developed=mode==='86514282'&&id===16022?unfoldTray(M,row.boxes):undefined;
+  const trayWanted = id===16022 || (process.env.TRAY_FINAL==='1' && id==='final:0');
+  const developed=mode==='86514282'&&trayWanted?unfoldTray(M,row.boxes):undefined;
   st.push({id,box:dimensions(M,row.boxes,mode),developed});
  }
  for(const [j,s] of parts.entries()){

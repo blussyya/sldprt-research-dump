@@ -1,0 +1,171 @@
+{
+  "toleranceMetres": 1e-09,
+  "boxes": [
+    {
+      "file": "636b653d020890e544423e36604f432298235b56415ade5a3f1a0cef02f5f71e",
+      "stream": 8,
+      "byte": 79955,
+      "atom": 102,
+      "owner": 80,
+      "nativeState": 657,
+      "body": 2,
+      "case": "bracket",
+      "controls": {
+        "unshifted": {
+          "metres": 0.017157924443358452,
+          "transverseMetres": 0,
+          "otherEndMetres": 6.938893903907228e-18
+        },
+        "shifted": {
+          "metres": 0.01995192444335845,
+          "transverseMetres": 0,
+          "otherEndMetres": 6.938893903907228e-18
+        }
+      }
+    },
+    {
+      "file": "636b653d020890e544423e36604f432298235b56415ade5a3f1a0cef02f5f71e",
+      "stream": 8,
+      "byte": 94971,
+      "atom": 103,
+      "owner": 131,
+      "nativeState": 649,
+      "body": 2,
+      "case": "bracket",
+      "controls": {
+        "unshifted": {
+          "metres": 0.002794000000000005,
+          "transverseMetres": 0,
+          "otherEndMetres": 6.938893903907228e-18
+        },
+        "shifted": {
+          "metres": 0,
+          "transverseMetres": 0,
+          "otherEndMetres": 6.938893903907228e-18
+        }
+      }
+    },
+    {
+      "file": "636b653d020890e544423e36604f432298235b56415ade5a3f1a0cef02f5f71e",
+      "stream": 8,
+      "byte": 109940,
+      "atom": 104,
+      "owner": 148,
+      "nativeState": "final:0",
+      "body": 2,
+      "case": "bracket",
+      "controls": {
+        "unshifted": {
+          "metres": 0.002793999999999984,
+          "transverseMetres": 0,
+          "otherEndMetres": 6.938893903907228e-18
+        },
+        "shifted": {
+          "metres": 6.938893903907228e-18,
+          "transverseMetres": 0,
+          "otherEndMetres": 6.938893903907228e-18
+        }
+      }
+    },
+    {
+      "file": "636b653d020890e544423e36604f432298235b56415ade5a3f1a0cef02f5f71e",
+      "stream": 8,
+      "byte": 125211,
+      "atom": 105,
+      "owner": 163,
+      "nativeState": 650,
+      "body": 2,
+      "case": "bracket",
+      "controls": {
+        "unshifted": {
+          "metres": 0.002793999999999984,
+          "transverseMetres": 0,
+          "otherEndMetres": 6.938893903907228e-18
+        },
+        "shifted": {
+          "metres": 6.938893903907228e-18,
+          "transverseMetres": 0,
+          "otherEndMetres": 6.938893903907228e-18
+        }
+      }
+    },
+    {
+      "file": "865142829c7d91aa85f65771d2a6e60dad4f58d0093422cb56c94ce6c8959c89",
+      "stream": 9,
+      "byte": 477349,
+      "atom": 101,
+      "owner": 44,
+      "nativeState": 16112,
+      "body": 2,
+      "case": "tray plain stock",
+      "smallestDimensionDifferenceMetres": 0.5
+    },
+    {
+      "file": "865142829c7d91aa85f65771d2a6e60dad4f58d0093422cb56c94ce6c8959c89",
+      "stream": 9,
+      "byte": 493109,
+      "atom": 102,
+      "owner": 57,
+      "nativeState": 16022,
+      "body": 2,
+      "case": "tray quarter bends",
+      "control": {
+        "metres": 3.3306690738754696e-16,
+        "outerRadiusMetres": 0.0007853981633978435,
+        "bendFaces": [
+          625,
+          795,
+          965,
+          1135
+        ]
+      }
+    },
+    {
+      "file": "865142829c7d91aa85f65771d2a6e60dad4f58d0093422cb56c94ce6c8959c89",
+      "stream": 9,
+      "byte": 510161,
+      "atom": 426,
+      "owner": 3675,
+      "nativeState": "final:0",
+      "body": 2,
+      "case": "tray quarter bends",
+      "control": {
+        "metres": 2.220446049250313e-16,
+        "outerRadiusMetres": 0.0007853981633977325,
+        "bendFaces": [
+          4456,
+          6338,
+          8310,
+          8654
+        ]
+      }
+    },
+    {
+      "file": "f6facc431957bab228dcf6dfdde788fc900fb3c09e8371ee3df4cb0046cffc26",
+      "stream": 9,
+      "byte": 96855,
+      "atom": 103,
+      "owner": 118,
+      "nativeState": null,
+      "case": "no native atom and owner match"
+    },
+    {
+      "file": "f6facc431957bab228dcf6dfdde788fc900fb3c09e8371ee3df4cb0046cffc26",
+      "stream": 9,
+      "byte": 109886,
+      "atom": 104,
+      "owner": 128,
+      "nativeState": null,
+      "case": "no native atom and owner match"
+    },
+    {
+      "file": "f6facc431957bab228dcf6dfdde788fc900fb3c09e8371ee3df4cb0046cffc26",
+      "stream": 9,
+      "byte": 122891,
+      "atom": 105,
+      "owner": 130,
+      "nativeState": null,
+      "case": "no native atom and owner match"
+    }
+  ]
+}
