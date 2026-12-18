@@ -1,0 +1,167 @@
+[
+  {
+    "file": "16cf9b74260683cdabc2bf8ac30d22af22979e935e011ea833aa58fb04d7d53d",
+    "stream": 9,
+    "version": 16000,
+    "atom": 109,
+    "owner": 251,
+    "template": 258,
+    "factor": 0.125,
+    "factorAt": 365745,
+    "radiusMetres": 0.0007366,
+    "radiusAt": 363767,
+    "earlierWidthMetres": [
+      0.14999998416963273,
+      0.09999999997477588
+    ],
+    "widthMetres": [
+      0.21806656099917748,
+      0.09999999995760664
+    ],
+    "box": 377754,
+    "earlier": {
+      "state": 5645,
+      "body": 2,
+      "atom": 108,
+      "owner": 229
+    },
+    "later": {
+      "state": 3082,
+      "body": 2,
+      "atom": 109,
+      "owner": 251
+    },
+    "tip": 3292,
+    "axis": [
+      3202,
+      3198
+    ],
+    "arcs": [
+      3170,
+      3172
+    ],
+    "nativeThicknessMetres": 0.001,
+    "nativeEarlierWidths": [
+      0.10000000000000002,
+      0.1344818792991334
+    ],
+    "arcRadians": 1.570796326794893,
+    "nativeStraightMetres": 0.0482634,
+    "nativeTipHeightMetres": 0.049,
+    "nativeExtensionMetres": 0.049616798115166484,
+    "baselineErrorMetres": 0.033967883584877595,
+    "halfErrorMetres": 0.03337883496232952,
+    "shiftedFactorErrorMetres": 0.03396631278855078,
+    "earlierArchivedWidthControlMetres": 0.01844977871437828
+  },
+  {
+    "file": "49282cec8e82a23a192753383a33305a38394c2ba287308b704bff145d510687",
+    "stream": 9,
+    "version": 16000,
+    "atom": 102,
+    "owner": 101,
+    "template": 108,
+    "factor": 0.125,
+    "factorAt": 437476,
+    "radiusMetres": 0.0007366,
+    "radiusAt": 435604,
+    "earlierWidthMetres": [
+      0.25,
+      0.15
+    ],
+    "widthMetres": [
+      0.2992149728855912,
+      0.15
+    ],
+    "box": 444913,
+    "earlier": {
+      "state": 9123,
+      "body": 2,
+      "atom": 101,
+      "owner": 94
+    },
+    "later": {
+      "state": 9667,
+      "body": 2,
+      "atom": 102,
+      "owner": 101
+    },
+    "tip": 11816,
+    "axis": [
+      11726,
+      11722
+    ],
+    "arcs": [
+      11694,
+      11696
+    ],
+    "nativeThicknessMetres": 0.0015,
+    "nativeEarlierWidths": [
+      0.15,
+      0.25
+    ],
+    "arcRadians": 1.570796326794893,
+    "nativeStraightMetres": 0.04776339999999999,
+    "nativeTipHeightMetres": 0.0485,
+    "nativeExtensionMetres": 0.04921497288559116,
+    "baselineErrorMetres": 0,
+    "halfErrorMetres": 0.0008835729338221299,
+    "shiftedFactorErrorMetres": 0.0000023561944901828724,
+    "earlierArchivedWidthControlMetres": 0
+  },
+  {
+    "file": "f6e650c0b0095c9bb970a14994f165995ddf53db356f714aff9fe4a361cf92ba",
+    "stream": 9,
+    "version": 16000,
+    "atom": 102,
+    "owner": 70,
+    "template": 77,
+    "factor": 0.125,
+    "factorAt": 227595,
+    "radiusMetres": 0.0007366,
+    "radiusAt": 225723,
+    "earlierWidthMetres": [
+      0.14,
+      0.06
+    ],
+    "widthMetres": [
+      0.14,
+      0.11881314765601587
+    ],
+    "box": 235032,
+    "earlier": {
+      "state": 1679,
+      "body": 2,
+      "atom": 101,
+      "owner": 55
+    },
+    "later": {
+      "state": 1773,
+      "body": 2,
+      "atom": 102,
+      "owner": 70
+    },
+    "tip": 308,
+    "axis": [
+      218,
+      214
+    ],
+    "arcs": [
+      186,
+      188
+    ],
+    "nativeThicknessMetres": 0.002,
+    "nativeEarlierWidths": [
+      0.060000000000000005,
+      0.14
+    ],
+    "arcRadians": 1.5707963267948972,
+    "nativeStraightMetres": 0.0572634,
+    "nativeTipHeightMetres": 0.058,
+    "nativeExtensionMetres": 0.05881314765601584,
+    "baselineErrorMetres": 2.7755575615628914e-17,
+    "halfErrorMetres": 0.0011780972450961408,
+    "shiftedFactorErrorMetres": 0.0000031415926535632854,
+    "earlierArchivedWidthControlMetres": 4.163336342344337e-17
+  }
+]
