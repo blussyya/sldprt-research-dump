@@ -1,0 +1,750 @@
+{
+ "tests": {
+  "shared": {
+   "n": 12,
+   "halfFits": 7,
+   "commonRatio": false,
+   "greatestLower": 0.48078704906026143,
+   "leastUpper": 0.44458511420093433
+  },
+  "free": {
+   "n": 12,
+   "halfFits": 6,
+   "commonRatio": false,
+   "greatestLower": 0.486251936461266,
+   "leastUpper": 0.4106750525176634
+  },
+  "major": {
+   "n": 12,
+   "halfFits": 4,
+   "commonRatio": false,
+   "greatestLower": 0.6392669572293109,
+   "leastUpper": 0.4106750525176634
+  },
+  "fullOuter": {
+   "n": 12,
+   "halfFits": 9,
+   "commonRatio": false,
+   "greatestLower": 0.8219146592948283,
+   "leastUpper": 0.513038826879646
+  }
+ },
+ "stamps": [
+  {
+   "file": "0314b4842cb6cf7cc0a136643605b297d2e75a1c68b05987b17a92738ae1de89",
+   "code": 9000,
+   "edges": 1,
+   "twoGrids": false,
+   "model": 222,
+   "display": 222,
+   "difference": 0
+  },
+  {
+   "file": "07f8b1f55d6adba7c76901bc1655f2d04e14509ffc2d82426c3ce28af67f7db5",
+   "code": 11000,
+   "edges": 2,
+   "twoGrids": false,
+   "model": 152,
+   "display": 152,
+   "difference": 0
+  },
+  {
+   "file": "15567d515daf8dd607c50ab8f982fc865aa6baa63901e524b3c447aaf38f039a",
+   "code": 11000,
+   "edges": 2,
+   "twoGrids": false,
+   "model": 133,
+   "display": 133,
+   "difference": 0
+  },
+  {
+   "file": "2247fb9f124b7eb63738f6bd69075c708a2024381613c8585b6dbe98cb19541b",
+   "code": 9000,
+   "edges": 4,
+   "twoGrids": false,
+   "model": 409,
+   "display": 409,
+   "difference": 0
+  },
+  {
+   "file": "254343d5dd60b6cb43d624a83ec32757987c292004a0e140f3a7ef57a300bef5",
+   "code": 11000,
+   "edges": 2,
+   "twoGrids": false,
+   "model": 162,
+   "display": 162,
+   "difference": 0
+  },
+  {
+   "file": "2f0a03a8381515f417c6cf36ecd7437649a3847b4dabd3767d2109402c607617",
+   "code": 11000,
+   "edges": 2,
+   "twoGrids": false,
+   "model": 150,
+   "display": 150,
+   "difference": 0
+  },
+  {
+   "file": "316fc38abe46fb08505dd526f4ae45a9c24b6736640cff9bea7b0590cc0dbc98",
+   "code": 19000,
+   "edges": 2,
+   "twoGrids": false,
+   "model": 119,
+   "display": 119,
+   "difference": 0
+  },
+  {
+   "file": "361e7dbb361940df21ce36debc9f13698d224fdfc3bc3a9537efa48a0c45643e",
+   "code": 11000,
+   "edges": 1,
+   "twoGrids": false,
+   "model": 2346,
+   "display": 2346,
+   "difference": 0
+  },
+  {
+   "file": "3d3b65c2a54be0301af216f11f55ca7d538cf4f714c1619ef2918cc9e2dafab2",
+   "code": 11000,
+   "edges": 1,
+   "twoGrids": false,
+   "model": 873,
+   "display": 873,
+   "difference": 0
+  },
+  {
+   "file": "4109849b23150cc716df64110e1571675077381ce535a367c71827aa5bcdaf6d",
+   "code": 15000,
+   "edges": 2,
+   "twoGrids": false,
+   "model": 128,
+   "display": 128,
+   "difference": 0
+  },
+  {
+   "file": "4405154dd2b44d753489e5d1cde21e95429af560314e3c508994ce7bf1f7f3cc",
+   "code": 11000,
+   "edges": 2,
+   "twoGrids": false,
+   "model": 202,
+   "display": 202,
+   "difference": 0
+  },
+  {
+   "file": "4febfc67e253ddebc76f55cc612e7f58b17f399e3373b253c75d517c3bec0bb3",
+   "code": 17000,
+   "edges": 2,
+   "twoGrids": false,
+   "model": 201,
+   "display": 201,
+   "difference": 0
+  },
+  {
+   "file": "50af90196a9f5329af5a1a5afaf7c13ec3d78a9dca1f20dfeabbc65ec05a36da",
+   "code": 18000,
+   "edges": 28,
+   "twoGrids": false,
+   "model": 1827,
+   "display": 1827,
+   "difference": 0
+  },
+  {
+   "file": "6612f7bc9b2b15373789afe8032a153d84af7d619dbeb984c3a75cb360456bd3",
+   "code": 11000,
+   "edges": 6,
+   "twoGrids": false,
+   "model": 1637,
+   "display": 1637,
+   "difference": 0
+  },
+  {
+   "file": "678a73af7c6eca8b5e6df60905a96f437bd5d1f85a2eed19277332c25629bb8c",
+   "code": 16000,
+   "edges": 1,
+   "twoGrids": false,
+   "model": 985,
+   "display": 985,
+   "difference": 0
+  },
+  {
+   "file": "696d56a5ff27e978475e4caf2941cd32d381d7a513400a82d57841aeeaccac33",
+   "code": 19000,
+   "edges": 1,
+   "twoGrids": true,
+   "model": 107,
+   "display": 107,
+   "difference": 0
+  },
+  {
+   "file": "72454b269924d6361d3b88a1e7f4ce217751abdf5e413580ac62d23392897711",
+   "code": 17000,
+   "edges": 1,
+   "twoGrids": false,
+   "model": 310,
+   "display": 310,
+   "difference": 0
+  },
+  {
+   "file": "93740db9b992c452a7c0c3a51fcaf03e1c0e14670ddb86b033c2ec74453dd268",
+   "code": 4400,
+   "edges": 1,
+   "twoGrids": false,
+   "model": 175,
+   "display": 175,
+   "difference": 0
+  },
+  {
+   "file": "b2928e16b72dd92f085e5d3cb83c101777acf075d2abf1b268563fdd564c14fc",
+   "code": 13000,
+   "edges": 1,
+   "twoGrids": false,
+   "model": 284,
+   "display": 284,
+   "difference": 0
+  },
+  {
+   "file": "c8a83ed6c000378a72f03ea4f0e36278348a0681a8ce205af936e7310cdcda37",
+   "code": 15000,
+   "edges": 1,
+   "twoGrids": false,
+   "model": 108,
+   "display": 108,
+   "difference": 0
+  },
+  {
+   "file": "cb6390ce356c8fee2a8ad3ada9aa171a72d9a7f900b5b389f949ee14304a7370",
+   "code": 7000,
+   "edges": 1,
+   "twoGrids": false,
+   "model": 376,
+   "display": 376,
+   "difference": 0
+  },
+  {
+   "file": "cf0cd62d3c2b4a5d091d14852b853461ee633d6568889901a95162db75443605",
+   "code": 11000,
+   "edges": 4,
+   "twoGrids": false,
+   "model": 296,
+   "display": 296,
+   "difference": 0
+  },
+  {
+   "file": "db1382ed66e5158610335dd323a6e288652ef1ac2aaeb56a8217ad59e4a2d7a5",
+   "code": 19000,
+   "edges": 2,
+   "twoGrids": false,
+   "model": 128,
+   "display": 128,
+   "difference": 0
+  },
+  {
+   "file": "e8c40c254961e44033be768c1ba407634bafe0285544427793ebe09b8a6e3bac",
+   "code": 12000,
+   "edges": 2,
+   "twoGrids": false,
+   "model": 261,
+   "display": 261,
+   "difference": 0
+  },
+  {
+   "file": "f3a60520744b061f614cd48278c8bb8372b8382994ec1095a1008feb623167fa",
+   "code": 10000,
+   "edges": 2,
+   "twoGrids": false,
+   "model": 209,
+   "display": 209,
+   "difference": 0
+  },
+  {
+   "file": "f82fa0aad91639b54bdab058aecc3f9576d0ae4634356f16395d7d998e1dc772",
+   "code": 11000,
+   "edges": 1,
+   "twoGrids": false,
+   "model": 428,
+   "display": 428,
+   "difference": 0
+  }
+ ],
+ "rows": [
+  {
+   "file": "07f8b1f55d6adba7c76901bc1655f2d04e14509ffc2d82426c3ce28af67f7db5",
+   "code": 11000,
+   "edge": 54,
+   "cylinder": 62,
+   "torus": 57,
+   "bodies": [
+    2,
+    2
+   ],
+   "counts": [
+    38,
+    58
+   ],
+   "radiiMetres": {
+    "cylinder": 0.016000000004000002,
+    "shared": 0.016000000004000002,
+    "free": 0.018938532227,
+    "major": 0.01750000005199772,
+    "fullOuter": 0.01900000009999772
+   },
+   "ratios": {
+    "shared": [
+     0.40710103664865976,
+     0.44458511420093433
+    ],
+    "free": [
+     0.4818685062680173,
+     0.5262368444271202
+    ],
+    "major": [
+     0.44526676004617527,
+     0.48626496998054397
+    ],
+    "fullOuter": [
+     0.4834324834437488,
+     0.527944825760217
+    ]
+   }
+  },
+  {
+   "file": "07f8b1f55d6adba7c76901bc1655f2d04e14509ffc2d82426c3ce28af67f7db5",
+   "code": 11000,
+   "edge": 69,
+   "cylinder": 72,
+   "torus": 75,
+   "bodies": [
+    2,
+    2
+   ],
+   "counts": [
+    53,
+    75
+   ],
+   "radiiMetres": {
+    "cylinder": 0.031499999992,
+    "shared": 0.031499999992,
+    "free": 0.028561467769,
+    "major": 0.02999999994400228,
+    "fullOuter": 0.03149999999200228
+   },
+   "ratios": {
+    "shared": [
+     0.48078704906026143,
+     0.513038826879646
+    ],
+    "free": [
+     0.43593599393570687,
+     0.465179108631429
+    ],
+    "major": [
+     0.45789242693803184,
+     0.4886084057641029
+    ],
+    "fullOuter": [
+     0.4807870490602963,
+     0.5130388268796832
+    ]
+   }
+  },
+  {
+   "file": "15567d515daf8dd607c50ab8f982fc865aa6baa63901e524b3c447aaf38f039a",
+   "code": 11000,
+   "edge": 107,
+   "cylinder": 110,
+   "torus": 15398,
+   "bodies": [
+    41,
+    41
+   ],
+   "counts": [
+    51,
+    74
+   ],
+   "radiiMetres": {
+    "cylinder": 0.0127,
+    "shared": 0.0127,
+    "free": 0.01338059094877505,
+    "major": 0.017779999999999997,
+    "fullOuter": 0.02286
+   },
+   "ratios": {
+    "shared": [
+     0.45661925516379354,
+     0.4881630864839715
+    ],
+    "free": [
+     0.4810894072977213,
+     0.5143236674435843
+    ],
+    "major": [
+     0.6392669572293109,
+     0.68342832107756
+    ],
+    "fullOuter": [
+     0.8219146592948283,
+     0.8786935556711487
+    ]
+   }
+  },
+  {
+   "file": "361e7dbb361940df21ce36debc9f13698d224fdfc3bc3a9537efa48a0c45643e",
+   "code": 11000,
+   "edge": 12929,
+   "cylinder": 11171,
+   "torus": 12950,
+   "bodies": [
+    2,
+    2
+   ],
+   "counts": [
+    31,
+    46
+   ],
+   "radiiMetres": {
+    "cylinder": 0.0032,
+    "shared": 0.0032,
+    "free": 0.0034000000000000002,
+    "major": 0.0034000000000000002,
+    "fullOuter": 0.0036000000000000003
+   },
+   "ratios": {
+    "shared": [
+     0.425554268525538,
+     0.4747813838681078
+    ],
+    "free": [
+     0.4521514103083842,
+     0.5044552203598646
+    ],
+    "major": [
+     0.4521514103083842,
+     0.5044552203598646
+    ],
+    "fullOuter": [
+     0.4787485520912303,
+     0.5341290568516214
+    ]
+   }
+  },
+  {
+   "file": "4109849b23150cc716df64110e1571675077381ce535a367c71827aa5bcdaf6d",
+   "code": 15000,
+   "edge": 156,
+   "cylinder": 27,
+   "torus": 175,
+   "bodies": [
+    2,
+    2
+   ],
+   "counts": [
+    53,
+    75
+   ],
+   "radiiMetres": {
+    "cylinder": 0.027001022248884603,
+    "shared": 0.027001022248884603,
+    "free": 0.025001022248884605,
+    "major": 0.025001022248884605,
+    "fullOuter": 0.027001022248884607
+   },
+   "ratios": {
+    "shared": [
+     0.4807870490602614,
+     0.513038826879646
+    ],
+    "free": [
+     0.4451745419019354,
+     0.47503738958955677
+    ],
+    "major": [
+     0.4451745419019354,
+     0.47503738958955677
+    ],
+    "fullOuter": [
+     0.48078704906026143,
+     0.5130388268796461
+    ]
+   }
+  },
+  {
+   "file": "4109849b23150cc716df64110e1571675077381ce535a367c71827aa5bcdaf6d",
+   "code": 15000,
+   "edge": 162,
+   "cylinder": 66,
+   "torus": 188,
+   "bodies": [
+    2,
+    2
+   ],
+   "counts": [
+    43,
+    64
+   ],
+   "radiiMetres": {
+    "cylinder": 0.017811284506129628,
+    "shared": 0.017811284506129628,
+    "free": 0.01981128450612963,
+    "major": 0.01981128450612963,
+    "fullOuter": 0.02181128450612963
+   },
+   "ratios": {
+    "shared": [
+     0.4307784066021325,
+     0.465971124475928
+    ],
+    "free": [
+     0.47914980917603256,
+     0.5182942597686765
+    ],
+    "major": [
+     0.47914980917603256,
+     0.5182942597686765
+    ],
+    "fullOuter": [
+     0.5275212117499327,
+     0.5706173950614251
+    ]
+   }
+  },
+  {
+   "file": "678a73af7c6eca8b5e6df60905a96f437bd5d1f85a2eed19277332c25629bb8c",
+   "code": 16000,
+   "edge": 223,
+   "cylinder": 231,
+   "torus": 226,
+   "bodies": [
+    2,
+    2
+   ],
+   "counts": [
+    61,
+    87
+   ],
+   "radiiMetres": {
+    "cylinder": 0.08999999999999463,
+    "shared": 0.08999999999999463,
+    "free": 0.09199999999999507,
+    "major": 0.09199999999999507,
+    "fullOuter": 0.09399999999999563
+   },
+   "ratios": {
+    "shared": [
+     0.475681242190366,
+     0.5031650502759347
+    ],
+    "free": [
+     0.486251936461266,
+     0.5143464958376253
+    ],
+    "major": [
+     0.486251936461266,
+     0.5143464958376253
+    ],
+    "fullOuter": [
+     0.49682263073216665,
+     0.5255279413993165
+    ]
+   }
+  },
+  {
+   "file": "696d56a5ff27e978475e4caf2941cd32d381d7a513400a82d57841aeeaccac33",
+   "code": 19000,
+   "edge": 66,
+   "cylinder": 27,
+   "torus": 79,
+   "bodies": [
+    2,
+    2
+   ],
+   "counts": [
+    53,
+    75
+   ],
+   "radiiMetres": {
+    "cylinder": 0.07806854727462467,
+    "shared": 0.07806854727462467,
+    "free": 0.07306854727462467,
+    "major": 0.07306854727462467,
+    "fullOuter": 0.07806854727462467
+   },
+   "ratios": {
+    "shared": [
+     0.4807870490602614,
+     0.513038826879646
+    ],
+    "free": [
+     0.44999442732945216,
+     0.4801805987717941
+    ],
+    "major": [
+     0.44999442732945216,
+     0.4801805987717941
+    ],
+    "fullOuter": [
+     0.4807870490602614,
+     0.513038826879646
+    ]
+   }
+  },
+  {
+   "file": "72454b269924d6361d3b88a1e7f4ce217751abdf5e413580ac62d23392897711",
+   "code": 17000,
+   "edge": 508,
+   "cylinder": 125,
+   "torus": 528,
+   "bodies": [
+    2,
+    2
+   ],
+   "counts": [
+    36,
+    51
+   ],
+   "radiiMetres": {
+    "cylinder": 0.012954,
+    "shared": 0.012954,
+    "free": 0.012192,
+    "major": 0.012192,
+    "fullOuter": 0.012954
+   },
+   "ratios": {
+    "shared": [
+     0.47114003375130675,
+     0.5185584795382501
+    ],
+    "free": [
+     0.44342591411887694,
+     0.48805503956541174
+    ],
+    "major": [
+     0.44342591411887694,
+     0.48805503956541174
+    ],
+    "fullOuter": [
+     0.47114003375130675,
+     0.5185584795382501
+    ]
+   }
+  },
+  {
+   "file": "c8a83ed6c000378a72f03ea4f0e36278348a0681a8ce205af936e7310cdcda37",
+   "code": 15000,
+   "edge": 61,
+   "cylinder": 27,
+   "torus": 73,
+   "bodies": [
+    2,
+    2
+   ],
+   "counts": [
+    48,
+    68
+   ],
+   "radiiMetres": {
+    "cylinder": 0.005,
+    "shared": 0.005,
+    "free": 0.004,
+    "major": 0.004,
+    "fullOuter": 0.005
+   },
+   "ratios": {
+    "shared": [
+     0.47781782427527136,
+     0.5133438156470792
+    ],
+    "free": [
+     0.38225425942021707,
+     0.4106750525176634
+    ],
+    "major": [
+     0.38225425942021707,
+     0.4106750525176634
+    ],
+    "fullOuter": [
+     0.47781782427527136,
+     0.5133438156470792
+    ]
+   }
+  },
+  {
+   "file": "db1382ed66e5158610335dd323a6e288652ef1ac2aaeb56a8217ad59e4a2d7a5",
+   "code": 19000,
+   "edge": 156,
+   "cylinder": 27,
+   "torus": 175,
+   "bodies": [
+    2,
+    2
+   ],
+   "counts": [
+    53,
+    75
+   ],
+   "radiiMetres": {
+    "cylinder": 0.027001022248884603,
+    "shared": 0.027001022248884603,
+    "free": 0.025001022248884605,
+    "major": 0.025001022248884605,
+    "fullOuter": 0.027001022248884607
+   },
+   "ratios": {
+    "shared": [
+     0.4807870490602614,
+     0.513038826879646
+    ],
+    "free": [
+     0.4451745419019354,
+     0.47503738958955677
+    ],
+    "major": [
+     0.4451745419019354,
+     0.47503738958955677
+    ],
+    "fullOuter": [
+     0.48078704906026143,
+     0.5130388268796461
+    ]
+   }
+  },
+  {
+   "file": "db1382ed66e5158610335dd323a6e288652ef1ac2aaeb56a8217ad59e4a2d7a5",
+   "code": 19000,
+   "edge": 162,
+   "cylinder": 66,
+   "torus": 188,
+   "bodies": [
+    2,
+    2
+   ],
+   "counts": [
+    43,
+    64
+   ],
+   "radiiMetres": {
+    "cylinder": 0.017811284506129628,
+    "shared": 0.017811284506129628,
+    "free": 0.01981128450612963,
+    "major": 0.01981128450612963,
+    "fullOuter": 0.02181128450612963
+   },
+   "ratios": {
+    "shared": [
+     0.4307784066021325,
+     0.465971124475928
+    ],
+    "free": [
+     0.47914980917603256,
+     0.5182942597686765
+    ],
+    "major": [
+     0.47914980917603256,
+     0.5182942597686765
+    ],
+    "fullOuter": [
+     0.5275212117499327,
+     0.5706173950614251
+    ]
+   }
+  }
+ ]
+}
