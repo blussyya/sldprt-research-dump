@@ -1,0 +1,835 @@
+{
+  "counts": {
+    "records": 20,
+    "withExternalBounds": 20,
+    "withLooseLocalEntity": 20,
+    "xyTripletsBitExact": 20,
+    "xyPairsBitExact": 60,
+    "shiftControlStillMatches": 0,
+    "typedReceiver": 20,
+    "typedReceiverExact": 20,
+    "reverseControlExact": 16
+  },
+  "rows": [
+    {
+      "file": "0c95c13a97a56daea9aae3a86c93c2eafee7311084a9ebb8d67fcdf5097e245c",
+      "stream": 9,
+      "arc": 26573,
+      "version": 13000,
+      "typedBounds": 1,
+      "exactLocalXYCandidates": [
+        [
+          25107,
+          1
+        ]
+      ],
+      "allZZero": true,
+      "receiverSlot": 1,
+      "receiverSegment": 2,
+      "receiverSketch": 101,
+      "receiverArray": 25107,
+      "bodyScope": 26217,
+      "receiverErrorMetres": 0.0,
+      "reversedErrorMetres": 0.0,
+      "shifted2BytesErrorMetres": 0.008499999999999999,
+      "xyBitExact": true,
+      "allZBitZero": true,
+      "fields": [
+        [
+          26600,
+          26624,
+          "startXYZ"
+        ],
+        [
+          26626,
+          26650,
+          "endXYZ"
+        ],
+        [
+          26664,
+          26688,
+          "centreXYZ"
+        ]
+      ]
+    },
+    {
+      "file": "0e58185ee1c5fb36aebf48cc139b0f461e80630602bffa8bd779499feba6644b",
+      "stream": 10,
+      "arc": 177322,
+      "version": 14000,
+      "typedBounds": 1,
+      "exactLocalXYCandidates": [
+        [
+          174265,
+          0
+        ]
+      ],
+      "allZZero": true,
+      "receiverSlot": 0,
+      "receiverSegment": 1,
+      "receiverSketch": 300,
+      "receiverArray": 174265,
+      "bodyScope": 176950,
+      "receiverErrorMetres": 0.0,
+      "reversedErrorMetres": 0.0,
+      "shifted2BytesErrorMetres": 0.056142675390472796,
+      "xyBitExact": true,
+      "allZBitZero": true,
+      "fields": [
+        [
+          177349,
+          177373,
+          "startXYZ"
+        ],
+        [
+          177375,
+          177399,
+          "endXYZ"
+        ],
+        [
+          177413,
+          177437,
+          "centreXYZ"
+        ]
+      ]
+    },
+    {
+      "file": "1e426b3d56707d51989f192fbff6cfda955144d760b24ff3b3996f101d1ee49a",
+      "stream": 9,
+      "arc": 22754,
+      "version": 13000,
+      "typedBounds": 1,
+      "exactLocalXYCandidates": [
+        [
+          21260,
+          1
+        ]
+      ],
+      "allZZero": true,
+      "receiverSlot": 1,
+      "receiverSegment": 2,
+      "receiverSketch": 49,
+      "receiverArray": 21260,
+      "bodyScope": 22370,
+      "receiverErrorMetres": 0.0,
+      "reversedErrorMetres": 0.0,
+      "shifted2BytesErrorMetres": 2.572236175320287e+175,
+      "xyBitExact": true,
+      "allZBitZero": true,
+      "fields": [
+        [
+          22781,
+          22805,
+          "startXYZ"
+        ],
+        [
+          22807,
+          22831,
+          "endXYZ"
+        ],
+        [
+          22845,
+          22869,
+          "centreXYZ"
+        ]
+      ]
+    },
+    {
+      "file": "1e426b3d56707d51989f192fbff6cfda955144d760b24ff3b3996f101d1ee49a",
+      "stream": 9,
+      "arc": 82458,
+      "version": 13000,
+      "typedBounds": 1,
+      "exactLocalXYCandidates": [
+        [
+          79810,
+          0
+        ]
+      ],
+      "allZZero": true,
+      "receiverSlot": 0,
+      "receiverSegment": 1,
+      "receiverSketch": 136,
+      "receiverArray": 79810,
+      "bodyScope": 82090,
+      "receiverErrorMetres": 0.0,
+      "reversedErrorMetres": 0.0,
+      "shifted2BytesErrorMetres": 4.628917183044675e+303,
+      "xyBitExact": true,
+      "allZBitZero": true,
+      "fields": [
+        [
+          82462,
+          82486,
+          "startXYZ"
+        ],
+        [
+          82488,
+          82512,
+          "endXYZ"
+        ],
+        [
+          82526,
+          82550,
+          "centreXYZ"
+        ]
+      ]
+    },
+    {
+      "file": "3fbf07f2245fce9782c99c6f9f47f0ba5aaa12ed08bd72da9e906c14997535ed",
+      "stream": 18,
+      "arc": 242868,
+      "version": 13000,
+      "typedBounds": 1,
+      "exactLocalXYCandidates": [
+        [
+          222173,
+          0
+        ]
+      ],
+      "allZZero": true,
+      "receiverSlot": 0,
+      "receiverSegment": 1,
+      "receiverSketch": 155,
+      "receiverArray": 222173,
+      "bodyScope": 242516,
+      "receiverErrorMetres": 0.0,
+      "reversedErrorMetres": 0.0,
+      "shifted2BytesErrorMetres": 6.136971166157385e+293,
+      "xyBitExact": true,
+      "allZBitZero": true,
+      "fields": [
+        [
+          242895,
+          242919,
+          "startXYZ"
+        ],
+        [
+          242921,
+          242945,
+          "endXYZ"
+        ],
+        [
+          242959,
+          242983,
+          "centreXYZ"
+        ]
+      ]
+    },
+    {
+      "file": "3fbf07f2245fce9782c99c6f9f47f0ba5aaa12ed08bd72da9e906c14997535ed",
+      "stream": 18,
+      "arc": 310497,
+      "version": 13000,
+      "typedBounds": 1,
+      "exactLocalXYCandidates": [
+        [
+          293119,
+          1
+        ]
+      ],
+      "allZZero": true,
+      "receiverSlot": 1,
+      "receiverSegment": 2,
+      "receiverSketch": 182,
+      "receiverArray": 293119,
+      "bodyScope": 310145,
+      "receiverErrorMetres": 0.0,
+      "reversedErrorMetres": 0.0,
+      "shifted2BytesErrorMetres": 0.21835807747825575,
+      "xyBitExact": true,
+      "allZBitZero": true,
+      "fields": [
+        [
+          310501,
+          310525,
+          "startXYZ"
+        ],
+        [
+          310527,
+          310551,
+          "endXYZ"
+        ],
+        [
+          310565,
+          310589,
+          "centreXYZ"
+        ]
+      ]
+    },
+    {
+      "file": "3fbf07f2245fce9782c99c6f9f47f0ba5aaa12ed08bd72da9e906c14997535ed",
+      "stream": 18,
+      "arc": 358330,
+      "version": 13000,
+      "typedBounds": 1,
+      "exactLocalXYCandidates": [
+        [
+          346297,
+          0
+        ]
+      ],
+      "allZZero": true,
+      "receiverSlot": 0,
+      "receiverSegment": 1,
+      "receiverSketch": 192,
+      "receiverArray": 346297,
+      "bodyScope": 357978,
+      "receiverErrorMetres": 0.0,
+      "reversedErrorMetres": 0.0,
+      "shifted2BytesErrorMetres": 0.09829450645890657,
+      "xyBitExact": true,
+      "allZBitZero": true,
+      "fields": [
+        [
+          358334,
+          358358,
+          "startXYZ"
+        ],
+        [
+          358360,
+          358384,
+          "endXYZ"
+        ],
+        [
+          358398,
+          358422,
+          "centreXYZ"
+        ]
+      ]
+    },
+    {
+      "file": "3fbf07f2245fce9782c99c6f9f47f0ba5aaa12ed08bd72da9e906c14997535ed",
+      "stream": 18,
+      "arc": 405081,
+      "version": 13000,
+      "typedBounds": 1,
+      "exactLocalXYCandidates": [
+        [
+          403812,
+          0
+        ]
+      ],
+      "allZZero": true,
+      "receiverSlot": 0,
+      "receiverSegment": 1,
+      "receiverSketch": 217,
+      "receiverArray": 403812,
+      "bodyScope": 404729,
+      "receiverErrorMetres": 0.0,
+      "reversedErrorMetres": 0.0,
+      "shifted2BytesErrorMetres": 6.136971166157385e+293,
+      "xyBitExact": true,
+      "allZBitZero": true,
+      "fields": [
+        [
+          405085,
+          405109,
+          "startXYZ"
+        ],
+        [
+          405111,
+          405135,
+          "endXYZ"
+        ],
+        [
+          405149,
+          405173,
+          "centreXYZ"
+        ]
+      ]
+    },
+    {
+      "file": "3fbf07f2245fce9782c99c6f9f47f0ba5aaa12ed08bd72da9e906c14997535ed",
+      "stream": 18,
+      "arc": 441725,
+      "version": 13000,
+      "typedBounds": 1,
+      "exactLocalXYCandidates": [
+        [
+          440172,
+          0
+        ]
+      ],
+      "allZZero": true,
+      "receiverSlot": 0,
+      "receiverSegment": 1,
+      "receiverSketch": 256,
+      "receiverArray": 440172,
+      "bodyScope": 441373,
+      "receiverErrorMetres": 0.0,
+      "reversedErrorMetres": 0.0,
+      "shifted2BytesErrorMetres": 6.136971166157385e+293,
+      "xyBitExact": true,
+      "allZBitZero": true,
+      "fields": [
+        [
+          441729,
+          441753,
+          "startXYZ"
+        ],
+        [
+          441755,
+          441779,
+          "endXYZ"
+        ],
+        [
+          441793,
+          441817,
+          "centreXYZ"
+        ]
+      ]
+    },
+    {
+      "file": "3fbf07f2245fce9782c99c6f9f47f0ba5aaa12ed08bd72da9e906c14997535ed",
+      "stream": 18,
+      "arc": 526080,
+      "version": 13000,
+      "typedBounds": 1,
+      "exactLocalXYCandidates": [
+        [
+          520437,
+          0
+        ]
+      ],
+      "allZZero": true,
+      "receiverSlot": 0,
+      "receiverSegment": 1,
+      "receiverSketch": 285,
+      "receiverArray": 520437,
+      "bodyScope": 525728,
+      "receiverErrorMetres": 0.0,
+      "reversedErrorMetres": 0.0,
+      "shifted2BytesErrorMetres": 6.136971166157385e+293,
+      "xyBitExact": true,
+      "allZBitZero": true,
+      "fields": [
+        [
+          526084,
+          526108,
+          "startXYZ"
+        ],
+        [
+          526110,
+          526134,
+          "endXYZ"
+        ],
+        [
+          526148,
+          526172,
+          "centreXYZ"
+        ]
+      ]
+    },
+    {
+      "file": "3fbf07f2245fce9782c99c6f9f47f0ba5aaa12ed08bd72da9e906c14997535ed",
+      "stream": 18,
+      "arc": 585791,
+      "version": 13000,
+      "typedBounds": 1,
+      "exactLocalXYCandidates": [
+        [
+          577166,
+          0
+        ]
+      ],
+      "allZZero": true,
+      "receiverSlot": 0,
+      "receiverSegment": 1,
+      "receiverSketch": 318,
+      "receiverArray": 577166,
+      "bodyScope": 585439,
+      "receiverErrorMetres": 0.0,
+      "reversedErrorMetres": 0.0,
+      "shifted2BytesErrorMetres": 7.108573082440676e+71,
+      "xyBitExact": true,
+      "allZBitZero": true,
+      "fields": [
+        [
+          585795,
+          585819,
+          "startXYZ"
+        ],
+        [
+          585821,
+          585845,
+          "endXYZ"
+        ],
+        [
+          585859,
+          585883,
+          "centreXYZ"
+        ]
+      ]
+    },
+    {
+      "file": "3fbf07f2245fce9782c99c6f9f47f0ba5aaa12ed08bd72da9e906c14997535ed",
+      "stream": 18,
+      "arc": 642531,
+      "version": 13000,
+      "typedBounds": 1,
+      "exactLocalXYCandidates": [
+        [
+          636178,
+          0
+        ]
+      ],
+      "allZZero": true,
+      "receiverSlot": 0,
+      "receiverSegment": 1,
+      "receiverSketch": 347,
+      "receiverArray": 636178,
+      "bodyScope": 642179,
+      "receiverErrorMetres": 0.0,
+      "reversedErrorMetres": 0.0,
+      "shifted2BytesErrorMetres": 7.108573082440676e+71,
+      "xyBitExact": true,
+      "allZBitZero": true,
+      "fields": [
+        [
+          642535,
+          642559,
+          "startXYZ"
+        ],
+        [
+          642561,
+          642585,
+          "endXYZ"
+        ],
+        [
+          642599,
+          642623,
+          "centreXYZ"
+        ]
+      ]
+    },
+    {
+      "file": "3fbf07f2245fce9782c99c6f9f47f0ba5aaa12ed08bd72da9e906c14997535ed",
+      "stream": 18,
+      "arc": 875080,
+      "version": 13000,
+      "typedBounds": 1,
+      "exactLocalXYCandidates": [
+        [
+          864609,
+          0
+        ]
+      ],
+      "allZZero": true,
+      "receiverSlot": 0,
+      "receiverSegment": 1,
+      "receiverSketch": 402,
+      "receiverArray": 864609,
+      "bodyScope": 874728,
+      "receiverErrorMetres": 0.0,
+      "reversedErrorMetres": 0.0,
+      "shifted2BytesErrorMetres": 6.136971166157385e+293,
+      "xyBitExact": true,
+      "allZBitZero": true,
+      "fields": [
+        [
+          875084,
+          875108,
+          "startXYZ"
+        ],
+        [
+          875110,
+          875134,
+          "endXYZ"
+        ],
+        [
+          875148,
+          875172,
+          "centreXYZ"
+        ]
+      ]
+    },
+    {
+      "file": "3fbf07f2245fce9782c99c6f9f47f0ba5aaa12ed08bd72da9e906c14997535ed",
+      "stream": 18,
+      "arc": 936094,
+      "version": 13000,
+      "typedBounds": 1,
+      "exactLocalXYCandidates": [
+        [
+          926617,
+          0
+        ]
+      ],
+      "allZZero": true,
+      "receiverSlot": 0,
+      "receiverSegment": 1,
+      "receiverSketch": 432,
+      "receiverArray": 926617,
+      "bodyScope": 935742,
+      "receiverErrorMetres": 0.0,
+      "reversedErrorMetres": 0.0,
+      "shifted2BytesErrorMetres": 3.418510940149765e+239,
+      "xyBitExact": true,
+      "allZBitZero": true,
+      "fields": [
+        [
+          936098,
+          936122,
+          "startXYZ"
+        ],
+        [
+          936124,
+          936148,
+          "endXYZ"
+        ],
+        [
+          936162,
+          936186,
+          "centreXYZ"
+        ]
+      ]
+    },
+    {
+      "file": "3fbf07f2245fce9782c99c6f9f47f0ba5aaa12ed08bd72da9e906c14997535ed",
+      "stream": 18,
+      "arc": 1264396,
+      "version": 13000,
+      "typedBounds": 1,
+      "exactLocalXYCandidates": [
+        [
+          1262163,
+          0
+        ]
+      ],
+      "allZZero": true,
+      "receiverSlot": 0,
+      "receiverSegment": 1,
+      "receiverSketch": 867,
+      "receiverArray": 1262163,
+      "bodyScope": 1264044,
+      "receiverErrorMetres": 0.0,
+      "reversedErrorMetres": 0.0,
+      "shifted2BytesErrorMetres": 7.607992301068588e+214,
+      "xyBitExact": true,
+      "allZBitZero": true,
+      "fields": [
+        [
+          1264400,
+          1264424,
+          "startXYZ"
+        ],
+        [
+          1264426,
+          1264450,
+          "endXYZ"
+        ],
+        [
+          1264464,
+          1264488,
+          "centreXYZ"
+        ]
+      ]
+    },
+    {
+      "file": "4986c76513cafea6dd1c845331d559e9130f77ef5977ca49a182c4771328adf3",
+      "stream": 9,
+      "arc": 32067,
+      "version": 13000,
+      "typedBounds": 1,
+      "exactLocalXYCandidates": [
+        [
+          27840,
+          0
+        ]
+      ],
+      "allZZero": true,
+      "receiverSlot": 0,
+      "receiverSegment": 1,
+      "receiverSketch": 228,
+      "receiverArray": 27840,
+      "bodyScope": 31711,
+      "receiverErrorMetres": 0.0,
+      "reversedErrorMetres": 0.0,
+      "shifted2BytesErrorMetres": 0.05315072906367326,
+      "xyBitExact": true,
+      "allZBitZero": true,
+      "fields": [
+        [
+          32094,
+          32118,
+          "startXYZ"
+        ],
+        [
+          32120,
+          32144,
+          "endXYZ"
+        ],
+        [
+          32158,
+          32182,
+          "centreXYZ"
+        ]
+      ]
+    },
+    {
+      "file": "ea51ae3447dd889973581e5438b48821702df33de84e7600d016f7a4e30e6f31",
+      "stream": 8,
+      "arc": 76995,
+      "version": 13000,
+      "typedBounds": 1,
+      "exactLocalXYCandidates": [
+        [
+          72660,
+          0
+        ]
+      ],
+      "allZZero": true,
+      "receiverSlot": 0,
+      "receiverSegment": 1,
+      "receiverSketch": 310,
+      "receiverArray": 72660,
+      "bodyScope": 76627,
+      "receiverErrorMetres": 0.0,
+      "reversedErrorMetres": 0.006499999999999999,
+      "shifted2BytesErrorMetres": 0.03795474278663997,
+      "xyBitExact": true,
+      "allZBitZero": true,
+      "fields": [
+        [
+          77022,
+          77046,
+          "startXYZ"
+        ],
+        [
+          77048,
+          77072,
+          "endXYZ"
+        ],
+        [
+          77086,
+          77110,
+          "centreXYZ"
+        ]
+      ]
+    },
+    {
+      "file": "ea51ae3447dd889973581e5438b48821702df33de84e7600d016f7a4e30e6f31",
+      "stream": 8,
+      "arc": 77610,
+      "version": 13000,
+      "typedBounds": 1,
+      "exactLocalXYCandidates": [
+        [
+          72660,
+          1
+        ]
+      ],
+      "allZZero": true,
+      "receiverSlot": 1,
+      "receiverSegment": 2,
+      "receiverSketch": 310,
+      "receiverArray": 72660,
+      "bodyScope": 77242,
+      "receiverErrorMetres": 0.0,
+      "reversedErrorMetres": 0.006499999999999999,
+      "shifted2BytesErrorMetres": 5.881527708980074e+150,
+      "xyBitExact": true,
+      "allZBitZero": true,
+      "fields": [
+        [
+          77614,
+          77638,
+          "startXYZ"
+        ],
+        [
+          77640,
+          77664,
+          "endXYZ"
+        ],
+        [
+          77678,
+          77702,
+          "centreXYZ"
+        ]
+      ]
+    },
+    {
+      "file": "ea51ae3447dd889973581e5438b48821702df33de84e7600d016f7a4e30e6f31",
+      "stream": 8,
+      "arc": 78202,
+      "version": 13000,
+      "typedBounds": 1,
+      "exactLocalXYCandidates": [
+        [
+          72660,
+          2
+        ]
+      ],
+      "allZZero": true,
+      "receiverSlot": 2,
+      "receiverSegment": 3,
+      "receiverSketch": 310,
+      "receiverArray": 72660,
+      "bodyScope": 77834,
+      "receiverErrorMetres": 0.0,
+      "reversedErrorMetres": 0.006499999999999995,
+      "shifted2BytesErrorMetres": 0.06434720273640494,
+      "xyBitExact": true,
+      "allZBitZero": true,
+      "fields": [
+        [
+          78206,
+          78230,
+          "startXYZ"
+        ],
+        [
+          78232,
+          78256,
+          "endXYZ"
+        ],
+        [
+          78270,
+          78294,
+          "centreXYZ"
+        ]
+      ]
+    },
+    {
+      "file": "ea51ae3447dd889973581e5438b48821702df33de84e7600d016f7a4e30e6f31",
+      "stream": 8,
+      "arc": 78794,
+      "version": 13000,
+      "typedBounds": 1,
+      "exactLocalXYCandidates": [
+        [
+          72660,
+          3
+        ]
+      ],
+      "allZZero": true,
+      "receiverSlot": 3,
+      "receiverSegment": 4,
+      "receiverSketch": 310,
+      "receiverArray": 72660,
+      "bodyScope": 78426,
+      "receiverErrorMetres": 0.0,
+      "reversedErrorMetres": 0.006499999999999995,
+      "shifted2BytesErrorMetres": 0.06997544212078978,
+      "xyBitExact": true,
+      "allZBitZero": true,
+      "fields": [
+        [
+          78798,
+          78822,
+          "startXYZ"
+        ],
+        [
+          78824,
+          78848,
+          "endXYZ"
+        ],
+        [
+          78862,
+          78886,
+          "centreXYZ"
+        ]
+      ]
+    }
+  ]
+}
