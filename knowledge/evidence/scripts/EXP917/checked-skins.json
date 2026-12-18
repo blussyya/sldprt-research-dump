@@ -1,0 +1,1864 @@
+{
+  "file": "49282cec8e82a23a192753383a33305a38394c2ba287308b704bff145d510687",
+  "toleranceMetres": 1e-9,
+  "rows": [
+    {
+      "atom": 104,
+      "owner": 177,
+      "state": 10187,
+      "body": 2,
+      "box": 474272,
+      "lowerFaces": [
+        1,
+        12354,
+        12658,
+        12275,
+        12579
+      ],
+      "upperFaces": [
+        48,
+        12364,
+        12668,
+        12279,
+        12583
+      ],
+      "lower": [
+        {
+          "differenceMetres": 0,
+          "source": "vertex",
+          "id": 12644
+        },
+        {
+          "differenceMetres": 0,
+          "source": "vertex",
+          "id": 12340
+        },
+        {
+          "differenceMetres": 0,
+          "source": "vertex",
+          "id": 12644
+        },
+        {
+          "differenceMetres": 0,
+          "source": "vertex",
+          "id": 12647
+        }
+      ],
+      "upper": [
+        {
+          "differenceMetres": 0,
+          "source": "vertex",
+          "id": 12646
+        },
+        {
+          "differenceMetres": 0,
+          "source": "vertex",
+          "id": 12342
+        },
+        {
+          "differenceMetres": 0,
+          "source": "vertex",
+          "id": 12646
+        },
+        {
+          "differenceMetres": 0,
+          "source": "vertex",
+          "id": 12645
+        }
+      ],
+      "allVertices": [
+        {
+          "differenceMetres": 0,
+          "source": "vertex",
+          "id": 12645
+        },
+        {
+          "differenceMetres": 0,
+          "source": "vertex",
+          "id": 12341
+        },
+        {
+          "differenceMetres": 0,
+          "source": "vertex",
+          "id": 12642
+        },
+        {
+          "differenceMetres": 0,
+          "source": "vertex",
+          "id": 12641
+        }
+      ],
+      "classes": {
+        "bspline": 72,
+        "spcurve": 72,
+        "line": 300,
+        "circle": 8
+      },
+      "analytical": [
+        {
+          "differenceMetres": 0,
+          "source": "vertex",
+          "id": 12645
+        },
+        {
+          "differenceMetres": 0,
+          "source": "vertex",
+          "id": 12341
+        },
+        {
+          "differenceMetres": 0,
+          "source": "vertex",
+          "id": 12642
+        },
+        {
+          "differenceMetres": 0,
+          "source": "vertex",
+          "id": 12641
+        }
+      ],
+      "analyticalPlusSplineHull": [
+        {
+          "differenceMetres": 0,
+          "source": "vertex",
+          "id": 12645
+        },
+        {
+          "differenceMetres": 0,
+          "source": "vertex",
+          "id": 12341
+        },
+        {
+          "differenceMetres": 0,
+          "source": "vertex",
+          "id": 12642
+        },
+        {
+          "differenceMetres": 0,
+          "source": "vertex",
+          "id": 12641
+        }
+      ],
+      "radiusControl": [
+        {
+          "differenceMetres": 0,
+          "source": "vertex",
+          "id": 12645
+        },
+        {
+          "differenceMetres": 0,
+          "source": "vertex",
+          "id": 12341
+        },
+        {
+          "differenceMetres": 0,
+          "source": "vertex",
+          "id": 12642
+        },
+        {
+          "differenceMetres": 0,
+          "source": "vertex",
+          "id": 12641
+        }
+      ],
+      "notBounded": [
+        [
+          6948,
+          "spcurve"
+        ],
+        [
+          469,
+          "spcurve"
+        ],
+        [
+          8223,
+          "spcurve"
+        ],
+        [
+          2117,
+          "spcurve"
+        ],
+        [
+          8295,
+          "spcurve"
+        ],
+        [
+          1892,
+          "spcurve"
+        ],
+        [
+          8227,
+          "spcurve"
+        ],
+        [
+          2207,
+          "spcurve"
+        ],
+        [
+          8241,
+          "spcurve"
+        ],
+        [
+          1872,
+          "spcurve"
+        ],
+        [
+          8239,
+          "spcurve"
+        ],
+        [
+          5921,
+          "spcurve"
+        ],
+        [
+          8235,
+          "spcurve"
+        ],
+        [
+          4011,
+          "spcurve"
+        ],
+        [
+          8247,
+          "spcurve"
+        ],
+        [
+          6194,
+          "spcurve"
+        ],
+        [
+          6230,
+          "spcurve"
+        ],
+        [
+          4320,
+          "spcurve"
+        ],
+        [
+          4344,
+          "spcurve"
+        ],
+        [
+          6206,
+          "spcurve"
+        ],
+        [
+          4296,
+          "spcurve"
+        ],
+        [
+          6049,
+          "spcurve"
+        ],
+        [
+          4115,
+          "spcurve"
+        ],
+        [
+          5985,
+          "spcurve"
+        ],
+        [
+          4051,
+          "spcurve"
+        ],
+        [
+          1400,
+          "spcurve"
+        ],
+        [
+          6218,
+          "spcurve"
+        ],
+        [
+          920,
+          "spcurve"
+        ],
+        [
+          6242,
+          "spcurve"
+        ],
+        [
+          6254,
+          "spcurve"
+        ],
+        [
+          6089,
+          "spcurve"
+        ],
+        [
+          5961,
+          "spcurve"
+        ],
+        [
+          1380,
+          "spcurve"
+        ],
+        [
+          6025,
+          "spcurve"
+        ],
+        [
+          900,
+          "spcurve"
+        ],
+        [
+          4332,
+          "spcurve"
+        ],
+        [
+          2311,
+          "spcurve"
+        ],
+        [
+          2439,
+          "spcurve"
+        ],
+        [
+          4308,
+          "spcurve"
+        ],
+        [
+          2183,
+          "spcurve"
+        ],
+        [
+          4139,
+          "spcurve"
+        ],
+        [
+          2271,
+          "spcurve"
+        ],
+        [
+          4075,
+          "spcurve"
+        ],
+        [
+          2143,
+          "spcurve"
+        ],
+        [
+          4179,
+          "spcurve"
+        ],
+        [
+          2375,
+          "spcurve"
+        ],
+        [
+          1377,
+          "spcurve"
+        ],
+        [
+          2247,
+          "spcurve"
+        ],
+        [
+          1869,
+          "spcurve"
+        ],
+        [
+          2399,
+          "spcurve"
+        ],
+        [
+          2463,
+          "spcurve"
+        ],
+        [
+          1397,
+          "spcurve"
+        ],
+        [
+          2335,
+          "spcurve"
+        ],
+        [
+          1889,
+          "spcurve"
+        ],
+        [
+          8231,
+          "spcurve"
+        ],
+        [
+          4284,
+          "spcurve"
+        ],
+        [
+          897,
+          "spcurve"
+        ],
+        [
+          917,
+          "spcurve"
+        ],
+        [
+          6946,
+          "spcurve"
+        ],
+        [
+          6908,
+          "spcurve"
+        ],
+        [
+          5008,
+          "spcurve"
+        ],
+        [
+          4839,
+          "spcurve"
+        ],
+        [
+          3099,
+          "spcurve"
+        ],
+        [
+          5001,
+          "spcurve"
+        ],
+        [
+          463,
+          "spcurve"
+        ],
+        [
+          3106,
+          "spcurve"
+        ],
+        [
+          6939,
+          "spcurve"
+        ],
+        [
+          461,
+          "spcurve"
+        ],
+        [
+          3019,
+          "spcurve"
+        ],
+        [
+          471,
+          "spcurve"
+        ],
+        [
+          3108,
+          "spcurve"
+        ],
+        [
+          5010,
+          "spcurve"
+        ]
+      ]
+    },
+    {
+      "atom": 109,
+      "owner": 335,
+      "state": 11462,
+      "body": 2,
+      "box": 559590,
+      "lowerFaces": [
+        18982,
+        14587,
+        21745,
+        21804,
+        20529,
+        17268,
+        16946,
+        19100,
+        16867,
+        17189,
+        20387,
+        18421,
+        18466,
+        18446
+      ],
+      "upperFaces": [
+        19034,
+        14600,
+        21820,
+        21762,
+        20542,
+        17278,
+        16956,
+        19104,
+        16871,
+        17193,
+        20391,
+        18371,
+        18430,
+        18438
+      ],
+      "lower": [
+        {
+          "differenceMetres": 2.1767782326653773e-8,
+          "source": "vertex",
+          "id": 20482
+        },
+        {
+          "differenceMetres": -1.9218119040598225e-9,
+          "source": "vertex",
+          "id": 17255
+        },
+        {
+          "differenceMetres": 1.1720179576846235e-8,
+          "source": "vertex",
+          "id": 18001
+        },
+        {
+          "differenceMetres": -0.015826063387284955,
+          "source": "vertex",
+          "id": 22053
+        }
+      ],
+      "upper": [
+        {
+          "differenceMetres": 2.1767782326653773e-8,
+          "source": "vertex",
+          "id": 20472
+        },
+        {
+          "differenceMetres": -1.9218119040598225e-9,
+          "source": "vertex",
+          "id": 17256
+        },
+        {
+          "differenceMetres": 1.1720179590724022e-8,
+          "source": "vertex",
+          "id": 18009
+        },
+        {
+          "differenceMetres": -0.01582606338728497,
+          "source": "vertex",
+          "id": 21572
+        }
+      ],
+      "allVertices": [
+        {
+          "differenceMetres": 2.1767782326653773e-8,
+          "source": "vertex",
+          "id": 20471
+        },
+        {
+          "differenceMetres": -1.9218119040598225e-9,
+          "source": "vertex",
+          "id": 17255
+        },
+        {
+          "differenceMetres": 1.1720179576846235e-8,
+          "source": "vertex",
+          "id": 18003
+        },
+        {
+          "differenceMetres": -0.015826063387284955,
+          "source": "vertex",
+          "id": 21565
+        }
+      ],
+      "classes": {
+        "bspline": 72,
+        "spcurve": 72,
+        "line": 400,
+        "circle": 22
+      },
+      "analytical": [
+        {
+          "differenceMetres": 2.1767782326653773e-8,
+          "source": "circle",
+          "id": 20448
+        },
+        {
+          "differenceMetres": -1.9218119040598225e-9,
+          "source": "vertex",
+          "id": 17255
+        },
+        {
+          "differenceMetres": 1.1720179576846235e-8,
+          "source": "vertex",
+          "id": 18003
+        },
+        {
+          "differenceMetres": 2.4265272680068506e-8,
+          "source": "circle",
+          "id": 21513
+        }
+      ],
+      "analyticalPlusSplineHull": [
+        {
+          "differenceMetres": 2.1767782326653773e-8,
+          "source": "circle",
+          "id": 20448
+        },
+        {
+          "differenceMetres": -1.9218119040598225e-9,
+          "source": "vertex",
+          "id": 17255
+        },
+        {
+          "differenceMetres": 1.1720179576846235e-8,
+          "source": "vertex",
+          "id": 18003
+        },
+        {
+          "differenceMetres": 2.4265272680068506e-8,
+          "source": "circle",
+          "id": 21513
+        }
+      ],
+      "radiusControl": [
+        {
+          "differenceMetres": -9.782322176743463e-7,
+          "source": "circle",
+          "id": 20448
+        },
+        {
+          "differenceMetres": -1.9218119040598225e-9,
+          "source": "vertex",
+          "id": 17255
+        },
+        {
+          "differenceMetres": 1.1720179576846235e-8,
+          "source": "vertex",
+          "id": 18003
+        },
+        {
+          "differenceMetres": 0.0000010242652726810686,
+          "source": "circle",
+          "id": 21513
+        }
+      ],
+      "notBounded": [
+        [
+          17729,
+          "spcurve"
+        ],
+        [
+          17728,
+          "spcurve"
+        ],
+        [
+          17835,
+          "spcurve"
+        ],
+        [
+          17837,
+          "spcurve"
+        ],
+        [
+          17838,
+          "spcurve"
+        ],
+        [
+          17840,
+          "spcurve"
+        ],
+        [
+          17842,
+          "spcurve"
+        ],
+        [
+          17844,
+          "spcurve"
+        ],
+        [
+          17846,
+          "spcurve"
+        ],
+        [
+          17848,
+          "spcurve"
+        ],
+        [
+          17850,
+          "spcurve"
+        ],
+        [
+          17852,
+          "spcurve"
+        ],
+        [
+          17854,
+          "spcurve"
+        ],
+        [
+          17856,
+          "spcurve"
+        ],
+        [
+          17858,
+          "spcurve"
+        ],
+        [
+          17860,
+          "spcurve"
+        ],
+        [
+          17863,
+          "spcurve"
+        ],
+        [
+          17865,
+          "spcurve"
+        ],
+        [
+          17866,
+          "spcurve"
+        ],
+        [
+          17870,
+          "spcurve"
+        ],
+        [
+          17872,
+          "spcurve"
+        ],
+        [
+          17874,
+          "spcurve"
+        ],
+        [
+          17876,
+          "spcurve"
+        ],
+        [
+          17878,
+          "spcurve"
+        ],
+        [
+          17880,
+          "spcurve"
+        ],
+        [
+          17881,
+          "spcurve"
+        ],
+        [
+          17883,
+          "spcurve"
+        ],
+        [
+          17885,
+          "spcurve"
+        ],
+        [
+          17887,
+          "spcurve"
+        ],
+        [
+          17890,
+          "spcurve"
+        ],
+        [
+          17893,
+          "spcurve"
+        ],
+        [
+          17896,
+          "spcurve"
+        ],
+        [
+          17898,
+          "spcurve"
+        ],
+        [
+          17900,
+          "spcurve"
+        ],
+        [
+          17902,
+          "spcurve"
+        ],
+        [
+          17904,
+          "spcurve"
+        ],
+        [
+          17906,
+          "spcurve"
+        ],
+        [
+          17907,
+          "spcurve"
+        ],
+        [
+          17911,
+          "spcurve"
+        ],
+        [
+          17913,
+          "spcurve"
+        ],
+        [
+          17915,
+          "spcurve"
+        ],
+        [
+          17917,
+          "spcurve"
+        ],
+        [
+          17919,
+          "spcurve"
+        ],
+        [
+          17921,
+          "spcurve"
+        ],
+        [
+          17922,
+          "spcurve"
+        ],
+        [
+          17926,
+          "spcurve"
+        ],
+        [
+          17928,
+          "spcurve"
+        ],
+        [
+          17930,
+          "spcurve"
+        ],
+        [
+          17932,
+          "spcurve"
+        ],
+        [
+          17933,
+          "spcurve"
+        ],
+        [
+          17937,
+          "spcurve"
+        ],
+        [
+          17939,
+          "spcurve"
+        ],
+        [
+          17941,
+          "spcurve"
+        ],
+        [
+          17943,
+          "spcurve"
+        ],
+        [
+          17945,
+          "spcurve"
+        ],
+        [
+          17947,
+          "spcurve"
+        ],
+        [
+          17950,
+          "spcurve"
+        ],
+        [
+          17951,
+          "spcurve"
+        ],
+        [
+          17691,
+          "spcurve"
+        ],
+        [
+          17661,
+          "spcurve"
+        ],
+        [
+          17625,
+          "spcurve"
+        ],
+        [
+          17617,
+          "spcurve"
+        ],
+        [
+          17611,
+          "spcurve"
+        ],
+        [
+          17655,
+          "spcurve"
+        ],
+        [
+          17567,
+          "spcurve"
+        ],
+        [
+          17573,
+          "spcurve"
+        ],
+        [
+          17680,
+          "spcurve"
+        ],
+        [
+          17679,
+          "spcurve"
+        ],
+        [
+          17579,
+          "spcurve"
+        ],
+        [
+          17581,
+          "spcurve"
+        ],
+        [
+          17619,
+          "spcurve"
+        ],
+        [
+          17685,
+          "spcurve"
+        ]
+      ]
+    },
+    {
+      "atom": 110,
+      "owner": 376,
+      "state": 7460,
+      "body": 2,
+      "box": 578364,
+      "lowerFaces": [
+        18982,
+        14587,
+        21745,
+        21804,
+        20529,
+        17268,
+        16946,
+        19100,
+        16867,
+        23071,
+        23083,
+        17189,
+        20387,
+        18421,
+        18466
+      ],
+      "upperFaces": [
+        19034,
+        14600,
+        21820,
+        21762,
+        20542,
+        17278,
+        16956,
+        19104,
+        16871,
+        23093,
+        23103,
+        17193,
+        20391,
+        18371,
+        18430
+      ],
+      "lower": [
+        {
+          "differenceMetres": 2.1767782326653773e-8,
+          "source": "vertex",
+          "id": 20482
+        },
+        {
+          "differenceMetres": -1.9218119040598225e-9,
+          "source": "vertex",
+          "id": 17255
+        },
+        {
+          "differenceMetres": 1.1720179576846235e-8,
+          "source": "vertex",
+          "id": 18001
+        },
+        {
+          "differenceMetres": -0.015826063387284955,
+          "source": "vertex",
+          "id": 22053
+        }
+      ],
+      "upper": [
+        {
+          "differenceMetres": 2.1767782326653773e-8,
+          "source": "vertex",
+          "id": 20472
+        },
+        {
+          "differenceMetres": -1.9218119040598225e-9,
+          "source": "vertex",
+          "id": 17256
+        },
+        {
+          "differenceMetres": 1.1720179590724022e-8,
+          "source": "vertex",
+          "id": 18009
+        },
+        {
+          "differenceMetres": -0.01582606338728497,
+          "source": "vertex",
+          "id": 21572
+        }
+      ],
+      "allVertices": [
+        {
+          "differenceMetres": 2.1767782326653773e-8,
+          "source": "vertex",
+          "id": 20471
+        },
+        {
+          "differenceMetres": -1.9218119040598225e-9,
+          "source": "vertex",
+          "id": 17255
+        },
+        {
+          "differenceMetres": 1.1720179576846235e-8,
+          "source": "vertex",
+          "id": 18003
+        },
+        {
+          "differenceMetres": -0.015826063387284955,
+          "source": "vertex",
+          "id": 21565
+        }
+      ],
+      "classes": {
+        "bspline": 72,
+        "spcurve": 72,
+        "line": 402,
+        "circle": 22
+      },
+      "analytical": [
+        {
+          "differenceMetres": 2.1767782326653773e-8,
+          "source": "circle",
+          "id": 20448
+        },
+        {
+          "differenceMetres": -1.9218119040598225e-9,
+          "source": "vertex",
+          "id": 17255
+        },
+        {
+          "differenceMetres": 1.1720179576846235e-8,
+          "source": "vertex",
+          "id": 18003
+        },
+        {
+          "differenceMetres": 2.4265272680068506e-8,
+          "source": "circle",
+          "id": 21513
+        }
+      ],
+      "analyticalPlusSplineHull": [
+        {
+          "differenceMetres": 2.1767782326653773e-8,
+          "source": "circle",
+          "id": 20448
+        },
+        {
+          "differenceMetres": -1.9218119040598225e-9,
+          "source": "vertex",
+          "id": 17255
+        },
+        {
+          "differenceMetres": 1.1720179576846235e-8,
+          "source": "vertex",
+          "id": 18003
+        },
+        {
+          "differenceMetres": 2.4265272680068506e-8,
+          "source": "circle",
+          "id": 21513
+        }
+      ],
+      "radiusControl": [
+        {
+          "differenceMetres": -9.782322176743463e-7,
+          "source": "circle",
+          "id": 20448
+        },
+        {
+          "differenceMetres": -1.9218119040598225e-9,
+          "source": "vertex",
+          "id": 17255
+        },
+        {
+          "differenceMetres": 1.1720179576846235e-8,
+          "source": "vertex",
+          "id": 18003
+        },
+        {
+          "differenceMetres": 0.0000010242652726810686,
+          "source": "circle",
+          "id": 21513
+        }
+      ],
+      "notBounded": [
+        [
+          17729,
+          "spcurve"
+        ],
+        [
+          17728,
+          "spcurve"
+        ],
+        [
+          17835,
+          "spcurve"
+        ],
+        [
+          17837,
+          "spcurve"
+        ],
+        [
+          17838,
+          "spcurve"
+        ],
+        [
+          17840,
+          "spcurve"
+        ],
+        [
+          17842,
+          "spcurve"
+        ],
+        [
+          17844,
+          "spcurve"
+        ],
+        [
+          17846,
+          "spcurve"
+        ],
+        [
+          17848,
+          "spcurve"
+        ],
+        [
+          17850,
+          "spcurve"
+        ],
+        [
+          17852,
+          "spcurve"
+        ],
+        [
+          17854,
+          "spcurve"
+        ],
+        [
+          17856,
+          "spcurve"
+        ],
+        [
+          17858,
+          "spcurve"
+        ],
+        [
+          17860,
+          "spcurve"
+        ],
+        [
+          17863,
+          "spcurve"
+        ],
+        [
+          17865,
+          "spcurve"
+        ],
+        [
+          17866,
+          "spcurve"
+        ],
+        [
+          17870,
+          "spcurve"
+        ],
+        [
+          17872,
+          "spcurve"
+        ],
+        [
+          17874,
+          "spcurve"
+        ],
+        [
+          17876,
+          "spcurve"
+        ],
+        [
+          17878,
+          "spcurve"
+        ],
+        [
+          17880,
+          "spcurve"
+        ],
+        [
+          17881,
+          "spcurve"
+        ],
+        [
+          17883,
+          "spcurve"
+        ],
+        [
+          17885,
+          "spcurve"
+        ],
+        [
+          17887,
+          "spcurve"
+        ],
+        [
+          17890,
+          "spcurve"
+        ],
+        [
+          17893,
+          "spcurve"
+        ],
+        [
+          17896,
+          "spcurve"
+        ],
+        [
+          17898,
+          "spcurve"
+        ],
+        [
+          17900,
+          "spcurve"
+        ],
+        [
+          17902,
+          "spcurve"
+        ],
+        [
+          17904,
+          "spcurve"
+        ],
+        [
+          17906,
+          "spcurve"
+        ],
+        [
+          17907,
+          "spcurve"
+        ],
+        [
+          17911,
+          "spcurve"
+        ],
+        [
+          17913,
+          "spcurve"
+        ],
+        [
+          17915,
+          "spcurve"
+        ],
+        [
+          17917,
+          "spcurve"
+        ],
+        [
+          17919,
+          "spcurve"
+        ],
+        [
+          17921,
+          "spcurve"
+        ],
+        [
+          17922,
+          "spcurve"
+        ],
+        [
+          17926,
+          "spcurve"
+        ],
+        [
+          17928,
+          "spcurve"
+        ],
+        [
+          17930,
+          "spcurve"
+        ],
+        [
+          17932,
+          "spcurve"
+        ],
+        [
+          17933,
+          "spcurve"
+        ],
+        [
+          17937,
+          "spcurve"
+        ],
+        [
+          17939,
+          "spcurve"
+        ],
+        [
+          17941,
+          "spcurve"
+        ],
+        [
+          17943,
+          "spcurve"
+        ],
+        [
+          17945,
+          "spcurve"
+        ],
+        [
+          17947,
+          "spcurve"
+        ],
+        [
+          17950,
+          "spcurve"
+        ],
+        [
+          17951,
+          "spcurve"
+        ],
+        [
+          17691,
+          "spcurve"
+        ],
+        [
+          17661,
+          "spcurve"
+        ],
+        [
+          17625,
+          "spcurve"
+        ],
+        [
+          17617,
+          "spcurve"
+        ],
+        [
+          17611,
+          "spcurve"
+        ],
+        [
+          17655,
+          "spcurve"
+        ],
+        [
+          17567,
+          "spcurve"
+        ],
+        [
+          17573,
+          "spcurve"
+        ],
+        [
+          17680,
+          "spcurve"
+        ],
+        [
+          17679,
+          "spcurve"
+        ],
+        [
+          17579,
+          "spcurve"
+        ],
+        [
+          17581,
+          "spcurve"
+        ],
+        [
+          17619,
+          "spcurve"
+        ],
+        [
+          17685,
+          "spcurve"
+        ]
+      ]
+    },
+    {
+      "atom": 111,
+      "owner": 378,
+      "state": 7459,
+      "body": 2,
+      "box": 597544,
+      "lowerFaces": [
+        18982,
+        14587,
+        21745,
+        21804,
+        25793,
+        25850,
+        20529,
+        17268,
+        16946,
+        19100,
+        16867,
+        23071,
+        23083,
+        27103,
+        27089,
+        17189,
+        20387
+      ],
+      "upperFaces": [
+        19034,
+        14600,
+        25868,
+        25811,
+        21820,
+        21762,
+        20542,
+        17278,
+        16956,
+        19104,
+        16871,
+        23093,
+        23103,
+        27128,
+        27116,
+        17193,
+        20391
+      ],
+      "lower": [
+        {
+          "differenceMetres": 2.17677756930712e-8,
+          "source": "vertex",
+          "id": 20482
+        },
+        {
+          "differenceMetres": -1.9218118207930956e-9,
+          "source": "vertex",
+          "id": 17255
+        },
+        {
+          "differenceMetres": 0.015826050478498457,
+          "source": "vertex",
+          "id": 25603
+        },
+        {
+          "differenceMetres": -0.015826063387284414,
+          "source": "vertex",
+          "id": 22053
+        }
+      ],
+      "upper": [
+        {
+          "differenceMetres": 2.17677756930712e-8,
+          "source": "vertex",
+          "id": 20472
+        },
+        {
+          "differenceMetres": -1.9218118207930956e-9,
+          "source": "vertex",
+          "id": 17256
+        },
+        {
+          "differenceMetres": 0.01582605047849847,
+          "source": "vertex",
+          "id": 25957
+        },
+        {
+          "differenceMetres": -0.015826063387284428,
+          "source": "vertex",
+          "id": 21572
+        }
+      ],
+      "allVertices": [
+        {
+          "differenceMetres": 2.17677756930712e-8,
+          "source": "vertex",
+          "id": 20471
+        },
+        {
+          "differenceMetres": -1.9218118207930956e-9,
+          "source": "vertex",
+          "id": 17255
+        },
+        {
+          "differenceMetres": 0.015826050478498457,
+          "source": "vertex",
+          "id": 25958
+        },
+        {
+          "differenceMetres": -0.015826063387284414,
+          "source": "vertex",
+          "id": 21565
+        }
+      ],
+      "classes": {
+        "bspline": 72,
+        "spcurve": 72,
+        "line": 420,
+        "circle": 32
+      },
+      "analytical": [
+        {
+          "differenceMetres": 2.17677756930712e-8,
+          "source": "circle",
+          "id": 20448
+        },
+        {
+          "differenceMetres": -1.9218118207930956e-9,
+          "source": "vertex",
+          "id": 17255
+        },
+        {
+          "differenceMetres": -3.7174059178135543e-8,
+          "source": "circle",
+          "id": 25596
+        },
+        {
+          "differenceMetres": 2.426527322130223e-8,
+          "source": "circle",
+          "id": 21513
+        }
+      ],
+      "analyticalPlusSplineHull": [
+        {
+          "differenceMetres": 2.17677756930712e-8,
+          "source": "circle",
+          "id": 20448
+        },
+        {
+          "differenceMetres": -1.9218118207930956e-9,
+          "source": "vertex",
+          "id": 17255
+        },
+        {
+          "differenceMetres": -3.7174059178135543e-8,
+          "source": "circle",
+          "id": 25596
+        },
+        {
+          "differenceMetres": 2.426527322130223e-8,
+          "source": "circle",
+          "id": 21513
+        }
+      ],
+      "radiusControl": [
+        {
+          "differenceMetres": -9.782322243079289e-7,
+          "source": "circle",
+          "id": 20448
+        },
+        {
+          "differenceMetres": -1.9218118207930956e-9,
+          "source": "vertex",
+          "id": 17255
+        },
+        {
+          "differenceMetres": -0.0000010371740591791356,
+          "source": "circle",
+          "id": 25596
+        },
+        {
+          "differenceMetres": 0.0000010242652732223023,
+          "source": "circle",
+          "id": 21513
+        }
+      ],
+      "notBounded": [
+        [
+          17729,
+          "spcurve"
+        ],
+        [
+          17728,
+          "spcurve"
+        ],
+        [
+          17835,
+          "spcurve"
+        ],
+        [
+          17837,
+          "spcurve"
+        ],
+        [
+          17838,
+          "spcurve"
+        ],
+        [
+          17840,
+          "spcurve"
+        ],
+        [
+          17842,
+          "spcurve"
+        ],
+        [
+          17844,
+          "spcurve"
+        ],
+        [
+          17846,
+          "spcurve"
+        ],
+        [
+          17848,
+          "spcurve"
+        ],
+        [
+          17850,
+          "spcurve"
+        ],
+        [
+          17852,
+          "spcurve"
+        ],
+        [
+          17854,
+          "spcurve"
+        ],
+        [
+          17856,
+          "spcurve"
+        ],
+        [
+          17858,
+          "spcurve"
+        ],
+        [
+          17860,
+          "spcurve"
+        ],
+        [
+          17863,
+          "spcurve"
+        ],
+        [
+          17865,
+          "spcurve"
+        ],
+        [
+          17866,
+          "spcurve"
+        ],
+        [
+          17870,
+          "spcurve"
+        ],
+        [
+          17872,
+          "spcurve"
+        ],
+        [
+          17874,
+          "spcurve"
+        ],
+        [
+          17876,
+          "spcurve"
+        ],
+        [
+          17878,
+          "spcurve"
+        ],
+        [
+          17880,
+          "spcurve"
+        ],
+        [
+          17881,
+          "spcurve"
+        ],
+        [
+          17883,
+          "spcurve"
+        ],
+        [
+          17885,
+          "spcurve"
+        ],
+        [
+          17887,
+          "spcurve"
+        ],
+        [
+          17890,
+          "spcurve"
+        ],
+        [
+          17893,
+          "spcurve"
+        ],
+        [
+          17896,
+          "spcurve"
+        ],
+        [
+          17898,
+          "spcurve"
+        ],
+        [
+          17900,
+          "spcurve"
+        ],
+        [
+          17902,
+          "spcurve"
+        ],
+        [
+          17904,
+          "spcurve"
+        ],
+        [
+          17906,
+          "spcurve"
+        ],
+        [
+          17907,
+          "spcurve"
+        ],
+        [
+          17911,
+          "spcurve"
+        ],
+        [
+          17913,
+          "spcurve"
+        ],
+        [
+          17915,
+          "spcurve"
+        ],
+        [
+          17917,
+          "spcurve"
+        ],
+        [
+          17919,
+          "spcurve"
+        ],
+        [
+          17921,
+          "spcurve"
+        ],
+        [
+          17922,
+          "spcurve"
+        ],
+        [
+          17926,
+          "spcurve"
+        ],
+        [
+          17928,
+          "spcurve"
+        ],
+        [
+          17930,
+          "spcurve"
+        ],
+        [
+          17932,
+          "spcurve"
+        ],
+        [
+          17933,
+          "spcurve"
+        ],
+        [
+          17937,
+          "spcurve"
+        ],
+        [
+          17939,
+          "spcurve"
+        ],
+        [
+          17941,
+          "spcurve"
+        ],
+        [
+          17943,
+          "spcurve"
+        ],
+        [
+          17945,
+          "spcurve"
+        ],
+        [
+          17947,
+          "spcurve"
+        ],
+        [
+          17950,
+          "spcurve"
+        ],
+        [
+          17951,
+          "spcurve"
+        ],
+        [
+          17691,
+          "spcurve"
+        ],
+        [
+          17661,
+          "spcurve"
+        ],
+        [
+          17625,
+          "spcurve"
+        ],
+        [
+          17617,
+          "spcurve"
+        ],
+        [
+          17611,
+          "spcurve"
+        ],
+        [
+          17655,
+          "spcurve"
+        ],
+        [
+          17567,
+          "spcurve"
+        ],
+        [
+          17573,
+          "spcurve"
+        ],
+        [
+          17680,
+          "spcurve"
+        ],
+        [
+          17679,
+          "spcurve"
+        ],
+        [
+          17579,
+          "spcurve"
+        ],
+        [
+          17581,
+          "spcurve"
+        ],
+        [
+          17619,
+          "spcurve"
+        ],
+        [
+          17685,
+          "spcurve"
+        ]
+      ]
+    }
+  ]
+}
