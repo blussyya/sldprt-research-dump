@@ -1,0 +1,48 @@
+{
+  "file": "696d56a5ff27e978475e4caf2941cd32d381d7a513400a82d57841aeeaccac33",
+  "cylinder": 27,
+  "torus": 79,
+  "sharedEdge": 66,
+  "cylinderFreeEdge": 20,
+  "torusFreeEdge": 59,
+  "counts": {
+    "cylinderBase": 53,
+    "torusBase": 75,
+    "cylinderFree": 54,
+    "torusFree": 75,
+    "sharedCylinder": 126,
+    "sharedTorus": 126,
+    "bitExact": 125
+  },
+  "phase": {
+    "cylinder": 0,
+    "torus": 3.141592653589793,
+    "phaseControlMatches": 0
+  },
+  "fit": {
+    "cylinderRingRadians": 3.262201531128994e-8,
+    "torusRingRadians": 3.7926726648152e-8,
+    "transferredTorusRadians": 4.2031688352039964e-8,
+    "crossErrorMetres": 9.5606395466716e-18
+  },
+  "omitted": {
+    "indices": [
+      6,
+      47
+    ],
+    "storedNearestRadians": [
+      0.0007903086241221047,
+      0.0007903086241221047
+    ],
+    "baseGridDistanceRadians": [
+      0.0007903377744877816,
+      0.0007903377744877816
+    ],
+    "minimumRetainedRadians": 0.0023710133234633446,
+    "chordMetres": [
+      0.00006170052030467808,
+      0.00006170052030467808
+    ],
+    "minimumRetainedChordMetres": 0.00018510152237380588
+  }
+}
