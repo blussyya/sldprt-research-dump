@@ -1,0 +1,57 @@
+{
+  "byLabel": {
+    "importedFace.payloadUnknown": 33904,
+    "importedFace.recordTag": 1896,
+    "importedFaceTable.recordCount": 88
+  },
+  "conflicts": {
+    "745": {
+      "componentBody.markerFF16": 15168,
+      "componentBody.markerU16": 1896,
+      "componentBody.releaseCodeU32": 60,
+      "copiedNamingLink.documentSlot": 30,
+      "copiedNamingLink.featureId": 60,
+      "copiedNamingLink.savedSecond": 60,
+      "copiedNamingLink.shortTag": 30,
+      "directNameCopyFrame.classTag": 30,
+      "directNameCopyFrame.contextWordUnknown": 30,
+      "directNameCopyFrame.precedingWordsUnknown": 90,
+      "topologyComponent.bodyUnknown": 57828,
+      "topologyComponent.innerTag": 1896,
+      "topologyComponent.tailByteUnknown": 948,
+      "topologyReference.doubleSentinel": 15168,
+      "topologyReference.namingDocumentWordUnknown": 30,
+      "topologyReference.namingFeatureId": 60,
+      "topologyReference.namingFeatureTag": 30,
+      "topologyReference.namingSavedSecond": 60,
+      "topologyReference.namingShortTag": 30,
+      "topologyReference.namingZeroContext": 30,
+      "topologyReference.notNativeIdUnknown": 3792,
+      "topologyReference.prefixFlagsUnknown": 3792,
+      "topologyReference.prefixVariant": 3792,
+      "topologyReference.prefixWordsUnknown": 7584,
+      "topologyReference.shortTag": 1896,
+      "topologyReference.zeroWordUnknown": 1896
+    }
+  },
+  "deltaSHA256": "861b0a233d8b07536fbaca923be3e3b8f5c1656bbd3d6878021fd61d3d6be018",
+  "expandedExplicitUnknown": 179266,
+  "extractedExplicitUnknown": 12753631,
+  "newExtractedBytes": 35888,
+  "refinedByLabel": {},
+  "refinedExtractedBytes": 0,
+  "remainingBytes": {
+    "expanded": 13994,
+    "extracted": 13141281
+  },
+  "remainingCMgr": 634859,
+  "remainingDisplayLists": 763357,
+  "remainingDownstreamIdData": 0,
+  "remainingExpanded": {
+    "DisplayLists__ZLB": 5338,
+    "DisplayLists__Zip": 410,
+    "VisualStates__ZLB": 8246
+  },
+  "remainingResolvedFeatures": 6487283,
+  "remainingVisualStates": 641423
+}
