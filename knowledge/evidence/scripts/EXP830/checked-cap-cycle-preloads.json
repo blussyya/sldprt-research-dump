@@ -1,0 +1,55 @@
+{
+  "rows": [
+    [
+      "4803f393",
+      "Contents/Config-0",
+      46108,
+      412,
+      4232,
+      82,
+      "possible allocation in model atom tail at 4937",
+      [
+        [
+          69,
+          3809,
+          4048,
+          "Défaut",
+          [
+            [
+              "moCStringHandle_c",
+              true,
+              71
+            ],
+            [
+              "moCStringHandle_c",
+              true,
+              72
+            ]
+          ],
+          true,
+          true
+        ]
+      ],
+      [
+        [
+          64,
+          "moFromSktEnt3IntSurfIdRep_c"
+        ],
+        [
+          66,
+          "moFR_c"
+        ],
+        [
+          73,
+          "moEndFace3IntSurfIdRep_c"
+        ]
+      ],
+      [
+        2,
+        4,
+        null
+      ],
+      false
+    ]
+  ]
+}
