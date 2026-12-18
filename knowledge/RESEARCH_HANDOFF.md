@@ -54,6 +54,12 @@ local targets to the real first-extrusion document object. The remaining
 configuration namespaces. The marked view at version 57 follows
 a 193-byte prefix of unknown meaning. Check the two feature-cabinet
 and two profile variants before assigning any of the 123 targets.
+[EXP-768](evidence/2026-12-18_v0.5-EXP768.md) resolves those 123
+targets. All 717 selected code-10000 document contexts now pass.
+The literal cabinet closing note uses a shorter settings block
+and a preloaded environment reference. Two word-1 records in one
+profile match the independently measured distances; keep the
+flag semantics and the native edge identities open.
 
 [EXP-657](evidence/2026-12-17_v0.5-EXP657.md) retains the native delta values and array lengths. All 1,454 checked earlier states pass the graph checks across 166 files; 1,121 contain bodies. Six saved fillets revert to the same pre-fillet solid as existing STEP controls at 1 nm. Use the replay to check historical geometry before proposing links to indexed feature IDs. Those links, the full geometric check in other shapes, and the meaning of the pointer tags remain open. [EXP-658](evidence/2026-12-17_v0.5-EXP658.md) identifies the earlier native edge in eight indexed fillets and 21 independent native geometry checks. The archive edge tag still does not map directly to a native ID. [EXP-659](evidence/2026-12-17_v0.5-EXP659.md) replays typed values across all 1,277 indexed native delta sections, including depth-three forks. All 8,575 earlier states pass the pointer and graph checks; 5,777 have buildable bodies. Validate the native geometry independently before using these states to infer other feature owners. [EXP-660](evidence/2026-12-17_v0.5-EXP660.md) finds 33 independent-export matches for earlier states, all copies of one analytic shape, and no distinct earlier shape from a second Net file. The Net midpoint control checks which partial circle arc the saved sense selects. [EXP-663](evidence/2026-12-17_v0.5-EXP663.md) checks 20,431 wide intersection UV evaluations and 8,437 chart steps on replayed native states. [EXP-665](evidence/2026-12-17_v0.5-EXP665.md) finds 566 compact charts with one matching wide column set and 13 with parameter agreement but different UV presence. Compact charts with no wide copy and independent validation of populated blend UVs remain open. [EXP-664](evidence/2026-12-17_v0.5-EXP664.md) rules out an earlier saved state as the source of the four unmatched downstream ID tables. Their topology IDs remain unassigned.
 
