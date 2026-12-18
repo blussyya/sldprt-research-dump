@@ -1,0 +1,1741 @@
+{
+ "file": "704770583cbc8338f028702e0d00edf1568e32b6620174639da8a2231163302e",
+ "rows": [
+  {
+   "stream": 7,
+   "plane": 47,
+   "states": 8,
+   "shift": 0,
+   "paired": [
+    {
+     "state": "0:head",
+     "left": [
+      {
+       "face": 276,
+       "radiusMetres": 0.0016500000000000006,
+       "axisErrorMetres": 0,
+       "names": [
+        [
+         83,
+         46,
+         1582973180,
+         0,
+         10,
+         -1,
+         0,
+         1116773216,
+         3
+        ]
+       ],
+       "direct": true,
+       "coaxialMirroredSource": false,
+       "swappedLocalKey": false
+      },
+      {
+       "face": 646,
+       "radiusMetres": 0.0016500000000000006,
+       "axisErrorMetres": 0,
+       "names": [
+        [
+         59,
+         71,
+         1582979850,
+         0,
+         83,
+         46,
+         1582973180,
+         0,
+         10,
+         -1
+        ]
+       ],
+       "direct": false,
+       "coaxialMirroredSource": true,
+       "swappedLocalKey": false
+      }
+     ],
+     "right": [
+      {
+       "face": 677,
+       "radiusMetres": 0.0016500000000000006,
+       "axisErrorMetres": 0,
+       "names": [
+        [
+         59,
+         71,
+         1582979850,
+         0,
+         83,
+         46,
+         1582973180,
+         0,
+         11,
+         -1
+        ]
+       ],
+       "direct": false,
+       "coaxialMirroredSource": true,
+       "swappedLocalKey": false
+      },
+      {
+       "face": 309,
+       "radiusMetres": 0.0016500000000000006,
+       "axisErrorMetres": 0,
+       "names": [
+        [
+         83,
+         46,
+         1582973180,
+         0,
+         11,
+         -1,
+         0,
+         1116773219,
+         3
+        ]
+       ],
+       "direct": true,
+       "coaxialMirroredSource": false,
+       "swappedLocalKey": false
+      }
+     ]
+    },
+    {
+     "state": "0:419",
+     "left": [
+      {
+       "face": 276,
+       "radiusMetres": 0.0016500000000000006,
+       "axisErrorMetres": 0,
+       "names": [
+        [
+         83,
+         46,
+         1582973180,
+         0,
+         10,
+         -1,
+         0,
+         1116773216,
+         3
+        ]
+       ],
+       "direct": true,
+       "coaxialMirroredSource": false,
+       "swappedLocalKey": false
+      }
+     ],
+     "right": [
+      {
+       "face": 309,
+       "radiusMetres": 0.0016500000000000006,
+       "axisErrorMetres": 0,
+       "names": [
+        [
+         83,
+         46,
+         1582973180,
+         0,
+         11,
+         -1,
+         0,
+         1116773219,
+         3
+        ]
+       ],
+       "direct": true,
+       "coaxialMirroredSource": false,
+       "swappedLocalKey": false
+      }
+     ]
+    },
+    {
+     "state": "0:420",
+     "left": [
+      {
+       "face": 276,
+       "radiusMetres": 0.0016500000000000006,
+       "axisErrorMetres": 0,
+       "names": [
+        [
+         83,
+         46,
+         1582973180,
+         0,
+         10,
+         -1,
+         0,
+         1116773216,
+         3
+        ]
+       ],
+       "direct": true,
+       "coaxialMirroredSource": false,
+       "swappedLocalKey": false
+      }
+     ],
+     "right": [
+      {
+       "face": 309,
+       "radiusMetres": 0.0016500000000000006,
+       "axisErrorMetres": 0,
+       "names": [
+        [
+         83,
+         46,
+         1582973180,
+         0,
+         11,
+         -1,
+         0,
+         1116773219,
+         3
+        ]
+       ],
+       "direct": true,
+       "coaxialMirroredSource": false,
+       "swappedLocalKey": false
+      }
+     ]
+    },
+    {
+     "state": "0:472",
+     "left": [
+      {
+       "face": 276,
+       "radiusMetres": 0.0016500000000000006,
+       "axisErrorMetres": 0,
+       "names": [
+        [
+         83,
+         46,
+         1582973180,
+         0,
+         10,
+         -1,
+         0,
+         1116773216,
+         3
+        ]
+       ],
+       "direct": true,
+       "coaxialMirroredSource": false,
+       "swappedLocalKey": false
+      }
+     ],
+     "right": [
+      {
+       "face": 309,
+       "radiusMetres": 0.0016500000000000006,
+       "axisErrorMetres": 0,
+       "names": [
+        [
+         83,
+         46,
+         1582973180,
+         0,
+         11,
+         -1,
+         0,
+         1116773219,
+         3
+        ]
+       ],
+       "direct": true,
+       "coaxialMirroredSource": false,
+       "swappedLocalKey": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "stream": 47,
+   "plane": 47,
+   "states": 8,
+   "shift": 0,
+   "paired": [
+    {
+     "state": "0:head",
+     "left": [
+      {
+       "face": 276,
+       "radiusMetres": 0.0016500000000000006,
+       "axisErrorMetres": 0,
+       "names": [
+        [
+         83,
+         46,
+         1582973180,
+         0,
+         10,
+         -1,
+         0,
+         1116773140,
+         0
+        ]
+       ],
+       "direct": true,
+       "coaxialMirroredSource": false,
+       "swappedLocalKey": false
+      },
+      {
+       "face": 646,
+       "radiusMetres": 0.0016500000000000006,
+       "axisErrorMetres": 0,
+       "names": [
+        [
+         59,
+         71,
+         1582979850,
+         0,
+         83,
+         46,
+         1582973180,
+         0,
+         10,
+         -1
+        ]
+       ],
+       "direct": false,
+       "coaxialMirroredSource": true,
+       "swappedLocalKey": false
+      }
+     ],
+     "right": [
+      {
+       "face": 677,
+       "radiusMetres": 0.0016500000000000006,
+       "axisErrorMetres": 0,
+       "names": [
+        [
+         59,
+         71,
+         1582979850,
+         0,
+         83,
+         46,
+         1582973180,
+         0,
+         11,
+         -1
+        ]
+       ],
+       "direct": false,
+       "coaxialMirroredSource": true,
+       "swappedLocalKey": false
+      },
+      {
+       "face": 309,
+       "radiusMetres": 0.0016500000000000006,
+       "axisErrorMetres": 0,
+       "names": [
+        [
+         83,
+         46,
+         1582973180,
+         0,
+         11,
+         -1,
+         0,
+         1116773143,
+         0
+        ]
+       ],
+       "direct": true,
+       "coaxialMirroredSource": false,
+       "swappedLocalKey": false
+      }
+     ]
+    },
+    {
+     "state": "0:419",
+     "left": [
+      {
+       "face": 276,
+       "radiusMetres": 0.0016500000000000006,
+       "axisErrorMetres": 0,
+       "names": [
+        [
+         83,
+         46,
+         1582973180,
+         0,
+         10,
+         -1,
+         0,
+         1116773140,
+         0
+        ]
+       ],
+       "direct": true,
+       "coaxialMirroredSource": false,
+       "swappedLocalKey": false
+      }
+     ],
+     "right": [
+      {
+       "face": 309,
+       "radiusMetres": 0.0016500000000000006,
+       "axisErrorMetres": 0,
+       "names": [
+        [
+         83,
+         46,
+         1582973180,
+         0,
+         11,
+         -1,
+         0,
+         1116773143,
+         0
+        ]
+       ],
+       "direct": true,
+       "coaxialMirroredSource": false,
+       "swappedLocalKey": false
+      }
+     ]
+    },
+    {
+     "state": "0:420",
+     "left": [
+      {
+       "face": 276,
+       "radiusMetres": 0.0016500000000000006,
+       "axisErrorMetres": 0,
+       "names": [
+        [
+         83,
+         46,
+         1582973180,
+         0,
+         10,
+         -1,
+         0,
+         1116773140,
+         0
+        ]
+       ],
+       "direct": true,
+       "coaxialMirroredSource": false,
+       "swappedLocalKey": false
+      }
+     ],
+     "right": [
+      {
+       "face": 309,
+       "radiusMetres": 0.0016500000000000006,
+       "axisErrorMetres": 0,
+       "names": [
+        [
+         83,
+         46,
+         1582973180,
+         0,
+         11,
+         -1,
+         0,
+         1116773143,
+         0
+        ]
+       ],
+       "direct": true,
+       "coaxialMirroredSource": false,
+       "swappedLocalKey": false
+      }
+     ]
+    },
+    {
+     "state": "0:472",
+     "left": [
+      {
+       "face": 276,
+       "radiusMetres": 0.0016500000000000006,
+       "axisErrorMetres": 0,
+       "names": [
+        [
+         83,
+         46,
+         1582973180,
+         0,
+         10,
+         -1,
+         0,
+         1116773140,
+         0
+        ]
+       ],
+       "direct": true,
+       "coaxialMirroredSource": false,
+       "swappedLocalKey": false
+      }
+     ],
+     "right": [
+      {
+       "face": 309,
+       "radiusMetres": 0.0016500000000000006,
+       "axisErrorMetres": 0,
+       "names": [
+        [
+         83,
+         46,
+         1582973180,
+         0,
+         11,
+         -1,
+         0,
+         1116773143,
+         0
+        ]
+       ],
+       "direct": true,
+       "coaxialMirroredSource": false,
+       "swappedLocalKey": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "stream": 52,
+   "plane": 47,
+   "states": 8,
+   "shift": 0,
+   "paired": [
+    {
+     "state": "0:head",
+     "left": [
+      {
+       "face": 276,
+       "radiusMetres": 0.0025,
+       "axisErrorMetres": 0,
+       "names": [
+        [
+         83,
+         46,
+         1582973180,
+         0,
+         10,
+         -1,
+         0,
+         1116773292,
+         4
+        ]
+       ],
+       "direct": true,
+       "coaxialMirroredSource": false,
+       "swappedLocalKey": false
+      },
+      {
+       "face": 646,
+       "radiusMetres": 0.0025,
+       "axisErrorMetres": 0,
+       "names": [
+        [
+         59,
+         71,
+         1582979850,
+         0,
+         83,
+         46,
+         1582973180,
+         0,
+         10,
+         -1
+        ]
+       ],
+       "direct": false,
+       "coaxialMirroredSource": true,
+       "swappedLocalKey": false
+      }
+     ],
+     "right": [
+      {
+       "face": 677,
+       "radiusMetres": 0.0025,
+       "axisErrorMetres": 0,
+       "names": [
+        [
+         59,
+         71,
+         1582979850,
+         0,
+         83,
+         46,
+         1582973180,
+         0,
+         11,
+         -1
+        ]
+       ],
+       "direct": false,
+       "coaxialMirroredSource": true,
+       "swappedLocalKey": false
+      },
+      {
+       "face": 309,
+       "radiusMetres": 0.0025,
+       "axisErrorMetres": 0,
+       "names": [
+        [
+         83,
+         46,
+         1582973180,
+         0,
+         11,
+         -1,
+         0,
+         1116773295,
+         4
+        ]
+       ],
+       "direct": true,
+       "coaxialMirroredSource": false,
+       "swappedLocalKey": false
+      }
+     ]
+    },
+    {
+     "state": "0:419",
+     "left": [
+      {
+       "face": 276,
+       "radiusMetres": 0.0025,
+       "axisErrorMetres": 0,
+       "names": [
+        [
+         83,
+         46,
+         1582973180,
+         0,
+         10,
+         -1,
+         0,
+         1116773292,
+         4
+        ]
+       ],
+       "direct": true,
+       "coaxialMirroredSource": false,
+       "swappedLocalKey": false
+      }
+     ],
+     "right": [
+      {
+       "face": 309,
+       "radiusMetres": 0.0025,
+       "axisErrorMetres": 0,
+       "names": [
+        [
+         83,
+         46,
+         1582973180,
+         0,
+         11,
+         -1,
+         0,
+         1116773295,
+         4
+        ]
+       ],
+       "direct": true,
+       "coaxialMirroredSource": false,
+       "swappedLocalKey": false
+      }
+     ]
+    },
+    {
+     "state": "0:420",
+     "left": [
+      {
+       "face": 276,
+       "radiusMetres": 0.0025,
+       "axisErrorMetres": 0,
+       "names": [
+        [
+         83,
+         46,
+         1582973180,
+         0,
+         10,
+         -1,
+         0,
+         1116773292,
+         4
+        ]
+       ],
+       "direct": true,
+       "coaxialMirroredSource": false,
+       "swappedLocalKey": false
+      }
+     ],
+     "right": [
+      {
+       "face": 309,
+       "radiusMetres": 0.0025,
+       "axisErrorMetres": 0,
+       "names": [
+        [
+         83,
+         46,
+         1582973180,
+         0,
+         11,
+         -1,
+         0,
+         1116773295,
+         4
+        ]
+       ],
+       "direct": true,
+       "coaxialMirroredSource": false,
+       "swappedLocalKey": false
+      }
+     ]
+    },
+    {
+     "state": "0:472",
+     "left": [
+      {
+       "face": 276,
+       "radiusMetres": 0.0025,
+       "axisErrorMetres": 0,
+       "names": [
+        [
+         83,
+         46,
+         1582973180,
+         0,
+         10,
+         -1,
+         0,
+         1116773292,
+         4
+        ]
+       ],
+       "direct": true,
+       "coaxialMirroredSource": false,
+       "swappedLocalKey": false
+      }
+     ],
+     "right": [
+      {
+       "face": 309,
+       "radiusMetres": 0.0025,
+       "axisErrorMetres": 0,
+       "names": [
+        [
+         83,
+         46,
+         1582973180,
+         0,
+         11,
+         -1,
+         0,
+         1116773295,
+         4
+        ]
+       ],
+       "direct": true,
+       "coaxialMirroredSource": false,
+       "swappedLocalKey": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "stream": 57,
+   "plane": 47,
+   "states": 8,
+   "shift": 0,
+   "paired": [
+    {
+     "state": "0:head",
+     "left": [
+      {
+       "face": 276,
+       "radiusMetres": 0.003399999999999999,
+       "axisErrorMetres": 0,
+       "names": [
+        [
+         83,
+         46,
+         1582973180,
+         0,
+         10,
+         -1,
+         0,
+         1116773368,
+         5
+        ]
+       ],
+       "direct": true,
+       "coaxialMirroredSource": false,
+       "swappedLocalKey": false
+      },
+      {
+       "face": 646,
+       "radiusMetres": 0.003399999999999999,
+       "axisErrorMetres": 0,
+       "names": [
+        [
+         59,
+         71,
+         1582979850,
+         0,
+         83,
+         46,
+         1582973180,
+         0,
+         10,
+         -1
+        ]
+       ],
+       "direct": false,
+       "coaxialMirroredSource": true,
+       "swappedLocalKey": false
+      }
+     ],
+     "right": [
+      {
+       "face": 677,
+       "radiusMetres": 0.003399999999999999,
+       "axisErrorMetres": 0,
+       "names": [
+        [
+         59,
+         71,
+         1582979850,
+         0,
+         83,
+         46,
+         1582973180,
+         0,
+         11,
+         -1
+        ]
+       ],
+       "direct": false,
+       "coaxialMirroredSource": true,
+       "swappedLocalKey": false
+      },
+      {
+       "face": 309,
+       "radiusMetres": 0.003399999999999999,
+       "axisErrorMetres": 0,
+       "names": [
+        [
+         83,
+         46,
+         1582973180,
+         0,
+         11,
+         -1,
+         0,
+         1116773371,
+         5
+        ]
+       ],
+       "direct": true,
+       "coaxialMirroredSource": false,
+       "swappedLocalKey": false
+      }
+     ]
+    },
+    {
+     "state": "0:419",
+     "left": [
+      {
+       "face": 276,
+       "radiusMetres": 0.003399999999999999,
+       "axisErrorMetres": 0,
+       "names": [
+        [
+         83,
+         46,
+         1582973180,
+         0,
+         10,
+         -1,
+         0,
+         1116773368,
+         5
+        ]
+       ],
+       "direct": true,
+       "coaxialMirroredSource": false,
+       "swappedLocalKey": false
+      }
+     ],
+     "right": [
+      {
+       "face": 309,
+       "radiusMetres": 0.003399999999999999,
+       "axisErrorMetres": 0,
+       "names": [
+        [
+         83,
+         46,
+         1582973180,
+         0,
+         11,
+         -1,
+         0,
+         1116773371,
+         5
+        ]
+       ],
+       "direct": true,
+       "coaxialMirroredSource": false,
+       "swappedLocalKey": false
+      }
+     ]
+    },
+    {
+     "state": "0:420",
+     "left": [
+      {
+       "face": 276,
+       "radiusMetres": 0.003399999999999999,
+       "axisErrorMetres": 0,
+       "names": [
+        [
+         83,
+         46,
+         1582973180,
+         0,
+         10,
+         -1,
+         0,
+         1116773368,
+         5
+        ]
+       ],
+       "direct": true,
+       "coaxialMirroredSource": false,
+       "swappedLocalKey": false
+      }
+     ],
+     "right": [
+      {
+       "face": 309,
+       "radiusMetres": 0.003399999999999999,
+       "axisErrorMetres": 0,
+       "names": [
+        [
+         83,
+         46,
+         1582973180,
+         0,
+         11,
+         -1,
+         0,
+         1116773371,
+         5
+        ]
+       ],
+       "direct": true,
+       "coaxialMirroredSource": false,
+       "swappedLocalKey": false
+      }
+     ]
+    },
+    {
+     "state": "0:472",
+     "left": [
+      {
+       "face": 276,
+       "radiusMetres": 0.003399999999999999,
+       "axisErrorMetres": 0,
+       "names": [
+        [
+         83,
+         46,
+         1582973180,
+         0,
+         10,
+         -1,
+         0,
+         1116773368,
+         5
+        ]
+       ],
+       "direct": true,
+       "coaxialMirroredSource": false,
+       "swappedLocalKey": false
+      }
+     ],
+     "right": [
+      {
+       "face": 309,
+       "radiusMetres": 0.003399999999999999,
+       "axisErrorMetres": 0,
+       "names": [
+        [
+         83,
+         46,
+         1582973180,
+         0,
+         11,
+         -1,
+         0,
+         1116773371,
+         5
+        ]
+       ],
+       "direct": true,
+       "coaxialMirroredSource": false,
+       "swappedLocalKey": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "stream": 62,
+   "plane": 47,
+   "states": 8,
+   "shift": 0,
+   "paired": [
+    {
+     "state": "0:head",
+     "left": [
+      {
+       "face": 276,
+       "radiusMetres": 0.0016500000000000006,
+       "axisErrorMetres": 0,
+       "names": [
+        [
+         83,
+         46,
+         1582973180,
+         0,
+         10,
+         -1,
+         0,
+         1116773444,
+         6
+        ]
+       ],
+       "direct": true,
+       "coaxialMirroredSource": false,
+       "swappedLocalKey": false
+      },
+      {
+       "face": 646,
+       "radiusMetres": 0.0016500000000000006,
+       "axisErrorMetres": 0,
+       "names": [
+        [
+         59,
+         71,
+         1582979850,
+         0,
+         83,
+         46,
+         1582973180,
+         0,
+         10,
+         -1
+        ]
+       ],
+       "direct": false,
+       "coaxialMirroredSource": true,
+       "swappedLocalKey": false
+      }
+     ],
+     "right": [
+      {
+       "face": 677,
+       "radiusMetres": 0.0016500000000000006,
+       "axisErrorMetres": 0,
+       "names": [
+        [
+         59,
+         71,
+         1582979850,
+         0,
+         83,
+         46,
+         1582973180,
+         0,
+         11,
+         -1
+        ]
+       ],
+       "direct": false,
+       "coaxialMirroredSource": true,
+       "swappedLocalKey": false
+      },
+      {
+       "face": 309,
+       "radiusMetres": 0.0016500000000000006,
+       "axisErrorMetres": 0,
+       "names": [
+        [
+         83,
+         46,
+         1582973180,
+         0,
+         11,
+         -1,
+         0,
+         1116773447,
+         6
+        ]
+       ],
+       "direct": true,
+       "coaxialMirroredSource": false,
+       "swappedLocalKey": false
+      }
+     ]
+    },
+    {
+     "state": "0:419",
+     "left": [
+      {
+       "face": 276,
+       "radiusMetres": 0.0016500000000000006,
+       "axisErrorMetres": 0,
+       "names": [
+        [
+         83,
+         46,
+         1582973180,
+         0,
+         10,
+         -1,
+         0,
+         1116773444,
+         6
+        ]
+       ],
+       "direct": true,
+       "coaxialMirroredSource": false,
+       "swappedLocalKey": false
+      }
+     ],
+     "right": [
+      {
+       "face": 309,
+       "radiusMetres": 0.0016500000000000006,
+       "axisErrorMetres": 0,
+       "names": [
+        [
+         83,
+         46,
+         1582973180,
+         0,
+         11,
+         -1,
+         0,
+         1116773447,
+         6
+        ]
+       ],
+       "direct": true,
+       "coaxialMirroredSource": false,
+       "swappedLocalKey": false
+      }
+     ]
+    },
+    {
+     "state": "0:420",
+     "left": [
+      {
+       "face": 276,
+       "radiusMetres": 0.0016500000000000006,
+       "axisErrorMetres": 0,
+       "names": [
+        [
+         83,
+         46,
+         1582973180,
+         0,
+         10,
+         -1,
+         0,
+         1116773444,
+         6
+        ]
+       ],
+       "direct": true,
+       "coaxialMirroredSource": false,
+       "swappedLocalKey": false
+      }
+     ],
+     "right": [
+      {
+       "face": 309,
+       "radiusMetres": 0.0016500000000000006,
+       "axisErrorMetres": 0,
+       "names": [
+        [
+         83,
+         46,
+         1582973180,
+         0,
+         11,
+         -1,
+         0,
+         1116773447,
+         6
+        ]
+       ],
+       "direct": true,
+       "coaxialMirroredSource": false,
+       "swappedLocalKey": false
+      }
+     ]
+    },
+    {
+     "state": "0:472",
+     "left": [
+      {
+       "face": 276,
+       "radiusMetres": 0.0016500000000000006,
+       "axisErrorMetres": 0,
+       "names": [
+        [
+         83,
+         46,
+         1582973180,
+         0,
+         10,
+         -1,
+         0,
+         1116773444,
+         6
+        ]
+       ],
+       "direct": true,
+       "coaxialMirroredSource": false,
+       "swappedLocalKey": false
+      }
+     ],
+     "right": [
+      {
+       "face": 309,
+       "radiusMetres": 0.0016500000000000006,
+       "axisErrorMetres": 0,
+       "names": [
+        [
+         83,
+         46,
+         1582973180,
+         0,
+         11,
+         -1,
+         0,
+         1116773447,
+         6
+        ]
+       ],
+       "direct": true,
+       "coaxialMirroredSource": false,
+       "swappedLocalKey": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "stream": 67,
+   "plane": 47,
+   "states": 8,
+   "shift": 0,
+   "paired": [
+    {
+     "state": "0:head",
+     "left": [
+      {
+       "face": 276,
+       "radiusMetres": 0.0025,
+       "axisErrorMetres": 0,
+       "names": [
+        [
+         83,
+         46,
+         1582973180,
+         0,
+         10,
+         -1,
+         0,
+         1116773520,
+         7
+        ]
+       ],
+       "direct": true,
+       "coaxialMirroredSource": false,
+       "swappedLocalKey": false
+      },
+      {
+       "face": 646,
+       "radiusMetres": 0.0025,
+       "axisErrorMetres": 0,
+       "names": [
+        [
+         59,
+         71,
+         1582979850,
+         0,
+         83,
+         46,
+         1582973180,
+         0,
+         10,
+         -1
+        ]
+       ],
+       "direct": false,
+       "coaxialMirroredSource": true,
+       "swappedLocalKey": false
+      }
+     ],
+     "right": [
+      {
+       "face": 677,
+       "radiusMetres": 0.0025,
+       "axisErrorMetres": 0,
+       "names": [
+        [
+         59,
+         71,
+         1582979850,
+         0,
+         83,
+         46,
+         1582973180,
+         0,
+         11,
+         -1
+        ]
+       ],
+       "direct": false,
+       "coaxialMirroredSource": true,
+       "swappedLocalKey": false
+      },
+      {
+       "face": 309,
+       "radiusMetres": 0.0025,
+       "axisErrorMetres": 0,
+       "names": [
+        [
+         83,
+         46,
+         1582973180,
+         0,
+         11,
+         -1,
+         0,
+         1116773523,
+         7
+        ]
+       ],
+       "direct": true,
+       "coaxialMirroredSource": false,
+       "swappedLocalKey": false
+      }
+     ]
+    },
+    {
+     "state": "0:415",
+     "left": [
+      {
+       "face": 276,
+       "radiusMetres": 0.0025,
+       "axisErrorMetres": 0,
+       "names": [
+        [
+         83,
+         46,
+         1582973180,
+         0,
+         10,
+         -1,
+         0,
+         1116773520,
+         7
+        ]
+       ],
+       "direct": true,
+       "coaxialMirroredSource": false,
+       "swappedLocalKey": false
+      }
+     ],
+     "right": [
+      {
+       "face": 309,
+       "radiusMetres": 0.0025,
+       "axisErrorMetres": 0,
+       "names": [
+        [
+         83,
+         46,
+         1582973180,
+         0,
+         11,
+         -1,
+         0,
+         1116773523,
+         7
+        ]
+       ],
+       "direct": true,
+       "coaxialMirroredSource": false,
+       "swappedLocalKey": false
+      }
+     ]
+    },
+    {
+     "state": "0:416",
+     "left": [
+      {
+       "face": 276,
+       "radiusMetres": 0.0025,
+       "axisErrorMetres": 0,
+       "names": [
+        [
+         83,
+         46,
+         1582973180,
+         0,
+         10,
+         -1,
+         0,
+         1116773520,
+         7
+        ]
+       ],
+       "direct": true,
+       "coaxialMirroredSource": false,
+       "swappedLocalKey": false
+      }
+     ],
+     "right": [
+      {
+       "face": 309,
+       "radiusMetres": 0.0025,
+       "axisErrorMetres": 0,
+       "names": [
+        [
+         83,
+         46,
+         1582973180,
+         0,
+         11,
+         -1,
+         0,
+         1116773523,
+         7
+        ]
+       ],
+       "direct": true,
+       "coaxialMirroredSource": false,
+       "swappedLocalKey": false
+      }
+     ]
+    },
+    {
+     "state": "0:468",
+     "left": [
+      {
+       "face": 276,
+       "radiusMetres": 0.0025,
+       "axisErrorMetres": 0,
+       "names": [
+        [
+         83,
+         46,
+         1582973180,
+         0,
+         10,
+         -1,
+         0,
+         1116773520,
+         7
+        ]
+       ],
+       "direct": true,
+       "coaxialMirroredSource": false,
+       "swappedLocalKey": false
+      }
+     ],
+     "right": [
+      {
+       "face": 309,
+       "radiusMetres": 0.0025,
+       "axisErrorMetres": 0,
+       "names": [
+        [
+         83,
+         46,
+         1582973180,
+         0,
+         11,
+         -1,
+         0,
+         1116773523,
+         7
+        ]
+       ],
+       "direct": true,
+       "coaxialMirroredSource": false,
+       "swappedLocalKey": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "stream": 72,
+   "plane": 47,
+   "states": 8,
+   "shift": 0,
+   "paired": [
+    {
+     "state": "0:head",
+     "left": [
+      {
+       "face": 276,
+       "radiusMetres": 0.003399999999999999,
+       "axisErrorMetres": 0,
+       "names": [
+        [
+         83,
+         46,
+         1582973180,
+         0,
+         10,
+         -1,
+         0,
+         1116773596,
+         8
+        ]
+       ],
+       "direct": true,
+       "coaxialMirroredSource": false,
+       "swappedLocalKey": false
+      },
+      {
+       "face": 646,
+       "radiusMetres": 0.003399999999999999,
+       "axisErrorMetres": 0,
+       "names": [
+        [
+         59,
+         71,
+         1582979850,
+         0,
+         83,
+         46,
+         1582973180,
+         0,
+         10,
+         -1
+        ]
+       ],
+       "direct": false,
+       "coaxialMirroredSource": true,
+       "swappedLocalKey": false
+      }
+     ],
+     "right": [
+      {
+       "face": 677,
+       "radiusMetres": 0.003399999999999999,
+       "axisErrorMetres": 0,
+       "names": [
+        [
+         59,
+         71,
+         1582979850,
+         0,
+         83,
+         46,
+         1582973180,
+         0,
+         11,
+         -1
+        ]
+       ],
+       "direct": false,
+       "coaxialMirroredSource": true,
+       "swappedLocalKey": false
+      },
+      {
+       "face": 309,
+       "radiusMetres": 0.003399999999999999,
+       "axisErrorMetres": 0,
+       "names": [
+        [
+         83,
+         46,
+         1582973180,
+         0,
+         11,
+         -1,
+         0,
+         1116773599,
+         8
+        ]
+       ],
+       "direct": true,
+       "coaxialMirroredSource": false,
+       "swappedLocalKey": false
+      }
+     ]
+    },
+    {
+     "state": "0:415",
+     "left": [
+      {
+       "face": 276,
+       "radiusMetres": 0.003399999999999999,
+       "axisErrorMetres": 0,
+       "names": [
+        [
+         83,
+         46,
+         1582973180,
+         0,
+         10,
+         -1,
+         0,
+         1116773596,
+         8
+        ]
+       ],
+       "direct": true,
+       "coaxialMirroredSource": false,
+       "swappedLocalKey": false
+      }
+     ],
+     "right": [
+      {
+       "face": 309,
+       "radiusMetres": 0.003399999999999999,
+       "axisErrorMetres": 0,
+       "names": [
+        [
+         83,
+         46,
+         1582973180,
+         0,
+         11,
+         -1,
+         0,
+         1116773599,
+         8
+        ]
+       ],
+       "direct": true,
+       "coaxialMirroredSource": false,
+       "swappedLocalKey": false
+      }
+     ]
+    },
+    {
+     "state": "0:416",
+     "left": [
+      {
+       "face": 276,
+       "radiusMetres": 0.003399999999999999,
+       "axisErrorMetres": 0,
+       "names": [
+        [
+         83,
+         46,
+         1582973180,
+         0,
+         10,
+         -1,
+         0,
+         1116773596,
+         8
+        ]
+       ],
+       "direct": true,
+       "coaxialMirroredSource": false,
+       "swappedLocalKey": false
+      }
+     ],
+     "right": [
+      {
+       "face": 309,
+       "radiusMetres": 0.003399999999999999,
+       "axisErrorMetres": 0,
+       "names": [
+        [
+         83,
+         46,
+         1582973180,
+         0,
+         11,
+         -1,
+         0,
+         1116773599,
+         8
+        ]
+       ],
+       "direct": true,
+       "coaxialMirroredSource": false,
+       "swappedLocalKey": false
+      }
+     ]
+    },
+    {
+     "state": "0:468",
+     "left": [
+      {
+       "face": 276,
+       "radiusMetres": 0.003399999999999999,
+       "axisErrorMetres": 0,
+       "names": [
+        [
+         83,
+         46,
+         1582973180,
+         0,
+         10,
+         -1,
+         0,
+         1116773596,
+         8
+        ]
+       ],
+       "direct": true,
+       "coaxialMirroredSource": false,
+       "swappedLocalKey": false
+      }
+     ],
+     "right": [
+      {
+       "face": 309,
+       "radiusMetres": 0.003399999999999999,
+       "axisErrorMetres": 0,
+       "names": [
+        [
+         83,
+         46,
+         1582973180,
+         0,
+         11,
+         -1,
+         0,
+         1116773599,
+         8
+        ]
+       ],
+       "direct": true,
+       "coaxialMirroredSource": false,
+       "swappedLocalKey": false
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
