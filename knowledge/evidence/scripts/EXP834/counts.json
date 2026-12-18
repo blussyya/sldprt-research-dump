@@ -1,0 +1,70 @@
+{
+  "additionalChecks": {
+    "multipleFaceOrOwnerWitnesses": 161,
+    "supportOnlyBothAxes": 1,
+    "zeroPrimaryKeys": 11
+  },
+  "checkedFrames": 689,
+  "counts": {
+    "candidates": 235,
+    "fullExtent": 168,
+    "indexedSketch": 234,
+    "noMatchingSupport": 13,
+    "originRing": 211,
+    "shortExtent": 43,
+    "sourceOutOfScope": 1,
+    "supportWithoutOriginRing": 10
+  },
+  "dualAxisOriginRingMatches": 0,
+  "maxMetres": 1.3003068762034055e-15,
+  "nativeStates": 1485,
+  "parts": 150,
+  "sampleFiles": 1000,
+  "shiftedOriginRingMatches": 0,
+  "sourceFrames": 235,
+  "streams": 151,
+  "versionCounts": {
+    "7000": {
+      "candidates": 45,
+      "fullExtent": 30,
+      "indexedSketch": 45,
+      "originRing": 45,
+      "shortExtent": 15
+    },
+    "8000": {
+      "candidates": 10,
+      "fullExtent": 8,
+      "indexedSketch": 10,
+      "noMatchingSupport": 1,
+      "originRing": 8,
+      "supportWithoutOriginRing": 1
+    },
+    "9000": {
+      "candidates": 79,
+      "fullExtent": 53,
+      "indexedSketch": 79,
+      "noMatchingSupport": 5,
+      "originRing": 69,
+      "shortExtent": 16,
+      "supportWithoutOriginRing": 5
+    },
+    "10000": {
+      "candidates": 36,
+      "fullExtent": 31,
+      "indexedSketch": 36,
+      "noMatchingSupport": 2,
+      "originRing": 34,
+      "shortExtent": 3
+    },
+    "11000": {
+      "candidates": 65,
+      "fullExtent": 46,
+      "indexedSketch": 64,
+      "noMatchingSupport": 5,
+      "originRing": 55,
+      "shortExtent": 9,
+      "sourceOutOfScope": 1,
+      "supportWithoutOriginRing": 4
+    }
+  }
+}
