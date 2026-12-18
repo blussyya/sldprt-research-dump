@@ -1,0 +1,270 @@
+{
+  "file": "0739c559259803a1fcaa83be72e5af51e634eb228517e153e2df73b5eb48c61b",
+  "feature": 651,
+  "state": 13861,
+  "prior": 13909,
+  "rows": [
+    {
+      "edge": 1059,
+      "face": 1603,
+      "labels": [
+        "D0",
+        "D01"
+      ],
+      "bounds": [
+        {
+          "edge": 1549,
+          "type": "intersection",
+          "samples": 6,
+          "side": 0,
+          "wallError": 1.9170863113433427e-16,
+          "domainError": 4.390469989817637e-15,
+          "worldError": 1.0444418402013022e-17,
+          "chart": {
+            "planeT": 0,
+            "normalAxis": 1,
+            "endGap": 0,
+            "tangentError": 6.886289162178732e-14,
+            "vsArcMetres": 0.00001535662405259845
+          }
+        },
+        {
+          "edge": 1572,
+          "type": "bspline",
+          "samples": 9,
+          "side": 3,
+          "wallError": 6.439293542825908e-15,
+          "domainError": 0,
+          "worldError": 1.1107649934270853e-17,
+          "chart": null
+        },
+        {
+          "edge": 1636,
+          "type": "bspline",
+          "samples": 9,
+          "side": 1,
+          "wallError": 0,
+          "domainError": 4.440892098500626e-15,
+          "worldError": 1.0444418402013024e-17,
+          "chart": null
+        },
+        {
+          "edge": 1455,
+          "type": "bspline",
+          "samples": 9,
+          "side": 2,
+          "wallError": 4.8782999886862614e-15,
+          "domainError": 1.9170863113433427e-16,
+          "worldError": 1.474514954580286e-17,
+          "chart": null
+        }
+      ]
+    },
+    {
+      "edge": 1306,
+      "face": 1599,
+      "labels": [
+        "D02",
+        "D03"
+      ],
+      "bounds": [
+        {
+          "edge": 1624,
+          "type": "circle",
+          "samples": 9,
+          "side": 1,
+          "wallError": 0,
+          "domainError": 1.4228374967001393e-15,
+          "worldError": 1.0570971181733668e-18,
+          "chart": null
+        },
+        {
+          "edge": 1567,
+          "type": "bspline",
+          "samples": 9,
+          "side": 2,
+          "wallError": 1.4228374967001523e-16,
+          "domainError": 1.1102230246251565e-16,
+          "worldError": 7.153269818152687e-18,
+          "chart": null
+        },
+        {
+          "edge": 1627,
+          "type": "bspline",
+          "samples": 9,
+          "side": 0,
+          "wallError": 7.140933253961166e-17,
+          "domainError": 2.220446049250313e-16,
+          "worldError": 7.373371937284243e-18,
+          "chart": null
+        },
+        {
+          "edge": 1485,
+          "type": "bspline",
+          "samples": 9,
+          "side": 3,
+          "wallError": 1.7985612998927536e-14,
+          "domainError": 1.4225007304287286e-16,
+          "worldError": 3.471140604459642e-18,
+          "chart": null
+        }
+      ]
+    },
+    {
+      "edge": 1063,
+      "face": 1591,
+      "labels": [
+        "D04",
+        "D05"
+      ],
+      "bounds": [
+        {
+          "edge": 1554,
+          "type": "intersection",
+          "samples": 6,
+          "side": 0,
+          "wallError": 1.9170863113433427e-16,
+          "domainError": 3.9026399909489475e-15,
+          "worldError": 1.0551910960100404e-17,
+          "chart": {
+            "planeT": 0,
+            "normalAxis": 1,
+            "endGap": 0,
+            "tangentError": 6.61216830623054e-14,
+            "vsArcMetres": 0.000015356624052569393
+          }
+        },
+        {
+          "edge": 1518,
+          "type": "bspline",
+          "samples": 9,
+          "side": 3,
+          "wallError": 2.4424906541753444e-15,
+          "domainError": 0,
+          "worldError": 1.0971354589302191e-17,
+          "chart": null
+        },
+        {
+          "edge": 1615,
+          "type": "bspline",
+          "samples": 9,
+          "side": 1,
+          "wallError": 0,
+          "domainError": 1.9984014443252818e-15,
+          "worldError": 4.9065389333867974e-18,
+          "chart": null
+        },
+        {
+          "edge": 1541,
+          "type": "bspline",
+          "samples": 9,
+          "side": 2,
+          "wallError": 3.9026399909489475e-15,
+          "domainError": 1.9170863113433427e-16,
+          "worldError": 9.85133562538035e-18,
+          "chart": null
+        }
+      ]
+    },
+    {
+      "edge": 1295,
+      "face": 1595,
+      "labels": [
+        "D06",
+        "D07"
+      ],
+      "bounds": [
+        {
+          "edge": 1618,
+          "type": "circle",
+          "samples": 9,
+          "side": 1,
+          "wallError": 0,
+          "domainError": 2.220446049250313e-16,
+          "worldError": 3.589757209184115e-18,
+          "chart": null
+        },
+        {
+          "edge": 1525,
+          "type": "bspline",
+          "samples": 9,
+          "side": 2,
+          "wallError": 4.0027076830245604e-16,
+          "domainError": 1.423121881826708e-32,
+          "worldError": 6.939740885162004e-18,
+          "chart": null
+        },
+        {
+          "edge": 1621,
+          "type": "bspline",
+          "samples": 9,
+          "side": 0,
+          "wallError": 2.405644431451433e-16,
+          "domainError": 4.440892098500626e-15,
+          "worldError": 7.023086426956682e-18,
+          "chart": null
+        },
+        {
+          "edge": 1498,
+          "type": "bspline",
+          "samples": 9,
+          "side": 3,
+          "wallError": 4.440892098500626e-15,
+          "domainError": 3.1256245994518478e-18,
+          "worldError": 3.478657972451205e-18,
+          "chart": null
+        }
+      ]
+    },
+    {
+      "edge": 1180,
+      "face": 1605,
+      "labels": [
+        "D08",
+        "D09"
+      ],
+      "bounds": [
+        {
+          "edge": 1633,
+          "type": "circle",
+          "samples": 9,
+          "side": 1,
+          "wallError": 0,
+          "domainError": 2.4391499943430645e-16,
+          "worldError": 1.5178830414797062e-18,
+          "chart": null
+        },
+        {
+          "edge": 1462,
+          "type": "bspline",
+          "samples": 9,
+          "side": 2,
+          "wallError": 2.186824132859326e-15,
+          "domainError": 0,
+          "worldError": 1.057027615749269e-17,
+          "chart": null
+        },
+        {
+          "edge": 1638,
+          "type": "bspline",
+          "samples": 9,
+          "side": 0,
+          "wallError": 5.503877242546641e-17,
+          "domainError": 1.8293624957573192e-15,
+          "worldError": 7.05981306231723e-18,
+          "chart": null
+        },
+        {
+          "edge": 1496,
+          "type": "bspline",
+          "samples": 9,
+          "side": 3,
+          "wallError": 1.1102230246251565e-14,
+          "domainError": 3.7116792118490945e-17,
+          "worldError": 3.469446951953614e-18,
+          "chart": null
+        }
+      ]
+    }
+  ]
+}
