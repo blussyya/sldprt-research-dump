@@ -1,0 +1,3397 @@
+{
+ "pairs": 62,
+ "readErrors": 0,
+ "rows": [
+  {
+   "hash": "0213ffbcba1f2d95de22445b62d35faaa2ee26d43fc644b03a91cca06159b811",
+   "code": 15000,
+   "cylinderCount": 2,
+   "native": [
+    [
+     202,
+     "cylinder",
+     [
+      1,
+      1
+     ],
+     false
+    ],
+    [
+     1,
+     "plane",
+     [
+      1,
+      1,
+      4
+     ],
+     false
+    ],
+    [
+     156,
+     "cylinder",
+     [
+      1,
+      1
+     ],
+     false
+    ],
+    [
+     48,
+     "plane",
+     [
+      1,
+      1,
+      4
+     ],
+     true
+    ],
+    [
+     90,
+     "plane",
+     [
+      4
+     ],
+     false
+    ],
+    [
+     88,
+     "plane",
+     [
+      4
+     ],
+     false
+    ],
+    [
+     86,
+     "plane",
+     [
+      4
+     ],
+     false
+    ],
+    [
+     84,
+     "plane",
+     [
+      4
+     ],
+     false
+    ]
+   ],
+   "linkedNative": [
+    90,
+    88,
+    86,
+    84,
+    1,
+    48,
+    156,
+    202
+   ],
+   "stl": {
+    "runs": [
+     {
+      "id": 90,
+      "triangles": 2
+     },
+     {
+      "id": 88,
+      "triangles": 2
+     },
+     {
+      "id": 86,
+      "triangles": 2
+     },
+     {
+      "id": 84,
+      "triangles": 2
+     },
+     {
+      "id": 1,
+      "triangles": 82
+     },
+     {
+      "id": 48,
+      "triangles": 82
+     },
+     {
+      "id": 156,
+      "triangles": 78
+     },
+     {
+      "id": 202,
+      "triangles": 74
+     }
+    ],
+    "unknown": 0,
+    "ambiguous": 0,
+    "flat": 0,
+    "missing": [],
+    "rules": {
+     "native": false,
+     "reverse": false,
+     "nativeLastSwap": false,
+     "idsDesc": false,
+     "sidesCapsHole": false,
+     "sidesSwappedCapsHole": false,
+     "holeSidesCaps": false,
+     "holeSidesSwappedCaps": false,
+     "sidesHoleCaps": false,
+     "sidesHoleSwappedCaps": false,
+     "shellNext": true
+    }
+   },
+   "display": {
+    "runs": [
+     {
+      "id": 90,
+      "triangles": 2
+     },
+     {
+      "id": 88,
+      "triangles": 2
+     },
+     {
+      "id": 86,
+      "triangles": 2
+     },
+     {
+      "id": 84,
+      "triangles": 2
+     },
+     {
+      "id": 1,
+      "triangles": 67
+     },
+     {
+      "id": 48,
+      "triangles": 67
+     },
+     {
+      "id": 156,
+      "triangles": 68
+     },
+     {
+      "id": 202,
+      "triangles": 54
+     }
+    ],
+    "unknown": 0,
+    "ambiguous": 0,
+    "flat": 0,
+    "missing": [],
+    "rules": {
+     "native": false,
+     "reverse": false,
+     "nativeLastSwap": false,
+     "idsDesc": false,
+     "sidesCapsHole": false,
+     "sidesSwappedCapsHole": false,
+     "holeSidesCaps": false,
+     "holeSidesSwappedCaps": false,
+     "sidesHoleCaps": false,
+     "sidesHoleSwappedCaps": false,
+     "shellNext": true
+    }
+   }
+  },
+  {
+   "hash": "1fca948b6ab1a3ea94eec6f1013cdf60c81dcf9a4fbdb0b2fe100afdd9ba07c9",
+   "code": 15000,
+   "cylinderCount": 2,
+   "native": [
+    [
+     202,
+     "cylinder",
+     [
+      1,
+      1
+     ],
+     false
+    ],
+    [
+     1,
+     "plane",
+     [
+      1,
+      1,
+      4
+     ],
+     false
+    ],
+    [
+     156,
+     "cylinder",
+     [
+      1,
+      1
+     ],
+     false
+    ],
+    [
+     48,
+     "plane",
+     [
+      1,
+      1,
+      4
+     ],
+     true
+    ],
+    [
+     90,
+     "plane",
+     [
+      4
+     ],
+     false
+    ],
+    [
+     88,
+     "plane",
+     [
+      4
+     ],
+     false
+    ],
+    [
+     86,
+     "plane",
+     [
+      4
+     ],
+     false
+    ],
+    [
+     84,
+     "plane",
+     [
+      4
+     ],
+     false
+    ]
+   ],
+   "linkedNative": [
+    90,
+    88,
+    86,
+    84,
+    1,
+    48,
+    156,
+    202
+   ],
+   "stl": {
+    "runs": [
+     {
+      "id": 90,
+      "triangles": 2
+     },
+     {
+      "id": 88,
+      "triangles": 2
+     },
+     {
+      "id": 86,
+      "triangles": 2
+     },
+     {
+      "id": 84,
+      "triangles": 2
+     },
+     {
+      "id": 1,
+      "triangles": 84
+     },
+     {
+      "id": 48,
+      "triangles": 84
+     },
+     {
+      "id": 156,
+      "triangles": 78
+     },
+     {
+      "id": 202,
+      "triangles": 78
+     }
+    ],
+    "unknown": 0,
+    "ambiguous": 0,
+    "flat": 0,
+    "missing": [],
+    "rules": {
+     "native": false,
+     "reverse": false,
+     "nativeLastSwap": false,
+     "idsDesc": false,
+     "sidesCapsHole": false,
+     "sidesSwappedCapsHole": false,
+     "holeSidesCaps": false,
+     "holeSidesSwappedCaps": false,
+     "sidesHoleCaps": false,
+     "sidesHoleSwappedCaps": false,
+     "shellNext": true
+    }
+   },
+   "display": {
+    "runs": [
+     {
+      "id": 90,
+      "triangles": 2
+     },
+     {
+      "id": 88,
+      "triangles": 2
+     },
+     {
+      "id": 86,
+      "triangles": 2
+     },
+     {
+      "id": 84,
+      "triangles": 2
+     },
+     {
+      "id": 1,
+      "triangles": 74
+     },
+     {
+      "id": 48,
+      "triangles": 74
+     },
+     {
+      "id": 156,
+      "triangles": 68
+     },
+     {
+      "id": 202,
+      "triangles": 68
+     }
+    ],
+    "unknown": 0,
+    "ambiguous": 0,
+    "flat": 0,
+    "missing": [],
+    "rules": {
+     "native": false,
+     "reverse": false,
+     "nativeLastSwap": false,
+     "idsDesc": false,
+     "sidesCapsHole": false,
+     "sidesSwappedCapsHole": false,
+     "holeSidesCaps": false,
+     "holeSidesSwappedCaps": false,
+     "sidesHoleCaps": false,
+     "sidesHoleSwappedCaps": false,
+     "shellNext": true
+    }
+   }
+  },
+  {
+   "hash": "3312824fd9748bd24e5c5c87a228825e097c6f55ea88c896703e2cdb43d45df2",
+   "code": 4700,
+   "cylinderCount": 1,
+   "native": [
+    [
+     142,
+     "plane",
+     [
+      4,
+      1
+     ],
+     false
+    ],
+    [
+     136,
+     "plane",
+     [
+      4,
+      1
+     ],
+     true
+    ],
+    [
+     79,
+     "plane",
+     [
+      4
+     ],
+     false
+    ],
+    [
+     81,
+     "plane",
+     [
+      4
+     ],
+     false
+    ],
+    [
+     83,
+     "plane",
+     [
+      4
+     ],
+     false
+    ],
+    [
+     85,
+     "plane",
+     [
+      4
+     ],
+     false
+    ],
+    [
+     151,
+     "cylinder",
+     [
+      1,
+      1
+     ],
+     false
+    ]
+   ],
+   "linkedNative": [
+    142,
+    136,
+    85,
+    83,
+    81,
+    79,
+    151
+   ],
+   "stl": {
+    "runs": [
+     {
+      "id": 136,
+      "triangles": 44
+     },
+     {
+      "id": 85,
+      "triangles": 2
+     },
+     {
+      "id": 83,
+      "triangles": 2
+     },
+     {
+      "id": 81,
+      "triangles": 2
+     },
+     {
+      "id": 79,
+      "triangles": 2
+     },
+     {
+      "id": 151,
+      "triangles": 80
+     }
+    ],
+    "unknown": 0,
+    "ambiguous": 0,
+    "flat": 0,
+    "missing": [
+     142
+    ],
+    "rules": {
+     "native": false,
+     "reverse": false,
+     "nativeLastSwap": false,
+     "idsDesc": false,
+     "sidesCapsHole": false,
+     "sidesSwappedCapsHole": false,
+     "holeSidesCaps": false,
+     "holeSidesSwappedCaps": false,
+     "sidesHoleCaps": false,
+     "sidesHoleSwappedCaps": false,
+     "shellNext": true
+    }
+   },
+   "display": {
+    "runs": [
+     {
+      "id": 142,
+      "triangles": 38
+     },
+     {
+      "id": 136,
+      "triangles": 38
+     },
+     {
+      "id": 85,
+      "triangles": 2
+     },
+     {
+      "id": 83,
+      "triangles": 2
+     },
+     {
+      "id": 81,
+      "triangles": 2
+     },
+     {
+      "id": 79,
+      "triangles": 2
+     },
+     {
+      "id": 151,
+      "triangles": 68
+     }
+    ],
+    "unknown": 0,
+    "ambiguous": 0,
+    "flat": 0,
+    "missing": [],
+    "rules": {
+     "native": false,
+     "reverse": false,
+     "nativeLastSwap": false,
+     "idsDesc": false,
+     "sidesCapsHole": false,
+     "sidesSwappedCapsHole": false,
+     "holeSidesCaps": false,
+     "holeSidesSwappedCaps": false,
+     "sidesHoleCaps": false,
+     "sidesHoleSwappedCaps": false,
+     "shellNext": true
+    }
+   }
+  },
+  {
+   "hash": "38ff0e82f9f92002e2cb6092345bbd76b19e5a40e3d085f1e36a0d3139f4f8e3",
+   "code": 15000,
+   "cylinderCount": 1,
+   "native": [
+    [
+     156,
+     "cylinder",
+     [
+      1,
+      1
+     ],
+     false
+    ],
+    [
+     1,
+     "plane",
+     [
+      1,
+      4
+     ],
+     false
+    ],
+    [
+     48,
+     "plane",
+     [
+      1,
+      4
+     ],
+     true
+    ],
+    [
+     84,
+     "plane",
+     [
+      4
+     ],
+     false
+    ],
+    [
+     90,
+     "plane",
+     [
+      4
+     ],
+     false
+    ],
+    [
+     88,
+     "plane",
+     [
+      4
+     ],
+     false
+    ],
+    [
+     86,
+     "plane",
+     [
+      4
+     ],
+     false
+    ]
+   ],
+   "linkedNative": [
+    90,
+    88,
+    86,
+    84,
+    1,
+    48,
+    156
+   ],
+   "stl": {
+    "runs": [
+     {
+      "id": 90,
+      "triangles": 2
+     },
+     {
+      "id": 88,
+      "triangles": 2
+     },
+     {
+      "id": 86,
+      "triangles": 2
+     },
+     {
+      "id": 84,
+      "triangles": 2
+     },
+     {
+      "id": 1,
+      "triangles": 43
+     },
+     {
+      "id": 48,
+      "triangles": 43
+     },
+     {
+      "id": 156,
+      "triangles": 78
+     }
+    ],
+    "unknown": 0,
+    "ambiguous": 0,
+    "flat": 0,
+    "missing": [],
+    "rules": {
+     "native": false,
+     "reverse": false,
+     "nativeLastSwap": false,
+     "idsDesc": false,
+     "sidesCapsHole": false,
+     "sidesSwappedCapsHole": false,
+     "holeSidesCaps": false,
+     "holeSidesSwappedCaps": false,
+     "sidesHoleCaps": false,
+     "sidesHoleSwappedCaps": false,
+     "shellNext": true
+    }
+   },
+   "display": {
+    "runs": [
+     {
+      "id": 90,
+      "triangles": 2
+     },
+     {
+      "id": 88,
+      "triangles": 2
+     },
+     {
+      "id": 86,
+      "triangles": 2
+     },
+     {
+      "id": 84,
+      "triangles": 2
+     },
+     {
+      "id": 1,
+      "triangles": 38
+     },
+     {
+      "id": 48,
+      "triangles": 38
+     },
+     {
+      "id": 156,
+      "triangles": 68
+     }
+    ],
+    "unknown": 0,
+    "ambiguous": 0,
+    "flat": 0,
+    "missing": [],
+    "rules": {
+     "native": false,
+     "reverse": false,
+     "nativeLastSwap": false,
+     "idsDesc": false,
+     "sidesCapsHole": false,
+     "sidesSwappedCapsHole": false,
+     "holeSidesCaps": false,
+     "holeSidesSwappedCaps": false,
+     "sidesHoleCaps": false,
+     "sidesHoleSwappedCaps": false,
+     "shellNext": true
+    }
+   }
+  },
+  {
+   "hash": "3dd9eaf83e44f81d769e852b6468bf04de7a565e75cb49fcfc34f3aeaf6cbd96",
+   "code": 15000,
+   "cylinderCount": 1,
+   "native": [
+    [
+     156,
+     "cylinder",
+     [
+      1,
+      1
+     ],
+     false
+    ],
+    [
+     1,
+     "plane",
+     [
+      1,
+      4
+     ],
+     false
+    ],
+    [
+     48,
+     "plane",
+     [
+      1,
+      4
+     ],
+     true
+    ],
+    [
+     84,
+     "plane",
+     [
+      4
+     ],
+     false
+    ],
+    [
+     90,
+     "plane",
+     [
+      4
+     ],
+     false
+    ],
+    [
+     88,
+     "plane",
+     [
+      4
+     ],
+     false
+    ],
+    [
+     86,
+     "plane",
+     [
+      4
+     ],
+     false
+    ]
+   ],
+   "linkedNative": [
+    90,
+    88,
+    86,
+    84,
+    1,
+    48,
+    156
+   ],
+   "stl": {
+    "runs": [
+     {
+      "id": 90,
+      "triangles": 2
+     },
+     {
+      "id": 88,
+      "triangles": 2
+     },
+     {
+      "id": 86,
+      "triangles": 2
+     },
+     {
+      "id": 84,
+      "triangles": 2
+     },
+     {
+      "id": 1,
+      "triangles": 41
+     },
+     {
+      "id": 48,
+      "triangles": 41
+     },
+     {
+      "id": 156,
+      "triangles": 74
+     }
+    ],
+    "unknown": 0,
+    "ambiguous": 0,
+    "flat": 0,
+    "missing": [],
+    "rules": {
+     "native": false,
+     "reverse": false,
+     "nativeLastSwap": false,
+     "idsDesc": false,
+     "sidesCapsHole": false,
+     "sidesSwappedCapsHole": false,
+     "holeSidesCaps": false,
+     "holeSidesSwappedCaps": false,
+     "sidesHoleCaps": false,
+     "sidesHoleSwappedCaps": false,
+     "shellNext": true
+    }
+   },
+   "display": {
+    "runs": [
+     {
+      "id": 90,
+      "triangles": 2
+     },
+     {
+      "id": 88,
+      "triangles": 2
+     },
+     {
+      "id": 86,
+      "triangles": 2
+     },
+     {
+      "id": 84,
+      "triangles": 2
+     },
+     {
+      "id": 1,
+      "triangles": 31
+     },
+     {
+      "id": 48,
+      "triangles": 31
+     },
+     {
+      "id": 156,
+      "triangles": 54
+     }
+    ],
+    "unknown": 0,
+    "ambiguous": 0,
+    "flat": 0,
+    "missing": [],
+    "rules": {
+     "native": false,
+     "reverse": false,
+     "nativeLastSwap": false,
+     "idsDesc": false,
+     "sidesCapsHole": false,
+     "sidesSwappedCapsHole": false,
+     "holeSidesCaps": false,
+     "holeSidesSwappedCaps": false,
+     "sidesHoleCaps": false,
+     "sidesHoleSwappedCaps": false,
+     "shellNext": true
+    }
+   }
+  },
+  {
+   "hash": "60c71002393a2618fdda2a587bbe925592617bcaf6c4c38d5e17c713431b8ee7",
+   "code": 4700,
+   "cylinderCount": 1,
+   "native": [
+    [
+     142,
+     "plane",
+     [
+      4,
+      1
+     ],
+     false
+    ],
+    [
+     136,
+     "plane",
+     [
+      4,
+      1
+     ],
+     true
+    ],
+    [
+     79,
+     "plane",
+     [
+      4
+     ],
+     false
+    ],
+    [
+     81,
+     "plane",
+     [
+      4
+     ],
+     false
+    ],
+    [
+     83,
+     "plane",
+     [
+      4
+     ],
+     false
+    ],
+    [
+     85,
+     "plane",
+     [
+      4
+     ],
+     false
+    ],
+    [
+     151,
+     "cylinder",
+     [
+      1,
+      1
+     ],
+     false
+    ]
+   ],
+   "linkedNative": [
+    142,
+    136,
+    85,
+    83,
+    81,
+    79,
+    151
+   ],
+   "stl": {
+    "runs": [
+     {
+      "id": 136,
+      "triangles": 44
+     },
+     {
+      "id": 85,
+      "triangles": 2
+     },
+     {
+      "id": 83,
+      "triangles": 2
+     },
+     {
+      "id": 81,
+      "triangles": 2
+     },
+     {
+      "id": 79,
+      "triangles": 2
+     },
+     {
+      "id": 151,
+      "triangles": 80
+     }
+    ],
+    "unknown": 0,
+    "ambiguous": 0,
+    "flat": 0,
+    "missing": [
+     142
+    ],
+    "rules": {
+     "native": false,
+     "reverse": false,
+     "nativeLastSwap": false,
+     "idsDesc": false,
+     "sidesCapsHole": false,
+     "sidesSwappedCapsHole": false,
+     "holeSidesCaps": false,
+     "holeSidesSwappedCaps": false,
+     "sidesHoleCaps": false,
+     "sidesHoleSwappedCaps": false,
+     "shellNext": true
+    }
+   },
+   "display": {
+    "runs": [
+     {
+      "id": 142,
+      "triangles": 38
+     },
+     {
+      "id": 136,
+      "triangles": 38
+     },
+     {
+      "id": 85,
+      "triangles": 2
+     },
+     {
+      "id": 83,
+      "triangles": 2
+     },
+     {
+      "id": 81,
+      "triangles": 2
+     },
+     {
+      "id": 79,
+      "triangles": 2
+     },
+     {
+      "id": 151,
+      "triangles": 68
+     }
+    ],
+    "unknown": 0,
+    "ambiguous": 0,
+    "flat": 0,
+    "missing": [],
+    "rules": {
+     "native": false,
+     "reverse": false,
+     "nativeLastSwap": false,
+     "idsDesc": false,
+     "sidesCapsHole": false,
+     "sidesSwappedCapsHole": false,
+     "holeSidesCaps": false,
+     "holeSidesSwappedCaps": false,
+     "sidesHoleCaps": false,
+     "sidesHoleSwappedCaps": false,
+     "shellNext": true
+    }
+   }
+  },
+  {
+   "hash": "79d429ac3fe0858fd93e49a0f36df219e7f7075db1f6f5af4ee39d709cc05afb",
+   "code": 15000,
+   "cylinderCount": 2,
+   "native": [
+    [
+     1,
+     "plane",
+     [
+      1,
+      1,
+      4
+     ],
+     false
+    ],
+    [
+     186,
+     "cylinder",
+     [
+      1,
+      1
+     ],
+     false
+    ],
+    [
+     48,
+     "plane",
+     [
+      1,
+      1,
+      4
+     ],
+     true
+    ],
+    [
+     90,
+     "plane",
+     [
+      4
+     ],
+     false
+    ],
+    [
+     88,
+     "plane",
+     [
+      4
+     ],
+     false
+    ],
+    [
+     86,
+     "plane",
+     [
+      4
+     ],
+     false
+    ],
+    [
+     84,
+     "plane",
+     [
+      4
+     ],
+     false
+    ],
+    [
+     168,
+     "cylinder",
+     [
+      1,
+      1
+     ],
+     false
+    ]
+   ],
+   "linkedNative": [
+    90,
+    88,
+    86,
+    84,
+    1,
+    48,
+    186,
+    168
+   ],
+   "stl": {
+    "runs": [
+     {
+      "id": 90,
+      "triangles": 2
+     },
+     {
+      "id": 88,
+      "triangles": 2
+     },
+     {
+      "id": 86,
+      "triangles": 2
+     },
+     {
+      "id": 84,
+      "triangles": 2
+     },
+     {
+      "id": 1,
+      "triangles": 86
+     },
+     {
+      "id": 48,
+      "triangles": 86
+     },
+     {
+      "id": 186,
+      "triangles": 80
+     },
+     {
+      "id": 168,
+      "triangles": 80
+     }
+    ],
+    "unknown": 0,
+    "ambiguous": 0,
+    "flat": 0,
+    "missing": [],
+    "rules": {
+     "native": false,
+     "reverse": false,
+     "nativeLastSwap": false,
+     "idsDesc": false,
+     "sidesCapsHole": false,
+     "sidesSwappedCapsHole": false,
+     "holeSidesCaps": false,
+     "holeSidesSwappedCaps": false,
+     "sidesHoleCaps": false,
+     "sidesHoleSwappedCaps": false,
+     "shellNext": true
+    }
+   },
+   "display": {
+    "runs": [
+     {
+      "id": 90,
+      "triangles": 2
+     },
+     {
+      "id": 88,
+      "triangles": 2
+     },
+     {
+      "id": 86,
+      "triangles": 2
+     },
+     {
+      "id": 84,
+      "triangles": 2
+     },
+     {
+      "id": 1,
+      "triangles": 74
+     },
+     {
+      "id": 48,
+      "triangles": 74
+     },
+     {
+      "id": 186,
+      "triangles": 68
+     },
+     {
+      "id": 168,
+      "triangles": 68
+     }
+    ],
+    "unknown": 0,
+    "ambiguous": 0,
+    "flat": 0,
+    "missing": [],
+    "rules": {
+     "native": false,
+     "reverse": false,
+     "nativeLastSwap": false,
+     "idsDesc": false,
+     "sidesCapsHole": false,
+     "sidesSwappedCapsHole": false,
+     "holeSidesCaps": false,
+     "holeSidesSwappedCaps": false,
+     "sidesHoleCaps": false,
+     "sidesHoleSwappedCaps": false,
+     "shellNext": true
+    }
+   }
+  },
+  {
+   "hash": "992519fdcf8c213d04c6226d19fb20a1e3ed4db3f8a86f8043c2f268b4799066",
+   "code": 15000,
+   "cylinderCount": 1,
+   "native": [
+    [
+     1,
+     "plane",
+     [
+      1,
+      4
+     ],
+     false
+    ],
+    [
+     48,
+     "plane",
+     [
+      1,
+      4
+     ],
+     true
+    ],
+    [
+     84,
+     "plane",
+     [
+      4
+     ],
+     false
+    ],
+    [
+     90,
+     "plane",
+     [
+      4
+     ],
+     false
+    ],
+    [
+     88,
+     "plane",
+     [
+      4
+     ],
+     false
+    ],
+    [
+     86,
+     "plane",
+     [
+      4
+     ],
+     false
+    ],
+    [
+     180,
+     "cylinder",
+     [
+      1,
+      1
+     ],
+     false
+    ]
+   ],
+   "linkedNative": [
+    90,
+    88,
+    86,
+    84,
+    1,
+    48,
+    180
+   ],
+   "stl": {
+    "runs": [
+     {
+      "id": 90,
+      "triangles": 2
+     },
+     {
+      "id": 88,
+      "triangles": 2
+     },
+     {
+      "id": 86,
+      "triangles": 2
+     },
+     {
+      "id": 84,
+      "triangles": 2
+     },
+     {
+      "id": 1,
+      "triangles": 44
+     },
+     {
+      "id": 48,
+      "triangles": 44
+     },
+     {
+      "id": 180,
+      "triangles": 80
+     }
+    ],
+    "unknown": 0,
+    "ambiguous": 0,
+    "flat": 0,
+    "missing": [],
+    "rules": {
+     "native": false,
+     "reverse": false,
+     "nativeLastSwap": false,
+     "idsDesc": false,
+     "sidesCapsHole": false,
+     "sidesSwappedCapsHole": false,
+     "holeSidesCaps": false,
+     "holeSidesSwappedCaps": false,
+     "sidesHoleCaps": false,
+     "sidesHoleSwappedCaps": false,
+     "shellNext": true
+    }
+   },
+   "display": {
+    "runs": [
+     {
+      "id": 90,
+      "triangles": 2
+     },
+     {
+      "id": 88,
+      "triangles": 2
+     },
+     {
+      "id": 86,
+      "triangles": 2
+     },
+     {
+      "id": 84,
+      "triangles": 2
+     },
+     {
+      "id": 1,
+      "triangles": 38
+     },
+     {
+      "id": 48,
+      "triangles": 38
+     },
+     {
+      "id": 180,
+      "triangles": 68
+     }
+    ],
+    "unknown": 0,
+    "ambiguous": 0,
+    "flat": 0,
+    "missing": [],
+    "rules": {
+     "native": false,
+     "reverse": false,
+     "nativeLastSwap": false,
+     "idsDesc": false,
+     "sidesCapsHole": false,
+     "sidesSwappedCapsHole": false,
+     "holeSidesCaps": false,
+     "holeSidesSwappedCaps": false,
+     "sidesHoleCaps": false,
+     "sidesHoleSwappedCaps": false,
+     "shellNext": true
+    }
+   }
+  },
+  {
+   "hash": "a6b03cf80fc1bd6e58a8dcd2cd01c0f10b24f91439a561565b9e09f42519e359",
+   "code": 15000,
+   "cylinderCount": 1,
+   "native": [
+    [
+     1,
+     "plane",
+     [
+      1,
+      4
+     ],
+     false
+    ],
+    [
+     48,
+     "plane",
+     [
+      1,
+      4
+     ],
+     true
+    ],
+    [
+     84,
+     "plane",
+     [
+      4
+     ],
+     false
+    ],
+    [
+     90,
+     "plane",
+     [
+      4
+     ],
+     false
+    ],
+    [
+     88,
+     "plane",
+     [
+      4
+     ],
+     false
+    ],
+    [
+     86,
+     "plane",
+     [
+      4
+     ],
+     false
+    ],
+    [
+     156,
+     "cylinder",
+     [
+      1,
+      1
+     ],
+     false
+    ]
+   ],
+   "linkedNative": [
+    90,
+    88,
+    86,
+    84,
+    1,
+    48,
+    156
+   ],
+   "stl": {
+    "runs": [
+     {
+      "id": 90,
+      "triangles": 2
+     },
+     {
+      "id": 88,
+      "triangles": 2
+     },
+     {
+      "id": 86,
+      "triangles": 2
+     },
+     {
+      "id": 84,
+      "triangles": 2
+     },
+     {
+      "id": 1,
+      "triangles": 44
+     },
+     {
+      "id": 48,
+      "triangles": 44
+     },
+     {
+      "id": 156,
+      "triangles": 80
+     }
+    ],
+    "unknown": 0,
+    "ambiguous": 0,
+    "flat": 0,
+    "missing": [],
+    "rules": {
+     "native": false,
+     "reverse": false,
+     "nativeLastSwap": false,
+     "idsDesc": false,
+     "sidesCapsHole": false,
+     "sidesSwappedCapsHole": false,
+     "holeSidesCaps": false,
+     "holeSidesSwappedCaps": false,
+     "sidesHoleCaps": false,
+     "sidesHoleSwappedCaps": false,
+     "shellNext": true
+    }
+   },
+   "display": {
+    "runs": [
+     {
+      "id": 90,
+      "triangles": 2
+     },
+     {
+      "id": 88,
+      "triangles": 2
+     },
+     {
+      "id": 86,
+      "triangles": 2
+     },
+     {
+      "id": 84,
+      "triangles": 2
+     },
+     {
+      "id": 1,
+      "triangles": 38
+     },
+     {
+      "id": 48,
+      "triangles": 38
+     },
+     {
+      "id": 156,
+      "triangles": 68
+     }
+    ],
+    "unknown": 0,
+    "ambiguous": 0,
+    "flat": 0,
+    "missing": [],
+    "rules": {
+     "native": false,
+     "reverse": false,
+     "nativeLastSwap": false,
+     "idsDesc": false,
+     "sidesCapsHole": false,
+     "sidesSwappedCapsHole": false,
+     "holeSidesCaps": false,
+     "holeSidesSwappedCaps": false,
+     "sidesHoleCaps": false,
+     "sidesHoleSwappedCaps": false,
+     "shellNext": true
+    }
+   }
+  },
+  {
+   "hash": "b01658e263595eeee875a9cc1807d615ec5ae0feb4752fac6f85c3292d4a8276",
+   "code": 4700,
+   "cylinderCount": 2,
+   "native": [
+    [
+     180,
+     "plane",
+     [
+      1,
+      4,
+      1
+     ],
+     false
+    ],
+    [
+     174,
+     "plane",
+     [
+      1,
+      4,
+      1
+     ],
+     true
+    ],
+    [
+     79,
+     "plane",
+     [
+      4
+     ],
+     false
+    ],
+    [
+     81,
+     "plane",
+     [
+      4
+     ],
+     false
+    ],
+    [
+     83,
+     "plane",
+     [
+      4
+     ],
+     false
+    ],
+    [
+     85,
+     "plane",
+     [
+      4
+     ],
+     false
+    ],
+    [
+     151,
+     "cylinder",
+     [
+      1,
+      1
+     ],
+     false
+    ],
+    [
+     189,
+     "cylinder",
+     [
+      1,
+      1
+     ],
+     false
+    ]
+   ],
+   "linkedNative": [
+    180,
+    174,
+    85,
+    83,
+    81,
+    79,
+    151,
+    189
+   ],
+   "stl": {
+    "runs": [
+     {
+      "id": 174,
+      "triangles": 84
+     },
+     {
+      "id": 85,
+      "triangles": 2
+     },
+     {
+      "id": 83,
+      "triangles": 2
+     },
+     {
+      "id": 81,
+      "triangles": 2
+     },
+     {
+      "id": 79,
+      "triangles": 2
+     },
+     {
+      "id": 151,
+      "triangles": 80
+     },
+     {
+      "id": 189,
+      "triangles": 76
+     }
+    ],
+    "unknown": 0,
+    "ambiguous": 0,
+    "flat": 0,
+    "missing": [
+     180
+    ],
+    "rules": {
+     "native": false,
+     "reverse": false,
+     "nativeLastSwap": false,
+     "idsDesc": false,
+     "sidesCapsHole": false,
+     "sidesSwappedCapsHole": false,
+     "holeSidesCaps": false,
+     "holeSidesSwappedCaps": false,
+     "sidesHoleCaps": false,
+     "sidesHoleSwappedCaps": false,
+     "shellNext": true
+    }
+   },
+   "display": {
+    "runs": [
+     {
+      "id": 180,
+      "triangles": 68
+     },
+     {
+      "id": 174,
+      "triangles": 68
+     },
+     {
+      "id": 85,
+      "triangles": 2
+     },
+     {
+      "id": 83,
+      "triangles": 2
+     },
+     {
+      "id": 81,
+      "triangles": 2
+     },
+     {
+      "id": 79,
+      "triangles": 2
+     },
+     {
+      "id": 151,
+      "triangles": 68
+     },
+     {
+      "id": 189,
+      "triangles": 56
+     }
+    ],
+    "unknown": 0,
+    "ambiguous": 0,
+    "flat": 0,
+    "missing": [],
+    "rules": {
+     "native": false,
+     "reverse": false,
+     "nativeLastSwap": false,
+     "idsDesc": false,
+     "sidesCapsHole": false,
+     "sidesSwappedCapsHole": false,
+     "holeSidesCaps": false,
+     "holeSidesSwappedCaps": false,
+     "sidesHoleCaps": false,
+     "sidesHoleSwappedCaps": false,
+     "shellNext": true
+    }
+   }
+  },
+  {
+   "hash": "b472a5bb9a1e5bfd6e210042f5d1cc0e52bc8ec5fcc819d1d652e82c7218a55e",
+   "code": 4700,
+   "cylinderCount": 1,
+   "native": [
+    [
+     142,
+     "plane",
+     [
+      4,
+      1
+     ],
+     false
+    ],
+    [
+     136,
+     "plane",
+     [
+      4,
+      1
+     ],
+     true
+    ],
+    [
+     79,
+     "plane",
+     [
+      4
+     ],
+     false
+    ],
+    [
+     81,
+     "plane",
+     [
+      4
+     ],
+     false
+    ],
+    [
+     83,
+     "plane",
+     [
+      4
+     ],
+     false
+    ],
+    [
+     85,
+     "plane",
+     [
+      4
+     ],
+     false
+    ],
+    [
+     151,
+     "cylinder",
+     [
+      1,
+      1
+     ],
+     false
+    ]
+   ],
+   "linkedNative": [
+    142,
+    136,
+    85,
+    83,
+    81,
+    79,
+    151
+   ],
+   "stl": {
+    "runs": [
+     {
+      "id": 136,
+      "triangles": 44
+     },
+     {
+      "id": 85,
+      "triangles": 2
+     },
+     {
+      "id": 83,
+      "triangles": 2
+     },
+     {
+      "id": 81,
+      "triangles": 2
+     },
+     {
+      "id": 79,
+      "triangles": 2
+     },
+     {
+      "id": 151,
+      "triangles": 80
+     }
+    ],
+    "unknown": 0,
+    "ambiguous": 0,
+    "flat": 0,
+    "missing": [
+     142
+    ],
+    "rules": {
+     "native": false,
+     "reverse": false,
+     "nativeLastSwap": false,
+     "idsDesc": false,
+     "sidesCapsHole": false,
+     "sidesSwappedCapsHole": false,
+     "holeSidesCaps": false,
+     "holeSidesSwappedCaps": false,
+     "sidesHoleCaps": false,
+     "sidesHoleSwappedCaps": false,
+     "shellNext": true
+    }
+   },
+   "display": {
+    "runs": [
+     {
+      "id": 142,
+      "triangles": 38
+     },
+     {
+      "id": 136,
+      "triangles": 38
+     },
+     {
+      "id": 85,
+      "triangles": 2
+     },
+     {
+      "id": 83,
+      "triangles": 2
+     },
+     {
+      "id": 81,
+      "triangles": 2
+     },
+     {
+      "id": 79,
+      "triangles": 2
+     },
+     {
+      "id": 151,
+      "triangles": 68
+     }
+    ],
+    "unknown": 0,
+    "ambiguous": 0,
+    "flat": 0,
+    "missing": [],
+    "rules": {
+     "native": false,
+     "reverse": false,
+     "nativeLastSwap": false,
+     "idsDesc": false,
+     "sidesCapsHole": false,
+     "sidesSwappedCapsHole": false,
+     "holeSidesCaps": false,
+     "holeSidesSwappedCaps": false,
+     "sidesHoleCaps": false,
+     "sidesHoleSwappedCaps": false,
+     "shellNext": true
+    }
+   }
+  },
+  {
+   "hash": "b4880b5a192c29f52cfc2036563caad3b8ff6384a863c4ea949d3eaa1e3404ed",
+   "code": 15000,
+   "cylinderCount": 1,
+   "native": [
+    [
+     156,
+     "cylinder",
+     [
+      1,
+      1
+     ],
+     false
+    ],
+    [
+     1,
+     "plane",
+     [
+      1,
+      4
+     ],
+     false
+    ],
+    [
+     48,
+     "plane",
+     [
+      1,
+      4
+     ],
+     true
+    ],
+    [
+     84,
+     "plane",
+     [
+      4
+     ],
+     false
+    ],
+    [
+     90,
+     "plane",
+     [
+      4
+     ],
+     false
+    ],
+    [
+     88,
+     "plane",
+     [
+      4
+     ],
+     false
+    ],
+    [
+     86,
+     "plane",
+     [
+      4
+     ],
+     false
+    ]
+   ],
+   "linkedNative": [
+    90,
+    88,
+    86,
+    84,
+    1,
+    48,
+    156
+   ],
+   "stl": {
+    "runs": [
+     {
+      "id": 90,
+      "triangles": 2
+     },
+     {
+      "id": 88,
+      "triangles": 2
+     },
+     {
+      "id": 86,
+      "triangles": 2
+     },
+     {
+      "id": 84,
+      "triangles": 2
+     },
+     {
+      "id": 1,
+      "triangles": 43
+     },
+     {
+      "id": 48,
+      "triangles": 43
+     },
+     {
+      "id": 156,
+      "triangles": 78
+     }
+    ],
+    "unknown": 0,
+    "ambiguous": 0,
+    "flat": 0,
+    "missing": [],
+    "rules": {
+     "native": false,
+     "reverse": false,
+     "nativeLastSwap": false,
+     "idsDesc": false,
+     "sidesCapsHole": false,
+     "sidesSwappedCapsHole": false,
+     "holeSidesCaps": false,
+     "holeSidesSwappedCaps": false,
+     "sidesHoleCaps": false,
+     "sidesHoleSwappedCaps": false,
+     "shellNext": true
+    }
+   },
+   "display": {
+    "runs": [
+     {
+      "id": 90,
+      "triangles": 2
+     },
+     {
+      "id": 88,
+      "triangles": 2
+     },
+     {
+      "id": 86,
+      "triangles": 2
+     },
+     {
+      "id": 84,
+      "triangles": 2
+     },
+     {
+      "id": 1,
+      "triangles": 38
+     },
+     {
+      "id": 48,
+      "triangles": 38
+     },
+     {
+      "id": 156,
+      "triangles": 68
+     }
+    ],
+    "unknown": 0,
+    "ambiguous": 0,
+    "flat": 0,
+    "missing": [],
+    "rules": {
+     "native": false,
+     "reverse": false,
+     "nativeLastSwap": false,
+     "idsDesc": false,
+     "sidesCapsHole": false,
+     "sidesSwappedCapsHole": false,
+     "holeSidesCaps": false,
+     "holeSidesSwappedCaps": false,
+     "sidesHoleCaps": false,
+     "sidesHoleSwappedCaps": false,
+     "shellNext": true
+    }
+   }
+  },
+  {
+   "hash": "b836bf47b51ee257321253a6772ad62acb4853133857d58fc6c331dcfb67b47f",
+   "code": 15000,
+   "cylinderCount": 1,
+   "native": [
+    [
+     1,
+     "plane",
+     [
+      1,
+      4
+     ],
+     false
+    ],
+    [
+     48,
+     "plane",
+     [
+      1,
+      4
+     ],
+     true
+    ],
+    [
+     84,
+     "plane",
+     [
+      4
+     ],
+     false
+    ],
+    [
+     90,
+     "plane",
+     [
+      4
+     ],
+     false
+    ],
+    [
+     88,
+     "plane",
+     [
+      4
+     ],
+     false
+    ],
+    [
+     86,
+     "plane",
+     [
+      4
+     ],
+     false
+    ],
+    [
+     156,
+     "cylinder",
+     [
+      1,
+      1
+     ],
+     false
+    ]
+   ],
+   "linkedNative": [
+    90,
+    88,
+    86,
+    84,
+    1,
+    48,
+    156
+   ],
+   "stl": {
+    "runs": [
+     {
+      "id": 90,
+      "triangles": 2
+     },
+     {
+      "id": 88,
+      "triangles": 2
+     },
+     {
+      "id": 86,
+      "triangles": 2
+     },
+     {
+      "id": 84,
+      "triangles": 2
+     },
+     {
+      "id": 1,
+      "triangles": 42
+     },
+     {
+      "id": 48,
+      "triangles": 42
+     },
+     {
+      "id": 156,
+      "triangles": 76
+     }
+    ],
+    "unknown": 0,
+    "ambiguous": 0,
+    "flat": 0,
+    "missing": [],
+    "rules": {
+     "native": false,
+     "reverse": false,
+     "nativeLastSwap": false,
+     "idsDesc": false,
+     "sidesCapsHole": false,
+     "sidesSwappedCapsHole": false,
+     "holeSidesCaps": false,
+     "holeSidesSwappedCaps": false,
+     "sidesHoleCaps": false,
+     "sidesHoleSwappedCaps": false,
+     "shellNext": true
+    }
+   },
+   "display": {
+    "runs": [
+     {
+      "id": 90,
+      "triangles": 2
+     },
+     {
+      "id": 88,
+      "triangles": 2
+     },
+     {
+      "id": 86,
+      "triangles": 2
+     },
+     {
+      "id": 84,
+      "triangles": 2
+     },
+     {
+      "id": 1,
+      "triangles": 36
+     },
+     {
+      "id": 48,
+      "triangles": 36
+     },
+     {
+      "id": 156,
+      "triangles": 64
+     }
+    ],
+    "unknown": 0,
+    "ambiguous": 0,
+    "flat": 0,
+    "missing": [],
+    "rules": {
+     "native": false,
+     "reverse": false,
+     "nativeLastSwap": false,
+     "idsDesc": false,
+     "sidesCapsHole": false,
+     "sidesSwappedCapsHole": false,
+     "holeSidesCaps": false,
+     "holeSidesSwappedCaps": false,
+     "sidesHoleCaps": false,
+     "sidesHoleSwappedCaps": false,
+     "shellNext": true
+    }
+   }
+  },
+  {
+   "hash": "b9b08de9eff27b10f790f772a7b97b437133b5ba7d89d9cfd3177ef4ec97908b",
+   "code": 4700,
+   "cylinderCount": 1,
+   "native": [
+    [
+     142,
+     "plane",
+     [
+      4,
+      1
+     ],
+     false
+    ],
+    [
+     136,
+     "plane",
+     [
+      4,
+      1
+     ],
+     true
+    ],
+    [
+     79,
+     "plane",
+     [
+      4
+     ],
+     false
+    ],
+    [
+     81,
+     "plane",
+     [
+      4
+     ],
+     false
+    ],
+    [
+     83,
+     "plane",
+     [
+      4
+     ],
+     false
+    ],
+    [
+     85,
+     "plane",
+     [
+      4
+     ],
+     false
+    ],
+    [
+     151,
+     "cylinder",
+     [
+      1,
+      1
+     ],
+     false
+    ]
+   ],
+   "linkedNative": [
+    142,
+    136,
+    85,
+    83,
+    81,
+    79,
+    151
+   ],
+   "stl": {
+    "runs": [
+     {
+      "id": 136,
+      "triangles": 42
+     },
+     {
+      "id": 85,
+      "triangles": 2
+     },
+     {
+      "id": 83,
+      "triangles": 2
+     },
+     {
+      "id": 81,
+      "triangles": 2
+     },
+     {
+      "id": 79,
+      "triangles": 2
+     },
+     {
+      "id": 151,
+      "triangles": 76
+     }
+    ],
+    "unknown": 0,
+    "ambiguous": 0,
+    "flat": 0,
+    "missing": [
+     142
+    ],
+    "rules": {
+     "native": false,
+     "reverse": false,
+     "nativeLastSwap": false,
+     "idsDesc": false,
+     "sidesCapsHole": false,
+     "sidesSwappedCapsHole": false,
+     "holeSidesCaps": false,
+     "holeSidesSwappedCaps": false,
+     "sidesHoleCaps": false,
+     "sidesHoleSwappedCaps": false,
+     "shellNext": true
+    }
+   },
+   "display": {
+    "runs": [
+     {
+      "id": 142,
+      "triangles": 32
+     },
+     {
+      "id": 136,
+      "triangles": 32
+     },
+     {
+      "id": 85,
+      "triangles": 2
+     },
+     {
+      "id": 83,
+      "triangles": 2
+     },
+     {
+      "id": 81,
+      "triangles": 2
+     },
+     {
+      "id": 79,
+      "triangles": 2
+     },
+     {
+      "id": 151,
+      "triangles": 56
+     }
+    ],
+    "unknown": 0,
+    "ambiguous": 0,
+    "flat": 0,
+    "missing": [],
+    "rules": {
+     "native": false,
+     "reverse": false,
+     "nativeLastSwap": false,
+     "idsDesc": false,
+     "sidesCapsHole": false,
+     "sidesSwappedCapsHole": false,
+     "holeSidesCaps": false,
+     "holeSidesSwappedCaps": false,
+     "sidesHoleCaps": false,
+     "sidesHoleSwappedCaps": false,
+     "shellNext": true
+    }
+   }
+  },
+  {
+   "hash": "e9e28586f4980b901c0e29af2927c7cf37eaad0ecda6492c045ad03d9e43eee9",
+   "code": 15000,
+   "cylinderCount": 1,
+   "native": [
+    [
+     1,
+     "plane",
+     [
+      1,
+      4
+     ],
+     false
+    ],
+    [
+     48,
+     "plane",
+     [
+      1,
+      4
+     ],
+     true
+    ],
+    [
+     84,
+     "plane",
+     [
+      4
+     ],
+     false
+    ],
+    [
+     90,
+     "plane",
+     [
+      4
+     ],
+     false
+    ],
+    [
+     88,
+     "plane",
+     [
+      4
+     ],
+     false
+    ],
+    [
+     86,
+     "plane",
+     [
+      4
+     ],
+     false
+    ],
+    [
+     156,
+     "cylinder",
+     [
+      1,
+      1
+     ],
+     false
+    ]
+   ],
+   "linkedNative": [
+    90,
+    88,
+    86,
+    84,
+    1,
+    48,
+    156
+   ],
+   "stl": {
+    "runs": [
+     {
+      "id": 90,
+      "triangles": 2
+     },
+     {
+      "id": 88,
+      "triangles": 2
+     },
+     {
+      "id": 86,
+      "triangles": 2
+     },
+     {
+      "id": 84,
+      "triangles": 2
+     },
+     {
+      "id": 1,
+      "triangles": 42
+     },
+     {
+      "id": 48,
+      "triangles": 42
+     },
+     {
+      "id": 156,
+      "triangles": 76
+     }
+    ],
+    "unknown": 0,
+    "ambiguous": 0,
+    "flat": 0,
+    "missing": [],
+    "rules": {
+     "native": false,
+     "reverse": false,
+     "nativeLastSwap": false,
+     "idsDesc": false,
+     "sidesCapsHole": false,
+     "sidesSwappedCapsHole": false,
+     "holeSidesCaps": false,
+     "holeSidesSwappedCaps": false,
+     "sidesHoleCaps": false,
+     "sidesHoleSwappedCaps": false,
+     "shellNext": true
+    }
+   },
+   "display": {
+    "runs": [
+     {
+      "id": 90,
+      "triangles": 2
+     },
+     {
+      "id": 88,
+      "triangles": 2
+     },
+     {
+      "id": 86,
+      "triangles": 2
+     },
+     {
+      "id": 84,
+      "triangles": 2
+     },
+     {
+      "id": 1,
+      "triangles": 32
+     },
+     {
+      "id": 48,
+      "triangles": 32
+     },
+     {
+      "id": 156,
+      "triangles": 56
+     }
+    ],
+    "unknown": 0,
+    "ambiguous": 0,
+    "flat": 0,
+    "missing": [],
+    "rules": {
+     "native": false,
+     "reverse": false,
+     "nativeLastSwap": false,
+     "idsDesc": false,
+     "sidesCapsHole": false,
+     "sidesSwappedCapsHole": false,
+     "holeSidesCaps": false,
+     "holeSidesSwappedCaps": false,
+     "sidesHoleCaps": false,
+     "sidesHoleSwappedCaps": false,
+     "shellNext": true
+    }
+   }
+  },
+  {
+   "hash": "ebcb5f13ab28f078ae9f2f8f4b4f68fa8e0bd083a655f65097a3c51b1af22cf0",
+   "code": 4700,
+   "cylinderCount": 2,
+   "native": [
+    [
+     180,
+     "plane",
+     [
+      1,
+      4,
+      1
+     ],
+     false
+    ],
+    [
+     174,
+     "plane",
+     [
+      1,
+      4,
+      1
+     ],
+     true
+    ],
+    [
+     79,
+     "plane",
+     [
+      4
+     ],
+     false
+    ],
+    [
+     81,
+     "plane",
+     [
+      4
+     ],
+     false
+    ],
+    [
+     83,
+     "plane",
+     [
+      4
+     ],
+     false
+    ],
+    [
+     85,
+     "plane",
+     [
+      4
+     ],
+     false
+    ],
+    [
+     151,
+     "cylinder",
+     [
+      1,
+      1
+     ],
+     false
+    ],
+    [
+     189,
+     "cylinder",
+     [
+      1,
+      1
+     ],
+     false
+    ]
+   ],
+   "linkedNative": [
+    180,
+    174,
+    85,
+    83,
+    81,
+    79,
+    151,
+    189
+   ],
+   "stl": {
+    "runs": [
+     {
+      "id": 174,
+      "triangles": 86
+     },
+     {
+      "id": 85,
+      "triangles": 2
+     },
+     {
+      "id": 83,
+      "triangles": 2
+     },
+     {
+      "id": 81,
+      "triangles": 2
+     },
+     {
+      "id": 79,
+      "triangles": 2
+     },
+     {
+      "id": 151,
+      "triangles": 80
+     },
+     {
+      "id": 189,
+      "triangles": 80
+     }
+    ],
+    "unknown": 0,
+    "ambiguous": 0,
+    "flat": 0,
+    "missing": [
+     180
+    ],
+    "rules": {
+     "native": false,
+     "reverse": false,
+     "nativeLastSwap": false,
+     "idsDesc": false,
+     "sidesCapsHole": false,
+     "sidesSwappedCapsHole": false,
+     "holeSidesCaps": false,
+     "holeSidesSwappedCaps": false,
+     "sidesHoleCaps": false,
+     "sidesHoleSwappedCaps": false,
+     "shellNext": true
+    }
+   },
+   "display": {
+    "runs": [
+     {
+      "id": 180,
+      "triangles": 74
+     },
+     {
+      "id": 174,
+      "triangles": 74
+     },
+     {
+      "id": 85,
+      "triangles": 2
+     },
+     {
+      "id": 83,
+      "triangles": 2
+     },
+     {
+      "id": 81,
+      "triangles": 2
+     },
+     {
+      "id": 79,
+      "triangles": 2
+     },
+     {
+      "id": 151,
+      "triangles": 68
+     },
+     {
+      "id": 189,
+      "triangles": 68
+     }
+    ],
+    "unknown": 0,
+    "ambiguous": 0,
+    "flat": 0,
+    "missing": [],
+    "rules": {
+     "native": false,
+     "reverse": false,
+     "nativeLastSwap": false,
+     "idsDesc": false,
+     "sidesCapsHole": false,
+     "sidesSwappedCapsHole": false,
+     "holeSidesCaps": false,
+     "holeSidesSwappedCaps": false,
+     "sidesHoleCaps": false,
+     "sidesHoleSwappedCaps": false,
+     "shellNext": true
+    }
+   }
+  },
+  {
+   "hash": "f839f6afbf6067012b245e65737a5107fd03fd1acade40600c4f519e4c0904e3",
+   "code": 15000,
+   "cylinderCount": 2,
+   "native": [
+    [
+     1,
+     "plane",
+     [
+      1,
+      1,
+      4
+     ],
+     false
+    ],
+    [
+     186,
+     "cylinder",
+     [
+      1,
+      1
+     ],
+     false
+    ],
+    [
+     48,
+     "plane",
+     [
+      1,
+      1,
+      4
+     ],
+     true
+    ],
+    [
+     90,
+     "plane",
+     [
+      4
+     ],
+     false
+    ],
+    [
+     88,
+     "plane",
+     [
+      4
+     ],
+     false
+    ],
+    [
+     86,
+     "plane",
+     [
+      4
+     ],
+     false
+    ],
+    [
+     84,
+     "plane",
+     [
+      4
+     ],
+     false
+    ],
+    [
+     168,
+     "cylinder",
+     [
+      1,
+      1
+     ],
+     false
+    ]
+   ],
+   "linkedNative": [
+    90,
+    88,
+    86,
+    84,
+    1,
+    48,
+    186,
+    168
+   ],
+   "stl": {
+    "runs": [
+     {
+      "id": 90,
+      "triangles": 2
+     },
+     {
+      "id": 88,
+      "triangles": 2
+     },
+     {
+      "id": 86,
+      "triangles": 2
+     },
+     {
+      "id": 84,
+      "triangles": 2
+     },
+     {
+      "id": 1,
+      "triangles": 84
+     },
+     {
+      "id": 48,
+      "triangles": 84
+     },
+     {
+      "id": 186,
+      "triangles": 80
+     },
+     {
+      "id": 168,
+      "triangles": 76
+     }
+    ],
+    "unknown": 0,
+    "ambiguous": 0,
+    "flat": 0,
+    "missing": [],
+    "rules": {
+     "native": false,
+     "reverse": false,
+     "nativeLastSwap": false,
+     "idsDesc": false,
+     "sidesCapsHole": false,
+     "sidesSwappedCapsHole": false,
+     "holeSidesCaps": false,
+     "holeSidesSwappedCaps": false,
+     "sidesHoleCaps": false,
+     "sidesHoleSwappedCaps": false,
+     "shellNext": true
+    }
+   },
+   "display": {
+    "runs": [
+     {
+      "id": 90,
+      "triangles": 2
+     },
+     {
+      "id": 88,
+      "triangles": 2
+     },
+     {
+      "id": 86,
+      "triangles": 2
+     },
+     {
+      "id": 84,
+      "triangles": 2
+     },
+     {
+      "id": 1,
+      "triangles": 68
+     },
+     {
+      "id": 48,
+      "triangles": 68
+     },
+     {
+      "id": 186,
+      "triangles": 68
+     },
+     {
+      "id": 168,
+      "triangles": 56
+     }
+    ],
+    "unknown": 0,
+    "ambiguous": 0,
+    "flat": 0,
+    "missing": [],
+    "rules": {
+     "native": false,
+     "reverse": false,
+     "nativeLastSwap": false,
+     "idsDesc": false,
+     "sidesCapsHole": false,
+     "sidesSwappedCapsHole": false,
+     "holeSidesCaps": false,
+     "holeSidesSwappedCaps": false,
+     "sidesHoleCaps": false,
+     "sidesHoleSwappedCaps": false,
+     "shellNext": true
+    }
+   }
+  },
+  {
+   "hash": "fb78c483202368cd9d50a340be17b269048c285ae58dc1d5ca2b1f118243fa9e",
+   "code": 15000,
+   "cylinderCount": 1,
+   "native": [
+    [
+     156,
+     "cylinder",
+     [
+      1,
+      1
+     ],
+     false
+    ],
+    [
+     1,
+     "plane",
+     [
+      1,
+      4
+     ],
+     false
+    ],
+    [
+     48,
+     "plane",
+     [
+      1,
+      4
+     ],
+     true
+    ],
+    [
+     84,
+     "plane",
+     [
+      4
+     ],
+     false
+    ],
+    [
+     90,
+     "plane",
+     [
+      4
+     ],
+     false
+    ],
+    [
+     88,
+     "plane",
+     [
+      4
+     ],
+     false
+    ],
+    [
+     86,
+     "plane",
+     [
+      4
+     ],
+     false
+    ]
+   ],
+   "linkedNative": [
+    90,
+    88,
+    86,
+    84,
+    1,
+    48,
+    156
+   ],
+   "stl": {
+    "runs": [
+     {
+      "id": 88,
+      "triangles": 2
+     },
+     {
+      "id": 86,
+      "triangles": 2
+     },
+     {
+      "id": 84,
+      "triangles": 2
+     },
+     {
+      "id": 1,
+      "triangles": 41
+     },
+     {
+      "id": 48,
+      "triangles": 41
+     },
+     {
+      "id": 156,
+      "triangles": 74
+     }
+    ],
+    "unknown": 0,
+    "ambiguous": 0,
+    "flat": 0,
+    "missing": [
+     90
+    ],
+    "rules": {
+     "native": false,
+     "reverse": false,
+     "nativeLastSwap": false,
+     "idsDesc": false,
+     "sidesCapsHole": false,
+     "sidesSwappedCapsHole": false,
+     "holeSidesCaps": false,
+     "holeSidesSwappedCaps": false,
+     "sidesHoleCaps": false,
+     "sidesHoleSwappedCaps": false,
+     "shellNext": true
+    }
+   },
+   "display": {
+    "runs": [
+     {
+      "id": 90,
+      "triangles": 2
+     },
+     {
+      "id": 88,
+      "triangles": 2
+     },
+     {
+      "id": 86,
+      "triangles": 2
+     },
+     {
+      "id": 84,
+      "triangles": 2
+     },
+     {
+      "id": 1,
+      "triangles": 35
+     },
+     {
+      "id": 48,
+      "triangles": 35
+     },
+     {
+      "id": 156,
+      "triangles": 62
+     }
+    ],
+    "unknown": 0,
+    "ambiguous": 0,
+    "flat": 0,
+    "missing": [],
+    "rules": {
+     "native": false,
+     "reverse": false,
+     "nativeLastSwap": false,
+     "idsDesc": false,
+     "sidesCapsHole": false,
+     "sidesSwappedCapsHole": false,
+     "holeSidesCaps": false,
+     "holeSidesSwappedCaps": false,
+     "sidesHoleCaps": false,
+     "sidesHoleSwappedCaps": false,
+     "shellNext": true
+    }
+   }
+  },
+  {
+   "hash": "fd324092ec6e6aa4c1fb138dd027023761420b5765fa2727c3c4cda39cf3e505",
+   "code": 4700,
+   "cylinderCount": 1,
+   "native": [
+    [
+     142,
+     "plane",
+     [
+      4,
+      1
+     ],
+     false
+    ],
+    [
+     136,
+     "plane",
+     [
+      4,
+      1
+     ],
+     true
+    ],
+    [
+     79,
+     "plane",
+     [
+      4
+     ],
+     false
+    ],
+    [
+     81,
+     "plane",
+     [
+      4
+     ],
+     false
+    ],
+    [
+     83,
+     "plane",
+     [
+      4
+     ],
+     false
+    ],
+    [
+     85,
+     "plane",
+     [
+      4
+     ],
+     false
+    ],
+    [
+     151,
+     "cylinder",
+     [
+      1,
+      1
+     ],
+     false
+    ]
+   ],
+   "linkedNative": [
+    142,
+    136,
+    85,
+    83,
+    81,
+    79,
+    151
+   ],
+   "stl": {
+    "runs": [
+     {
+      "id": 136,
+      "triangles": 42
+     },
+     {
+      "id": 85,
+      "triangles": 2
+     },
+     {
+      "id": 83,
+      "triangles": 2
+     },
+     {
+      "id": 81,
+      "triangles": 2
+     },
+     {
+      "id": 79,
+      "triangles": 2
+     },
+     {
+      "id": 151,
+      "triangles": 76
+     }
+    ],
+    "unknown": 0,
+    "ambiguous": 0,
+    "flat": 0,
+    "missing": [
+     142
+    ],
+    "rules": {
+     "native": false,
+     "reverse": false,
+     "nativeLastSwap": false,
+     "idsDesc": false,
+     "sidesCapsHole": false,
+     "sidesSwappedCapsHole": false,
+     "holeSidesCaps": false,
+     "holeSidesSwappedCaps": false,
+     "sidesHoleCaps": false,
+     "sidesHoleSwappedCaps": false,
+     "shellNext": true
+    }
+   },
+   "display": {
+    "runs": [
+     {
+      "id": 142,
+      "triangles": 36
+     },
+     {
+      "id": 136,
+      "triangles": 36
+     },
+     {
+      "id": 85,
+      "triangles": 2
+     },
+     {
+      "id": 83,
+      "triangles": 2
+     },
+     {
+      "id": 81,
+      "triangles": 2
+     },
+     {
+      "id": 79,
+      "triangles": 2
+     },
+     {
+      "id": 151,
+      "triangles": 64
+     }
+    ],
+    "unknown": 0,
+    "ambiguous": 0,
+    "flat": 0,
+    "missing": [],
+    "rules": {
+     "native": false,
+     "reverse": false,
+     "nativeLastSwap": false,
+     "idsDesc": false,
+     "sidesCapsHole": false,
+     "sidesSwappedCapsHole": false,
+     "holeSidesCaps": false,
+     "holeSidesSwappedCaps": false,
+     "sidesHoleCaps": false,
+     "sidesHoleSwappedCaps": false,
+     "shellNext": true
+    }
+   }
+  }
+ ]
+}
