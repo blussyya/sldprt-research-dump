@@ -4,6 +4,8 @@ const fs=require('node:fs'),p=require('node:path'),z=require('node:zlib'),{creat
 const {execFileSync}=require('node:child_process'),assert=require('node:assert/strict');
 const [root,maps,reader]=process.argv.slice(2,5).map(x=>p.resolve(x));
 const shift=Number(process.argv[5]||0);
+const factor=Number(process.env.FLAT_FACTOR??0.5);
+assert(factor>=0&&factor<=1);
 const A=JSON.parse(execFileSync('python3',['-B',p.join(__dirname,'../EXP859/read_flat_box_rectangles.py'),root,maps]));
 const row=A.rows.find(q=>q.file.startsWith('636b653d'));
 const P=require(reader+'/src/parasolid/partition'),X=require(reader+'/src/parasolid/xt');
@@ -61,7 +63,7 @@ for(const name of fs.readdirSync(root,{recursive:true})){
      const mate=[...C].filter(([id,k])=>id!==e.id&&Math.abs(Math.abs(c.r-k.r)-thickness)<=T&&
        Math.abs(dot(c.n,k.n))>1-1e-12&&Math.hypot(...cross(sub(c.c,k.c),c.n))<=T);
      if(!mate.length)continue;
-     const candidates=new Set(mate.map(([,k])=>(c.r+k.r)/2));
+     const candidates=new Set(mate.map(([,k])=>factor===0.5?(c.r+k.r)/2:Math.min(c.r,k.r)+factor*Math.abs(c.r-k.r)));
      if(candidates.size!==1)continue;
      const R=[...candidates][0],j=edgePath(e,M.vertices);
      if(!j)continue;
@@ -122,5 +124,5 @@ for(const name of fs.readdirSync(root,{recursive:true})){
  break;
 }
 assert.equal(rec.length,16);
-assert.equal(rec.filter(x=>x.allFourMatch).length,shift===.002794?10:0);
+if(factor===0.5)assert.equal(rec.filter(x=>x.allFourMatch).length,shift===.002794?10:0);
 console.log(JSON.stringify(rec,null,2));

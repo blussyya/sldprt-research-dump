@@ -1,0 +1,164 @@
+[
+  {
+    "file": "636b653d020890e544423e36604f432298235b56415ade5a3f1a0cef02f5f71e",
+    "save": 12000,
+    "rows": [
+      {
+        "box": 79955,
+        "atom": 102,
+        "modifier": 80,
+        "factorAt": 71389,
+        "savedFactor": {
+          "state": 657,
+          "errorMetres": 0.01995192444335845,
+          "geometry": "own body with earlier measured displacement"
+        },
+        "otherFactor": {
+          "state": 657,
+          "errorMetres": 0.01995192444335845,
+          "geometry": "own body with earlier measured displacement"
+        }
+      },
+      {
+        "box": 94971,
+        "atom": 103,
+        "modifier": 131,
+        "factorAt": 86556,
+        "savedFactor": {
+          "state": 649,
+          "errorMetres": 6.938893903907228e-18,
+          "geometry": "own body with earlier measured displacement"
+        },
+        "otherFactor": {
+          "state": 649,
+          "errorMetres": 0.0007181680806106205,
+          "geometry": "own body with earlier measured displacement"
+        }
+      },
+      {
+        "box": 109940,
+        "atom": 104,
+        "modifier": 148,
+        "factorAt": 101769,
+        "savedFactor": {
+          "state": "final:0",
+          "errorMetres": 6.938893903907228e-18,
+          "geometry": "own body with earlier measured displacement"
+        },
+        "otherFactor": {
+          "state": "final:0",
+          "errorMetres": 0.0007181680806106275,
+          "geometry": "own body with earlier measured displacement"
+        }
+      },
+      {
+        "box": 125211,
+        "atom": 105,
+        "modifier": 163,
+        "factorAt": 116756,
+        "savedFactor": {
+          "state": 650,
+          "errorMetres": 6.938893903907228e-18,
+          "geometry": "own body with earlier measured displacement"
+        },
+        "otherFactor": {
+          "state": 650,
+          "errorMetres": 0.0007181680806106275,
+          "geometry": "own body with earlier measured displacement"
+        }
+      }
+    ]
+  },
+  {
+    "file": "865142829c7d91aa85f65771d2a6e60dad4f58d0093422cb56c94ce6c8959c89",
+    "save": 14000,
+    "rows": [
+      {
+        "box": 493109,
+        "atom": 102,
+        "modifier": 57,
+        "factorAt": 483778,
+        "savedFactor": {
+          "state": 16022,
+          "errorMetres": 3.3306690738754696e-16,
+          "geometry": "own body"
+        },
+        "otherFactor": {
+          "state": 16022,
+          "errorMetres": 0.0005890486225482716,
+          "geometry": "own body"
+        }
+      },
+      {
+        "box": 510161,
+        "atom": 426,
+        "modifier": 3675,
+        "factorAt": 500830,
+        "savedFactor": {
+          "state": "final:0",
+          "errorMetres": 2.220446049250313e-16,
+          "geometry": "own body"
+        },
+        "otherFactor": {
+          "state": "final:0",
+          "errorMetres": 0.0005890486225481606,
+          "geometry": "own body"
+        }
+      }
+    ]
+  },
+  {
+    "file": "f6facc431957bab228dcf6dfdde788fc900fb3c09e8371ee3df4cb0046cffc26",
+    "save": 18000,
+    "rows": [
+      {
+        "box": 96855,
+        "atom": 103,
+        "modifier": 118,
+        "factorAt": 90365,
+        "savedFactor": {
+          "state": "final:0",
+          "errorMetres": 9.71445146547012e-17,
+          "geometry": "same-width retained body, not exact atom"
+        },
+        "otherFactor": {
+          "state": "final:0",
+          "errorMetres": 1.9077013982946034e-05,
+          "geometry": "same-width retained body, not exact atom"
+        }
+      },
+      {
+        "box": 109886,
+        "atom": 104,
+        "modifier": 128,
+        "factorAt": 103396,
+        "savedFactor": {
+          "state": "final:0",
+          "errorMetres": 9.71445146547012e-17,
+          "geometry": "same-width retained body, not exact atom"
+        },
+        "otherFactor": {
+          "state": "final:0",
+          "errorMetres": 1.9077013982946034e-05,
+          "geometry": "same-width retained body, not exact atom"
+        }
+      },
+      {
+        "box": 122891,
+        "atom": 105,
+        "modifier": 130,
+        "factorAt": 116401,
+        "savedFactor": {
+          "state": "final:0",
+          "errorMetres": 9.71445146547012e-17,
+          "geometry": "same-width retained body, not exact atom"
+        },
+        "otherFactor": {
+          "state": "final:0",
+          "errorMetres": 1.9077013982946034e-05,
+          "geometry": "same-width retained body, not exact atom"
+        }
+      }
+    ]
+  }
+]

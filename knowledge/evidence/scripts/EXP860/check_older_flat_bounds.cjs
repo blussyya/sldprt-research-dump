@@ -10,6 +10,8 @@ const {build}=require(p.join(reader,'src/brep/native')),{topology}=require(p.joi
 const {edgePath}=require(p.join(reader,'src/brep/volume')),G=require(p.join(reader,'src/geom/eval'));
 const {delta}=require('../EXP659/delta_with_forks.cjs');
 const {sub,dot,dist}=G,T=1e-9;
+const factor=Number(process.env.FLAT_FACTOR??0.5);
+assert(factor>=0&&factor<=1);
 const cases={'636b653d':{keep:['final:0',649,650,657]},'86514282':{keep:['final:0',16021,16022,16112]}};
 const raw=new Map();
 for(const folder of ['test files original','test files new','test files online']){
@@ -72,7 +74,7 @@ function unfoldTray(M,rows){
   const end=Math.min(...ids.map(i=>M.vertices.get(i).p[2]));
   const vertical=c.p[2]-end;
   assert(Math.abs(vertical-.0171)<T);
-  const flat=c.p[k]+dir*(vertical+(c.r-thickness/2)*theta);
+  const flat=c.p[k]+dir*(vertical+(c.r-thickness*(1-factor))*theta);
   const noCorrection=c.p[k]+dir*(vertical+c.r*theta);
   sides.push({face:f.id,wall:lower.id,axis:k,dir,radius:c.r,theta,vertical,flat,noCorrection});
  }
@@ -83,7 +85,7 @@ function unfoldTray(M,rows){
  const score=(A,B)=>Math.max(...A.flat().map((v,j)=>Math.abs(v-B.flat()[j])));
  const older=rows.map(q=>({a:q.a,residual:score(developed,q.extent.slice(0,2)),
                          noCorrection:score(naive,q.extent.slice(0,2))}));
- assert(older[0].residual>.26&&older.slice(1).every(m=>m.residual<T&&m.noCorrection>7e-4));
+ if(factor===0.5)assert(older[0].residual>.26&&older.slice(1).every(m=>m.residual<T&&m.noCorrection>7e-4));
  return {thickness,faces:sides.map(({flat,noCorrection,...x})=>x),boxes:older};
 }
 function dimensions(M,rows,mode){
