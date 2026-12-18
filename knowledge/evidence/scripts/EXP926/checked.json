@@ -1,0 +1,442 @@
+{
+  "file": "0739c559259803a1fcaa83be72e5af51e634eb228517e153e2df73b5eb48c61b",
+  "stream": 7,
+  "owner": 651,
+  "bodyAtom": 105,
+  "edgeList": 107196,
+  "vertexList": 108511,
+  "vertexCount": 10,
+  "state": 13909,
+  "results": [
+    {
+      "record": {
+        "index": 0,
+        "record": 107200,
+        "body": 107217,
+        "names": [
+          {
+            "type": 33797,
+            "kind": 83,
+            "owner": 127,
+            "stamp": 1472468476,
+            "role": 23,
+            "scopeWord": 66487284,
+            "start": 107305,
+            "end": 107333
+          },
+          {
+            "type": 33797,
+            "kind": 83,
+            "owner": 95,
+            "stamp": 1472466688,
+            "role": 1,
+            "scopeWord": 66487284,
+            "start": 107333,
+            "end": 107361
+          },
+          {
+            "type": 36181,
+            "kind": 40,
+            "owner": 69,
+            "stamp": 1472466231,
+            "role": 1,
+            "scopeWord": 66487284,
+            "start": 107361,
+            "end": 107385
+          },
+          {
+            "type": 33783,
+            "kind": 72,
+            "owner": 253,
+            "stamp": 1472473523,
+            "role": 4,
+            "scopeWord": 66487284,
+            "start": 107385,
+            "end": 107405
+          }
+        ],
+        "nameListEnd": 107405,
+        "end": 107479
+      },
+      "proof": {
+        "edge": 1059,
+        "vertices": [
+          1080,
+          1203
+        ],
+        "sideFaces": [
+          1088,
+          1016
+        ],
+        "capFaces": [
+          1,
+          1254
+        ]
+      },
+      "states": [
+        1,
+        0,
+        0
+      ],
+      "rolePlus": [],
+      "roleFree": [
+        [
+          1063,
+          1082,
+          1160
+        ],
+        [
+          1059,
+          1080,
+          1203
+        ]
+      ]
+    },
+    {
+      "record": {
+        "index": 1,
+        "record": 107479,
+        "body": 107481,
+        "names": [
+          {
+            "type": 33797,
+            "kind": 83,
+            "owner": 127,
+            "stamp": 1472468476,
+            "role": 22,
+            "scopeWord": 66487284,
+            "start": 107569,
+            "end": 107597
+          },
+          {
+            "type": 36181,
+            "kind": 40,
+            "owner": 69,
+            "stamp": 1472466231,
+            "role": 0,
+            "scopeWord": 66487284,
+            "start": 107597,
+            "end": 107621
+          },
+          {
+            "type": 33783,
+            "kind": 72,
+            "owner": 129,
+            "stamp": 1472468488,
+            "role": 4,
+            "scopeWord": 66487284,
+            "start": 107621,
+            "end": 107641
+          },
+          {
+            "type": 33783,
+            "kind": 72,
+            "owner": 129,
+            "stamp": 1472468488,
+            "role": 3,
+            "scopeWord": 66487284,
+            "start": 107641,
+            "end": 107661
+          }
+        ],
+        "nameListEnd": 107661,
+        "end": 107735
+      },
+      "proof": {
+        "edge": 1306,
+        "vertices": [
+          1305,
+          1308
+        ],
+        "sideFaces": [
+          1100,
+          75
+        ],
+        "capFaces": [
+          1388,
+          1367
+        ]
+      },
+      "states": [
+        0,
+        0,
+        0
+      ],
+      "rolePlus": [],
+      "roleFree": [
+        [
+          1306,
+          1305,
+          1308
+        ],
+        [
+          1306,
+          1308,
+          1305
+        ],
+        [
+          1312,
+          1311,
+          1314
+        ],
+        [
+          1312,
+          1314,
+          1311
+        ]
+      ]
+    },
+    {
+      "record": {
+        "index": 2,
+        "record": 107735,
+        "body": 107737,
+        "names": [
+          {
+            "type": 33797,
+            "kind": 83,
+            "owner": 95,
+            "stamp": 1472466688,
+            "role": 1,
+            "scopeWord": 66487284,
+            "start": 107825,
+            "end": 107853
+          },
+          {
+            "type": 33797,
+            "kind": 83,
+            "owner": 127,
+            "stamp": 1472468476,
+            "role": 3,
+            "scopeWord": 66487284,
+            "start": 107853,
+            "end": 107881
+          },
+          {
+            "type": 36181,
+            "kind": 40,
+            "owner": 69,
+            "stamp": 1472466231,
+            "role": 1,
+            "scopeWord": 66487284,
+            "start": 107881,
+            "end": 107905
+          },
+          {
+            "type": 33783,
+            "kind": 72,
+            "owner": 253,
+            "stamp": 1472473523,
+            "role": 3,
+            "scopeWord": 66487284,
+            "start": 107905,
+            "end": 107925
+          }
+        ],
+        "nameListEnd": 107925,
+        "end": 107999
+      },
+      "proof": {
+        "edge": 1063,
+        "vertices": [
+          1082,
+          1160
+        ],
+        "sideFaces": [
+          516,
+          1096
+        ],
+        "capFaces": [
+          1,
+          1233
+        ]
+      },
+      "states": [
+        1,
+        0,
+        0
+      ],
+      "rolePlus": [],
+      "roleFree": [
+        [
+          1063,
+          1082,
+          1160
+        ],
+        [
+          1059,
+          1080,
+          1203
+        ]
+      ]
+    },
+    {
+      "record": {
+        "index": 3,
+        "record": 107999,
+        "body": 108001,
+        "names": [
+          {
+            "type": 33797,
+            "kind": 83,
+            "owner": 127,
+            "stamp": 1472468476,
+            "role": 3,
+            "scopeWord": 66487284,
+            "start": 108089,
+            "end": 108117
+          },
+          {
+            "type": 36181,
+            "kind": 40,
+            "owner": 69,
+            "stamp": 1472466231,
+            "role": 0,
+            "scopeWord": 66487284,
+            "start": 108117,
+            "end": 108141
+          },
+          {
+            "type": 33783,
+            "kind": 72,
+            "owner": 129,
+            "stamp": 1472468488,
+            "role": 3,
+            "scopeWord": 66487284,
+            "start": 108141,
+            "end": 108161
+          },
+          {
+            "type": 33783,
+            "kind": 72,
+            "owner": 253,
+            "stamp": 1472473523,
+            "role": 3,
+            "scopeWord": 66487284,
+            "start": 108161,
+            "end": 108181
+          }
+        ],
+        "nameListEnd": 108181,
+        "end": 108255
+      },
+      "proof": {
+        "edge": 1295,
+        "vertices": [
+          1294,
+          1185
+        ],
+        "sideFaces": [
+          1096,
+          75
+        ],
+        "capFaces": [
+          1367,
+          1233
+        ]
+      },
+      "states": [
+        0,
+        0,
+        0
+      ],
+      "rolePlus": [],
+      "roleFree": [
+        [
+          1295,
+          1294,
+          1185
+        ],
+        [
+          1180,
+          1327,
+          1179
+        ]
+      ]
+    },
+    {
+      "record": {
+        "index": 4,
+        "record": 108255,
+        "body": 108257,
+        "names": [
+          {
+            "type": 33797,
+            "kind": 83,
+            "owner": 127,
+            "stamp": 1472468476,
+            "role": 23,
+            "scopeWord": 66487284,
+            "start": 108345,
+            "end": 108373
+          },
+          {
+            "type": 36181,
+            "kind": 40,
+            "owner": 69,
+            "stamp": 1472466231,
+            "role": 0,
+            "scopeWord": 66487284,
+            "start": 108373,
+            "end": 108397
+          },
+          {
+            "type": 33783,
+            "kind": 72,
+            "owner": 253,
+            "stamp": 1472473523,
+            "role": 4,
+            "scopeWord": 66487284,
+            "start": 108397,
+            "end": 108417
+          },
+          {
+            "type": 33783,
+            "kind": 72,
+            "owner": 129,
+            "stamp": 1472468488,
+            "role": 4,
+            "scopeWord": 66487284,
+            "start": 108417,
+            "end": 108437
+          }
+        ],
+        "nameListEnd": 108437,
+        "end": 108511
+      },
+      "proof": {
+        "edge": 1180,
+        "vertices": [
+          1179,
+          1327
+        ],
+        "sideFaces": [
+          1088,
+          75
+        ],
+        "capFaces": [
+          1254,
+          1388
+        ]
+      },
+      "states": [
+        0,
+        0,
+        0
+      ],
+      "rolePlus": [],
+      "roleFree": [
+        [
+          1295,
+          1185,
+          1294
+        ],
+        [
+          1180,
+          1179,
+          1327
+        ]
+      ]
+    }
+  ]
+}
