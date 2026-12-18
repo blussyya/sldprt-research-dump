@@ -166,6 +166,10 @@ EXP-744. Keep current-partition, historical and local-import owner checks separa
 [EXP-749](evidence/2026-12-18_v0.5-EXP749.md) resolves 301 otherwise unmatched GUIDs to consistent
 earlier native owners. Do not substitute those pointers for the live partition or infer a
 particular feature snapshot when the GUID recurs across stages.
+[EXP-750](evidence/2026-12-18_v0.5-EXP750.md) builds 1,901 native faces in 17 fixtures with no
+readable display faces. Fifteen solid bodies and 80 sheet bodies pass the graph checks.
+The test does not select active output bodies or check exact triangles. Two known GUIDs
+precede the indexed feature that names their shared imported entry; proximity is not ownership.
 
 These results do not verify conversion without a display mesh on arbitrary parts. Use existing same-configuration SolidWorks exports first. STEP can test solid geometry, but it cannot establish the sequence of SolidWorks' display triangles. No assembly results are included.
 
