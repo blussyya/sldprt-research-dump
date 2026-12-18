@@ -1,0 +1,235 @@
+{
+ "counts": {
+  "line": 4
+ },
+ "rows": [
+  {
+   "file": "b264a0058698cf5fc0f4cd1eaef7b63f54f4b4f10b1ed5da5ad6082c1d768cc0",
+   "stream": 7,
+   "code": 10000,
+   "plane": 261,
+   "at": 146522,
+   "nextAt": 147370,
+   "kind": "line",
+   "parallel": false,
+   "normalError": 1.1102230246251565e-16,
+   "reversedNormalError": 2.0,
+   "originErrorMetres": 8.690541527449943e-19,
+   "refs": [
+    {
+     "referenceAt": 146915,
+     "source": 248,
+     "sourceAt": 138900,
+     "stamp": 1508319654,
+     "sourceNameLength": 8,
+     "release": 10000,
+     "markersAt": 146963,
+     "pointAt": 147003,
+     "directionAt": 147027,
+     "lengthError": 0.0,
+     "planeOffsetErrorMetres": 1.7211709488207383e-18,
+     "axisLocalWord": null,
+     "normalDotError": 1.3877787807814457e-17,
+     "shiftedControls": {
+      "-8": false,
+      "-2": false,
+      "2": false,
+      "8": false
+     }
+    },
+    {
+     "referenceAt": 147143,
+     "source": 259,
+     "sourceAt": 144699,
+     "stamp": 1508319772,
+     "sourceNameLength": 8,
+     "release": 10000,
+     "markersAt": 147191,
+     "pointAt": 147231,
+     "directionAt": 147255,
+     "lengthError": 0.0,
+     "planeOffsetErrorMetres": 1.7211709488207383e-18,
+     "axisLocalWord": null,
+     "normalDotError": 0.0,
+     "shiftedControls": {
+      "-8": false,
+      "-2": false,
+      "2": false,
+      "8": false
+     }
+    }
+   ]
+  },
+  {
+   "file": "341ccd25d78dfbe3dff7ff5b56941680fe3caec9b78a875569c0ba60d7a437be",
+   "stream": 8,
+   "code": 11000,
+   "plane": 261,
+   "at": 151851,
+   "nextAt": 152747,
+   "kind": "line",
+   "parallel": false,
+   "normalError": 1.1102230246251565e-16,
+   "reversedNormalError": 2.0,
+   "originErrorMetres": 8.690541527449943e-19,
+   "refs": [
+    {
+     "referenceAt": 152268,
+     "source": 248,
+     "sourceAt": 143925,
+     "stamp": 1508319654,
+     "sourceNameLength": 8,
+     "release": 10000,
+     "markersAt": 152316,
+     "pointAt": 152356,
+     "directionAt": 152380,
+     "lengthError": 0.0,
+     "planeOffsetErrorMetres": 1.7211709488207383e-18,
+     "axisLocalWord": null,
+     "normalDotError": 1.3877787807814457e-17,
+     "shiftedControls": {
+      "-8": false,
+      "-2": false,
+      "2": false,
+      "8": false
+     }
+    },
+    {
+     "referenceAt": 152520,
+     "source": 259,
+     "sourceAt": 149940,
+     "stamp": 1508319772,
+     "sourceNameLength": 8,
+     "release": 10000,
+     "markersAt": 152568,
+     "pointAt": 152608,
+     "directionAt": 152632,
+     "lengthError": 0.0,
+     "planeOffsetErrorMetres": 1.7211709488207383e-18,
+     "axisLocalWord": null,
+     "normalDotError": 0.0,
+     "shiftedControls": {
+      "-8": false,
+      "-2": false,
+      "2": false,
+      "8": false
+     }
+    }
+   ]
+  },
+  {
+   "file": "a3ac58fd5a1a189f24c82b9cf0248109c0019a998ca529257bac775ac3c32436",
+   "stream": 8,
+   "code": 11000,
+   "plane": 261,
+   "at": 152083,
+   "nextAt": 152979,
+   "kind": "line",
+   "parallel": false,
+   "normalError": 1.1102230246251565e-16,
+   "reversedNormalError": 2.0,
+   "originErrorMetres": 8.690541527449943e-19,
+   "refs": [
+    {
+     "referenceAt": 152500,
+     "source": 248,
+     "sourceAt": 144157,
+     "stamp": 1508319654,
+     "sourceNameLength": 8,
+     "release": 10000,
+     "markersAt": 152548,
+     "pointAt": 152588,
+     "directionAt": 152612,
+     "lengthError": 0.0,
+     "planeOffsetErrorMetres": 1.7211709488207383e-18,
+     "axisLocalWord": null,
+     "normalDotError": 1.3877787807814457e-17,
+     "shiftedControls": {
+      "-8": false,
+      "-2": false,
+      "2": false,
+      "8": false
+     }
+    },
+    {
+     "referenceAt": 152752,
+     "source": 259,
+     "sourceAt": 150172,
+     "stamp": 1508319772,
+     "sourceNameLength": 8,
+     "release": 10000,
+     "markersAt": 152800,
+     "pointAt": 152840,
+     "directionAt": 152864,
+     "lengthError": 0.0,
+     "planeOffsetErrorMetres": 1.7211709488207383e-18,
+     "axisLocalWord": null,
+     "normalDotError": 0.0,
+     "shiftedControls": {
+      "-8": false,
+      "-2": false,
+      "2": false,
+      "8": false
+     }
+    }
+   ]
+  },
+  {
+   "file": "90717b855644a75f6f9a6300c4edb52fca9edd01015876c8c7ed4c1dabcfc055",
+   "stream": 8,
+   "code": 11000,
+   "plane": 261,
+   "at": 151851,
+   "nextAt": 152747,
+   "kind": "line",
+   "parallel": false,
+   "normalError": 1.1102230246251565e-16,
+   "reversedNormalError": 2.0,
+   "originErrorMetres": 8.690541527449943e-19,
+   "refs": [
+    {
+     "referenceAt": 152268,
+     "source": 248,
+     "sourceAt": 143925,
+     "stamp": 1508319654,
+     "sourceNameLength": 8,
+     "release": 10000,
+     "markersAt": 152316,
+     "pointAt": 152356,
+     "directionAt": 152380,
+     "lengthError": 0.0,
+     "planeOffsetErrorMetres": 1.7211709488207383e-18,
+     "axisLocalWord": null,
+     "normalDotError": 1.3877787807814457e-17,
+     "shiftedControls": {
+      "-8": false,
+      "-2": false,
+      "2": false,
+      "8": false
+     }
+    },
+    {
+     "referenceAt": 152520,
+     "source": 259,
+     "sourceAt": 149940,
+     "stamp": 1508319772,
+     "sourceNameLength": 8,
+     "release": 10000,
+     "markersAt": 152568,
+     "pointAt": 152608,
+     "directionAt": 152632,
+     "lengthError": 0.0,
+     "planeOffsetErrorMetres": 1.7211709488207383e-18,
+     "axisLocalWord": null,
+     "normalDotError": 0.0,
+     "shiftedControls": {
+      "-8": false,
+      "-2": false,
+      "2": false,
+      "8": false
+     }
+    }
+   ]
+  }
+ ]
+}
