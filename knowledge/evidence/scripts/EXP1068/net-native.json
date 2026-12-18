@@ -1,0 +1,422 @@
+{
+ "counts": {
+  "tested": 13,
+  "firstMatch": 11,
+  "headCountMatches": 13,
+  "unmappedConfiguration": 2,
+  "secondMatch": 6,
+  "firstShiftMatches": 0,
+  "secondShiftMatches": 0
+ },
+ "rows": [
+  {
+   "file": "91997b26065108b299861e0521735c58222b698042b1dbef2e1cfa447b9e9220",
+   "stream": 0,
+   "version": 11000,
+   "config": 0,
+   "graphEnd": 1686,
+   "start": 1874,
+   "count": 1,
+   "kind": "moCompSolidBody_c",
+   "mode": 0,
+   "first": 109,
+   "second": 107,
+   "componentAt": 1920,
+   "literalUnit": true,
+   "status": "tested",
+   "nativeSolidCount": 1,
+   "annotated": 1,
+   "firstMatch": true,
+   "secondMatch": false,
+   "headCountMatches": true,
+   "firstShiftMatches": [
+    false,
+    false
+   ],
+   "secondShiftMatches": [
+    false,
+    false
+   ]
+  },
+  {
+   "file": "1183f662a242c2975819c626e709bef481ee50b6f7834f88be4d558cc6be954a",
+   "stream": 12,
+   "version": 15000,
+   "config": 1,
+   "graphEnd": 3291,
+   "start": 3391,
+   "count": 1,
+   "kind": "moCompSolidBody_c",
+   "mode": 0,
+   "first": 111,
+   "second": 111,
+   "componentAt": 3437,
+   "literalUnit": true,
+   "status": "unmappedConfiguration"
+  },
+  {
+   "file": "3fee33694bd3b20e15e3bb96cc8277a9434bddcc70087d1406070278e4c68f03",
+   "stream": 0,
+   "version": 13000,
+   "config": 0,
+   "graphEnd": 2288,
+   "start": 3138,
+   "count": 1,
+   "kind": "moCompSolidBody_c",
+   "mode": 0,
+   "first": 117,
+   "second": 117,
+   "componentAt": 3184,
+   "literalUnit": true,
+   "status": "tested",
+   "nativeSolidCount": 1,
+   "annotated": 1,
+   "firstMatch": true,
+   "secondMatch": true,
+   "headCountMatches": true,
+   "firstShiftMatches": [
+    false,
+    false
+   ],
+   "secondShiftMatches": [
+    false,
+    false
+   ]
+  },
+  {
+   "file": "a113d0f7879ddb7d1ed2c01fb52b56a697969e16c19415f4611e2b8483fb0fa5",
+   "stream": 1,
+   "version": 13000,
+   "config": 0,
+   "graphEnd": 1462,
+   "start": 1662,
+   "count": 1,
+   "kind": "moCompSolidBody_c",
+   "mode": 0,
+   "first": 101,
+   "second": 101,
+   "componentAt": 1708,
+   "literalUnit": true,
+   "status": "tested",
+   "nativeSolidCount": 1,
+   "annotated": 1,
+   "firstMatch": true,
+   "secondMatch": true,
+   "headCountMatches": true,
+   "firstShiftMatches": [
+    false,
+    false
+   ],
+   "secondShiftMatches": [
+    false,
+    false
+   ]
+  },
+  {
+   "file": "2da2326462509443a0b92f44830ef238cf9e9c0d10468f91948239c847ffd527",
+   "stream": 0,
+   "version": 11000,
+   "config": 1,
+   "graphEnd": 2905,
+   "start": 2989,
+   "count": 1,
+   "kind": "moCompSolidBody_c",
+   "mode": 0,
+   "first": 110,
+   "second": 110,
+   "componentAt": 3035,
+   "literalUnit": true,
+   "status": "unmappedConfiguration"
+  },
+  {
+   "file": "ab15180ee45b959aa5e65e58696a2bd6c9f939096aa34b05f5346deadf42c1b1",
+   "stream": 0,
+   "version": 13000,
+   "config": 0,
+   "graphEnd": 2188,
+   "start": 2652,
+   "count": 1,
+   "kind": "moCompSolidBody_c",
+   "mode": 0,
+   "first": 107,
+   "second": 104,
+   "componentAt": 2698,
+   "literalUnit": true,
+   "status": "tested",
+   "nativeSolidCount": 1,
+   "annotated": 1,
+   "firstMatch": true,
+   "secondMatch": false,
+   "headCountMatches": true,
+   "firstShiftMatches": [
+    false,
+    false
+   ],
+   "secondShiftMatches": [
+    false,
+    false
+   ]
+  },
+  {
+   "file": "08b5dbb8f78c85aa8eecf0366a0b083aac855f87550164adcc3e5dbfff5ae51f",
+   "stream": 0,
+   "version": 11000,
+   "config": 0,
+   "graphEnd": 1696,
+   "start": 1820,
+   "count": 1,
+   "kind": "moCompSolidBody_c",
+   "mode": 0,
+   "first": 101,
+   "second": 102,
+   "componentAt": 1866,
+   "literalUnit": true,
+   "status": "tested",
+   "nativeSolidCount": 1,
+   "annotated": 1,
+   "firstMatch": false,
+   "secondMatch": false,
+   "headCountMatches": true,
+   "firstShiftMatches": [
+    false,
+    false
+   ],
+   "secondShiftMatches": [
+    false,
+    false
+   ]
+  },
+  {
+   "file": "82842e4e5a1250cfb9e10f37409f84043eb57f0e16bbeb2675c0c3167c800b98",
+   "stream": 1,
+   "version": 15000,
+   "config": 0,
+   "graphEnd": 2462,
+   "start": 2848,
+   "count": 1,
+   "kind": "moCompSolidBody_c",
+   "mode": 0,
+   "first": 101,
+   "second": 101,
+   "componentAt": 2894,
+   "literalUnit": true,
+   "status": "tested",
+   "nativeSolidCount": 1,
+   "annotated": 1,
+   "firstMatch": false,
+   "secondMatch": false,
+   "headCountMatches": true,
+   "firstShiftMatches": [
+    false,
+    false
+   ],
+   "secondShiftMatches": [
+    false,
+    false
+   ]
+  },
+  {
+   "file": "e7d7672ac038df7233c9281e376a2b4dcb702c74ac598f5daec79b792d5adecd",
+   "stream": 0,
+   "version": 11000,
+   "config": 0,
+   "graphEnd": 1510,
+   "start": 1674,
+   "count": 1,
+   "kind": "moCompSolidBody_c",
+   "mode": 0,
+   "first": 108,
+   "second": 108,
+   "componentAt": 1720,
+   "literalUnit": true,
+   "status": "tested",
+   "nativeSolidCount": 1,
+   "annotated": 1,
+   "firstMatch": true,
+   "secondMatch": true,
+   "headCountMatches": true,
+   "firstShiftMatches": [
+    false,
+    false
+   ],
+   "secondShiftMatches": [
+    false,
+    false
+   ]
+  },
+  {
+   "file": "b331fc2dd76719012c206c8b27e820a42453cff3c345fe386908d0fb61ee458a",
+   "stream": 0,
+   "version": 13000,
+   "config": 0,
+   "graphEnd": 2644,
+   "start": 3540,
+   "count": 1,
+   "kind": "moCompSolidBody_c",
+   "mode": 0,
+   "first": 123,
+   "second": 118,
+   "componentAt": 3586,
+   "literalUnit": true,
+   "status": "tested",
+   "nativeSolidCount": 1,
+   "annotated": 1,
+   "firstMatch": true,
+   "secondMatch": false,
+   "headCountMatches": true,
+   "firstShiftMatches": [
+    false,
+    false
+   ],
+   "secondShiftMatches": [
+    false,
+    false
+   ]
+  },
+  {
+   "file": "700ee466f519e1092d53e5bc79509e3c7a3bec362eba1afd78f8f8c0cbfcd3ab",
+   "stream": 1,
+   "version": 13000,
+   "config": 0,
+   "graphEnd": 1592,
+   "start": 1842,
+   "count": 1,
+   "kind": "moCompSolidBody_c",
+   "mode": 0,
+   "first": 106,
+   "second": 101,
+   "componentAt": 1888,
+   "literalUnit": true,
+   "status": "tested",
+   "nativeSolidCount": 1,
+   "annotated": 1,
+   "firstMatch": true,
+   "secondMatch": false,
+   "headCountMatches": true,
+   "firstShiftMatches": [
+    false,
+    false
+   ],
+   "secondShiftMatches": [
+    false,
+    false
+   ]
+  },
+  {
+   "file": "99b3e345dc6b9a28fc0ca9d6c2813fd71db8ead42b68c3cbbd4123cb8282a8b8",
+   "stream": 1,
+   "version": 13000,
+   "config": 0,
+   "graphEnd": 3536,
+   "start": 3716,
+   "count": 1,
+   "kind": "moCompSolidBody_c",
+   "mode": 0,
+   "first": 122,
+   "second": 122,
+   "componentAt": 3741,
+   "literalUnit": false,
+   "status": "tested",
+   "nativeSolidCount": 1,
+   "annotated": 1,
+   "firstMatch": true,
+   "secondMatch": true,
+   "headCountMatches": true,
+   "firstShiftMatches": [
+    false,
+    false
+   ],
+   "secondShiftMatches": [
+    false,
+    false
+   ]
+  },
+  {
+   "file": "c0fd37dec1db40c2fe2fb7b1c72daa42fc7026dcd59f0695192a64d294a56d8e",
+   "stream": 0,
+   "version": 13000,
+   "config": 0,
+   "graphEnd": 1886,
+   "start": 2110,
+   "count": 1,
+   "kind": "moCompSolidBody_c",
+   "mode": 0,
+   "first": 110,
+   "second": 110,
+   "componentAt": 2156,
+   "literalUnit": true,
+   "status": "tested",
+   "nativeSolidCount": 1,
+   "annotated": 1,
+   "firstMatch": true,
+   "secondMatch": true,
+   "headCountMatches": true,
+   "firstShiftMatches": [
+    false,
+    false
+   ],
+   "secondShiftMatches": [
+    false,
+    false
+   ]
+  },
+  {
+   "file": "6e7225288f706dd13cdd6f274fbde763cc11e30a79795f8a0520ce805a371249",
+   "stream": 1,
+   "version": 14000,
+   "config": 0,
+   "graphEnd": 1520,
+   "start": 1696,
+   "count": 2,
+   "kind": "moCompSolidBody_c",
+   "mode": 0,
+   "first": 106,
+   "second": 106,
+   "componentAt": 1742,
+   "literalUnit": true,
+   "status": "tested",
+   "nativeSolidCount": 2,
+   "annotated": 2,
+   "firstMatch": true,
+   "secondMatch": true,
+   "headCountMatches": true,
+   "firstShiftMatches": [
+    false,
+    false
+   ],
+   "secondShiftMatches": [
+    false,
+    false
+   ]
+  },
+  {
+   "file": "e40cc8e7e6df50949c913767852a31f0a33164834afadf74c5ab508af97bbc82",
+   "stream": 0,
+   "version": 12000,
+   "config": 0,
+   "graphEnd": 1462,
+   "start": 1564,
+   "count": 1,
+   "kind": "moCompSolidBody_c",
+   "mode": 0,
+   "first": 102,
+   "second": 101,
+   "componentAt": 1610,
+   "literalUnit": true,
+   "status": "tested",
+   "nativeSolidCount": 1,
+   "annotated": 1,
+   "firstMatch": true,
+   "secondMatch": false,
+   "headCountMatches": true,
+   "firstShiftMatches": [
+    false,
+    false
+   ],
+   "secondShiftMatches": [
+    false,
+    false
+   ]
+  }
+ ]
+}
