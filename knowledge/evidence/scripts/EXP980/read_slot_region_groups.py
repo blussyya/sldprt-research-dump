@@ -99,7 +99,8 @@ def run(root, maps, coordinates=False):
                     dict(kind=q['kind'], ends=[xy[x] for x in q['ends']] if q['ends'] else None,
                          center=xy[q['center']] if q['center'] is not None else None,
                          radius=math.dist(xy[q['center']],xy[q['ends'][0]]) if q['center'] is not None else None,
-                         sourceKeys=list(struct.unpack_from('<2I', b, arcs[q['slot']][1])) if q['kind']=='arc' else None)
+                         sourceKeys=list(struct.unpack_from('<2I', b, (arcs if q['kind']=='arc' else lines)[q['slot']][1]))
+                         if q['ends'] is not None else None)
                     for q in names
                 ]
             groups.append(record)
