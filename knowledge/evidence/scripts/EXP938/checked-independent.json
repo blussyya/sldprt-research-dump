@@ -1,0 +1,35 @@
+{
+  "rows": [
+    {
+      "file": "a6297b96be3fc01d3967178b9929506b982144f759f6eae171eebb16bd7918a4",
+      "stream": 8,
+      "code": 11000,
+      "feature": 195,
+      "node": 185213,
+      "word": 185344,
+      "id": 4,
+      "found": true,
+      "wrongOffsets": [
+        false,
+        false
+      ]
+    },
+    {
+      "file": "f82fa0aad91639b54bdab058aecc3f9576d0ae4634356f16395d7d998e1dc772",
+      "stream": 8,
+      "code": 11000,
+      "feature": 222,
+      "node": 303147,
+      "word": 303278,
+      "id": 4,
+      "found": true,
+      "wrongOffsets": [
+        false,
+        false
+      ]
+    }
+  ],
+  "counts": {
+    "(11000, True)": 2
+  }
+}
