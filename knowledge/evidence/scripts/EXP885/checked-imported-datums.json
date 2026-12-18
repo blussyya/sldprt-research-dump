@@ -1,0 +1,557 @@
+{
+  "archive": {
+    "file": "51065319ae7c9ced693198ff7e4531b117f21bab03d03d1b17a4f15a1790c25f",
+    "version": 10000,
+    "stream": 8,
+    "rows": [
+      {
+        "name": "Front",
+        "owner": 27,
+        "first": 7418,
+        "common": 10119,
+        "second": 10373
+      },
+      {
+        "name": "Top",
+        "owner": 30,
+        "first": 10984,
+        "common": 11297,
+        "second": 11551
+      },
+      {
+        "name": "Right",
+        "owner": 33,
+        "first": 12122,
+        "common": 12391,
+        "second": 12645
+      }
+    ],
+    "commonPointError": 1.2509268882771003e-17,
+    "relativeOriginErrors": [
+      1.1107649934270853e-17,
+      1.1107649934270853e-17,
+      1.1107649934270853e-17
+    ],
+    "controls": [
+      9.999999999984067e-7,
+      0.055084502215397714
+    ],
+    "fields": [
+      [
+        7418,
+        7490,
+        "datumPlaneRotation"
+      ],
+      [
+        7490,
+        7514,
+        "datumPlaneTranslationMetres"
+      ],
+      [
+        7514,
+        7522,
+        "datumPlaneScale"
+      ],
+      [
+        10119,
+        10191,
+        "sharedPlacementRotation"
+      ],
+      [
+        10191,
+        10215,
+        "sharedPlacementTranslationMetres"
+      ],
+      [
+        10215,
+        10223,
+        "sharedPlacementScale"
+      ],
+      [
+        10373,
+        10445,
+        "centredPlacementRotation"
+      ],
+      [
+        10445,
+        10469,
+        "centredPlacementTranslationMetres"
+      ],
+      [
+        10469,
+        10477,
+        "centredPlacementScale"
+      ],
+      [
+        10984,
+        11056,
+        "datumPlaneRotation"
+      ],
+      [
+        11056,
+        11080,
+        "datumPlaneTranslationMetres"
+      ],
+      [
+        11080,
+        11088,
+        "datumPlaneScale"
+      ],
+      [
+        11297,
+        11369,
+        "sharedPlacementRotation"
+      ],
+      [
+        11369,
+        11393,
+        "sharedPlacementTranslationMetres"
+      ],
+      [
+        11393,
+        11401,
+        "sharedPlacementScale"
+      ],
+      [
+        11551,
+        11623,
+        "centredPlacementRotation"
+      ],
+      [
+        11623,
+        11647,
+        "centredPlacementTranslationMetres"
+      ],
+      [
+        11647,
+        11655,
+        "centredPlacementScale"
+      ],
+      [
+        12122,
+        12194,
+        "datumPlaneRotation"
+      ],
+      [
+        12194,
+        12218,
+        "datumPlaneTranslationMetres"
+      ],
+      [
+        12218,
+        12226,
+        "datumPlaneScale"
+      ],
+      [
+        12391,
+        12463,
+        "sharedPlacementRotation"
+      ],
+      [
+        12463,
+        12487,
+        "sharedPlacementTranslationMetres"
+      ],
+      [
+        12487,
+        12495,
+        "sharedPlacementScale"
+      ],
+      [
+        12645,
+        12717,
+        "centredPlacementRotation"
+      ],
+      [
+        12717,
+        12741,
+        "centredPlacementTranslationMetres"
+      ],
+      [
+        12741,
+        12749,
+        "centredPlacementScale"
+      ],
+      [
+        28500,
+        28572,
+        "copiedOffsetPlacementRotation"
+      ],
+      [
+        28572,
+        28596,
+        "copiedOffsetPlacementTranslationMetres"
+      ],
+      [
+        28596,
+        28604,
+        "copiedOffsetPlacementScale"
+      ],
+      [
+        30530,
+        30602,
+        "copiedOffsetPlacementRotation"
+      ],
+      [
+        30602,
+        30626,
+        "copiedOffsetPlacementTranslationMetres"
+      ],
+      [
+        30626,
+        30634,
+        "copiedOffsetPlacementScale"
+      ],
+      [
+        32480,
+        32552,
+        "copiedOffsetPlacementRotation"
+      ],
+      [
+        32552,
+        32576,
+        "copiedOffsetPlacementTranslationMetres"
+      ],
+      [
+        32576,
+        32584,
+        "copiedOffsetPlacementScale"
+      ],
+      [
+        34620,
+        34692,
+        "copiedOffsetPlacementRotation"
+      ],
+      [
+        34692,
+        34716,
+        "copiedOffsetPlacementTranslationMetres"
+      ],
+      [
+        34716,
+        34724,
+        "copiedOffsetPlacementScale"
+      ],
+      [
+        36605,
+        36677,
+        "copiedOffsetPlacementRotation"
+      ],
+      [
+        36677,
+        36701,
+        "copiedOffsetPlacementTranslationMetres"
+      ],
+      [
+        36701,
+        36709,
+        "copiedOffsetPlacementScale"
+      ],
+      [
+        38757,
+        38829,
+        "copiedOffsetPlacementRotation"
+      ],
+      [
+        38829,
+        38853,
+        "copiedOffsetPlacementTranslationMetres"
+      ],
+      [
+        38853,
+        38861,
+        "copiedOffsetPlacementScale"
+      ],
+      [
+        40669,
+        40741,
+        "copiedOffsetPlacementRotation"
+      ],
+      [
+        40741,
+        40765,
+        "copiedOffsetPlacementTranslationMetres"
+      ],
+      [
+        40765,
+        40773,
+        "copiedOffsetPlacementScale"
+      ],
+      [
+        42580,
+        42652,
+        "copiedOffsetPlacementRotation"
+      ],
+      [
+        42652,
+        42676,
+        "copiedOffsetPlacementTranslationMetres"
+      ],
+      [
+        42676,
+        42684,
+        "copiedOffsetPlacementScale"
+      ],
+      [
+        44693,
+        44765,
+        "copiedOffsetPlacementRotation"
+      ],
+      [
+        44765,
+        44789,
+        "copiedOffsetPlacementTranslationMetres"
+      ],
+      [
+        44789,
+        44797,
+        "copiedOffsetPlacementScale"
+      ],
+      [
+        46571,
+        46643,
+        "copiedOffsetPlacementRotation"
+      ],
+      [
+        46643,
+        46667,
+        "copiedOffsetPlacementTranslationMetres"
+      ],
+      [
+        46667,
+        46675,
+        "copiedOffsetPlacementScale"
+      ],
+      [
+        48570,
+        48642,
+        "copiedOffsetPlacementRotation"
+      ],
+      [
+        48642,
+        48666,
+        "copiedOffsetPlacementTranslationMetres"
+      ],
+      [
+        48666,
+        48674,
+        "copiedOffsetPlacementScale"
+      ],
+      [
+        50709,
+        50781,
+        "copiedOffsetPlacementRotation"
+      ],
+      [
+        50781,
+        50805,
+        "copiedOffsetPlacementTranslationMetres"
+      ],
+      [
+        50805,
+        50813,
+        "copiedOffsetPlacementScale"
+      ],
+      [
+        52659,
+        52731,
+        "copiedOffsetPlacementRotation"
+      ],
+      [
+        52731,
+        52755,
+        "copiedOffsetPlacementTranslationMetres"
+      ],
+      [
+        52755,
+        52763,
+        "copiedOffsetPlacementScale"
+      ],
+      [
+        54603,
+        54675,
+        "copiedOffsetPlacementRotation"
+      ],
+      [
+        54675,
+        54699,
+        "copiedOffsetPlacementTranslationMetres"
+      ],
+      [
+        54699,
+        54707,
+        "copiedOffsetPlacementScale"
+      ]
+    ]
+  },
+  "states": 17,
+  "checked": [
+    {
+      "pose": 28500,
+      "cacheAt": 28715,
+      "axisError": 1.6653345369377346e-16,
+      "pointError": 9.813077866773595e-18,
+      "nativeBytes": 2697,
+      "loops": 1,
+      "edges": 4
+    },
+    {
+      "pose": 30530,
+      "cacheAt": 30745,
+      "axisError": 1.6653345369377346e-16,
+      "pointError": 9.813077866773595e-18,
+      "nativeBytes": 2501,
+      "loops": 1,
+      "edges": 4
+    },
+    {
+      "pose": 32480,
+      "cacheAt": 32695,
+      "axisError": 1.6653345369377346e-16,
+      "pointError": 9.813077866773595e-18,
+      "nativeBytes": 2902,
+      "loops": 1,
+      "edges": 5
+    },
+    {
+      "pose": 34620,
+      "cacheAt": 34835,
+      "axisError": 1.6653345369377346e-16,
+      "pointError": 9.813077866773595e-18,
+      "nativeBytes": 2501,
+      "loops": 1,
+      "edges": 4
+    },
+    {
+      "pose": 36605,
+      "cacheAt": 36820,
+      "axisError": 1.6653345369377346e-16,
+      "pointError": 9.813077866773595e-18,
+      "nativeBytes": 2922,
+      "loops": 1,
+      "edges": 5
+    },
+    {
+      "pose": 38757,
+      "cacheAt": 38972,
+      "axisError": 1.6653345369377346e-16,
+      "pointError": 9.813077866773595e-18,
+      "nativeBytes": 2501,
+      "loops": 1,
+      "edges": 4
+    },
+    {
+      "pose": 40669,
+      "cacheAt": 40884,
+      "axisError": 1.6653345369377346e-16,
+      "pointError": 9.813077866773595e-18,
+      "nativeBytes": 2493,
+      "loops": 1,
+      "edges": 4
+    },
+    {
+      "pose": 42580,
+      "cacheAt": 42795,
+      "axisError": 1.6653345369377346e-16,
+      "pointError": 9.813077866773595e-18,
+      "nativeBytes": 2902,
+      "loops": 1,
+      "edges": 5
+    },
+    {
+      "pose": 44693,
+      "cacheAt": 44908,
+      "axisError": 1.6653345369377346e-16,
+      "pointError": 9.813077866773595e-18,
+      "nativeBytes": 2493,
+      "loops": 1,
+      "edges": 4
+    },
+    {
+      "pose": 46571,
+      "cacheAt": 46786,
+      "axisError": 1.6653345369377346e-16,
+      "pointError": 9.813077866773595e-18,
+      "nativeBytes": 2501,
+      "loops": 1,
+      "edges": 4
+    },
+    {
+      "pose": 48570,
+      "cacheAt": 48785,
+      "axisError": 1.6653345369377346e-16,
+      "pointError": 9.813077866773595e-18,
+      "nativeBytes": 2922,
+      "loops": 1,
+      "edges": 5
+    },
+    {
+      "pose": 50709,
+      "cacheAt": 50924,
+      "axisError": 1.6653345369377346e-16,
+      "pointError": 9.813077866773595e-18,
+      "nativeBytes": 2501,
+      "loops": 1,
+      "edges": 4
+    },
+    {
+      "pose": 52659,
+      "cacheAt": 52874,
+      "axisError": 1.6653345369377346e-16,
+      "pointError": 9.813077866773595e-18,
+      "nativeBytes": 2501,
+      "loops": 1,
+      "edges": 4
+    },
+    {
+      "pose": 54603,
+      "cacheAt": 54818,
+      "axisError": 1.6653345369377346e-16,
+      "pointError": 9.813077866773595e-18,
+      "nativeBytes": 2501,
+      "loops": 1,
+      "edges": 4
+    }
+  ],
+  "trace": [
+    {
+      "name": "Front",
+      "owner": 27,
+      "parallel": 50,
+      "closest": {
+        "section": 0,
+        "state": 405,
+        "face": 103,
+        "body": 586,
+        "residual": 0.020237122677510003
+      },
+      "matches": 0
+    },
+    {
+      "name": "Top",
+      "owner": 30,
+      "parallel": 33,
+      "closest": {
+        "section": 0,
+        "state": "final",
+        "face": 2,
+        "body": 2,
+        "residual": 0.02040577374727813
+      },
+      "matches": 0
+    },
+    {
+      "name": "Right",
+      "owner": 33,
+      "parallel": 42,
+      "closest": {
+        "section": 0,
+        "state": 405,
+        "face": 19894,
+        "body": 586,
+        "residual": 0.06194782852406073
+      },
+      "matches": 0
+    }
+  ]
+}
