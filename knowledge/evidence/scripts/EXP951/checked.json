@@ -1,0 +1,742 @@
+[
+  {
+    "admitted": false,
+    "alternate": {},
+    "body": 492366,
+    "centreError": 0.002963122718245173,
+    "code": 16000,
+    "file": "0376487174fb6de90bc45d284800ecb425a989f5621f84fcff42ad8c406f87f9",
+    "halfDiagonalError": 0.0014195492183825334,
+    "ordered": true,
+    "stream": 5,
+    "cfg": 0,
+    "states": 0,
+    "bestBounds": [],
+    "bestRecordFrame": [],
+    "final": []
+  },
+  {
+    "admitted": false,
+    "alternate": {},
+    "body": 104614,
+    "centreError": 0.021210908763038314,
+    "code": 8000,
+    "file": "0739c559259803a1fcaa83be72e5af51e634eb228517e153e2df73b5eb48c61b",
+    "halfDiagonalError": 0.007158846813612063,
+    "ordered": true,
+    "stream": 3,
+    "cfg": 0,
+    "states": 62,
+    "bestBounds": [
+      {
+        "cfg": 0,
+        "id": "final",
+        "j": 0,
+        "bound": 0.00003174999999999706,
+        "protrude": 0,
+        "radius": 0.007155395963107325,
+        "centre": 0.021210964779121492,
+        "surfaces": [
+          "blend",
+          "bspline",
+          "cylinder",
+          "offset",
+          "plane",
+          "swept",
+          "torus"
+        ],
+        "curves": [
+          "bspline",
+          "circle",
+          "ellipse",
+          "intersection",
+          "line",
+          "spcurve"
+        ]
+      },
+      {
+        "cfg": 0,
+        "id": 10615,
+        "j": 0,
+        "bound": 0.00003174999999999706,
+        "protrude": 0,
+        "radius": 0.007155395963107325,
+        "centre": 0.021210964779121492,
+        "surfaces": [
+          "blend",
+          "bspline",
+          "cylinder",
+          "offset",
+          "plane",
+          "swept",
+          "torus"
+        ],
+        "curves": [
+          "bspline",
+          "circle",
+          "ellipse",
+          "intersection",
+          "line",
+          "spcurve"
+        ]
+      }
+    ],
+    "bestRecordFrame": [
+      {
+        "cfg": 0,
+        "id": 11608,
+        "j": 0,
+        "bound": 0.04242163147741751,
+        "protrude": 0,
+        "radius": 0.000003600001953568688,
+        "centre": 0.000015862504925135308,
+        "surfaces": [
+          "blend",
+          "bspline",
+          "cylinder",
+          "offset",
+          "plane",
+          "torus"
+        ],
+        "curves": [
+          "bspline",
+          "circle",
+          "ellipse",
+          "intersection",
+          "line",
+          "spcurve"
+        ]
+      },
+      {
+        "cfg": 0,
+        "id": 11649,
+        "j": 0,
+        "bound": 0.04242163147741751,
+        "protrude": 0,
+        "radius": 0.000003600001953568688,
+        "centre": 0.000015862504925135308,
+        "surfaces": [
+          "blend",
+          "bspline",
+          "cylinder",
+          "offset",
+          "plane",
+          "torus"
+        ],
+        "curves": [
+          "bspline",
+          "circle",
+          "ellipse",
+          "intersection",
+          "line",
+          "spcurve"
+        ]
+      }
+    ],
+    "final": [
+      {
+        "cfg": 0,
+        "id": "final",
+        "j": 0,
+        "bound": 0.00003174999999999706,
+        "protrude": 0,
+        "radius": 0.007155395963107325,
+        "centre": 0.021210964779121492,
+        "surfaces": [
+          "blend",
+          "bspline",
+          "cylinder",
+          "offset",
+          "plane",
+          "swept",
+          "torus"
+        ],
+        "curves": [
+          "bspline",
+          "circle",
+          "ellipse",
+          "intersection",
+          "line",
+          "spcurve"
+        ]
+      }
+    ]
+  },
+  {
+    "admitted": false,
+    "alternate": {},
+    "body": 6504,
+    "centreError": 0.0014975000000000023,
+    "code": 15000,
+    "file": "3c4752f1edd6c3ab1f0ae159723c3287a19c241076b9c48b722b0ff1d870954c",
+    "halfDiagonalError": 0.0005526154404793884,
+    "ordered": true,
+    "stream": 5,
+    "cfg": 0,
+    "states": 0,
+    "bestBounds": [],
+    "bestRecordFrame": [],
+    "final": []
+  },
+  {
+    "admitted": false,
+    "alternate": {},
+    "body": 2397,
+    "centreError": 0.0007500000000000002,
+    "code": 12000,
+    "file": "a3a447099b0a07261d8c1ca29c3a6754ce55c06e4f071d7d9d30db7f80941cf3",
+    "halfDiagonalError": 0.000023559098529239708,
+    "ordered": true,
+    "stream": 3,
+    "cfg": 0,
+    "states": 2,
+    "bestBounds": [
+      {
+        "cfg": 0,
+        "id": "final",
+        "j": 0,
+        "bound": 4.336808689942018e-19,
+        "protrude": 0,
+        "radius": 0.000023559098529239708,
+        "centre": 0.00075,
+        "surfaces": [
+          "cylinder",
+          "plane"
+        ],
+        "curves": [
+          "circle",
+          "line"
+        ]
+      },
+      {
+        "cfg": 0,
+        "id": 413,
+        "j": 0,
+        "bound": 0.0015000000000000005,
+        "protrude": 0,
+        "radius": 6.938893903907228e-18,
+        "centre": 0,
+        "surfaces": [
+          "plane"
+        ],
+        "curves": [
+          "line"
+        ]
+      }
+    ],
+    "bestRecordFrame": [
+      {
+        "cfg": 0,
+        "id": 413,
+        "j": 0,
+        "bound": 0.0015000000000000005,
+        "protrude": 0,
+        "radius": 6.938893903907228e-18,
+        "centre": 0,
+        "surfaces": [
+          "plane"
+        ],
+        "curves": [
+          "line"
+        ]
+      },
+      {
+        "cfg": 0,
+        "id": "final",
+        "j": 0,
+        "bound": 4.336808689942018e-19,
+        "protrude": 0,
+        "radius": 0.000023559098529239708,
+        "centre": 0.00075,
+        "surfaces": [
+          "cylinder",
+          "plane"
+        ],
+        "curves": [
+          "circle",
+          "line"
+        ]
+      }
+    ],
+    "final": [
+      {
+        "cfg": 0,
+        "id": "final",
+        "j": 0,
+        "bound": 4.336808689942018e-19,
+        "protrude": 0,
+        "radius": 0.000023559098529239708,
+        "centre": 0.00075,
+        "surfaces": [
+          "cylinder",
+          "plane"
+        ],
+        "curves": [
+          "circle",
+          "line"
+        ]
+      }
+    ]
+  },
+  {
+    "admitted": false,
+    "alternate": {},
+    "body": 2457,
+    "centreError": 2.6514304529018373e-7,
+    "code": 17000,
+    "file": "a4ecc6f5568fac09de92f76b21216c2d47d6fe05fbd00704d283d937bf5c4660",
+    "halfDiagonalError": 0.0006937980277681444,
+    "ordered": true,
+    "stream": 6,
+    "cfg": 0,
+    "states": 0,
+    "bestBounds": [],
+    "bestRecordFrame": [],
+    "final": []
+  },
+  {
+    "admitted": false,
+    "alternate": {},
+    "body": 2401,
+    "centreError": 1.734723475976807e-17,
+    "code": 18000,
+    "file": "c613782bfd23016198567037c323ae95adf4b5f1fe8bfc4df20ea5392f201782",
+    "halfDiagonalError": 0.00008207611474797538,
+    "ordered": true,
+    "stream": 7,
+    "cfg": 0,
+    "states": 45,
+    "bestBounds": [
+      {
+        "cfg": 0,
+        "id": "final",
+        "j": 0,
+        "bound": 0,
+        "protrude": 0,
+        "radius": 0.00008207611474797538,
+        "centre": 1.734723475976807e-17,
+        "surfaces": [
+          "cylinder",
+          "plane"
+        ],
+        "curves": [
+          "circle",
+          "line"
+        ]
+      },
+      {
+        "cfg": 0,
+        "id": 9515,
+        "j": 0,
+        "bound": 0.3500000000000001,
+        "protrude": 0,
+        "radius": 0.1748811507005943,
+        "centre": 0.17500000000000004,
+        "surfaces": [
+          "cylinder",
+          "plane"
+        ],
+        "curves": [
+          "circle",
+          "line"
+        ]
+      }
+    ],
+    "bestRecordFrame": [
+      {
+        "cfg": 0,
+        "id": "final",
+        "j": 0,
+        "bound": 0,
+        "protrude": 0,
+        "radius": 0.00008207611474797538,
+        "centre": 1.734723475976807e-17,
+        "surfaces": [
+          "cylinder",
+          "plane"
+        ],
+        "curves": [
+          "circle",
+          "line"
+        ]
+      },
+      {
+        "cfg": 0,
+        "id": 9515,
+        "j": 0,
+        "bound": 0.3500000000000001,
+        "protrude": 0,
+        "radius": 0.1748811507005943,
+        "centre": 0.17500000000000004,
+        "surfaces": [
+          "cylinder",
+          "plane"
+        ],
+        "curves": [
+          "circle",
+          "line"
+        ]
+      }
+    ],
+    "final": [
+      {
+        "cfg": 0,
+        "id": "final",
+        "j": 0,
+        "bound": 0,
+        "protrude": 0,
+        "radius": 0.00008207611474797538,
+        "centre": 1.734723475976807e-17,
+        "surfaces": [
+          "cylinder",
+          "plane"
+        ],
+        "curves": [
+          "circle",
+          "line"
+        ]
+      }
+    ]
+  },
+  {
+    "admitted": false,
+    "alternate": {},
+    "body": 2401,
+    "centreError": 1.734723475976807e-17,
+    "code": 18000,
+    "file": "c613782bfd23016198567037c323ae95adf4b5f1fe8bfc4df20ea5392f201782",
+    "halfDiagonalError": 0.00009646940695096085,
+    "ordered": true,
+    "stream": 13,
+    "cfg": 1,
+    "states": 45,
+    "bestBounds": [
+      {
+        "cfg": 1,
+        "id": "final",
+        "j": 0,
+        "bound": 0,
+        "protrude": 0,
+        "radius": 0.0000964694069507388,
+        "centre": 1.734723475976807e-17,
+        "surfaces": [
+          "cylinder",
+          "plane"
+        ],
+        "curves": [
+          "circle",
+          "line"
+        ]
+      },
+      {
+        "cfg": 1,
+        "id": 8020,
+        "j": 0,
+        "bound": 0.35,
+        "protrude": 0,
+        "radius": 0.17485166782438988,
+        "centre": 0.17500000000000004,
+        "surfaces": [
+          "cylinder",
+          "plane"
+        ],
+        "curves": [
+          "circle",
+          "line"
+        ]
+      }
+    ],
+    "bestRecordFrame": [
+      {
+        "cfg": 1,
+        "id": "final",
+        "j": 0,
+        "bound": 0,
+        "protrude": 0,
+        "radius": 0.0000964694069507388,
+        "centre": 1.734723475976807e-17,
+        "surfaces": [
+          "cylinder",
+          "plane"
+        ],
+        "curves": [
+          "circle",
+          "line"
+        ]
+      },
+      {
+        "cfg": 1,
+        "id": 8020,
+        "j": 0,
+        "bound": 0.35,
+        "protrude": 0,
+        "radius": 0.17485166782438988,
+        "centre": 0.17500000000000004,
+        "surfaces": [
+          "cylinder",
+          "plane"
+        ],
+        "curves": [
+          "circle",
+          "line"
+        ]
+      }
+    ],
+    "final": [
+      {
+        "cfg": 1,
+        "id": "final",
+        "j": 0,
+        "bound": 0,
+        "protrude": 0,
+        "radius": 0.0000964694069507388,
+        "centre": 1.734723475976807e-17,
+        "surfaces": [
+          "cylinder",
+          "plane"
+        ],
+        "curves": [
+          "circle",
+          "line"
+        ]
+      }
+    ]
+  },
+  {
+    "admitted": false,
+    "alternate": {},
+    "body": 2401,
+    "centreError": 0.012288841483231859,
+    "code": 18000,
+    "file": "c613782bfd23016198567037c323ae95adf4b5f1fe8bfc4df20ea5392f201782",
+    "halfDiagonalError": 0.00043751441765538246,
+    "ordered": true,
+    "stream": 19,
+    "cfg": 2,
+    "states": 45,
+    "bestBounds": [
+      {
+        "cfg": 2,
+        "id": "final",
+        "j": 0,
+        "bound": 0,
+        "protrude": 0,
+        "radius": 0.00043751441765538246,
+        "centre": 0.012288841483231859,
+        "surfaces": [
+          "cylinder",
+          "plane"
+        ],
+        "curves": [
+          "circle",
+          "line"
+        ]
+      },
+      {
+        "cfg": 2,
+        "id": 19425,
+        "j": 0,
+        "bound": 0,
+        "protrude": 0,
+        "radius": 0.00043751441765538246,
+        "centre": 0.012288841483231859,
+        "surfaces": [
+          "cylinder",
+          "plane"
+        ],
+        "curves": [
+          "circle",
+          "line"
+        ]
+      }
+    ],
+    "bestRecordFrame": [
+      {
+        "cfg": 2,
+        "id": 19796,
+        "j": 0,
+        "bound": 0.040000000000000036,
+        "protrude": 0,
+        "radius": 0.000043305113242020354,
+        "centre": 1.734723475976807e-17,
+        "surfaces": [
+          "cylinder",
+          "plane"
+        ],
+        "curves": [
+          "circle",
+          "line"
+        ]
+      },
+      {
+        "cfg": 3,
+        "id": 19947,
+        "j": 0,
+        "bound": 0.040000000000000036,
+        "protrude": 0,
+        "radius": 0.000043305113242020354,
+        "centre": 1.734723475976807e-17,
+        "surfaces": [
+          "cylinder",
+          "plane"
+        ],
+        "curves": [
+          "circle",
+          "line"
+        ]
+      }
+    ],
+    "final": [
+      {
+        "cfg": 2,
+        "id": "final",
+        "j": 0,
+        "bound": 0,
+        "protrude": 0,
+        "radius": 0.00043751441765538246,
+        "centre": 0.012288841483231859,
+        "surfaces": [
+          "cylinder",
+          "plane"
+        ],
+        "curves": [
+          "circle",
+          "line"
+        ]
+      }
+    ]
+  },
+  {
+    "admitted": false,
+    "alternate": {},
+    "body": 11822,
+    "centreError": 0.0038471247839476463,
+    "code": 16000,
+    "file": "d0d61cde5ca6de6dea4b86c5d2ed56979a4b072034ef76e193af2d0bb7c0f43a",
+    "halfDiagonalError": 0.0005815613819903295,
+    "ordered": true,
+    "stream": 5,
+    "cfg": 1,
+    "states": 4,
+    "bestBounds": [
+      {
+        "cfg": 1,
+        "id": 4333,
+        "j": 0,
+        "bound": 0.07000000000000031,
+        "protrude": 0.07000000000000031,
+        "radius": 0.06276159757181143,
+        "centre": 0.06088181913344337,
+        "surfaces": [
+          "plane"
+        ],
+        "curves": [
+          "line"
+        ]
+      },
+      {
+        "cfg": 1,
+        "id": "final",
+        "j": 0,
+        "bound": 0.0700000000000013,
+        "protrude": 0.0700000000000013,
+        "radius": 0.09453350133094764,
+        "centre": 0.01829842474052216,
+        "surfaces": [
+          "bspline",
+          "cone",
+          "cylinder",
+          "plane",
+          "torus"
+        ],
+        "curves": [
+          "bspline",
+          "circle",
+          "line"
+        ]
+      }
+    ],
+    "bestRecordFrame": [
+      {
+        "cfg": 1,
+        "id": "final",
+        "j": 0,
+        "bound": 0.0700000000000013,
+        "protrude": 0.0700000000000013,
+        "radius": 0.09453350133094764,
+        "centre": 0.01829842474052216,
+        "surfaces": [
+          "bspline",
+          "cone",
+          "cylinder",
+          "plane",
+          "torus"
+        ],
+        "curves": [
+          "bspline",
+          "circle",
+          "line"
+        ]
+      },
+      {
+        "cfg": 1,
+        "id": 3302,
+        "j": 0,
+        "bound": 0.0700000000000013,
+        "protrude": 0.0700000000000013,
+        "radius": 0.09338802597321967,
+        "centre": 0.022441104339575357,
+        "surfaces": [
+          "bspline",
+          "cone",
+          "cylinder",
+          "plane"
+        ],
+        "curves": [
+          "bspline",
+          "circle",
+          "line"
+        ]
+      }
+    ],
+    "final": [
+      {
+        "cfg": 1,
+        "id": "final",
+        "j": 0,
+        "bound": 0.0700000000000013,
+        "protrude": 0.0700000000000013,
+        "radius": 0.09453350133094764,
+        "centre": 0.01829842474052216,
+        "surfaces": [
+          "bspline",
+          "cone",
+          "cylinder",
+          "plane",
+          "torus"
+        ],
+        "curves": [
+          "bspline",
+          "circle",
+          "line"
+        ]
+      }
+    ]
+  },
+  {
+    "admitted": false,
+    "alternate": {},
+    "body": 365682,
+    "centreError": 0.0027138876586715447,
+    "code": 16000,
+    "file": "ef1d5cfe93f333f4a4cf27d8c2526510cff084bdcab4ba5cba8845ed69d63636",
+    "halfDiagonalError": 0.0013752402668808991,
+    "ordered": true,
+    "stream": 5,
+    "cfg": 0,
+    "states": 0,
+    "bestBounds": [],
+    "bestRecordFrame": [],
+    "final": []
+  }
+]
