@@ -1,0 +1,1128 @@
+{
+ "file": "118a3cb020176df010d601ce87296bcb383ce4a672756d0b0c70b0a7a6f5c56d",
+ "rows": [
+  {
+   "stream": 7,
+   "plane": 81,
+   "states": 10,
+   "falseShift": 0,
+   "matches": [],
+   "otherConfigurations": {
+    "138": 6,
+    "143": 7,
+    "193": 7,
+    "238": 6
+   }
+  },
+  {
+   "stream": 12,
+   "plane": 81,
+   "states": 12,
+   "falseShift": 0,
+   "matches": [
+    {
+     "state": "0:head",
+     "candidates": [
+      [
+       538
+      ],
+      [
+       569
+      ]
+     ],
+     "maxAxisErrorMetres": 0,
+     "normalError": 1.652117596168388e-16,
+     "planeOffsetErrorMetres": 0
+    },
+    {
+     "state": "0:541",
+     "candidates": [
+      [
+       538
+      ],
+      [
+       569
+      ]
+     ],
+     "maxAxisErrorMetres": 0,
+     "normalError": 1.652117596168388e-16,
+     "planeOffsetErrorMetres": 0
+    },
+    {
+     "state": "0:542",
+     "candidates": [
+      [
+       538
+      ],
+      [
+       569
+      ]
+     ],
+     "maxAxisErrorMetres": 0,
+     "normalError": 1.652117596168388e-16,
+     "planeOffsetErrorMetres": 0
+    },
+    {
+     "state": "0:571",
+     "candidates": [
+      [
+       538
+      ],
+      [
+       569
+      ]
+     ],
+     "maxAxisErrorMetres": 0,
+     "normalError": 1.652117596168388e-16,
+     "planeOffsetErrorMetres": 0
+    },
+    {
+     "state": "0:588",
+     "candidates": [
+      [
+       538
+      ],
+      [
+       569
+      ]
+     ],
+     "maxAxisErrorMetres": 0,
+     "normalError": 1.652117596168388e-16,
+     "planeOffsetErrorMetres": 0
+    },
+    {
+     "state": "0:605",
+     "candidates": [
+      [
+       538
+      ],
+      [
+       569
+      ]
+     ],
+     "maxAxisErrorMetres": 0,
+     "normalError": 1.652117596168388e-16,
+     "planeOffsetErrorMetres": 0
+    }
+   ],
+   "otherConfigurations": {
+    "173": 6,
+    "178": 2,
+    "218": 2,
+    "223": 2
+   }
+  },
+  {
+   "stream": 138,
+   "plane": 81,
+   "states": 12,
+   "falseShift": 0,
+   "matches": [
+    {
+     "state": "0:head",
+     "candidates": [
+      [
+       538
+      ],
+      [
+       569
+      ]
+     ],
+     "maxAxisErrorMetres": 0,
+     "normalError": 1.927470528863119e-16,
+     "planeOffsetErrorMetres": 0
+    },
+    {
+     "state": "0:541",
+     "candidates": [
+      [
+       538
+      ],
+      [
+       569
+      ]
+     ],
+     "maxAxisErrorMetres": 0,
+     "normalError": 1.927470528863119e-16,
+     "planeOffsetErrorMetres": 0
+    },
+    {
+     "state": "0:542",
+     "candidates": [
+      [
+       538
+      ],
+      [
+       569
+      ]
+     ],
+     "maxAxisErrorMetres": 0,
+     "normalError": 1.927470528863119e-16,
+     "planeOffsetErrorMetres": 0
+    },
+    {
+     "state": "0:571",
+     "candidates": [
+      [
+       538
+      ],
+      [
+       569
+      ]
+     ],
+     "maxAxisErrorMetres": 0,
+     "normalError": 1.927470528863119e-16,
+     "planeOffsetErrorMetres": 0
+    },
+    {
+     "state": "0:588",
+     "candidates": [
+      [
+       538
+      ],
+      [
+       569
+      ]
+     ],
+     "maxAxisErrorMetres": 0,
+     "normalError": 1.927470528863119e-16,
+     "planeOffsetErrorMetres": 0
+    },
+    {
+     "state": "0:605",
+     "candidates": [
+      [
+       538
+      ],
+      [
+       569
+      ]
+     ],
+     "maxAxisErrorMetres": 0,
+     "normalError": 1.927470528863119e-16,
+     "planeOffsetErrorMetres": 0
+    }
+   ],
+   "otherConfigurations": {
+    "143": 7,
+    "193": 7,
+    "238": 6
+   }
+  },
+  {
+   "stream": 143,
+   "plane": 81,
+   "states": 13,
+   "falseShift": 0,
+   "matches": [
+    {
+     "state": "0:head",
+     "candidates": [
+      [
+       538
+      ],
+      [
+       569
+      ]
+     ],
+     "maxAxisErrorMetres": 0,
+     "normalError": 1.927470528863119e-16,
+     "planeOffsetErrorMetres": 0
+    },
+    {
+     "state": "0:843",
+     "candidates": [
+      [
+       538
+      ],
+      [
+       569
+      ]
+     ],
+     "maxAxisErrorMetres": 0,
+     "normalError": 1.927470528863119e-16,
+     "planeOffsetErrorMetres": 0
+    },
+    {
+     "state": "0:844",
+     "candidates": [
+      [
+       538
+      ],
+      [
+       569
+      ]
+     ],
+     "maxAxisErrorMetres": 0,
+     "normalError": 1.927470528863119e-16,
+     "planeOffsetErrorMetres": 0
+    },
+    {
+     "state": "0:846",
+     "candidates": [
+      [
+       538
+      ],
+      [
+       569
+      ]
+     ],
+     "maxAxisErrorMetres": 0,
+     "normalError": 1.927470528863119e-16,
+     "planeOffsetErrorMetres": 0
+    },
+    {
+     "state": "0:907",
+     "candidates": [
+      [
+       538
+      ],
+      [
+       569
+      ]
+     ],
+     "maxAxisErrorMetres": 0,
+     "normalError": 1.927470528863119e-16,
+     "planeOffsetErrorMetres": 0
+    },
+    {
+     "state": "0:924",
+     "candidates": [
+      [
+       538
+      ],
+      [
+       569
+      ]
+     ],
+     "maxAxisErrorMetres": 0,
+     "normalError": 1.927470528863119e-16,
+     "planeOffsetErrorMetres": 0
+    },
+    {
+     "state": "0:941",
+     "candidates": [
+      [
+       538
+      ],
+      [
+       569
+      ]
+     ],
+     "maxAxisErrorMetres": 0,
+     "normalError": 1.927470528863119e-16,
+     "planeOffsetErrorMetres": 0
+    }
+   ],
+   "otherConfigurations": {
+    "138": 6,
+    "193": 7,
+    "238": 6
+   }
+  },
+  {
+   "stream": 148,
+   "plane": 81,
+   "states": 10,
+   "falseShift": 0,
+   "matches": [],
+   "otherConfigurations": {
+    "138": 6,
+    "143": 7,
+    "193": 7,
+    "238": 6
+   }
+  },
+  {
+   "stream": 153,
+   "plane": 81,
+   "states": 10,
+   "falseShift": 0,
+   "matches": [],
+   "otherConfigurations": {
+    "138": 6,
+    "143": 7,
+    "193": 7,
+    "238": 6
+   }
+  },
+  {
+   "stream": 158,
+   "plane": 81,
+   "states": 12,
+   "falseShift": 0,
+   "matches": [
+    {
+     "state": "0:head",
+     "candidates": [
+      [
+       538
+      ],
+      [
+       569
+      ]
+     ],
+     "maxAxisErrorMetres": 0,
+     "normalError": 2.8912057932946793e-16,
+     "planeOffsetErrorMetres": 0
+    },
+    {
+     "state": "0:529",
+     "candidates": [
+      [
+       538
+      ],
+      [
+       569
+      ]
+     ],
+     "maxAxisErrorMetres": 0,
+     "normalError": 2.8912057932946793e-16,
+     "planeOffsetErrorMetres": 0
+    },
+    {
+     "state": "0:530",
+     "candidates": [
+      [
+       538
+      ],
+      [
+       569
+      ]
+     ],
+     "maxAxisErrorMetres": 0,
+     "normalError": 2.8912057932946793e-16,
+     "planeOffsetErrorMetres": 0
+    },
+    {
+     "state": "0:578",
+     "candidates": [
+      [
+       538
+      ],
+      [
+       569
+      ]
+     ],
+     "maxAxisErrorMetres": 0,
+     "normalError": 2.8912057932946793e-16,
+     "planeOffsetErrorMetres": 0
+    },
+    {
+     "state": "0:595",
+     "candidates": [
+      [
+       538
+      ],
+      [
+       569
+      ]
+     ],
+     "maxAxisErrorMetres": 0,
+     "normalError": 2.8912057932946793e-16,
+     "planeOffsetErrorMetres": 0
+    },
+    {
+     "state": "0:612",
+     "candidates": [
+      [
+       538
+      ],
+      [
+       569
+      ]
+     ],
+     "maxAxisErrorMetres": 0,
+     "normalError": 2.8912057932946793e-16,
+     "planeOffsetErrorMetres": 0
+    }
+   ],
+   "otherConfigurations": {
+    "163": 2,
+    "168": 2,
+    "213": 2,
+    "243": 7
+   }
+  },
+  {
+   "stream": 163,
+   "plane": 81,
+   "states": 8,
+   "falseShift": 0,
+   "matches": [],
+   "otherConfigurations": {
+    "138": 6,
+    "143": 7,
+    "193": 7,
+    "238": 6
+   }
+  },
+  {
+   "stream": 168,
+   "plane": 81,
+   "states": 8,
+   "falseShift": 0,
+   "matches": [],
+   "otherConfigurations": {
+    "138": 6,
+    "143": 7,
+    "193": 7,
+    "238": 6
+   }
+  },
+  {
+   "stream": 173,
+   "plane": 81,
+   "states": 12,
+   "falseShift": 0,
+   "matches": [
+    {
+     "state": "0:head",
+     "candidates": [
+      [
+       538
+      ],
+      [
+       569
+      ]
+     ],
+     "maxAxisErrorMetres": 0,
+     "normalError": 1.652117596168388e-16,
+     "planeOffsetErrorMetres": 0
+    },
+    {
+     "state": "0:529",
+     "candidates": [
+      [
+       538
+      ],
+      [
+       569
+      ]
+     ],
+     "maxAxisErrorMetres": 0,
+     "normalError": 1.652117596168388e-16,
+     "planeOffsetErrorMetres": 0
+    },
+    {
+     "state": "0:530",
+     "candidates": [
+      [
+       538
+      ],
+      [
+       569
+      ]
+     ],
+     "maxAxisErrorMetres": 0,
+     "normalError": 1.652117596168388e-16,
+     "planeOffsetErrorMetres": 0
+    },
+    {
+     "state": "0:578",
+     "candidates": [
+      [
+       538
+      ],
+      [
+       569
+      ]
+     ],
+     "maxAxisErrorMetres": 0,
+     "normalError": 1.652117596168388e-16,
+     "planeOffsetErrorMetres": 0
+    },
+    {
+     "state": "0:595",
+     "candidates": [
+      [
+       538
+      ],
+      [
+       569
+      ]
+     ],
+     "maxAxisErrorMetres": 0,
+     "normalError": 1.652117596168388e-16,
+     "planeOffsetErrorMetres": 0
+    },
+    {
+     "state": "0:612",
+     "candidates": [
+      [
+       538
+      ],
+      [
+       569
+      ]
+     ],
+     "maxAxisErrorMetres": 0,
+     "normalError": 1.652117596168388e-16,
+     "planeOffsetErrorMetres": 0
+    }
+   ],
+   "otherConfigurations": {
+    "12": 6,
+    "178": 2,
+    "218": 2,
+    "223": 2
+   }
+  },
+  {
+   "stream": 178,
+   "plane": 81,
+   "states": 8,
+   "falseShift": 0,
+   "matches": [],
+   "otherConfigurations": {
+    "138": 6,
+    "143": 7,
+    "193": 7,
+    "238": 6
+   }
+  },
+  {
+   "stream": 183,
+   "plane": 81,
+   "states": 8,
+   "falseShift": 0,
+   "matches": [],
+   "otherConfigurations": {
+    "138": 6,
+    "143": 7,
+    "193": 7,
+    "238": 6
+   }
+  },
+  {
+   "stream": 188,
+   "plane": 81,
+   "states": 8,
+   "falseShift": 0,
+   "matches": [],
+   "otherConfigurations": {
+    "138": 6,
+    "143": 7,
+    "193": 7,
+    "238": 6
+   }
+  },
+  {
+   "stream": 193,
+   "plane": 81,
+   "states": 13,
+   "falseShift": 0,
+   "matches": [
+    {
+     "state": "0:head",
+     "candidates": [
+      [
+       538
+      ],
+      [
+       569
+      ]
+     ],
+     "maxAxisErrorMetres": 0,
+     "normalError": 1.927470528863119e-16,
+     "planeOffsetErrorMetres": 0
+    },
+    {
+     "state": "0:843",
+     "candidates": [
+      [
+       538
+      ],
+      [
+       569
+      ]
+     ],
+     "maxAxisErrorMetres": 0,
+     "normalError": 1.927470528863119e-16,
+     "planeOffsetErrorMetres": 0
+    },
+    {
+     "state": "0:844",
+     "candidates": [
+      [
+       538
+      ],
+      [
+       569
+      ]
+     ],
+     "maxAxisErrorMetres": 0,
+     "normalError": 1.927470528863119e-16,
+     "planeOffsetErrorMetres": 0
+    },
+    {
+     "state": "0:846",
+     "candidates": [
+      [
+       538
+      ],
+      [
+       569
+      ]
+     ],
+     "maxAxisErrorMetres": 0,
+     "normalError": 1.927470528863119e-16,
+     "planeOffsetErrorMetres": 0
+    },
+    {
+     "state": "0:907",
+     "candidates": [
+      [
+       538
+      ],
+      [
+       569
+      ]
+     ],
+     "maxAxisErrorMetres": 0,
+     "normalError": 1.927470528863119e-16,
+     "planeOffsetErrorMetres": 0
+    },
+    {
+     "state": "0:924",
+     "candidates": [
+      [
+       538
+      ],
+      [
+       569
+      ]
+     ],
+     "maxAxisErrorMetres": 0,
+     "normalError": 1.927470528863119e-16,
+     "planeOffsetErrorMetres": 0
+    },
+    {
+     "state": "0:941",
+     "candidates": [
+      [
+       538
+      ],
+      [
+       569
+      ]
+     ],
+     "maxAxisErrorMetres": 0,
+     "normalError": 1.927470528863119e-16,
+     "planeOffsetErrorMetres": 0
+    }
+   ],
+   "otherConfigurations": {
+    "138": 6,
+    "143": 7,
+    "238": 6
+   }
+  },
+  {
+   "stream": 198,
+   "plane": 81,
+   "states": 10,
+   "falseShift": 0,
+   "matches": [],
+   "otherConfigurations": {
+    "138": 6,
+    "143": 7,
+    "193": 7,
+    "238": 6
+   }
+  },
+  {
+   "stream": 203,
+   "plane": 81,
+   "states": 10,
+   "falseShift": 0,
+   "matches": [],
+   "otherConfigurations": {
+    "138": 6,
+    "143": 7,
+    "193": 7,
+    "238": 6
+   }
+  },
+  {
+   "stream": 208,
+   "plane": 81,
+   "states": 10,
+   "falseShift": 0,
+   "matches": [],
+   "otherConfigurations": {
+    "138": 6,
+    "143": 7,
+    "193": 7,
+    "238": 6
+   }
+  },
+  {
+   "stream": 213,
+   "plane": 81,
+   "states": 8,
+   "falseShift": 0,
+   "matches": [],
+   "otherConfigurations": {
+    "138": 6,
+    "143": 7,
+    "193": 7,
+    "238": 6
+   }
+  },
+  {
+   "stream": 218,
+   "plane": 81,
+   "states": 8,
+   "falseShift": 0,
+   "matches": [],
+   "otherConfigurations": {
+    "138": 6,
+    "143": 7,
+    "193": 7,
+    "238": 6
+   }
+  },
+  {
+   "stream": 223,
+   "plane": 81,
+   "states": 8,
+   "falseShift": 0,
+   "matches": [],
+   "otherConfigurations": {
+    "138": 6,
+    "143": 7,
+    "193": 7,
+    "238": 6
+   }
+  },
+  {
+   "stream": 228,
+   "plane": 81,
+   "states": 8,
+   "falseShift": 0,
+   "matches": [],
+   "otherConfigurations": {
+    "138": 6,
+    "143": 7,
+    "193": 7,
+    "238": 6
+   }
+  },
+  {
+   "stream": 233,
+   "plane": 81,
+   "states": 12,
+   "falseShift": 0,
+   "matches": [
+    {
+     "state": "0:head",
+     "candidates": [
+      [
+       538
+      ],
+      [
+       569
+      ]
+     ],
+     "maxAxisErrorMetres": 0,
+     "normalError": 0,
+     "planeOffsetErrorMetres": 0
+    },
+    {
+     "state": "0:550",
+     "candidates": [
+      [
+       538
+      ],
+      [
+       569
+      ]
+     ],
+     "maxAxisErrorMetres": 0,
+     "normalError": 0,
+     "planeOffsetErrorMetres": 0
+    },
+    {
+     "state": "0:551",
+     "candidates": [
+      [
+       538
+      ],
+      [
+       569
+      ]
+     ],
+     "maxAxisErrorMetres": 0,
+     "normalError": 0,
+     "planeOffsetErrorMetres": 0
+    },
+    {
+     "state": "0:580",
+     "candidates": [
+      [
+       538
+      ],
+      [
+       569
+      ]
+     ],
+     "maxAxisErrorMetres": 0,
+     "normalError": 0,
+     "planeOffsetErrorMetres": 0
+    },
+    {
+     "state": "0:597",
+     "candidates": [
+      [
+       538
+      ],
+      [
+       569
+      ]
+     ],
+     "maxAxisErrorMetres": 0,
+     "normalError": 0,
+     "planeOffsetErrorMetres": 0
+    },
+    {
+     "state": "0:614",
+     "candidates": [
+      [
+       538
+      ],
+      [
+       569
+      ]
+     ],
+     "maxAxisErrorMetres": 0,
+     "normalError": 0,
+     "planeOffsetErrorMetres": 0
+    }
+   ],
+   "otherConfigurations": {}
+  },
+  {
+   "stream": 238,
+   "plane": 81,
+   "states": 12,
+   "falseShift": 0,
+   "matches": [
+    {
+     "state": "0:head",
+     "candidates": [
+      [
+       535
+      ],
+      [
+       566
+      ]
+     ],
+     "maxAxisErrorMetres": 0,
+     "normalError": 1.927470528863119e-16,
+     "planeOffsetErrorMetres": 0
+    },
+    {
+     "state": "0:541",
+     "candidates": [
+      [
+       535
+      ],
+      [
+       566
+      ]
+     ],
+     "maxAxisErrorMetres": 0,
+     "normalError": 1.927470528863119e-16,
+     "planeOffsetErrorMetres": 0
+    },
+    {
+     "state": "0:542",
+     "candidates": [
+      [
+       535
+      ],
+      [
+       566
+      ]
+     ],
+     "maxAxisErrorMetres": 0,
+     "normalError": 1.927470528863119e-16,
+     "planeOffsetErrorMetres": 0
+    },
+    {
+     "state": "0:571",
+     "candidates": [
+      [
+       535
+      ],
+      [
+       566
+      ]
+     ],
+     "maxAxisErrorMetres": 0,
+     "normalError": 1.927470528863119e-16,
+     "planeOffsetErrorMetres": 0
+    },
+    {
+     "state": "0:588",
+     "candidates": [
+      [
+       535
+      ],
+      [
+       566
+      ]
+     ],
+     "maxAxisErrorMetres": 0,
+     "normalError": 1.927470528863119e-16,
+     "planeOffsetErrorMetres": 0
+    },
+    {
+     "state": "0:605",
+     "candidates": [
+      [
+       535
+      ],
+      [
+       566
+      ]
+     ],
+     "maxAxisErrorMetres": 0,
+     "normalError": 1.927470528863119e-16,
+     "planeOffsetErrorMetres": 0
+    }
+   ],
+   "otherConfigurations": {
+    "138": 6,
+    "143": 7,
+    "193": 7
+   }
+  },
+  {
+   "stream": 243,
+   "plane": 81,
+   "states": 13,
+   "falseShift": 0,
+   "matches": [
+    {
+     "state": "0:head",
+     "candidates": [
+      [
+       538
+      ],
+      [
+       569
+      ]
+     ],
+     "maxAxisErrorMetres": 0,
+     "normalError": 2.8912057932946793e-16,
+     "planeOffsetErrorMetres": 0
+    },
+    {
+     "state": "0:529",
+     "candidates": [
+      [
+       538
+      ],
+      [
+       569
+      ]
+     ],
+     "maxAxisErrorMetres": 0,
+     "normalError": 2.8912057932946793e-16,
+     "planeOffsetErrorMetres": 0
+    },
+    {
+     "state": "0:530",
+     "candidates": [
+      [
+       538
+      ],
+      [
+       569
+      ]
+     ],
+     "maxAxisErrorMetres": 0,
+     "normalError": 2.8912057932946793e-16,
+     "planeOffsetErrorMetres": 0
+    },
+    {
+     "state": "0:532",
+     "candidates": [
+      [
+       538
+      ],
+      [
+       569
+      ]
+     ],
+     "maxAxisErrorMetres": 0,
+     "normalError": 2.8912057932946793e-16,
+     "planeOffsetErrorMetres": 0
+    },
+    {
+     "state": "0:579",
+     "candidates": [
+      [
+       538
+      ],
+      [
+       569
+      ]
+     ],
+     "maxAxisErrorMetres": 0,
+     "normalError": 2.8912057932946793e-16,
+     "planeOffsetErrorMetres": 0
+    },
+    {
+     "state": "0:596",
+     "candidates": [
+      [
+       538
+      ],
+      [
+       569
+      ]
+     ],
+     "maxAxisErrorMetres": 0,
+     "normalError": 2.8912057932946793e-16,
+     "planeOffsetErrorMetres": 0
+    },
+    {
+     "state": "0:613",
+     "candidates": [
+      [
+       538
+      ],
+      [
+       569
+      ]
+     ],
+     "maxAxisErrorMetres": 0,
+     "normalError": 2.8912057932946793e-16,
+     "planeOffsetErrorMetres": 0
+    }
+   ],
+   "otherConfigurations": {
+    "158": 6,
+    "163": 2,
+    "168": 2,
+    "213": 2
+   }
+  },
+  {
+   "stream": 248,
+   "plane": 81,
+   "states": 10,
+   "falseShift": 0,
+   "matches": [],
+   "otherConfigurations": {
+    "138": 6,
+    "143": 7,
+    "193": 7,
+    "238": 6
+   }
+  }
+ ]
+}
