@@ -1,0 +1,317 @@
+{
+  "file": "c613782bfd23016198567037c323ae95adf4b5f1fe8bfc4df20ea5392f201782",
+  "rows": [
+    {
+      "stream": 12,
+      "selectorEnd": 265349,
+      "cachePresent": false
+    },
+    {
+      "stream": 18,
+      "selectorEnd": 265555,
+      "cachePresent": false
+    },
+    {
+      "stream": 24,
+      "selectorEnd": 270467,
+      "cachePresent": true,
+      "outerAt": 270471,
+      "frameAt": 270481,
+      "frameEnd": 273974,
+      "plain": 7886,
+      "compressed": 3461,
+      "payloadSHA256": "666cdf9371dbfd364f01bb4d9ee7c3ac3997084836d9f92a2de0d416e728c450",
+      "nodes": 223,
+      "edges": 27,
+      "faces": 1,
+      "loops": [
+        12,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "states": 15,
+      "planesCompared": 154,
+      "matches": [
+        {
+          "state": "0:final",
+          "face": 14410,
+          "body": 7510,
+          "plane": 0,
+          "error": 0,
+          "edgeIdCopies": 0
+        },
+        {
+          "state": "0:19425",
+          "face": 14392,
+          "body": 7510,
+          "plane": 0,
+          "error": 0,
+          "edgeIdCopies": 0
+        },
+        {
+          "state": "0:19426",
+          "face": 14391,
+          "body": 7510,
+          "plane": 0,
+          "error": 0,
+          "edgeIdCopies": 0
+        },
+        {
+          "state": "0:19797",
+          "face": 160,
+          "body": 7510,
+          "plane": 0,
+          "error": 0,
+          "edgeIdCopies": 0
+        },
+        {
+          "state": "0:19796",
+          "face": 160,
+          "body": 7510,
+          "plane": 0,
+          "error": 0,
+          "edgeIdCopies": 0
+        },
+        {
+          "state": "0:19784",
+          "face": 160,
+          "body": 7510,
+          "plane": 0,
+          "error": 0,
+          "edgeIdCopies": 0
+        },
+        {
+          "state": "0:19756",
+          "face": 160,
+          "body": 7510,
+          "plane": 0,
+          "error": 0,
+          "edgeIdCopies": 0
+        }
+      ],
+      "shiftControl": [],
+      "normalOnly": [
+        {
+          "state": "0:final",
+          "face": 369,
+          "body": 7510,
+          "plane": -0.0020000000000000018,
+          "error": 2.482534153247273e-16,
+          "edgeIdCopies": 0
+        },
+        {
+          "state": "0:19425",
+          "face": 369,
+          "body": 7510,
+          "plane": -0.0020000000000000018,
+          "error": 2.482534153247273e-16,
+          "edgeIdCopies": 0
+        },
+        {
+          "state": "0:19426",
+          "face": 369,
+          "body": 7510,
+          "plane": -0.0020000000000000018,
+          "error": 2.482534153247273e-16,
+          "edgeIdCopies": 0
+        },
+        {
+          "state": "0:19797",
+          "face": 369,
+          "body": 7510,
+          "plane": -0.0020000000000000018,
+          "error": 2.482534153247273e-16,
+          "edgeIdCopies": 0
+        },
+        {
+          "state": "0:19796",
+          "face": 369,
+          "body": 7510,
+          "plane": -0.0020000000000000018,
+          "error": 2.482534153247273e-16,
+          "edgeIdCopies": 0
+        },
+        {
+          "state": "0:19784",
+          "face": 369,
+          "body": 7510,
+          "plane": -0.0020000000000000018,
+          "error": 2.482534153247273e-16,
+          "edgeIdCopies": 0
+        },
+        {
+          "state": "0:19756",
+          "face": 369,
+          "body": 7510,
+          "plane": -0.0020000000000000018,
+          "error": 2.482534153247273e-16,
+          "edgeIdCopies": 0
+        }
+      ]
+    },
+    {
+      "stream": 30,
+      "selectorEnd": 266710,
+      "cachePresent": true,
+      "outerAt": 266714,
+      "frameAt": 266724,
+      "frameEnd": 270217,
+      "plain": 7886,
+      "compressed": 3461,
+      "payloadSHA256": "666cdf9371dbfd364f01bb4d9ee7c3ac3997084836d9f92a2de0d416e728c450",
+      "nodes": 223,
+      "edges": 27,
+      "faces": 1,
+      "loops": [
+        12,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "states": 16,
+      "planesCompared": 154,
+      "matches": [
+        {
+          "state": "0:683",
+          "face": 14263,
+          "body": 5987,
+          "plane": 0,
+          "error": 0,
+          "edgeIdCopies": 0
+        },
+        {
+          "state": "0:684",
+          "face": 14263,
+          "body": 5987,
+          "plane": 0,
+          "error": 0,
+          "edgeIdCopies": 0
+        },
+        {
+          "state": "0:19949",
+          "face": 14262,
+          "body": 5987,
+          "plane": 0,
+          "error": 0,
+          "edgeIdCopies": 0
+        },
+        {
+          "state": "0:19948",
+          "face": 160,
+          "body": 5987,
+          "plane": 0,
+          "error": 0,
+          "edgeIdCopies": 0
+        },
+        {
+          "state": "0:19947",
+          "face": 160,
+          "body": 5987,
+          "plane": 0,
+          "error": 0,
+          "edgeIdCopies": 0
+        },
+        {
+          "state": "0:19935",
+          "face": 160,
+          "body": 5987,
+          "plane": 0,
+          "error": 0,
+          "edgeIdCopies": 0
+        },
+        {
+          "state": "0:19907",
+          "face": 160,
+          "body": 5987,
+          "plane": 0,
+          "error": 0,
+          "edgeIdCopies": 0
+        }
+      ],
+      "shiftControl": [],
+      "normalOnly": [
+        {
+          "state": "0:683",
+          "face": 369,
+          "body": 5987,
+          "plane": -0.0020000000000000018,
+          "error": 2.482534153247273e-16,
+          "edgeIdCopies": 0
+        },
+        {
+          "state": "0:684",
+          "face": 369,
+          "body": 5987,
+          "plane": -0.0020000000000000018,
+          "error": 2.482534153247273e-16,
+          "edgeIdCopies": 0
+        },
+        {
+          "state": "0:19949",
+          "face": 369,
+          "body": 5987,
+          "plane": -0.0020000000000000018,
+          "error": 2.482534153247273e-16,
+          "edgeIdCopies": 0
+        },
+        {
+          "state": "0:19948",
+          "face": 369,
+          "body": 5987,
+          "plane": -0.0020000000000000018,
+          "error": 2.482534153247273e-16,
+          "edgeIdCopies": 0
+        },
+        {
+          "state": "0:19947",
+          "face": 369,
+          "body": 5987,
+          "plane": -0.0020000000000000018,
+          "error": 2.482534153247273e-16,
+          "edgeIdCopies": 0
+        },
+        {
+          "state": "0:19935",
+          "face": 369,
+          "body": 5987,
+          "plane": -0.0020000000000000018,
+          "error": 2.482534153247273e-16,
+          "edgeIdCopies": 0
+        },
+        {
+          "state": "0:19907",
+          "face": 369,
+          "body": 5987,
+          "plane": -0.0020000000000000018,
+          "error": 2.482534153247273e-16,
+          "edgeIdCopies": 0
+        }
+      ]
+    }
+  ]
+}
