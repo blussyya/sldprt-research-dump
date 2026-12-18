@@ -1,0 +1,4395 @@
+{
+ "net": {
+  "bySaveCode": {
+   "6000": {
+    "firstCount1": 1,
+    "legacyCountChecked": 1,
+    "legacyEmptyStrings": 1,
+    "shiftedLegacyOp": 0
+   },
+   "7000": {
+    "firstCount1": 12,
+    "legacyCountChecked": 12,
+    "legacyUnquotedLHS": 12,
+    "shiftedLegacyOp": 0
+   },
+   "9000": {
+    "dimensionLHS": 11,
+    "firstCount1": 22,
+    "globalLHS": 11,
+    "literalOperator": 9,
+    "modernChecked": 22,
+    "shiftedEquals": 0,
+    "shortOperator": 13
+   },
+   "10000": {
+    "dimensionLHS": 21,
+    "firstCount1": 21,
+    "literalOperator": 2,
+    "modernChecked": 21,
+    "shiftedEquals": 0,
+    "shortOperator": 19
+   },
+   "11000": {
+    "dimensionLHS": 11,
+    "firstCount1": 17,
+    "globalLHS": 6,
+    "literalOperator": 7,
+    "modernChecked": 17,
+    "shiftedEquals": 0,
+    "shortOperator": 10
+   },
+   "12000": {
+    "dimensionLHS": 1,
+    "firstCount1": 1,
+    "literalOperator": 1,
+    "modernChecked": 1,
+    "shiftedEquals": 0
+   },
+   "13000": {
+    "dimensionLHS": 2,
+    "firstCount1": 5,
+    "globalLHS": 3,
+    "literalOperator": 4,
+    "modernChecked": 5,
+    "shiftedEquals": 0,
+    "shortOperator": 1
+   },
+   "16000": {
+    "firstCount0": 8,
+    "firstCount1": 4,
+    "globalLHS": 4,
+    "literalOperator": 1,
+    "modernChecked": 4,
+    "shiftedEquals": 0,
+    "shortOperator": 3
+   }
+  },
+  "rows": [
+   {
+    "code": 7000,
+    "compileCount": 2,
+    "countAt": 8108,
+    "file": "05f2db1722dafa9ade700d63dc1046f98fcbb798451ffd068aec84353b7b92a0",
+    "firstText": [
+     8074,
+     8080
+    ],
+    "layout": "earlier",
+    "operator": [
+     8110,
+     8131,
+     8137
+    ],
+    "relation": 7983,
+    "secondText": [
+     8096,
+     8106
+    ],
+    "sideCount": 8048,
+    "stream": 0
+   },
+   {
+    "code": 7000,
+    "compileCount": 2,
+    "countAt": 8313,
+    "file": "05f2db1722dafa9ade700d63dc1046f98fcbb798451ffd068aec84353b7b92a0",
+    "firstText": [
+     8279,
+     8285
+    ],
+    "layout": "earlier",
+    "operator": [
+     8315,
+     8317,
+     8323
+    ],
+    "relation": 8247,
+    "secondText": [
+     8301,
+     8311
+    ],
+    "sideCount": 8273,
+    "stream": 0
+   },
+   {
+    "code": 7000,
+    "compileCount": 2,
+    "countAt": 8483,
+    "file": "05f2db1722dafa9ade700d63dc1046f98fcbb798451ffd068aec84353b7b92a0",
+    "firstText": [
+     8449,
+     8455
+    ],
+    "layout": "earlier",
+    "operator": [
+     8485,
+     8487,
+     8493
+    ],
+    "relation": 8417,
+    "secondText": [
+     8471,
+     8481
+    ],
+    "sideCount": 8443,
+    "stream": 0
+   },
+   {
+    "code": 7000,
+    "compileCount": 2,
+    "countAt": 8653,
+    "file": "05f2db1722dafa9ade700d63dc1046f98fcbb798451ffd068aec84353b7b92a0",
+    "firstText": [
+     8619,
+     8625
+    ],
+    "layout": "earlier",
+    "operator": [
+     8655,
+     8657,
+     8663
+    ],
+    "relation": 8587,
+    "secondText": [
+     8641,
+     8651
+    ],
+    "sideCount": 8613,
+    "stream": 0
+   },
+   {
+    "code": 7000,
+    "compileCount": 2,
+    "countAt": 8792,
+    "file": "219ad47d57b85c44599c166c346148fd0846b62f2dda845f609a29ba032ff8f8",
+    "firstText": [
+     8758,
+     8764
+    ],
+    "layout": "earlier",
+    "operator": [
+     8794,
+     8815,
+     8821
+    ],
+    "relation": 8659,
+    "secondText": [
+     8780,
+     8790
+    ],
+    "sideCount": 8732,
+    "stream": 0
+   },
+   {
+    "code": 7000,
+    "compileCount": 2,
+    "countAt": 9023,
+    "file": "219ad47d57b85c44599c166c346148fd0846b62f2dda845f609a29ba032ff8f8",
+    "firstText": [
+     8989,
+     8995
+    ],
+    "layout": "earlier",
+    "operator": [
+     9025,
+     9027,
+     9033
+    ],
+    "relation": 8947,
+    "secondText": [
+     9011,
+     9021
+    ],
+    "sideCount": 8983,
+    "stream": 0
+   },
+   {
+    "code": 7000,
+    "compileCount": 2,
+    "countAt": 9219,
+    "file": "219ad47d57b85c44599c166c346148fd0846b62f2dda845f609a29ba032ff8f8",
+    "firstText": [
+     9185,
+     9191
+    ],
+    "layout": "earlier",
+    "operator": [
+     9221,
+     9223,
+     9229
+    ],
+    "relation": 9147,
+    "secondText": [
+     9207,
+     9217
+    ],
+    "sideCount": 9179,
+    "stream": 0
+   },
+   {
+    "code": 7000,
+    "compileCount": 2,
+    "countAt": 9411,
+    "file": "219ad47d57b85c44599c166c346148fd0846b62f2dda845f609a29ba032ff8f8",
+    "firstText": [
+     9377,
+     9383
+    ],
+    "layout": "earlier",
+    "operator": [
+     9413,
+     9415,
+     9421
+    ],
+    "relation": 9335,
+    "secondText": [
+     9399,
+     9409
+    ],
+    "sideCount": 9371,
+    "stream": 0
+   },
+   {
+    "code": 9000,
+    "compileCount": 4,
+    "countAt": 18704,
+    "file": "279705baccccda4256bb470f8128b8d2649529de0ebaef61756e0fb66fc55b4b",
+    "firstText": [
+     18636,
+     18656
+    ],
+    "layout": "paired",
+    "operator": [
+     18706,
+     18727,
+     18733
+    ],
+    "relation": 6335,
+    "secondText": [
+     18672,
+     18692
+    ],
+    "sideCount": 6432,
+    "stream": 0,
+    "unassignedWordAt": 18700,
+    "wordsAt": [
+     18656,
+     18692
+    ]
+   },
+   {
+    "code": 9000,
+    "compileCount": 2,
+    "countAt": 6398,
+    "file": "2a3c221198975d8cf62ed75aba6fc7fb958d6d638ccc2dd5064e18ecd095304e",
+    "firstText": [
+     6330,
+     6350
+    ],
+    "layout": "paired",
+    "operator": [
+     6400,
+     6421,
+     6427
+    ],
+    "relation": 6066,
+    "secondText": [
+     6366,
+     6386
+    ],
+    "sideCount": 6151,
+    "stream": 0,
+    "unassignedWordAt": 6394,
+    "wordsAt": [
+     6350,
+     6386
+    ]
+   },
+   {
+    "code": 9000,
+    "compileCount": 2,
+    "countAt": 6950,
+    "file": "2a3c221198975d8cf62ed75aba6fc7fb958d6d638ccc2dd5064e18ecd095304e",
+    "firstText": [
+     6882,
+     6902
+    ],
+    "layout": "paired",
+    "operator": [
+     6952,
+     6954,
+     6960
+    ],
+    "relation": 6725,
+    "secondText": [
+     6918,
+     6938
+    ],
+    "sideCount": 6771,
+    "stream": 0,
+    "unassignedWordAt": 6946,
+    "wordsAt": [
+     6902,
+     6938
+    ]
+   },
+   {
+    "code": 11000,
+    "compileCount": 2,
+    "countAt": 3776,
+    "file": "2cec2c6a0197a3082e913dee0d934332a3931f3729601f85bb866f5957f3a378",
+    "firstText": [
+     3708,
+     3728
+    ],
+    "layout": "paired",
+    "operator": [
+     3778,
+     3799,
+     3805
+    ],
+    "relation": 3036,
+    "secondText": [
+     3744,
+     3764
+    ],
+    "sideCount": 3125,
+    "stream": 0,
+    "unassignedWordAt": 3772,
+    "wordsAt": [
+     3728,
+     3764
+    ]
+   },
+   {
+    "code": 9000,
+    "compileCount": 2,
+    "countAt": 11863,
+    "file": "3e90c794996a43095c872129ef968208cfa77b42a1058ef0709c103a4e320074",
+    "firstText": [
+     11795,
+     11815
+    ],
+    "layout": "paired",
+    "operator": [
+     11865,
+     11886,
+     11892
+    ],
+    "relation": 11531,
+    "secondText": [
+     11831,
+     11851
+    ],
+    "sideCount": 11616,
+    "stream": 0,
+    "unassignedWordAt": 11859,
+    "wordsAt": [
+     11815,
+     11851
+    ]
+   },
+   {
+    "code": 9000,
+    "compileCount": 2,
+    "countAt": 12415,
+    "file": "3e90c794996a43095c872129ef968208cfa77b42a1058ef0709c103a4e320074",
+    "firstText": [
+     12347,
+     12367
+    ],
+    "layout": "paired",
+    "operator": [
+     12417,
+     12419,
+     12425
+    ],
+    "relation": 12190,
+    "secondText": [
+     12383,
+     12403
+    ],
+    "sideCount": 12236,
+    "stream": 0,
+    "unassignedWordAt": 12411,
+    "wordsAt": [
+     12367,
+     12403
+    ]
+   },
+   {
+    "code": 11000,
+    "compileCount": 2,
+    "countAt": 13222,
+    "file": "42b34b61d1d2ed92c5978ed903e536a05ac13d4859c57478f381d0f0627c22e1",
+    "firstText": [
+     13154,
+     13174
+    ],
+    "layout": "paired",
+    "operator": [
+     13224,
+     13245,
+     13251
+    ],
+    "relation": 5138,
+    "secondText": [
+     13190,
+     13210
+    ],
+    "sideCount": 5225,
+    "stream": 0,
+    "unassignedWordAt": 13218,
+    "wordsAt": [
+     13174,
+     13210
+    ]
+   },
+   {
+    "code": 9000,
+    "compileCount": 14,
+    "countAt": 37830,
+    "file": "45181d1eb201116a088c20bb6f8db466e7896324c3f4a45191aea5ba11f77cf7",
+    "firstText": [
+     37762,
+     37782
+    ],
+    "layout": "paired",
+    "operator": [
+     37832,
+     37853,
+     37859
+    ],
+    "relation": 5344,
+    "secondText": [
+     37798,
+     37818
+    ],
+    "sideCount": 5543,
+    "stream": 0,
+    "unassignedWordAt": 37826,
+    "wordsAt": [
+     37782,
+     37818
+    ]
+   },
+   {
+    "code": 9000,
+    "compileCount": 4,
+    "countAt": 39285,
+    "file": "45181d1eb201116a088c20bb6f8db466e7896324c3f4a45191aea5ba11f77cf7",
+    "firstText": [
+     39217,
+     39237
+    ],
+    "layout": "paired",
+    "operator": [
+     39287,
+     39289,
+     39295
+    ],
+    "relation": 38999,
+    "secondText": [
+     39253,
+     39273
+    ],
+    "sideCount": 39073,
+    "stream": 0,
+    "unassignedWordAt": 39281,
+    "wordsAt": [
+     39237,
+     39273
+    ]
+   },
+   {
+    "code": 9000,
+    "compileCount": 12,
+    "countAt": 40117,
+    "file": "45181d1eb201116a088c20bb6f8db466e7896324c3f4a45191aea5ba11f77cf7",
+    "firstText": [
+     40049,
+     40069
+    ],
+    "layout": "paired",
+    "operator": [
+     40119,
+     40121,
+     40127
+    ],
+    "relation": 39769,
+    "secondText": [
+     40085,
+     40105
+    ],
+    "sideCount": 39905,
+    "stream": 0,
+    "unassignedWordAt": 40113,
+    "wordsAt": [
+     40069,
+     40105
+    ]
+   },
+   {
+    "code": 9000,
+    "compileCount": 4,
+    "countAt": 41317,
+    "file": "45181d1eb201116a088c20bb6f8db466e7896324c3f4a45191aea5ba11f77cf7",
+    "firstText": [
+     41245,
+     41267
+    ],
+    "layout": "paired",
+    "operator": [
+     41319,
+     41321,
+     41327
+    ],
+    "relation": 41025,
+    "secondText": [
+     41283,
+     41305
+    ],
+    "sideCount": 41101,
+    "stream": 0,
+    "unassignedWordAt": 41313,
+    "wordsAt": [
+     41267,
+     41305
+    ]
+   },
+   {
+    "code": 9000,
+    "compileCount": 4,
+    "countAt": 42095,
+    "file": "45181d1eb201116a088c20bb6f8db466e7896324c3f4a45191aea5ba11f77cf7",
+    "firstText": [
+     42023,
+     42045
+    ],
+    "layout": "paired",
+    "operator": [
+     42097,
+     42099,
+     42105
+    ],
+    "relation": 41801,
+    "secondText": [
+     42061,
+     42083
+    ],
+    "sideCount": 41879,
+    "stream": 0,
+    "unassignedWordAt": 42091,
+    "wordsAt": [
+     42045,
+     42083
+    ]
+   },
+   {
+    "code": 9000,
+    "compileCount": 4,
+    "countAt": 42875,
+    "file": "45181d1eb201116a088c20bb6f8db466e7896324c3f4a45191aea5ba11f77cf7",
+    "firstText": [
+     42803,
+     42825
+    ],
+    "layout": "paired",
+    "operator": [
+     42877,
+     42879,
+     42885
+    ],
+    "relation": 42583,
+    "secondText": [
+     42841,
+     42863
+    ],
+    "sideCount": 42659,
+    "stream": 0,
+    "unassignedWordAt": 42871,
+    "wordsAt": [
+     42825,
+     42863
+    ]
+   },
+   {
+    "code": 9000,
+    "compileCount": 4,
+    "countAt": 43635,
+    "file": "45181d1eb201116a088c20bb6f8db466e7896324c3f4a45191aea5ba11f77cf7",
+    "firstText": [
+     43567,
+     43587
+    ],
+    "layout": "paired",
+    "operator": [
+     43637,
+     43639,
+     43645
+    ],
+    "relation": 43359,
+    "secondText": [
+     43603,
+     43623
+    ],
+    "sideCount": 43423,
+    "stream": 0,
+    "unassignedWordAt": 43631,
+    "wordsAt": [
+     43587,
+     43623
+    ]
+   },
+   {
+    "code": 9000,
+    "compileCount": 2,
+    "countAt": 135313,
+    "file": "5f50a7102dd8ec5f0e02181e4d4aef3a6e4008c5b4d9dd2218089ee9bba9b69c",
+    "firstText": [
+     135261,
+     135273
+    ],
+    "layout": "paired",
+    "operator": [
+     135315,
+     135336,
+     135342
+    ],
+    "relation": 135013,
+    "secondText": [
+     135289,
+     135301
+    ],
+    "sideCount": 135082,
+    "stream": 0,
+    "unassignedWordAt": 135309,
+    "wordsAt": [
+     135273,
+     135301
+    ]
+   },
+   {
+    "code": 13000,
+    "compileCount": 2,
+    "countAt": 3548,
+    "file": "64a4891e20149482b78967a6c96c47057069efbca2379633bc4d88fea5b071b2",
+    "firstText": [
+     3480,
+     3500
+    ],
+    "layout": "paired",
+    "operator": [
+     3550,
+     3571,
+     3577
+    ],
+    "relation": 3172,
+    "secondText": [
+     3516,
+     3536
+    ],
+    "sideCount": 3257,
+    "stream": 0,
+    "unassignedWordAt": 3544,
+    "wordsAt": [
+     3500,
+     3536
+    ]
+   },
+   {
+    "code": 13000,
+    "compileCount": 2,
+    "countAt": 4192,
+    "file": "64a4891e20149482b78967a6c96c47057069efbca2379633bc4d88fea5b071b2",
+    "firstText": [
+     4124,
+     4144
+    ],
+    "layout": "paired",
+    "operator": [
+     4194,
+     4196,
+     4202
+    ],
+    "relation": 3923,
+    "secondText": [
+     4160,
+     4180
+    ],
+    "sideCount": 3969,
+    "stream": 0,
+    "unassignedWordAt": 4188,
+    "wordsAt": [
+     4144,
+     4180
+    ]
+   },
+   {
+    "code": 16000,
+    "compileCount": 2,
+    "countAt": 12743,
+    "file": "691c128cc5e8b6aea8f993dfa0dc6a6e4034e7a5f4dbece266a52767cffae0de",
+    "firstText": [
+     12695,
+     12705
+    ],
+    "layout": "paired",
+    "operator": [
+     12745,
+     12766,
+     12772
+    ],
+    "relation": 12395,
+    "secondText": [
+     12721,
+     12731
+    ],
+    "sideCount": 12468,
+    "stream": 0,
+    "unassignedWordAt": 12739,
+    "wordsAt": [
+     12705,
+     12731
+    ]
+   },
+   {
+    "code": 16000,
+    "compileCount": 2,
+    "countAt": 13155,
+    "file": "691c128cc5e8b6aea8f993dfa0dc6a6e4034e7a5f4dbece266a52767cffae0de",
+    "firstText": [
+     13107,
+     13117
+    ],
+    "layout": "paired",
+    "operator": [
+     13157,
+     13159,
+     13165
+    ],
+    "relation": 12912,
+    "secondText": [
+     13133,
+     13143
+    ],
+    "sideCount": 12948,
+    "stream": 0,
+    "unassignedWordAt": 13151,
+    "wordsAt": [
+     13117,
+     13143
+    ]
+   },
+   {
+    "code": 16000,
+    "compileCount": 2,
+    "countAt": 13532,
+    "file": "691c128cc5e8b6aea8f993dfa0dc6a6e4034e7a5f4dbece266a52767cffae0de",
+    "firstText": [
+     13484,
+     13494
+    ],
+    "layout": "paired",
+    "operator": [
+     13534,
+     13536,
+     13542
+    ],
+    "relation": 13293,
+    "secondText": [
+     13510,
+     13520
+    ],
+    "sideCount": 13325,
+    "stream": 0,
+    "unassignedWordAt": 13528,
+    "wordsAt": [
+     13494,
+     13520
+    ]
+   },
+   {
+    "code": 16000,
+    "compileCount": 2,
+    "countAt": 13905,
+    "file": "691c128cc5e8b6aea8f993dfa0dc6a6e4034e7a5f4dbece266a52767cffae0de",
+    "firstText": [
+     13857,
+     13867
+    ],
+    "layout": "paired",
+    "operator": [
+     13907,
+     13909,
+     13915
+    ],
+    "relation": 13662,
+    "secondText": [
+     13883,
+     13893
+    ],
+    "sideCount": 13698,
+    "stream": 0,
+    "unassignedWordAt": 13901,
+    "wordsAt": [
+     13867,
+     13893
+    ]
+   },
+   {
+    "code": 11000,
+    "compileCount": 2,
+    "countAt": 14808,
+    "file": "7263a35b47a69e71739c998a315ae2f06d9a4ba2be8fd7b95d812abd2d4f1f22",
+    "firstText": [
+     14744,
+     14762
+    ],
+    "layout": "paired",
+    "operator": [
+     14810,
+     14831,
+     14837
+    ],
+    "relation": 5220,
+    "secondText": [
+     14778,
+     14796
+    ],
+    "sideCount": 5309,
+    "stream": 0,
+    "unassignedWordAt": 14804,
+    "wordsAt": [
+     14762,
+     14796
+    ]
+   },
+   {
+    "code": 11000,
+    "compileCount": 2,
+    "countAt": 28594,
+    "file": "7263a35b47a69e71739c998a315ae2f06d9a4ba2be8fd7b95d812abd2d4f1f22",
+    "firstText": [
+     28530,
+     28548
+    ],
+    "layout": "paired",
+    "operator": [
+     28596,
+     28598,
+     28604
+    ],
+    "relation": 28312,
+    "secondText": [
+     28564,
+     28582
+    ],
+    "sideCount": 28362,
+    "stream": 0,
+    "unassignedWordAt": 28590,
+    "wordsAt": [
+     28548,
+     28582
+    ]
+   },
+   {
+    "code": 11000,
+    "compileCount": 2,
+    "countAt": 29525,
+    "file": "7263a35b47a69e71739c998a315ae2f06d9a4ba2be8fd7b95d812abd2d4f1f22",
+    "firstText": [
+     29453,
+     29475
+    ],
+    "layout": "paired",
+    "operator": [
+     29527,
+     29529,
+     29535
+    ],
+    "relation": 28882,
+    "secondText": [
+     29491,
+     29513
+    ],
+    "sideCount": 28936,
+    "stream": 0,
+    "unassignedWordAt": 29521,
+    "wordsAt": [
+     29475,
+     29513
+    ]
+   },
+   {
+    "code": 11000,
+    "compileCount": 4,
+    "countAt": 30405,
+    "file": "7263a35b47a69e71739c998a315ae2f06d9a4ba2be8fd7b95d812abd2d4f1f22",
+    "firstText": [
+     30325,
+     30351
+    ],
+    "layout": "paired",
+    "operator": [
+     30407,
+     30409,
+     30415
+    ],
+    "relation": 29813,
+    "secondText": [
+     30367,
+     30393
+    ],
+    "sideCount": 29885,
+    "stream": 0,
+    "unassignedWordAt": 30401,
+    "wordsAt": [
+     30351,
+     30393
+    ]
+   },
+   {
+    "code": 13000,
+    "compileCount": 2,
+    "countAt": 5229,
+    "file": "7caa9d223681a97a51ef8a70392ec2f1cebace75fb5a76ea9a42fae1c39183a6",
+    "firstText": [
+     5165,
+     5183
+    ],
+    "layout": "paired",
+    "operator": [
+     5231,
+     5252,
+     5258
+    ],
+    "relation": 4871,
+    "secondText": [
+     5199,
+     5217
+    ],
+    "sideCount": 4942,
+    "stream": 0,
+    "unassignedWordAt": 5225,
+    "wordsAt": [
+     5183,
+     5217
+    ]
+   },
+   {
+    "code": 11000,
+    "compileCount": 2,
+    "countAt": 3460,
+    "file": "82a872a59c98d33e048bd3fc92ea90e1813e532eb494f2b86dd7e06b27294181",
+    "firstText": [
+     3392,
+     3412
+    ],
+    "layout": "paired",
+    "operator": [
+     3462,
+     3483,
+     3489
+    ],
+    "relation": 3104,
+    "secondText": [
+     3428,
+     3448
+    ],
+    "sideCount": 3189,
+    "stream": 0,
+    "unassignedWordAt": 3456,
+    "wordsAt": [
+     3412,
+     3448
+    ]
+   },
+   {
+    "code": 11000,
+    "compileCount": 2,
+    "countAt": 4064,
+    "file": "82a872a59c98d33e048bd3fc92ea90e1813e532eb494f2b86dd7e06b27294181",
+    "firstText": [
+     3996,
+     4016
+    ],
+    "layout": "paired",
+    "operator": [
+     4066,
+     4068,
+     4074
+    ],
+    "relation": 3815,
+    "secondText": [
+     4032,
+     4052
+    ],
+    "sideCount": 3861,
+    "stream": 0,
+    "unassignedWordAt": 4060,
+    "wordsAt": [
+     4016,
+     4052
+    ]
+   },
+   {
+    "code": 12000,
+    "compileCount": 4,
+    "countAt": 19814,
+    "file": "8a3f0525014c513cc612d789df3e4311aea3f6dd2783c26c706de8bfc72d3bdb",
+    "firstText": [
+     19726,
+     19756
+    ],
+    "layout": "paired",
+    "operator": [
+     19816,
+     19837,
+     19843
+    ],
+    "relation": 4726,
+    "secondText": [
+     19772,
+     19802
+    ],
+    "sideCount": 4851,
+    "stream": 0,
+    "unassignedWordAt": 19810,
+    "wordsAt": [
+     19756,
+     19802
+    ]
+   },
+   {
+    "code": 7000,
+    "compileCount": 2,
+    "countAt": 6363,
+    "file": "94da00f01cd5ecee956a63eb8b7e0864133c76f7c2672410f1a1dc56582b292f",
+    "firstText": [
+     6329,
+     6335
+    ],
+    "layout": "earlier",
+    "operator": [
+     6365,
+     6386,
+     6392
+    ],
+    "relation": 6230,
+    "secondText": [
+     6351,
+     6361
+    ],
+    "sideCount": 6303,
+    "stream": 0
+   },
+   {
+    "code": 7000,
+    "compileCount": 2,
+    "countAt": 6594,
+    "file": "94da00f01cd5ecee956a63eb8b7e0864133c76f7c2672410f1a1dc56582b292f",
+    "firstText": [
+     6560,
+     6566
+    ],
+    "layout": "earlier",
+    "operator": [
+     6596,
+     6598,
+     6604
+    ],
+    "relation": 6518,
+    "secondText": [
+     6582,
+     6592
+    ],
+    "sideCount": 6554,
+    "stream": 0
+   },
+   {
+    "code": 7000,
+    "compileCount": 2,
+    "countAt": 6790,
+    "file": "94da00f01cd5ecee956a63eb8b7e0864133c76f7c2672410f1a1dc56582b292f",
+    "firstText": [
+     6756,
+     6762
+    ],
+    "layout": "earlier",
+    "operator": [
+     6792,
+     6794,
+     6800
+    ],
+    "relation": 6718,
+    "secondText": [
+     6778,
+     6788
+    ],
+    "sideCount": 6750,
+    "stream": 0
+   },
+   {
+    "code": 7000,
+    "compileCount": 2,
+    "countAt": 6982,
+    "file": "94da00f01cd5ecee956a63eb8b7e0864133c76f7c2672410f1a1dc56582b292f",
+    "firstText": [
+     6948,
+     6954
+    ],
+    "layout": "earlier",
+    "operator": [
+     6984,
+     6986,
+     6992
+    ],
+    "relation": 6906,
+    "secondText": [
+     6970,
+     6980
+    ],
+    "sideCount": 6942,
+    "stream": 0
+   },
+   {
+    "code": 9000,
+    "compileCount": 2,
+    "countAt": 12861,
+    "file": "9cdc8010bc937d6fd589742c7164ea8fb4184abd7beca2f999c594e62f3e77ac",
+    "firstText": [
+     12793,
+     12813
+    ],
+    "layout": "paired",
+    "operator": [
+     12863,
+     12884,
+     12890
+    ],
+    "relation": 12533,
+    "secondText": [
+     12829,
+     12849
+    ],
+    "sideCount": 12614,
+    "stream": 0,
+    "unassignedWordAt": 12857,
+    "wordsAt": [
+     12813,
+     12849
+    ]
+   },
+   {
+    "code": 9000,
+    "compileCount": 2,
+    "countAt": 13399,
+    "file": "9cdc8010bc937d6fd589742c7164ea8fb4184abd7beca2f999c594e62f3e77ac",
+    "firstText": [
+     13331,
+     13351
+    ],
+    "layout": "paired",
+    "operator": [
+     13401,
+     13403,
+     13409
+    ],
+    "relation": 13176,
+    "secondText": [
+     13367,
+     13387
+    ],
+    "sideCount": 13220,
+    "stream": 0,
+    "unassignedWordAt": 13395,
+    "wordsAt": [
+     13351,
+     13387
+    ]
+   },
+   {
+    "code": 11000,
+    "compileCount": 4,
+    "countAt": 22045,
+    "file": "a857a11d2d072fbe8deabb588410ef70a82e82c244a2c949da9ab32d7f93a092",
+    "firstText": [
+     21977,
+     21997
+    ],
+    "layout": "paired",
+    "operator": [
+     22047,
+     22068,
+     22074
+    ],
+    "relation": 3548,
+    "secondText": [
+     22013,
+     22033
+    ],
+    "sideCount": 3639,
+    "stream": 0,
+    "unassignedWordAt": 22041,
+    "wordsAt": [
+     21997,
+     22033
+    ]
+   },
+   {
+    "code": 11000,
+    "compileCount": 2,
+    "countAt": 34431,
+    "file": "a857a11d2d072fbe8deabb588410ef70a82e82c244a2c949da9ab32d7f93a092",
+    "firstText": [
+     34363,
+     34383
+    ],
+    "layout": "paired",
+    "operator": [
+     34433,
+     34435,
+     34441
+    ],
+    "relation": 22442,
+    "secondText": [
+     34399,
+     34419
+    ],
+    "sideCount": 22490,
+    "stream": 0,
+    "unassignedWordAt": 34427,
+    "wordsAt": [
+     34383,
+     34419
+    ]
+   },
+   {
+    "code": 11000,
+    "compileCount": 4,
+    "countAt": 35007,
+    "file": "a857a11d2d072fbe8deabb588410ef70a82e82c244a2c949da9ab32d7f93a092",
+    "firstText": [
+     34939,
+     34959
+    ],
+    "layout": "paired",
+    "operator": [
+     35009,
+     35011,
+     35017
+    ],
+    "relation": 34719,
+    "secondText": [
+     34975,
+     34995
+    ],
+    "sideCount": 34771,
+    "stream": 0,
+    "unassignedWordAt": 35003,
+    "wordsAt": [
+     34959,
+     34995
+    ]
+   },
+   {
+    "code": 11000,
+    "compileCount": 4,
+    "countAt": 42599,
+    "file": "a857a11d2d072fbe8deabb588410ef70a82e82c244a2c949da9ab32d7f93a092",
+    "firstText": [
+     42531,
+     42551
+    ],
+    "layout": "paired",
+    "operator": [
+     42601,
+     42603,
+     42609
+    ],
+    "relation": 35369,
+    "secondText": [
+     42567,
+     42587
+    ],
+    "sideCount": 35427,
+    "stream": 0,
+    "unassignedWordAt": 42595,
+    "wordsAt": [
+     42551,
+     42587
+    ]
+   },
+   {
+    "code": 11000,
+    "compileCount": 4,
+    "countAt": 43612,
+    "file": "a857a11d2d072fbe8deabb588410ef70a82e82c244a2c949da9ab32d7f93a092",
+    "firstText": [
+     43544,
+     43564
+    ],
+    "layout": "paired",
+    "operator": [
+     43614,
+     43616,
+     43622
+    ],
+    "relation": 43324,
+    "secondText": [
+     43580,
+     43600
+    ],
+    "sideCount": 43376,
+    "stream": 0,
+    "unassignedWordAt": 43608,
+    "wordsAt": [
+     43564,
+     43600
+    ]
+   },
+   {
+    "code": 9000,
+    "compileCount": 2,
+    "countAt": 7624,
+    "file": "ae2aea36b273c2eaaf78cbf8a9ac1c8de758f10a07d933d6f9c4e9022a70cdd1",
+    "firstText": [
+     7556,
+     7576
+    ],
+    "layout": "paired",
+    "operator": [
+     7626,
+     7647,
+     7653
+    ],
+    "relation": 7296,
+    "secondText": [
+     7592,
+     7612
+    ],
+    "sideCount": 7377,
+    "stream": 0,
+    "unassignedWordAt": 7620,
+    "wordsAt": [
+     7576,
+     7612
+    ]
+   },
+   {
+    "code": 9000,
+    "compileCount": 2,
+    "countAt": 8162,
+    "file": "ae2aea36b273c2eaaf78cbf8a9ac1c8de758f10a07d933d6f9c4e9022a70cdd1",
+    "firstText": [
+     8094,
+     8114
+    ],
+    "layout": "paired",
+    "operator": [
+     8164,
+     8166,
+     8172
+    ],
+    "relation": 7939,
+    "secondText": [
+     8130,
+     8150
+    ],
+    "sideCount": 7983,
+    "stream": 0,
+    "unassignedWordAt": 8158,
+    "wordsAt": [
+     8114,
+     8150
+    ]
+   },
+   {
+    "code": 10000,
+    "compileCount": 2,
+    "countAt": 16777,
+    "file": "b6dbc22a4b191d1b8cb8a1e276309bfcb23f14f26ec0db0abfad82eccb2c71ed",
+    "firstText": [
+     16713,
+     16731
+    ],
+    "layout": "paired",
+    "operator": [
+     16779,
+     16800,
+     16806
+    ],
+    "relation": 7627,
+    "secondText": [
+     16747,
+     16765
+    ],
+    "sideCount": 7716,
+    "stream": 1,
+    "unassignedWordAt": 16773,
+    "wordsAt": [
+     16731,
+     16765
+    ]
+   },
+   {
+    "code": 10000,
+    "compileCount": 4,
+    "countAt": 36288,
+    "file": "b6dbc22a4b191d1b8cb8a1e276309bfcb23f14f26ec0db0abfad82eccb2c71ed",
+    "firstText": [
+     36216,
+     36238
+    ],
+    "layout": "paired",
+    "operator": [
+     36290,
+     36292,
+     36298
+    ],
+    "relation": 36004,
+    "secondText": [
+     36254,
+     36276
+    ],
+    "sideCount": 36072,
+    "stream": 1,
+    "unassignedWordAt": 36284,
+    "wordsAt": [
+     36238,
+     36276
+    ]
+   },
+   {
+    "code": 10000,
+    "compileCount": 2,
+    "countAt": 36916,
+    "file": "b6dbc22a4b191d1b8cb8a1e276309bfcb23f14f26ec0db0abfad82eccb2c71ed",
+    "firstText": [
+     36852,
+     36870
+    ],
+    "layout": "paired",
+    "operator": [
+     36918,
+     36920,
+     36926
+    ],
+    "relation": 36658,
+    "secondText": [
+     36886,
+     36904
+    ],
+    "sideCount": 36708,
+    "stream": 1,
+    "unassignedWordAt": 36912,
+    "wordsAt": [
+     36870,
+     36904
+    ]
+   },
+   {
+    "code": 10000,
+    "compileCount": 2,
+    "countAt": 37799,
+    "file": "b6dbc22a4b191d1b8cb8a1e276309bfcb23f14f26ec0db0abfad82eccb2c71ed",
+    "firstText": [
+     37727,
+     37749
+    ],
+    "layout": "paired",
+    "operator": [
+     37801,
+     37803,
+     37809
+    ],
+    "relation": 37180,
+    "secondText": [
+     37765,
+     37787
+    ],
+    "sideCount": 37234,
+    "stream": 1,
+    "unassignedWordAt": 37795,
+    "wordsAt": [
+     37749,
+     37787
+    ]
+   },
+   {
+    "code": 10000,
+    "compileCount": 2,
+    "countAt": 40987,
+    "file": "b6dbc22a4b191d1b8cb8a1e276309bfcb23f14f26ec0db0abfad82eccb2c71ed",
+    "firstText": [
+     40919,
+     40939
+    ],
+    "layout": "paired",
+    "operator": [
+     40989,
+     40991,
+     40997
+    ],
+    "relation": 38063,
+    "secondText": [
+     40955,
+     40975
+    ],
+    "sideCount": 38115,
+    "stream": 1,
+    "unassignedWordAt": 40983,
+    "wordsAt": [
+     40939,
+     40975
+    ]
+   },
+   {
+    "code": 10000,
+    "compileCount": 2,
+    "countAt": 54597,
+    "file": "b6dbc22a4b191d1b8cb8a1e276309bfcb23f14f26ec0db0abfad82eccb2c71ed",
+    "firstText": [
+     54533,
+     54551
+    ],
+    "layout": "paired",
+    "operator": [
+     54599,
+     54601,
+     54607
+    ],
+    "relation": 41251,
+    "secondText": [
+     54567,
+     54585
+    ],
+    "sideCount": 41301,
+    "stream": 1,
+    "unassignedWordAt": 54593,
+    "wordsAt": [
+     54551,
+     54585
+    ]
+   },
+   {
+    "code": 10000,
+    "compileCount": 2,
+    "countAt": 55137,
+    "file": "b6dbc22a4b191d1b8cb8a1e276309bfcb23f14f26ec0db0abfad82eccb2c71ed",
+    "firstText": [
+     55057,
+     55083
+    ],
+    "layout": "paired",
+    "operator": [
+     55139,
+     55141,
+     55147
+    ],
+    "relation": 54861,
+    "secondText": [
+     55099,
+     55125
+    ],
+    "sideCount": 54917,
+    "stream": 1,
+    "unassignedWordAt": 55133,
+    "wordsAt": [
+     55083,
+     55125
+    ]
+   },
+   {
+    "code": 10000,
+    "compileCount": 8,
+    "countAt": 55707,
+    "file": "b6dbc22a4b191d1b8cb8a1e276309bfcb23f14f26ec0db0abfad82eccb2c71ed",
+    "firstText": [
+     55639,
+     55659
+    ],
+    "layout": "paired",
+    "operator": [
+     55709,
+     55711,
+     55717
+    ],
+    "relation": 55401,
+    "secondText": [
+     55675,
+     55695
+    ],
+    "sideCount": 55499,
+    "stream": 1,
+    "unassignedWordAt": 55703,
+    "wordsAt": [
+     55659,
+     55695
+    ]
+   },
+   {
+    "code": 11000,
+    "compileCount": 2,
+    "countAt": 3460,
+    "file": "bf572582ba572cf3bbc67d3fc7bfaf484929fdaec9291e1d7a17e77bf3746183",
+    "firstText": [
+     3392,
+     3412
+    ],
+    "layout": "paired",
+    "operator": [
+     3462,
+     3483,
+     3489
+    ],
+    "relation": 3104,
+    "secondText": [
+     3428,
+     3448
+    ],
+    "sideCount": 3189,
+    "stream": 0,
+    "unassignedWordAt": 3456,
+    "wordsAt": [
+     3412,
+     3448
+    ]
+   },
+   {
+    "code": 11000,
+    "compileCount": 2,
+    "countAt": 4064,
+    "file": "bf572582ba572cf3bbc67d3fc7bfaf484929fdaec9291e1d7a17e77bf3746183",
+    "firstText": [
+     3996,
+     4016
+    ],
+    "layout": "paired",
+    "operator": [
+     4066,
+     4068,
+     4074
+    ],
+    "relation": 3815,
+    "secondText": [
+     4032,
+     4052
+    ],
+    "sideCount": 3861,
+    "stream": 0,
+    "unassignedWordAt": 4060,
+    "wordsAt": [
+     4016,
+     4052
+    ]
+   },
+   {
+    "code": 13000,
+    "compileCount": 2,
+    "countAt": 32258,
+    "file": "c0fd37dec1db40c2fe2fb7b1c72daa42fc7026dcd59f0695192a64d294a56d8e",
+    "firstText": [
+     32182,
+     32206
+    ],
+    "layout": "paired",
+    "operator": [
+     32260,
+     32281,
+     32287
+    ],
+    "relation": 3528,
+    "secondText": [
+     32222,
+     32246
+    ],
+    "sideCount": 3623,
+    "stream": 0,
+    "unassignedWordAt": 32254,
+    "wordsAt": [
+     32206,
+     32246
+    ]
+   },
+   {
+    "code": 13000,
+    "compileCount": 2,
+    "countAt": 38168,
+    "file": "c22193fda81b5b1ba5b7122cd22c11cf0d2f12bb8c1743f12a098d05fedd8283",
+    "firstText": [
+     38100,
+     38120
+    ],
+    "layout": "paired",
+    "operator": [
+     38170,
+     38191,
+     38197
+    ],
+    "relation": 5135,
+    "secondText": [
+     38136,
+     38156
+    ],
+    "sideCount": 5226,
+    "stream": 0,
+    "unassignedWordAt": 38164,
+    "wordsAt": [
+     38120,
+     38156
+    ]
+   },
+   {
+    "code": 9000,
+    "compileCount": 6,
+    "countAt": 60124,
+    "file": "cb8f4c0574fb96eeb60b2d70f54d4d55f00719f83c2df34c7402cc7addbe9c3f",
+    "firstText": [
+     60056,
+     60076
+    ],
+    "layout": "paired",
+    "operator": [
+     60126,
+     60147,
+     60153
+    ],
+    "relation": 5126,
+    "secondText": [
+     60092,
+     60112
+    ],
+    "sideCount": 5235,
+    "stream": 0,
+    "unassignedWordAt": 60120,
+    "wordsAt": [
+     60076,
+     60112
+    ]
+   },
+   {
+    "code": 9000,
+    "compileCount": 2,
+    "countAt": 60969,
+    "file": "cb8f4c0574fb96eeb60b2d70f54d4d55f00719f83c2df34c7402cc7addbe9c3f",
+    "firstText": [
+     60901,
+     60921
+    ],
+    "layout": "paired",
+    "operator": [
+     60971,
+     60973,
+     60979
+    ],
+    "relation": 60705,
+    "secondText": [
+     60937,
+     60957
+    ],
+    "sideCount": 60757,
+    "stream": 0,
+    "unassignedWordAt": 60965,
+    "wordsAt": [
+     60921,
+     60957
+    ]
+   },
+   {
+    "code": 9000,
+    "compileCount": 2,
+    "countAt": 61491,
+    "file": "cb8f4c0574fb96eeb60b2d70f54d4d55f00719f83c2df34c7402cc7addbe9c3f",
+    "firstText": [
+     61423,
+     61443
+    ],
+    "layout": "paired",
+    "operator": [
+     61493,
+     61495,
+     61501
+    ],
+    "relation": 61229,
+    "secondText": [
+     61459,
+     61479
+    ],
+    "sideCount": 61279,
+    "stream": 0,
+    "unassignedWordAt": 61487,
+    "wordsAt": [
+     61443,
+     61479
+    ]
+   },
+   {
+    "code": 11000,
+    "compileCount": 2,
+    "countAt": 3460,
+    "file": "cd4d9b92b144c568bb925383a9af9d4c635deef0db0896a2ecbf0d46a10ab52b",
+    "firstText": [
+     3392,
+     3412
+    ],
+    "layout": "paired",
+    "operator": [
+     3462,
+     3483,
+     3489
+    ],
+    "relation": 3104,
+    "secondText": [
+     3428,
+     3448
+    ],
+    "sideCount": 3189,
+    "stream": 0,
+    "unassignedWordAt": 3456,
+    "wordsAt": [
+     3412,
+     3448
+    ]
+   },
+   {
+    "code": 11000,
+    "compileCount": 2,
+    "countAt": 4064,
+    "file": "cd4d9b92b144c568bb925383a9af9d4c635deef0db0896a2ecbf0d46a10ab52b",
+    "firstText": [
+     3996,
+     4016
+    ],
+    "layout": "paired",
+    "operator": [
+     4066,
+     4068,
+     4074
+    ],
+    "relation": 3815,
+    "secondText": [
+     4032,
+     4052
+    ],
+    "sideCount": 3861,
+    "stream": 0,
+    "unassignedWordAt": 4060,
+    "wordsAt": [
+     4016,
+     4052
+    ]
+   },
+   {
+    "code": 9000,
+    "compileCount": 2,
+    "countAt": 6818,
+    "file": "ce1a7b3cbbc9fc831275d3505750d23ec6c0064084728dc0b4b2f6329984a991",
+    "firstText": [
+     6750,
+     6770
+    ],
+    "layout": "paired",
+    "operator": [
+     6820,
+     6841,
+     6847
+    ],
+    "relation": 6486,
+    "secondText": [
+     6786,
+     6806
+    ],
+    "sideCount": 6571,
+    "stream": 0,
+    "unassignedWordAt": 6814,
+    "wordsAt": [
+     6770,
+     6806
+    ]
+   },
+   {
+    "code": 9000,
+    "compileCount": 2,
+    "countAt": 7370,
+    "file": "ce1a7b3cbbc9fc831275d3505750d23ec6c0064084728dc0b4b2f6329984a991",
+    "firstText": [
+     7302,
+     7322
+    ],
+    "layout": "paired",
+    "operator": [
+     7372,
+     7374,
+     7380
+    ],
+    "relation": 7145,
+    "secondText": [
+     7338,
+     7358
+    ],
+    "sideCount": 7191,
+    "stream": 0,
+    "unassignedWordAt": 7366,
+    "wordsAt": [
+     7322,
+     7358
+    ]
+   },
+   {
+    "code": 6000,
+    "compileCount": 4,
+    "countAt": 6300,
+    "file": "d0c2badf7b13907787f5b6534197af3aa5eae932e6bf81fa76c8d19ccc5f619c",
+    "firstText": [
+     6262,
+     6266
+    ],
+    "layout": "earlier",
+    "operator": [
+     6302,
+     6323,
+     6327
+    ],
+    "relation": 6137,
+    "secondText": [
+     6282,
+     6298
+    ],
+    "sideCount": 6236,
+    "stream": 0
+   },
+   {
+    "code": 10000,
+    "compileCount": 2,
+    "countAt": 36578,
+    "file": "f7e37619743553feb353258642cf90e9a880263529a51967321b80db8551c730",
+    "firstText": [
+     36510,
+     36530
+    ],
+    "layout": "paired",
+    "operator": [
+     36580,
+     36601,
+     36607
+    ],
+    "relation": 6857,
+    "secondText": [
+     36546,
+     36566
+    ],
+    "sideCount": 6950,
+    "stream": 0,
+    "unassignedWordAt": 36574,
+    "wordsAt": [
+     36530,
+     36566
+    ]
+   },
+   {
+    "code": 10000,
+    "compileCount": 2,
+    "countAt": 60086,
+    "file": "f7e37619743553feb353258642cf90e9a880263529a51967321b80db8551c730",
+    "firstText": [
+     60018,
+     60038
+    ],
+    "layout": "paired",
+    "operator": [
+     60088,
+     60090,
+     60096
+    ],
+    "relation": 59822,
+    "secondText": [
+     60054,
+     60074
+    ],
+    "sideCount": 59874,
+    "stream": 0,
+    "unassignedWordAt": 60082,
+    "wordsAt": [
+     60038,
+     60074
+    ]
+   },
+   {
+    "code": 10000,
+    "compileCount": 2,
+    "countAt": 60614,
+    "file": "f7e37619743553feb353258642cf90e9a880263529a51967321b80db8551c730",
+    "firstText": [
+     60546,
+     60566
+    ],
+    "layout": "paired",
+    "operator": [
+     60616,
+     60618,
+     60624
+    ],
+    "relation": 60350,
+    "secondText": [
+     60582,
+     60602
+    ],
+    "sideCount": 60402,
+    "stream": 0,
+    "unassignedWordAt": 60610,
+    "wordsAt": [
+     60566,
+     60602
+    ]
+   },
+   {
+    "code": 10000,
+    "compileCount": 2,
+    "countAt": 61144,
+    "file": "f7e37619743553feb353258642cf90e9a880263529a51967321b80db8551c730",
+    "firstText": [
+     61076,
+     61096
+    ],
+    "layout": "paired",
+    "operator": [
+     61146,
+     61148,
+     61154
+    ],
+    "relation": 60878,
+    "secondText": [
+     61112,
+     61132
+    ],
+    "sideCount": 60932,
+    "stream": 0,
+    "unassignedWordAt": 61140,
+    "wordsAt": [
+     61096,
+     61132
+    ]
+   },
+   {
+    "code": 10000,
+    "compileCount": 2,
+    "countAt": 61678,
+    "file": "f7e37619743553feb353258642cf90e9a880263529a51967321b80db8551c730",
+    "firstText": [
+     61610,
+     61630
+    ],
+    "layout": "paired",
+    "operator": [
+     61680,
+     61682,
+     61688
+    ],
+    "relation": 61412,
+    "secondText": [
+     61646,
+     61666
+    ],
+    "sideCount": 61466,
+    "stream": 0,
+    "unassignedWordAt": 61674,
+    "wordsAt": [
+     61630,
+     61666
+    ]
+   },
+   {
+    "code": 10000,
+    "compileCount": 2,
+    "countAt": 62218,
+    "file": "f7e37619743553feb353258642cf90e9a880263529a51967321b80db8551c730",
+    "firstText": [
+     62146,
+     62168
+    ],
+    "layout": "paired",
+    "operator": [
+     62220,
+     62222,
+     62228
+    ],
+    "relation": 61946,
+    "secondText": [
+     62184,
+     62206
+    ],
+    "sideCount": 62002,
+    "stream": 0,
+    "unassignedWordAt": 62214,
+    "wordsAt": [
+     62168,
+     62206
+    ]
+   },
+   {
+    "code": 10000,
+    "compileCount": 2,
+    "countAt": 62752,
+    "file": "f7e37619743553feb353258642cf90e9a880263529a51967321b80db8551c730",
+    "firstText": [
+     62684,
+     62704
+    ],
+    "layout": "paired",
+    "operator": [
+     62754,
+     62756,
+     62762
+    ],
+    "relation": 62486,
+    "secondText": [
+     62720,
+     62740
+    ],
+    "sideCount": 62540,
+    "stream": 0,
+    "unassignedWordAt": 62748,
+    "wordsAt": [
+     62704,
+     62740
+    ]
+   },
+   {
+    "code": 10000,
+    "compileCount": 2,
+    "countAt": 63292,
+    "file": "f7e37619743553feb353258642cf90e9a880263529a51967321b80db8551c730",
+    "firstText": [
+     63220,
+     63242
+    ],
+    "layout": "paired",
+    "operator": [
+     63294,
+     63296,
+     63302
+    ],
+    "relation": 63020,
+    "secondText": [
+     63258,
+     63280
+    ],
+    "sideCount": 63076,
+    "stream": 0,
+    "unassignedWordAt": 63288,
+    "wordsAt": [
+     63242,
+     63280
+    ]
+   },
+   {
+    "code": 10000,
+    "compileCount": 2,
+    "countAt": 63824,
+    "file": "f7e37619743553feb353258642cf90e9a880263529a51967321b80db8551c730",
+    "firstText": [
+     63756,
+     63776
+    ],
+    "layout": "paired",
+    "operator": [
+     63826,
+     63828,
+     63834
+    ],
+    "relation": 63560,
+    "secondText": [
+     63792,
+     63812
+    ],
+    "sideCount": 63612,
+    "stream": 0,
+    "unassignedWordAt": 63820,
+    "wordsAt": [
+     63776,
+     63812
+    ]
+   },
+   {
+    "code": 10000,
+    "compileCount": 2,
+    "countAt": 64360,
+    "file": "f7e37619743553feb353258642cf90e9a880263529a51967321b80db8551c730",
+    "firstText": [
+     64288,
+     64310
+    ],
+    "layout": "paired",
+    "operator": [
+     64362,
+     64364,
+     64370
+    ],
+    "relation": 64088,
+    "secondText": [
+     64326,
+     64348
+    ],
+    "sideCount": 64144,
+    "stream": 0,
+    "unassignedWordAt": 64356,
+    "wordsAt": [
+     64310,
+     64348
+    ]
+   },
+   {
+    "code": 10000,
+    "compileCount": 2,
+    "countAt": 64894,
+    "file": "f7e37619743553feb353258642cf90e9a880263529a51967321b80db8551c730",
+    "firstText": [
+     64826,
+     64846
+    ],
+    "layout": "paired",
+    "operator": [
+     64896,
+     64898,
+     64904
+    ],
+    "relation": 64628,
+    "secondText": [
+     64862,
+     64882
+    ],
+    "sideCount": 64682,
+    "stream": 0,
+    "unassignedWordAt": 64890,
+    "wordsAt": [
+     64846,
+     64882
+    ]
+   },
+   {
+    "code": 10000,
+    "compileCount": 4,
+    "countAt": 65793,
+    "file": "f7e37619743553feb353258642cf90e9a880263529a51967321b80db8551c730",
+    "firstText": [
+     65717,
+     65741
+    ],
+    "layout": "paired",
+    "operator": [
+     65795,
+     65797,
+     65803
+    ],
+    "relation": 65162,
+    "secondText": [
+     65757,
+     65781
+    ],
+    "sideCount": 65222,
+    "stream": 0,
+    "unassignedWordAt": 65789,
+    "wordsAt": [
+     65741,
+     65781
+    ]
+   },
+   {
+    "code": 10000,
+    "compileCount": 4,
+    "countAt": 66724,
+    "file": "f7e37619743553feb353258642cf90e9a880263529a51967321b80db8551c730",
+    "firstText": [
+     66648,
+     66672
+    ],
+    "layout": "paired",
+    "operator": [
+     66726,
+     66728,
+     66734
+    ],
+    "relation": 66147,
+    "secondText": [
+     66688,
+     66712
+    ],
+    "sideCount": 66207,
+    "stream": 0,
+    "unassignedWordAt": 66720,
+    "wordsAt": [
+     66672,
+     66712
+    ]
+   }
+  ],
+  "total": {
+   "dimensionLHS": 46,
+   "firstCount0": 8,
+   "firstCount1": 83,
+   "globalLHS": 24,
+   "legacyCountChecked": 13,
+   "legacyEmptyStrings": 1,
+   "legacyUnquotedLHS": 12,
+   "literalOperator": 24,
+   "modernChecked": 70,
+   "shiftedEquals": 0,
+   "shiftedLegacyOp": 0,
+   "shortOperator": 46
+  }
+ },
+ "original": {
+  "bySaveCode": {
+   "1950": {
+    "olderTextRows": 2
+   },
+   "3400": {
+    "olderTextRows": 2
+   },
+   "10000": {
+    "dimensionLHS": 10,
+    "firstCount1": 10,
+    "literalOperator": 1,
+    "modernChecked": 10,
+    "shiftedEquals": 0,
+    "shortOperator": 9
+   },
+   "12000": {
+    "dimensionLHS": 17,
+    "firstCount1": 26,
+    "globalLHS": 9,
+    "literalOperator": 3,
+    "modernChecked": 26,
+    "shiftedEquals": 0,
+    "shortOperator": 23
+   },
+   "15000": {
+    "dimensionLHS": 17,
+    "firstCount1": 17,
+    "literalOperator": 1,
+    "modernChecked": 17,
+    "shiftedEquals": 0,
+    "shortOperator": 16
+   },
+   "17000": {
+    "firstCount1": 1,
+    "globalLHS": 1,
+    "literalOperator": 1,
+    "modernChecked": 1,
+    "shiftedEquals": 0
+   },
+   "18000": {
+    "dimensionLHS": 12,
+    "firstCount1": 17,
+    "globalLHS": 5,
+    "literalOperator": 2,
+    "modernChecked": 17,
+    "shiftedEquals": 0,
+    "shortOperator": 15
+   }
+  },
+  "rows": [
+   {
+    "code": 12000,
+    "compileCount": 2,
+    "countAt": 3736,
+    "file": "096d0504e46564c2e68f28e6f20bfe8dac7276aadf31c2536af211f54ad720cf",
+    "firstText": [
+     3656,
+     3682
+    ],
+    "layout": "paired",
+    "operator": [
+     3738,
+     3759,
+     3765
+    ],
+    "relation": 3346,
+    "secondText": [
+     3698,
+     3724
+    ],
+    "sideCount": 3441,
+    "stream": 3,
+    "unassignedWordAt": 3732,
+    "wordsAt": [
+     3682,
+     3724
+    ]
+   },
+   {
+    "code": 12000,
+    "compileCount": 2,
+    "countAt": 4190,
+    "file": "096d0504e46564c2e68f28e6f20bfe8dac7276aadf31c2536af211f54ad720cf",
+    "firstText": [
+     4106,
+     4134
+    ],
+    "layout": "paired",
+    "operator": [
+     4192,
+     4194,
+     4200
+    ],
+    "relation": 3899,
+    "secondText": [
+     4150,
+     4178
+    ],
+    "sideCount": 3959,
+    "stream": 3,
+    "unassignedWordAt": 4186,
+    "wordsAt": [
+     4134,
+     4178
+    ]
+   },
+   {
+    "code": 12000,
+    "compileCount": 2,
+    "countAt": 4653,
+    "file": "096d0504e46564c2e68f28e6f20bfe8dac7276aadf31c2536af211f54ad720cf",
+    "firstText": [
+     4541,
+     4583
+    ],
+    "layout": "paired",
+    "operator": [
+     4655,
+     4657,
+     4663
+    ],
+    "relation": 4322,
+    "secondText": [
+     4599,
+     4641
+    ],
+    "sideCount": 4394,
+    "stream": 3,
+    "unassignedWordAt": 4649,
+    "wordsAt": [
+     4583,
+     4641
+    ]
+   },
+   {
+    "code": 12000,
+    "compileCount": 2,
+    "countAt": 5118,
+    "file": "096d0504e46564c2e68f28e6f20bfe8dac7276aadf31c2536af211f54ad720cf",
+    "firstText": [
+     5002,
+     5046
+    ],
+    "layout": "paired",
+    "operator": [
+     5120,
+     5122,
+     5128
+    ],
+    "relation": 4781,
+    "secondText": [
+     5062,
+     5106
+    ],
+    "sideCount": 4855,
+    "stream": 3,
+    "unassignedWordAt": 5114,
+    "wordsAt": [
+     5046,
+     5106
+    ]
+   },
+   {
+    "code": 12000,
+    "compileCount": 2,
+    "countAt": 5565,
+    "file": "096d0504e46564c2e68f28e6f20bfe8dac7276aadf31c2536af211f54ad720cf",
+    "firstText": [
+     5457,
+     5497
+    ],
+    "layout": "paired",
+    "operator": [
+     5567,
+     5569,
+     5575
+    ],
+    "relation": 5246,
+    "secondText": [
+     5513,
+     5553
+    ],
+    "sideCount": 5310,
+    "stream": 3,
+    "unassignedWordAt": 5561,
+    "wordsAt": [
+     5497,
+     5553
+    ]
+   },
+   {
+    "code": 12000,
+    "compileCount": 2,
+    "countAt": 5952,
+    "file": "096d0504e46564c2e68f28e6f20bfe8dac7276aadf31c2536af211f54ad720cf",
+    "firstText": [
+     5876,
+     5900
+    ],
+    "layout": "paired",
+    "operator": [
+     5954,
+     5956,
+     5962
+    ],
+    "relation": 5685,
+    "secondText": [
+     5916,
+     5940
+    ],
+    "sideCount": 5729,
+    "stream": 3,
+    "unassignedWordAt": 5948,
+    "wordsAt": [
+     5900,
+     5940
+    ]
+   },
+   {
+    "code": 12000,
+    "compileCount": 2,
+    "countAt": 12445,
+    "file": "096d0504e46564c2e68f28e6f20bfe8dac7276aadf31c2536af211f54ad720cf",
+    "firstText": [
+     12361,
+     12389
+    ],
+    "layout": "paired",
+    "operator": [
+     12447,
+     12449,
+     12455
+    ],
+    "relation": 6064,
+    "secondText": [
+     12405,
+     12433
+    ],
+    "sideCount": 6126,
+    "stream": 3,
+    "unassignedWordAt": 12441,
+    "wordsAt": [
+     12389,
+     12433
+    ]
+   },
+   {
+    "code": 12000,
+    "compileCount": 2,
+    "countAt": 13096,
+    "file": "096d0504e46564c2e68f28e6f20bfe8dac7276aadf31c2536af211f54ad720cf",
+    "firstText": [
+     13012,
+     13040
+    ],
+    "layout": "paired",
+    "operator": [
+     13098,
+     13100,
+     13106
+    ],
+    "relation": 12768,
+    "secondText": [
+     13056,
+     13084
+    ],
+    "sideCount": 12832,
+    "stream": 3,
+    "unassignedWordAt": 13092,
+    "wordsAt": [
+     13040,
+     13084
+    ]
+   },
+   {
+    "code": 12000,
+    "compileCount": 2,
+    "countAt": 29580,
+    "file": "096d0504e46564c2e68f28e6f20bfe8dac7276aadf31c2536af211f54ad720cf",
+    "firstText": [
+     29496,
+     29524
+    ],
+    "layout": "paired",
+    "operator": [
+     29582,
+     29584,
+     29590
+    ],
+    "relation": 13425,
+    "secondText": [
+     29540,
+     29568
+    ],
+    "sideCount": 13501,
+    "stream": 3,
+    "unassignedWordAt": 29576,
+    "wordsAt": [
+     29524,
+     29568
+    ]
+   },
+   {
+    "code": 12000,
+    "compileCount": 2,
+    "countAt": 30269,
+    "file": "096d0504e46564c2e68f28e6f20bfe8dac7276aadf31c2536af211f54ad720cf",
+    "firstText": [
+     30185,
+     30213
+    ],
+    "layout": "paired",
+    "operator": [
+     30271,
+     30273,
+     30279
+    ],
+    "relation": 29929,
+    "secondText": [
+     30229,
+     30257
+    ],
+    "sideCount": 30005,
+    "stream": 3,
+    "unassignedWordAt": 30265,
+    "wordsAt": [
+     30213,
+     30257
+    ]
+   },
+   {
+    "code": 12000,
+    "compileCount": 2,
+    "countAt": 30962,
+    "file": "096d0504e46564c2e68f28e6f20bfe8dac7276aadf31c2536af211f54ad720cf",
+    "firstText": [
+     30878,
+     30906
+    ],
+    "layout": "paired",
+    "operator": [
+     30964,
+     30966,
+     30972
+    ],
+    "relation": 30618,
+    "secondText": [
+     30922,
+     30950
+    ],
+    "sideCount": 30698,
+    "stream": 3,
+    "unassignedWordAt": 30958,
+    "wordsAt": [
+     30906,
+     30950
+    ]
+   },
+   {
+    "code": 12000,
+    "compileCount": 2,
+    "countAt": 40830,
+    "file": "096d0504e46564c2e68f28e6f20bfe8dac7276aadf31c2536af211f54ad720cf",
+    "firstText": [
+     40746,
+     40774
+    ],
+    "layout": "paired",
+    "operator": [
+     40832,
+     40834,
+     40840
+    ],
+    "relation": 31317,
+    "secondText": [
+     40790,
+     40818
+    ],
+    "sideCount": 31377,
+    "stream": 3,
+    "unassignedWordAt": 40826,
+    "wordsAt": [
+     40774,
+     40818
+    ]
+   },
+   {
+    "code": 12000,
+    "compileCount": 2,
+    "countAt": 41460,
+    "file": "096d0504e46564c2e68f28e6f20bfe8dac7276aadf31c2536af211f54ad720cf",
+    "firstText": [
+     41356,
+     41394
+    ],
+    "layout": "paired",
+    "operator": [
+     41462,
+     41464,
+     41470
+    ],
+    "relation": 41147,
+    "secondText": [
+     41410,
+     41448
+    ],
+    "sideCount": 41209,
+    "stream": 3,
+    "unassignedWordAt": 41456,
+    "wordsAt": [
+     41394,
+     41448
+    ]
+   },
+   {
+    "code": 12000,
+    "compileCount": 4,
+    "countAt": 41924,
+    "file": "096d0504e46564c2e68f28e6f20bfe8dac7276aadf31c2536af211f54ad720cf",
+    "firstText": [
+     41840,
+     41868
+    ],
+    "layout": "paired",
+    "operator": [
+     41926,
+     41928,
+     41934
+    ],
+    "relation": 41580,
+    "secondText": [
+     41884,
+     41912
+    ],
+    "sideCount": 41660,
+    "stream": 3,
+    "unassignedWordAt": 41920,
+    "wordsAt": [
+     41868,
+     41912
+    ]
+   },
+   {
+    "code": 12000,
+    "compileCount": 2,
+    "countAt": 53034,
+    "file": "096d0504e46564c2e68f28e6f20bfe8dac7276aadf31c2536af211f54ad720cf",
+    "firstText": [
+     52950,
+     52978
+    ],
+    "layout": "paired",
+    "operator": [
+     53036,
+     53038,
+     53044
+    ],
+    "relation": 42325,
+    "secondText": [
+     52994,
+     53022
+    ],
+    "sideCount": 42401,
+    "stream": 3,
+    "unassignedWordAt": 53030,
+    "wordsAt": [
+     52978,
+     53022
+    ]
+   },
+   {
+    "code": 12000,
+    "compileCount": 2,
+    "countAt": 53723,
+    "file": "096d0504e46564c2e68f28e6f20bfe8dac7276aadf31c2536af211f54ad720cf",
+    "firstText": [
+     53639,
+     53667
+    ],
+    "layout": "paired",
+    "operator": [
+     53725,
+     53727,
+     53733
+    ],
+    "relation": 53383,
+    "secondText": [
+     53683,
+     53711
+    ],
+    "sideCount": 53459,
+    "stream": 3,
+    "unassignedWordAt": 53719,
+    "wordsAt": [
+     53667,
+     53711
+    ]
+   },
+   {
+    "code": 12000,
+    "compileCount": 2,
+    "countAt": 54416,
+    "file": "096d0504e46564c2e68f28e6f20bfe8dac7276aadf31c2536af211f54ad720cf",
+    "firstText": [
+     54332,
+     54360
+    ],
+    "layout": "paired",
+    "operator": [
+     54418,
+     54420,
+     54426
+    ],
+    "relation": 54072,
+    "secondText": [
+     54376,
+     54404
+    ],
+    "sideCount": 54152,
+    "stream": 3,
+    "unassignedWordAt": 54412,
+    "wordsAt": [
+     54360,
+     54404
+    ]
+   },
+   {
+    "code": 17000,
+    "compileCount": 2,
+    "countAt": 4064,
+    "file": "09d353a9b1b0d5bca7ab5ffd6191badb4e517e20173708b3aa250fda8751509f",
+    "firstText": [
+     4012,
+     4024
+    ],
+    "layout": "paired",
+    "operator": [
+     4066,
+     4087,
+     4093
+    ],
+    "relation": 3714,
+    "secondText": [
+     4040,
+     4052
+    ],
+    "sideCount": 3781,
+    "stream": 5,
+    "unassignedWordAt": 4060,
+    "wordsAt": [
+     4024,
+     4052
+    ]
+   },
+   {
+    "code": 15000,
+    "compileCount": 4,
+    "countAt": 10307,
+    "file": "0d68d32df4721e0f8c092a7ee104359aac8b69741e39835335baba46201799aa",
+    "firstText": [
+     10219,
+     10249
+    ],
+    "layout": "paired",
+    "operator": [
+     10309,
+     10330,
+     10336
+    ],
+    "relation": 5322,
+    "secondText": [
+     10265,
+     10295
+    ],
+    "sideCount": 5469,
+    "stream": 4,
+    "unassignedWordAt": 10303,
+    "wordsAt": [
+     10249,
+     10295
+    ]
+   },
+   {
+    "code": 15000,
+    "compileCount": 4,
+    "countAt": 34738,
+    "file": "0d68d32df4721e0f8c092a7ee104359aac8b69741e39835335baba46201799aa",
+    "firstText": [
+     34650,
+     34680
+    ],
+    "layout": "paired",
+    "operator": [
+     34740,
+     34742,
+     34748
+    ],
+    "relation": 28331,
+    "secondText": [
+     34696,
+     34726
+    ],
+    "sideCount": 28437,
+    "stream": 4,
+    "unassignedWordAt": 34734,
+    "wordsAt": [
+     34680,
+     34726
+    ]
+   },
+   {
+    "code": 15000,
+    "compileCount": 4,
+    "countAt": 35965,
+    "file": "0d68d32df4721e0f8c092a7ee104359aac8b69741e39835335baba46201799aa",
+    "firstText": [
+     35857,
+     35897
+    ],
+    "layout": "paired",
+    "operator": [
+     35967,
+     35969,
+     35975
+    ],
+    "relation": 35174,
+    "secondText": [
+     35913,
+     35953
+    ],
+    "sideCount": 35318,
+    "stream": 4,
+    "unassignedWordAt": 35961,
+    "wordsAt": [
+     35897,
+     35953
+    ]
+   },
+   {
+    "code": 15000,
+    "compileCount": 4,
+    "countAt": 53878,
+    "file": "0d68d32df4721e0f8c092a7ee104359aac8b69741e39835335baba46201799aa",
+    "firstText": [
+     53790,
+     53820
+    ],
+    "layout": "paired",
+    "operator": [
+     53880,
+     53882,
+     53888
+    ],
+    "relation": 44063,
+    "secondText": [
+     53836,
+     53866
+    ],
+    "sideCount": 44159,
+    "stream": 4,
+    "unassignedWordAt": 53874,
+    "wordsAt": [
+     53820,
+     53866
+    ]
+   },
+   {
+    "code": 15000,
+    "compileCount": 4,
+    "countAt": 54658,
+    "file": "0d68d32df4721e0f8c092a7ee104359aac8b69741e39835335baba46201799aa",
+    "firstText": [
+     54570,
+     54600
+    ],
+    "layout": "paired",
+    "operator": [
+     54660,
+     54662,
+     54668
+    ],
+    "relation": 54290,
+    "secondText": [
+     54616,
+     54646
+    ],
+    "sideCount": 54382,
+    "stream": 4,
+    "unassignedWordAt": 54654,
+    "wordsAt": [
+     54600,
+     54646
+    ]
+   },
+   {
+    "code": 15000,
+    "compileCount": 4,
+    "countAt": 55657,
+    "file": "0d68d32df4721e0f8c092a7ee104359aac8b69741e39835335baba46201799aa",
+    "firstText": [
+     55569,
+     55599
+    ],
+    "layout": "paired",
+    "operator": [
+     55659,
+     55661,
+     55667
+    ],
+    "relation": 55062,
+    "secondText": [
+     55615,
+     55645
+    ],
+    "sideCount": 55156,
+    "stream": 4,
+    "unassignedWordAt": 55653,
+    "wordsAt": [
+     55599,
+     55645
+    ]
+   },
+   {
+    "code": 15000,
+    "compileCount": 4,
+    "countAt": 56746,
+    "file": "0d68d32df4721e0f8c092a7ee104359aac8b69741e39835335baba46201799aa",
+    "firstText": [
+     56658,
+     56688
+    ],
+    "layout": "paired",
+    "operator": [
+     56748,
+     56750,
+     56756
+    ],
+    "relation": 56065,
+    "secondText": [
+     56704,
+     56734
+    ],
+    "sideCount": 56173,
+    "stream": 4,
+    "unassignedWordAt": 56742,
+    "wordsAt": [
+     56688,
+     56734
+    ]
+   },
+   {
+    "code": 15000,
+    "compileCount": 4,
+    "countAt": 67492,
+    "file": "0d68d32df4721e0f8c092a7ee104359aac8b69741e39835335baba46201799aa",
+    "firstText": [
+     67404,
+     67434
+    ],
+    "layout": "paired",
+    "operator": [
+     67494,
+     67496,
+     67502
+    ],
+    "relation": 57186,
+    "secondText": [
+     67450,
+     67480
+    ],
+    "sideCount": 57268,
+    "stream": 4,
+    "unassignedWordAt": 67488,
+    "wordsAt": [
+     67434,
+     67480
+    ]
+   },
+   {
+    "code": 15000,
+    "compileCount": 4,
+    "countAt": 87270,
+    "file": "0d68d32df4721e0f8c092a7ee104359aac8b69741e39835335baba46201799aa",
+    "firstText": [
+     87182,
+     87212
+    ],
+    "layout": "paired",
+    "operator": [
+     87272,
+     87274,
+     87280
+    ],
+    "relation": 86912,
+    "secondText": [
+     87228,
+     87258
+    ],
+    "sideCount": 86994,
+    "stream": 4,
+    "unassignedWordAt": 87266,
+    "wordsAt": [
+     87212,
+     87258
+    ]
+   },
+   {
+    "code": 15000,
+    "compileCount": 4,
+    "countAt": 88313,
+    "file": "0d68d32df4721e0f8c092a7ee104359aac8b69741e39835335baba46201799aa",
+    "firstText": [
+     88225,
+     88255
+    ],
+    "layout": "paired",
+    "operator": [
+     88315,
+     88317,
+     88323
+    ],
+    "relation": 87658,
+    "secondText": [
+     88271,
+     88301
+    ],
+    "sideCount": 87740,
+    "stream": 4,
+    "unassignedWordAt": 88309,
+    "wordsAt": [
+     88255,
+     88301
+    ]
+   },
+   {
+    "code": 15000,
+    "compileCount": 4,
+    "countAt": 112750,
+    "file": "0d68d32df4721e0f8c092a7ee104359aac8b69741e39835335baba46201799aa",
+    "firstText": [
+     112666,
+     112694
+    ],
+    "layout": "paired",
+    "operator": [
+     112752,
+     112754,
+     112760
+    ],
+    "relation": 88701,
+    "secondText": [
+     112710,
+     112738
+    ],
+    "sideCount": 88779,
+    "stream": 4,
+    "unassignedWordAt": 112746,
+    "wordsAt": [
+     112694,
+     112738
+    ]
+   },
+   {
+    "code": 15000,
+    "compileCount": 4,
+    "countAt": 113817,
+    "file": "0d68d32df4721e0f8c092a7ee104359aac8b69741e39835335baba46201799aa",
+    "firstText": [
+     113709,
+     113749
+    ],
+    "layout": "paired",
+    "operator": [
+     113819,
+     113821,
+     113827
+    ],
+    "relation": 113134,
+    "secondText": [
+     113765,
+     113805
+    ],
+    "sideCount": 113224,
+    "stream": 4,
+    "unassignedWordAt": 113813,
+    "wordsAt": [
+     113749,
+     113805
+    ]
+   },
+   {
+    "code": 15000,
+    "compileCount": 2,
+    "countAt": 114854,
+    "file": "0d68d32df4721e0f8c092a7ee104359aac8b69741e39835335baba46201799aa",
+    "firstText": [
+     114762,
+     114794
+    ],
+    "layout": "paired",
+    "operator": [
+     114856,
+     114858,
+     114864
+    ],
+    "relation": 114201,
+    "secondText": [
+     114810,
+     114842
+    ],
+    "sideCount": 114277,
+    "stream": 4,
+    "unassignedWordAt": 114850,
+    "wordsAt": [
+     114794,
+     114842
+    ]
+   },
+   {
+    "code": 15000,
+    "compileCount": 2,
+    "countAt": 122155,
+    "file": "0d68d32df4721e0f8c092a7ee104359aac8b69741e39835335baba46201799aa",
+    "firstText": [
+     122067,
+     122097
+    ],
+    "layout": "paired",
+    "operator": [
+     122157,
+     122159,
+     122165
+    ],
+    "relation": 121510,
+    "secondText": [
+     122113,
+     122143
+    ],
+    "sideCount": 121582,
+    "stream": 4,
+    "unassignedWordAt": 122151,
+    "wordsAt": [
+     122097,
+     122143
+    ]
+   },
+   {
+    "code": 15000,
+    "compileCount": 4,
+    "countAt": 122861,
+    "file": "0d68d32df4721e0f8c092a7ee104359aac8b69741e39835335baba46201799aa",
+    "firstText": [
+     122773,
+     122803
+    ],
+    "layout": "paired",
+    "operator": [
+     122863,
+     122865,
+     122871
+    ],
+    "relation": 122479,
+    "secondText": [
+     122819,
+     122849
+    ],
+    "sideCount": 122585,
+    "stream": 4,
+    "unassignedWordAt": 122857,
+    "wordsAt": [
+     122803,
+     122849
+    ]
+   },
+   {
+    "code": 15000,
+    "compileCount": 4,
+    "countAt": 123982,
+    "file": "0d68d32df4721e0f8c092a7ee104359aac8b69741e39835335baba46201799aa",
+    "firstText": [
+     123874,
+     123914
+    ],
+    "layout": "paired",
+    "operator": [
+     123984,
+     123986,
+     123992
+    ],
+    "relation": 123297,
+    "secondText": [
+     123930,
+     123970
+    ],
+    "sideCount": 123389,
+    "stream": 4,
+    "unassignedWordAt": 123978,
+    "wordsAt": [
+     123914,
+     123970
+    ]
+   },
+   {
+    "code": 15000,
+    "compileCount": 4,
+    "countAt": 125027,
+    "file": "0d68d32df4721e0f8c092a7ee104359aac8b69741e39835335baba46201799aa",
+    "firstText": [
+     124935,
+     124967
+    ],
+    "layout": "paired",
+    "operator": [
+     125029,
+     125031,
+     125037
+    ],
+    "relation": 124370,
+    "secondText": [
+     124983,
+     125015
+    ],
+    "sideCount": 124450,
+    "stream": 4,
+    "unassignedWordAt": 125023,
+    "wordsAt": [
+     124967,
+     125015
+    ]
+   },
+   {
+    "code": 12000,
+    "compileCount": 2,
+    "countAt": 3396,
+    "file": "44afdb7c9818058f479fc805b900e8a39dbb9122a44209487fa8c066c9349811",
+    "firstText": [
+     3328,
+     3348
+    ],
+    "layout": "paired",
+    "operator": [
+     3398,
+     3419,
+     3425
+    ],
+    "relation": 3034,
+    "secondText": [
+     3364,
+     3384
+    ],
+    "sideCount": 3113,
+    "stream": 3,
+    "unassignedWordAt": 3392,
+    "wordsAt": [
+     3348,
+     3384
+    ]
+   },
+   {
+    "code": 12000,
+    "compileCount": 2,
+    "countAt": 9398,
+    "file": "44afdb7c9818058f479fc805b900e8a39dbb9122a44209487fa8c066c9349811",
+    "firstText": [
+     9314,
+     9342
+    ],
+    "layout": "paired",
+    "operator": [
+     9400,
+     9402,
+     9408
+    ],
+    "relation": 3561,
+    "secondText": [
+     9358,
+     9386
+    ],
+    "sideCount": 3617,
+    "stream": 3,
+    "unassignedWordAt": 9394,
+    "wordsAt": [
+     9342,
+     9386
+    ]
+   },
+   {
+    "code": 12000,
+    "compileCount": 2,
+    "countAt": 9982,
+    "file": "44afdb7c9818058f479fc805b900e8a39dbb9122a44209487fa8c066c9349811",
+    "firstText": [
+     9914,
+     9934
+    ],
+    "layout": "paired",
+    "operator": [
+     9984,
+     9986,
+     9992
+    ],
+    "relation": 9727,
+    "secondText": [
+     9950,
+     9970
+    ],
+    "sideCount": 9767,
+    "stream": 3,
+    "unassignedWordAt": 9978,
+    "wordsAt": [
+     9934,
+     9970
+    ]
+   },
+   {
+    "code": 18000,
+    "compileCount": 4,
+    "countAt": 5178,
+    "file": "51f01927dee8da9c693e59021d3369b29a463619c6c8e298c420298d9472388d",
+    "firstText": [
+     5078,
+     5114
+    ],
+    "layout": "paired",
+    "operator": [
+     5180,
+     5201,
+     5207
+    ],
+    "relation": 4426,
+    "secondText": [
+     5130,
+     5166
+    ],
+    "sideCount": 4529,
+    "stream": 5,
+    "unassignedWordAt": 5174,
+    "wordsAt": [
+     5114,
+     5166
+    ]
+   },
+   {
+    "code": 18000,
+    "compileCount": 2,
+    "countAt": 5776,
+    "file": "51f01927dee8da9c693e59021d3369b29a463619c6c8e298c420298d9472388d",
+    "firstText": [
+     5680,
+     5714
+    ],
+    "layout": "paired",
+    "operator": [
+     5778,
+     5780,
+     5786
+    ],
+    "relation": 5395,
+    "secondText": [
+     5730,
+     5764
+    ],
+    "sideCount": 5449,
+    "stream": 5,
+    "unassignedWordAt": 5772,
+    "wordsAt": [
+     5714,
+     5764
+    ]
+   },
+   {
+    "code": 18000,
+    "compileCount": 2,
+    "countAt": 23277,
+    "file": "51f01927dee8da9c693e59021d3369b29a463619c6c8e298c420298d9472388d",
+    "firstText": [
+     23189,
+     23219
+    ],
+    "layout": "paired",
+    "operator": [
+     23279,
+     23281,
+     23287
+    ],
+    "relation": 5902,
+    "secondText": [
+     23235,
+     23265
+    ],
+    "sideCount": 5974,
+    "stream": 5,
+    "unassignedWordAt": 23273,
+    "wordsAt": [
+     23219,
+     23265
+    ]
+   },
+   {
+    "code": 18000,
+    "compileCount": 2,
+    "countAt": 24286,
+    "file": "51f01927dee8da9c693e59021d3369b29a463619c6c8e298c420298d9472388d",
+    "firstText": [
+     24178,
+     24218
+    ],
+    "layout": "paired",
+    "operator": [
+     24288,
+     24290,
+     24296
+    ],
+    "relation": 23644,
+    "secondText": [
+     24234,
+     24274
+    ],
+    "sideCount": 23726,
+    "stream": 5,
+    "unassignedWordAt": 24282,
+    "wordsAt": [
+     24218,
+     24274
+    ]
+   },
+   {
+    "code": 18000,
+    "compileCount": 2,
+    "countAt": 24996,
+    "file": "51f01927dee8da9c693e59021d3369b29a463619c6c8e298c420298d9472388d",
+    "firstText": [
+     24880,
+     24924
+    ],
+    "layout": "paired",
+    "operator": [
+     24998,
+     25000,
+     25006
+    ],
+    "relation": 24653,
+    "secondText": [
+     24940,
+     24984
+    ],
+    "sideCount": 24717,
+    "stream": 5,
+    "unassignedWordAt": 24992,
+    "wordsAt": [
+     24924,
+     24984
+    ]
+   },
+   {
+    "code": 18000,
+    "compileCount": 2,
+    "countAt": 25788,
+    "file": "51f01927dee8da9c693e59021d3369b29a463619c6c8e298c420298d9472388d",
+    "firstText": [
+     25700,
+     25730
+    ],
+    "layout": "paired",
+    "operator": [
+     25790,
+     25792,
+     25798
+    ],
+    "relation": 25122,
+    "secondText": [
+     25746,
+     25776
+    ],
+    "sideCount": 25206,
+    "stream": 5,
+    "unassignedWordAt": 25784,
+    "wordsAt": [
+     25730,
+     25776
+    ]
+   },
+   {
+    "code": 18000,
+    "compileCount": 2,
+    "countAt": 26841,
+    "file": "51f01927dee8da9c693e59021d3369b29a463619c6c8e298c420298d9472388d",
+    "firstText": [
+     26753,
+     26783
+    ],
+    "layout": "paired",
+    "operator": [
+     26843,
+     26845,
+     26851
+    ],
+    "relation": 26175,
+    "secondText": [
+     26799,
+     26829
+    ],
+    "sideCount": 26259,
+    "stream": 5,
+    "unassignedWordAt": 26837,
+    "wordsAt": [
+     26783,
+     26829
+    ]
+   },
+   {
+    "code": 18000,
+    "compileCount": 2,
+    "countAt": 27894,
+    "file": "51f01927dee8da9c693e59021d3369b29a463619c6c8e298c420298d9472388d",
+    "firstText": [
+     27806,
+     27836
+    ],
+    "layout": "paired",
+    "operator": [
+     27896,
+     27898,
+     27904
+    ],
+    "relation": 27228,
+    "secondText": [
+     27852,
+     27882
+    ],
+    "sideCount": 27312,
+    "stream": 5,
+    "unassignedWordAt": 27890,
+    "wordsAt": [
+     27836,
+     27882
+    ]
+   },
+   {
+    "code": 12000,
+    "compileCount": 2,
+    "countAt": 4136,
+    "file": "636b653d020890e544423e36604f432298235b56415ade5a3f1a0cef02f5f71e",
+    "firstText": [
+     4032,
+     4070
+    ],
+    "layout": "paired",
+    "operator": [
+     4138,
+     4159,
+     4165
+    ],
+    "relation": 3318,
+    "secondText": [
+     4086,
+     4124
+    ],
+    "sideCount": 3437,
+    "stream": 3,
+    "unassignedWordAt": 4132,
+    "wordsAt": [
+     4070,
+     4124
+    ]
+   },
+   {
+    "code": 12000,
+    "compileCount": 2,
+    "countAt": 13964,
+    "file": "636b653d020890e544423e36604f432298235b56415ade5a3f1a0cef02f5f71e",
+    "firstText": [
+     13880,
+     13908
+    ],
+    "layout": "paired",
+    "operator": [
+     13966,
+     13968,
+     13974
+    ],
+    "relation": 4563,
+    "secondText": [
+     13924,
+     13952
+    ],
+    "sideCount": 4627,
+    "stream": 3,
+    "unassignedWordAt": 13960,
+    "wordsAt": [
+     13908,
+     13952
+    ]
+   },
+   {
+    "code": 12000,
+    "compileCount": 2,
+    "countAt": 23730,
+    "file": "636b653d020890e544423e36604f432298235b56415ade5a3f1a0cef02f5f71e",
+    "firstText": [
+     23642,
+     23672
+    ],
+    "layout": "paired",
+    "operator": [
+     23732,
+     23734,
+     23740
+    ],
+    "relation": 14280,
+    "secondText": [
+     23688,
+     23718
+    ],
+    "sideCount": 14346,
+    "stream": 3,
+    "unassignedWordAt": 23726,
+    "wordsAt": [
+     23672,
+     23718
+    ]
+   },
+   {
+    "code": 12000,
+    "compileCount": 2,
+    "countAt": 24380,
+    "file": "636b653d020890e544423e36604f432298235b56415ade5a3f1a0cef02f5f71e",
+    "firstText": [
+     24292,
+     24322
+    ],
+    "layout": "paired",
+    "operator": [
+     24382,
+     24384,
+     24390
+    ],
+    "relation": 24046,
+    "secondText": [
+     24338,
+     24368
+    ],
+    "sideCount": 24112,
+    "stream": 3,
+    "unassignedWordAt": 24376,
+    "wordsAt": [
+     24322,
+     24368
+    ]
+   },
+   {
+    "code": 12000,
+    "compileCount": 2,
+    "countAt": 25030,
+    "file": "636b653d020890e544423e36604f432298235b56415ade5a3f1a0cef02f5f71e",
+    "firstText": [
+     24942,
+     24972
+    ],
+    "layout": "paired",
+    "operator": [
+     25032,
+     25034,
+     25040
+    ],
+    "relation": 24696,
+    "secondText": [
+     24988,
+     25018
+    ],
+    "sideCount": 24762,
+    "stream": 3,
+    "unassignedWordAt": 25026,
+    "wordsAt": [
+     24972,
+     25018
+    ]
+   },
+   {
+    "code": 12000,
+    "compileCount": 2,
+    "countAt": 26001,
+    "file": "636b653d020890e544423e36604f432298235b56415ade5a3f1a0cef02f5f71e",
+    "firstText": [
+     25897,
+     25935
+    ],
+    "layout": "paired",
+    "operator": [
+     26003,
+     26005,
+     26011
+    ],
+    "relation": 25346,
+    "secondText": [
+     25951,
+     25989
+    ],
+    "sideCount": 25420,
+    "stream": 3,
+    "unassignedWordAt": 25997,
+    "wordsAt": [
+     25935,
+     25989
+    ]
+   },
+   {
+    "code": 10000,
+    "compileCount": 8,
+    "countAt": 12111,
+    "file": "d799e9a30076ee13e214c0f45852f11ddfcf1123a514df7ac8790b33b2b56650",
+    "firstText": [
+     12003,
+     12043
+    ],
+    "layout": "paired",
+    "operator": [
+     12113,
+     12134,
+     12140
+    ],
+    "relation": 11243,
+    "secondText": [
+     12059,
+     12099
+    ],
+    "sideCount": 11444,
+    "stream": 3,
+    "unassignedWordAt": 12107,
+    "wordsAt": [
+     12043,
+     12099
+    ]
+   },
+   {
+    "code": 10000,
+    "compileCount": 4,
+    "countAt": 30958,
+    "file": "d799e9a30076ee13e214c0f45852f11ddfcf1123a514df7ac8790b33b2b56650",
+    "firstText": [
+     30854,
+     30892
+    ],
+    "layout": "paired",
+    "operator": [
+     30960,
+     30962,
+     30968
+    ],
+    "relation": 30309,
+    "secondText": [
+     30908,
+     30946
+    ],
+    "sideCount": 30413,
+    "stream": 3,
+    "unassignedWordAt": 30954,
+    "wordsAt": [
+     30892,
+     30946
+    ]
+   },
+   {
+    "code": 10000,
+    "compileCount": 4,
+    "countAt": 31989,
+    "file": "d799e9a30076ee13e214c0f45852f11ddfcf1123a514df7ac8790b33b2b56650",
+    "firstText": [
+     31901,
+     31931
+    ],
+    "layout": "paired",
+    "operator": [
+     31991,
+     31993,
+     31999
+    ],
+    "relation": 31356,
+    "secondText": [
+     31947,
+     31977
+    ],
+    "sideCount": 31460,
+    "stream": 3,
+    "unassignedWordAt": 31985,
+    "wordsAt": [
+     31931,
+     31977
+    ]
+   },
+   {
+    "code": 10000,
+    "compileCount": 4,
+    "countAt": 33028,
+    "file": "d799e9a30076ee13e214c0f45852f11ddfcf1123a514df7ac8790b33b2b56650",
+    "firstText": [
+     32940,
+     32970
+    ],
+    "layout": "paired",
+    "operator": [
+     33030,
+     33032,
+     33038
+    ],
+    "relation": 32399,
+    "secondText": [
+     32986,
+     33016
+    ],
+    "sideCount": 32499,
+    "stream": 3,
+    "unassignedWordAt": 33024,
+    "wordsAt": [
+     32970,
+     33016
+    ]
+   },
+   {
+    "code": 10000,
+    "compileCount": 2,
+    "countAt": 34079,
+    "file": "d799e9a30076ee13e214c0f45852f11ddfcf1123a514df7ac8790b33b2b56650",
+    "firstText": [
+     33971,
+     34011
+    ],
+    "layout": "paired",
+    "operator": [
+     34081,
+     34083,
+     34089
+    ],
+    "relation": 33430,
+    "secondText": [
+     34027,
+     34067
+    ],
+    "sideCount": 33530,
+    "stream": 3,
+    "unassignedWordAt": 34075,
+    "wordsAt": [
+     34011,
+     34067
+    ]
+   },
+   {
+    "code": 10000,
+    "compileCount": 2,
+    "countAt": 49390,
+    "file": "d799e9a30076ee13e214c0f45852f11ddfcf1123a514df7ac8790b33b2b56650",
+    "firstText": [
+     49306,
+     49334
+    ],
+    "layout": "paired",
+    "operator": [
+     49392,
+     49394,
+     49400
+    ],
+    "relation": 34399,
+    "secondText": [
+     49350,
+     49378
+    ],
+    "sideCount": 34487,
+    "stream": 3,
+    "unassignedWordAt": 49386,
+    "wordsAt": [
+     49334,
+     49378
+    ]
+   },
+   {
+    "code": 10000,
+    "compileCount": 6,
+    "countAt": 50012,
+    "file": "d799e9a30076ee13e214c0f45852f11ddfcf1123a514df7ac8790b33b2b56650",
+    "firstText": [
+     49928,
+     49956
+    ],
+    "layout": "paired",
+    "operator": [
+     50014,
+     50016,
+     50022
+    ],
+    "relation": 49710,
+    "secondText": [
+     49972,
+     50000
+    ],
+    "sideCount": 49784,
+    "stream": 3,
+    "unassignedWordAt": 50008,
+    "wordsAt": [
+     49956,
+     50000
+    ]
+   },
+   {
+    "code": 10000,
+    "compileCount": 4,
+    "countAt": 50748,
+    "file": "d799e9a30076ee13e214c0f45852f11ddfcf1123a514df7ac8790b33b2b56650",
+    "firstText": [
+     50664,
+     50692
+    ],
+    "layout": "paired",
+    "operator": [
+     50750,
+     50752,
+     50758
+    ],
+    "relation": 50420,
+    "secondText": [
+     50708,
+     50736
+    ],
+    "sideCount": 50520,
+    "stream": 3,
+    "unassignedWordAt": 50744,
+    "wordsAt": [
+     50692,
+     50736
+    ]
+   },
+   {
+    "code": 10000,
+    "compileCount": 4,
+    "countAt": 57677,
+    "file": "d799e9a30076ee13e214c0f45852f11ddfcf1123a514df7ac8790b33b2b56650",
+    "firstText": [
+     57589,
+     57619
+    ],
+    "layout": "paired",
+    "operator": [
+     57679,
+     57681,
+     57687
+    ],
+    "relation": 51154,
+    "secondText": [
+     57635,
+     57665
+    ],
+    "sideCount": 51256,
+    "stream": 3,
+    "unassignedWordAt": 57673,
+    "wordsAt": [
+     57619,
+     57665
+    ]
+   },
+   {
+    "code": 10000,
+    "compileCount": 2,
+    "countAt": 65375,
+    "file": "d799e9a30076ee13e214c0f45852f11ddfcf1123a514df7ac8790b33b2b56650",
+    "firstText": [
+     65287,
+     65317
+    ],
+    "layout": "paired",
+    "operator": [
+     65377,
+     65379,
+     65385
+    ],
+    "relation": 58091,
+    "secondText": [
+     65333,
+     65363
+    ],
+    "sideCount": 58181,
+    "stream": 3,
+    "unassignedWordAt": 65371,
+    "wordsAt": [
+     65317,
+     65363
+    ]
+   },
+   {
+    "code": 18000,
+    "compileCount": 2,
+    "countAt": 9875,
+    "file": "f0b9a118ca105d6a430b5017210202017a93ea687e034472d683c9e784f4ffc0",
+    "firstText": [
+     9775,
+     9811
+    ],
+    "layout": "paired",
+    "operator": [
+     9877,
+     9898,
+     9904
+    ],
+    "relation": 9445,
+    "secondText": [
+     9827,
+     9863
+    ],
+    "sideCount": 9544,
+    "stream": 5,
+    "unassignedWordAt": 9871,
+    "wordsAt": [
+     9811,
+     9863
+    ]
+   },
+   {
+    "code": 18000,
+    "compileCount": 2,
+    "countAt": 13728,
+    "file": "f0b9a118ca105d6a430b5017210202017a93ea687e034472d683c9e784f4ffc0",
+    "firstText": [
+     13644,
+     13672
+    ],
+    "layout": "paired",
+    "operator": [
+     13730,
+     13732,
+     13738
+    ],
+    "relation": 10030,
+    "secondText": [
+     13688,
+     13716
+    ],
+    "sideCount": 10102,
+    "stream": 5,
+    "unassignedWordAt": 13724,
+    "wordsAt": [
+     13672,
+     13716
+    ]
+   },
+   {
+    "code": 18000,
+    "compileCount": 2,
+    "countAt": 14356,
+    "file": "f0b9a118ca105d6a430b5017210202017a93ea687e034472d683c9e784f4ffc0",
+    "firstText": [
+     14292,
+     14310
+    ],
+    "layout": "paired",
+    "operator": [
+     14358,
+     14360,
+     14366
+    ],
+    "relation": 14085,
+    "secondText": [
+     14326,
+     14344
+    ],
+    "sideCount": 14129,
+    "stream": 5,
+    "unassignedWordAt": 14352,
+    "wordsAt": [
+     14310,
+     14344
+    ]
+   },
+   {
+    "code": 18000,
+    "compileCount": 4,
+    "countAt": 14745,
+    "file": "f0b9a118ca105d6a430b5017210202017a93ea687e034472d683c9e784f4ffc0",
+    "firstText": [
+     14697,
+     14707
+    ],
+    "layout": "paired",
+    "operator": [
+     14747,
+     14749,
+     14755
+    ],
+    "relation": 14480,
+    "secondText": [
+     14723,
+     14733
+    ],
+    "sideCount": 14534,
+    "stream": 5,
+    "unassignedWordAt": 14741,
+    "wordsAt": [
+     14707,
+     14733
+    ]
+   },
+   {
+    "code": 18000,
+    "compileCount": 4,
+    "countAt": 28710,
+    "file": "f0b9a118ca105d6a430b5017210202017a93ea687e034472d683c9e784f4ffc0",
+    "firstText": [
+     28626,
+     28654
+    ],
+    "layout": "paired",
+    "operator": [
+     28712,
+     28714,
+     28720
+    ],
+    "relation": 15138,
+    "secondText": [
+     28670,
+     28698
+    ],
+    "sideCount": 15188,
+    "stream": 5,
+    "unassignedWordAt": 28706,
+    "wordsAt": [
+     28654,
+     28698
+    ]
+   },
+   {
+    "code": 18000,
+    "compileCount": 4,
+    "countAt": 29397,
+    "file": "f0b9a118ca105d6a430b5017210202017a93ea687e034472d683c9e784f4ffc0",
+    "firstText": [
+     29313,
+     29341
+    ],
+    "layout": "paired",
+    "operator": [
+     29399,
+     29401,
+     29407
+    ],
+    "relation": 29067,
+    "secondText": [
+     29357,
+     29385
+    ],
+    "sideCount": 29117,
+    "stream": 5,
+    "unassignedWordAt": 29393,
+    "wordsAt": [
+     29341,
+     29385
+    ]
+   },
+   {
+    "code": 18000,
+    "compileCount": 2,
+    "countAt": 30080,
+    "file": "f0b9a118ca105d6a430b5017210202017a93ea687e034472d683c9e784f4ffc0",
+    "firstText": [
+     29996,
+     30024
+    ],
+    "layout": "paired",
+    "operator": [
+     30082,
+     30084,
+     30090
+    ],
+    "relation": 29754,
+    "secondText": [
+     30040,
+     30068
+    ],
+    "sideCount": 29800,
+    "stream": 5,
+    "unassignedWordAt": 30076,
+    "wordsAt": [
+     30024,
+     30068
+    ]
+   },
+   {
+    "code": 18000,
+    "compileCount": 2,
+    "countAt": 39051,
+    "file": "f0b9a118ca105d6a430b5017210202017a93ea687e034472d683c9e784f4ffc0",
+    "firstText": [
+     38967,
+     38995
+    ],
+    "layout": "paired",
+    "operator": [
+     39053,
+     39055,
+     39061
+    ],
+    "relation": 30385,
+    "secondText": [
+     39011,
+     39039
+    ],
+    "sideCount": 30457,
+    "stream": 5,
+    "unassignedWordAt": 39047,
+    "wordsAt": [
+     38995,
+     39039
+    ]
+   },
+   {
+    "code": 18000,
+    "compileCount": 2,
+    "countAt": 56714,
+    "file": "f0b9a118ca105d6a430b5017210202017a93ea687e034472d683c9e784f4ffc0",
+    "firstText": [
+     56630,
+     56658
+    ],
+    "layout": "paired",
+    "operator": [
+     56716,
+     56718,
+     56724
+    ],
+    "relation": 39408,
+    "secondText": [
+     56674,
+     56702
+    ],
+    "sideCount": 39454,
+    "stream": 5,
+    "unassignedWordAt": 56710,
+    "wordsAt": [
+     56658,
+     56702
+    ]
+   }
+  ],
+  "total": {
+   "dimensionLHS": 56,
+   "firstCount1": 71,
+   "globalLHS": 15,
+   "literalOperator": 8,
+   "modernChecked": 71,
+   "olderTextRows": 4,
+   "shiftedEquals": 0,
+   "shortOperator": 63
+  }
+ }
+}
