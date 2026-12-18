@@ -1,0 +1,76 @@
+{
+  "byLabel": {
+    "importedFace.payloadUnknown": 131636,
+    "importedFace.recordTag": 1984,
+    "importedFaceTable.recordCount": 8
+  },
+  "conflicts": {
+    "742": {
+      "componentBody.markerFF16": 15888,
+      "componentBody.markerU16": 1986,
+      "componentBody.releaseCodeU32": 3784,
+      "copiedNamingFrame.classTag": 92,
+      "copiedNamingFrame.contextUnknown": 92,
+      "copiedNamingFrame.precedingWordsUnknown": 184,
+      "copiedNamingLink.documentSlot": 180,
+      "copiedNamingLink.featureId": 360,
+      "copiedNamingLink.savedSecond": 360,
+      "copiedNamingLink.shortTag": 180,
+      "directNameCopyFrame.classTag": 84,
+      "directNameCopyFrame.contextWordUnknown": 84,
+      "directNameCopyFrame.precedingWordsUnknown": 252,
+      "externalDocument.classDeclaration": 19,
+      "externalDocument.configurationString": 18,
+      "externalDocument.featuresXmlCreationTime": 4,
+      "externalDocument.handleString1": 184,
+      "externalDocument.handleString2": 24,
+      "externalDocument.handleTag1": 23,
+      "externalDocument.handleTag2": 2,
+      "externalDocument.headerFlag": 1,
+      "externalDocument.inlineString": 12,
+      "externalDocument.precedingFieldsUnknown": 18,
+      "externalDocument.zeroWordUnknown": 2,
+      "topologyComponent.bodyUnknown": 60573,
+      "topologyComponent.declaration": 18,
+      "topologyComponent.innerTag": 1986,
+      "topologyComponent.tailByteUnknown": 993,
+      "topologyReference.declaration": 17,
+      "topologyReference.doubleSentinel": 15888,
+      "topologyReference.namingDocumentWordUnknown": 1890,
+      "topologyReference.namingFeatureId": 3780,
+      "topologyReference.namingFeatureTag": 1890,
+      "topologyReference.namingSavedSecond": 3780,
+      "topologyReference.namingShortTag": 1890,
+      "topologyReference.namingZeroContext": 1890,
+      "topologyReference.notNativeIdUnknown": 3972,
+      "topologyReference.prefixFlagsUnknown": 3972,
+      "topologyReference.prefixVariant": 3972,
+      "topologyReference.prefixWordsUnknown": 7944,
+      "topologyReference.shortTag": 1984,
+      "topologyReference.zeroWordUnknown": 1986
+    }
+  },
+  "deltaSHA256": "824dd0bbb19bac950c73517d8fbf716729ed21771410ad183f8c8a17fdcc557c",
+  "expandedExplicitUnknown": 179266,
+  "extractedExplicitUnknown": 12739835,
+  "newExtractedBytes": 133628,
+  "refinedByLabel": {
+    "importedBody.nativeOwnerGuidCString": 76,
+    "importedFace.nativeOwnerGuidCString": 75468
+  },
+  "refinedExtractedBytes": 75544,
+  "remainingBytes": {
+    "expanded": 13994,
+    "extracted": 13177169
+  },
+  "remainingCMgr": 634859,
+  "remainingDisplayLists": 763357,
+  "remainingDownstreamIdData": 0,
+  "remainingExpanded": {
+    "DisplayLists__ZLB": 5338,
+    "DisplayLists__Zip": 410,
+    "VisualStates__ZLB": 8246
+  },
+  "remainingResolvedFeatures": 6523171,
+  "remainingVisualStates": 641423
+}
