@@ -123,7 +123,10 @@ references without adjusting indices. [EXP-732](evidence/2026-12-17_v0.5-EXP732.
 reads the additional 40 references in the four derived names and reaches the next indexed
 sketch in 169 parts. [EXP-733](evidence/2026-12-17_v0.5-EXP733.md) reaches the next indexed
 sketch in the other four cases by reading a shorter face ending and two bitwise equal box
-copies. The containing archive and the rest of the original-corpus ranges remain open.
+copies. [EXP-734](evidence/2026-12-18_v0.5-EXP734.md) then verifies 511 receiving points on
+native support loops. All 216 negative-trailer rows name the preceding ICE feature. Assign the
+individual incident faces and the four alternate receiver layouts before extending the reader.
+The containing archive and the rest of the original-corpus ranges remain open.
 [EXP-728](evidence/2026-12-17_v0.5-EXP728.md) adds the 260 outside bytes of
 20 verified literal ICE declarations to the original atlas. Its body and geometry labels
 are unchanged.
