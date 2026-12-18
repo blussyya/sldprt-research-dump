@@ -1,0 +1,189 @@
+[
+  {
+    "file": "16cf9b74260683cdabc2bf8ac30d22af22979e935e011ea833aa58fb04d7d53d",
+    "stream": 9,
+    "profile": 245,
+    "profileAt": 169744,
+    "parent": 251,
+    "child": 257,
+    "height": 0.04900000000000001,
+    "poseAt": [
+      172468,
+      172641
+    ],
+    "d7": 0.05,
+    "d7At": 189234,
+    "dimensions": [],
+    "stockWidth": 0.1,
+    "profileWidth": 0.1,
+    "earlier": {
+      "state": 5645,
+      "body": 2,
+      "atom": 108,
+      "owner": 229
+    },
+    "later": {
+      "state": 3082,
+      "body": 2,
+      "atom": 109,
+      "owner": 251
+    },
+    "earlierLine": 2061,
+    "sourceLineError": 0,
+    "oppositeMatrixError": 0.2,
+    "thickness": 0.0010000000000003491,
+    "tipFace": 3292,
+    "tipHeightError": 6.938893903907228e-18,
+    "tipWidthError": 0,
+    "tipThicknessError": 3.48245737802344e-16,
+    "heightError": 3.5388358909926865e-16,
+    "uncorrectedHeight": 0.000999999999999994,
+    "bend": [
+      {
+        "face": 3202,
+        "trimVertices": 4,
+        "profileExtentError": 0,
+        "noInsetControl": 0
+      },
+      {
+        "face": 3198,
+        "trimVertices": 4,
+        "profileExtentError": 0,
+        "noInsetControl": 0
+      }
+    ]
+  },
+  {
+    "file": "49282cec8e82a23a192753383a33305a38394c2ba287308b704bff145d510687",
+    "stream": 9,
+    "profile": 95,
+    "profileAt": 83777,
+    "parent": 101,
+    "child": 107,
+    "height": 0.04850000000000001,
+    "poseAt": [
+      86541,
+      86714
+    ],
+    "d7": 0.05,
+    "d7At": 103363,
+    "dimensions": [],
+    "stockWidth": 0.15,
+    "profileWidth": 0.15,
+    "earlier": {
+      "state": 9123,
+      "body": 2,
+      "atom": 101,
+      "owner": 94
+    },
+    "later": {
+      "state": 9667,
+      "body": 2,
+      "atom": 102,
+      "owner": 101
+    },
+    "earlierLine": 13,
+    "sourceLineError": 0,
+    "oppositeMatrixError": 0.24779931396192403,
+    "thickness": 0.0015000000000004365,
+    "tipFace": 11816,
+    "tipHeightError": 0,
+    "tipWidthError": 0,
+    "tipThicknessError": 4.351987520356815e-16,
+    "heightError": 4.440892098500626e-16,
+    "uncorrectedHeight": 0.0014999999999999944,
+    "bend": [
+      {
+        "face": 11726,
+        "trimVertices": 4,
+        "profileExtentError": 0,
+        "noInsetControl": 0
+      },
+      {
+        "face": 11722,
+        "trimVertices": 4,
+        "profileExtentError": 0,
+        "noInsetControl": 0
+      }
+    ]
+  },
+  {
+    "file": "f6e650c0b0095c9bb970a14994f165995ddf53db356f714aff9fe4a361cf92ba",
+    "stream": 9,
+    "profile": 58,
+    "profileAt": 26087,
+    "parent": 70,
+    "child": 76,
+    "height": 0.058,
+    "poseAt": [
+      34506,
+      34679
+    ],
+    "d7": 0.06,
+    "d7At": 51461,
+    "dimensions": [
+      {
+        "name": "D1",
+        "slots": [
+          4,
+          5
+        ],
+        "field": 29974,
+        "distance": 0.05,
+        "competingField": 29833,
+        "competingDistance": 0.04900391408202207,
+        "competingError": 0.0009960859179779305
+      },
+      {
+        "name": "D2",
+        "slots": [
+          2,
+          6
+        ],
+        "field": 30397,
+        "distance": 0.05,
+        "competingField": 30256,
+        "competingDistance": 0.036966158155714746,
+        "competingError": 0.013033841844285257
+      }
+    ],
+    "stockWidth": 0.14,
+    "profileWidth": 0.040000000000000015,
+    "earlier": {
+      "state": 1679,
+      "body": 2,
+      "atom": 101,
+      "owner": 55
+    },
+    "later": {
+      "state": 1773,
+      "body": 2,
+      "atom": 102,
+      "owner": 70
+    },
+    "earlierLine": 62,
+    "sourceLineError": 0,
+    "oppositeMatrixError": 0.12569805089976524,
+    "thickness": 0.002000000000000105,
+    "tipFace": 308,
+    "tipHeightError": 0,
+    "tipWidthError": 6.938893903907228e-18,
+    "tipThicknessError": 9.974659986866641e-17,
+    "heightError": 1.1102230246251565e-16,
+    "uncorrectedHeight": 0.001999999999999995,
+    "bend": [
+      {
+        "face": 218,
+        "trimVertices": 4,
+        "profileExtentError": 2.0816681711721685e-17,
+        "noInsetControl": 0.050000000000000024
+      },
+      {
+        "face": 214,
+        "trimVertices": 4,
+        "profileExtentError": 3.469446951953614e-17,
+        "noInsetControl": 0.05000000000000004
+      }
+    ]
+  }
+]
