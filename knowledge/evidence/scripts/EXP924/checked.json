@@ -1,0 +1,439 @@
+{
+  "file": "0739c559259803a1fcaa83be72e5af51e634eb228517e153e2df73b5eb48c61b",
+  "stream": 7,
+  "owner": 651,
+  "state": 13861,
+  "prior": 13909,
+  "cases": [
+    {
+      "oldVertex": 1080,
+      "beforeLines": [
+        480,
+        1052
+      ],
+      "predictedPair": [
+        1546,
+        1451
+      ],
+      "maximumEndpointError": 3.2833966848770143e-17,
+      "trim": 1549,
+      "orthogonality": 4.390469989817561e-15,
+      "trimsOf": [
+        1603,
+        1
+      ],
+      "priorAlternatives": [
+        1,
+        1
+      ],
+      "wrongRadius": 0,
+      "arc": {
+        "type": "intersection",
+        "supports": [
+          "bspline",
+          "plane"
+        ],
+        "predictorSupportMax": [
+          1.4409695421113136e-17,
+          0
+        ]
+      },
+      "name": "D0",
+      "valueAt": 109035,
+      "centreOffsets": [
+        109064,
+        109088
+      ],
+      "repeatOffsets": [
+        109312,
+        109546,
+        109570
+      ],
+      "word48PlusAt": 109015,
+      "ordinal": 48
+    },
+    {
+      "oldVertex": 1203,
+      "beforeLines": [
+        1209
+      ],
+      "predictedPair": [
+        1470,
+        1454
+      ],
+      "maximumEndpointError": 3.227937720230791e-17,
+      "trim": 1636,
+      "orthogonality": 1.9513199954744792e-15,
+      "trimsOf": [
+        1607,
+        1603
+      ],
+      "priorAlternatives": [
+        1,
+        0
+      ],
+      "wrongRadius": 0,
+      "arc": {
+        "type": "bspline",
+        "samples": 7,
+        "maxMetres": 3.469446951953614e-18,
+        "centreError": null,
+        "radiusBits": null
+      },
+      "name": "D01",
+      "valueAt": 110753,
+      "centreOffsets": [
+        110782,
+        110806
+      ],
+      "repeatOffsets": [
+        110958,
+        111192,
+        111216
+      ],
+      "word48PlusAt": 110733,
+      "ordinal": 49
+    },
+    {
+      "oldVertex": 1305,
+      "beforeLines": [
+        1317
+      ],
+      "predictedPair": [
+        1559,
+        1484
+      ],
+      "maximumEndpointError": 2.168404344971009e-19,
+      "trim": 1627,
+      "orthogonality": 1.4228374967001375e-16,
+      "trimsOf": [
+        1601,
+        1599
+      ],
+      "priorAlternatives": [
+        0,
+        0
+      ],
+      "wrongRadius": 0,
+      "arc": {
+        "type": "bspline",
+        "samples": 7,
+        "maxMetres": 7.047314121155779e-18,
+        "centreError": null,
+        "radiusBits": null
+      },
+      "name": "D02",
+      "valueAt": 112360,
+      "centreOffsets": [
+        112389,
+        112413
+      ],
+      "repeatOffsets": [
+        112637,
+        112871,
+        112895
+      ],
+      "word48PlusAt": 112340,
+      "ordinal": 50
+    },
+    {
+      "oldVertex": 1308,
+      "beforeLines": [
+        1322
+      ],
+      "predictedPair": [
+        1503,
+        1481
+      ],
+      "maximumEndpointError": 3.705370968959021e-18,
+      "trim": 1624,
+      "orthogonality": 1.4228374966999301e-16,
+      "trimsOf": [
+        1599,
+        1597
+      ],
+      "priorAlternatives": [
+        0,
+        0
+      ],
+      "wrongRadius": 0,
+      "arc": {
+        "type": "circle",
+        "samples": 7,
+        "maxMetres": 1.1926223897340549e-18,
+        "centreError": 6.938893903907228e-18,
+        "radiusBits": true
+      },
+      "name": "D03",
+      "valueAt": 114035,
+      "centreOffsets": [
+        114064,
+        114088
+      ],
+      "repeatOffsets": [
+        114312,
+        114546,
+        114570
+      ],
+      "word48PlusAt": 114015,
+      "ordinal": 51
+    },
+    {
+      "oldVertex": 1082,
+      "beforeLines": [
+        1298,
+        1011
+      ],
+      "predictedPair": [
+        1514,
+        1538
+      ],
+      "maximumEndpointError": 2.6251129656189237e-17,
+      "trim": 1554,
+      "orthogonality": 1.9513199954744718e-15,
+      "trimsOf": [
+        1591,
+        1
+      ],
+      "priorAlternatives": [
+        1,
+        1
+      ],
+      "wrongRadius": 0,
+      "arc": {
+        "type": "intersection",
+        "supports": [
+          "bspline",
+          "plane"
+        ],
+        "predictorSupportMax": [
+          2.862293735361732e-17,
+          0
+        ]
+      },
+      "name": "D04",
+      "valueAt": 115710,
+      "centreOffsets": [
+        115739,
+        115763
+      ],
+      "repeatOffsets": [
+        115987,
+        116221,
+        116245
+      ],
+      "word48PlusAt": 115690,
+      "ordinal": 52
+    },
+    {
+      "oldVertex": 1160,
+      "beforeLines": [
+        1166
+      ],
+      "predictedPair": [
+        1530,
+        1517
+      ],
+      "maximumEndpointError": 2.4532694666933986e-17,
+      "trim": 1615,
+      "orthogonality": 9.756599977372483e-16,
+      "trimsOf": [
+        1593,
+        1591
+      ],
+      "priorAlternatives": [
+        1,
+        0
+      ],
+      "wrongRadius": 0,
+      "arc": {
+        "type": "bspline",
+        "samples": 7,
+        "maxMetres": 2.6454533008646308e-17,
+        "centreError": null,
+        "radiusBits": null
+      },
+      "name": "D05",
+      "valueAt": 117393,
+      "centreOffsets": [
+        117422,
+        117446
+      ],
+      "repeatOffsets": [
+        117670,
+        117904,
+        117928
+      ],
+      "word48PlusAt": 117373,
+      "ordinal": 53
+    },
+    {
+      "oldVertex": 1294,
+      "beforeLines": [
+        1300
+      ],
+      "predictedPair": [
+        1506,
+        1492
+      ],
+      "maximumEndpointError": 2.168404344971009e-19,
+      "trim": 1621,
+      "orthogonality": 1.4228374967001375e-16,
+      "trimsOf": [
+        1597,
+        1595
+      ],
+      "priorAlternatives": [
+        0,
+        0
+      ],
+      "wrongRadius": 0,
+      "arc": {
+        "type": "bspline",
+        "samples": 7,
+        "maxMetres": 5.095750210681871e-18,
+        "centreError": null,
+        "radiusBits": null
+      },
+      "name": "D06",
+      "valueAt": 119072,
+      "centreOffsets": [
+        119101,
+        119125
+      ],
+      "repeatOffsets": [
+        119349,
+        119583,
+        119607
+      ],
+      "word48PlusAt": 119052,
+      "ordinal": 54
+    },
+    {
+      "oldVertex": 1185,
+      "beforeLines": [
+        1193
+      ],
+      "predictedPair": [
+        1478,
+        1521
+      ],
+      "maximumEndpointError": 3.496446946337351e-18,
+      "trim": 1618,
+      "orthogonality": 0,
+      "trimsOf": [
+        1595,
+        1593
+      ],
+      "priorAlternatives": [
+        1,
+        0
+      ],
+      "wrongRadius": 0,
+      "arc": {
+        "type": "circle",
+        "samples": 7,
+        "maxMetres": 1.734723475976807e-18,
+        "centreError": 4.336808689942018e-19,
+        "radiusBits": true
+      },
+      "name": "D07",
+      "valueAt": 120747,
+      "centreOffsets": [
+        120776,
+        120800
+      ],
+      "repeatOffsets": [
+        121024,
+        121258,
+        121282
+      ],
+      "word48PlusAt": 120727,
+      "ordinal": 55
+    },
+    {
+      "oldVertex": 1179,
+      "beforeLines": [
+        1188
+      ],
+      "predictedPair": [
+        1467,
+        1458
+      ],
+      "maximumEndpointError": 6.952433221959954e-18,
+      "trim": 1638,
+      "orthogonality": 1.9513199954744792e-15,
+      "trimsOf": [
+        1607,
+        1605
+      ],
+      "priorAlternatives": [
+        1,
+        0
+      ],
+      "wrongRadius": 0,
+      "arc": {
+        "type": "bspline",
+        "samples": 7,
+        "maxMetres": 4.553649124439119e-18,
+        "centreError": null,
+        "radiusBits": null
+      },
+      "name": "D08",
+      "valueAt": 122422,
+      "centreOffsets": [
+        122451,
+        122475
+      ],
+      "repeatOffsets": [
+        122699,
+        122933,
+        122957
+      ],
+      "word48PlusAt": 122402,
+      "ordinal": 56
+    },
+    {
+      "oldVertex": 1327,
+      "beforeLines": [
+        1333
+      ],
+      "predictedPair": [
+        1448,
+        1488
+      ],
+      "maximumEndpointError": 1.3010426069826053e-18,
+      "trim": 1633,
+      "orthogonality": 1.4228374967001375e-16,
+      "trimsOf": [
+        1605,
+        1601
+      ],
+      "priorAlternatives": [
+        0,
+        0
+      ],
+      "wrongRadius": 0,
+      "arc": {
+        "type": "circle",
+        "samples": 7,
+        "maxMetres": 1.1926223897340549e-18,
+        "centreError": 0,
+        "radiusBits": true
+      },
+      "name": "D09",
+      "valueAt": 124097,
+      "centreOffsets": [
+        124126,
+        124150
+      ],
+      "repeatOffsets": [
+        124374,
+        124608,
+        124632
+      ],
+      "word48PlusAt": 124077,
+      "ordinal": 57
+    }
+  ]
+}
