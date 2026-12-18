@@ -1,0 +1,541 @@
+[
+  {
+    "file": "4803f393c2928c7ea77815e6bda2b3feb954190fb1f4b2448858d1b890ce6101",
+    "stream": 9,
+    "owner": 1748,
+    "featureAt": 478201,
+    "distanceAt": 480109,
+    "distance": 0.0002,
+    "placementAt": 480265,
+    "sourceAtom": 132,
+    "sourceOwner": 527,
+    "count": 1,
+    "selectionStart": 479123,
+    "atomRows": [
+      479123
+    ],
+    "ownerRows": [],
+    "fields": [
+      [
+        479110,
+        479112,
+        "selectionCount"
+      ],
+      [
+        480109,
+        480117,
+        "distanceMetres"
+      ],
+      [
+        480265,
+        480337,
+        "rotation"
+      ],
+      [
+        480337,
+        480361,
+        "translationMetres"
+      ],
+      [
+        480361,
+        480369,
+        "unitScale"
+      ],
+      [
+        479123,
+        479131,
+        "pairedSourceBodyAtoms"
+      ]
+    ],
+    "body": 16092,
+    "section": 0,
+    "prior": 42595,
+    "later": 42599,
+    "atom": 205,
+    "primary": 397,
+    "sourceError": 1.3877787807814457e-17,
+    "planeError": 9.18861341181465e-18,
+    "moved": 4,
+    "fixed": 20,
+    "retiredVertices": [],
+    "createdVertices": [],
+    "stationaryReplacements": [],
+    "planes": [
+      397
+    ],
+    "vertices": [
+      {
+        "id": 382,
+        "error": 3.469446951953614e-18,
+        "plus1um": 9.999999999964024e-7
+      },
+      {
+        "id": 460,
+        "error": 1.2509268882771005e-17,
+        "plus1um": 0.000001000000000011028
+      },
+      {
+        "id": 458,
+        "error": 1.1107649934270853e-17,
+        "plus1um": 0.0000010000000000099475
+      },
+      {
+        "id": 459,
+        "error": 9.813077866773595e-18,
+        "plus1um": 0.000001000000000008867
+      }
+    ]
+  },
+  {
+    "file": "4803f393c2928c7ea77815e6bda2b3feb954190fb1f4b2448858d1b890ce6101",
+    "stream": 9,
+    "owner": 324,
+    "featureAt": 667423,
+    "distanceAt": 671557,
+    "distance": 0.002,
+    "placementAt": 671713,
+    "sourceAtom": 116,
+    "sourceOwner": 319,
+    "count": 8,
+    "selectionStart": 668619,
+    "atomRows": [
+      668619,
+      668899,
+      669179,
+      669459,
+      669739,
+      670019,
+      670299,
+      670579
+    ],
+    "ownerRows": [
+      668768,
+      669048,
+      669328,
+      669608,
+      669888,
+      670168,
+      670448,
+      670728
+    ],
+    "fields": [
+      [
+        668606,
+        668608,
+        "selectionCount"
+      ],
+      [
+        671557,
+        671565,
+        "distanceMetres"
+      ],
+      [
+        671713,
+        671785,
+        "rotation"
+      ],
+      [
+        671785,
+        671809,
+        "translationMetres"
+      ],
+      [
+        671809,
+        671817,
+        "unitScale"
+      ],
+      [
+        668619,
+        668627,
+        "pairedSourceBodyAtoms"
+      ],
+      [
+        668899,
+        668907,
+        "pairedSourceBodyAtoms"
+      ],
+      [
+        669179,
+        669187,
+        "pairedSourceBodyAtoms"
+      ],
+      [
+        669459,
+        669467,
+        "pairedSourceBodyAtoms"
+      ],
+      [
+        669739,
+        669747,
+        "pairedSourceBodyAtoms"
+      ],
+      [
+        670019,
+        670027,
+        "pairedSourceBodyAtoms"
+      ],
+      [
+        670299,
+        670307,
+        "pairedSourceBodyAtoms"
+      ],
+      [
+        670579,
+        670587,
+        "pairedSourceBodyAtoms"
+      ],
+      [
+        668768,
+        668772,
+        "earlierOwnerReference"
+      ],
+      [
+        669048,
+        669052,
+        "earlierOwnerReference"
+      ],
+      [
+        669328,
+        669332,
+        "earlierOwnerReference"
+      ],
+      [
+        669608,
+        669612,
+        "earlierOwnerReference"
+      ],
+      [
+        669888,
+        669892,
+        "earlierOwnerReference"
+      ],
+      [
+        670168,
+        670172,
+        "earlierOwnerReference"
+      ],
+      [
+        670448,
+        670452,
+        "earlierOwnerReference"
+      ],
+      [
+        670728,
+        670732,
+        "earlierOwnerReference"
+      ]
+    ],
+    "body": 17351,
+    "section": 0,
+    "prior": 42695,
+    "later": 42793,
+    "atom": 117,
+    "primary": 5624,
+    "sourceError": 0,
+    "planeError": 1.734723475976807e-18,
+    "moved": 16,
+    "fixed": 33,
+    "retiredVertices": [
+      6753,
+      6752,
+      6755,
+      6754,
+      6756,
+      6758,
+      6757
+    ],
+    "createdVertices": [
+      6815,
+      6814,
+      6817,
+      6816,
+      6818,
+      6820,
+      6819
+    ],
+    "stationaryReplacements": [
+      {
+        "retired": 6753,
+        "replacement": 6815,
+        "persistentEdges": [
+          997,
+          1008,
+          1092
+        ],
+        "positionError": 0
+      },
+      {
+        "retired": 6752,
+        "replacement": 6814,
+        "persistentEdges": [
+          1015,
+          1026,
+          1035
+        ],
+        "positionError": 0
+      },
+      {
+        "retired": 6755,
+        "replacement": 6817,
+        "persistentEdges": [
+          991,
+          1008,
+          1026
+        ],
+        "positionError": 0
+      },
+      {
+        "retired": 6754,
+        "replacement": 6816,
+        "persistentEdges": [
+          997,
+          1002,
+          1080
+        ],
+        "positionError": 0
+      },
+      {
+        "retired": 6756,
+        "replacement": 6818,
+        "persistentEdges": [
+          991,
+          1002,
+          1020
+        ],
+        "positionError": 0
+      },
+      {
+        "retired": 6758,
+        "replacement": 6820,
+        "persistentEdges": [
+          905,
+          1042,
+          5677
+        ],
+        "positionError": 0
+      },
+      {
+        "retired": 6757,
+        "replacement": 6819,
+        "persistentEdges": [
+          893,
+          1105,
+          1132
+        ],
+        "positionError": 0
+      }
+    ],
+    "signedOutwardStep": 0.002,
+    "planes": [
+      {
+        "id": 5654,
+        "shift": 0.0020000000000000018,
+        "error": 1.734723475976807e-18
+      },
+      {
+        "id": 5640,
+        "shift": 0.0020000000000000018,
+        "error": 1.734723475976807e-18
+      },
+      {
+        "id": 5624,
+        "shift": 0.0020000000000000018,
+        "error": 1.734723475976807e-18
+      },
+      {
+        "id": 5608,
+        "shift": 0.0020000000000000018,
+        "error": 1.734723475976807e-18
+      }
+    ],
+    "cylinders": [
+      {
+        "id": 5649,
+        "earlierRadius": 0.008999999999999996,
+        "laterRadius": 0.006999999999999996,
+        "axisError": 0,
+        "radiusError": 0
+      },
+      {
+        "id": 5632,
+        "earlierRadius": 0.008999999999999996,
+        "laterRadius": 0.006999999999999996,
+        "axisError": 0,
+        "radiusError": 0
+      },
+      {
+        "id": 5616,
+        "earlierRadius": 0.008999999999999985,
+        "laterRadius": 0.006999999999999985,
+        "axisError": 0,
+        "radiusError": 0
+      },
+      {
+        "id": 5600,
+        "earlierRadius": 0.008999999999999994,
+        "laterRadius": 0.006999999999999994,
+        "axisError": 0,
+        "radiusError": 0
+      }
+    ],
+    "caps": [
+      [
+        6026,
+        [
+          5654,
+          5649,
+          5640,
+          5632,
+          5624,
+          5616,
+          5608,
+          5600
+        ]
+      ],
+      [
+        1,
+        [
+          5649,
+          5654,
+          5600,
+          5608,
+          5616,
+          5624,
+          5632,
+          5640
+        ]
+      ]
+    ],
+    "vertices": [
+      {
+        "id": 5897,
+        "cap": 6026,
+        "plane": 5654,
+        "cylinder": 5600,
+        "error": 0,
+        "plus1um": 0.000001000000000001
+      },
+      {
+        "id": 5924,
+        "cap": 6026,
+        "plane": 5654,
+        "cylinder": 5649,
+        "error": 0,
+        "plus1um": 0.000001000000000001
+      },
+      {
+        "id": 5925,
+        "cap": 6026,
+        "plane": 5640,
+        "cylinder": 5649,
+        "error": 0,
+        "plus1um": 0.000001000000000001
+      },
+      {
+        "id": 5926,
+        "cap": 6026,
+        "plane": 5640,
+        "cylinder": 5632,
+        "error": 0,
+        "plus1um": 0.000001000000000001
+      },
+      {
+        "id": 5927,
+        "cap": 6026,
+        "plane": 5624,
+        "cylinder": 5632,
+        "error": 0,
+        "plus1um": 0.000001000000000001
+      },
+      {
+        "id": 5928,
+        "cap": 6026,
+        "plane": 5624,
+        "cylinder": 5616,
+        "error": 3.469446951953614e-18,
+        "plus1um": 0.000001000000000001
+      },
+      {
+        "id": 5929,
+        "cap": 6026,
+        "plane": 5608,
+        "cylinder": 5616,
+        "error": 0,
+        "plus1um": 0.000001000000000001
+      },
+      {
+        "id": 5591,
+        "cap": 6026,
+        "plane": 5608,
+        "cylinder": 5600,
+        "error": 0,
+        "plus1um": 0.000001000000000001
+      },
+      {
+        "id": 1382,
+        "cap": 1,
+        "plane": 5654,
+        "cylinder": 5649,
+        "error": 0,
+        "plus1um": 0.000001000000000001
+      },
+      {
+        "id": 1383,
+        "cap": 1,
+        "plane": 5640,
+        "cylinder": 5649,
+        "error": 0,
+        "plus1um": 0.000001000000000001
+      },
+      {
+        "id": 1389,
+        "cap": 1,
+        "plane": 5654,
+        "cylinder": 5600,
+        "error": 0,
+        "plus1um": 0.000001000000000001
+      },
+      {
+        "id": 1299,
+        "cap": 1,
+        "plane": 5608,
+        "cylinder": 5600,
+        "error": 0,
+        "plus1um": 0.000001000000000001
+      },
+      {
+        "id": 1387,
+        "cap": 1,
+        "plane": 5608,
+        "cylinder": 5616,
+        "error": 6.938893903907228e-18,
+        "plus1um": 0.000001000000000007939
+      },
+      {
+        "id": 1386,
+        "cap": 1,
+        "plane": 5624,
+        "cylinder": 5616,
+        "error": 3.469446951953614e-18,
+        "plus1um": 0.000001000000000001
+      },
+      {
+        "id": 1385,
+        "cap": 1,
+        "plane": 5624,
+        "cylinder": 5632,
+        "error": 0,
+        "plus1um": 0.000001000000000001
+      },
+      {
+        "id": 1384,
+        "cap": 1,
+        "plane": 5640,
+        "cylinder": 5632,
+        "error": 0,
+        "plus1um": 0.000001000000000001
+      }
+    ],
+    "otherChangedVertices": 0
+  }
+]
