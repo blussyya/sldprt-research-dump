@@ -1,0 +1,732 @@
+{
+  "file": "2f1219832c5082e99bb06ea5180191972b2d8dcbf0d3fc8e3e22d580fde7d78d",
+  "stream": 9,
+  "owner": 755,
+  "bodyAtom": 162,
+  "edgeList": 470482,
+  "vertexList": 471125,
+  "state": "final",
+  "prior": 6430,
+  "nativeCompanionHits": [
+    false,
+    false
+  ],
+  "tags": [
+    [
+      33239,
+      [
+        83
+      ]
+    ],
+    [
+      33082,
+      [
+        40
+      ]
+    ],
+    [
+      34054,
+      [
+        72
+      ]
+    ]
+  ],
+  "vertices": [
+    {
+      "name": "D0",
+      "valueAt": 471845,
+      "centreAt": 471876,
+      "body": 472910,
+      "atom": 0,
+      "companion": 0,
+      "prefix": 472992,
+      "savedWord": 0,
+      "fields": [
+        {
+          "tag": 33239,
+          "scopeWord": 20939068,
+          "source": 706,
+          "stamp": 1736540731,
+          "role": 6,
+          "start": 473030,
+          "end": 473058
+        },
+        {
+          "tag": 33082,
+          "scopeWord": 20939068,
+          "source": 40,
+          "stamp": 1736093805,
+          "role": 1,
+          "start": 473058,
+          "end": 473082
+        },
+        {
+          "tag": 34054,
+          "scopeWord": 20939068,
+          "source": 742,
+          "stamp": 1736541192,
+          "role": 3,
+          "start": 473082,
+          "end": 473102
+        }
+      ],
+      "nameEnd": 473102,
+      "zero": false,
+      "selected": {
+        "vertex": 4957,
+        "faces": [
+          [
+            2298,
+            83
+          ],
+          [
+            2035,
+            40
+          ],
+          [
+            5137,
+            72
+          ]
+        ]
+      },
+      "roleFree": [
+        2265,
+        2265,
+        2153,
+        2153,
+        4957,
+        4954
+      ],
+      "coordinatesError": 0.0027451822407938233,
+      "retained": [],
+      "retainedPositionError": [],
+      "shifted": []
+    },
+    {
+      "name": "D01",
+      "valueAt": 473856,
+      "centreAt": 473887,
+      "body": 474921,
+      "atom": 0,
+      "companion": 0,
+      "prefix": 475003,
+      "savedWord": 0,
+      "fields": [
+        {
+          "tag": 33239,
+          "scopeWord": 20939068,
+          "source": 706,
+          "stamp": 1736540731,
+          "role": 6,
+          "start": 475041,
+          "end": 475069
+        },
+        {
+          "tag": 33239,
+          "scopeWord": 20939068,
+          "source": 706,
+          "stamp": 1736540731,
+          "role": 7,
+          "start": 475069,
+          "end": 475097
+        },
+        {
+          "tag": 33082,
+          "scopeWord": 20939068,
+          "source": 40,
+          "stamp": 1736093805,
+          "role": 1,
+          "start": 475097,
+          "end": 475121
+        }
+      ],
+      "nameEnd": 475121,
+      "zero": true,
+      "selected": {
+        "vertex": 2284,
+        "faces": [
+          [
+            2298,
+            83
+          ],
+          [
+            2290,
+            83
+          ],
+          [
+            2035,
+            40
+          ]
+        ]
+      },
+      "roleFree": [
+        2284,
+        2284,
+        2132,
+        2132
+      ],
+      "coordinatesError": 3.469446951953614e-18,
+      "retained": [
+        2284
+      ],
+      "retainedPositionError": [
+        3.469446951953614e-18
+      ],
+      "shifted": []
+    },
+    {
+      "name": "D02",
+      "valueAt": 475875,
+      "centreAt": 475906,
+      "body": 476940,
+      "atom": 0,
+      "companion": 0,
+      "prefix": 477022,
+      "savedWord": 0,
+      "fields": [
+        {
+          "tag": 33082,
+          "scopeWord": 20939068,
+          "source": 40,
+          "stamp": 1736093805,
+          "role": 1,
+          "start": 477060,
+          "end": 477084
+        },
+        {
+          "tag": 33239,
+          "scopeWord": 20939068,
+          "source": 706,
+          "stamp": 1736540731,
+          "role": 4,
+          "start": 477084,
+          "end": 477112
+        },
+        {
+          "tag": 33239,
+          "scopeWord": 20939068,
+          "source": 706,
+          "stamp": 1736540731,
+          "role": 3,
+          "start": 477112,
+          "end": 477140
+        }
+      ],
+      "nameEnd": 477140,
+      "zero": true,
+      "selected": {
+        "vertex": 2132,
+        "faces": [
+          [
+            2035,
+            40
+          ],
+          [
+            2157,
+            83
+          ],
+          [
+            2165,
+            83
+          ]
+        ]
+      },
+      "roleFree": [
+        2284,
+        2284,
+        2132,
+        2132
+      ],
+      "coordinatesError": 3.878959614448864e-18,
+      "retained": [
+        2132
+      ],
+      "retainedPositionError": [
+        3.878959614448864e-18
+      ],
+      "shifted": []
+    },
+    {
+      "name": "D03",
+      "valueAt": 477894,
+      "centreAt": 477925,
+      "body": 478959,
+      "atom": 0,
+      "companion": 0,
+      "prefix": 479041,
+      "savedWord": 0,
+      "fields": [
+        {
+          "tag": 34054,
+          "scopeWord": 20939068,
+          "source": 742,
+          "stamp": 1736541192,
+          "role": 3,
+          "start": 479079,
+          "end": 479099
+        },
+        {
+          "tag": 33082,
+          "scopeWord": 20939068,
+          "source": 40,
+          "stamp": 1736093805,
+          "role": 1,
+          "start": 479099,
+          "end": 479123
+        },
+        {
+          "tag": 33239,
+          "scopeWord": 20939068,
+          "source": 706,
+          "stamp": 1736540731,
+          "role": 3,
+          "start": 479123,
+          "end": 479151
+        }
+      ],
+      "nameEnd": 479151,
+      "zero": false,
+      "selected": {
+        "vertex": 4954,
+        "faces": [
+          [
+            5137,
+            72
+          ],
+          [
+            2035,
+            40
+          ],
+          [
+            2165,
+            83
+          ]
+        ]
+      },
+      "roleFree": [
+        2265,
+        2265,
+        2153,
+        2153,
+        4957,
+        4954
+      ],
+      "coordinatesError": 0.002745182240793826,
+      "retained": [],
+      "retainedPositionError": [],
+      "shifted": []
+    }
+  ],
+  "edges": [
+    {
+      "record": 470486,
+      "body": 470503,
+      "atom": 162,
+      "companion": 143,
+      "prefix": 470589,
+      "fields": [
+        {
+          "tag": 33082,
+          "scopeWord": 20939068,
+          "source": 40,
+          "stamp": 1736093805,
+          "role": 1,
+          "start": 470627,
+          "end": 470651
+        },
+        {
+          "tag": 33239,
+          "scopeWord": 20939068,
+          "source": 706,
+          "stamp": 1736540731,
+          "role": 6,
+          "start": 470651,
+          "end": 470679
+        },
+        {
+          "tag": 34054,
+          "scopeWord": 20939068,
+          "source": 742,
+          "stamp": 1736541192,
+          "role": 3,
+          "start": 470679,
+          "end": 470699
+        },
+        {
+          "tag": 33239,
+          "scopeWord": 20939068,
+          "source": 706,
+          "stamp": 1736540731,
+          "role": 7,
+          "start": 470699,
+          "end": 470727
+        }
+      ],
+      "savedWord": 113924,
+      "end": 470813,
+      "selected": {
+        "edge": 4958,
+        "curve": "intersection",
+        "vertices": [
+          4957,
+          2284
+        ],
+        "faces": [
+          [
+            2035,
+            40
+          ],
+          [
+            2298,
+            83
+          ],
+          [
+            5137,
+            72
+          ],
+          [
+            2290,
+            83
+          ]
+        ]
+      },
+      "roleFree": [
+        [
+          2248,
+          2265,
+          2284
+        ],
+        [
+          2086,
+          4954,
+          2132
+        ],
+        [
+          4958,
+          4957,
+          2284
+        ],
+        [
+          2115,
+          2153,
+          2132
+        ]
+      ],
+      "shifted": []
+    },
+    {
+      "record": 470813,
+      "body": 470815,
+      "atom": 162,
+      "companion": 143,
+      "prefix": 470901,
+      "fields": [
+        {
+          "tag": 33082,
+          "scopeWord": 20939068,
+          "source": 40,
+          "stamp": 1736093805,
+          "role": 1,
+          "start": 470939,
+          "end": 470963
+        },
+        {
+          "tag": 33239,
+          "scopeWord": 20939068,
+          "source": 706,
+          "stamp": 1736540731,
+          "role": 3,
+          "start": 470963,
+          "end": 470991
+        },
+        {
+          "tag": 33239,
+          "scopeWord": 20939068,
+          "source": 706,
+          "stamp": 1736540731,
+          "role": 4,
+          "start": 470991,
+          "end": 471019
+        },
+        {
+          "tag": 34054,
+          "scopeWord": 20939068,
+          "source": 742,
+          "stamp": 1736541192,
+          "role": 3,
+          "start": 471019,
+          "end": 471039
+        }
+      ],
+      "savedWord": 98460,
+      "end": 471125,
+      "selected": {
+        "edge": 2086,
+        "curve": "intersection",
+        "vertices": [
+          2132,
+          4954
+        ],
+        "faces": [
+          [
+            2035,
+            40
+          ],
+          [
+            2165,
+            83
+          ],
+          [
+            2157,
+            83
+          ],
+          [
+            5137,
+            72
+          ]
+        ]
+      },
+      "roleFree": [
+        [
+          2248,
+          2284,
+          2265
+        ],
+        [
+          2086,
+          2132,
+          4954
+        ],
+        [
+          4958,
+          2284,
+          4957
+        ],
+        [
+          2115,
+          2132,
+          2153
+        ]
+      ],
+      "shifted": []
+    }
+  ],
+  "observed": [
+    {
+      "name": "D0",
+      "zero": false,
+      "sideDistance": [
+        [
+          2298,
+          "swept",
+          null
+        ],
+        [
+          2035,
+          "plane",
+          0.0019999999999999966
+        ],
+        [
+          5137,
+          "cylinder",
+          -0.0019999999999999983
+        ]
+      ],
+      "after": [],
+      "nativeCylinders": [
+        {
+          "id": 6248,
+          "axisDistance": 0.042990820743637186,
+          "inAxialInterval": false,
+          "toFirst": 0.014878793269072717,
+          "toLast": 0.018629822965692766
+        },
+        {
+          "id": 6327,
+          "axisDistance": 0.005138849101248337,
+          "inAxialInterval": false,
+          "toFirst": 0.014878793269072725,
+          "toLast": 0.018629822965692783
+        }
+      ]
+    },
+    {
+      "name": "D01",
+      "zero": true,
+      "sideDistance": [
+        [
+          2298,
+          "swept",
+          null
+        ],
+        [
+          2290,
+          "swept",
+          null
+        ],
+        [
+          2035,
+          "plane",
+          0
+        ]
+      ],
+      "after": [
+        {
+          "face": 6319,
+          "type": "bspline",
+          "du": 2,
+          "dv": 3,
+          "nu": 3,
+          "nv": 16,
+          "endErrors": [
+            0.02233386693028469,
+            0.021487263519193504,
+            0.02233386693028469,
+            3.469446951953614e-18
+          ],
+          "loops": [
+            3
+          ]
+        }
+      ],
+      "nativeCylinders": []
+    },
+    {
+      "name": "D02",
+      "zero": true,
+      "sideDistance": [
+        [
+          2035,
+          "plane",
+          0
+        ],
+        [
+          2157,
+          "swept",
+          null
+        ],
+        [
+          2165,
+          "swept",
+          null
+        ]
+      ],
+      "after": [
+        {
+          "face": 6240,
+          "type": "bspline",
+          "du": 2,
+          "dv": 3,
+          "nu": 3,
+          "nv": 24,
+          "endErrors": [
+            0.022333866930284694,
+            0.021487263519193507,
+            5.204170427930421e-18,
+            0.022333866930284694
+          ],
+          "loops": [
+            3
+          ]
+        }
+      ],
+      "nativeCylinders": []
+    },
+    {
+      "name": "D03",
+      "zero": false,
+      "sideDistance": [
+        [
+          5137,
+          "cylinder",
+          -0.0019999999999999983
+        ],
+        [
+          2035,
+          "plane",
+          0.0019999999999999966
+        ],
+        [
+          2165,
+          "swept",
+          null
+        ]
+      ],
+      "after": [],
+      "nativeCylinders": [
+        {
+          "id": 6248,
+          "axisDistance": 0.005138849101248336,
+          "inAxialInterval": false,
+          "toFirst": 0.01487879326907273,
+          "toLast": 0.01862982296569278
+        },
+        {
+          "id": 6327,
+          "axisDistance": 0.04299082074363719,
+          "inAxialInterval": false,
+          "toFirst": 0.014878793269072725,
+          "toLast": 0.018629822965692783
+        }
+      ]
+    }
+  ],
+  "oldSupport": [
+    [
+      4958,
+      [
+        "plane",
+        "swept"
+      ]
+    ],
+    [
+      2086,
+      [
+        "plane",
+        "swept"
+      ]
+    ]
+  ],
+  "nativeNew": [
+    [
+      6321,
+      "blend"
+    ],
+    [
+      6242,
+      "blend"
+    ],
+    [
+      6240,
+      "bspline"
+    ],
+    [
+      6323,
+      "blend"
+    ],
+    [
+      6325,
+      "blend"
+    ],
+    [
+      6244,
+      "blend"
+    ],
+    [
+      6246,
+      "blend"
+    ],
+    [
+      6248,
+      "cylinder"
+    ],
+    [
+      6319,
+      "bspline"
+    ],
+    [
+      6327,
+      "cylinder"
+    ]
+  ]
+}
