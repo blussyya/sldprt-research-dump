@@ -18,9 +18,10 @@ resolves the same-document and same-configuration slots in 268 earlier copied li
 50 code-11000 parts. [EXP-756](evidence/2026-12-18_v0.5-EXP756.md) resolves 612
 more copied links in 115 code-9000 parts using the two strings from the earlier
 document header. [EXP-757](evidence/2026-12-18_v0.5-EXP757.md) resolves the last
-56 selected copied links. All 936 selected links in 173 parts now match the
-same document and configuration. The sketch number and native edge remain
-open; keep those meanings out of the atlas.
+56 selected copied links. All 936 selected links in 173 parts match the same
+document and configuration. [EXP-758](evidence/2026-12-18_v0.5-EXP758.md) verifies
+8,025 of 9,737 comparisons in 203 earlier parts, including those 936.
+The sketch number and native edge remain open; keep those meanings out of the atlas.
 
 [EXP-657](evidence/2026-12-17_v0.5-EXP657.md) retains the native delta values and array lengths. All 1,454 checked earlier states pass the graph checks across 166 files; 1,121 contain bodies. Six saved fillets revert to the same pre-fillet solid as existing STEP controls at 1 nm. Use the replay to check historical geometry before proposing links to indexed feature IDs. Those links, the full geometric check in other shapes, and the meaning of the pointer tags remain open. [EXP-658](evidence/2026-12-17_v0.5-EXP658.md) identifies the earlier native edge in eight indexed fillets and 21 independent native geometry checks. The archive edge tag still does not map directly to a native ID. [EXP-659](evidence/2026-12-17_v0.5-EXP659.md) replays typed values across all 1,277 indexed native delta sections, including depth-three forks. All 8,575 earlier states pass the pointer and graph checks; 5,777 have buildable bodies. Validate the native geometry independently before using these states to infer other feature owners. [EXP-660](evidence/2026-12-17_v0.5-EXP660.md) finds 33 independent-export matches for earlier states, all copies of one analytic shape, and no distinct earlier shape from a second Net file. The Net midpoint control checks which partial circle arc the saved sense selects. [EXP-663](evidence/2026-12-17_v0.5-EXP663.md) checks 20,431 wide intersection UV evaluations and 8,437 chart steps on replayed native states. [EXP-665](evidence/2026-12-17_v0.5-EXP665.md) finds 566 compact charts with one matching wide column set and 13 with parameter agreement but different UV presence. Compact charts with no wide copy and independent validation of populated blend UVs remain open. [EXP-664](evidence/2026-12-17_v0.5-EXP664.md) rules out an earlier saved state as the source of the four unmatched downstream ID tables. Their topology IDs remain unassigned.
 
