@@ -1,0 +1,70 @@
+{
+  "facets": {
+    "above24": 3,
+    "checkedFaces": 74,
+    "directScaleHits": [
+      0,
+      0,
+      0
+    ],
+    "distinctMetadataValues": [
+      1e-05
+    ],
+    "parts": 16
+  },
+  "independent": {
+    "archives": 76,
+    "counts": {
+      "LinkAsmFeatName": 76,
+      "MWActiveToolSet": 152,
+      "MWToolStation": 1028,
+      "NodeDisplayFeatTree": 76,
+      "NodeDisplayOperTree": 76,
+      "UseCWConfig": 76,
+      "decodedTexts": 56607,
+      "empty": 17657,
+      "locatedBytes": 1370330
+    },
+    "errors": {},
+    "files": 250,
+    "headerWidths": {
+      "12": 75,
+      "16": 1
+    },
+    "headersAgree": 76,
+    "nativeFaces": 5979,
+    "nativeNodes": 270129,
+    "rangeSHA256": "30297df9d6438a2181ce81fd4b45adc30025402c36e540ea2c78aec96f6a5b00",
+    "sameWithoutMachineMetadata": 76,
+    "sameWithoutPair": 76,
+    "wrongWidthAgrees": 0
+  },
+  "original": {
+    "archives": 48,
+    "counts": {
+      "LinkAsmFeatName": 48,
+      "MWActiveToolSet": 96,
+      "MWToolStation": 698,
+      "NodeDisplayFeatTree": 48,
+      "NodeDisplayOperTree": 48,
+      "NodeDisplayToolTree": 8,
+      "UseCWConfig": 48,
+      "decodedTexts": 36536,
+      "empty": 9708,
+      "locatedBytes": 928964
+    },
+    "errors": {},
+    "files": 217,
+    "headerWidths": {
+      "12": 2,
+      "16": 46
+    },
+    "headersAgree": 48,
+    "nativeFaces": 7289,
+    "nativeNodes": 245381,
+    "rangeSHA256": "ad3e971e630f58703865be84de51443e5b9781751929456ad2fb461af539fa4a",
+    "sameWithoutMachineMetadata": 48,
+    "sameWithoutPair": 48,
+    "wrongWidthAgrees": 0
+  }
+}
