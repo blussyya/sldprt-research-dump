@@ -1,0 +1,705 @@
+{
+  "file": "0739c559259803a1fcaa83be72e5af51e634eb228517e153e2df73b5eb48c61b",
+  "stream": 7,
+  "feature": 651,
+  "bodyAtom": 105,
+  "state": 13909,
+  "cases": [
+    {
+      "name": "D0",
+      "valueAt": 109035,
+      "wrapper": [
+        110048,
+        110048,
+        110094,
+        110113
+      ],
+      "prefixEnd": 110151,
+      "consumed": 110231,
+      "bodyAtomAt": 110057,
+      "repeatedBodyWordAt": 110061,
+      "claims": [
+        {
+          "raw": 36181,
+          "kind": 40,
+          "owner": 69,
+          "stamp": 1472466231,
+          "slot": 1,
+          "start": 110151,
+          "end": 110175,
+          "doc": 66487284
+        },
+        {
+          "raw": 33797,
+          "kind": 83,
+          "owner": 95,
+          "stamp": 1472466688,
+          "slot": 1,
+          "start": 110175,
+          "end": 110203,
+          "doc": 66487284
+        },
+        {
+          "raw": 33797,
+          "kind": 83,
+          "owner": 127,
+          "stamp": 1472468476,
+          "slot": 23,
+          "start": 110203,
+          "end": 110231,
+          "doc": 66487284
+        }
+      ],
+      "prediction": {
+        "vertex": 1080,
+        "faces": [
+          1,
+          1016,
+          1088
+        ]
+      },
+      "controls": {
+        "changedSlots": [],
+        "withoutSlots": [
+          1082,
+          1080
+        ],
+        "changedStamps": 0,
+        "sameClaimsInResult": 0,
+        "previousStates": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "name": "D01",
+      "valueAt": 110753,
+      "wrapper": [
+        111674,
+        111676,
+        111722,
+        111724
+      ],
+      "prefixEnd": 111762,
+      "consumed": 111838,
+      "bodyAtomAt": 111685,
+      "repeatedBodyWordAt": 111689,
+      "claims": [
+        {
+          "raw": 33797,
+          "kind": 83,
+          "owner": 127,
+          "stamp": 1472468476,
+          "slot": 23,
+          "start": 111762,
+          "end": 111790,
+          "doc": 66487284
+        },
+        {
+          "raw": 33797,
+          "kind": 83,
+          "owner": 95,
+          "stamp": 1472466688,
+          "slot": 1,
+          "start": 111790,
+          "end": 111818,
+          "doc": 66487284
+        },
+        {
+          "raw": 33783,
+          "kind": 72,
+          "owner": 253,
+          "stamp": 1472473523,
+          "slot": 4,
+          "start": 111818,
+          "end": 111838,
+          "doc": 66487284
+        }
+      ],
+      "prediction": {
+        "vertex": 1203,
+        "faces": [
+          1088,
+          1016,
+          1254
+        ]
+      },
+      "controls": {
+        "changedSlots": [],
+        "withoutSlots": [
+          1203,
+          1160
+        ],
+        "changedStamps": 0,
+        "sameClaimsInResult": 0,
+        "previousStates": [
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "name": "D02",
+      "valueAt": 112360,
+      "wrapper": [
+        113353,
+        113355,
+        113401,
+        113403
+      ],
+      "prefixEnd": 113441,
+      "consumed": 113513,
+      "bodyAtomAt": 113364,
+      "repeatedBodyWordAt": 113368,
+      "claims": [
+        {
+          "raw": 36181,
+          "kind": 40,
+          "owner": 69,
+          "stamp": 1472466231,
+          "slot": 0,
+          "start": 113441,
+          "end": 113465,
+          "doc": 66487284
+        },
+        {
+          "raw": 33797,
+          "kind": 83,
+          "owner": 127,
+          "stamp": 1472468476,
+          "slot": 22,
+          "start": 113465,
+          "end": 113493,
+          "doc": 66487284
+        },
+        {
+          "raw": 33783,
+          "kind": 72,
+          "owner": 129,
+          "stamp": 1472468488,
+          "slot": 4,
+          "start": 113493,
+          "end": 113513,
+          "doc": 66487284
+        }
+      ],
+      "prediction": {
+        "vertex": 1305,
+        "faces": [
+          75,
+          1100,
+          1388
+        ]
+      },
+      "controls": {
+        "changedSlots": [],
+        "withoutSlots": [
+          1314,
+          1297,
+          1308,
+          1294,
+          1330,
+          1311,
+          1327,
+          1305
+        ],
+        "changedStamps": 0,
+        "sameClaimsInResult": 0,
+        "previousStates": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "D03",
+      "valueAt": 114035,
+      "wrapper": [
+        115028,
+        115030,
+        115076,
+        115078
+      ],
+      "prefixEnd": 115116,
+      "consumed": 115188,
+      "bodyAtomAt": 115039,
+      "repeatedBodyWordAt": 115043,
+      "claims": [
+        {
+          "raw": 33783,
+          "kind": 72,
+          "owner": 129,
+          "stamp": 1472468488,
+          "slot": 3,
+          "start": 115116,
+          "end": 115136,
+          "doc": 66487284
+        },
+        {
+          "raw": 33797,
+          "kind": 83,
+          "owner": 127,
+          "stamp": 1472468476,
+          "slot": 22,
+          "start": 115136,
+          "end": 115164,
+          "doc": 66487284
+        },
+        {
+          "raw": 36181,
+          "kind": 40,
+          "owner": 69,
+          "stamp": 1472466231,
+          "slot": 0,
+          "start": 115164,
+          "end": 115188,
+          "doc": 66487284
+        }
+      ],
+      "prediction": {
+        "vertex": 1308,
+        "faces": [
+          1367,
+          1100,
+          75
+        ]
+      },
+      "controls": {
+        "changedSlots": [
+          1330
+        ],
+        "withoutSlots": [
+          1314,
+          1297,
+          1308,
+          1294,
+          1330,
+          1311,
+          1327,
+          1305
+        ],
+        "changedStamps": 0,
+        "sameClaimsInResult": 0,
+        "previousStates": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "D04",
+      "valueAt": 115710,
+      "wrapper": [
+        116703,
+        116705,
+        116751,
+        116753
+      ],
+      "prefixEnd": 116791,
+      "consumed": 116871,
+      "bodyAtomAt": 116714,
+      "repeatedBodyWordAt": 116718,
+      "claims": [
+        {
+          "raw": 33797,
+          "kind": 83,
+          "owner": 127,
+          "stamp": 1472468476,
+          "slot": 3,
+          "start": 116791,
+          "end": 116819,
+          "doc": 66487284
+        },
+        {
+          "raw": 33797,
+          "kind": 83,
+          "owner": 95,
+          "stamp": 1472466688,
+          "slot": 1,
+          "start": 116819,
+          "end": 116847,
+          "doc": 66487284
+        },
+        {
+          "raw": 36181,
+          "kind": 40,
+          "owner": 69,
+          "stamp": 1472466231,
+          "slot": 1,
+          "start": 116847,
+          "end": 116871,
+          "doc": 66487284
+        }
+      ],
+      "prediction": {
+        "vertex": 1082,
+        "faces": [
+          1096,
+          516,
+          1
+        ]
+      },
+      "controls": {
+        "changedSlots": [],
+        "withoutSlots": [
+          1082,
+          1080
+        ],
+        "changedStamps": 0,
+        "sameClaimsInResult": 0,
+        "previousStates": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "name": "D05",
+      "valueAt": 117393,
+      "wrapper": [
+        118386,
+        118388,
+        118434,
+        118436
+      ],
+      "prefixEnd": 118474,
+      "consumed": 118550,
+      "bodyAtomAt": 118397,
+      "repeatedBodyWordAt": 118401,
+      "claims": [
+        {
+          "raw": 33783,
+          "kind": 72,
+          "owner": 253,
+          "stamp": 1472473523,
+          "slot": 3,
+          "start": 118474,
+          "end": 118494,
+          "doc": 66487284
+        },
+        {
+          "raw": 33797,
+          "kind": 83,
+          "owner": 95,
+          "stamp": 1472466688,
+          "slot": 1,
+          "start": 118494,
+          "end": 118522,
+          "doc": 66487284
+        },
+        {
+          "raw": 33797,
+          "kind": 83,
+          "owner": 127,
+          "stamp": 1472468476,
+          "slot": 3,
+          "start": 118522,
+          "end": 118550,
+          "doc": 66487284
+        }
+      ],
+      "prediction": {
+        "vertex": 1160,
+        "faces": [
+          1233,
+          516,
+          1096
+        ]
+      },
+      "controls": {
+        "changedSlots": [],
+        "withoutSlots": [
+          1203,
+          1160
+        ],
+        "changedStamps": 0,
+        "sameClaimsInResult": 0,
+        "previousStates": [
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "name": "D06",
+      "valueAt": 119072,
+      "wrapper": [
+        120065,
+        120067,
+        120113,
+        120115
+      ],
+      "prefixEnd": 120153,
+      "consumed": 120225,
+      "bodyAtomAt": 120076,
+      "repeatedBodyWordAt": 120080,
+      "claims": [
+        {
+          "raw": 36181,
+          "kind": 40,
+          "owner": 69,
+          "stamp": 1472466231,
+          "slot": 0,
+          "start": 120153,
+          "end": 120177,
+          "doc": 66487284
+        },
+        {
+          "raw": 33797,
+          "kind": 83,
+          "owner": 127,
+          "stamp": 1472468476,
+          "slot": 3,
+          "start": 120177,
+          "end": 120205,
+          "doc": 66487284
+        },
+        {
+          "raw": 33783,
+          "kind": 72,
+          "owner": 129,
+          "stamp": 1472468488,
+          "slot": 3,
+          "start": 120205,
+          "end": 120225,
+          "doc": 66487284
+        }
+      ],
+      "prediction": {
+        "vertex": 1294,
+        "faces": [
+          75,
+          1096,
+          1367
+        ]
+      },
+      "controls": {
+        "changedSlots": [],
+        "withoutSlots": [
+          1314,
+          1297,
+          1308,
+          1294,
+          1330,
+          1311,
+          1327,
+          1305
+        ],
+        "changedStamps": 0,
+        "sameClaimsInResult": 0,
+        "previousStates": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "D07",
+      "valueAt": 120747,
+      "wrapper": [
+        121740,
+        121742,
+        121788,
+        121790
+      ],
+      "prefixEnd": 121828,
+      "consumed": 121900,
+      "bodyAtomAt": 121751,
+      "repeatedBodyWordAt": 121755,
+      "claims": [
+        {
+          "raw": 36181,
+          "kind": 40,
+          "owner": 69,
+          "stamp": 1472466231,
+          "slot": 0,
+          "start": 121828,
+          "end": 121852,
+          "doc": 66487284
+        },
+        {
+          "raw": 33783,
+          "kind": 72,
+          "owner": 253,
+          "stamp": 1472473523,
+          "slot": 3,
+          "start": 121852,
+          "end": 121872,
+          "doc": 66487284
+        },
+        {
+          "raw": 33797,
+          "kind": 83,
+          "owner": 127,
+          "stamp": 1472468476,
+          "slot": 3,
+          "start": 121872,
+          "end": 121900,
+          "doc": 66487284
+        }
+      ],
+      "prediction": {
+        "vertex": 1185,
+        "faces": [
+          75,
+          1233,
+          1096
+        ]
+      },
+      "controls": {
+        "changedSlots": [],
+        "withoutSlots": [
+          1179,
+          1185
+        ],
+        "changedStamps": 0,
+        "sameClaimsInResult": 0,
+        "previousStates": [
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "name": "D08",
+      "valueAt": 122422,
+      "wrapper": [
+        123415,
+        123417,
+        123463,
+        123465
+      ],
+      "prefixEnd": 123503,
+      "consumed": 123575,
+      "bodyAtomAt": 123426,
+      "repeatedBodyWordAt": 123430,
+      "claims": [
+        {
+          "raw": 33783,
+          "kind": 72,
+          "owner": 253,
+          "stamp": 1472473523,
+          "slot": 4,
+          "start": 123503,
+          "end": 123523,
+          "doc": 66487284
+        },
+        {
+          "raw": 36181,
+          "kind": 40,
+          "owner": 69,
+          "stamp": 1472466231,
+          "slot": 0,
+          "start": 123523,
+          "end": 123547,
+          "doc": 66487284
+        },
+        {
+          "raw": 33797,
+          "kind": 83,
+          "owner": 127,
+          "stamp": 1472468476,
+          "slot": 23,
+          "start": 123547,
+          "end": 123575,
+          "doc": 66487284
+        }
+      ],
+      "prediction": {
+        "vertex": 1179,
+        "faces": [
+          1254,
+          75,
+          1088
+        ]
+      },
+      "controls": {
+        "changedSlots": [],
+        "withoutSlots": [
+          1179,
+          1185
+        ],
+        "changedStamps": 0,
+        "sameClaimsInResult": 0,
+        "previousStates": [
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "name": "D09",
+      "valueAt": 124097,
+      "wrapper": [
+        125090,
+        125092,
+        125138,
+        125140
+      ],
+      "prefixEnd": 125178,
+      "consumed": 125250,
+      "bodyAtomAt": 125101,
+      "repeatedBodyWordAt": 125105,
+      "claims": [
+        {
+          "raw": 33783,
+          "kind": 72,
+          "owner": 129,
+          "stamp": 1472468488,
+          "slot": 4,
+          "start": 125178,
+          "end": 125198,
+          "doc": 66487284
+        },
+        {
+          "raw": 33797,
+          "kind": 83,
+          "owner": 127,
+          "stamp": 1472468476,
+          "slot": 23,
+          "start": 125198,
+          "end": 125226,
+          "doc": 66487284
+        },
+        {
+          "raw": 36181,
+          "kind": 40,
+          "owner": 69,
+          "stamp": 1472466231,
+          "slot": 0,
+          "start": 125226,
+          "end": 125250,
+          "doc": 66487284
+        }
+      ],
+      "prediction": {
+        "vertex": 1327,
+        "faces": [
+          1388,
+          1088,
+          75
+        ]
+      },
+      "controls": {
+        "changedSlots": [],
+        "withoutSlots": [
+          1314,
+          1297,
+          1308,
+          1294,
+          1330,
+          1311,
+          1327,
+          1305
+        ],
+        "changedStamps": 0,
+        "sameClaimsInResult": 0,
+        "previousStates": [
+          0,
+          0
+        ]
+      }
+    }
+  ]
+}
