@@ -1,0 +1,41 @@
+{
+  "earlier": {
+    "ambiguous": 0,
+    "closed": 5,
+    "closedWithoutProof": 0,
+    "geometry": 34,
+    "geometryShiftMinus": 1,
+    "geometryShiftPlus": 2,
+    "isolatedByShiftControls": 31,
+    "literal": 5,
+    "parts": 250,
+    "rows47": 34,
+    "sameEndControlMisses": 10
+  },
+  "net": {
+    "ambiguous": 29,
+    "closed": 45,
+    "closedWithoutProof": 5,
+    "geometry": 133,
+    "geometryShiftMinus": 19,
+    "geometryShiftPlus": 15,
+    "isolatedByShiftControls": 105,
+    "literal": 56,
+    "parts": 1000,
+    "rows47": 177,
+    "sameEndControlMisses": 90
+  },
+  "original": {
+    "ambiguous": 4,
+    "closed": 8,
+    "closedWithoutProof": 1,
+    "geometry": 42,
+    "geometryShiftMinus": 0,
+    "geometryShiftPlus": 0,
+    "isolatedByShiftControls": 42,
+    "literal": 10,
+    "parts": 217,
+    "rows47": 50,
+    "sameEndControlMisses": 16
+  }
+}
