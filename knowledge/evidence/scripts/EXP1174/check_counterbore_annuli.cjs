@@ -6,6 +6,7 @@ const P=require(reader+'/src/parasolid/partition'),XT=require(reader+'/src/paras
 const {build}=require(reader+'/src/brep/native'),{interval}=require(reader+'/src/brep/compare');
 const {delta}=require(scripts+'/EXP659/delta_with_forks.cjs');
 const codec={inflateRaw:z.inflateRawSync,inflate:z.inflateSync};
+const localRings=process.argv.includes('--local-ring-charts');
 const tau=Math.PI*2, eps=1e-9, epsAngle=1e-9, W=new Map(), report=[];
 const bump=(m,k,n=1)=>{m[k]=(m[k]??0)+n;};
 for(const q of JSON.parse(fs.readFileSync(predictions)).rows){
@@ -115,6 +116,16 @@ function compare(parsed,rows,scope,stage){
       radiusResidualMetres:Math.max(o.radii,i.radii),maxAngularGapRad:Math.max(o.gap,i.gap),
       maxAngularOverlapRad:Math.max(o.overlap,i.overlap),wrongRadius,
       outwardMatchesEntry:G.dot(s.n,q.normal)*(ledge.sameSense?1:-1)>0};
+    if(localRings){
+     const ring=(z,face)=>z.ids.map(id=>{
+      const b=M.edges.get(id),k=interval(b,M.vertices),c=k.c;
+      const fin=face.loops.flatMap(l=>l.coedges).find(w=>w.edge===id);
+      return {id,center:c.c,normal:c.n,x:c.x,radius:c.r,t0:k.t0,t1:k.t1,
+       edgeSense:b.sameSense,faceSense:fin?.sense};
+     });
+     sent.privateRingChart={normal:q.normal,planeX:s.x,planePoint:s.p,
+       inner:ring(i,ledge),outer:ring(o,ledge)};
+    }
     q.matches.set(key,q.matches.get(key)??sent);
    }
   }
