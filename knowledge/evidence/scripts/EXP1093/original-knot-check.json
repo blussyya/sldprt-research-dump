@@ -1,0 +1,106 @@
+[
+ {
+  "chart": {
+   "boundsMatch": false,
+   "chartWorst": 7.076311083754595e-17,
+   "degreeMatch": true,
+   "projectParamMaxU": 1.2573275753879898e-14,
+   "projectParamMaxV": 5.0306980803327406e-17,
+   "withinOld": true
+  },
+  "checked": {
+   "maxControlError": 0.0,
+   "maxKnotSnap": 0,
+   "maxWeightError": 0.0,
+   "modes": [
+    "restriction",
+    "restriction"
+   ],
+   "netSize": [
+    3,
+    6
+   ]
+  },
+  "code": 8000,
+  "distance": {
+   "flippedSideMinimum": 0.00965199999999995,
+   "forward": 5.898059818321144e-17,
+   "offsetError": 2.654977136710839e-16,
+   "reverse": 0.0010986681549776263
+  },
+  "face": 6288,
+  "file": "0739c559",
+  "knotSpanSample": {
+   "maxDistance": 4.4022346672339675e-17,
+   "sites": 153
+  },
+  "ranges": {
+   "after": [
+    2,
+    3,
+    3,
+    6
+   ],
+   "before": [
+    2,
+    3,
+    3,
+    12
+   ]
+  },
+  "scalarResidual": 0,
+  "sourceFace": 3719
+ },
+ {
+  "chart": {
+   "boundsMatch": false,
+   "chartWorst": 4.402234667233967e-17,
+   "degreeMatch": true,
+   "projectParamMaxU": 1.354472090042691e-14,
+   "projectParamMaxV": 7.658533095894482e-17,
+   "withinOld": true
+  },
+  "checked": {
+   "maxControlError": 0.0,
+   "maxKnotSnap": 0,
+   "maxWeightError": 0.0,
+   "modes": [
+    "restriction",
+    "restriction"
+   ],
+   "netSize": [
+    3,
+    8
+   ]
+  },
+  "code": 8000,
+  "distance": {
+   "flippedSideMinimum": 0.009651999999999952,
+   "forward": 5.928593550334434e-17,
+   "offsetError": 4.807531907212064e-16,
+   "reverse": 0.0015202994671575825
+  },
+  "face": 6154,
+  "file": "0739c559",
+  "knotSpanSample": {
+   "maxDistance": 5.1108145016965626e-17,
+   "sites": 225
+  },
+  "ranges": {
+   "after": [
+    2,
+    3,
+    3,
+    8
+   ],
+   "before": [
+    2,
+    3,
+    3,
+    16
+   ]
+  },
+  "scalarResidual": 0,
+  "sourceFace": 3656
+ }
+]
