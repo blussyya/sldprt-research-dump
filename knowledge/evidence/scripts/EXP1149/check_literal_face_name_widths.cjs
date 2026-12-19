@@ -9,7 +9,7 @@ const widths={moFromSktEnt3IntSurfIdRep_c:3,moEndFace3IntSurfIdRep_c:3,moEndFace
  moFromSktEntSurfIdRep_c:1,moSimpleSurfIdRep_c:1,moFilletSurfIdRep_c:1};
 const source=JSON.parse(fs.readFileSync(report)),W=new Map(),out=[];
 for(const q of source.rows){
- const width=widths[q.className];
+ const width=q.className==='untypedShortTopologyName'?1:widths[q.className];
  if(!width)continue;
  if(!W.has(q.file))W.set(q.file,[]);
  W.get(q.file).push({...q,width,states:0,owned:0,byShift:q.words.map(()=>new Map())});
