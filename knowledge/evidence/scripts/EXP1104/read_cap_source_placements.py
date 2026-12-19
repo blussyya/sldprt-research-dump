@@ -71,9 +71,9 @@ for f in inputs(root,maps):
                             options.append(('LWDATA',pose[0][0],ref,O,N,R))
                         for m in re.finditer(re.escape(FACE),b[c:e]):
                             p=c+m.end()
-                            try:O,N,_,R,_,V,z=face_pose(b,p)
+                            try:O,N,_,R,_,V,pose_end=face_pose(b,p)
                             except (AssertionError,IndexError,struct.error):continue
-                            if z>e or math.dist(N,R[2::3])>1e-12:continue
+                            if pose_end>e or math.dist(N,R[2::3])>1e-12:continue
                             W=tuple(-sum(O[k]*R[k*3+j]for k in range(3)) for j in range(3))
                             if math.dist(W,V)>1e-12:continue
                             options.append(('literalFace',p,None,O,N,R))
@@ -83,9 +83,9 @@ for f in inputs(root,maps):
                                 short_tag = 0x8000 <= t < 0xffff if scan_short_poses else t == 0x8496
                                 if not short_tag or b[p+48]>1:
                                     continue
-                                try:O,N,_,R,_,V,z=face_pose(b,p)
+                                try:O,N,_,R,_,V,pose_end=face_pose(b,p)
                                 except (AssertionError,IndexError,struct.error):continue
-                                if z>e or math.dist(N,R[2::3])>1e-12:continue
+                                if pose_end>e or math.dist(N,R[2::3])>1e-12:continue
                                 W=tuple(-sum(O[k]*R[k*3+j]for k in range(3))for j in range(3))
                                 if math.dist(W,V)>1e-12:continue
                                 options.append(('repeatedFace',p,t,O,N,R))
