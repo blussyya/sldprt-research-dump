@@ -38,7 +38,7 @@ def is_simple(points):
     return True
 
 
-def main(root,maps):
+def main(root,maps,legacy_four_byte_prefix=False):
     sel=select(root,maps,extra_sketches=True)
     W={(r[1],r[3]):r for r in sel['rows']if r[5]==0 and r[11]}
     counts=Counter()
@@ -80,6 +80,8 @@ def main(root,maps):
                 counts['noUniqueD1']+=1
                 continue
             d,=depth
+            if legacy_four_byte_prefix and 6000<=code<=9000:
+                d+=4
             D1=struct.unpack_from('<d',b,d)[0]
             if not math.isfinite(D1)or not 1e-9<=D1<=1000:
                 counts['badD1']+=1
@@ -148,4 +150,4 @@ def main(root,maps):
 
 
 if __name__=='__main__':
-    main(*map(Path,sys.argv[1:]))
+    main(*map(Path,sys.argv[1:3]),legacy_four_byte_prefix='--legacy-four-byte-prefix' in sys.argv[3:])
