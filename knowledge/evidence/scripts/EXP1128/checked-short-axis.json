@@ -1,0 +1,402 @@
+{
+ "counts": {
+  "literalFamilies": 161,
+  "skip:sameFeatureEndSpec:ValueError": 45,
+  "skip:featureIndex:AssertionError": 12,
+  "extentLocated": 9,
+  "skip:archivePose:ValueError": 2,
+  "compared": 7,
+  "forward": 7,
+  "shortHandle": 7
+ },
+ "by": [
+  [
+   4700,
+   "literalFamilies",
+   5
+  ],
+  [
+   4700,
+   "skip:featureIndex:AssertionError",
+   2
+  ],
+  [
+   5000,
+   "literalFamilies",
+   23
+  ],
+  [
+   5000,
+   "skip:archivePose:ValueError",
+   1
+  ],
+  [
+   5000,
+   "skip:featureIndex:AssertionError",
+   10
+  ],
+  [
+   5000,
+   "skip:sameFeatureEndSpec:ValueError",
+   4
+  ],
+  [
+   6000,
+   "compared",
+   5
+  ],
+  [
+   6000,
+   "forward",
+   5
+  ],
+  [
+   6000,
+   "literalFamilies",
+   27
+  ],
+  [
+   6000,
+   "skip:sameFeatureEndSpec:ValueError",
+   9
+  ],
+  [
+   7000,
+   "literalFamilies",
+   14
+  ],
+  [
+   7000,
+   "skip:sameFeatureEndSpec:ValueError",
+   5
+  ],
+  [
+   8000,
+   "literalFamilies",
+   7
+  ],
+  [
+   8000,
+   "skip:sameFeatureEndSpec:ValueError",
+   2
+  ],
+  [
+   9000,
+   "compared",
+   1
+  ],
+  [
+   9000,
+   "forward",
+   1
+  ],
+  [
+   9000,
+   "literalFamilies",
+   27
+  ],
+  [
+   9000,
+   "skip:sameFeatureEndSpec:ValueError",
+   10
+  ],
+  [
+   10000,
+   "literalFamilies",
+   11
+  ],
+  [
+   10000,
+   "skip:sameFeatureEndSpec:ValueError",
+   3
+  ],
+  [
+   11000,
+   "compared",
+   1
+  ],
+  [
+   11000,
+   "forward",
+   1
+  ],
+  [
+   11000,
+   "literalFamilies",
+   32
+  ],
+  [
+   11000,
+   "skip:sameFeatureEndSpec:ValueError",
+   10
+  ],
+  [
+   12000,
+   "literalFamilies",
+   2
+  ],
+  [
+   13000,
+   "literalFamilies",
+   4
+  ],
+  [
+   13000,
+   "skip:archivePose:ValueError",
+   1
+  ],
+  [
+   14000,
+   "literalFamilies",
+   7
+  ],
+  [
+   14000,
+   "skip:sameFeatureEndSpec:ValueError",
+   1
+  ],
+  [
+   15000,
+   "literalFamilies",
+   2
+  ],
+  [
+   15000,
+   "skip:sameFeatureEndSpec:ValueError",
+   1
+  ]
+ ],
+ "rows": [
+  {
+   "file": "ceae1691af3f6e5578a659172060ae4020ac47e5a553134e87540f2f3a23f364",
+   "code": 9000,
+   "stream": 6,
+   "revolve": 163,
+   "child": 158,
+   "key": 1,
+   "at": 186569,
+   "ref": 186444,
+   "bodyAt": 186446,
+   "entityAt": 186489,
+   "literal": false,
+   "ends": [
+    [
+     4.336808689942018e-19,
+     0.0,
+     1.1102230246251565e-16
+    ],
+    [
+     4.336808689942018e-19,
+     0.003500000000000003,
+     2.0
+    ]
+   ],
+   "result": "forward",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "other"
+  },
+  {
+   "file": "48e3b554dba0a5215ca950a4ac6db1cbcc2ac317828a1a6117d69dae4d2e7ceb",
+   "code": 6000,
+   "stream": 27,
+   "revolve": 258,
+   "child": 253,
+   "key": 1,
+   "at": 315476,
+   "ref": 315363,
+   "bodyAt": 315365,
+   "entityAt": 315408,
+   "literal": false,
+   "ends": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0025000000000000022,
+     2.0
+    ]
+   ],
+   "result": "forward",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "other"
+  },
+  {
+   "file": "48e3b554dba0a5215ca950a4ac6db1cbcc2ac317828a1a6117d69dae4d2e7ceb",
+   "code": 6000,
+   "stream": 31,
+   "revolve": 258,
+   "child": 253,
+   "key": 1,
+   "at": 315832,
+   "ref": 315719,
+   "bodyAt": 315721,
+   "entityAt": 315764,
+   "literal": false,
+   "ends": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0025000000000000022,
+     2.0
+    ]
+   ],
+   "result": "forward",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "other"
+  },
+  {
+   "file": "48e3b554dba0a5215ca950a4ac6db1cbcc2ac317828a1a6117d69dae4d2e7ceb",
+   "code": 6000,
+   "stream": 35,
+   "revolve": 258,
+   "child": 253,
+   "key": 1,
+   "at": 315828,
+   "ref": 315715,
+   "bodyAt": 315717,
+   "entityAt": 315760,
+   "literal": false,
+   "ends": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0025000000000000022,
+     2.0
+    ]
+   ],
+   "result": "forward",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "other"
+  },
+  {
+   "file": "48e3b554dba0a5215ca950a4ac6db1cbcc2ac317828a1a6117d69dae4d2e7ceb",
+   "code": 6000,
+   "stream": 39,
+   "revolve": 258,
+   "child": 253,
+   "key": 1,
+   "at": 315476,
+   "ref": 315363,
+   "bodyAt": 315365,
+   "entityAt": 315408,
+   "literal": false,
+   "ends": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0025000000000000022,
+     2.0
+    ]
+   ],
+   "result": "forward",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "other"
+  },
+  {
+   "file": "77b3daaef3c0989a87d9c520c98baf30fc5ffbd96a703a108d91c7a63da48e90",
+   "code": 11000,
+   "stream": 7,
+   "revolve": 47,
+   "child": 42,
+   "key": 1,
+   "at": 38433,
+   "ref": 38284,
+   "bodyAt": 38286,
+   "entityAt": 38353,
+   "literal": false,
+   "ends": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.08440000000000002,
+     2.0
+    ]
+   ],
+   "result": "forward",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "other"
+  },
+  {
+   "file": "88b985183c0db2c57c5beead97d29166eea206a3b51e5610cda48e8231371ba4",
+   "code": 6000,
+   "stream": 27,
+   "revolve": 102,
+   "child": 97,
+   "key": 1,
+   "at": 55728,
+   "ref": 55615,
+   "bodyAt": 55617,
+   "entityAt": 55660,
+   "literal": false,
+   "ends": [
+    [
+     3.469446951953614e-18,
+     0.0,
+     1.1102230246251565e-16
+    ],
+    [
+     3.469446951953614e-18,
+     0.029500000000000002,
+     2.0
+    ]
+   ],
+   "result": "forward",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "other"
+  }
+ ]
+}
