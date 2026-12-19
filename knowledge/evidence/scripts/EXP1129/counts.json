@@ -1,0 +1,48 @@
+{
+  "affectedStreams": 4,
+  "byLabel": {
+    "preloadedSideName.nativeIntegerWord5": 408,
+    "preloadedSideName.nativeIntegerWord6": 408,
+    "preloadedSideName.nativeIntegerWord7": 408
+  },
+  "byStream": {
+    "Config-N-ResolvedFeatures": 1224
+  },
+  "conflicts": {
+    "1129": {
+      "copiedNamingFrame.leafMinusOne": 2352,
+      "copiedNamingFrame.leafZero": 2352
+    }
+  },
+  "deltaSHA256": "3a148fabd86bda4b2228909526d31c735b3bc392353bcb6c28b62ba8c467f29a",
+  "expandedExplicitUnknown": 179266,
+  "extractedExplicitUnknown": 14111107,
+  "newExtractedBytes": 1224,
+  "refinedByLabel": {
+    "preloadedCapName.nativeIntegerWord5": 128,
+    "preloadedCapName.nativeIntegerWord6": 128,
+    "preloadedCapName.nativeIntegerWord7": 128,
+    "preloadedSideName.nativeIntegerWord5": 2912,
+    "preloadedSideName.nativeIntegerWord6": 560,
+    "preloadedSideName.nativeIntegerWord7": 560
+  },
+  "refinedExtractedBytes": 4416,
+  "remainingBytes": {
+    "expanded": 13994,
+    "extracted": 10710160
+  },
+  "remainingCAMStream": 477508,
+  "remainingCMgr": 595513,
+  "remainingCnfgObjs": 37907,
+  "remainingConfigN": 1686632,
+  "remainingDisplayLists": 763357,
+  "remainingDownstreamIdData": 0,
+  "remainingExpanded": {
+    "DisplayLists__ZLB": 5338,
+    "DisplayLists__Zip": 410,
+    "VisualStates__ZLB": 8246
+  },
+  "remainingOleItems": 0,
+  "remainingResolvedFeatures": 5726677,
+  "remainingVisualStates": 641423
+}

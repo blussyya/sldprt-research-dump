@@ -6,6 +6,10 @@ const P=require(p.join(reader,'src/parasolid/partition.js'));
 const {Reader,READ}=require(p.join(specific,'archive.js'));
 require(p.join(specific,'config0.js'));
 const out=[];
+const faceClasses=process.argv.includes('--face-classes');
+const classesOnly=process.argv.includes('--classes-only');
+const baseClasses=new Set(['moFR_c','moExtObject_c','moCStringHandle_c','moUnitComponent_c','moNodeName_c']);
+const nameClasses=new Set(['moFromSktEnt3IntSurfIdRep_c','moEndFace3IntSurfIdRep_c']);
 const atomNode=READ.moNodeName_c;
 READ.moNodeName_c=(r,o)=>{
  if(r.configAtomNode){o.label=r.str();return;}
@@ -199,8 +203,12 @@ for(const dir of ['test files original','test files new','test files online']){
     doc.push([j,o.at,o.end,o.config,labels.map(([type,label,j])=>[type,Boolean(label&&label===docPart),j]),
      labels.length===2&&Boolean(labels[0][1]&&labels[0][1]===labels[1][1]),Boolean(docPart)]);
    }
-   const cl=[...R.classes].filter(([j,v])=>['moFR_c','moExtObject_c','moCStringHandle_c','moUnitComponent_c','moNodeName_c'].includes(v.name)).map(([j,v])=>[j,v.name]);
-   out.push([id,k,q.length,mirror.readUInt32LE(0),R.p,R.next,e,doc,cl,[initial,nodeClass,compClass],Boolean(R.atomProof)]);
+   const cl=[...R.classes].filter(([j,v])=>baseClasses.has(v.name)||faceClasses&&nameClasses.has(v.name)).map(([j,v])=>[j,v.name]);
+   if(classesOnly){
+    out.push([id,k,R.next,cl]);
+   }else{
+    out.push([id,k,q.length,mirror.readUInt32LE(0),R.p,R.next,e,doc,cl,[initial,nodeClass,compClass],Boolean(R.atomProof)]);
+   }
 
   }
  }
