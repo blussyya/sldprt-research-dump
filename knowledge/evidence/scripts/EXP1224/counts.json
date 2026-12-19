@@ -1,0 +1,55 @@
+{
+  "affectedStreams": 26,
+  "byLabel": {
+    "massPrefix.firstEmptyCString": 104,
+    "massPrefix.flagUnknown": 104,
+    "massPrefix.minusOneUnknown": 104,
+    "massPrefix.secondEmptyCString": 104,
+    "massPrefix.threeWordsUnknown": 312,
+    "massRecord.area": 112,
+    "massRecord.centroidX": 112,
+    "massRecord.centroidY": 112,
+    "massRecord.centroidZ": 112,
+    "massRecord.inertiaXX": 112,
+    "massRecord.inertiaXY": 112,
+    "massRecord.inertiaXZ": 112,
+    "massRecord.inertiaYY": 112,
+    "massRecord.inertiaYZ": 112,
+    "massRecord.inertiaZZ": 112,
+    "massRecord.massNormalization": 112,
+    "massRecord.volume": 112
+  },
+  "conflicts": {
+    "1224": {
+      "massRecord.area": 96,
+      "massRecord.centroidX": 96,
+      "massRecord.centroidY": 96,
+      "massRecord.centroidZ": 96,
+      "massRecord.inertiaXX": 96,
+      "massRecord.inertiaXY": 96,
+      "massRecord.inertiaXZ": 96,
+      "massRecord.inertiaYY": 96,
+      "massRecord.inertiaYZ": 96,
+      "massRecord.inertiaZZ": 96,
+      "massRecord.massNormalization": 96,
+      "massRecord.volume": 96
+    }
+  },
+  "deltaSHA256": "f1df93cbfb8f4fadba1c70af36640ea51a7b33124596ddb8f1114e2bbd80d798",
+  "expandedExplicitUnknown": 179266,
+  "extractedExplicitUnknown": 15522577,
+  "newExplicitUnknownBytes": 520,
+  "newExtractedBytes": 2072,
+  "remainingBytes": {
+    "expanded": 13994,
+    "extracted": 8992527
+  },
+  "remainingCAMStream": 477508,
+  "remainingCMgr": 564787,
+  "remainingCnfgObjs": 37907,
+  "remainingConfigN": 1355374,
+  "remainingDownstreamIdData": 0,
+  "remainingOleItems": 0,
+  "remainingResolvedFeatures": 4670723,
+  "remainingVisualStates": 341728
+}
