@@ -1,0 +1,85 @@
+{
+  "affectedStreams": 56,
+  "byLabel": {
+    "radiusCopyFamily.betweenCopiesUnknown": 19912,
+    "radiusCopyFamily.copiedRadiusMetres": 512,
+    "radiusCopyFamily.displayDeclaration": 1040,
+    "radiusCopyFamily.displayIntervalUnknown": 26700,
+    "radiusCopyFamily.displayTagUnknown": 28,
+    "radiusCopyFamily.entryCount": 108,
+    "radiusCopyFamily.listTagUnknown": 108,
+    "radiusCopyFamily.namedParameterIntervalUnknown": 76,
+    "radiusCopyFamily.radiusMetres": 152,
+    "radiusCopyFamily.radiusObjectDeclaration": 1296
+  },
+  "byStream": {
+    "Config-N-ResolvedFeatures": 49932
+  },
+  "checkedRareCopiedNames": {
+    "100": 1,
+    "44": 3,
+    "46": 52,
+    "78": 1
+  },
+  "conflicts": {
+    "1201": {
+      "dimensionGap.positiveScalar": 392,
+      "dimensionGap.positiveScalarCopy": 392,
+      "dimensionGap.secondDirectionUnknown": 1200,
+      "dimensionGap.zeroPointTriplesUnknown": 4800,
+      "namedScalar.flagUnknown": 34,
+      "namedScalar.headerTailUnknown": 68,
+      "namedScalar.headerZeros": 238,
+      "namedScalar.nameNode": 340,
+      "namedScalar.signedSentinel": 136,
+      "ownedFillet.literalRadialDisplayClass": 52,
+      "ownedFillet.measurementPointUnknown": 48,
+      "ownedFillet.radiusCount": 4,
+      "ownedFillet.radiusItemClass": 48,
+      "ownedFillet.radiusListClass": 4,
+      "ownedFillet.repeatedMeasurementPointUnknown": 48,
+      "ownedFillet.repeatedRadiusMetres": 48,
+      "parameter.header": 264,
+      "parameter.headerTailUnknown": 180,
+      "parameter.nameNode": 220,
+      "parameterDisplayMid.minusOneF64Unknown": 400,
+      "parameterDisplayMid.unitVector": 1200,
+      "parameterDisplayTail.fourCStrings": 900,
+      "radialDimension.declaration": 1288,
+      "radialDimension.headWordUnknown": 224,
+      "radialDimension.parameterClassTag": 112,
+      "radialDimension.radiusMetres": 296,
+      "radialDimension.scalarPrefixZerosUnknown": 64,
+      "radiusDimension.centreCopyMetres": 72,
+      "radiusDimension.centreMetres": 72
+    }
+  },
+  "deltaSHA256": "2654440d2d4a58e9d17ad8d18a5732f424ef04e83823e4776c214edd14226644",
+  "expandedExplicitUnknown": 179266,
+  "extractedExplicitUnknown": 15216690,
+  "newExtractedBytes": 49932,
+  "refinedByLabel": {},
+  "refinedExtractedBytes": 0,
+  "refinedPlacementBytes": 44,
+  "remainingBytes": {
+    "expanded": 13994,
+    "extracted": 9379523
+  },
+  "remainingCAMStream": 477508,
+  "remainingCMgr": 566859,
+  "remainingCnfgObjs": 37907,
+  "remainingConfigN": 1518008,
+  "remainingDisplayLists": 763357,
+  "remainingDownstreamIdData": 0,
+  "remainingExpanded": {
+    "DisplayLists__ZLB": 5338,
+    "DisplayLists__Zip": 410,
+    "VisualStates__ZLB": 8246
+  },
+  "remainingOleItems": 0,
+  "remainingResolvedFeatures": 4893013,
+  "remainingVisualStates": 341728,
+  "verifiedCompoundEdges": 231,
+  "verifiedCopiedShortNames": 7809,
+  "verifiedTerminalNames": 121
+}
