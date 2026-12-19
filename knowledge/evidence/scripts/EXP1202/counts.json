@@ -1,0 +1,74 @@
+{
+  "affectedStreams": 104,
+  "byLabel": {
+    "joinedEndSpec.beforeDirectionUnknown": 480,
+    "joinedEndSpec.beforeModeUnknown": 96,
+    "joinedEndSpec.beforeTypedLengthUnknown": 45239,
+    "joinedEndSpec.companionModeUnknown": 192,
+    "joinedEndSpec.declaration": 816,
+    "joinedEndSpec.directionWordUnknown": 192,
+    "joinedEndSpec.displayDimensionDeclaration": 28,
+    "joinedEndSpec.endCondition": 184,
+    "joinedEndSpec.endConditionWordUnknown": 8
+  },
+  "byStream": {
+    "Config-N-ResolvedFeatures": 47235
+  },
+  "checkedRareCopiedNames": {
+    "100": 1,
+    "44": 3,
+    "46": 52,
+    "78": 1
+  },
+  "conflicts": {
+    "1202": {
+      "displayDimension.declaration": 2100,
+      "displayDimension.handleDeclaration": 1950,
+      "displayDimension.settingsPrefixUnknown": 11325,
+      "displayDimension.settingsTailUnknown": 24865,
+      "displayDimension.viewCount": 300,
+      "displayDimension.viewIds": 300,
+      "endSpec.condition": 204,
+      "endSpec.modeByte": 51,
+      "endSpec.prefixTailUnknown": 639,
+      "endSpec.prefixUnknown": 102,
+      "endSpec.suffixUnknown": 204,
+      "endSpec.tag": 867,
+      "extrusionEndHeader.class": 1241,
+      "extrusionEndHeader.directionByte": 25,
+      "extrusionEndHeader.prefixWordsUnknown": 1167,
+      "extrusionEndHeader.primaryMode": 292,
+      "extrusionEndHeader.secondaryWordUnknown": 292,
+      "parallelLength.handleBodyUnknown": 15059,
+      "parallelLength.handleDeclaration": 2444
+    }
+  },
+  "deltaSHA256": "1f9c3e1a1eda1c333ffe6a98c3111806efad2ee47e586b2509a52304a4dff05e",
+  "expandedExplicitUnknown": 179266,
+  "extractedExplicitUnknown": 15262897,
+  "newExtractedBytes": 47235,
+  "refinedByLabel": {},
+  "refinedExtractedBytes": 0,
+  "refinedPlacementBytes": 44,
+  "remainingBytes": {
+    "expanded": 13994,
+    "extracted": 9332288
+  },
+  "remainingCAMStream": 477508,
+  "remainingCMgr": 566859,
+  "remainingCnfgObjs": 37907,
+  "remainingConfigN": 1518008,
+  "remainingDisplayLists": 763357,
+  "remainingDownstreamIdData": 0,
+  "remainingExpanded": {
+    "DisplayLists__ZLB": 5338,
+    "DisplayLists__Zip": 410,
+    "VisualStates__ZLB": 8246
+  },
+  "remainingOleItems": 0,
+  "remainingResolvedFeatures": 4845778,
+  "remainingVisualStates": 341728,
+  "verifiedCompoundEdges": 231,
+  "verifiedCopiedShortNames": 7809,
+  "verifiedTerminalNames": 121
+}
