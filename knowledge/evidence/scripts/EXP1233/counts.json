@@ -1,0 +1,34 @@
+{
+  "affectedStreams": 1,
+  "byLabel": {},
+  "conflicts": {
+    "1233": {
+      "featureReferencePrelude.currentFeatureResultAtomId": 1948,
+      "featureReferencePrelude.duplicatePriorBodyAtomId": 1724,
+      "featureReferencePrelude.priorBodyAtomId": 1944
+    }
+  },
+  "deltaSHA256": "a65343eedc4a9547465150340732c2946addc66eeb517fe4b7ebc810616796c7",
+  "expandedExplicitUnknown": 179266,
+  "explicitUnknownChange": -80,
+  "extractedExplicitUnknown": 15642122,
+  "newExtractedBytes": 0,
+  "refinedByLabel": {
+    "featureReferencePrelude.currentFeatureResultAtomId": 28,
+    "featureReferencePrelude.duplicatePriorBodyAtomId": 24,
+    "featureReferencePrelude.priorBodyAtomId": 28
+  },
+  "refinedExtractedBytes": 80,
+  "remainingBytes": {
+    "expanded": 13994,
+    "extracted": 8838801
+  },
+  "remainingCAMStream": 477508,
+  "remainingCMgr": 564787,
+  "remainingCnfgObjs": 37907,
+  "remainingConfigN": 1291882,
+  "remainingDownstreamIdData": 0,
+  "remainingOleItems": 0,
+  "remainingResolvedFeatures": 4580489,
+  "remainingVisualStates": 341728
+}
