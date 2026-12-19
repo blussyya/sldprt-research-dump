@@ -1,0 +1,38 @@
+{
+ "byCode": {
+  "7000": 1616,
+  "8000": 503,
+  "9000": 3572,
+  "10000": 1976,
+  "11000": 3792,
+  "12000": 357,
+  "13000": 2016,
+  "14000": 265,
+  "15000": 293,
+  "16000": 119,
+  "17000": 74
+ },
+ "byField": {
+  "binaryWordUnknown": 14583,
+  "followingWordUnknown": 14583,
+  "fourWordsUnknown": 14583,
+  "negative25F64Unknown": 14583,
+  "oneThenShortZero": 14583,
+  "run12Zero": 14583,
+  "run16Zero": 14583,
+  "run32Zero": 14583,
+  "sixFixedF64Unknown": 14583,
+  "twoOnesTwoZeros": 14583,
+  "wordOne": 14583,
+  "zeroThenMinusOne": 14583
+ },
+ "counts": {
+  "acceptedAnchor": 14583,
+  "binaryValue:0": 6355,
+  "binaryValue:1": 8228,
+  "candidates": 26552,
+  "matchedShiftedAnchor": 0,
+  "multipleStringBridges": 0,
+  "noReadPrecedingStrings": 14
+ }
+}

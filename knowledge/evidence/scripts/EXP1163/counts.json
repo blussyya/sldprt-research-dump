@@ -1,0 +1,59 @@
+{
+ "affectedStreams": 115,
+ "byLabel": {
+  "favouriteSettings.binaryWordUnknown": 6560,
+  "favouriteSettings.followingWordUnknown": 6560,
+  "favouriteSettings.fourWordsUnknown": 26240,
+  "favouriteSettings.negative25F64Unknown": 11544,
+  "favouriteSettings.oneThenShortZeroUnknownRole": 8658,
+  "favouriteSettings.run12ZeroUnknownRole": 17316,
+  "favouriteSettings.run16ZeroUnknownRole": 26240,
+  "favouriteSettings.run32ZeroUnknownRole": 52480,
+  "favouriteSettings.sixFixedF64Unknown": 78720,
+  "favouriteSettings.twoOnesTwoZerosUnknownRole": 26240,
+  "favouriteSettings.wordOneUnknownRole": 6560,
+  "favouriteSettings.zeroThenMinusOneUnknownRole": 13120
+ },
+ "byStream": {
+  "Config-N-ResolvedFeatures": 280238
+ },
+ "conflicts": {
+  "1163": {
+   "alternateSketchDisplay.footerUnknown": 15486,
+   "archiveDisplay.beforeMatrixUnknown": 10530,
+   "dimensionTail.unassignedFieldsUnknown": 156078,
+   "ordinarySketchDisplay.footerUnknown": 88914,
+   "reopenedSketchDisplay.footerUnknown": 30784,
+   "sequentialSketchDisplay.footerUnknown": 1566,
+   "sketchDisplayFooter.footerUnknown": 522,
+   "sketchDisplayList.siblingFooterUnknown": 1044
+  }
+ },
+ "deltaSHA256": "c93bec1794eb8e318ea7630e928affe4d966a53e51a97b3ecf01cc03456a9622",
+ "expandedExplicitUnknown": 179266,
+ "extractedExplicitUnknown": 14408053,
+ "newExtractedBytes": 280238,
+ "refinedByLabel": {},
+ "refinedExtractedBytes": 0,
+ "remainingBytes": {
+  "expanded": 13994,
+  "extracted": 10299679
+ },
+ "remainingCAMStream": 477508,
+ "remainingCMgr": 595513,
+ "remainingCnfgObjs": 37907,
+ "remainingConfigN": 1648392,
+ "remainingDisplayLists": 763357,
+ "remainingDownstreamIdData": 0,
+ "remainingExpanded": {
+  "DisplayLists__ZLB": 5338,
+  "DisplayLists__Zip": 410,
+  "VisualStates__ZLB": 8246
+ },
+ "remainingOleItems": 0,
+ "remainingResolvedFeatures": 5354436,
+ "remainingVisualStates": 641423,
+ "verifiedCompoundEdges": 231,
+ "verifiedCopiedShortNames": 7809,
+ "verifiedTerminalNames": 121
+}
