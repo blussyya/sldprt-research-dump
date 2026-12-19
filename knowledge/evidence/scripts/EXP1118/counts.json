@@ -1,0 +1,55 @@
+{
+  "byLabel": {
+    "massRecord.area": 192,
+    "massRecord.centroidX": 192,
+    "massRecord.centroidY": 192,
+    "massRecord.centroidZ": 192,
+    "massRecord.copiedFieldsUnknown": 11280,
+    "massRecord.inertiaXX": 192,
+    "massRecord.inertiaXY": 192,
+    "massRecord.inertiaXZ": 192,
+    "massRecord.inertiaYY": 192,
+    "massRecord.inertiaYZ": 192,
+    "massRecord.inertiaZZ": 192,
+    "massRecord.massNormalization": 192,
+    "massRecord.volume": 192
+  },
+  "byStream": {
+    "CMgr": 7880,
+    "Config-N": 5704
+  },
+  "conflicts": {
+    "1118": {
+      "threadSettings.betweenDoublesAndStringUnknown": 480,
+      "threadSettings.betweenStringAndMatrixUnknown": 224,
+      "threadSettings.firstCString": 32,
+      "threadSettings.firstDoublesUnknown": 640,
+      "threadSettings.identityMatrix": 576,
+      "threadSettings.secondCString": 32
+    }
+  },
+  "deltaSHA256": "a34a6866278a756ec0b69a4f9aa5f24001a14c2448d9b6dcaba1094c9c632bcf",
+  "expandedExplicitUnknown": 179266,
+  "extractedExplicitUnknown": 13715956,
+  "newExtractedBytes": 13584,
+  "refinedByLabel": {},
+  "refinedExtractedBytes": 0,
+  "remainingBytes": {
+    "expanded": 13994,
+    "extracted": 11126143
+  },
+  "remainingCAMStream": 477508,
+  "remainingCMgr": 595801,
+  "remainingCnfgObjs": 37907,
+  "remainingConfigN": 2082869,
+  "remainingDisplayLists": 763357,
+  "remainingDownstreamIdData": 0,
+  "remainingExpanded": {
+    "DisplayLists__ZLB": 5338,
+    "DisplayLists__Zip": 410,
+    "VisualStates__ZLB": 8246
+  },
+  "remainingOleItems": 0,
+  "remainingResolvedFeatures": 5746135,
+  "remainingVisualStates": 641423
+}
