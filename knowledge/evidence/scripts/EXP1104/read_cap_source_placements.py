@@ -9,6 +9,7 @@ import sys
 
 root,maps,scripts,report=map(Path,sys.argv[1:5])
 scripts=scripts.resolve()
+scan_short_poses='--scan-short-poses' in sys.argv[5:]
 sys.path[:0]=[str(scripts/f'EXP{k}')for k in (183,192,195,203,225,226,330,458,593)]
 from arrays import arrays,inputs,u16
 from virtual import recover
@@ -79,7 +80,8 @@ for f in inputs(root,maps):
                         if not options:
                             for p in range(choices[0][1]+2,e-114):
                                 t=u16(b,p-2)
-                                if t!=0x8496 or b[p+48]>1:
+                                short_tag = 0x8000 <= t < 0xffff if scan_short_poses else t == 0x8496
+                                if not short_tag or b[p+48]>1:
                                     continue
                                 try:O,N,_,R,_,V,z=face_pose(b,p)
                                 except (AssertionError,IndexError,struct.error):continue

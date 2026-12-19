@@ -8,6 +8,7 @@ const codec={inflateRaw:z.inflateRawSync,inflate:z.inflateSync};
 const wanted=new Map(),out=[];
 const raw=JSON.parse(fs.readFileSync(report));
 const T=1e-9,A=1e-10;
+const bySource=process.argv.includes('--by-source-record');
 for(const r of raw.rows){
  if(!wanted.has(r.file))wanted.set(r.file,[]);
  wanted.get(r.file).push({...r,states:0,nativeMatches:[],nonMatchingStates:0});
@@ -105,10 +106,10 @@ for(const rel of fs.readdirSync(root,{recursive:true}).sort()){
    if(tables[j+1]?.kind==='deltas')delta(Buffer.from(tables[j+1].body),{bytes,parsed},XT,(g,live)=>verify([...live.values()],Q,[j,g.id]));
   }
   for(const q of Q){
-   const collect=(role,field)=>{
+   const collect=(role,field,only=null)=>{
     const records=new Set(),best=[];
     for(const h of q.nativeMatches)for(const [i,r]of h[field].entries()){
-     if(!r||!h[role][i]||h[role][i][0]>T)continue;
+     if(only!==null&&i!==only||!r||!h[role][i]||h[role][i][0]>T)continue;
      for(const [e,d]of r){
       if(d<=T)records.add([h.face,h.body,e].join(':'));
       best.push(d);
@@ -118,7 +119,9 @@ for(const rel of fs.readdirSync(root,{recursive:true}).sort()){
    };
    out.push({file:q.file,stream:q.stream,at:q.at,owner:q.owner,child:q.child,poseAt:q.poseAt,
              nativeMatches:q.nativeMatches.length,primary:collect('primary','trimsP'),
-             secondary:collect('secondary','trimsS')});
+             secondary:collect('secondary','trimsS'),
+             ...(bySource?{primaryBySource:q.primary.map((r,i)=>({at:r[3],...collect('primary','trimsP',i)})),
+                           secondaryBySource:q.secondary.map((r,i)=>({at:r[3],...collect('secondary','trimsS',i)}))}:{})});
 
   }
  }
