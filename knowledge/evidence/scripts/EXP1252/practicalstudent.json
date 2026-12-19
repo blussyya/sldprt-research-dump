@@ -1,0 +1,415 @@
+{
+  "sha": "9cf43f08425054481a5f8440b8e7d51cfc88075849bfa38b159a1b68f0b2d840",
+  "partition": "Config-0-Partition",
+  "schema": "SCH_1901315_19008_13006",
+  "grid": [
+    129,
+    65
+  ],
+  "nativeGeometry": {
+    "centreMetres": [
+      0,
+      0,
+      0
+    ],
+    "radiusMetres": 0.01,
+    "axis": [
+      0,
+      0,
+      -1
+    ],
+    "basisX": [
+      1,
+      0,
+      0
+    ],
+    "sense": -1
+  },
+  "reference": {
+    "maxAddressErrorRadians": 4.4108679042587084e-8,
+    "triangles": 16512,
+    "positions": 17276,
+    "uniqueChartAddresses": 8258,
+    "strips": 382,
+    "indexHash": "4b35d0e52e2691866c2272cf7e5e5d555198c57508833ebcf15d86dd48478314",
+    "positionHash": "b714b2ba030d51349948bc0e30f5673c366998340bcaf34fd02a125b906ba688"
+  },
+  "expected": {
+    "chartPointCount": 8258,
+    "chartTriangleCount": 16512
+  },
+  "supportedByLegacy": false,
+  "diagnostics": {
+    "exactOddSubstitution": {
+      "runs": 384,
+      "nonempty": 323,
+      "triangles": 16392,
+      "vertices": 17038,
+      "commonOrientedTriangles": 16392,
+      "commonCompleteStrips": 61,
+      "commonEmittedSeeds": 61,
+      "exactStripLengthSlots": 36,
+      "exactStripAddressSlots": 0,
+      "equalAddressSlots": 4,
+      "exactOrderedPositionRecords": 4,
+      "equalIndexTriples": 5,
+      "exactOrderedChartTriples": 0
+    },
+    "exactOddFallingDiagonal": {
+      "runs": 384,
+      "nonempty": 9,
+      "triangles": 390,
+      "vertices": 408,
+      "commonOrientedTriangles": 12,
+      "commonCompleteStrips": 1,
+      "commonEmittedSeeds": 1,
+      "exactStripLengthSlots": 2,
+      "exactStripAddressSlots": 1,
+      "equalAddressSlots": 1,
+      "exactOrderedPositionRecords": 1,
+      "equalIndexTriples": 4,
+      "exactOrderedChartTriples": 0
+    },
+    "wrappedEvenSeeds": {
+      "runs": 384,
+      "nonempty": 203,
+      "triangles": 12730,
+      "vertices": 13136,
+      "commonOrientedTriangles": 12730,
+      "commonCompleteStrips": 61,
+      "commonEmittedSeeds": 61,
+      "exactStripLengthSlots": 4,
+      "exactStripAddressSlots": 0,
+      "equalAddressSlots": 1,
+      "exactOrderedPositionRecords": 1,
+      "equalIndexTriples": 5,
+      "exactOrderedChartTriples": 0
+    },
+    "straightMeridians": {
+      "runs": 129,
+      "nonempty": 129,
+      "triangles": 16512,
+      "vertices": 16770,
+      "commonOrientedTriangles": 16512,
+      "commonCompleteStrips": 1,
+      "commonEmittedSeeds": 1,
+      "exactStripLengthSlots": 0,
+      "exactStripAddressSlots": 0,
+      "equalAddressSlots": 9,
+      "exactOrderedPositionRecords": 9,
+      "equalIndexTriples": 1,
+      "exactOrderedChartTriples": 0
+    }
+  },
+  "candidateSeedOverlap": 61,
+  "cachedSeedGrowth": {
+    "metrics": {
+      "reverse-either-plain": {
+        "coverage": 12045,
+        "exactlyReplayedStrips": 317,
+        "exactOrderedAddressSlots": 262,
+        "exactOrderedPositionRecords": 262,
+        "exactIndexBuffer": false,
+        "indexHash": "71786d158703d947957f6dfaaf5182affee19636e6b62e3fcdb5e25f99fb8bae",
+        "positionHash": "a748f302823da69d79570fb9fce4ce9907991874aaaf9c8cee4cbcf246cad630"
+      },
+      "reverse-either-reserve": {
+        "coverage": 16509,
+        "exactlyReplayedStrips": 380,
+        "exactOrderedAddressSlots": 396,
+        "exactOrderedPositionRecords": 396,
+        "exactIndexBuffer": false,
+        "indexHash": "84a424ec2f199752e2ece6d8e77e2dd4165ee066e14d34f44da6438ea6e24477",
+        "positionHash": "1d4aefb1d606a932b3848fbf7da946952af493045a244f9a5b1f8f8f78992c9a"
+      },
+      "reverse-last-plain": {
+        "coverage": 8013,
+        "exactlyReplayedStrips": 251,
+        "exactOrderedAddressSlots": 263,
+        "exactOrderedPositionRecords": 263,
+        "exactIndexBuffer": false,
+        "indexHash": "ec3d69fa552bbba795201f8a2a49545bd6e4342e63f38673fce1bb78de67023b",
+        "positionHash": "716e2a7c97b9f3e9962b89c0e1bc0a6f4b9e542de6c773afb7cdc848bb351e05"
+      },
+      "reverse-last-reserve": {
+        "coverage": 16509,
+        "exactlyReplayedStrips": 380,
+        "exactOrderedAddressSlots": 396,
+        "exactOrderedPositionRecords": 396,
+        "exactIndexBuffer": false,
+        "indexHash": "84a424ec2f199752e2ece6d8e77e2dd4165ee066e14d34f44da6438ea6e24477",
+        "positionHash": "1d4aefb1d606a932b3848fbf7da946952af493045a244f9a5b1f8f8f78992c9a"
+      },
+      "reverse-middle-plain": {
+        "coverage": 10395,
+        "exactlyReplayedStrips": 65,
+        "exactOrderedAddressSlots": 23,
+        "exactOrderedPositionRecords": 23,
+        "exactIndexBuffer": false,
+        "indexHash": "6e83e02f1e4dd604601441ea40ce8225c09b13b821fd786267406bb0ead40c97",
+        "positionHash": "c8049162e3925435c50f13a33b34ae609484a9b13964cdc559a5a37c03e42dd6"
+      },
+      "reverse-middle-reserve": {
+        "coverage": 16509,
+        "exactlyReplayedStrips": 374,
+        "exactOrderedAddressSlots": 396,
+        "exactOrderedPositionRecords": 396,
+        "exactIndexBuffer": false,
+        "indexHash": "e7a3c81f7f66fe9af5c24a449641fe7ecd126c1d48898913a3e32fde1f403e7a",
+        "positionHash": "8010b4a5cf2d87983dadd04fcfc63d65793a3f7ad67dfbb809140b27085f15b7"
+      },
+      "reverse-never-plain": {
+        "coverage": 10395,
+        "exactlyReplayedStrips": 65,
+        "exactOrderedAddressSlots": 23,
+        "exactOrderedPositionRecords": 23,
+        "exactIndexBuffer": false,
+        "indexHash": "6e83e02f1e4dd604601441ea40ce8225c09b13b821fd786267406bb0ead40c97",
+        "positionHash": "c8049162e3925435c50f13a33b34ae609484a9b13964cdc559a5a37c03e42dd6"
+      },
+      "reverse-never-reserve": {
+        "coverage": 16509,
+        "exactlyReplayedStrips": 374,
+        "exactOrderedAddressSlots": 396,
+        "exactOrderedPositionRecords": 396,
+        "exactIndexBuffer": false,
+        "indexHash": "e7a3c81f7f66fe9af5c24a449641fe7ecd126c1d48898913a3e32fde1f403e7a",
+        "positionHash": "8010b4a5cf2d87983dadd04fcfc63d65793a3f7ad67dfbb809140b27085f15b7"
+      },
+      "reverse-northLeadingCap-plain": {
+        "coverage": 16512,
+        "exactlyReplayedStrips": 382,
+        "exactOrderedAddressSlots": 17276,
+        "exactOrderedPositionRecords": 17276,
+        "exactIndexBuffer": true,
+        "indexHash": "4b35d0e52e2691866c2272cf7e5e5d555198c57508833ebcf15d86dd48478314",
+        "positionHash": "b714b2ba030d51349948bc0e30f5673c366998340bcaf34fd02a125b906ba688"
+      },
+      "reverse-northLeadingCap-reserve": {
+        "coverage": 16512,
+        "exactlyReplayedStrips": 382,
+        "exactOrderedAddressSlots": 17276,
+        "exactOrderedPositionRecords": 17276,
+        "exactIndexBuffer": true,
+        "indexHash": "4b35d0e52e2691866c2272cf7e5e5d555198c57508833ebcf15d86dd48478314",
+        "positionHash": "b714b2ba030d51349948bc0e30f5673c366998340bcaf34fd02a125b906ba688"
+      },
+      "reverse-eitherLeadingCap-plain": {
+        "coverage": 16385,
+        "exactlyReplayedStrips": 381,
+        "exactOrderedAddressSlots": 16761,
+        "exactOrderedPositionRecords": 16761,
+        "exactIndexBuffer": false,
+        "indexHash": "e2d57cbc74196c2bfcf9ff15e9717f74e1c2c3cb31cec548db889c2cad810c69",
+        "positionHash": "dd2a9b85401d4665cbf4aff27fe6fe45de03e778c98ce331586cb4763a42a60d"
+      },
+      "reverse-eitherLeadingCap-reserve": {
+        "coverage": 16385,
+        "exactlyReplayedStrips": 381,
+        "exactOrderedAddressSlots": 16761,
+        "exactOrderedPositionRecords": 16761,
+        "exactIndexBuffer": false,
+        "indexHash": "e2d57cbc74196c2bfcf9ff15e9717f74e1c2c3cb31cec548db889c2cad810c69",
+        "positionHash": "dd2a9b85401d4665cbf4aff27fe6fe45de03e778c98ce331586cb4763a42a60d"
+      },
+      "forward-either-plain": {
+        "coverage": 8459,
+        "exactlyReplayedStrips": 132,
+        "exactOrderedAddressSlots": 383,
+        "exactOrderedPositionRecords": 383,
+        "exactIndexBuffer": false,
+        "indexHash": "590e62be45dc4dc30ee4d5f77f2f22eb337378f0ed3addb3b68aa458cf275a17",
+        "positionHash": "3c950fed9bc9778c90361c0b3caaf95f7082b1e557c05dbb31cc0a47ae98053e"
+      },
+      "forward-either-reserve": {
+        "coverage": 16505,
+        "exactlyReplayedStrips": 251,
+        "exactOrderedAddressSlots": 381,
+        "exactOrderedPositionRecords": 381,
+        "exactIndexBuffer": false,
+        "indexHash": "16cffd4c18af7f05f841d9e36eaf86350093d0fca6a238d5247a2d234ba578ad",
+        "positionHash": "737db0c29605d64affc4e4388bf29959e739fbaa935d2b084057bcb6dbd9861e"
+      },
+      "forward-last-plain": {
+        "coverage": 8455,
+        "exactlyReplayedStrips": 191,
+        "exactOrderedAddressSlots": 7,
+        "exactOrderedPositionRecords": 7,
+        "exactIndexBuffer": false,
+        "indexHash": "0c6ac20c1b10f4a0dbc87b52c968817d9a1db020771f943df242ca303a2fdcf7",
+        "positionHash": "1477d665fdea87e08ff792db655a4788997c0810240eaa538d3461d689756793"
+      },
+      "forward-last-reserve": {
+        "coverage": 16505,
+        "exactlyReplayedStrips": 251,
+        "exactOrderedAddressSlots": 381,
+        "exactOrderedPositionRecords": 381,
+        "exactIndexBuffer": false,
+        "indexHash": "16cffd4c18af7f05f841d9e36eaf86350093d0fca6a238d5247a2d234ba578ad",
+        "positionHash": "737db0c29605d64affc4e4388bf29959e739fbaa935d2b084057bcb6dbd9861e"
+      },
+      "forward-middle-plain": {
+        "coverage": 3280,
+        "exactlyReplayedStrips": 120,
+        "exactOrderedAddressSlots": 5,
+        "exactOrderedPositionRecords": 5,
+        "exactIndexBuffer": false,
+        "indexHash": "9fc7102fb9279f045dc0332becaec69ff1e809b7dfc6669ef3be25f882f27f9e",
+        "positionHash": "d1819ad806ecbb93152268c20bb9abef9198342c681b2ff1a2a04e3aeb1f063d"
+      },
+      "forward-middle-reserve": {
+        "coverage": 5990,
+        "exactlyReplayedStrips": 130,
+        "exactOrderedAddressSlots": 383,
+        "exactOrderedPositionRecords": 383,
+        "exactIndexBuffer": false,
+        "indexHash": "01bef9945197dceb55e728a69da54f4ffc416dbd90291f90f3c1e9165a3834e4",
+        "positionHash": "5d19c700475ef990900b1b63dbd1bb735a1c4ff10199a76ce53a272f268f727f"
+      },
+      "forward-never-plain": {
+        "coverage": 3286,
+        "exactlyReplayedStrips": 118,
+        "exactOrderedAddressSlots": 5,
+        "exactOrderedPositionRecords": 5,
+        "exactIndexBuffer": false,
+        "indexHash": "6efaad656c8bd6a6718d541086ff7656ed9125ffdc7d9b7b5b14456486b9b274",
+        "positionHash": "cde918747d384ebdc2afd5ee8d099e453c24e165440c49abca13db3882d08664"
+      },
+      "forward-never-reserve": {
+        "coverage": 5990,
+        "exactlyReplayedStrips": 130,
+        "exactOrderedAddressSlots": 383,
+        "exactOrderedPositionRecords": 383,
+        "exactIndexBuffer": false,
+        "indexHash": "01bef9945197dceb55e728a69da54f4ffc416dbd90291f90f3c1e9165a3834e4",
+        "positionHash": "5d19c700475ef990900b1b63dbd1bb735a1c4ff10199a76ce53a272f268f727f"
+      },
+      "forward-northLeadingCap-plain": {
+        "coverage": 8459,
+        "exactlyReplayedStrips": 132,
+        "exactOrderedAddressSlots": 383,
+        "exactOrderedPositionRecords": 383,
+        "exactIndexBuffer": false,
+        "indexHash": "590e62be45dc4dc30ee4d5f77f2f22eb337378f0ed3addb3b68aa458cf275a17",
+        "positionHash": "3c950fed9bc9778c90361c0b3caaf95f7082b1e557c05dbb31cc0a47ae98053e"
+      },
+      "forward-northLeadingCap-reserve": {
+        "coverage": 16505,
+        "exactlyReplayedStrips": 251,
+        "exactOrderedAddressSlots": 381,
+        "exactOrderedPositionRecords": 381,
+        "exactIndexBuffer": false,
+        "indexHash": "16cffd4c18af7f05f841d9e36eaf86350093d0fca6a238d5247a2d234ba578ad",
+        "positionHash": "737db0c29605d64affc4e4388bf29959e739fbaa935d2b084057bcb6dbd9861e"
+      },
+      "forward-eitherLeadingCap-plain": {
+        "coverage": 8459,
+        "exactlyReplayedStrips": 132,
+        "exactOrderedAddressSlots": 383,
+        "exactOrderedPositionRecords": 383,
+        "exactIndexBuffer": false,
+        "indexHash": "590e62be45dc4dc30ee4d5f77f2f22eb337378f0ed3addb3b68aa458cf275a17",
+        "positionHash": "3c950fed9bc9778c90361c0b3caaf95f7082b1e557c05dbb31cc0a47ae98053e"
+      },
+      "forward-eitherLeadingCap-reserve": {
+        "coverage": 16378,
+        "exactlyReplayedStrips": 250,
+        "exactOrderedAddressSlots": 381,
+        "exactOrderedPositionRecords": 381,
+        "exactIndexBuffer": false,
+        "indexHash": "600fea152c4300e65fbe23b4e671eeb96d6a37259145dcf005897ba528726796",
+        "positionHash": "0b9e4d705cc35d3893e6bcb0738c3ad72fa1aced961a5939f73a8af9add95096"
+      }
+    },
+    "traces": {
+      "reverse": {
+        "counts": {
+          "stoppedAtPoleWithUnusedAdjacentTriangle": 130,
+          "stoppedBeforeUnusedAdjacentTriangle": 1,
+          "stoppedExhaustedAdjacentTriangle": 251
+        },
+        "examples": {
+          "stoppedBeforeUnusedAdjacentTriangle": {
+            "index": 380,
+            "length": 3,
+            "edge": [
+              [
+                68,
+                64
+              ],
+              [
+                69,
+                64
+              ]
+            ],
+            "next": [
+              68,
+              63
+            ],
+            "nextSeedIndex": -1
+          }
+        }
+      },
+      "forward": {
+        "counts": {
+          "stoppedAtPoleWithUnusedAdjacentTriangle": 126,
+          "stoppedExhaustedAdjacentTriangle": 131,
+          "stoppedBeforeUnusedAdjacentTriangle": 125
+        },
+        "examples": {
+          "stoppedBeforeUnusedAdjacentTriangle": {
+            "index": 126,
+            "length": 3,
+            "edge": [
+              [
+                3,
+                64
+              ],
+              [
+                3,
+                63
+              ]
+            ],
+            "next": [
+              2,
+              63
+            ],
+            "nextSeedIndex": -1
+          }
+        }
+      }
+    }
+  },
+  "nativePositionArithmetic": {
+    "legacyRecurrence": {
+      "exactBits": 17276,
+      "coordinatesIgnoringZeroSign": 17276,
+      "uniqueExactBits": 8258,
+      "uniqueIgnoringZeroSign": 8258,
+      "maxMetres": 0,
+      "mismatchRows": {}
+    },
+    "directAngles": {
+      "exactBits": 17276,
+      "coordinatesIgnoringZeroSign": 17276,
+      "uniqueExactBits": 8258,
+      "uniqueIgnoringZeroSign": 8258,
+      "maxMetres": 0,
+      "mismatchRows": {}
+    }
+  },
+  "replayWithCacheSeeds": {
+    "provided": 382,
+    "strands": {
+      "falling": {
+        "coverage": 386,
+        "matchingRuns": 130
+      },
+      "rising": {
+        "coverage": 12045,
+        "matchingRuns": 317
+      }
+    },
+    "exactAddressSlots": 262
+  }
+}

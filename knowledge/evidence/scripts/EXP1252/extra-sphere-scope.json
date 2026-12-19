@@ -1,0 +1,49 @@
+[
+  {
+    "sha": "c2310afe25ad6536400aa091cda208090861e39c8ce62c0617b21e452f53191b",
+    "ole": false,
+    "schema": "SCH_3601228_36001_13006",
+    "declaredSaveCodes": [
+      18000
+    ],
+    "displayWriter": 18000,
+    "faceCount": 4,
+    "nativeSphereFaces": [],
+    "savedFaces": [
+      {
+        "vertices": 2412,
+        "strips": 84,
+        "triangles": 2244
+      },
+      {
+        "vertices": 2412,
+        "strips": 84,
+        "triangles": 2244
+      }
+    ]
+  },
+  {
+    "sha": "c8d5882c9abda0060f70875b034110314b549168fb22f61a0cd8cb6919920b97",
+    "ole": false,
+    "schema": "SCH_3301255_33103_13006",
+    "declaredSaveCodes": [
+      15000
+    ],
+    "displayWriter": 15000,
+    "faceCount": 1,
+    "nativeSphereFaces": [
+      {
+        "id": 34,
+        "loops": [],
+        "radiusMetres": 0.009525
+      }
+    ],
+    "savedFaces": [
+      {
+        "vertices": 5004,
+        "strips": 258,
+        "triangles": 4488
+      }
+    ]
+  }
+]
