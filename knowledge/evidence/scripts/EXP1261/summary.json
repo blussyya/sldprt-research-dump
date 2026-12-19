@@ -1,0 +1,3736 @@
+[
+  {
+    "label": "sattarov",
+    "sha": "7339835a598b3ca806ebb31bff48c3ae82cb2fa566f438668ad7a557a0f824bf",
+    "schema": "SCH_2800174_28002_13006",
+    "grid": [
+      39,
+      20
+    ],
+    "ref": {
+      "records": 1664,
+      "uniqueChartAddresses": 743,
+      "maxAddressErrorRadians": 4.5763294487244366e-8,
+      "addressDuplicationOutliers": [],
+      "signedPositionsSHA256": "8494e4fbfabacdcccc8f61b0b3add97e9f60d5758868303f72608a849ad9bdc0"
+    },
+    "sourceOnly": {
+      "sha": "7339835a598b3ca806ebb31bff48c3ae82cb2fa566f438668ad7a557a0f824bf",
+      "schema": "SCH_2800174_28002_13006",
+      "partition": "Contents/Config-0-Partition",
+      "grid": [
+        39,
+        20
+      ],
+      "uniqueChartSize": 743,
+      "uniqueChartPositionsSHA256": "ad18e7ddec0f0398a4316272921b754a5a3e1a6329ab32968292c9594789f361",
+      "orders": {
+        "legacy": {
+          "rejected": true
+        },
+        "modern": {
+          "rejected": true
+        }
+      }
+    },
+    "cacheAligned": {
+      "exp1259ScalarOrder": {
+        "matches": 1582,
+        "unique": 704,
+        "changedAxes": [
+          82,
+          0,
+          0
+        ],
+        "latitudeMisses": {
+          "10": 82
+        },
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 2,
+        "lastAzimuthMisses": 2,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 3.330669102826791e-19,
+        "positionSHA256": "f84ea5b903a91dc368d48acb1599ea75fd081f07b58372ef52743d6ae08342cb"
+      },
+      "exp1252ScalarStep": {
+        "matches": 1582,
+        "unique": 704,
+        "changedAxes": [
+          82,
+          0,
+          0
+        ],
+        "latitudeMisses": {
+          "10": 82
+        },
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 2,
+        "lastAzimuthMisses": 2,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 3.330669102826791e-19,
+        "positionSHA256": "f84ea5b903a91dc368d48acb1599ea75fd081f07b58372ef52743d6ae08342cb"
+      },
+      "exp1246SenseRecurrence": {
+        "matches": 1582,
+        "unique": 704,
+        "changedAxes": [
+          82,
+          0,
+          0
+        ],
+        "latitudeMisses": {
+          "10": 82
+        },
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 2,
+        "lastAzimuthMisses": 2,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 3.330669102826791e-19,
+        "positionSHA256": "03f5de7937a6960e8ab235eba3fa47d2390118ead84f52ca4677a02fcdf14c31"
+      },
+      "exp1250DirectLatitude": {
+        "matches": 1582,
+        "unique": 704,
+        "changedAxes": [
+          82,
+          0,
+          0
+        ],
+        "latitudeMisses": {
+          "10": 82
+        },
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 2,
+        "lastAzimuthMisses": 2,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 3.330669102826791e-19,
+        "positionSHA256": "f84ea5b903a91dc368d48acb1599ea75fd081f07b58372ef52743d6ae08342cb"
+      },
+      "exp1250FixedNegative": {
+        "matches": 1582,
+        "unique": 704,
+        "changedAxes": [
+          82,
+          0,
+          0
+        ],
+        "latitudeMisses": {
+          "10": 82
+        },
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 2,
+        "lastAzimuthMisses": 2,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 3.330669102826791e-19,
+        "positionSHA256": "03f5de7937a6960e8ab235eba3fa47d2390118ead84f52ca4677a02fcdf14c31"
+      },
+      "exp1250FixedPositive": {
+        "matches": 1582,
+        "unique": 704,
+        "changedAxes": [
+          82,
+          0,
+          0
+        ],
+        "latitudeMisses": {
+          "10": 82
+        },
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 2,
+        "lastAzimuthMisses": 2,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 2.6645352305626446e-18,
+        "positionSHA256": "a1fc23d150041a37288d3bae03963896ecfdfca86cd640000ca76c35b41e52c1"
+      },
+      "forwardLatitudePair": {
+        "matches": 1625,
+        "unique": 742,
+        "changedAxes": [
+          0,
+          39,
+          0
+        ],
+        "latitudeMisses": {
+          "20": 39
+        },
+        "southPole": 0,
+        "northPole": 39,
+        "exactFirstAzimuthMisses": 0,
+        "lastAzimuthMisses": 0,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 2.400122553363065e-18,
+        "positionSHA256": "a4863d3ee9639fada598929cffb8edcde836556cf46a7c94810dee9f54fc8e8e"
+      },
+      "forwardLatitudeSine": {
+        "matches": 1664,
+        "unique": 743,
+        "changedAxes": [
+          0,
+          0,
+          0
+        ],
+        "latitudeMisses": {},
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 0,
+        "lastAzimuthMisses": 0,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 0,
+        "positionSHA256": "8494e4fbfabacdcccc8f61b0b3add97e9f60d5758868303f72608a849ad9bdc0"
+      },
+      "forwardLatitudeSineDirectPoles": {
+        "matches": 1664,
+        "unique": 743,
+        "changedAxes": [
+          0,
+          0,
+          0
+        ],
+        "latitudeMisses": {},
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 0,
+        "lastAzimuthMisses": 0,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 0,
+        "positionSHA256": "8494e4fbfabacdcccc8f61b0b3add97e9f60d5758868303f72608a849ad9bdc0"
+      },
+      "backwardLatitudeSineDirectPoles": {
+        "matches": 1582,
+        "unique": 704,
+        "changedAxes": [
+          82,
+          0,
+          0
+        ],
+        "latitudeMisses": {
+          "10": 82
+        },
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 2,
+        "lastAzimuthMisses": 2,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 6.661338205653582e-19,
+        "positionSHA256": "21065031e009072053f15f9eea483033d89a126f08a120f030557b0028a9c483"
+      }
+    },
+    "nativeOrder": {
+      "legacy": {
+        "rejected": true
+      },
+      "modern": {
+        "rejected": true
+      }
+    },
+    "firstRemainingExample": null
+  },
+  {
+    "label": "mahsa",
+    "sha": "f4f467d3579bbe82d7aa21ddb4b727487be38d946f8a78581db74464a20874f3",
+    "schema": "SCH_3401254_34101_13006",
+    "grid": [
+      68,
+      34
+    ],
+    "ref": {
+      "records": 5004,
+      "uniqueChartAddresses": 2246,
+      "maxAddressErrorRadians": 3.4950923488707986e-8,
+      "addressDuplicationOutliers": [],
+      "signedPositionsSHA256": "aa8fa876b80a2d8676a4dcddf482bd05bf4fbbb9481414ca41f39a9d9f1ba3e5"
+    },
+    "sourceOnly": {
+      "sha": "f4f467d3579bbe82d7aa21ddb4b727487be38d946f8a78581db74464a20874f3",
+      "schema": "SCH_3401254_34101_13006",
+      "partition": "Contents/Config-0-Partition",
+      "grid": [
+        68,
+        34
+      ],
+      "uniqueChartSize": 2246,
+      "uniqueChartPositionsSHA256": "af047e5ff1be71bc2dc604623850b6cc2823e5526b9ca825a09991ea53530b22",
+      "orders": {
+        "legacy": {
+          "addressRecords": 4884,
+          "indexSHA256": "333a10f37829b9846c042e6758885d4aceec9d5def92360828c1c15eed51c586",
+          "positionSHA256": "0288f9f6c388d9b2fca954d6ae1f7db9b1c9c9680e89db31a89261b686c2babe"
+        },
+        "modern": {
+          "addressRecords": 5004,
+          "indexSHA256": "e78289eb8c4d8584b05f525268130990a45eca505615e8758a05cfd93de78f35",
+          "positionSHA256": "aa8fa876b80a2d8676a4dcddf482bd05bf4fbbb9481414ca41f39a9d9f1ba3e5"
+        }
+      }
+    },
+    "cacheAligned": {
+      "exp1259ScalarOrder": {
+        "matches": 4653,
+        "unique": 2082,
+        "changedAxes": [
+          144,
+          144,
+          70
+        ],
+        "latitudeMisses": {
+          "1": 7,
+          "2": 6,
+          "3": 6,
+          "4": 7,
+          "5": 6,
+          "6": 6,
+          "7": 6,
+          "8": 6,
+          "9": 6,
+          "10": 6,
+          "11": 6,
+          "12": 6,
+          "13": 6,
+          "14": 6,
+          "15": 7,
+          "16": 8,
+          "17": 144,
+          "18": 8,
+          "19": 6,
+          "20": 6,
+          "21": 8,
+          "22": 6,
+          "23": 6,
+          "24": 6,
+          "25": 6,
+          "26": 6,
+          "27": 6,
+          "28": 6,
+          "29": 6,
+          "30": 6,
+          "31": 6,
+          "32": 6,
+          "33": 12
+        },
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 2,
+        "lastAzimuthMisses": 2,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 1.96917644687154e-18,
+        "positionSHA256": "db356a92ef36deebc4ef0fa2c7c9b8d645530f5ca8cf4e3daa0dffaeaddd3c23"
+      },
+      "exp1252ScalarStep": {
+        "matches": 4653,
+        "unique": 2082,
+        "changedAxes": [
+          144,
+          144,
+          70
+        ],
+        "latitudeMisses": {
+          "1": 7,
+          "2": 6,
+          "3": 6,
+          "4": 7,
+          "5": 6,
+          "6": 6,
+          "7": 6,
+          "8": 6,
+          "9": 6,
+          "10": 6,
+          "11": 6,
+          "12": 6,
+          "13": 6,
+          "14": 6,
+          "15": 7,
+          "16": 8,
+          "17": 144,
+          "18": 8,
+          "19": 6,
+          "20": 6,
+          "21": 8,
+          "22": 6,
+          "23": 6,
+          "24": 6,
+          "25": 6,
+          "26": 6,
+          "27": 6,
+          "28": 6,
+          "29": 6,
+          "30": 6,
+          "31": 6,
+          "32": 6,
+          "33": 12
+        },
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 2,
+        "lastAzimuthMisses": 2,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 1.96917644687154e-18,
+        "positionSHA256": "db356a92ef36deebc4ef0fa2c7c9b8d645530f5ca8cf4e3daa0dffaeaddd3c23"
+      },
+      "exp1246SenseRecurrence": {
+        "matches": 4860,
+        "unique": 2178,
+        "changedAxes": [
+          144,
+          0,
+          0
+        ],
+        "latitudeMisses": {
+          "17": 144
+        },
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 2,
+        "lastAzimuthMisses": 2,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 4.996003395746245e-19,
+        "positionSHA256": "15135aabad1c2907b9d2f9814f2d88ae60d6f7a3331008d6dfc0d5ef24ba590d"
+      },
+      "exp1250DirectLatitude": {
+        "matches": 4860,
+        "unique": 2178,
+        "changedAxes": [
+          144,
+          0,
+          0
+        ],
+        "latitudeMisses": {
+          "17": 144
+        },
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 2,
+        "lastAzimuthMisses": 2,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 4.996003395746245e-19,
+        "positionSHA256": "15135aabad1c2907b9d2f9814f2d88ae60d6f7a3331008d6dfc0d5ef24ba590d"
+      },
+      "exp1250FixedNegative": {
+        "matches": 4860,
+        "unique": 2178,
+        "changedAxes": [
+          144,
+          0,
+          0
+        ],
+        "latitudeMisses": {
+          "17": 144
+        },
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 2,
+        "lastAzimuthMisses": 2,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 4.996003395746245e-19,
+        "positionSHA256": "15135aabad1c2907b9d2f9814f2d88ae60d6f7a3331008d6dfc0d5ef24ba590d"
+      },
+      "exp1250FixedPositive": {
+        "matches": 4860,
+        "unique": 2178,
+        "changedAxes": [
+          144,
+          0,
+          0
+        ],
+        "latitudeMisses": {
+          "17": 144
+        },
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 2,
+        "lastAzimuthMisses": 2,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 3.3306689994292145e-18,
+        "positionSHA256": "506d25e8f44bd0fa2dcc515afc4b279e98a412100cbf4d6fd3d52b0793daaa77"
+      },
+      "forwardLatitudePair": {
+        "matches": 4936,
+        "unique": 2245,
+        "changedAxes": [
+          0,
+          68,
+          0
+        ],
+        "latitudeMisses": {
+          "34": 68
+        },
+        "southPole": 0,
+        "northPole": 68,
+        "exactFirstAzimuthMisses": 0,
+        "lastAzimuthMisses": 0,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 1.2343883932230824e-18,
+        "positionSHA256": "59121943b2e89eb2ecd4796111f523c3d0cff0c4e69c0afa8dfa098af29268a1"
+      },
+      "forwardLatitudeSine": {
+        "matches": 5004,
+        "unique": 2246,
+        "changedAxes": [
+          0,
+          0,
+          0
+        ],
+        "latitudeMisses": {},
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 0,
+        "lastAzimuthMisses": 0,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 0,
+        "positionSHA256": "aa8fa876b80a2d8676a4dcddf482bd05bf4fbbb9481414ca41f39a9d9f1ba3e5"
+      },
+      "forwardLatitudeSineDirectPoles": {
+        "matches": 5004,
+        "unique": 2246,
+        "changedAxes": [
+          0,
+          0,
+          0
+        ],
+        "latitudeMisses": {},
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 0,
+        "lastAzimuthMisses": 0,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 0,
+        "positionSHA256": "aa8fa876b80a2d8676a4dcddf482bd05bf4fbbb9481414ca41f39a9d9f1ba3e5"
+      },
+      "backwardLatitudeSineDirectPoles": {
+        "matches": 4860,
+        "unique": 2178,
+        "changedAxes": [
+          144,
+          0,
+          0
+        ],
+        "latitudeMisses": {
+          "17": 144
+        },
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 2,
+        "lastAzimuthMisses": 2,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 9.99200679149249e-19,
+        "positionSHA256": "81e032798eaf1698b403ab55989a002cc5accfa55eacd90a5a9a56e5bd1bea28"
+      }
+    },
+    "nativeOrder": {
+      "legacy": {
+        "rejected": false,
+        "predictedRecords": 4884,
+        "matchingAddressSlots": 8,
+        "exactIndexOrder": false,
+        "variants": {
+          "exp1259ScalarOrder": {
+            "signedMatches": 8,
+            "sha": "198914be3775051cae20537ead8b40e0cd6d61b4344bc41e34b3eff10e6b6716"
+          },
+          "exp1252ScalarStep": {
+            "signedMatches": 8,
+            "sha": "198914be3775051cae20537ead8b40e0cd6d61b4344bc41e34b3eff10e6b6716"
+          },
+          "exp1246SenseRecurrence": {
+            "signedMatches": 8,
+            "sha": "6848825cad974dbd32b4c5763a6caee81cfdea9ac7921daa184d24885dd5e274"
+          },
+          "exp1250DirectLatitude": {
+            "signedMatches": 8,
+            "sha": "6848825cad974dbd32b4c5763a6caee81cfdea9ac7921daa184d24885dd5e274"
+          },
+          "exp1250FixedNegative": {
+            "signedMatches": 8,
+            "sha": "6848825cad974dbd32b4c5763a6caee81cfdea9ac7921daa184d24885dd5e274"
+          },
+          "exp1250FixedPositive": {
+            "signedMatches": 8,
+            "sha": "a752a82515bb1c49a70ed0bf0ce571f4a6218b27da5a0a8bea0e590606cc0310"
+          },
+          "forwardLatitudePair": {
+            "signedMatches": 8,
+            "sha": "e28b66524e38354a5a9e49d28ea53ed8840740922319547d8a560d9734d247e7"
+          },
+          "forwardLatitudeSine": {
+            "signedMatches": 8,
+            "sha": "0288f9f6c388d9b2fca954d6ae1f7db9b1c9c9680e89db31a89261b686c2babe"
+          },
+          "forwardLatitudeSineDirectPoles": {
+            "signedMatches": 8,
+            "sha": "0288f9f6c388d9b2fca954d6ae1f7db9b1c9c9680e89db31a89261b686c2babe"
+          },
+          "backwardLatitudeSineDirectPoles": {
+            "signedMatches": 8,
+            "sha": "c053370e830385a73f98220fabbc4e53e57d5fd810f053926cf3ecd8377ac24c"
+          }
+        }
+      },
+      "modern": {
+        "rejected": false,
+        "predictedRecords": 5004,
+        "matchingAddressSlots": 5004,
+        "exactIndexOrder": true,
+        "variants": {
+          "exp1259ScalarOrder": {
+            "signedMatches": 4653,
+            "sha": "db356a92ef36deebc4ef0fa2c7c9b8d645530f5ca8cf4e3daa0dffaeaddd3c23"
+          },
+          "exp1252ScalarStep": {
+            "signedMatches": 4653,
+            "sha": "db356a92ef36deebc4ef0fa2c7c9b8d645530f5ca8cf4e3daa0dffaeaddd3c23"
+          },
+          "exp1246SenseRecurrence": {
+            "signedMatches": 4860,
+            "sha": "15135aabad1c2907b9d2f9814f2d88ae60d6f7a3331008d6dfc0d5ef24ba590d"
+          },
+          "exp1250DirectLatitude": {
+            "signedMatches": 4860,
+            "sha": "15135aabad1c2907b9d2f9814f2d88ae60d6f7a3331008d6dfc0d5ef24ba590d"
+          },
+          "exp1250FixedNegative": {
+            "signedMatches": 4860,
+            "sha": "15135aabad1c2907b9d2f9814f2d88ae60d6f7a3331008d6dfc0d5ef24ba590d"
+          },
+          "exp1250FixedPositive": {
+            "signedMatches": 4860,
+            "sha": "506d25e8f44bd0fa2dcc515afc4b279e98a412100cbf4d6fd3d52b0793daaa77"
+          },
+          "forwardLatitudePair": {
+            "signedMatches": 4936,
+            "sha": "59121943b2e89eb2ecd4796111f523c3d0cff0c4e69c0afa8dfa098af29268a1"
+          },
+          "forwardLatitudeSine": {
+            "signedMatches": 5004,
+            "sha": "aa8fa876b80a2d8676a4dcddf482bd05bf4fbbb9481414ca41f39a9d9f1ba3e5"
+          },
+          "forwardLatitudeSineDirectPoles": {
+            "signedMatches": 5004,
+            "sha": "aa8fa876b80a2d8676a4dcddf482bd05bf4fbbb9481414ca41f39a9d9f1ba3e5"
+          },
+          "backwardLatitudeSineDirectPoles": {
+            "signedMatches": 4860,
+            "sha": "81e032798eaf1698b403ab55989a002cc5accfa55eacd90a5a9a56e5bd1bea28"
+          }
+        }
+      }
+    },
+    "firstRemainingExample": null
+  },
+  {
+    "label": "nickel",
+    "sha": "54b942958d76f039d076fa0b0eff0cb5f6573a9d9447776d1e2f730ba720394f",
+    "schema": "SCH_3100290_31001_13006",
+    "grid": [
+      68,
+      34
+    ],
+    "ref": {
+      "records": 5004,
+      "uniqueChartAddresses": 2246,
+      "maxAddressErrorRadians": 3.4950923488707986e-8,
+      "addressDuplicationOutliers": [],
+      "signedPositionsSHA256": "4717951614cd1e4fa94f6d6de3203669a1e94cc04ce92503e201e361acd11efa"
+    },
+    "sourceOnly": {
+      "sha": "54b942958d76f039d076fa0b0eff0cb5f6573a9d9447776d1e2f730ba720394f",
+      "schema": "SCH_3100290_31001_13006",
+      "partition": "Contents/Config-0-Partition",
+      "grid": [
+        68,
+        34
+      ],
+      "uniqueChartSize": 2246,
+      "uniqueChartPositionsSHA256": "6fc5e0eb6171c846229fca2825844e8b81ccc65ceafb202b7534212da92721c4",
+      "orders": {
+        "legacy": {
+          "addressRecords": 4884,
+          "indexSHA256": "333a10f37829b9846c042e6758885d4aceec9d5def92360828c1c15eed51c586",
+          "positionSHA256": "5f8fed0706689ef55245486f2dc5e9a4d34d8983b6abbc27c91cc454fe4ab5e7"
+        },
+        "modern": {
+          "addressRecords": 5004,
+          "indexSHA256": "e78289eb8c4d8584b05f525268130990a45eca505615e8758a05cfd93de78f35",
+          "positionSHA256": "17c0fab31ebcbc130c31037610a3ddb8f2230cded866419010f8f35c3a14fd2b"
+        }
+      }
+    },
+    "cacheAligned": {
+      "exp1259ScalarOrder": {
+        "matches": 4653,
+        "unique": 2082,
+        "changedAxes": [
+          144,
+          144,
+          70
+        ],
+        "latitudeMisses": {
+          "1": 7,
+          "2": 6,
+          "3": 6,
+          "4": 7,
+          "5": 6,
+          "6": 6,
+          "7": 6,
+          "8": 6,
+          "9": 6,
+          "10": 6,
+          "11": 6,
+          "12": 6,
+          "13": 6,
+          "14": 6,
+          "15": 7,
+          "16": 8,
+          "17": 144,
+          "18": 8,
+          "19": 6,
+          "20": 6,
+          "21": 8,
+          "22": 6,
+          "23": 6,
+          "24": 6,
+          "25": 6,
+          "26": 6,
+          "27": 6,
+          "28": 6,
+          "29": 6,
+          "30": 6,
+          "31": 6,
+          "32": 6,
+          "33": 12
+        },
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 2,
+        "lastAzimuthMisses": 2,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 4.702366272408802e-18,
+        "positionSHA256": "eb21f8edfdf66dcd3a4c6d22edfbc16e1cbf36c69e3761ec5e49a03bfd1e129f"
+      },
+      "exp1252ScalarStep": {
+        "matches": 4653,
+        "unique": 2082,
+        "changedAxes": [
+          144,
+          144,
+          70
+        ],
+        "latitudeMisses": {
+          "1": 7,
+          "2": 6,
+          "3": 6,
+          "4": 7,
+          "5": 6,
+          "6": 6,
+          "7": 6,
+          "8": 6,
+          "9": 6,
+          "10": 6,
+          "11": 6,
+          "12": 6,
+          "13": 6,
+          "14": 6,
+          "15": 7,
+          "16": 8,
+          "17": 144,
+          "18": 8,
+          "19": 6,
+          "20": 6,
+          "21": 8,
+          "22": 6,
+          "23": 6,
+          "24": 6,
+          "25": 6,
+          "26": 6,
+          "27": 6,
+          "28": 6,
+          "29": 6,
+          "30": 6,
+          "31": 6,
+          "32": 6,
+          "33": 12
+        },
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 2,
+        "lastAzimuthMisses": 2,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 4.702366272408802e-18,
+        "positionSHA256": "eb21f8edfdf66dcd3a4c6d22edfbc16e1cbf36c69e3761ec5e49a03bfd1e129f"
+      },
+      "exp1246SenseRecurrence": {
+        "matches": 4860,
+        "unique": 2178,
+        "changedAxes": [
+          144,
+          0,
+          0
+        ],
+        "latitudeMisses": {
+          "17": 144
+        },
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 2,
+        "lastAzimuthMisses": 2,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 4.702366272408802e-18,
+        "positionSHA256": "cc4b984daf613cc6369ae68210733d4cb12d42a189dbed28db6cd284acea341b"
+      },
+      "exp1250DirectLatitude": {
+        "matches": 4860,
+        "unique": 2178,
+        "changedAxes": [
+          144,
+          0,
+          0
+        ],
+        "latitudeMisses": {
+          "17": 144
+        },
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 2,
+        "lastAzimuthMisses": 2,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 4.702366272408802e-18,
+        "positionSHA256": "cc4b984daf613cc6369ae68210733d4cb12d42a189dbed28db6cd284acea341b"
+      },
+      "exp1250FixedNegative": {
+        "matches": 4860,
+        "unique": 2178,
+        "changedAxes": [
+          144,
+          0,
+          0
+        ],
+        "latitudeMisses": {
+          "17": 144
+        },
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 2,
+        "lastAzimuthMisses": 2,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 4.702366272408802e-18,
+        "positionSHA256": "cc4b984daf613cc6369ae68210733d4cb12d42a189dbed28db6cd284acea341b"
+      },
+      "exp1250FixedPositive": {
+        "matches": 4860,
+        "unique": 2178,
+        "changedAxes": [
+          144,
+          0,
+          0
+        ],
+        "latitudeMisses": {
+          "17": 144
+        },
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 2,
+        "lastAzimuthMisses": 2,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 8.720969334049634e-19,
+        "positionSHA256": "3ba2f91ea384985002d45a71cbeb5625e14b0488e49462a41e6945670a452f0a"
+      },
+      "forwardLatitudePair": {
+        "matches": 4792,
+        "unique": 2177,
+        "changedAxes": [
+          144,
+          68,
+          0
+        ],
+        "latitudeMisses": {
+          "17": 144,
+          "34": 68
+        },
+        "southPole": 0,
+        "northPole": 68,
+        "exactFirstAzimuthMisses": 2,
+        "lastAzimuthMisses": 2,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 4.202765932834178e-18,
+        "positionSHA256": "bec9d6b624451bdaaa71e5dd517df85476a297678406f357509194d44ddb42eb"
+      },
+      "forwardLatitudeSine": {
+        "matches": 4860,
+        "unique": 2178,
+        "changedAxes": [
+          144,
+          0,
+          0
+        ],
+        "latitudeMisses": {
+          "17": 144
+        },
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 2,
+        "lastAzimuthMisses": 2,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 4.202765932834178e-18,
+        "positionSHA256": "17c0fab31ebcbc130c31037610a3ddb8f2230cded866419010f8f35c3a14fd2b"
+      },
+      "forwardLatitudeSineDirectPoles": {
+        "matches": 4860,
+        "unique": 2178,
+        "changedAxes": [
+          144,
+          0,
+          0
+        ],
+        "latitudeMisses": {
+          "17": 144
+        },
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 2,
+        "lastAzimuthMisses": 2,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 4.202765932834178e-18,
+        "positionSHA256": "17c0fab31ebcbc130c31037610a3ddb8f2230cded866419010f8f35c3a14fd2b"
+      },
+      "backwardLatitudeSineDirectPoles": {
+        "matches": 4860,
+        "unique": 2178,
+        "changedAxes": [
+          144,
+          0,
+          0
+        ],
+        "latitudeMisses": {
+          "17": 144
+        },
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 2,
+        "lastAzimuthMisses": 2,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 5.201966611983427e-18,
+        "positionSHA256": "f1978ef7f754f3bef3345a4ee414ca6e6fb918876b79f5191994562cee8863dc"
+      }
+    },
+    "nativeOrder": {
+      "legacy": {
+        "rejected": false,
+        "predictedRecords": 4884,
+        "matchingAddressSlots": 8,
+        "exactIndexOrder": false,
+        "variants": {
+          "exp1259ScalarOrder": {
+            "signedMatches": 8,
+            "sha": "de20d68ad802bdf7f95658389b53865532dc1ce5fb992573dd3b77fc73c19fb9"
+          },
+          "exp1252ScalarStep": {
+            "signedMatches": 8,
+            "sha": "de20d68ad802bdf7f95658389b53865532dc1ce5fb992573dd3b77fc73c19fb9"
+          },
+          "exp1246SenseRecurrence": {
+            "signedMatches": 8,
+            "sha": "d7b4d124afdf152efbda11815d1cccb90c0bfdaa55def3ebe27a87929b4d4b28"
+          },
+          "exp1250DirectLatitude": {
+            "signedMatches": 8,
+            "sha": "d7b4d124afdf152efbda11815d1cccb90c0bfdaa55def3ebe27a87929b4d4b28"
+          },
+          "exp1250FixedNegative": {
+            "signedMatches": 8,
+            "sha": "d7b4d124afdf152efbda11815d1cccb90c0bfdaa55def3ebe27a87929b4d4b28"
+          },
+          "exp1250FixedPositive": {
+            "signedMatches": 8,
+            "sha": "46e5c6a563820ee2a94fc197c2aef840f3538121afc4e9e2add2fef590dca79b"
+          },
+          "forwardLatitudePair": {
+            "signedMatches": 8,
+            "sha": "4c9d8170c8b232e145179883126cbfa30083c814a40e572a9c5f3ab654883bd1"
+          },
+          "forwardLatitudeSine": {
+            "signedMatches": 8,
+            "sha": "5f8fed0706689ef55245486f2dc5e9a4d34d8983b6abbc27c91cc454fe4ab5e7"
+          },
+          "forwardLatitudeSineDirectPoles": {
+            "signedMatches": 8,
+            "sha": "5f8fed0706689ef55245486f2dc5e9a4d34d8983b6abbc27c91cc454fe4ab5e7"
+          },
+          "backwardLatitudeSineDirectPoles": {
+            "signedMatches": 8,
+            "sha": "c99cc8058114ff870c4ec7d75fe48d6d289bddff9cc05fbe2082c84c0eaf09d6"
+          }
+        }
+      },
+      "modern": {
+        "rejected": false,
+        "predictedRecords": 5004,
+        "matchingAddressSlots": 5004,
+        "exactIndexOrder": true,
+        "variants": {
+          "exp1259ScalarOrder": {
+            "signedMatches": 4653,
+            "sha": "eb21f8edfdf66dcd3a4c6d22edfbc16e1cbf36c69e3761ec5e49a03bfd1e129f"
+          },
+          "exp1252ScalarStep": {
+            "signedMatches": 4653,
+            "sha": "eb21f8edfdf66dcd3a4c6d22edfbc16e1cbf36c69e3761ec5e49a03bfd1e129f"
+          },
+          "exp1246SenseRecurrence": {
+            "signedMatches": 4860,
+            "sha": "cc4b984daf613cc6369ae68210733d4cb12d42a189dbed28db6cd284acea341b"
+          },
+          "exp1250DirectLatitude": {
+            "signedMatches": 4860,
+            "sha": "cc4b984daf613cc6369ae68210733d4cb12d42a189dbed28db6cd284acea341b"
+          },
+          "exp1250FixedNegative": {
+            "signedMatches": 4860,
+            "sha": "cc4b984daf613cc6369ae68210733d4cb12d42a189dbed28db6cd284acea341b"
+          },
+          "exp1250FixedPositive": {
+            "signedMatches": 4860,
+            "sha": "3ba2f91ea384985002d45a71cbeb5625e14b0488e49462a41e6945670a452f0a"
+          },
+          "forwardLatitudePair": {
+            "signedMatches": 4792,
+            "sha": "bec9d6b624451bdaaa71e5dd517df85476a297678406f357509194d44ddb42eb"
+          },
+          "forwardLatitudeSine": {
+            "signedMatches": 4860,
+            "sha": "17c0fab31ebcbc130c31037610a3ddb8f2230cded866419010f8f35c3a14fd2b"
+          },
+          "forwardLatitudeSineDirectPoles": {
+            "signedMatches": 4860,
+            "sha": "17c0fab31ebcbc130c31037610a3ddb8f2230cded866419010f8f35c3a14fd2b"
+          },
+          "backwardLatitudeSineDirectPoles": {
+            "signedMatches": 4860,
+            "sha": "f1978ef7f754f3bef3345a4ee414ca6e6fb918876b79f5191994562cee8863dc"
+          }
+        }
+      }
+    },
+    "firstRemainingExample": {
+      "i": 0,
+      "j": 17,
+      "records": 2,
+      "firstIndex": 2195,
+      "examples": [
+        {
+          "bits": "a1fb9429:3c449ba6:00000000:223851ec:3c449ba6:00000000",
+          "predicted": [
+            "a1fb9429",
+            "3c449ba6",
+            "00000000"
+          ],
+          "saved": [
+            "223851ec",
+            "3c449ba6",
+            "00000000"
+          ],
+          "diffMetres": [
+            4.202765829436601e-18,
+            0,
+            0
+          ]
+        }
+      ],
+      "maxComponentMetres": 4.202765829436601e-18
+    }
+  },
+  {
+    "label": "mit",
+    "sha": "85cf774ebeba65c359c71d9a64921d125445f1a5a112b395f8106e7545df99e3",
+    "schema": "SCH_3201230_32001_13006",
+    "grid": [
+      68,
+      34
+    ],
+    "ref": {
+      "records": 5004,
+      "uniqueChartAddresses": 2246,
+      "maxAddressErrorRadians": 3.4950923488707986e-8,
+      "addressDuplicationOutliers": [],
+      "signedPositionsSHA256": "728046f79fd8410129110ebecd479b907ccb69946832a322d3e14109585fd24e"
+    },
+    "sourceOnly": {
+      "sha": "85cf774ebeba65c359c71d9a64921d125445f1a5a112b395f8106e7545df99e3",
+      "schema": "SCH_3201230_32001_13006",
+      "partition": "Contents/Config-0-Partition",
+      "grid": [
+        68,
+        34
+      ],
+      "uniqueChartSize": 2246,
+      "uniqueChartPositionsSHA256": "a8aa1f1766ec04c3d21d2d67b620d96ce79bb708f8098fcec5dcfbe569f84cac",
+      "orders": {
+        "legacy": {
+          "addressRecords": 4884,
+          "indexSHA256": "333a10f37829b9846c042e6758885d4aceec9d5def92360828c1c15eed51c586",
+          "positionSHA256": "e4b422394c90ea45edbd6676d468e65bb420f52c5b57fdabbac79c9f8f282d29"
+        },
+        "modern": {
+          "addressRecords": 5004,
+          "indexSHA256": "e78289eb8c4d8584b05f525268130990a45eca505615e8758a05cfd93de78f35",
+          "positionSHA256": "5b2dae9d02566631286ee170273e9191d978beb4a9c92edd88ae5bb4a5dc4ffe"
+        }
+      }
+    },
+    "cacheAligned": {
+      "exp1259ScalarOrder": {
+        "matches": 4653,
+        "unique": 2082,
+        "changedAxes": [
+          144,
+          144,
+          70
+        ],
+        "latitudeMisses": {
+          "1": 7,
+          "2": 6,
+          "3": 6,
+          "4": 7,
+          "5": 6,
+          "6": 6,
+          "7": 6,
+          "8": 6,
+          "9": 6,
+          "10": 6,
+          "11": 6,
+          "12": 6,
+          "13": 6,
+          "14": 6,
+          "15": 7,
+          "16": 8,
+          "17": 144,
+          "18": 8,
+          "19": 6,
+          "20": 6,
+          "21": 8,
+          "22": 6,
+          "23": 6,
+          "24": 6,
+          "25": 6,
+          "26": 6,
+          "27": 6,
+          "28": 6,
+          "29": 6,
+          "30": 6,
+          "31": 6,
+          "32": 6,
+          "33": 12
+        },
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 2,
+        "lastAzimuthMisses": 2,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 4.702366272408802e-18,
+        "positionSHA256": "0e5687cdb164b3b18bede607c9b30b1928896c30b725d9dfdbfd27f7b8cb5ade"
+      },
+      "exp1252ScalarStep": {
+        "matches": 4653,
+        "unique": 2082,
+        "changedAxes": [
+          144,
+          144,
+          70
+        ],
+        "latitudeMisses": {
+          "1": 7,
+          "2": 6,
+          "3": 6,
+          "4": 7,
+          "5": 6,
+          "6": 6,
+          "7": 6,
+          "8": 6,
+          "9": 6,
+          "10": 6,
+          "11": 6,
+          "12": 6,
+          "13": 6,
+          "14": 6,
+          "15": 7,
+          "16": 8,
+          "17": 144,
+          "18": 8,
+          "19": 6,
+          "20": 6,
+          "21": 8,
+          "22": 6,
+          "23": 6,
+          "24": 6,
+          "25": 6,
+          "26": 6,
+          "27": 6,
+          "28": 6,
+          "29": 6,
+          "30": 6,
+          "31": 6,
+          "32": 6,
+          "33": 12
+        },
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 2,
+        "lastAzimuthMisses": 2,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 4.702366272408802e-18,
+        "positionSHA256": "0e5687cdb164b3b18bede607c9b30b1928896c30b725d9dfdbfd27f7b8cb5ade"
+      },
+      "exp1246SenseRecurrence": {
+        "matches": 4860,
+        "unique": 2178,
+        "changedAxes": [
+          144,
+          0,
+          0
+        ],
+        "latitudeMisses": {
+          "17": 144
+        },
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 2,
+        "lastAzimuthMisses": 2,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 4.702366272408802e-18,
+        "positionSHA256": "406a3bd8ad57e1c0475c862a9b8bdf31df32ea31c047d36a617607e363a0c55c"
+      },
+      "exp1250DirectLatitude": {
+        "matches": 4860,
+        "unique": 2178,
+        "changedAxes": [
+          144,
+          0,
+          0
+        ],
+        "latitudeMisses": {
+          "17": 144
+        },
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 2,
+        "lastAzimuthMisses": 2,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 4.702366272408802e-18,
+        "positionSHA256": "406a3bd8ad57e1c0475c862a9b8bdf31df32ea31c047d36a617607e363a0c55c"
+      },
+      "exp1250FixedNegative": {
+        "matches": 4860,
+        "unique": 2178,
+        "changedAxes": [
+          144,
+          0,
+          0
+        ],
+        "latitudeMisses": {
+          "17": 144
+        },
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 2,
+        "lastAzimuthMisses": 2,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 4.702366272408802e-18,
+        "positionSHA256": "406a3bd8ad57e1c0475c862a9b8bdf31df32ea31c047d36a617607e363a0c55c"
+      },
+      "exp1250FixedPositive": {
+        "matches": 4860,
+        "unique": 2178,
+        "changedAxes": [
+          144,
+          0,
+          0
+        ],
+        "latitudeMisses": {
+          "17": 144
+        },
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 2,
+        "lastAzimuthMisses": 2,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 8.720969334049634e-19,
+        "positionSHA256": "9b6ea45d631492e8d2fadadadde1b33cce3d433000d0bed97e0a5b9cb3dc6ec9"
+      },
+      "forwardLatitudePair": {
+        "matches": 4792,
+        "unique": 2177,
+        "changedAxes": [
+          144,
+          68,
+          0
+        ],
+        "latitudeMisses": {
+          "17": 144,
+          "34": 68
+        },
+        "southPole": 0,
+        "northPole": 68,
+        "exactFirstAzimuthMisses": 2,
+        "lastAzimuthMisses": 2,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 4.202765932834178e-18,
+        "positionSHA256": "14639e26e6db2e00a485f2e583ce37f7f9fac92d39db320d357df10dfa91b94f"
+      },
+      "forwardLatitudeSine": {
+        "matches": 4860,
+        "unique": 2178,
+        "changedAxes": [
+          144,
+          0,
+          0
+        ],
+        "latitudeMisses": {
+          "17": 144
+        },
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 2,
+        "lastAzimuthMisses": 2,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 4.202765932834178e-18,
+        "positionSHA256": "5b2dae9d02566631286ee170273e9191d978beb4a9c92edd88ae5bb4a5dc4ffe"
+      },
+      "forwardLatitudeSineDirectPoles": {
+        "matches": 4860,
+        "unique": 2178,
+        "changedAxes": [
+          144,
+          0,
+          0
+        ],
+        "latitudeMisses": {
+          "17": 144
+        },
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 2,
+        "lastAzimuthMisses": 2,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 4.202765932834178e-18,
+        "positionSHA256": "5b2dae9d02566631286ee170273e9191d978beb4a9c92edd88ae5bb4a5dc4ffe"
+      },
+      "backwardLatitudeSineDirectPoles": {
+        "matches": 4860,
+        "unique": 2178,
+        "changedAxes": [
+          144,
+          0,
+          0
+        ],
+        "latitudeMisses": {
+          "17": 144
+        },
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 2,
+        "lastAzimuthMisses": 2,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 5.201966611983427e-18,
+        "positionSHA256": "4b9f99ea648ca685b7bf08c1292063ce097fada592aa4339d2e40fdb5e8b2c47"
+      }
+    },
+    "nativeOrder": {
+      "legacy": {
+        "rejected": false,
+        "predictedRecords": 4884,
+        "matchingAddressSlots": 8,
+        "exactIndexOrder": false,
+        "variants": {
+          "exp1259ScalarOrder": {
+            "signedMatches": 8,
+            "sha": "21d0379b0c09ae78795d5db77295afc6ee1fdac75c9fdeb713f16091a8466384"
+          },
+          "exp1252ScalarStep": {
+            "signedMatches": 8,
+            "sha": "21d0379b0c09ae78795d5db77295afc6ee1fdac75c9fdeb713f16091a8466384"
+          },
+          "exp1246SenseRecurrence": {
+            "signedMatches": 8,
+            "sha": "8dbd6ba65030a6eb33e9089f1f958ad5ec252423d7fcb364b94d5f4e01012ed7"
+          },
+          "exp1250DirectLatitude": {
+            "signedMatches": 8,
+            "sha": "8dbd6ba65030a6eb33e9089f1f958ad5ec252423d7fcb364b94d5f4e01012ed7"
+          },
+          "exp1250FixedNegative": {
+            "signedMatches": 8,
+            "sha": "8dbd6ba65030a6eb33e9089f1f958ad5ec252423d7fcb364b94d5f4e01012ed7"
+          },
+          "exp1250FixedPositive": {
+            "signedMatches": 8,
+            "sha": "53cf043cb570cc69c454e3869e5c2484ca7d0ba754dcceed24ed1ac9529a26a4"
+          },
+          "forwardLatitudePair": {
+            "signedMatches": 8,
+            "sha": "548bfe2e87832baf43d0ef2be8856e54bcfb6714f072acb0d4a69fff932bf964"
+          },
+          "forwardLatitudeSine": {
+            "signedMatches": 8,
+            "sha": "e4b422394c90ea45edbd6676d468e65bb420f52c5b57fdabbac79c9f8f282d29"
+          },
+          "forwardLatitudeSineDirectPoles": {
+            "signedMatches": 8,
+            "sha": "e4b422394c90ea45edbd6676d468e65bb420f52c5b57fdabbac79c9f8f282d29"
+          },
+          "backwardLatitudeSineDirectPoles": {
+            "signedMatches": 8,
+            "sha": "1b5ccb661707458e72ce51964184bb3a3fc059e212f7f0c036f82042f3c3d86a"
+          }
+        }
+      },
+      "modern": {
+        "rejected": false,
+        "predictedRecords": 5004,
+        "matchingAddressSlots": 5004,
+        "exactIndexOrder": true,
+        "variants": {
+          "exp1259ScalarOrder": {
+            "signedMatches": 4653,
+            "sha": "0e5687cdb164b3b18bede607c9b30b1928896c30b725d9dfdbfd27f7b8cb5ade"
+          },
+          "exp1252ScalarStep": {
+            "signedMatches": 4653,
+            "sha": "0e5687cdb164b3b18bede607c9b30b1928896c30b725d9dfdbfd27f7b8cb5ade"
+          },
+          "exp1246SenseRecurrence": {
+            "signedMatches": 4860,
+            "sha": "406a3bd8ad57e1c0475c862a9b8bdf31df32ea31c047d36a617607e363a0c55c"
+          },
+          "exp1250DirectLatitude": {
+            "signedMatches": 4860,
+            "sha": "406a3bd8ad57e1c0475c862a9b8bdf31df32ea31c047d36a617607e363a0c55c"
+          },
+          "exp1250FixedNegative": {
+            "signedMatches": 4860,
+            "sha": "406a3bd8ad57e1c0475c862a9b8bdf31df32ea31c047d36a617607e363a0c55c"
+          },
+          "exp1250FixedPositive": {
+            "signedMatches": 4860,
+            "sha": "9b6ea45d631492e8d2fadadadde1b33cce3d433000d0bed97e0a5b9cb3dc6ec9"
+          },
+          "forwardLatitudePair": {
+            "signedMatches": 4792,
+            "sha": "14639e26e6db2e00a485f2e583ce37f7f9fac92d39db320d357df10dfa91b94f"
+          },
+          "forwardLatitudeSine": {
+            "signedMatches": 4860,
+            "sha": "5b2dae9d02566631286ee170273e9191d978beb4a9c92edd88ae5bb4a5dc4ffe"
+          },
+          "forwardLatitudeSineDirectPoles": {
+            "signedMatches": 4860,
+            "sha": "5b2dae9d02566631286ee170273e9191d978beb4a9c92edd88ae5bb4a5dc4ffe"
+          },
+          "backwardLatitudeSineDirectPoles": {
+            "signedMatches": 4860,
+            "sha": "4b9f99ea648ca685b7bf08c1292063ce097fada592aa4339d2e40fdb5e8b2c47"
+          }
+        }
+      }
+    },
+    "firstRemainingExample": {
+      "i": 0,
+      "j": 17,
+      "records": 2,
+      "firstIndex": 2195,
+      "examples": [
+        {
+          "bits": "a1fb9429:3c449ba6:00000000:223851ec:3c449ba6:00000000",
+          "predicted": [
+            "a1fb9429",
+            "3c449ba6",
+            "00000000"
+          ],
+          "saved": [
+            "223851ec",
+            "3c449ba6",
+            "00000000"
+          ],
+          "diffMetres": [
+            4.202765829436601e-18,
+            0,
+            0
+          ]
+        }
+      ],
+      "maxComponentMetres": 4.202765829436601e-18
+    }
+  },
+  {
+    "label": "sw2011",
+    "sha": "4811427e99a684c8076a502f433c06c6887e1205bbe836d7c9acceb226471ca7",
+    "schema": "SCH_2201236_20000_13006",
+    "grid": [
+      68,
+      34
+    ],
+    "ref": {
+      "records": 4884,
+      "uniqueChartAddresses": 2246,
+      "maxAddressErrorRadians": 3.416964378111231e-8,
+      "addressDuplicationOutliers": [],
+      "signedPositionsSHA256": "7f571366e64ebd68d7682fc93cd46e09ebce3547c79172ad2d25d47c40ec5d79"
+    },
+    "sourceOnly": {
+      "sha": "4811427e99a684c8076a502f433c06c6887e1205bbe836d7c9acceb226471ca7",
+      "schema": "SCH_2201236_20000_13006",
+      "partition": "Config-0-Partition",
+      "grid": [
+        68,
+        34
+      ],
+      "uniqueChartSize": 2246,
+      "uniqueChartPositionsSHA256": "bd6a1501be8baf3256600c63adc752ad0739e78f3009457376746a9e8d499458",
+      "orders": {
+        "legacy": {
+          "addressRecords": 4884,
+          "indexSHA256": "333a10f37829b9846c042e6758885d4aceec9d5def92360828c1c15eed51c586",
+          "positionSHA256": "4f183693e3b6118926afc93d248b481ca17c144afd95bac5a4ded7f945ccdd22"
+        },
+        "modern": {
+          "addressRecords": 5004,
+          "indexSHA256": "e78289eb8c4d8584b05f525268130990a45eca505615e8758a05cfd93de78f35",
+          "positionSHA256": "74ea95e59b6d76947d4643fcf3df793c91c15098f9423700bde0d1e5b05737ed"
+        }
+      }
+    },
+    "cacheAligned": {
+      "exp1259ScalarOrder": {
+        "matches": 4682,
+        "unique": 2147,
+        "changedAxes": [
+          134,
+          0,
+          68
+        ],
+        "latitudeMisses": {
+          "1": 6,
+          "2": 6,
+          "3": 6,
+          "4": 6,
+          "5": 6,
+          "6": 6,
+          "7": 6,
+          "8": 6,
+          "9": 6,
+          "10": 6,
+          "11": 6,
+          "12": 6,
+          "13": 6,
+          "14": 7,
+          "15": 6,
+          "16": 7,
+          "17": 6,
+          "18": 6,
+          "19": 6,
+          "20": 6,
+          "21": 6,
+          "22": 6,
+          "23": 6,
+          "24": 6,
+          "25": 6,
+          "26": 6,
+          "27": 6,
+          "28": 6,
+          "29": 6,
+          "30": 6,
+          "31": 6,
+          "32": 6,
+          "33": 8
+        },
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 0,
+        "lastAzimuthMisses": 0,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 8.204902077376369e-19,
+        "positionSHA256": "d10a73aae98fa56ddfad5d1a20a6442ffecd880d8cda9a63aef6a6b8e73062cc"
+      },
+      "exp1252ScalarStep": {
+        "matches": 4682,
+        "unique": 2147,
+        "changedAxes": [
+          134,
+          0,
+          68
+        ],
+        "latitudeMisses": {
+          "1": 6,
+          "2": 6,
+          "3": 6,
+          "4": 6,
+          "5": 6,
+          "6": 6,
+          "7": 6,
+          "8": 6,
+          "9": 6,
+          "10": 6,
+          "11": 6,
+          "12": 6,
+          "13": 6,
+          "14": 7,
+          "15": 6,
+          "16": 7,
+          "17": 6,
+          "18": 6,
+          "19": 6,
+          "20": 6,
+          "21": 6,
+          "22": 6,
+          "23": 6,
+          "24": 6,
+          "25": 6,
+          "26": 6,
+          "27": 6,
+          "28": 6,
+          "29": 6,
+          "30": 6,
+          "31": 6,
+          "32": 6,
+          "33": 8
+        },
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 0,
+        "lastAzimuthMisses": 0,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 8.204902077376369e-19,
+        "positionSHA256": "d10a73aae98fa56ddfad5d1a20a6442ffecd880d8cda9a63aef6a6b8e73062cc"
+      },
+      "exp1246SenseRecurrence": {
+        "matches": 4884,
+        "unique": 2246,
+        "changedAxes": [
+          0,
+          0,
+          0
+        ],
+        "latitudeMisses": {},
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 0,
+        "lastAzimuthMisses": 0,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 0,
+        "positionSHA256": "7f571366e64ebd68d7682fc93cd46e09ebce3547c79172ad2d25d47c40ec5d79"
+      },
+      "exp1250DirectLatitude": {
+        "matches": 4884,
+        "unique": 2246,
+        "changedAxes": [
+          0,
+          0,
+          0
+        ],
+        "latitudeMisses": {},
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 0,
+        "lastAzimuthMisses": 0,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 0,
+        "positionSHA256": "7f571366e64ebd68d7682fc93cd46e09ebce3547c79172ad2d25d47c40ec5d79"
+      },
+      "exp1250FixedNegative": {
+        "matches": 4884,
+        "unique": 2246,
+        "changedAxes": [
+          0,
+          0,
+          0
+        ],
+        "latitudeMisses": {},
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 0,
+        "lastAzimuthMisses": 0,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 0,
+        "positionSHA256": "7f571366e64ebd68d7682fc93cd46e09ebce3547c79172ad2d25d47c40ec5d79"
+      },
+      "exp1250FixedPositive": {
+        "matches": 4740,
+        "unique": 2178,
+        "changedAxes": [
+          0,
+          144,
+          0
+        ],
+        "latitudeMisses": {
+          "17": 144
+        },
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 4,
+        "lastAzimuthMisses": 3,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 1.595945626849984e-18,
+        "positionSHA256": "4ae016a73ef894e884ce71d7971a93cc06d97a24e31b93d5b712565a30fc0019"
+      },
+      "forwardLatitudePair": {
+        "matches": 4672,
+        "unique": 2177,
+        "changedAxes": [
+          68,
+          144,
+          0
+        ],
+        "latitudeMisses": {
+          "17": 144,
+          "34": 68
+        },
+        "southPole": 0,
+        "northPole": 68,
+        "exactFirstAzimuthMisses": 4,
+        "lastAzimuthMisses": 3,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 5.143285101009814e-19,
+        "positionSHA256": "a66ebac0d58d11e321eabeb026a9b3f806a7708c391b555580d985f93fb4b5e7"
+      },
+      "forwardLatitudeSine": {
+        "matches": 4740,
+        "unique": 2178,
+        "changedAxes": [
+          0,
+          144,
+          0
+        ],
+        "latitudeMisses": {
+          "17": 144
+        },
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 4,
+        "lastAzimuthMisses": 3,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 2.081668124643259e-19,
+        "positionSHA256": "4f183693e3b6118926afc93d248b481ca17c144afd95bac5a4ded7f945ccdd22"
+      },
+      "forwardLatitudeSineDirectPoles": {
+        "matches": 4740,
+        "unique": 2178,
+        "changedAxes": [
+          0,
+          144,
+          0
+        ],
+        "latitudeMisses": {
+          "17": 144
+        },
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 4,
+        "lastAzimuthMisses": 3,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 2.081668124643259e-19,
+        "positionSHA256": "4f183693e3b6118926afc93d248b481ca17c144afd95bac5a4ded7f945ccdd22"
+      },
+      "backwardLatitudeSineDirectPoles": {
+        "matches": 4740,
+        "unique": 2178,
+        "changedAxes": [
+          0,
+          144,
+          0
+        ],
+        "latitudeMisses": {
+          "17": 144
+        },
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 4,
+        "lastAzimuthMisses": 3,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 2.081668124643259e-19,
+        "positionSHA256": "4bf19cd40c51ea206da4f02b57b25b168593cddd14e67a3fe1cad6e9aa0e3cce"
+      }
+    },
+    "nativeOrder": {
+      "legacy": {
+        "rejected": false,
+        "predictedRecords": 4884,
+        "matchingAddressSlots": 4884,
+        "exactIndexOrder": true,
+        "variants": {
+          "exp1259ScalarOrder": {
+            "signedMatches": 4682,
+            "sha": "d10a73aae98fa56ddfad5d1a20a6442ffecd880d8cda9a63aef6a6b8e73062cc"
+          },
+          "exp1252ScalarStep": {
+            "signedMatches": 4682,
+            "sha": "d10a73aae98fa56ddfad5d1a20a6442ffecd880d8cda9a63aef6a6b8e73062cc"
+          },
+          "exp1246SenseRecurrence": {
+            "signedMatches": 4884,
+            "sha": "7f571366e64ebd68d7682fc93cd46e09ebce3547c79172ad2d25d47c40ec5d79"
+          },
+          "exp1250DirectLatitude": {
+            "signedMatches": 4884,
+            "sha": "7f571366e64ebd68d7682fc93cd46e09ebce3547c79172ad2d25d47c40ec5d79"
+          },
+          "exp1250FixedNegative": {
+            "signedMatches": 4884,
+            "sha": "7f571366e64ebd68d7682fc93cd46e09ebce3547c79172ad2d25d47c40ec5d79"
+          },
+          "exp1250FixedPositive": {
+            "signedMatches": 4740,
+            "sha": "4ae016a73ef894e884ce71d7971a93cc06d97a24e31b93d5b712565a30fc0019"
+          },
+          "forwardLatitudePair": {
+            "signedMatches": 4672,
+            "sha": "a66ebac0d58d11e321eabeb026a9b3f806a7708c391b555580d985f93fb4b5e7"
+          },
+          "forwardLatitudeSine": {
+            "signedMatches": 4740,
+            "sha": "4f183693e3b6118926afc93d248b481ca17c144afd95bac5a4ded7f945ccdd22"
+          },
+          "forwardLatitudeSineDirectPoles": {
+            "signedMatches": 4740,
+            "sha": "4f183693e3b6118926afc93d248b481ca17c144afd95bac5a4ded7f945ccdd22"
+          },
+          "backwardLatitudeSineDirectPoles": {
+            "signedMatches": 4740,
+            "sha": "4bf19cd40c51ea206da4f02b57b25b168593cddd14e67a3fe1cad6e9aa0e3cce"
+          }
+        }
+      },
+      "modern": {
+        "rejected": false,
+        "predictedRecords": 5004,
+        "matchingAddressSlots": 8,
+        "exactIndexOrder": false,
+        "variants": {
+          "exp1259ScalarOrder": {
+            "signedMatches": 8,
+            "sha": "c66087d3c2db9c5c0944252efbff6d0f8129c7f5a3fd221e6dcc036ab2dd82d8"
+          },
+          "exp1252ScalarStep": {
+            "signedMatches": 8,
+            "sha": "c66087d3c2db9c5c0944252efbff6d0f8129c7f5a3fd221e6dcc036ab2dd82d8"
+          },
+          "exp1246SenseRecurrence": {
+            "signedMatches": 8,
+            "sha": "9853479dc904c89859746a8df4f3b7cb58336d2e315eb1455f70b80cee3edc59"
+          },
+          "exp1250DirectLatitude": {
+            "signedMatches": 8,
+            "sha": "9853479dc904c89859746a8df4f3b7cb58336d2e315eb1455f70b80cee3edc59"
+          },
+          "exp1250FixedNegative": {
+            "signedMatches": 8,
+            "sha": "9853479dc904c89859746a8df4f3b7cb58336d2e315eb1455f70b80cee3edc59"
+          },
+          "exp1250FixedPositive": {
+            "signedMatches": 8,
+            "sha": "7da09862ae788b57aee478b7a5309f61a213c9fd06cfaef647fb45d29353ad28"
+          },
+          "forwardLatitudePair": {
+            "signedMatches": 8,
+            "sha": "9b3c5cb4a087e36671ad15d0929040c20fd26d9c867d3c360835f647efeab3a6"
+          },
+          "forwardLatitudeSine": {
+            "signedMatches": 8,
+            "sha": "74ea95e59b6d76947d4643fcf3df793c91c15098f9423700bde0d1e5b05737ed"
+          },
+          "forwardLatitudeSineDirectPoles": {
+            "signedMatches": 8,
+            "sha": "74ea95e59b6d76947d4643fcf3df793c91c15098f9423700bde0d1e5b05737ed"
+          },
+          "backwardLatitudeSineDirectPoles": {
+            "signedMatches": 8,
+            "sha": "fb227ffab93a2177042218f9a81281c6eff1d1a62e54d0f12bf741e288c3ba9d"
+          }
+        }
+      }
+    },
+    "firstRemainingExample": {
+      "i": 0,
+      "j": 17,
+      "records": 4,
+      "firstIndex": 694,
+      "examples": [
+        {
+          "bits": "bba3d70a:2075c28f:00000000:bba3d70a:00000000:00000000",
+          "predicted": [
+            "bba3d70a",
+            "2075c28f",
+            "00000000"
+          ],
+          "saved": [
+            "bba3d70a",
+            "00000000",
+            "00000000"
+          ],
+          "diffMetres": [
+            0,
+            2.081668124643259e-19,
+            0
+          ]
+        }
+      ],
+      "maxComponentMetres": 2.081668124643259e-19
+    }
+  },
+  {
+    "label": "sw2022",
+    "sha": "03b72028c5a3169a2af63cb3da896f5df1546641f6a660f583d27e39431a36a1",
+    "schema": "SCH_3301247_33103_13006",
+    "grid": [
+      68,
+      34
+    ],
+    "ref": {
+      "records": 5004,
+      "uniqueChartAddresses": 2246,
+      "maxAddressErrorRadians": 3.416964378111231e-8,
+      "addressDuplicationOutliers": [],
+      "signedPositionsSHA256": "9853479dc904c89859746a8df4f3b7cb58336d2e315eb1455f70b80cee3edc59"
+    },
+    "sourceOnly": {
+      "sha": "03b72028c5a3169a2af63cb3da896f5df1546641f6a660f583d27e39431a36a1",
+      "schema": "SCH_3301247_33103_13006",
+      "partition": "Contents/Config-0-Partition",
+      "grid": [
+        68,
+        34
+      ],
+      "uniqueChartSize": 2246,
+      "uniqueChartPositionsSHA256": "bd6a1501be8baf3256600c63adc752ad0739e78f3009457376746a9e8d499458",
+      "orders": {
+        "legacy": {
+          "addressRecords": 4884,
+          "indexSHA256": "333a10f37829b9846c042e6758885d4aceec9d5def92360828c1c15eed51c586",
+          "positionSHA256": "4f183693e3b6118926afc93d248b481ca17c144afd95bac5a4ded7f945ccdd22"
+        },
+        "modern": {
+          "addressRecords": 5004,
+          "indexSHA256": "e78289eb8c4d8584b05f525268130990a45eca505615e8758a05cfd93de78f35",
+          "positionSHA256": "74ea95e59b6d76947d4643fcf3df793c91c15098f9423700bde0d1e5b05737ed"
+        }
+      }
+    },
+    "cacheAligned": {
+      "exp1259ScalarOrder": {
+        "matches": 4790,
+        "unique": 2147,
+        "changedAxes": [
+          144,
+          0,
+          70
+        ],
+        "latitudeMisses": {
+          "1": 7,
+          "2": 6,
+          "3": 6,
+          "4": 7,
+          "5": 6,
+          "6": 6,
+          "7": 6,
+          "8": 6,
+          "9": 6,
+          "10": 6,
+          "11": 6,
+          "12": 6,
+          "13": 6,
+          "14": 6,
+          "15": 7,
+          "16": 8,
+          "17": 7,
+          "18": 8,
+          "19": 6,
+          "20": 6,
+          "21": 8,
+          "22": 6,
+          "23": 6,
+          "24": 6,
+          "25": 6,
+          "26": 6,
+          "27": 6,
+          "28": 6,
+          "29": 6,
+          "30": 6,
+          "31": 6,
+          "32": 6,
+          "33": 12
+        },
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 0,
+        "lastAzimuthMisses": 0,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 8.204902077376369e-19,
+        "positionSHA256": "c66087d3c2db9c5c0944252efbff6d0f8129c7f5a3fd221e6dcc036ab2dd82d8"
+      },
+      "exp1252ScalarStep": {
+        "matches": 4790,
+        "unique": 2147,
+        "changedAxes": [
+          144,
+          0,
+          70
+        ],
+        "latitudeMisses": {
+          "1": 7,
+          "2": 6,
+          "3": 6,
+          "4": 7,
+          "5": 6,
+          "6": 6,
+          "7": 6,
+          "8": 6,
+          "9": 6,
+          "10": 6,
+          "11": 6,
+          "12": 6,
+          "13": 6,
+          "14": 6,
+          "15": 7,
+          "16": 8,
+          "17": 7,
+          "18": 8,
+          "19": 6,
+          "20": 6,
+          "21": 8,
+          "22": 6,
+          "23": 6,
+          "24": 6,
+          "25": 6,
+          "26": 6,
+          "27": 6,
+          "28": 6,
+          "29": 6,
+          "30": 6,
+          "31": 6,
+          "32": 6,
+          "33": 12
+        },
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 0,
+        "lastAzimuthMisses": 0,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 8.204902077376369e-19,
+        "positionSHA256": "c66087d3c2db9c5c0944252efbff6d0f8129c7f5a3fd221e6dcc036ab2dd82d8"
+      },
+      "exp1246SenseRecurrence": {
+        "matches": 5004,
+        "unique": 2246,
+        "changedAxes": [
+          0,
+          0,
+          0
+        ],
+        "latitudeMisses": {},
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 0,
+        "lastAzimuthMisses": 0,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 0,
+        "positionSHA256": "9853479dc904c89859746a8df4f3b7cb58336d2e315eb1455f70b80cee3edc59"
+      },
+      "exp1250DirectLatitude": {
+        "matches": 5004,
+        "unique": 2246,
+        "changedAxes": [
+          0,
+          0,
+          0
+        ],
+        "latitudeMisses": {},
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 0,
+        "lastAzimuthMisses": 0,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 0,
+        "positionSHA256": "9853479dc904c89859746a8df4f3b7cb58336d2e315eb1455f70b80cee3edc59"
+      },
+      "exp1250FixedNegative": {
+        "matches": 5004,
+        "unique": 2246,
+        "changedAxes": [
+          0,
+          0,
+          0
+        ],
+        "latitudeMisses": {},
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 0,
+        "lastAzimuthMisses": 0,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 0,
+        "positionSHA256": "9853479dc904c89859746a8df4f3b7cb58336d2e315eb1455f70b80cee3edc59"
+      },
+      "exp1250FixedPositive": {
+        "matches": 4860,
+        "unique": 2178,
+        "changedAxes": [
+          0,
+          144,
+          0
+        ],
+        "latitudeMisses": {
+          "17": 144
+        },
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 2,
+        "lastAzimuthMisses": 2,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 1.595945626849984e-18,
+        "positionSHA256": "7da09862ae788b57aee478b7a5309f61a213c9fd06cfaef647fb45d29353ad28"
+      },
+      "forwardLatitudePair": {
+        "matches": 4792,
+        "unique": 2177,
+        "changedAxes": [
+          68,
+          144,
+          0
+        ],
+        "latitudeMisses": {
+          "17": 144,
+          "34": 68
+        },
+        "southPole": 0,
+        "northPole": 68,
+        "exactFirstAzimuthMisses": 2,
+        "lastAzimuthMisses": 2,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 5.143285101009814e-19,
+        "positionSHA256": "9b3c5cb4a087e36671ad15d0929040c20fd26d9c867d3c360835f647efeab3a6"
+      },
+      "forwardLatitudeSine": {
+        "matches": 4860,
+        "unique": 2178,
+        "changedAxes": [
+          0,
+          144,
+          0
+        ],
+        "latitudeMisses": {
+          "17": 144
+        },
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 2,
+        "lastAzimuthMisses": 2,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 2.081668124643259e-19,
+        "positionSHA256": "74ea95e59b6d76947d4643fcf3df793c91c15098f9423700bde0d1e5b05737ed"
+      },
+      "forwardLatitudeSineDirectPoles": {
+        "matches": 4860,
+        "unique": 2178,
+        "changedAxes": [
+          0,
+          144,
+          0
+        ],
+        "latitudeMisses": {
+          "17": 144
+        },
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 2,
+        "lastAzimuthMisses": 2,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 2.081668124643259e-19,
+        "positionSHA256": "74ea95e59b6d76947d4643fcf3df793c91c15098f9423700bde0d1e5b05737ed"
+      },
+      "backwardLatitudeSineDirectPoles": {
+        "matches": 4860,
+        "unique": 2178,
+        "changedAxes": [
+          0,
+          144,
+          0
+        ],
+        "latitudeMisses": {
+          "17": 144
+        },
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 2,
+        "lastAzimuthMisses": 2,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 2.081668124643259e-19,
+        "positionSHA256": "fb227ffab93a2177042218f9a81281c6eff1d1a62e54d0f12bf741e288c3ba9d"
+      }
+    },
+    "nativeOrder": {
+      "legacy": {
+        "rejected": false,
+        "predictedRecords": 4884,
+        "matchingAddressSlots": 8,
+        "exactIndexOrder": false,
+        "variants": {
+          "exp1259ScalarOrder": {
+            "signedMatches": 8,
+            "sha": "d10a73aae98fa56ddfad5d1a20a6442ffecd880d8cda9a63aef6a6b8e73062cc"
+          },
+          "exp1252ScalarStep": {
+            "signedMatches": 8,
+            "sha": "d10a73aae98fa56ddfad5d1a20a6442ffecd880d8cda9a63aef6a6b8e73062cc"
+          },
+          "exp1246SenseRecurrence": {
+            "signedMatches": 8,
+            "sha": "7f571366e64ebd68d7682fc93cd46e09ebce3547c79172ad2d25d47c40ec5d79"
+          },
+          "exp1250DirectLatitude": {
+            "signedMatches": 8,
+            "sha": "7f571366e64ebd68d7682fc93cd46e09ebce3547c79172ad2d25d47c40ec5d79"
+          },
+          "exp1250FixedNegative": {
+            "signedMatches": 8,
+            "sha": "7f571366e64ebd68d7682fc93cd46e09ebce3547c79172ad2d25d47c40ec5d79"
+          },
+          "exp1250FixedPositive": {
+            "signedMatches": 8,
+            "sha": "4ae016a73ef894e884ce71d7971a93cc06d97a24e31b93d5b712565a30fc0019"
+          },
+          "forwardLatitudePair": {
+            "signedMatches": 8,
+            "sha": "a66ebac0d58d11e321eabeb026a9b3f806a7708c391b555580d985f93fb4b5e7"
+          },
+          "forwardLatitudeSine": {
+            "signedMatches": 8,
+            "sha": "4f183693e3b6118926afc93d248b481ca17c144afd95bac5a4ded7f945ccdd22"
+          },
+          "forwardLatitudeSineDirectPoles": {
+            "signedMatches": 8,
+            "sha": "4f183693e3b6118926afc93d248b481ca17c144afd95bac5a4ded7f945ccdd22"
+          },
+          "backwardLatitudeSineDirectPoles": {
+            "signedMatches": 8,
+            "sha": "4bf19cd40c51ea206da4f02b57b25b168593cddd14e67a3fe1cad6e9aa0e3cce"
+          }
+        }
+      },
+      "modern": {
+        "rejected": false,
+        "predictedRecords": 5004,
+        "matchingAddressSlots": 5004,
+        "exactIndexOrder": true,
+        "variants": {
+          "exp1259ScalarOrder": {
+            "signedMatches": 4790,
+            "sha": "c66087d3c2db9c5c0944252efbff6d0f8129c7f5a3fd221e6dcc036ab2dd82d8"
+          },
+          "exp1252ScalarStep": {
+            "signedMatches": 4790,
+            "sha": "c66087d3c2db9c5c0944252efbff6d0f8129c7f5a3fd221e6dcc036ab2dd82d8"
+          },
+          "exp1246SenseRecurrence": {
+            "signedMatches": 5004,
+            "sha": "9853479dc904c89859746a8df4f3b7cb58336d2e315eb1455f70b80cee3edc59"
+          },
+          "exp1250DirectLatitude": {
+            "signedMatches": 5004,
+            "sha": "9853479dc904c89859746a8df4f3b7cb58336d2e315eb1455f70b80cee3edc59"
+          },
+          "exp1250FixedNegative": {
+            "signedMatches": 5004,
+            "sha": "9853479dc904c89859746a8df4f3b7cb58336d2e315eb1455f70b80cee3edc59"
+          },
+          "exp1250FixedPositive": {
+            "signedMatches": 4860,
+            "sha": "7da09862ae788b57aee478b7a5309f61a213c9fd06cfaef647fb45d29353ad28"
+          },
+          "forwardLatitudePair": {
+            "signedMatches": 4792,
+            "sha": "9b3c5cb4a087e36671ad15d0929040c20fd26d9c867d3c360835f647efeab3a6"
+          },
+          "forwardLatitudeSine": {
+            "signedMatches": 4860,
+            "sha": "74ea95e59b6d76947d4643fcf3df793c91c15098f9423700bde0d1e5b05737ed"
+          },
+          "forwardLatitudeSineDirectPoles": {
+            "signedMatches": 4860,
+            "sha": "74ea95e59b6d76947d4643fcf3df793c91c15098f9423700bde0d1e5b05737ed"
+          },
+          "backwardLatitudeSineDirectPoles": {
+            "signedMatches": 4860,
+            "sha": "fb227ffab93a2177042218f9a81281c6eff1d1a62e54d0f12bf741e288c3ba9d"
+          }
+        }
+      }
+    },
+    "firstRemainingExample": {
+      "i": 0,
+      "j": 17,
+      "records": 2,
+      "firstIndex": 2195,
+      "examples": [
+        {
+          "bits": "bba3d70a:2075c28f:00000000:bba3d70a:00000000:00000000",
+          "predicted": [
+            "bba3d70a",
+            "2075c28f",
+            "00000000"
+          ],
+          "saved": [
+            "bba3d70a",
+            "00000000",
+            "00000000"
+          ],
+          "diffMetres": [
+            0,
+            2.081668124643259e-19,
+            0
+          ]
+        }
+      ],
+      "maxComponentMetres": 2.081668124643259e-19
+    }
+  },
+  {
+    "label": "net",
+    "sha": "55877f0df36b5bd8d2951d16d3263e65a12b7eac2094bb8374131783242b7805",
+    "schema": "SCH_2800224_28002_13006",
+    "grid": [
+      68,
+      34
+    ],
+    "ref": {
+      "records": 4884,
+      "uniqueChartAddresses": 2246,
+      "maxAddressErrorRadians": 3.4950923488707986e-8,
+      "addressDuplicationOutliers": [],
+      "signedPositionsSHA256": "65b756dcbbadc755560eed03fde9793b98c40eca17be949a5839d85d1cc9821e"
+    },
+    "sourceOnly": {
+      "sha": "55877f0df36b5bd8d2951d16d3263e65a12b7eac2094bb8374131783242b7805",
+      "schema": "SCH_2800224_28002_13006",
+      "partition": "Contents/Config-0-Partition",
+      "grid": [
+        68,
+        34
+      ],
+      "uniqueChartSize": 2246,
+      "uniqueChartPositionsSHA256": "e1de6abd3b717a7e23154733659e32e365830ceba435ae5c5f667c3e52fd8a48",
+      "orders": {
+        "legacy": {
+          "addressRecords": 4884,
+          "indexSHA256": "333a10f37829b9846c042e6758885d4aceec9d5def92360828c1c15eed51c586",
+          "positionSHA256": "ee41746dd3269633e8a0ec850330c37dc631155ec68f8d8d7f93b267617ec9b4"
+        },
+        "modern": {
+          "addressRecords": 5004,
+          "indexSHA256": "e78289eb8c4d8584b05f525268130990a45eca505615e8758a05cfd93de78f35",
+          "positionSHA256": "f34a41f155cf611c1f537411ce04ab310e94ff6dd7608306319ec8e60bcbeb0d"
+        }
+      }
+    },
+    "cacheAligned": {
+      "exp1259ScalarOrder": {
+        "matches": 4544,
+        "unique": 2082,
+        "changedAxes": [
+          134,
+          144,
+          68
+        ],
+        "latitudeMisses": {
+          "1": 6,
+          "2": 6,
+          "3": 6,
+          "4": 6,
+          "5": 6,
+          "6": 6,
+          "7": 6,
+          "8": 6,
+          "9": 6,
+          "10": 6,
+          "11": 6,
+          "12": 6,
+          "13": 6,
+          "14": 7,
+          "15": 6,
+          "16": 7,
+          "17": 144,
+          "18": 6,
+          "19": 6,
+          "20": 6,
+          "21": 6,
+          "22": 6,
+          "23": 6,
+          "24": 6,
+          "25": 6,
+          "26": 6,
+          "27": 6,
+          "28": 6,
+          "29": 6,
+          "30": 6,
+          "31": 6,
+          "32": 6,
+          "33": 8
+        },
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 4,
+        "lastAzimuthMisses": 3,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 1.9151346695019195e-18,
+        "positionSHA256": "13e5ed0ef7e384b501671b230ddaec979016e5597eaabbe229aa3469fca6774e"
+      },
+      "exp1252ScalarStep": {
+        "matches": 4544,
+        "unique": 2082,
+        "changedAxes": [
+          134,
+          144,
+          68
+        ],
+        "latitudeMisses": {
+          "1": 6,
+          "2": 6,
+          "3": 6,
+          "4": 6,
+          "5": 6,
+          "6": 6,
+          "7": 6,
+          "8": 6,
+          "9": 6,
+          "10": 6,
+          "11": 6,
+          "12": 6,
+          "13": 6,
+          "14": 7,
+          "15": 6,
+          "16": 7,
+          "17": 144,
+          "18": 6,
+          "19": 6,
+          "20": 6,
+          "21": 6,
+          "22": 6,
+          "23": 6,
+          "24": 6,
+          "25": 6,
+          "26": 6,
+          "27": 6,
+          "28": 6,
+          "29": 6,
+          "30": 6,
+          "31": 6,
+          "32": 6,
+          "33": 8
+        },
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 4,
+        "lastAzimuthMisses": 3,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 1.9151346695019195e-18,
+        "positionSHA256": "13e5ed0ef7e384b501671b230ddaec979016e5597eaabbe229aa3469fca6774e"
+      },
+      "exp1246SenseRecurrence": {
+        "matches": 4884,
+        "unique": 2246,
+        "changedAxes": [
+          0,
+          0,
+          0
+        ],
+        "latitudeMisses": {},
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 0,
+        "lastAzimuthMisses": 0,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 0,
+        "positionSHA256": "65b756dcbbadc755560eed03fde9793b98c40eca17be949a5839d85d1cc9821e"
+      },
+      "exp1250DirectLatitude": {
+        "matches": 4740,
+        "unique": 2178,
+        "changedAxes": [
+          0,
+          144,
+          0
+        ],
+        "latitudeMisses": {
+          "17": 144
+        },
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 4,
+        "lastAzimuthMisses": 3,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 1.9151346695019195e-18,
+        "positionSHA256": "57c45827a6b2da280bd32d2e1d388e661b1b65cf0916d7aa0db90325f60d973b"
+      },
+      "exp1250FixedNegative": {
+        "matches": 4740,
+        "unique": 2178,
+        "changedAxes": [
+          0,
+          144,
+          0
+        ],
+        "latitudeMisses": {
+          "17": 144
+        },
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 4,
+        "lastAzimuthMisses": 3,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 1.9151346695019195e-18,
+        "positionSHA256": "57c45827a6b2da280bd32d2e1d388e661b1b65cf0916d7aa0db90325f60d973b"
+      },
+      "exp1250FixedPositive": {
+        "matches": 4884,
+        "unique": 2246,
+        "changedAxes": [
+          0,
+          0,
+          0
+        ],
+        "latitudeMisses": {},
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 0,
+        "lastAzimuthMisses": 0,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 0,
+        "positionSHA256": "65b756dcbbadc755560eed03fde9793b98c40eca17be949a5839d85d1cc9821e"
+      },
+      "forwardLatitudePair": {
+        "matches": 4672,
+        "unique": 2177,
+        "changedAxes": [
+          68,
+          144,
+          0
+        ],
+        "latitudeMisses": {
+          "17": 144,
+          "34": 68
+        },
+        "southPole": 0,
+        "northPole": 68,
+        "exactFirstAzimuthMisses": 4,
+        "lastAzimuthMisses": 3,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 1.6653344997146072e-18,
+        "positionSHA256": "ae1819a8f5900a6da012dbf862b950aa4a742fb821d44b24c16ebb8cf4056789"
+      },
+      "forwardLatitudeSine": {
+        "matches": 4740,
+        "unique": 2178,
+        "changedAxes": [
+          0,
+          144,
+          0
+        ],
+        "latitudeMisses": {
+          "17": 144
+        },
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 4,
+        "lastAzimuthMisses": 3,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 1.6653344997146072e-18,
+        "positionSHA256": "ee41746dd3269633e8a0ec850330c37dc631155ec68f8d8d7f93b267617ec9b4"
+      },
+      "forwardLatitudeSineDirectPoles": {
+        "matches": 4740,
+        "unique": 2178,
+        "changedAxes": [
+          0,
+          144,
+          0
+        ],
+        "latitudeMisses": {
+          "17": 144
+        },
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 4,
+        "lastAzimuthMisses": 3,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 1.6653344997146072e-18,
+        "positionSHA256": "ee41746dd3269633e8a0ec850330c37dc631155ec68f8d8d7f93b267617ec9b4"
+      },
+      "backwardLatitudeSineDirectPoles": {
+        "matches": 4740,
+        "unique": 2178,
+        "changedAxes": [
+          0,
+          144,
+          0
+        ],
+        "latitudeMisses": {
+          "17": 144
+        },
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 4,
+        "lastAzimuthMisses": 3,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 2.1649348392892318e-18,
+        "positionSHA256": "6e13e6e5d2fdfd4658a12c19fa9ce06198a4e8d2223e1dd0bd7713749c48a8ae"
+      }
+    },
+    "nativeOrder": {
+      "legacy": {
+        "rejected": false,
+        "predictedRecords": 4884,
+        "matchingAddressSlots": 4884,
+        "exactIndexOrder": true,
+        "variants": {
+          "exp1259ScalarOrder": {
+            "signedMatches": 4544,
+            "sha": "13e5ed0ef7e384b501671b230ddaec979016e5597eaabbe229aa3469fca6774e"
+          },
+          "exp1252ScalarStep": {
+            "signedMatches": 4544,
+            "sha": "13e5ed0ef7e384b501671b230ddaec979016e5597eaabbe229aa3469fca6774e"
+          },
+          "exp1246SenseRecurrence": {
+            "signedMatches": 4884,
+            "sha": "65b756dcbbadc755560eed03fde9793b98c40eca17be949a5839d85d1cc9821e"
+          },
+          "exp1250DirectLatitude": {
+            "signedMatches": 4740,
+            "sha": "57c45827a6b2da280bd32d2e1d388e661b1b65cf0916d7aa0db90325f60d973b"
+          },
+          "exp1250FixedNegative": {
+            "signedMatches": 4740,
+            "sha": "57c45827a6b2da280bd32d2e1d388e661b1b65cf0916d7aa0db90325f60d973b"
+          },
+          "exp1250FixedPositive": {
+            "signedMatches": 4884,
+            "sha": "65b756dcbbadc755560eed03fde9793b98c40eca17be949a5839d85d1cc9821e"
+          },
+          "forwardLatitudePair": {
+            "signedMatches": 4672,
+            "sha": "ae1819a8f5900a6da012dbf862b950aa4a742fb821d44b24c16ebb8cf4056789"
+          },
+          "forwardLatitudeSine": {
+            "signedMatches": 4740,
+            "sha": "ee41746dd3269633e8a0ec850330c37dc631155ec68f8d8d7f93b267617ec9b4"
+          },
+          "forwardLatitudeSineDirectPoles": {
+            "signedMatches": 4740,
+            "sha": "ee41746dd3269633e8a0ec850330c37dc631155ec68f8d8d7f93b267617ec9b4"
+          },
+          "backwardLatitudeSineDirectPoles": {
+            "signedMatches": 4740,
+            "sha": "6e13e6e5d2fdfd4658a12c19fa9ce06198a4e8d2223e1dd0bd7713749c48a8ae"
+          }
+        }
+      },
+      "modern": {
+        "rejected": false,
+        "predictedRecords": 5004,
+        "matchingAddressSlots": 8,
+        "exactIndexOrder": false,
+        "variants": {
+          "exp1259ScalarOrder": {
+            "signedMatches": 8,
+            "sha": "67c3645c55a6ef43a2be8e8b9e7bbeb76470d306979c94ad4def3130b87eb2bf"
+          },
+          "exp1252ScalarStep": {
+            "signedMatches": 8,
+            "sha": "67c3645c55a6ef43a2be8e8b9e7bbeb76470d306979c94ad4def3130b87eb2bf"
+          },
+          "exp1246SenseRecurrence": {
+            "signedMatches": 8,
+            "sha": "9e545d10fb2f0b62761465b73630aba4911e1be33b9b9c95bcf3343d3f871187"
+          },
+          "exp1250DirectLatitude": {
+            "signedMatches": 8,
+            "sha": "bdc95de780c6e43a9d5d38c88c3729674fb71737aa31ea94bb088f23f12025e2"
+          },
+          "exp1250FixedNegative": {
+            "signedMatches": 8,
+            "sha": "bdc95de780c6e43a9d5d38c88c3729674fb71737aa31ea94bb088f23f12025e2"
+          },
+          "exp1250FixedPositive": {
+            "signedMatches": 8,
+            "sha": "9e545d10fb2f0b62761465b73630aba4911e1be33b9b9c95bcf3343d3f871187"
+          },
+          "forwardLatitudePair": {
+            "signedMatches": 8,
+            "sha": "eea6b295f427fa52256fffcea386a11675a26cb500089b409883fcec500d4816"
+          },
+          "forwardLatitudeSine": {
+            "signedMatches": 8,
+            "sha": "f34a41f155cf611c1f537411ce04ab310e94ff6dd7608306319ec8e60bcbeb0d"
+          },
+          "forwardLatitudeSineDirectPoles": {
+            "signedMatches": 8,
+            "sha": "f34a41f155cf611c1f537411ce04ab310e94ff6dd7608306319ec8e60bcbeb0d"
+          },
+          "backwardLatitudeSineDirectPoles": {
+            "signedMatches": 8,
+            "sha": "b137c7298c48cae8b07e593b789255098c8c23e5436bedd7158f88c7c1ff06a4"
+          }
+        }
+      }
+    },
+    "firstRemainingExample": {
+      "i": 0,
+      "j": 17,
+      "records": 4,
+      "firstIndex": 694,
+      "examples": [
+        {
+          "bits": "3bc49ba6:a09374bc:00000000:3bc49ba6:a20d4fdf:00000000",
+          "predicted": [
+            "3bc49ba6",
+            "a09374bc",
+            "00000000"
+          ],
+          "saved": [
+            "3bc49ba6",
+            "a20d4fdf",
+            "00000000"
+          ],
+          "diffMetres": [
+            0,
+            1.6653344997146072e-18,
+            0
+          ]
+        }
+      ],
+      "maxComponentMetres": 1.6653344997146072e-18
+    }
+  },
+  {
+    "label": "pongrobot",
+    "sha": "2c9f6a7950235a52e7dd9a8d11717c9c6ae859321ac005e697c0dff3342ed3ac",
+    "schema": "SCH_3101284_31100_13006",
+    "grid": [
+      68,
+      34
+    ],
+    "ref": {
+      "records": 5004,
+      "uniqueChartAddresses": 2246,
+      "maxAddressErrorRadians": 3.416964378111231e-8,
+      "addressDuplicationOutliers": [],
+      "signedPositionsSHA256": "a51d3a05e898a1a60adbe2d2d9710a1852479f23720545ad3772b30f9cddca16"
+    },
+    "sourceOnly": {
+      "sha": "2c9f6a7950235a52e7dd9a8d11717c9c6ae859321ac005e697c0dff3342ed3ac",
+      "schema": "SCH_3101284_31100_13006",
+      "partition": "Contents/Config-0-Partition",
+      "grid": [
+        68,
+        34
+      ],
+      "uniqueChartSize": 2246,
+      "uniqueChartPositionsSHA256": "7fcdd463bdd04fe6519e238f4bd99f2cd14fa0e0c4df1fe1dec7bf4e740fa77b",
+      "orders": {
+        "legacy": {
+          "addressRecords": 4884,
+          "indexSHA256": "333a10f37829b9846c042e6758885d4aceec9d5def92360828c1c15eed51c586",
+          "positionSHA256": "f2726ebaa220fa713af30270ea74cbc23b7d26ac74c9aa26010b8f130a9b2e3f"
+        },
+        "modern": {
+          "addressRecords": 5004,
+          "indexSHA256": "e78289eb8c4d8584b05f525268130990a45eca505615e8758a05cfd93de78f35",
+          "positionSHA256": "8226da4febaac1e75351d93e5e913652467b0a39a9ca6cf81e4dfafe9e27ac79"
+        }
+      }
+    },
+    "cacheAligned": {
+      "exp1259ScalarOrder": {
+        "matches": 4790,
+        "unique": 2147,
+        "changedAxes": [
+          144,
+          0,
+          70
+        ],
+        "latitudeMisses": {
+          "1": 7,
+          "2": 6,
+          "3": 6,
+          "4": 7,
+          "5": 6,
+          "6": 6,
+          "7": 6,
+          "8": 6,
+          "9": 6,
+          "10": 6,
+          "11": 6,
+          "12": 6,
+          "13": 6,
+          "14": 6,
+          "15": 7,
+          "16": 8,
+          "17": 7,
+          "18": 8,
+          "19": 6,
+          "20": 6,
+          "21": 8,
+          "22": 6,
+          "23": 6,
+          "24": 6,
+          "25": 6,
+          "26": 6,
+          "27": 6,
+          "28": 6,
+          "29": 6,
+          "30": 6,
+          "31": 6,
+          "32": 6,
+          "33": 12
+        },
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 0,
+        "lastAzimuthMisses": 0,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 3.2819608309505474e-18,
+        "positionSHA256": "4fb61af1f5532aa4467c26e9d4038148d572cbcb6bce5e8df6bad54d0256577e"
+      },
+      "exp1252ScalarStep": {
+        "matches": 4790,
+        "unique": 2147,
+        "changedAxes": [
+          144,
+          0,
+          70
+        ],
+        "latitudeMisses": {
+          "1": 7,
+          "2": 6,
+          "3": 6,
+          "4": 7,
+          "5": 6,
+          "6": 6,
+          "7": 6,
+          "8": 6,
+          "9": 6,
+          "10": 6,
+          "11": 6,
+          "12": 6,
+          "13": 6,
+          "14": 6,
+          "15": 7,
+          "16": 8,
+          "17": 7,
+          "18": 8,
+          "19": 6,
+          "20": 6,
+          "21": 8,
+          "22": 6,
+          "23": 6,
+          "24": 6,
+          "25": 6,
+          "26": 6,
+          "27": 6,
+          "28": 6,
+          "29": 6,
+          "30": 6,
+          "31": 6,
+          "32": 6,
+          "33": 12
+        },
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 0,
+        "lastAzimuthMisses": 0,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 3.2819608309505474e-18,
+        "positionSHA256": "4fb61af1f5532aa4467c26e9d4038148d572cbcb6bce5e8df6bad54d0256577e"
+      },
+      "exp1246SenseRecurrence": {
+        "matches": 4860,
+        "unique": 2178,
+        "changedAxes": [
+          0,
+          144,
+          0
+        ],
+        "latitudeMisses": {
+          "17": 144
+        },
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 2,
+        "lastAzimuthMisses": 2,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 6.383782507399936e-18,
+        "positionSHA256": "8cc125084ab8307d2c7a3667068ef0251bdb13a3a0f73b18926ee8607a87761e"
+      },
+      "exp1250DirectLatitude": {
+        "matches": 5004,
+        "unique": 2246,
+        "changedAxes": [
+          0,
+          0,
+          0
+        ],
+        "latitudeMisses": {},
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 0,
+        "lastAzimuthMisses": 0,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 0,
+        "positionSHA256": "a51d3a05e898a1a60adbe2d2d9710a1852479f23720545ad3772b30f9cddca16"
+      },
+      "exp1250FixedNegative": {
+        "matches": 5004,
+        "unique": 2246,
+        "changedAxes": [
+          0,
+          0,
+          0
+        ],
+        "latitudeMisses": {},
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 0,
+        "lastAzimuthMisses": 0,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 0,
+        "positionSHA256": "a51d3a05e898a1a60adbe2d2d9710a1852479f23720545ad3772b30f9cddca16"
+      },
+      "exp1250FixedPositive": {
+        "matches": 4860,
+        "unique": 2178,
+        "changedAxes": [
+          0,
+          144,
+          0
+        ],
+        "latitudeMisses": {
+          "17": 144
+        },
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 2,
+        "lastAzimuthMisses": 2,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 6.383782507399936e-18,
+        "positionSHA256": "8cc125084ab8307d2c7a3667068ef0251bdb13a3a0f73b18926ee8607a87761e"
+      },
+      "forwardLatitudePair": {
+        "matches": 4792,
+        "unique": 2177,
+        "changedAxes": [
+          68,
+          144,
+          0
+        ],
+        "latitudeMisses": {
+          "17": 144,
+          "34": 68
+        },
+        "southPole": 0,
+        "northPole": 68,
+        "exactFirstAzimuthMisses": 2,
+        "lastAzimuthMisses": 2,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 2.0573140404039255e-18,
+        "positionSHA256": "53ee25e58857c17e2ad343cff28dd59b1507dbcbaf25754caebb63f25018244a"
+      },
+      "forwardLatitudeSine": {
+        "matches": 4860,
+        "unique": 2178,
+        "changedAxes": [
+          0,
+          144,
+          0
+        ],
+        "latitudeMisses": {
+          "17": 144
+        },
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 2,
+        "lastAzimuthMisses": 2,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 8.326672498573036e-19,
+        "positionSHA256": "8226da4febaac1e75351d93e5e913652467b0a39a9ca6cf81e4dfafe9e27ac79"
+      },
+      "forwardLatitudeSineDirectPoles": {
+        "matches": 4860,
+        "unique": 2178,
+        "changedAxes": [
+          0,
+          144,
+          0
+        ],
+        "latitudeMisses": {
+          "17": 144
+        },
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 2,
+        "lastAzimuthMisses": 2,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 8.326672498573036e-19,
+        "positionSHA256": "8226da4febaac1e75351d93e5e913652467b0a39a9ca6cf81e4dfafe9e27ac79"
+      },
+      "backwardLatitudeSineDirectPoles": {
+        "matches": 4860,
+        "unique": 2178,
+        "changedAxes": [
+          0,
+          144,
+          0
+        ],
+        "latitudeMisses": {
+          "17": 144
+        },
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 2,
+        "lastAzimuthMisses": 2,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 8.326672498573036e-19,
+        "positionSHA256": "3c19bc0867dfc9ebe7122f9ddcecbd0a35e983caa6217ff353ed2a47e4857c8a"
+      }
+    },
+    "nativeOrder": {
+      "legacy": {
+        "rejected": false,
+        "predictedRecords": 4884,
+        "matchingAddressSlots": 8,
+        "exactIndexOrder": false,
+        "variants": {
+          "exp1259ScalarOrder": {
+            "signedMatches": 8,
+            "sha": "088c53915bd479807de47ba93ff378618bce165e4a5cc2fd01bfc01a1d8a80a3"
+          },
+          "exp1252ScalarStep": {
+            "signedMatches": 8,
+            "sha": "088c53915bd479807de47ba93ff378618bce165e4a5cc2fd01bfc01a1d8a80a3"
+          },
+          "exp1246SenseRecurrence": {
+            "signedMatches": 8,
+            "sha": "8c00fef09ac7bf094c5c96dbd95d71302e44060ef4bf7022e8d848fe89565917"
+          },
+          "exp1250DirectLatitude": {
+            "signedMatches": 8,
+            "sha": "b377d1da39a58e22a59aad6e68eae12aa44625f78cbc3a5c16965776be3fb66b"
+          },
+          "exp1250FixedNegative": {
+            "signedMatches": 8,
+            "sha": "b377d1da39a58e22a59aad6e68eae12aa44625f78cbc3a5c16965776be3fb66b"
+          },
+          "exp1250FixedPositive": {
+            "signedMatches": 8,
+            "sha": "8c00fef09ac7bf094c5c96dbd95d71302e44060ef4bf7022e8d848fe89565917"
+          },
+          "forwardLatitudePair": {
+            "signedMatches": 8,
+            "sha": "7698599e4e184c5c532f534d1e1d2dbe179ef88989706413a7f47e14736d1501"
+          },
+          "forwardLatitudeSine": {
+            "signedMatches": 8,
+            "sha": "f2726ebaa220fa713af30270ea74cbc23b7d26ac74c9aa26010b8f130a9b2e3f"
+          },
+          "forwardLatitudeSineDirectPoles": {
+            "signedMatches": 8,
+            "sha": "f2726ebaa220fa713af30270ea74cbc23b7d26ac74c9aa26010b8f130a9b2e3f"
+          },
+          "backwardLatitudeSineDirectPoles": {
+            "signedMatches": 8,
+            "sha": "a3c6ae584ee21d8ffde9386b9e6beb600dce1ab97bf5c85ec72526806aa93bd2"
+          }
+        }
+      },
+      "modern": {
+        "rejected": false,
+        "predictedRecords": 5004,
+        "matchingAddressSlots": 5004,
+        "exactIndexOrder": true,
+        "variants": {
+          "exp1259ScalarOrder": {
+            "signedMatches": 4790,
+            "sha": "4fb61af1f5532aa4467c26e9d4038148d572cbcb6bce5e8df6bad54d0256577e"
+          },
+          "exp1252ScalarStep": {
+            "signedMatches": 4790,
+            "sha": "4fb61af1f5532aa4467c26e9d4038148d572cbcb6bce5e8df6bad54d0256577e"
+          },
+          "exp1246SenseRecurrence": {
+            "signedMatches": 4860,
+            "sha": "8cc125084ab8307d2c7a3667068ef0251bdb13a3a0f73b18926ee8607a87761e"
+          },
+          "exp1250DirectLatitude": {
+            "signedMatches": 5004,
+            "sha": "a51d3a05e898a1a60adbe2d2d9710a1852479f23720545ad3772b30f9cddca16"
+          },
+          "exp1250FixedNegative": {
+            "signedMatches": 5004,
+            "sha": "a51d3a05e898a1a60adbe2d2d9710a1852479f23720545ad3772b30f9cddca16"
+          },
+          "exp1250FixedPositive": {
+            "signedMatches": 4860,
+            "sha": "8cc125084ab8307d2c7a3667068ef0251bdb13a3a0f73b18926ee8607a87761e"
+          },
+          "forwardLatitudePair": {
+            "signedMatches": 4792,
+            "sha": "53ee25e58857c17e2ad343cff28dd59b1507dbcbaf25754caebb63f25018244a"
+          },
+          "forwardLatitudeSine": {
+            "signedMatches": 4860,
+            "sha": "8226da4febaac1e75351d93e5e913652467b0a39a9ca6cf81e4dfafe9e27ac79"
+          },
+          "forwardLatitudeSineDirectPoles": {
+            "signedMatches": 4860,
+            "sha": "8226da4febaac1e75351d93e5e913652467b0a39a9ca6cf81e4dfafe9e27ac79"
+          },
+          "backwardLatitudeSineDirectPoles": {
+            "signedMatches": 4860,
+            "sha": "3c19bc0867dfc9ebe7122f9ddcecbd0a35e983caa6217ff353ed2a47e4857c8a"
+          }
+        }
+      }
+    },
+    "firstRemainingExample": {
+      "i": 0,
+      "j": 17,
+      "records": 2,
+      "firstIndex": 2195,
+      "examples": [
+        {
+          "bits": "bca3d70a:2175c28f:00000000:bca3d70a:00000000:00000000",
+          "predicted": [
+            "bca3d70a",
+            "2175c28f",
+            "00000000"
+          ],
+          "saved": [
+            "bca3d70a",
+            "00000000",
+            "00000000"
+          ],
+          "diffMetres": [
+            0,
+            8.326672498573036e-19,
+            0
+          ]
+        }
+      ],
+      "maxComponentMetres": 8.326672498573036e-19
+    }
+  },
+  {
+    "label": "metalball",
+    "sha": "c8d5882c9abda0060f70875b034110314b549168fb22f61a0cd8cb6919920b97",
+    "schema": "SCH_3301255_33103_13006",
+    "grid": [
+      68,
+      34
+    ],
+    "ref": {
+      "records": 5004,
+      "uniqueChartAddresses": 2246,
+      "maxAddressErrorRadians": 7.474712271360318e-8,
+      "addressDuplicationOutliers": [],
+      "signedPositionsSHA256": "a45aa01227c57bd696d2ebe587a9458889319e153536265f9bbe77fdbea0377f"
+    },
+    "sourceOnly": {
+      "sha": "c8d5882c9abda0060f70875b034110314b549168fb22f61a0cd8cb6919920b97",
+      "schema": "SCH_3301255_33103_13006",
+      "partition": "Contents/Config-0-Partition",
+      "grid": [
+        68,
+        34
+      ],
+      "uniqueChartSize": 2246,
+      "uniqueChartPositionsSHA256": "cb0775c609ca54f9bcde0cd649349aadbea5757a042ef0a94583298a0fbfef97",
+      "orders": {
+        "legacy": {
+          "addressRecords": 4884,
+          "indexSHA256": "333a10f37829b9846c042e6758885d4aceec9d5def92360828c1c15eed51c586",
+          "positionSHA256": "05a12827fa60acfb281fedc4c18d8d9062e37503200cce606f8e637f42168d50"
+        },
+        "modern": {
+          "addressRecords": 5004,
+          "indexSHA256": "e78289eb8c4d8584b05f525268130990a45eca505615e8758a05cfd93de78f35",
+          "positionSHA256": "a45aa01227c57bd696d2ebe587a9458889319e153536265f9bbe77fdbea0377f"
+        }
+      }
+    },
+    "cacheAligned": {
+      "exp1259ScalarOrder": {
+        "matches": 4790,
+        "unique": 2147,
+        "changedAxes": [
+          144,
+          0,
+          70
+        ],
+        "latitudeMisses": {
+          "1": 7,
+          "2": 6,
+          "3": 6,
+          "4": 7,
+          "5": 6,
+          "6": 6,
+          "7": 6,
+          "8": 6,
+          "9": 6,
+          "10": 6,
+          "11": 6,
+          "12": 6,
+          "13": 6,
+          "14": 6,
+          "15": 7,
+          "16": 8,
+          "17": 7,
+          "18": 8,
+          "19": 6,
+          "20": 6,
+          "21": 8,
+          "22": 6,
+          "23": 6,
+          "24": 6,
+          "25": 6,
+          "26": 6,
+          "27": 6,
+          "28": 6,
+          "29": 6,
+          "30": 6,
+          "31": 6,
+          "32": 6,
+          "33": 12
+        },
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 0,
+        "lastAzimuthMisses": 0,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 1.5630338163365124e-18,
+        "positionSHA256": "f9280f06ed5ce9cb69b777b1bc32129e453f0bbe2d05a501f3ffc2a563eb5b79"
+      },
+      "exp1252ScalarStep": {
+        "matches": 4790,
+        "unique": 2147,
+        "changedAxes": [
+          144,
+          0,
+          70
+        ],
+        "latitudeMisses": {
+          "1": 7,
+          "2": 6,
+          "3": 6,
+          "4": 7,
+          "5": 6,
+          "6": 6,
+          "7": 6,
+          "8": 6,
+          "9": 6,
+          "10": 6,
+          "11": 6,
+          "12": 6,
+          "13": 6,
+          "14": 6,
+          "15": 7,
+          "16": 8,
+          "17": 7,
+          "18": 8,
+          "19": 6,
+          "20": 6,
+          "21": 8,
+          "22": 6,
+          "23": 6,
+          "24": 6,
+          "25": 6,
+          "26": 6,
+          "27": 6,
+          "28": 6,
+          "29": 6,
+          "30": 6,
+          "31": 6,
+          "32": 6,
+          "33": 12
+        },
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 0,
+        "lastAzimuthMisses": 0,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 1.5630338163365124e-18,
+        "positionSHA256": "f9280f06ed5ce9cb69b777b1bc32129e453f0bbe2d05a501f3ffc2a563eb5b79"
+      },
+      "exp1246SenseRecurrence": {
+        "matches": 4936,
+        "unique": 2245,
+        "changedAxes": [
+          0,
+          68,
+          0
+        ],
+        "latitudeMisses": {
+          "34": 68
+        },
+        "southPole": 0,
+        "northPole": 68,
+        "exactFirstAzimuthMisses": 0,
+        "lastAzimuthMisses": 0,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 2.0816681711721685e-17,
+        "positionSHA256": "f54277ad52c5ba3fb699446a796ac964446f59408552743a082c51299bf28c11"
+      },
+      "exp1250DirectLatitude": {
+        "matches": 5004,
+        "unique": 2246,
+        "changedAxes": [
+          0,
+          0,
+          0
+        ],
+        "latitudeMisses": {},
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 0,
+        "lastAzimuthMisses": 0,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 0,
+        "positionSHA256": "a45aa01227c57bd696d2ebe587a9458889319e153536265f9bbe77fdbea0377f"
+      },
+      "exp1250FixedNegative": {
+        "matches": 4936,
+        "unique": 2245,
+        "changedAxes": [
+          0,
+          68,
+          0
+        ],
+        "latitudeMisses": {
+          "34": 68
+        },
+        "southPole": 0,
+        "northPole": 68,
+        "exactFirstAzimuthMisses": 0,
+        "lastAzimuthMisses": 0,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 2.0816681711721685e-17,
+        "positionSHA256": "f54277ad52c5ba3fb699446a796ac964446f59408552743a082c51299bf28c11"
+      },
+      "exp1250FixedPositive": {
+        "matches": 4936,
+        "unique": 2245,
+        "changedAxes": [
+          0,
+          68,
+          0
+        ],
+        "latitudeMisses": {
+          "34": 68
+        },
+        "southPole": 0,
+        "northPole": 68,
+        "exactFirstAzimuthMisses": 0,
+        "lastAzimuthMisses": 0,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 1.734723475976807e-17,
+        "positionSHA256": "25874b5ae815a865c45aef018f2972eebf09f42364bc3287d66a7b301578bf40"
+      },
+      "forwardLatitudePair": {
+        "matches": 4936,
+        "unique": 2245,
+        "changedAxes": [
+          68,
+          68,
+          0
+        ],
+        "latitudeMisses": {
+          "34": 68
+        },
+        "southPole": 0,
+        "northPole": 68,
+        "exactFirstAzimuthMisses": 0,
+        "lastAzimuthMisses": 0,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 2.0816681711721685e-17,
+        "positionSHA256": "147d5ebb75d7d6788b518b2aad6ec6ce0a3f8a60e55730fd68aaf4745f469752"
+      },
+      "forwardLatitudeSine": {
+        "matches": 4936,
+        "unique": 2245,
+        "changedAxes": [
+          0,
+          68,
+          0
+        ],
+        "latitudeMisses": {
+          "34": 68
+        },
+        "southPole": 0,
+        "northPole": 68,
+        "exactFirstAzimuthMisses": 0,
+        "lastAzimuthMisses": 0,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 2.0816681711721685e-17,
+        "positionSHA256": "f54277ad52c5ba3fb699446a796ac964446f59408552743a082c51299bf28c11"
+      },
+      "forwardLatitudeSineDirectPoles": {
+        "matches": 5004,
+        "unique": 2246,
+        "changedAxes": [
+          0,
+          0,
+          0
+        ],
+        "latitudeMisses": {},
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 0,
+        "lastAzimuthMisses": 0,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 0,
+        "positionSHA256": "a45aa01227c57bd696d2ebe587a9458889319e153536265f9bbe77fdbea0377f"
+      },
+      "backwardLatitudeSineDirectPoles": {
+        "matches": 5004,
+        "unique": 2246,
+        "changedAxes": [
+          0,
+          0,
+          0
+        ],
+        "latitudeMisses": {},
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 0,
+        "lastAzimuthMisses": 0,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 0,
+        "positionSHA256": "a45aa01227c57bd696d2ebe587a9458889319e153536265f9bbe77fdbea0377f"
+      }
+    },
+    "nativeOrder": {
+      "legacy": {
+        "rejected": false,
+        "predictedRecords": 4884,
+        "matchingAddressSlots": 8,
+        "exactIndexOrder": false,
+        "variants": {
+          "exp1259ScalarOrder": {
+            "signedMatches": 8,
+            "sha": "d80ca196a6317994934df2b215badf5f471834ca0844b68fc68e9051dc8108cb"
+          },
+          "exp1252ScalarStep": {
+            "signedMatches": 8,
+            "sha": "d80ca196a6317994934df2b215badf5f471834ca0844b68fc68e9051dc8108cb"
+          },
+          "exp1246SenseRecurrence": {
+            "signedMatches": 8,
+            "sha": "6ce80bb63337f9a06f8af98b3e19fbc52abb185ce5df84a6fee5a5016056f0eb"
+          },
+          "exp1250DirectLatitude": {
+            "signedMatches": 8,
+            "sha": "05a12827fa60acfb281fedc4c18d8d9062e37503200cce606f8e637f42168d50"
+          },
+          "exp1250FixedNegative": {
+            "signedMatches": 8,
+            "sha": "6ce80bb63337f9a06f8af98b3e19fbc52abb185ce5df84a6fee5a5016056f0eb"
+          },
+          "exp1250FixedPositive": {
+            "signedMatches": 8,
+            "sha": "b867a9c9250f24f9c4f98bcc8fd413b917c94a9555bfcc710e2752039d7049bf"
+          },
+          "forwardLatitudePair": {
+            "signedMatches": 8,
+            "sha": "04b2671858c9dde090ac89f4231b439f3dc51f11c76a6e294f6c5e2dceacdef8"
+          },
+          "forwardLatitudeSine": {
+            "signedMatches": 8,
+            "sha": "6ce80bb63337f9a06f8af98b3e19fbc52abb185ce5df84a6fee5a5016056f0eb"
+          },
+          "forwardLatitudeSineDirectPoles": {
+            "signedMatches": 8,
+            "sha": "05a12827fa60acfb281fedc4c18d8d9062e37503200cce606f8e637f42168d50"
+          },
+          "backwardLatitudeSineDirectPoles": {
+            "signedMatches": 8,
+            "sha": "05a12827fa60acfb281fedc4c18d8d9062e37503200cce606f8e637f42168d50"
+          }
+        }
+      },
+      "modern": {
+        "rejected": false,
+        "predictedRecords": 5004,
+        "matchingAddressSlots": 5004,
+        "exactIndexOrder": true,
+        "variants": {
+          "exp1259ScalarOrder": {
+            "signedMatches": 4790,
+            "sha": "f9280f06ed5ce9cb69b777b1bc32129e453f0bbe2d05a501f3ffc2a563eb5b79"
+          },
+          "exp1252ScalarStep": {
+            "signedMatches": 4790,
+            "sha": "f9280f06ed5ce9cb69b777b1bc32129e453f0bbe2d05a501f3ffc2a563eb5b79"
+          },
+          "exp1246SenseRecurrence": {
+            "signedMatches": 4936,
+            "sha": "f54277ad52c5ba3fb699446a796ac964446f59408552743a082c51299bf28c11"
+          },
+          "exp1250DirectLatitude": {
+            "signedMatches": 5004,
+            "sha": "a45aa01227c57bd696d2ebe587a9458889319e153536265f9bbe77fdbea0377f"
+          },
+          "exp1250FixedNegative": {
+            "signedMatches": 4936,
+            "sha": "f54277ad52c5ba3fb699446a796ac964446f59408552743a082c51299bf28c11"
+          },
+          "exp1250FixedPositive": {
+            "signedMatches": 4936,
+            "sha": "25874b5ae815a865c45aef018f2972eebf09f42364bc3287d66a7b301578bf40"
+          },
+          "forwardLatitudePair": {
+            "signedMatches": 4936,
+            "sha": "147d5ebb75d7d6788b518b2aad6ec6ce0a3f8a60e55730fd68aaf4745f469752"
+          },
+          "forwardLatitudeSine": {
+            "signedMatches": 4936,
+            "sha": "f54277ad52c5ba3fb699446a796ac964446f59408552743a082c51299bf28c11"
+          },
+          "forwardLatitudeSineDirectPoles": {
+            "signedMatches": 5004,
+            "sha": "a45aa01227c57bd696d2ebe587a9458889319e153536265f9bbe77fdbea0377f"
+          },
+          "backwardLatitudeSineDirectPoles": {
+            "signedMatches": 5004,
+            "sha": "a45aa01227c57bd696d2ebe587a9458889319e153536265f9bbe77fdbea0377f"
+          }
+        }
+      }
+    },
+    "firstRemainingExample": null
+  },
+  {
+    "label": "practical",
+    "sha": "9cf43f08425054481a5f8440b8e7d51cfc88075849bfa38b159a1b68f0b2d840",
+    "schema": "SCH_1901315_19008_13006",
+    "grid": [
+      129,
+      65
+    ],
+    "ref": {
+      "records": 17276,
+      "uniqueChartAddresses": 8258,
+      "maxAddressErrorRadians": 4.4108679042587084e-8,
+      "addressDuplicationOutliers": [],
+      "signedPositionsSHA256": "b714b2ba030d51349948bc0e30f5673c366998340bcaf34fd02a125b906ba688"
+    },
+    "sourceOnly": {
+      "sha": "9cf43f08425054481a5f8440b8e7d51cfc88075849bfa38b159a1b68f0b2d840",
+      "schema": "SCH_1901315_19008_13006",
+      "partition": "Config-0-Partition",
+      "grid": [
+        129,
+        65
+      ],
+      "uniqueChartSize": 8258,
+      "uniqueChartPositionsSHA256": "f32d5c4fe4fe8dd334f1f6ce16cb598a9d6aef511ab932ea8c81f6fef4f5277b",
+      "orders": {
+        "legacy": {
+          "rejected": true
+        },
+        "modern": {
+          "rejected": true
+        }
+      }
+    },
+    "cacheAligned": {
+      "exp1259ScalarOrder": {
+        "matches": 17276,
+        "unique": 8258,
+        "changedAxes": [
+          0,
+          0,
+          0
+        ],
+        "latitudeMisses": {},
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 0,
+        "lastAzimuthMisses": 0,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 0,
+        "positionSHA256": "b714b2ba030d51349948bc0e30f5673c366998340bcaf34fd02a125b906ba688"
+      },
+      "exp1252ScalarStep": {
+        "matches": 17276,
+        "unique": 8258,
+        "changedAxes": [
+          0,
+          0,
+          0
+        ],
+        "latitudeMisses": {},
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 0,
+        "lastAzimuthMisses": 0,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 0,
+        "positionSHA256": "b714b2ba030d51349948bc0e30f5673c366998340bcaf34fd02a125b906ba688"
+      },
+      "exp1246SenseRecurrence": {
+        "matches": 17276,
+        "unique": 8258,
+        "changedAxes": [
+          0,
+          0,
+          0
+        ],
+        "latitudeMisses": {},
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 0,
+        "lastAzimuthMisses": 0,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 0,
+        "positionSHA256": "b714b2ba030d51349948bc0e30f5673c366998340bcaf34fd02a125b906ba688"
+      },
+      "exp1250DirectLatitude": {
+        "matches": 17276,
+        "unique": 8258,
+        "changedAxes": [
+          0,
+          0,
+          0
+        ],
+        "latitudeMisses": {},
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 0,
+        "lastAzimuthMisses": 0,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 0,
+        "positionSHA256": "b714b2ba030d51349948bc0e30f5673c366998340bcaf34fd02a125b906ba688"
+      },
+      "exp1250FixedNegative": {
+        "matches": 17276,
+        "unique": 8258,
+        "changedAxes": [
+          0,
+          0,
+          0
+        ],
+        "latitudeMisses": {},
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 0,
+        "lastAzimuthMisses": 0,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 0,
+        "positionSHA256": "b714b2ba030d51349948bc0e30f5673c366998340bcaf34fd02a125b906ba688"
+      },
+      "exp1250FixedPositive": {
+        "matches": 17276,
+        "unique": 8258,
+        "changedAxes": [
+          0,
+          0,
+          0
+        ],
+        "latitudeMisses": {},
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 0,
+        "lastAzimuthMisses": 0,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 0,
+        "positionSHA256": "b714b2ba030d51349948bc0e30f5673c366998340bcaf34fd02a125b906ba688"
+      },
+      "forwardLatitudePair": {
+        "matches": 17147,
+        "unique": 8257,
+        "changedAxes": [
+          129,
+          0,
+          0
+        ],
+        "latitudeMisses": {
+          "65": 129
+        },
+        "southPole": 0,
+        "northPole": 129,
+        "exactFirstAzimuthMisses": 0,
+        "lastAzimuthMisses": 0,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 2.371401033037634e-18,
+        "positionSHA256": "dba5a835e54ddf373fce87c47a60ddaf9e84afacb0bf4534b5fbda159ace10ec"
+      },
+      "forwardLatitudeSine": {
+        "matches": 17276,
+        "unique": 8258,
+        "changedAxes": [
+          0,
+          0,
+          0
+        ],
+        "latitudeMisses": {},
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 0,
+        "lastAzimuthMisses": 0,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 0,
+        "positionSHA256": "b714b2ba030d51349948bc0e30f5673c366998340bcaf34fd02a125b906ba688"
+      },
+      "forwardLatitudeSineDirectPoles": {
+        "matches": 17276,
+        "unique": 8258,
+        "changedAxes": [
+          0,
+          0,
+          0
+        ],
+        "latitudeMisses": {},
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 0,
+        "lastAzimuthMisses": 0,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 0,
+        "positionSHA256": "b714b2ba030d51349948bc0e30f5673c366998340bcaf34fd02a125b906ba688"
+      },
+      "backwardLatitudeSineDirectPoles": {
+        "matches": 17276,
+        "unique": 8258,
+        "changedAxes": [
+          0,
+          0,
+          0
+        ],
+        "latitudeMisses": {},
+        "southPole": 0,
+        "northPole": 0,
+        "exactFirstAzimuthMisses": 0,
+        "lastAzimuthMisses": 0,
+        "zeroSignOnlyRecords": 0,
+        "maxComponentMetres": 0,
+        "positionSHA256": "b714b2ba030d51349948bc0e30f5673c366998340bcaf34fd02a125b906ba688"
+      }
+    },
+    "nativeOrder": {
+      "legacy": {
+        "rejected": true
+      },
+      "modern": {
+        "rejected": true
+      }
+    },
+    "firstRemainingExample": null
+  }
+]

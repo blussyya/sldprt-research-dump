@@ -1,0 +1,6817 @@
+{
+  "sha": "7339835a598b3ca806ebb31bff48c3ae82cb2fa566f438668ad7a557a0f824bf",
+  "schema": "SCH_2800174_28002_13006",
+  "partition": "Contents/Config-0-Partition",
+  "grid": [
+    39,
+    20
+  ],
+  "nativeGeometry": {
+    "radiusMetres": 0.012,
+    "centreMetres": [
+      0,
+      0,
+      0
+    ],
+    "axis": [
+      -1,
+      0,
+      0
+    ],
+    "basisX": [
+      0,
+      1,
+      0
+    ],
+    "sense": 1
+  },
+  "reference": {
+    "records": 1664,
+    "uniqueChartAddresses": 743,
+    "maxAddressErrorRadians": 4.5763294487244366e-8,
+    "addressDuplicationOutliers": [],
+    "signedPositionsSHA256": "8494e4fbfabacdcccc8f61b0b3add97e9f60d5758868303f72608a849ad9bdc0"
+  },
+  "byMode": {
+    "exp1259ScalarOrder": {
+      "counts": {
+        "matched": 1582,
+        "unsignedMatches": 1582,
+        "exactUniqueAddresses": 704,
+        "inconsistentAddresses": 0,
+        "maxComponentMetres": 3.330669102826791e-19,
+        "maxDistanceMetres": 3.330669102826791e-19,
+        "changedAxes": [
+          82,
+          0,
+          0
+        ],
+        "byLatitude": {
+          "10": 82
+        },
+        "byAzimuth": {
+          "0": 2,
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2,
+          "6": 2,
+          "7": 2,
+          "8": 2,
+          "9": 2,
+          "10": 2,
+          "11": 2,
+          "12": 2,
+          "13": 2,
+          "14": 3,
+          "15": 2,
+          "16": 2,
+          "17": 2,
+          "18": 2,
+          "19": 2,
+          "20": 2,
+          "21": 2,
+          "22": 2,
+          "23": 2,
+          "24": 2,
+          "25": 2,
+          "26": 2,
+          "27": 3,
+          "28": 4,
+          "29": 2,
+          "30": 2,
+          "31": 2,
+          "32": 2,
+          "33": 2,
+          "34": 2,
+          "35": 2,
+          "36": 2,
+          "37": 2,
+          "38": 2
+        },
+        "nonzeroAbsolute": {
+          "below1e22": 0,
+          "from1e22To1e18": 82,
+          "from1e18To1e15": 0,
+          "atLeast1e15": 0
+        },
+        "zeroSignOnlyRecords": 0,
+        "otherRecords": 82,
+        "southPole": 0,
+        "northPole": 0,
+        "firstAzimuth": 2,
+        "lastAzimuth": 2,
+        "equator": 82,
+        "otherLatitude": 0
+      },
+      "nativeUniqueChartSHA256": "4a0ab9668f183988438f04320fe8595d1b534d71d9d5e821c1dde8c037601085",
+      "positionsAtSavedAddressesSHA256": "f84ea5b903a91dc368d48acb1599ea75fd081f07b58372ef52743d6ae08342cb",
+      "missedAddresses": [
+        {
+          "i": 0,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 1111,
+          "examples": [
+            {
+              "bits": "00000000:3c449ba6:00000000:a0c49ba6:3c449ba6:00000000",
+              "predicted": [
+                "00000000",
+                "3c449ba6",
+                "00000000"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3c449ba6",
+                "00000000"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 1,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 1071,
+          "examples": [
+            {
+              "bits": "00000000:3c420fde:bafc4e1d:a0c49ba6:3c420fde:bafc4e1d",
+              "predicted": [
+                "00000000",
+                "3c420fde",
+                "bafc4e1d"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3c420fde",
+                "bafc4e1d"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 2,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 1031,
+          "examples": [
+            {
+              "bits": "00000000:3c3a7d67:bb7909b0:a0c49ba6:3c3a7d67:bb7909b0",
+              "predicted": [
+                "00000000",
+                "3c3a7d67",
+                "bb7909b0"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3c3a7d67",
+                "bb7909b0"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 3,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 991,
+          "examples": [
+            {
+              "bits": "00000000:3c2e1676:bbb6bc91:a0c49ba6:3c2e1676:bbb6bc91",
+              "predicted": [
+                "00000000",
+                "3c2e1676",
+                "bbb6bc91"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3c2e1676",
+                "bbb6bc91"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 4,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 951,
+          "examples": [
+            {
+              "bits": "00000000:3c1d2d46:bbec38b2:a0c49ba6:3c1d2d46:bbec38b2",
+              "predicted": [
+                "00000000",
+                "3c1d2d46",
+                "bbec38b2"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3c1d2d46",
+                "bbec38b2"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 5,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 911,
+          "examples": [
+            {
+              "bits": "00000000:3c0831f5:bc0dcb4f:a0c49ba6:3c0831f5:bc0dcb4f",
+              "predicted": [
+                "00000000",
+                "3c0831f5",
+                "bc0dcb4f"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3c0831f5",
+                "bc0dcb4f"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 6,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 871,
+          "examples": [
+            {
+              "bits": "00000000:3bdf5f45:bc21ce22:a0c49ba6:3bdf5f45:bc21ce22",
+              "predicted": [
+                "00000000",
+                "3bdf5f45",
+                "bc21ce22"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3bdf5f45",
+                "bc21ce22"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 7,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 831,
+          "examples": [
+            {
+              "bits": "00000000:3ba8919b:bc31a026:a0c49ba6:3ba8919b:bc31a026",
+              "predicted": [
+                "00000000",
+                "3ba8919b",
+                "bc31a026"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3ba8919b",
+                "bc31a026"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 8,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 791,
+          "examples": [
+            {
+              "bits": "00000000:3b5acc93:bc3cd876:a0c49ba6:3b5acc93:bc3cd876",
+              "predicted": [
+                "00000000",
+                "3b5acc93",
+                "bc3cd876"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3b5acc93",
+                "bc3cd876"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 9,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 751,
+          "examples": [
+            {
+              "bits": "00000000:3abd967a:bc432cac:a0c49ba6:3abd967a:bc432cac",
+              "predicted": [
+                "00000000",
+                "3abd967a",
+                "bc432cac"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3abd967a",
+                "bc432cac"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 10,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 712,
+          "examples": [
+            {
+              "bits": "00000000:b9fd54d6:bc4472d4:a0c49ba6:b9fd54d6:bc4472d4",
+              "predicted": [
+                "00000000",
+                "b9fd54d6",
+                "bc4472d4"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "b9fd54d6",
+                "bc4472d4"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 11,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 711,
+          "examples": [
+            {
+              "bits": "00000000:bb1d4e7e:bc40a27a:a0c49ba6:bb1d4e7e:bc40a27a",
+              "predicted": [
+                "00000000",
+                "bb1d4e7e",
+                "bc40a27a"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bb1d4e7e",
+                "bc40a27a"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 12,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 672,
+          "examples": [
+            {
+              "bits": "00000000:bb8b6fb2:bc37d4e9:a0c49ba6:bb8b6fb2:bc37d4e9",
+              "predicted": [
+                "00000000",
+                "bb8b6fb2",
+                "bc37d4e9"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bb8b6fb2",
+                "bc37d4e9"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 13,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 671,
+          "examples": [
+            {
+              "bits": "00000000:bbc49ba6:bc2a447c:a0c49ba6:bbc49ba6:bc2a447c",
+              "predicted": [
+                "00000000",
+                "bbc49ba6",
+                "bc2a447c"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bbc49ba6",
+                "bc2a447c"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 14,
+          "j": 10,
+          "records": 3,
+          "firstIndex": 137,
+          "examples": [
+            {
+              "bits": "00000000:bbf8b009:bc184b25:a0c49ba6:bbf8b009:bc184b25",
+              "predicted": [
+                "00000000",
+                "bbf8b009",
+                "bc184b25"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bbf8b009",
+                "bc184b25"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 15,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 162,
+          "examples": [
+            {
+              "bits": "00000000:bc1329c8:bc02600e:a0c49ba6:bc1329c8:bc02600e",
+              "predicted": [
+                "00000000",
+                "bc1329c8",
+                "bc02600e"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bc1329c8",
+                "bc02600e"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 16,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 189,
+          "examples": [
+            {
+              "bits": "00000000:bc262bcf:bbd22917:a0c49ba6:bc262bcf:bbd22917",
+              "predicted": [
+                "00000000",
+                "bc262bcf",
+                "bbd22917"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bc262bcf",
+                "bbd22917"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 17,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 218,
+          "examples": [
+            {
+              "bits": "00000000:bc34e015:bb9a20a7:a0c49ba6:bc34e015:bb9a20a7",
+              "predicted": [
+                "00000000",
+                "bc34e015",
+                "bb9a20a7"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bc34e015",
+                "bb9a20a7"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 18,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 249,
+          "examples": [
+            {
+              "bits": "00000000:bc3ee51a:bb3c349b:a0c49ba6:bc3ee51a:bb3c349b",
+              "predicted": [
+                "00000000",
+                "bc3ee51a",
+                "bb3c349b"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bc3ee51a",
+                "bb3c349b"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 19,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 282,
+          "examples": [
+            {
+              "bits": "00000000:bc43f870:ba7d203d:a0c49ba6:bc43f870:ba7d203d",
+              "predicted": [
+                "00000000",
+                "bc43f870",
+                "ba7d203d"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bc43f870",
+                "ba7d203d"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 20,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 317,
+          "examples": [
+            {
+              "bits": "00000000:bc43f870:3a7d203d:a0c49ba6:bc43f870:3a7d203d",
+              "predicted": [
+                "00000000",
+                "bc43f870",
+                "3a7d203d"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bc43f870",
+                "3a7d203d"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 21,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 354,
+          "examples": [
+            {
+              "bits": "00000000:bc3ee51a:3b3c349b:a0c49ba6:bc3ee51a:3b3c349b",
+              "predicted": [
+                "00000000",
+                "bc3ee51a",
+                "3b3c349b"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bc3ee51a",
+                "3b3c349b"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 22,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 393,
+          "examples": [
+            {
+              "bits": "00000000:bc34e015:3b9a20a7:a0c49ba6:bc34e015:3b9a20a7",
+              "predicted": [
+                "00000000",
+                "bc34e015",
+                "3b9a20a7"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bc34e015",
+                "3b9a20a7"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 23,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 632,
+          "examples": [
+            {
+              "bits": "00000000:bc262bcf:3bd22917:a0c49ba6:bc262bcf:3bd22917",
+              "predicted": [
+                "00000000",
+                "bc262bcf",
+                "3bd22917"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bc262bcf",
+                "3bd22917"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 24,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 631,
+          "examples": [
+            {
+              "bits": "00000000:bc1329c8:3c02600e:a0c49ba6:bc1329c8:3c02600e",
+              "predicted": [
+                "00000000",
+                "bc1329c8",
+                "3c02600e"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bc1329c8",
+                "3c02600e"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 25,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 593,
+          "examples": [
+            {
+              "bits": "00000000:bbf8b009:3c184b25:a0c49ba6:bbf8b009:3c184b25",
+              "predicted": [
+                "00000000",
+                "bbf8b009",
+                "3c184b25"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bbf8b009",
+                "3c184b25"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 26,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 568,
+          "examples": [
+            {
+              "bits": "00000000:bbc49ba6:3c2a447c:a0c49ba6:bbc49ba6:3c2a447c",
+              "predicted": [
+                "00000000",
+                "bbc49ba6",
+                "3c2a447c"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bbc49ba6",
+                "3c2a447c"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 27,
+          "j": 10,
+          "records": 3,
+          "firstIndex": 142,
+          "examples": [
+            {
+              "bits": "00000000:bb8b6fb2:3c37d4e9:a0c49ba6:bb8b6fb2:3c37d4e9",
+              "predicted": [
+                "00000000",
+                "bb8b6fb2",
+                "3c37d4e9"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bb8b6fb2",
+                "3c37d4e9"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 28,
+          "j": 10,
+          "records": 4,
+          "firstIndex": 143,
+          "examples": [
+            {
+              "bits": "00000000:bb1d4e7e:3c40a27a:a0c49ba6:bb1d4e7e:3c40a27a",
+              "predicted": [
+                "00000000",
+                "bb1d4e7e",
+                "3c40a27a"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bb1d4e7e",
+                "3c40a27a"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 29,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 425,
+          "examples": [
+            {
+              "bits": "00000000:b9fd54d6:3c4472d4:a0c49ba6:b9fd54d6:3c4472d4",
+              "predicted": [
+                "00000000",
+                "b9fd54d6",
+                "3c4472d4"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "b9fd54d6",
+                "3c4472d4"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 30,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 426,
+          "examples": [
+            {
+              "bits": "00000000:3abd967a:3c432cac:a0c49ba6:3abd967a:3c432cac",
+              "predicted": [
+                "00000000",
+                "3abd967a",
+                "3c432cac"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3abd967a",
+                "3c432cac"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 31,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 1391,
+          "examples": [
+            {
+              "bits": "00000000:3b5acc93:3c3cd876:a0c49ba6:3b5acc93:3c3cd876",
+              "predicted": [
+                "00000000",
+                "3b5acc93",
+                "3c3cd876"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3b5acc93",
+                "3c3cd876"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 32,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 1357,
+          "examples": [
+            {
+              "bits": "00000000:3ba8919b:3c31a026:a0c49ba6:3ba8919b:3c31a026",
+              "predicted": [
+                "00000000",
+                "3ba8919b",
+                "3c31a026"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3ba8919b",
+                "3c31a026"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 33,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 1358,
+          "examples": [
+            {
+              "bits": "00000000:3bdf5f45:3c21ce22:a0c49ba6:3bdf5f45:3c21ce22",
+              "predicted": [
+                "00000000",
+                "3bdf5f45",
+                "3c21ce22"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3bdf5f45",
+                "3c21ce22"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 34,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 1311,
+          "examples": [
+            {
+              "bits": "00000000:3c0831f5:3c0dcb4f:a0c49ba6:3c0831f5:3c0dcb4f",
+              "predicted": [
+                "00000000",
+                "3c0831f5",
+                "3c0dcb4f"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3c0831f5",
+                "3c0dcb4f"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 35,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 1271,
+          "examples": [
+            {
+              "bits": "00000000:3c1d2d46:3bec38b2:a0c49ba6:3c1d2d46:3bec38b2",
+              "predicted": [
+                "00000000",
+                "3c1d2d46",
+                "3bec38b2"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3c1d2d46",
+                "3bec38b2"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 36,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 1231,
+          "examples": [
+            {
+              "bits": "00000000:3c2e1676:3bb6bc91:a0c49ba6:3c2e1676:3bb6bc91",
+              "predicted": [
+                "00000000",
+                "3c2e1676",
+                "3bb6bc91"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3c2e1676",
+                "3bb6bc91"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 37,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 1191,
+          "examples": [
+            {
+              "bits": "00000000:3c3a7d67:3b7909b0:a0c49ba6:3c3a7d67:3b7909b0",
+              "predicted": [
+                "00000000",
+                "3c3a7d67",
+                "3b7909b0"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3c3a7d67",
+                "3b7909b0"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 38,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 1151,
+          "examples": [
+            {
+              "bits": "00000000:3c420fde:3afc4e1d:a0c49ba6:3c420fde:3afc4e1d",
+              "predicted": [
+                "00000000",
+                "3c420fde",
+                "3afc4e1d"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3c420fde",
+                "3afc4e1d"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        }
+      ]
+    },
+    "exp1252ScalarStep": {
+      "counts": {
+        "matched": 1582,
+        "unsignedMatches": 1582,
+        "exactUniqueAddresses": 704,
+        "inconsistentAddresses": 0,
+        "maxComponentMetres": 3.330669102826791e-19,
+        "maxDistanceMetres": 3.330669102826791e-19,
+        "changedAxes": [
+          82,
+          0,
+          0
+        ],
+        "byLatitude": {
+          "10": 82
+        },
+        "byAzimuth": {
+          "0": 2,
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2,
+          "6": 2,
+          "7": 2,
+          "8": 2,
+          "9": 2,
+          "10": 2,
+          "11": 2,
+          "12": 2,
+          "13": 2,
+          "14": 3,
+          "15": 2,
+          "16": 2,
+          "17": 2,
+          "18": 2,
+          "19": 2,
+          "20": 2,
+          "21": 2,
+          "22": 2,
+          "23": 2,
+          "24": 2,
+          "25": 2,
+          "26": 2,
+          "27": 3,
+          "28": 4,
+          "29": 2,
+          "30": 2,
+          "31": 2,
+          "32": 2,
+          "33": 2,
+          "34": 2,
+          "35": 2,
+          "36": 2,
+          "37": 2,
+          "38": 2
+        },
+        "nonzeroAbsolute": {
+          "below1e22": 0,
+          "from1e22To1e18": 82,
+          "from1e18To1e15": 0,
+          "atLeast1e15": 0
+        },
+        "zeroSignOnlyRecords": 0,
+        "otherRecords": 82,
+        "southPole": 0,
+        "northPole": 0,
+        "firstAzimuth": 2,
+        "lastAzimuth": 2,
+        "equator": 82,
+        "otherLatitude": 0
+      },
+      "nativeUniqueChartSHA256": "4a0ab9668f183988438f04320fe8595d1b534d71d9d5e821c1dde8c037601085",
+      "positionsAtSavedAddressesSHA256": "f84ea5b903a91dc368d48acb1599ea75fd081f07b58372ef52743d6ae08342cb",
+      "missedAddresses": [
+        {
+          "i": 0,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 1111,
+          "examples": [
+            {
+              "bits": "00000000:3c449ba6:00000000:a0c49ba6:3c449ba6:00000000",
+              "predicted": [
+                "00000000",
+                "3c449ba6",
+                "00000000"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3c449ba6",
+                "00000000"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 1,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 1071,
+          "examples": [
+            {
+              "bits": "00000000:3c420fde:bafc4e1d:a0c49ba6:3c420fde:bafc4e1d",
+              "predicted": [
+                "00000000",
+                "3c420fde",
+                "bafc4e1d"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3c420fde",
+                "bafc4e1d"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 2,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 1031,
+          "examples": [
+            {
+              "bits": "00000000:3c3a7d67:bb7909b0:a0c49ba6:3c3a7d67:bb7909b0",
+              "predicted": [
+                "00000000",
+                "3c3a7d67",
+                "bb7909b0"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3c3a7d67",
+                "bb7909b0"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 3,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 991,
+          "examples": [
+            {
+              "bits": "00000000:3c2e1676:bbb6bc91:a0c49ba6:3c2e1676:bbb6bc91",
+              "predicted": [
+                "00000000",
+                "3c2e1676",
+                "bbb6bc91"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3c2e1676",
+                "bbb6bc91"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 4,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 951,
+          "examples": [
+            {
+              "bits": "00000000:3c1d2d46:bbec38b2:a0c49ba6:3c1d2d46:bbec38b2",
+              "predicted": [
+                "00000000",
+                "3c1d2d46",
+                "bbec38b2"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3c1d2d46",
+                "bbec38b2"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 5,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 911,
+          "examples": [
+            {
+              "bits": "00000000:3c0831f5:bc0dcb4f:a0c49ba6:3c0831f5:bc0dcb4f",
+              "predicted": [
+                "00000000",
+                "3c0831f5",
+                "bc0dcb4f"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3c0831f5",
+                "bc0dcb4f"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 6,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 871,
+          "examples": [
+            {
+              "bits": "00000000:3bdf5f45:bc21ce22:a0c49ba6:3bdf5f45:bc21ce22",
+              "predicted": [
+                "00000000",
+                "3bdf5f45",
+                "bc21ce22"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3bdf5f45",
+                "bc21ce22"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 7,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 831,
+          "examples": [
+            {
+              "bits": "00000000:3ba8919b:bc31a026:a0c49ba6:3ba8919b:bc31a026",
+              "predicted": [
+                "00000000",
+                "3ba8919b",
+                "bc31a026"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3ba8919b",
+                "bc31a026"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 8,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 791,
+          "examples": [
+            {
+              "bits": "00000000:3b5acc93:bc3cd876:a0c49ba6:3b5acc93:bc3cd876",
+              "predicted": [
+                "00000000",
+                "3b5acc93",
+                "bc3cd876"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3b5acc93",
+                "bc3cd876"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 9,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 751,
+          "examples": [
+            {
+              "bits": "00000000:3abd967a:bc432cac:a0c49ba6:3abd967a:bc432cac",
+              "predicted": [
+                "00000000",
+                "3abd967a",
+                "bc432cac"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3abd967a",
+                "bc432cac"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 10,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 712,
+          "examples": [
+            {
+              "bits": "00000000:b9fd54d6:bc4472d4:a0c49ba6:b9fd54d6:bc4472d4",
+              "predicted": [
+                "00000000",
+                "b9fd54d6",
+                "bc4472d4"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "b9fd54d6",
+                "bc4472d4"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 11,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 711,
+          "examples": [
+            {
+              "bits": "00000000:bb1d4e7e:bc40a27a:a0c49ba6:bb1d4e7e:bc40a27a",
+              "predicted": [
+                "00000000",
+                "bb1d4e7e",
+                "bc40a27a"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bb1d4e7e",
+                "bc40a27a"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 12,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 672,
+          "examples": [
+            {
+              "bits": "00000000:bb8b6fb2:bc37d4e9:a0c49ba6:bb8b6fb2:bc37d4e9",
+              "predicted": [
+                "00000000",
+                "bb8b6fb2",
+                "bc37d4e9"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bb8b6fb2",
+                "bc37d4e9"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 13,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 671,
+          "examples": [
+            {
+              "bits": "00000000:bbc49ba6:bc2a447c:a0c49ba6:bbc49ba6:bc2a447c",
+              "predicted": [
+                "00000000",
+                "bbc49ba6",
+                "bc2a447c"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bbc49ba6",
+                "bc2a447c"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 14,
+          "j": 10,
+          "records": 3,
+          "firstIndex": 137,
+          "examples": [
+            {
+              "bits": "00000000:bbf8b009:bc184b25:a0c49ba6:bbf8b009:bc184b25",
+              "predicted": [
+                "00000000",
+                "bbf8b009",
+                "bc184b25"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bbf8b009",
+                "bc184b25"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 15,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 162,
+          "examples": [
+            {
+              "bits": "00000000:bc1329c8:bc02600e:a0c49ba6:bc1329c8:bc02600e",
+              "predicted": [
+                "00000000",
+                "bc1329c8",
+                "bc02600e"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bc1329c8",
+                "bc02600e"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 16,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 189,
+          "examples": [
+            {
+              "bits": "00000000:bc262bcf:bbd22917:a0c49ba6:bc262bcf:bbd22917",
+              "predicted": [
+                "00000000",
+                "bc262bcf",
+                "bbd22917"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bc262bcf",
+                "bbd22917"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 17,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 218,
+          "examples": [
+            {
+              "bits": "00000000:bc34e015:bb9a20a7:a0c49ba6:bc34e015:bb9a20a7",
+              "predicted": [
+                "00000000",
+                "bc34e015",
+                "bb9a20a7"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bc34e015",
+                "bb9a20a7"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 18,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 249,
+          "examples": [
+            {
+              "bits": "00000000:bc3ee51a:bb3c349b:a0c49ba6:bc3ee51a:bb3c349b",
+              "predicted": [
+                "00000000",
+                "bc3ee51a",
+                "bb3c349b"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bc3ee51a",
+                "bb3c349b"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 19,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 282,
+          "examples": [
+            {
+              "bits": "00000000:bc43f870:ba7d203d:a0c49ba6:bc43f870:ba7d203d",
+              "predicted": [
+                "00000000",
+                "bc43f870",
+                "ba7d203d"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bc43f870",
+                "ba7d203d"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 20,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 317,
+          "examples": [
+            {
+              "bits": "00000000:bc43f870:3a7d203d:a0c49ba6:bc43f870:3a7d203d",
+              "predicted": [
+                "00000000",
+                "bc43f870",
+                "3a7d203d"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bc43f870",
+                "3a7d203d"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 21,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 354,
+          "examples": [
+            {
+              "bits": "00000000:bc3ee51a:3b3c349b:a0c49ba6:bc3ee51a:3b3c349b",
+              "predicted": [
+                "00000000",
+                "bc3ee51a",
+                "3b3c349b"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bc3ee51a",
+                "3b3c349b"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 22,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 393,
+          "examples": [
+            {
+              "bits": "00000000:bc34e015:3b9a20a7:a0c49ba6:bc34e015:3b9a20a7",
+              "predicted": [
+                "00000000",
+                "bc34e015",
+                "3b9a20a7"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bc34e015",
+                "3b9a20a7"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 23,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 632,
+          "examples": [
+            {
+              "bits": "00000000:bc262bcf:3bd22917:a0c49ba6:bc262bcf:3bd22917",
+              "predicted": [
+                "00000000",
+                "bc262bcf",
+                "3bd22917"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bc262bcf",
+                "3bd22917"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 24,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 631,
+          "examples": [
+            {
+              "bits": "00000000:bc1329c8:3c02600e:a0c49ba6:bc1329c8:3c02600e",
+              "predicted": [
+                "00000000",
+                "bc1329c8",
+                "3c02600e"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bc1329c8",
+                "3c02600e"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 25,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 593,
+          "examples": [
+            {
+              "bits": "00000000:bbf8b009:3c184b25:a0c49ba6:bbf8b009:3c184b25",
+              "predicted": [
+                "00000000",
+                "bbf8b009",
+                "3c184b25"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bbf8b009",
+                "3c184b25"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 26,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 568,
+          "examples": [
+            {
+              "bits": "00000000:bbc49ba6:3c2a447c:a0c49ba6:bbc49ba6:3c2a447c",
+              "predicted": [
+                "00000000",
+                "bbc49ba6",
+                "3c2a447c"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bbc49ba6",
+                "3c2a447c"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 27,
+          "j": 10,
+          "records": 3,
+          "firstIndex": 142,
+          "examples": [
+            {
+              "bits": "00000000:bb8b6fb2:3c37d4e9:a0c49ba6:bb8b6fb2:3c37d4e9",
+              "predicted": [
+                "00000000",
+                "bb8b6fb2",
+                "3c37d4e9"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bb8b6fb2",
+                "3c37d4e9"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 28,
+          "j": 10,
+          "records": 4,
+          "firstIndex": 143,
+          "examples": [
+            {
+              "bits": "00000000:bb1d4e7e:3c40a27a:a0c49ba6:bb1d4e7e:3c40a27a",
+              "predicted": [
+                "00000000",
+                "bb1d4e7e",
+                "3c40a27a"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bb1d4e7e",
+                "3c40a27a"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 29,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 425,
+          "examples": [
+            {
+              "bits": "00000000:b9fd54d6:3c4472d4:a0c49ba6:b9fd54d6:3c4472d4",
+              "predicted": [
+                "00000000",
+                "b9fd54d6",
+                "3c4472d4"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "b9fd54d6",
+                "3c4472d4"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 30,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 426,
+          "examples": [
+            {
+              "bits": "00000000:3abd967a:3c432cac:a0c49ba6:3abd967a:3c432cac",
+              "predicted": [
+                "00000000",
+                "3abd967a",
+                "3c432cac"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3abd967a",
+                "3c432cac"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 31,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 1391,
+          "examples": [
+            {
+              "bits": "00000000:3b5acc93:3c3cd876:a0c49ba6:3b5acc93:3c3cd876",
+              "predicted": [
+                "00000000",
+                "3b5acc93",
+                "3c3cd876"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3b5acc93",
+                "3c3cd876"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 32,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 1357,
+          "examples": [
+            {
+              "bits": "00000000:3ba8919b:3c31a026:a0c49ba6:3ba8919b:3c31a026",
+              "predicted": [
+                "00000000",
+                "3ba8919b",
+                "3c31a026"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3ba8919b",
+                "3c31a026"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 33,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 1358,
+          "examples": [
+            {
+              "bits": "00000000:3bdf5f45:3c21ce22:a0c49ba6:3bdf5f45:3c21ce22",
+              "predicted": [
+                "00000000",
+                "3bdf5f45",
+                "3c21ce22"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3bdf5f45",
+                "3c21ce22"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 34,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 1311,
+          "examples": [
+            {
+              "bits": "00000000:3c0831f5:3c0dcb4f:a0c49ba6:3c0831f5:3c0dcb4f",
+              "predicted": [
+                "00000000",
+                "3c0831f5",
+                "3c0dcb4f"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3c0831f5",
+                "3c0dcb4f"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 35,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 1271,
+          "examples": [
+            {
+              "bits": "00000000:3c1d2d46:3bec38b2:a0c49ba6:3c1d2d46:3bec38b2",
+              "predicted": [
+                "00000000",
+                "3c1d2d46",
+                "3bec38b2"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3c1d2d46",
+                "3bec38b2"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 36,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 1231,
+          "examples": [
+            {
+              "bits": "00000000:3c2e1676:3bb6bc91:a0c49ba6:3c2e1676:3bb6bc91",
+              "predicted": [
+                "00000000",
+                "3c2e1676",
+                "3bb6bc91"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3c2e1676",
+                "3bb6bc91"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 37,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 1191,
+          "examples": [
+            {
+              "bits": "00000000:3c3a7d67:3b7909b0:a0c49ba6:3c3a7d67:3b7909b0",
+              "predicted": [
+                "00000000",
+                "3c3a7d67",
+                "3b7909b0"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3c3a7d67",
+                "3b7909b0"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 38,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 1151,
+          "examples": [
+            {
+              "bits": "00000000:3c420fde:3afc4e1d:a0c49ba6:3c420fde:3afc4e1d",
+              "predicted": [
+                "00000000",
+                "3c420fde",
+                "3afc4e1d"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3c420fde",
+                "3afc4e1d"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        }
+      ]
+    },
+    "exp1246SenseRecurrence": {
+      "counts": {
+        "matched": 1582,
+        "unsignedMatches": 1582,
+        "exactUniqueAddresses": 704,
+        "inconsistentAddresses": 0,
+        "maxComponentMetres": 3.330669102826791e-19,
+        "maxDistanceMetres": 3.330669102826791e-19,
+        "changedAxes": [
+          82,
+          0,
+          0
+        ],
+        "byLatitude": {
+          "10": 82
+        },
+        "byAzimuth": {
+          "0": 2,
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2,
+          "6": 2,
+          "7": 2,
+          "8": 2,
+          "9": 2,
+          "10": 2,
+          "11": 2,
+          "12": 2,
+          "13": 2,
+          "14": 3,
+          "15": 2,
+          "16": 2,
+          "17": 2,
+          "18": 2,
+          "19": 2,
+          "20": 2,
+          "21": 2,
+          "22": 2,
+          "23": 2,
+          "24": 2,
+          "25": 2,
+          "26": 2,
+          "27": 3,
+          "28": 4,
+          "29": 2,
+          "30": 2,
+          "31": 2,
+          "32": 2,
+          "33": 2,
+          "34": 2,
+          "35": 2,
+          "36": 2,
+          "37": 2,
+          "38": 2
+        },
+        "nonzeroAbsolute": {
+          "below1e22": 0,
+          "from1e22To1e18": 82,
+          "from1e18To1e15": 0,
+          "atLeast1e15": 0
+        },
+        "zeroSignOnlyRecords": 0,
+        "otherRecords": 82,
+        "southPole": 0,
+        "northPole": 0,
+        "firstAzimuth": 2,
+        "lastAzimuth": 2,
+        "equator": 82,
+        "otherLatitude": 0
+      },
+      "nativeUniqueChartSHA256": "243d427668466fe7401c76f3f64fd03a6b04eadbc54538e80038558429599b39",
+      "positionsAtSavedAddressesSHA256": "03f5de7937a6960e8ab235eba3fa47d2390118ead84f52ca4677a02fcdf14c31",
+      "missedAddresses": [
+        {
+          "i": 0,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 1111,
+          "examples": [
+            {
+              "bits": "a1449ba6:3c449ba6:00000000:a0c49ba6:3c449ba6:00000000",
+              "predicted": [
+                "a1449ba6",
+                "3c449ba6",
+                "00000000"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3c449ba6",
+                "00000000"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 1,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 1071,
+          "examples": [
+            {
+              "bits": "a1449ba6:3c420fde:bafc4e1d:a0c49ba6:3c420fde:bafc4e1d",
+              "predicted": [
+                "a1449ba6",
+                "3c420fde",
+                "bafc4e1d"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3c420fde",
+                "bafc4e1d"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 2,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 1031,
+          "examples": [
+            {
+              "bits": "a1449ba6:3c3a7d67:bb7909b0:a0c49ba6:3c3a7d67:bb7909b0",
+              "predicted": [
+                "a1449ba6",
+                "3c3a7d67",
+                "bb7909b0"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3c3a7d67",
+                "bb7909b0"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 3,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 991,
+          "examples": [
+            {
+              "bits": "a1449ba6:3c2e1676:bbb6bc91:a0c49ba6:3c2e1676:bbb6bc91",
+              "predicted": [
+                "a1449ba6",
+                "3c2e1676",
+                "bbb6bc91"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3c2e1676",
+                "bbb6bc91"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 4,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 951,
+          "examples": [
+            {
+              "bits": "a1449ba6:3c1d2d46:bbec38b2:a0c49ba6:3c1d2d46:bbec38b2",
+              "predicted": [
+                "a1449ba6",
+                "3c1d2d46",
+                "bbec38b2"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3c1d2d46",
+                "bbec38b2"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 5,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 911,
+          "examples": [
+            {
+              "bits": "a1449ba6:3c0831f5:bc0dcb4f:a0c49ba6:3c0831f5:bc0dcb4f",
+              "predicted": [
+                "a1449ba6",
+                "3c0831f5",
+                "bc0dcb4f"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3c0831f5",
+                "bc0dcb4f"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 6,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 871,
+          "examples": [
+            {
+              "bits": "a1449ba6:3bdf5f45:bc21ce22:a0c49ba6:3bdf5f45:bc21ce22",
+              "predicted": [
+                "a1449ba6",
+                "3bdf5f45",
+                "bc21ce22"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3bdf5f45",
+                "bc21ce22"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 7,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 831,
+          "examples": [
+            {
+              "bits": "a1449ba6:3ba8919b:bc31a026:a0c49ba6:3ba8919b:bc31a026",
+              "predicted": [
+                "a1449ba6",
+                "3ba8919b",
+                "bc31a026"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3ba8919b",
+                "bc31a026"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 8,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 791,
+          "examples": [
+            {
+              "bits": "a1449ba6:3b5acc93:bc3cd876:a0c49ba6:3b5acc93:bc3cd876",
+              "predicted": [
+                "a1449ba6",
+                "3b5acc93",
+                "bc3cd876"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3b5acc93",
+                "bc3cd876"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 9,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 751,
+          "examples": [
+            {
+              "bits": "a1449ba6:3abd967a:bc432cac:a0c49ba6:3abd967a:bc432cac",
+              "predicted": [
+                "a1449ba6",
+                "3abd967a",
+                "bc432cac"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3abd967a",
+                "bc432cac"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 10,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 712,
+          "examples": [
+            {
+              "bits": "a1449ba6:b9fd54d6:bc4472d4:a0c49ba6:b9fd54d6:bc4472d4",
+              "predicted": [
+                "a1449ba6",
+                "b9fd54d6",
+                "bc4472d4"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "b9fd54d6",
+                "bc4472d4"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 11,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 711,
+          "examples": [
+            {
+              "bits": "a1449ba6:bb1d4e7e:bc40a27a:a0c49ba6:bb1d4e7e:bc40a27a",
+              "predicted": [
+                "a1449ba6",
+                "bb1d4e7e",
+                "bc40a27a"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bb1d4e7e",
+                "bc40a27a"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 12,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 672,
+          "examples": [
+            {
+              "bits": "a1449ba6:bb8b6fb2:bc37d4e9:a0c49ba6:bb8b6fb2:bc37d4e9",
+              "predicted": [
+                "a1449ba6",
+                "bb8b6fb2",
+                "bc37d4e9"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bb8b6fb2",
+                "bc37d4e9"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 13,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 671,
+          "examples": [
+            {
+              "bits": "a1449ba6:bbc49ba6:bc2a447c:a0c49ba6:bbc49ba6:bc2a447c",
+              "predicted": [
+                "a1449ba6",
+                "bbc49ba6",
+                "bc2a447c"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bbc49ba6",
+                "bc2a447c"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 14,
+          "j": 10,
+          "records": 3,
+          "firstIndex": 137,
+          "examples": [
+            {
+              "bits": "a1449ba6:bbf8b009:bc184b25:a0c49ba6:bbf8b009:bc184b25",
+              "predicted": [
+                "a1449ba6",
+                "bbf8b009",
+                "bc184b25"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bbf8b009",
+                "bc184b25"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 15,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 162,
+          "examples": [
+            {
+              "bits": "a1449ba6:bc1329c8:bc02600e:a0c49ba6:bc1329c8:bc02600e",
+              "predicted": [
+                "a1449ba6",
+                "bc1329c8",
+                "bc02600e"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bc1329c8",
+                "bc02600e"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 16,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 189,
+          "examples": [
+            {
+              "bits": "a1449ba6:bc262bcf:bbd22917:a0c49ba6:bc262bcf:bbd22917",
+              "predicted": [
+                "a1449ba6",
+                "bc262bcf",
+                "bbd22917"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bc262bcf",
+                "bbd22917"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 17,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 218,
+          "examples": [
+            {
+              "bits": "a1449ba6:bc34e015:bb9a20a7:a0c49ba6:bc34e015:bb9a20a7",
+              "predicted": [
+                "a1449ba6",
+                "bc34e015",
+                "bb9a20a7"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bc34e015",
+                "bb9a20a7"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 18,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 249,
+          "examples": [
+            {
+              "bits": "a1449ba6:bc3ee51a:bb3c349b:a0c49ba6:bc3ee51a:bb3c349b",
+              "predicted": [
+                "a1449ba6",
+                "bc3ee51a",
+                "bb3c349b"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bc3ee51a",
+                "bb3c349b"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 19,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 282,
+          "examples": [
+            {
+              "bits": "a1449ba6:bc43f870:ba7d203d:a0c49ba6:bc43f870:ba7d203d",
+              "predicted": [
+                "a1449ba6",
+                "bc43f870",
+                "ba7d203d"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bc43f870",
+                "ba7d203d"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 20,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 317,
+          "examples": [
+            {
+              "bits": "a1449ba6:bc43f870:3a7d203d:a0c49ba6:bc43f870:3a7d203d",
+              "predicted": [
+                "a1449ba6",
+                "bc43f870",
+                "3a7d203d"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bc43f870",
+                "3a7d203d"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 21,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 354,
+          "examples": [
+            {
+              "bits": "a1449ba6:bc3ee51a:3b3c349b:a0c49ba6:bc3ee51a:3b3c349b",
+              "predicted": [
+                "a1449ba6",
+                "bc3ee51a",
+                "3b3c349b"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bc3ee51a",
+                "3b3c349b"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 22,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 393,
+          "examples": [
+            {
+              "bits": "a1449ba6:bc34e015:3b9a20a7:a0c49ba6:bc34e015:3b9a20a7",
+              "predicted": [
+                "a1449ba6",
+                "bc34e015",
+                "3b9a20a7"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bc34e015",
+                "3b9a20a7"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 23,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 632,
+          "examples": [
+            {
+              "bits": "a1449ba6:bc262bcf:3bd22917:a0c49ba6:bc262bcf:3bd22917",
+              "predicted": [
+                "a1449ba6",
+                "bc262bcf",
+                "3bd22917"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bc262bcf",
+                "3bd22917"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 24,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 631,
+          "examples": [
+            {
+              "bits": "a1449ba6:bc1329c8:3c02600e:a0c49ba6:bc1329c8:3c02600e",
+              "predicted": [
+                "a1449ba6",
+                "bc1329c8",
+                "3c02600e"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bc1329c8",
+                "3c02600e"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 25,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 593,
+          "examples": [
+            {
+              "bits": "a1449ba6:bbf8b009:3c184b25:a0c49ba6:bbf8b009:3c184b25",
+              "predicted": [
+                "a1449ba6",
+                "bbf8b009",
+                "3c184b25"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bbf8b009",
+                "3c184b25"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 26,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 568,
+          "examples": [
+            {
+              "bits": "a1449ba6:bbc49ba6:3c2a447c:a0c49ba6:bbc49ba6:3c2a447c",
+              "predicted": [
+                "a1449ba6",
+                "bbc49ba6",
+                "3c2a447c"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bbc49ba6",
+                "3c2a447c"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 27,
+          "j": 10,
+          "records": 3,
+          "firstIndex": 142,
+          "examples": [
+            {
+              "bits": "a1449ba6:bb8b6fb2:3c37d4e9:a0c49ba6:bb8b6fb2:3c37d4e9",
+              "predicted": [
+                "a1449ba6",
+                "bb8b6fb2",
+                "3c37d4e9"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bb8b6fb2",
+                "3c37d4e9"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 28,
+          "j": 10,
+          "records": 4,
+          "firstIndex": 143,
+          "examples": [
+            {
+              "bits": "a1449ba6:bb1d4e7e:3c40a27a:a0c49ba6:bb1d4e7e:3c40a27a",
+              "predicted": [
+                "a1449ba6",
+                "bb1d4e7e",
+                "3c40a27a"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bb1d4e7e",
+                "3c40a27a"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 29,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 425,
+          "examples": [
+            {
+              "bits": "a1449ba6:b9fd54d6:3c4472d4:a0c49ba6:b9fd54d6:3c4472d4",
+              "predicted": [
+                "a1449ba6",
+                "b9fd54d6",
+                "3c4472d4"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "b9fd54d6",
+                "3c4472d4"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 30,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 426,
+          "examples": [
+            {
+              "bits": "a1449ba6:3abd967a:3c432cac:a0c49ba6:3abd967a:3c432cac",
+              "predicted": [
+                "a1449ba6",
+                "3abd967a",
+                "3c432cac"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3abd967a",
+                "3c432cac"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 31,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 1391,
+          "examples": [
+            {
+              "bits": "a1449ba6:3b5acc93:3c3cd876:a0c49ba6:3b5acc93:3c3cd876",
+              "predicted": [
+                "a1449ba6",
+                "3b5acc93",
+                "3c3cd876"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3b5acc93",
+                "3c3cd876"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 32,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 1357,
+          "examples": [
+            {
+              "bits": "a1449ba6:3ba8919b:3c31a026:a0c49ba6:3ba8919b:3c31a026",
+              "predicted": [
+                "a1449ba6",
+                "3ba8919b",
+                "3c31a026"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3ba8919b",
+                "3c31a026"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 33,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 1358,
+          "examples": [
+            {
+              "bits": "a1449ba6:3bdf5f45:3c21ce22:a0c49ba6:3bdf5f45:3c21ce22",
+              "predicted": [
+                "a1449ba6",
+                "3bdf5f45",
+                "3c21ce22"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3bdf5f45",
+                "3c21ce22"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 34,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 1311,
+          "examples": [
+            {
+              "bits": "a1449ba6:3c0831f5:3c0dcb4f:a0c49ba6:3c0831f5:3c0dcb4f",
+              "predicted": [
+                "a1449ba6",
+                "3c0831f5",
+                "3c0dcb4f"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3c0831f5",
+                "3c0dcb4f"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 35,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 1271,
+          "examples": [
+            {
+              "bits": "a1449ba6:3c1d2d46:3bec38b2:a0c49ba6:3c1d2d46:3bec38b2",
+              "predicted": [
+                "a1449ba6",
+                "3c1d2d46",
+                "3bec38b2"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3c1d2d46",
+                "3bec38b2"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 36,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 1231,
+          "examples": [
+            {
+              "bits": "a1449ba6:3c2e1676:3bb6bc91:a0c49ba6:3c2e1676:3bb6bc91",
+              "predicted": [
+                "a1449ba6",
+                "3c2e1676",
+                "3bb6bc91"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3c2e1676",
+                "3bb6bc91"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 37,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 1191,
+          "examples": [
+            {
+              "bits": "a1449ba6:3c3a7d67:3b7909b0:a0c49ba6:3c3a7d67:3b7909b0",
+              "predicted": [
+                "a1449ba6",
+                "3c3a7d67",
+                "3b7909b0"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3c3a7d67",
+                "3b7909b0"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 38,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 1151,
+          "examples": [
+            {
+              "bits": "a1449ba6:3c420fde:3afc4e1d:a0c49ba6:3c420fde:3afc4e1d",
+              "predicted": [
+                "a1449ba6",
+                "3c420fde",
+                "3afc4e1d"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3c420fde",
+                "3afc4e1d"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        }
+      ]
+    },
+    "exp1250DirectLatitude": {
+      "counts": {
+        "matched": 1582,
+        "unsignedMatches": 1582,
+        "exactUniqueAddresses": 704,
+        "inconsistentAddresses": 0,
+        "maxComponentMetres": 3.330669102826791e-19,
+        "maxDistanceMetres": 3.330669102826791e-19,
+        "changedAxes": [
+          82,
+          0,
+          0
+        ],
+        "byLatitude": {
+          "10": 82
+        },
+        "byAzimuth": {
+          "0": 2,
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2,
+          "6": 2,
+          "7": 2,
+          "8": 2,
+          "9": 2,
+          "10": 2,
+          "11": 2,
+          "12": 2,
+          "13": 2,
+          "14": 3,
+          "15": 2,
+          "16": 2,
+          "17": 2,
+          "18": 2,
+          "19": 2,
+          "20": 2,
+          "21": 2,
+          "22": 2,
+          "23": 2,
+          "24": 2,
+          "25": 2,
+          "26": 2,
+          "27": 3,
+          "28": 4,
+          "29": 2,
+          "30": 2,
+          "31": 2,
+          "32": 2,
+          "33": 2,
+          "34": 2,
+          "35": 2,
+          "36": 2,
+          "37": 2,
+          "38": 2
+        },
+        "nonzeroAbsolute": {
+          "below1e22": 0,
+          "from1e22To1e18": 82,
+          "from1e18To1e15": 0,
+          "atLeast1e15": 0
+        },
+        "zeroSignOnlyRecords": 0,
+        "otherRecords": 82,
+        "southPole": 0,
+        "northPole": 0,
+        "firstAzimuth": 2,
+        "lastAzimuth": 2,
+        "equator": 82,
+        "otherLatitude": 0
+      },
+      "nativeUniqueChartSHA256": "4a0ab9668f183988438f04320fe8595d1b534d71d9d5e821c1dde8c037601085",
+      "positionsAtSavedAddressesSHA256": "f84ea5b903a91dc368d48acb1599ea75fd081f07b58372ef52743d6ae08342cb",
+      "missedAddresses": [
+        {
+          "i": 0,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 1111,
+          "examples": [
+            {
+              "bits": "00000000:3c449ba6:00000000:a0c49ba6:3c449ba6:00000000",
+              "predicted": [
+                "00000000",
+                "3c449ba6",
+                "00000000"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3c449ba6",
+                "00000000"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 1,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 1071,
+          "examples": [
+            {
+              "bits": "00000000:3c420fde:bafc4e1d:a0c49ba6:3c420fde:bafc4e1d",
+              "predicted": [
+                "00000000",
+                "3c420fde",
+                "bafc4e1d"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3c420fde",
+                "bafc4e1d"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 2,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 1031,
+          "examples": [
+            {
+              "bits": "00000000:3c3a7d67:bb7909b0:a0c49ba6:3c3a7d67:bb7909b0",
+              "predicted": [
+                "00000000",
+                "3c3a7d67",
+                "bb7909b0"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3c3a7d67",
+                "bb7909b0"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 3,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 991,
+          "examples": [
+            {
+              "bits": "00000000:3c2e1676:bbb6bc91:a0c49ba6:3c2e1676:bbb6bc91",
+              "predicted": [
+                "00000000",
+                "3c2e1676",
+                "bbb6bc91"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3c2e1676",
+                "bbb6bc91"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 4,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 951,
+          "examples": [
+            {
+              "bits": "00000000:3c1d2d46:bbec38b2:a0c49ba6:3c1d2d46:bbec38b2",
+              "predicted": [
+                "00000000",
+                "3c1d2d46",
+                "bbec38b2"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3c1d2d46",
+                "bbec38b2"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 5,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 911,
+          "examples": [
+            {
+              "bits": "00000000:3c0831f5:bc0dcb4f:a0c49ba6:3c0831f5:bc0dcb4f",
+              "predicted": [
+                "00000000",
+                "3c0831f5",
+                "bc0dcb4f"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3c0831f5",
+                "bc0dcb4f"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 6,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 871,
+          "examples": [
+            {
+              "bits": "00000000:3bdf5f45:bc21ce22:a0c49ba6:3bdf5f45:bc21ce22",
+              "predicted": [
+                "00000000",
+                "3bdf5f45",
+                "bc21ce22"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3bdf5f45",
+                "bc21ce22"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 7,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 831,
+          "examples": [
+            {
+              "bits": "00000000:3ba8919b:bc31a026:a0c49ba6:3ba8919b:bc31a026",
+              "predicted": [
+                "00000000",
+                "3ba8919b",
+                "bc31a026"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3ba8919b",
+                "bc31a026"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 8,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 791,
+          "examples": [
+            {
+              "bits": "00000000:3b5acc93:bc3cd876:a0c49ba6:3b5acc93:bc3cd876",
+              "predicted": [
+                "00000000",
+                "3b5acc93",
+                "bc3cd876"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3b5acc93",
+                "bc3cd876"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 9,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 751,
+          "examples": [
+            {
+              "bits": "00000000:3abd967a:bc432cac:a0c49ba6:3abd967a:bc432cac",
+              "predicted": [
+                "00000000",
+                "3abd967a",
+                "bc432cac"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3abd967a",
+                "bc432cac"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 10,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 712,
+          "examples": [
+            {
+              "bits": "00000000:b9fd54d6:bc4472d4:a0c49ba6:b9fd54d6:bc4472d4",
+              "predicted": [
+                "00000000",
+                "b9fd54d6",
+                "bc4472d4"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "b9fd54d6",
+                "bc4472d4"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 11,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 711,
+          "examples": [
+            {
+              "bits": "00000000:bb1d4e7e:bc40a27a:a0c49ba6:bb1d4e7e:bc40a27a",
+              "predicted": [
+                "00000000",
+                "bb1d4e7e",
+                "bc40a27a"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bb1d4e7e",
+                "bc40a27a"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 12,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 672,
+          "examples": [
+            {
+              "bits": "00000000:bb8b6fb2:bc37d4e9:a0c49ba6:bb8b6fb2:bc37d4e9",
+              "predicted": [
+                "00000000",
+                "bb8b6fb2",
+                "bc37d4e9"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bb8b6fb2",
+                "bc37d4e9"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 13,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 671,
+          "examples": [
+            {
+              "bits": "00000000:bbc49ba6:bc2a447c:a0c49ba6:bbc49ba6:bc2a447c",
+              "predicted": [
+                "00000000",
+                "bbc49ba6",
+                "bc2a447c"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bbc49ba6",
+                "bc2a447c"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 14,
+          "j": 10,
+          "records": 3,
+          "firstIndex": 137,
+          "examples": [
+            {
+              "bits": "00000000:bbf8b009:bc184b25:a0c49ba6:bbf8b009:bc184b25",
+              "predicted": [
+                "00000000",
+                "bbf8b009",
+                "bc184b25"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bbf8b009",
+                "bc184b25"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 15,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 162,
+          "examples": [
+            {
+              "bits": "00000000:bc1329c8:bc02600e:a0c49ba6:bc1329c8:bc02600e",
+              "predicted": [
+                "00000000",
+                "bc1329c8",
+                "bc02600e"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bc1329c8",
+                "bc02600e"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 16,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 189,
+          "examples": [
+            {
+              "bits": "00000000:bc262bcf:bbd22917:a0c49ba6:bc262bcf:bbd22917",
+              "predicted": [
+                "00000000",
+                "bc262bcf",
+                "bbd22917"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bc262bcf",
+                "bbd22917"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 17,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 218,
+          "examples": [
+            {
+              "bits": "00000000:bc34e015:bb9a20a7:a0c49ba6:bc34e015:bb9a20a7",
+              "predicted": [
+                "00000000",
+                "bc34e015",
+                "bb9a20a7"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bc34e015",
+                "bb9a20a7"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 18,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 249,
+          "examples": [
+            {
+              "bits": "00000000:bc3ee51a:bb3c349b:a0c49ba6:bc3ee51a:bb3c349b",
+              "predicted": [
+                "00000000",
+                "bc3ee51a",
+                "bb3c349b"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bc3ee51a",
+                "bb3c349b"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 19,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 282,
+          "examples": [
+            {
+              "bits": "00000000:bc43f870:ba7d203d:a0c49ba6:bc43f870:ba7d203d",
+              "predicted": [
+                "00000000",
+                "bc43f870",
+                "ba7d203d"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bc43f870",
+                "ba7d203d"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 20,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 317,
+          "examples": [
+            {
+              "bits": "00000000:bc43f870:3a7d203d:a0c49ba6:bc43f870:3a7d203d",
+              "predicted": [
+                "00000000",
+                "bc43f870",
+                "3a7d203d"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bc43f870",
+                "3a7d203d"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 21,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 354,
+          "examples": [
+            {
+              "bits": "00000000:bc3ee51a:3b3c349b:a0c49ba6:bc3ee51a:3b3c349b",
+              "predicted": [
+                "00000000",
+                "bc3ee51a",
+                "3b3c349b"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bc3ee51a",
+                "3b3c349b"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 22,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 393,
+          "examples": [
+            {
+              "bits": "00000000:bc34e015:3b9a20a7:a0c49ba6:bc34e015:3b9a20a7",
+              "predicted": [
+                "00000000",
+                "bc34e015",
+                "3b9a20a7"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bc34e015",
+                "3b9a20a7"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 23,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 632,
+          "examples": [
+            {
+              "bits": "00000000:bc262bcf:3bd22917:a0c49ba6:bc262bcf:3bd22917",
+              "predicted": [
+                "00000000",
+                "bc262bcf",
+                "3bd22917"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bc262bcf",
+                "3bd22917"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 24,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 631,
+          "examples": [
+            {
+              "bits": "00000000:bc1329c8:3c02600e:a0c49ba6:bc1329c8:3c02600e",
+              "predicted": [
+                "00000000",
+                "bc1329c8",
+                "3c02600e"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bc1329c8",
+                "3c02600e"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 25,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 593,
+          "examples": [
+            {
+              "bits": "00000000:bbf8b009:3c184b25:a0c49ba6:bbf8b009:3c184b25",
+              "predicted": [
+                "00000000",
+                "bbf8b009",
+                "3c184b25"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bbf8b009",
+                "3c184b25"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 26,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 568,
+          "examples": [
+            {
+              "bits": "00000000:bbc49ba6:3c2a447c:a0c49ba6:bbc49ba6:3c2a447c",
+              "predicted": [
+                "00000000",
+                "bbc49ba6",
+                "3c2a447c"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bbc49ba6",
+                "3c2a447c"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 27,
+          "j": 10,
+          "records": 3,
+          "firstIndex": 142,
+          "examples": [
+            {
+              "bits": "00000000:bb8b6fb2:3c37d4e9:a0c49ba6:bb8b6fb2:3c37d4e9",
+              "predicted": [
+                "00000000",
+                "bb8b6fb2",
+                "3c37d4e9"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bb8b6fb2",
+                "3c37d4e9"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 28,
+          "j": 10,
+          "records": 4,
+          "firstIndex": 143,
+          "examples": [
+            {
+              "bits": "00000000:bb1d4e7e:3c40a27a:a0c49ba6:bb1d4e7e:3c40a27a",
+              "predicted": [
+                "00000000",
+                "bb1d4e7e",
+                "3c40a27a"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bb1d4e7e",
+                "3c40a27a"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 29,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 425,
+          "examples": [
+            {
+              "bits": "00000000:b9fd54d6:3c4472d4:a0c49ba6:b9fd54d6:3c4472d4",
+              "predicted": [
+                "00000000",
+                "b9fd54d6",
+                "3c4472d4"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "b9fd54d6",
+                "3c4472d4"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 30,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 426,
+          "examples": [
+            {
+              "bits": "00000000:3abd967a:3c432cac:a0c49ba6:3abd967a:3c432cac",
+              "predicted": [
+                "00000000",
+                "3abd967a",
+                "3c432cac"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3abd967a",
+                "3c432cac"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 31,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 1391,
+          "examples": [
+            {
+              "bits": "00000000:3b5acc93:3c3cd876:a0c49ba6:3b5acc93:3c3cd876",
+              "predicted": [
+                "00000000",
+                "3b5acc93",
+                "3c3cd876"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3b5acc93",
+                "3c3cd876"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 32,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 1357,
+          "examples": [
+            {
+              "bits": "00000000:3ba8919b:3c31a026:a0c49ba6:3ba8919b:3c31a026",
+              "predicted": [
+                "00000000",
+                "3ba8919b",
+                "3c31a026"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3ba8919b",
+                "3c31a026"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 33,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 1358,
+          "examples": [
+            {
+              "bits": "00000000:3bdf5f45:3c21ce22:a0c49ba6:3bdf5f45:3c21ce22",
+              "predicted": [
+                "00000000",
+                "3bdf5f45",
+                "3c21ce22"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3bdf5f45",
+                "3c21ce22"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 34,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 1311,
+          "examples": [
+            {
+              "bits": "00000000:3c0831f5:3c0dcb4f:a0c49ba6:3c0831f5:3c0dcb4f",
+              "predicted": [
+                "00000000",
+                "3c0831f5",
+                "3c0dcb4f"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3c0831f5",
+                "3c0dcb4f"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 35,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 1271,
+          "examples": [
+            {
+              "bits": "00000000:3c1d2d46:3bec38b2:a0c49ba6:3c1d2d46:3bec38b2",
+              "predicted": [
+                "00000000",
+                "3c1d2d46",
+                "3bec38b2"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3c1d2d46",
+                "3bec38b2"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 36,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 1231,
+          "examples": [
+            {
+              "bits": "00000000:3c2e1676:3bb6bc91:a0c49ba6:3c2e1676:3bb6bc91",
+              "predicted": [
+                "00000000",
+                "3c2e1676",
+                "3bb6bc91"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3c2e1676",
+                "3bb6bc91"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 37,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 1191,
+          "examples": [
+            {
+              "bits": "00000000:3c3a7d67:3b7909b0:a0c49ba6:3c3a7d67:3b7909b0",
+              "predicted": [
+                "00000000",
+                "3c3a7d67",
+                "3b7909b0"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3c3a7d67",
+                "3b7909b0"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 38,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 1151,
+          "examples": [
+            {
+              "bits": "00000000:3c420fde:3afc4e1d:a0c49ba6:3c420fde:3afc4e1d",
+              "predicted": [
+                "00000000",
+                "3c420fde",
+                "3afc4e1d"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3c420fde",
+                "3afc4e1d"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        }
+      ]
+    },
+    "exp1250FixedNegative": {
+      "counts": {
+        "matched": 1582,
+        "unsignedMatches": 1582,
+        "exactUniqueAddresses": 704,
+        "inconsistentAddresses": 0,
+        "maxComponentMetres": 3.330669102826791e-19,
+        "maxDistanceMetres": 3.330669102826791e-19,
+        "changedAxes": [
+          82,
+          0,
+          0
+        ],
+        "byLatitude": {
+          "10": 82
+        },
+        "byAzimuth": {
+          "0": 2,
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2,
+          "6": 2,
+          "7": 2,
+          "8": 2,
+          "9": 2,
+          "10": 2,
+          "11": 2,
+          "12": 2,
+          "13": 2,
+          "14": 3,
+          "15": 2,
+          "16": 2,
+          "17": 2,
+          "18": 2,
+          "19": 2,
+          "20": 2,
+          "21": 2,
+          "22": 2,
+          "23": 2,
+          "24": 2,
+          "25": 2,
+          "26": 2,
+          "27": 3,
+          "28": 4,
+          "29": 2,
+          "30": 2,
+          "31": 2,
+          "32": 2,
+          "33": 2,
+          "34": 2,
+          "35": 2,
+          "36": 2,
+          "37": 2,
+          "38": 2
+        },
+        "nonzeroAbsolute": {
+          "below1e22": 0,
+          "from1e22To1e18": 82,
+          "from1e18To1e15": 0,
+          "atLeast1e15": 0
+        },
+        "zeroSignOnlyRecords": 0,
+        "otherRecords": 82,
+        "southPole": 0,
+        "northPole": 0,
+        "firstAzimuth": 2,
+        "lastAzimuth": 2,
+        "equator": 82,
+        "otherLatitude": 0
+      },
+      "nativeUniqueChartSHA256": "243d427668466fe7401c76f3f64fd03a6b04eadbc54538e80038558429599b39",
+      "positionsAtSavedAddressesSHA256": "03f5de7937a6960e8ab235eba3fa47d2390118ead84f52ca4677a02fcdf14c31",
+      "missedAddresses": [
+        {
+          "i": 0,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 1111,
+          "examples": [
+            {
+              "bits": "a1449ba6:3c449ba6:00000000:a0c49ba6:3c449ba6:00000000",
+              "predicted": [
+                "a1449ba6",
+                "3c449ba6",
+                "00000000"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3c449ba6",
+                "00000000"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 1,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 1071,
+          "examples": [
+            {
+              "bits": "a1449ba6:3c420fde:bafc4e1d:a0c49ba6:3c420fde:bafc4e1d",
+              "predicted": [
+                "a1449ba6",
+                "3c420fde",
+                "bafc4e1d"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3c420fde",
+                "bafc4e1d"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 2,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 1031,
+          "examples": [
+            {
+              "bits": "a1449ba6:3c3a7d67:bb7909b0:a0c49ba6:3c3a7d67:bb7909b0",
+              "predicted": [
+                "a1449ba6",
+                "3c3a7d67",
+                "bb7909b0"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3c3a7d67",
+                "bb7909b0"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 3,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 991,
+          "examples": [
+            {
+              "bits": "a1449ba6:3c2e1676:bbb6bc91:a0c49ba6:3c2e1676:bbb6bc91",
+              "predicted": [
+                "a1449ba6",
+                "3c2e1676",
+                "bbb6bc91"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3c2e1676",
+                "bbb6bc91"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 4,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 951,
+          "examples": [
+            {
+              "bits": "a1449ba6:3c1d2d46:bbec38b2:a0c49ba6:3c1d2d46:bbec38b2",
+              "predicted": [
+                "a1449ba6",
+                "3c1d2d46",
+                "bbec38b2"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3c1d2d46",
+                "bbec38b2"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 5,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 911,
+          "examples": [
+            {
+              "bits": "a1449ba6:3c0831f5:bc0dcb4f:a0c49ba6:3c0831f5:bc0dcb4f",
+              "predicted": [
+                "a1449ba6",
+                "3c0831f5",
+                "bc0dcb4f"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3c0831f5",
+                "bc0dcb4f"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 6,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 871,
+          "examples": [
+            {
+              "bits": "a1449ba6:3bdf5f45:bc21ce22:a0c49ba6:3bdf5f45:bc21ce22",
+              "predicted": [
+                "a1449ba6",
+                "3bdf5f45",
+                "bc21ce22"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3bdf5f45",
+                "bc21ce22"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 7,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 831,
+          "examples": [
+            {
+              "bits": "a1449ba6:3ba8919b:bc31a026:a0c49ba6:3ba8919b:bc31a026",
+              "predicted": [
+                "a1449ba6",
+                "3ba8919b",
+                "bc31a026"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3ba8919b",
+                "bc31a026"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 8,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 791,
+          "examples": [
+            {
+              "bits": "a1449ba6:3b5acc93:bc3cd876:a0c49ba6:3b5acc93:bc3cd876",
+              "predicted": [
+                "a1449ba6",
+                "3b5acc93",
+                "bc3cd876"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3b5acc93",
+                "bc3cd876"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 9,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 751,
+          "examples": [
+            {
+              "bits": "a1449ba6:3abd967a:bc432cac:a0c49ba6:3abd967a:bc432cac",
+              "predicted": [
+                "a1449ba6",
+                "3abd967a",
+                "bc432cac"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3abd967a",
+                "bc432cac"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 10,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 712,
+          "examples": [
+            {
+              "bits": "a1449ba6:b9fd54d6:bc4472d4:a0c49ba6:b9fd54d6:bc4472d4",
+              "predicted": [
+                "a1449ba6",
+                "b9fd54d6",
+                "bc4472d4"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "b9fd54d6",
+                "bc4472d4"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 11,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 711,
+          "examples": [
+            {
+              "bits": "a1449ba6:bb1d4e7e:bc40a27a:a0c49ba6:bb1d4e7e:bc40a27a",
+              "predicted": [
+                "a1449ba6",
+                "bb1d4e7e",
+                "bc40a27a"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bb1d4e7e",
+                "bc40a27a"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 12,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 672,
+          "examples": [
+            {
+              "bits": "a1449ba6:bb8b6fb2:bc37d4e9:a0c49ba6:bb8b6fb2:bc37d4e9",
+              "predicted": [
+                "a1449ba6",
+                "bb8b6fb2",
+                "bc37d4e9"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bb8b6fb2",
+                "bc37d4e9"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 13,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 671,
+          "examples": [
+            {
+              "bits": "a1449ba6:bbc49ba6:bc2a447c:a0c49ba6:bbc49ba6:bc2a447c",
+              "predicted": [
+                "a1449ba6",
+                "bbc49ba6",
+                "bc2a447c"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bbc49ba6",
+                "bc2a447c"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 14,
+          "j": 10,
+          "records": 3,
+          "firstIndex": 137,
+          "examples": [
+            {
+              "bits": "a1449ba6:bbf8b009:bc184b25:a0c49ba6:bbf8b009:bc184b25",
+              "predicted": [
+                "a1449ba6",
+                "bbf8b009",
+                "bc184b25"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bbf8b009",
+                "bc184b25"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 15,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 162,
+          "examples": [
+            {
+              "bits": "a1449ba6:bc1329c8:bc02600e:a0c49ba6:bc1329c8:bc02600e",
+              "predicted": [
+                "a1449ba6",
+                "bc1329c8",
+                "bc02600e"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bc1329c8",
+                "bc02600e"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 16,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 189,
+          "examples": [
+            {
+              "bits": "a1449ba6:bc262bcf:bbd22917:a0c49ba6:bc262bcf:bbd22917",
+              "predicted": [
+                "a1449ba6",
+                "bc262bcf",
+                "bbd22917"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bc262bcf",
+                "bbd22917"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 17,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 218,
+          "examples": [
+            {
+              "bits": "a1449ba6:bc34e015:bb9a20a7:a0c49ba6:bc34e015:bb9a20a7",
+              "predicted": [
+                "a1449ba6",
+                "bc34e015",
+                "bb9a20a7"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bc34e015",
+                "bb9a20a7"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 18,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 249,
+          "examples": [
+            {
+              "bits": "a1449ba6:bc3ee51a:bb3c349b:a0c49ba6:bc3ee51a:bb3c349b",
+              "predicted": [
+                "a1449ba6",
+                "bc3ee51a",
+                "bb3c349b"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bc3ee51a",
+                "bb3c349b"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 19,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 282,
+          "examples": [
+            {
+              "bits": "a1449ba6:bc43f870:ba7d203d:a0c49ba6:bc43f870:ba7d203d",
+              "predicted": [
+                "a1449ba6",
+                "bc43f870",
+                "ba7d203d"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bc43f870",
+                "ba7d203d"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 20,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 317,
+          "examples": [
+            {
+              "bits": "a1449ba6:bc43f870:3a7d203d:a0c49ba6:bc43f870:3a7d203d",
+              "predicted": [
+                "a1449ba6",
+                "bc43f870",
+                "3a7d203d"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bc43f870",
+                "3a7d203d"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 21,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 354,
+          "examples": [
+            {
+              "bits": "a1449ba6:bc3ee51a:3b3c349b:a0c49ba6:bc3ee51a:3b3c349b",
+              "predicted": [
+                "a1449ba6",
+                "bc3ee51a",
+                "3b3c349b"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bc3ee51a",
+                "3b3c349b"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 22,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 393,
+          "examples": [
+            {
+              "bits": "a1449ba6:bc34e015:3b9a20a7:a0c49ba6:bc34e015:3b9a20a7",
+              "predicted": [
+                "a1449ba6",
+                "bc34e015",
+                "3b9a20a7"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bc34e015",
+                "3b9a20a7"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 23,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 632,
+          "examples": [
+            {
+              "bits": "a1449ba6:bc262bcf:3bd22917:a0c49ba6:bc262bcf:3bd22917",
+              "predicted": [
+                "a1449ba6",
+                "bc262bcf",
+                "3bd22917"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bc262bcf",
+                "3bd22917"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 24,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 631,
+          "examples": [
+            {
+              "bits": "a1449ba6:bc1329c8:3c02600e:a0c49ba6:bc1329c8:3c02600e",
+              "predicted": [
+                "a1449ba6",
+                "bc1329c8",
+                "3c02600e"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bc1329c8",
+                "3c02600e"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 25,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 593,
+          "examples": [
+            {
+              "bits": "a1449ba6:bbf8b009:3c184b25:a0c49ba6:bbf8b009:3c184b25",
+              "predicted": [
+                "a1449ba6",
+                "bbf8b009",
+                "3c184b25"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bbf8b009",
+                "3c184b25"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 26,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 568,
+          "examples": [
+            {
+              "bits": "a1449ba6:bbc49ba6:3c2a447c:a0c49ba6:bbc49ba6:3c2a447c",
+              "predicted": [
+                "a1449ba6",
+                "bbc49ba6",
+                "3c2a447c"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bbc49ba6",
+                "3c2a447c"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 27,
+          "j": 10,
+          "records": 3,
+          "firstIndex": 142,
+          "examples": [
+            {
+              "bits": "a1449ba6:bb8b6fb2:3c37d4e9:a0c49ba6:bb8b6fb2:3c37d4e9",
+              "predicted": [
+                "a1449ba6",
+                "bb8b6fb2",
+                "3c37d4e9"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bb8b6fb2",
+                "3c37d4e9"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 28,
+          "j": 10,
+          "records": 4,
+          "firstIndex": 143,
+          "examples": [
+            {
+              "bits": "a1449ba6:bb1d4e7e:3c40a27a:a0c49ba6:bb1d4e7e:3c40a27a",
+              "predicted": [
+                "a1449ba6",
+                "bb1d4e7e",
+                "3c40a27a"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bb1d4e7e",
+                "3c40a27a"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 29,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 425,
+          "examples": [
+            {
+              "bits": "a1449ba6:b9fd54d6:3c4472d4:a0c49ba6:b9fd54d6:3c4472d4",
+              "predicted": [
+                "a1449ba6",
+                "b9fd54d6",
+                "3c4472d4"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "b9fd54d6",
+                "3c4472d4"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 30,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 426,
+          "examples": [
+            {
+              "bits": "a1449ba6:3abd967a:3c432cac:a0c49ba6:3abd967a:3c432cac",
+              "predicted": [
+                "a1449ba6",
+                "3abd967a",
+                "3c432cac"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3abd967a",
+                "3c432cac"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 31,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 1391,
+          "examples": [
+            {
+              "bits": "a1449ba6:3b5acc93:3c3cd876:a0c49ba6:3b5acc93:3c3cd876",
+              "predicted": [
+                "a1449ba6",
+                "3b5acc93",
+                "3c3cd876"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3b5acc93",
+                "3c3cd876"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 32,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 1357,
+          "examples": [
+            {
+              "bits": "a1449ba6:3ba8919b:3c31a026:a0c49ba6:3ba8919b:3c31a026",
+              "predicted": [
+                "a1449ba6",
+                "3ba8919b",
+                "3c31a026"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3ba8919b",
+                "3c31a026"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 33,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 1358,
+          "examples": [
+            {
+              "bits": "a1449ba6:3bdf5f45:3c21ce22:a0c49ba6:3bdf5f45:3c21ce22",
+              "predicted": [
+                "a1449ba6",
+                "3bdf5f45",
+                "3c21ce22"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3bdf5f45",
+                "3c21ce22"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 34,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 1311,
+          "examples": [
+            {
+              "bits": "a1449ba6:3c0831f5:3c0dcb4f:a0c49ba6:3c0831f5:3c0dcb4f",
+              "predicted": [
+                "a1449ba6",
+                "3c0831f5",
+                "3c0dcb4f"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3c0831f5",
+                "3c0dcb4f"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 35,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 1271,
+          "examples": [
+            {
+              "bits": "a1449ba6:3c1d2d46:3bec38b2:a0c49ba6:3c1d2d46:3bec38b2",
+              "predicted": [
+                "a1449ba6",
+                "3c1d2d46",
+                "3bec38b2"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3c1d2d46",
+                "3bec38b2"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 36,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 1231,
+          "examples": [
+            {
+              "bits": "a1449ba6:3c2e1676:3bb6bc91:a0c49ba6:3c2e1676:3bb6bc91",
+              "predicted": [
+                "a1449ba6",
+                "3c2e1676",
+                "3bb6bc91"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3c2e1676",
+                "3bb6bc91"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 37,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 1191,
+          "examples": [
+            {
+              "bits": "a1449ba6:3c3a7d67:3b7909b0:a0c49ba6:3c3a7d67:3b7909b0",
+              "predicted": [
+                "a1449ba6",
+                "3c3a7d67",
+                "3b7909b0"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3c3a7d67",
+                "3b7909b0"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        },
+        {
+          "i": 38,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 1151,
+          "examples": [
+            {
+              "bits": "a1449ba6:3c420fde:3afc4e1d:a0c49ba6:3c420fde:3afc4e1d",
+              "predicted": [
+                "a1449ba6",
+                "3c420fde",
+                "3afc4e1d"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3c420fde",
+                "3afc4e1d"
+              ],
+              "diffMetres": [
+                3.330669102826791e-19,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 3.330669102826791e-19
+        }
+      ]
+    },
+    "exp1250FixedPositive": {
+      "counts": {
+        "matched": 1582,
+        "unsignedMatches": 1582,
+        "exactUniqueAddresses": 704,
+        "inconsistentAddresses": 0,
+        "maxComponentMetres": 2.6645352305626446e-18,
+        "maxDistanceMetres": 2.6645352305626446e-18,
+        "changedAxes": [
+          82,
+          0,
+          0
+        ],
+        "byLatitude": {
+          "10": 82
+        },
+        "byAzimuth": {
+          "0": 2,
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2,
+          "6": 2,
+          "7": 2,
+          "8": 2,
+          "9": 2,
+          "10": 2,
+          "11": 2,
+          "12": 2,
+          "13": 2,
+          "14": 3,
+          "15": 2,
+          "16": 2,
+          "17": 2,
+          "18": 2,
+          "19": 2,
+          "20": 2,
+          "21": 2,
+          "22": 2,
+          "23": 2,
+          "24": 2,
+          "25": 2,
+          "26": 2,
+          "27": 3,
+          "28": 4,
+          "29": 2,
+          "30": 2,
+          "31": 2,
+          "32": 2,
+          "33": 2,
+          "34": 2,
+          "35": 2,
+          "36": 2,
+          "37": 2,
+          "38": 2
+        },
+        "nonzeroAbsolute": {
+          "below1e22": 0,
+          "from1e22To1e18": 0,
+          "from1e18To1e15": 82,
+          "atLeast1e15": 0
+        },
+        "zeroSignOnlyRecords": 0,
+        "otherRecords": 82,
+        "southPole": 0,
+        "northPole": 0,
+        "firstAzimuth": 2,
+        "lastAzimuth": 2,
+        "equator": 82,
+        "otherLatitude": 0
+      },
+      "nativeUniqueChartSHA256": "c69c8a29352e7e5c8ae756f31103cbe61ab84f03aa7e9ef4ede7418259262e02",
+      "positionsAtSavedAddressesSHA256": "a1fc23d150041a37288d3bae03963896ecfdfca86cd640000ca76c35b41e52c1",
+      "missedAddresses": [
+        {
+          "i": 0,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 1111,
+          "examples": [
+            {
+              "bits": "222c0831:3c449ba6:00000000:a0c49ba6:3c449ba6:00000000",
+              "predicted": [
+                "222c0831",
+                "3c449ba6",
+                "00000000"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3c449ba6",
+                "00000000"
+              ],
+              "diffMetres": [
+                2.6645352305626446e-18,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 2.6645352305626446e-18
+        },
+        {
+          "i": 1,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 1071,
+          "examples": [
+            {
+              "bits": "222c0831:3c420fde:bafc4e1d:a0c49ba6:3c420fde:bafc4e1d",
+              "predicted": [
+                "222c0831",
+                "3c420fde",
+                "bafc4e1d"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3c420fde",
+                "bafc4e1d"
+              ],
+              "diffMetres": [
+                2.6645352305626446e-18,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 2.6645352305626446e-18
+        },
+        {
+          "i": 2,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 1031,
+          "examples": [
+            {
+              "bits": "222c0831:3c3a7d67:bb7909b0:a0c49ba6:3c3a7d67:bb7909b0",
+              "predicted": [
+                "222c0831",
+                "3c3a7d67",
+                "bb7909b0"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3c3a7d67",
+                "bb7909b0"
+              ],
+              "diffMetres": [
+                2.6645352305626446e-18,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 2.6645352305626446e-18
+        },
+        {
+          "i": 3,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 991,
+          "examples": [
+            {
+              "bits": "222c0831:3c2e1676:bbb6bc91:a0c49ba6:3c2e1676:bbb6bc91",
+              "predicted": [
+                "222c0831",
+                "3c2e1676",
+                "bbb6bc91"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3c2e1676",
+                "bbb6bc91"
+              ],
+              "diffMetres": [
+                2.6645352305626446e-18,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 2.6645352305626446e-18
+        },
+        {
+          "i": 4,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 951,
+          "examples": [
+            {
+              "bits": "222c0831:3c1d2d46:bbec38b2:a0c49ba6:3c1d2d46:bbec38b2",
+              "predicted": [
+                "222c0831",
+                "3c1d2d46",
+                "bbec38b2"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3c1d2d46",
+                "bbec38b2"
+              ],
+              "diffMetres": [
+                2.6645352305626446e-18,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 2.6645352305626446e-18
+        },
+        {
+          "i": 5,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 911,
+          "examples": [
+            {
+              "bits": "222c0831:3c0831f5:bc0dcb4f:a0c49ba6:3c0831f5:bc0dcb4f",
+              "predicted": [
+                "222c0831",
+                "3c0831f5",
+                "bc0dcb4f"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3c0831f5",
+                "bc0dcb4f"
+              ],
+              "diffMetres": [
+                2.6645352305626446e-18,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 2.6645352305626446e-18
+        },
+        {
+          "i": 6,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 871,
+          "examples": [
+            {
+              "bits": "222c0831:3bdf5f45:bc21ce22:a0c49ba6:3bdf5f45:bc21ce22",
+              "predicted": [
+                "222c0831",
+                "3bdf5f45",
+                "bc21ce22"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3bdf5f45",
+                "bc21ce22"
+              ],
+              "diffMetres": [
+                2.6645352305626446e-18,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 2.6645352305626446e-18
+        },
+        {
+          "i": 7,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 831,
+          "examples": [
+            {
+              "bits": "222c0831:3ba8919b:bc31a026:a0c49ba6:3ba8919b:bc31a026",
+              "predicted": [
+                "222c0831",
+                "3ba8919b",
+                "bc31a026"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3ba8919b",
+                "bc31a026"
+              ],
+              "diffMetres": [
+                2.6645352305626446e-18,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 2.6645352305626446e-18
+        },
+        {
+          "i": 8,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 791,
+          "examples": [
+            {
+              "bits": "222c0831:3b5acc93:bc3cd876:a0c49ba6:3b5acc93:bc3cd876",
+              "predicted": [
+                "222c0831",
+                "3b5acc93",
+                "bc3cd876"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3b5acc93",
+                "bc3cd876"
+              ],
+              "diffMetres": [
+                2.6645352305626446e-18,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 2.6645352305626446e-18
+        },
+        {
+          "i": 9,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 751,
+          "examples": [
+            {
+              "bits": "222c0831:3abd967a:bc432cac:a0c49ba6:3abd967a:bc432cac",
+              "predicted": [
+                "222c0831",
+                "3abd967a",
+                "bc432cac"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3abd967a",
+                "bc432cac"
+              ],
+              "diffMetres": [
+                2.6645352305626446e-18,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 2.6645352305626446e-18
+        },
+        {
+          "i": 10,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 712,
+          "examples": [
+            {
+              "bits": "222c0831:b9fd54d6:bc4472d4:a0c49ba6:b9fd54d6:bc4472d4",
+              "predicted": [
+                "222c0831",
+                "b9fd54d6",
+                "bc4472d4"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "b9fd54d6",
+                "bc4472d4"
+              ],
+              "diffMetres": [
+                2.6645352305626446e-18,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 2.6645352305626446e-18
+        },
+        {
+          "i": 11,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 711,
+          "examples": [
+            {
+              "bits": "222c0831:bb1d4e7e:bc40a27a:a0c49ba6:bb1d4e7e:bc40a27a",
+              "predicted": [
+                "222c0831",
+                "bb1d4e7e",
+                "bc40a27a"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bb1d4e7e",
+                "bc40a27a"
+              ],
+              "diffMetres": [
+                2.6645352305626446e-18,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 2.6645352305626446e-18
+        },
+        {
+          "i": 12,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 672,
+          "examples": [
+            {
+              "bits": "222c0831:bb8b6fb2:bc37d4e9:a0c49ba6:bb8b6fb2:bc37d4e9",
+              "predicted": [
+                "222c0831",
+                "bb8b6fb2",
+                "bc37d4e9"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bb8b6fb2",
+                "bc37d4e9"
+              ],
+              "diffMetres": [
+                2.6645352305626446e-18,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 2.6645352305626446e-18
+        },
+        {
+          "i": 13,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 671,
+          "examples": [
+            {
+              "bits": "222c0831:bbc49ba6:bc2a447c:a0c49ba6:bbc49ba6:bc2a447c",
+              "predicted": [
+                "222c0831",
+                "bbc49ba6",
+                "bc2a447c"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bbc49ba6",
+                "bc2a447c"
+              ],
+              "diffMetres": [
+                2.6645352305626446e-18,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 2.6645352305626446e-18
+        },
+        {
+          "i": 14,
+          "j": 10,
+          "records": 3,
+          "firstIndex": 137,
+          "examples": [
+            {
+              "bits": "222c0831:bbf8b009:bc184b25:a0c49ba6:bbf8b009:bc184b25",
+              "predicted": [
+                "222c0831",
+                "bbf8b009",
+                "bc184b25"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bbf8b009",
+                "bc184b25"
+              ],
+              "diffMetres": [
+                2.6645352305626446e-18,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 2.6645352305626446e-18
+        },
+        {
+          "i": 15,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 162,
+          "examples": [
+            {
+              "bits": "222c0831:bc1329c8:bc02600e:a0c49ba6:bc1329c8:bc02600e",
+              "predicted": [
+                "222c0831",
+                "bc1329c8",
+                "bc02600e"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bc1329c8",
+                "bc02600e"
+              ],
+              "diffMetres": [
+                2.6645352305626446e-18,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 2.6645352305626446e-18
+        },
+        {
+          "i": 16,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 189,
+          "examples": [
+            {
+              "bits": "222c0831:bc262bcf:bbd22917:a0c49ba6:bc262bcf:bbd22917",
+              "predicted": [
+                "222c0831",
+                "bc262bcf",
+                "bbd22917"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bc262bcf",
+                "bbd22917"
+              ],
+              "diffMetres": [
+                2.6645352305626446e-18,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 2.6645352305626446e-18
+        },
+        {
+          "i": 17,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 218,
+          "examples": [
+            {
+              "bits": "222c0831:bc34e015:bb9a20a7:a0c49ba6:bc34e015:bb9a20a7",
+              "predicted": [
+                "222c0831",
+                "bc34e015",
+                "bb9a20a7"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bc34e015",
+                "bb9a20a7"
+              ],
+              "diffMetres": [
+                2.6645352305626446e-18,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 2.6645352305626446e-18
+        },
+        {
+          "i": 18,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 249,
+          "examples": [
+            {
+              "bits": "222c0831:bc3ee51a:bb3c349b:a0c49ba6:bc3ee51a:bb3c349b",
+              "predicted": [
+                "222c0831",
+                "bc3ee51a",
+                "bb3c349b"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bc3ee51a",
+                "bb3c349b"
+              ],
+              "diffMetres": [
+                2.6645352305626446e-18,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 2.6645352305626446e-18
+        },
+        {
+          "i": 19,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 282,
+          "examples": [
+            {
+              "bits": "222c0831:bc43f870:ba7d203d:a0c49ba6:bc43f870:ba7d203d",
+              "predicted": [
+                "222c0831",
+                "bc43f870",
+                "ba7d203d"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bc43f870",
+                "ba7d203d"
+              ],
+              "diffMetres": [
+                2.6645352305626446e-18,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 2.6645352305626446e-18
+        },
+        {
+          "i": 20,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 317,
+          "examples": [
+            {
+              "bits": "222c0831:bc43f870:3a7d203d:a0c49ba6:bc43f870:3a7d203d",
+              "predicted": [
+                "222c0831",
+                "bc43f870",
+                "3a7d203d"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bc43f870",
+                "3a7d203d"
+              ],
+              "diffMetres": [
+                2.6645352305626446e-18,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 2.6645352305626446e-18
+        },
+        {
+          "i": 21,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 354,
+          "examples": [
+            {
+              "bits": "222c0831:bc3ee51a:3b3c349b:a0c49ba6:bc3ee51a:3b3c349b",
+              "predicted": [
+                "222c0831",
+                "bc3ee51a",
+                "3b3c349b"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bc3ee51a",
+                "3b3c349b"
+              ],
+              "diffMetres": [
+                2.6645352305626446e-18,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 2.6645352305626446e-18
+        },
+        {
+          "i": 22,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 393,
+          "examples": [
+            {
+              "bits": "222c0831:bc34e015:3b9a20a7:a0c49ba6:bc34e015:3b9a20a7",
+              "predicted": [
+                "222c0831",
+                "bc34e015",
+                "3b9a20a7"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bc34e015",
+                "3b9a20a7"
+              ],
+              "diffMetres": [
+                2.6645352305626446e-18,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 2.6645352305626446e-18
+        },
+        {
+          "i": 23,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 632,
+          "examples": [
+            {
+              "bits": "222c0831:bc262bcf:3bd22917:a0c49ba6:bc262bcf:3bd22917",
+              "predicted": [
+                "222c0831",
+                "bc262bcf",
+                "3bd22917"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bc262bcf",
+                "3bd22917"
+              ],
+              "diffMetres": [
+                2.6645352305626446e-18,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 2.6645352305626446e-18
+        },
+        {
+          "i": 24,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 631,
+          "examples": [
+            {
+              "bits": "222c0831:bc1329c8:3c02600e:a0c49ba6:bc1329c8:3c02600e",
+              "predicted": [
+                "222c0831",
+                "bc1329c8",
+                "3c02600e"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bc1329c8",
+                "3c02600e"
+              ],
+              "diffMetres": [
+                2.6645352305626446e-18,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 2.6645352305626446e-18
+        },
+        {
+          "i": 25,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 593,
+          "examples": [
+            {
+              "bits": "222c0831:bbf8b009:3c184b25:a0c49ba6:bbf8b009:3c184b25",
+              "predicted": [
+                "222c0831",
+                "bbf8b009",
+                "3c184b25"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bbf8b009",
+                "3c184b25"
+              ],
+              "diffMetres": [
+                2.6645352305626446e-18,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 2.6645352305626446e-18
+        },
+        {
+          "i": 26,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 568,
+          "examples": [
+            {
+              "bits": "222c0831:bbc49ba6:3c2a447c:a0c49ba6:bbc49ba6:3c2a447c",
+              "predicted": [
+                "222c0831",
+                "bbc49ba6",
+                "3c2a447c"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bbc49ba6",
+                "3c2a447c"
+              ],
+              "diffMetres": [
+                2.6645352305626446e-18,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 2.6645352305626446e-18
+        },
+        {
+          "i": 27,
+          "j": 10,
+          "records": 3,
+          "firstIndex": 142,
+          "examples": [
+            {
+              "bits": "222c0831:bb8b6fb2:3c37d4e9:a0c49ba6:bb8b6fb2:3c37d4e9",
+              "predicted": [
+                "222c0831",
+                "bb8b6fb2",
+                "3c37d4e9"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bb8b6fb2",
+                "3c37d4e9"
+              ],
+              "diffMetres": [
+                2.6645352305626446e-18,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 2.6645352305626446e-18
+        },
+        {
+          "i": 28,
+          "j": 10,
+          "records": 4,
+          "firstIndex": 143,
+          "examples": [
+            {
+              "bits": "222c0831:bb1d4e7e:3c40a27a:a0c49ba6:bb1d4e7e:3c40a27a",
+              "predicted": [
+                "222c0831",
+                "bb1d4e7e",
+                "3c40a27a"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "bb1d4e7e",
+                "3c40a27a"
+              ],
+              "diffMetres": [
+                2.6645352305626446e-18,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 2.6645352305626446e-18
+        },
+        {
+          "i": 29,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 425,
+          "examples": [
+            {
+              "bits": "222c0831:b9fd54d6:3c4472d4:a0c49ba6:b9fd54d6:3c4472d4",
+              "predicted": [
+                "222c0831",
+                "b9fd54d6",
+                "3c4472d4"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "b9fd54d6",
+                "3c4472d4"
+              ],
+              "diffMetres": [
+                2.6645352305626446e-18,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 2.6645352305626446e-18
+        },
+        {
+          "i": 30,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 426,
+          "examples": [
+            {
+              "bits": "222c0831:3abd967a:3c432cac:a0c49ba6:3abd967a:3c432cac",
+              "predicted": [
+                "222c0831",
+                "3abd967a",
+                "3c432cac"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3abd967a",
+                "3c432cac"
+              ],
+              "diffMetres": [
+                2.6645352305626446e-18,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 2.6645352305626446e-18
+        },
+        {
+          "i": 31,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 1391,
+          "examples": [
+            {
+              "bits": "222c0831:3b5acc93:3c3cd876:a0c49ba6:3b5acc93:3c3cd876",
+              "predicted": [
+                "222c0831",
+                "3b5acc93",
+                "3c3cd876"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3b5acc93",
+                "3c3cd876"
+              ],
+              "diffMetres": [
+                2.6645352305626446e-18,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 2.6645352305626446e-18
+        },
+        {
+          "i": 32,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 1357,
+          "examples": [
+            {
+              "bits": "222c0831:3ba8919b:3c31a026:a0c49ba6:3ba8919b:3c31a026",
+              "predicted": [
+                "222c0831",
+                "3ba8919b",
+                "3c31a026"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3ba8919b",
+                "3c31a026"
+              ],
+              "diffMetres": [
+                2.6645352305626446e-18,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 2.6645352305626446e-18
+        },
+        {
+          "i": 33,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 1358,
+          "examples": [
+            {
+              "bits": "222c0831:3bdf5f45:3c21ce22:a0c49ba6:3bdf5f45:3c21ce22",
+              "predicted": [
+                "222c0831",
+                "3bdf5f45",
+                "3c21ce22"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3bdf5f45",
+                "3c21ce22"
+              ],
+              "diffMetres": [
+                2.6645352305626446e-18,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 2.6645352305626446e-18
+        },
+        {
+          "i": 34,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 1311,
+          "examples": [
+            {
+              "bits": "222c0831:3c0831f5:3c0dcb4f:a0c49ba6:3c0831f5:3c0dcb4f",
+              "predicted": [
+                "222c0831",
+                "3c0831f5",
+                "3c0dcb4f"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3c0831f5",
+                "3c0dcb4f"
+              ],
+              "diffMetres": [
+                2.6645352305626446e-18,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 2.6645352305626446e-18
+        },
+        {
+          "i": 35,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 1271,
+          "examples": [
+            {
+              "bits": "222c0831:3c1d2d46:3bec38b2:a0c49ba6:3c1d2d46:3bec38b2",
+              "predicted": [
+                "222c0831",
+                "3c1d2d46",
+                "3bec38b2"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3c1d2d46",
+                "3bec38b2"
+              ],
+              "diffMetres": [
+                2.6645352305626446e-18,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 2.6645352305626446e-18
+        },
+        {
+          "i": 36,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 1231,
+          "examples": [
+            {
+              "bits": "222c0831:3c2e1676:3bb6bc91:a0c49ba6:3c2e1676:3bb6bc91",
+              "predicted": [
+                "222c0831",
+                "3c2e1676",
+                "3bb6bc91"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3c2e1676",
+                "3bb6bc91"
+              ],
+              "diffMetres": [
+                2.6645352305626446e-18,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 2.6645352305626446e-18
+        },
+        {
+          "i": 37,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 1191,
+          "examples": [
+            {
+              "bits": "222c0831:3c3a7d67:3b7909b0:a0c49ba6:3c3a7d67:3b7909b0",
+              "predicted": [
+                "222c0831",
+                "3c3a7d67",
+                "3b7909b0"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3c3a7d67",
+                "3b7909b0"
+              ],
+              "diffMetres": [
+                2.6645352305626446e-18,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 2.6645352305626446e-18
+        },
+        {
+          "i": 38,
+          "j": 10,
+          "records": 2,
+          "firstIndex": 1151,
+          "examples": [
+            {
+              "bits": "222c0831:3c420fde:3afc4e1d:a0c49ba6:3c420fde:3afc4e1d",
+              "predicted": [
+                "222c0831",
+                "3c420fde",
+                "3afc4e1d"
+              ],
+              "saved": [
+                "a0c49ba6",
+                "3c420fde",
+                "3afc4e1d"
+              ],
+              "diffMetres": [
+                2.6645352305626446e-18,
+                0,
+                0
+              ]
+            }
+          ],
+          "maxComponentMetres": 2.6645352305626446e-18
+        }
+      ]
+    }
+  }
+}
