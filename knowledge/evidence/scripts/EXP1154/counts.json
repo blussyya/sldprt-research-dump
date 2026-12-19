@@ -1,0 +1,96 @@
+{
+ "net-fillet-tangent-rails.json.xz": {
+  "archiveScope": {
+   "allD1:0": 87,
+   "allD1:1": 136,
+   "featureIndexUnavailable": 23,
+   "groups": 223,
+   "literalChamfer": 144,
+   "literalFillet": 79,
+   "radialKeywordCandidates:0": 178,
+   "radialKeywordCandidates:1": 45,
+   "radialTypedCandidates:0": 178,
+   "radialTypedCandidates:1": 45,
+   "selected": 45
+  },
+  "maxResidual": {
+   "axisError": 5.083250407085144e-16,
+   "matchingRailEndDistance": 3.056265732929336e-16,
+   "parallel": 8.42709075386551e-15,
+   "radiusError": 0,
+   "railLineDistance": 5.083250407085144e-16
+  },
+  "native": {
+   "checkedCylinders": 149,
+   "exactFiniteRails": 271,
+   "exactSupport": 149,
+   "facesWithBothRailsExact": 134,
+   "groups": 45,
+   "larger": 0,
+   "not-line": 13,
+   "not-two-planes": 7,
+   "opposite": 0,
+   "positiveTurn": 104,
+   "predictedRails": 298,
+   "smaller": 0,
+   "uniqueRails": 298
+  },
+  "saveCodes": [
+   4700,
+   5000,
+   10000,
+   11000,
+   12000,
+   13000,
+   14000,
+   15000,
+   17000
+  ]
+ },
+ "original-fillet-tangent-rails.json.xz": {
+  "archiveScope": {
+   "allD1:0": 7,
+   "allD1:1": 33,
+   "groups": 40,
+   "literalChamfer": 8,
+   "literalFillet": 32,
+   "radialKeywordCandidates:0": 15,
+   "radialKeywordCandidates:1": 25,
+   "radialTypedCandidates:0": 16,
+   "radialTypedCandidates:1": 24,
+   "selected": 25
+  },
+  "maxResidual": {
+   "axisError": 1.962615573354719e-17,
+   "matchingRailEndDistance": 4.163336342344337e-17,
+   "parallel": 1.2414557179060928e-13,
+   "radiusError": 0,
+   "railLineDistance": 4.163336342344337e-17
+  },
+  "native": {
+   "checkedCylinders": 191,
+   "exactFiniteRails": 332,
+   "exactSupport": 191,
+   "facesWithBothRailsExact": 166,
+   "groups": 25,
+   "larger": 0,
+   "later-key-not-unique": 8,
+   "not-two-planes": 3,
+   "opposite": 0,
+   "positiveTurn": 158,
+   "predictedRails": 382,
+   "smaller": 0,
+   "uniqueRails": 382
+  },
+  "saveCodes": [
+   4700,
+   11000,
+   12000,
+   13000,
+   15000,
+   16000,
+   17000,
+   18000
+  ]
+ }
+}
