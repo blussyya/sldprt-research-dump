@@ -1,0 +1,377 @@
+[
+ {
+  "file": "a7fa382c",
+  "stream": 8,
+  "code": 11000,
+  "comparisons": [
+   {
+    "ids": [
+     0,
+     2,
+     115,
+     464,
+     468,
+     1
+    ],
+    "leaf": 4,
+    "checked": 12,
+    "paths": 12,
+    "best": {
+     "stage": [
+      0,
+      null
+     ],
+     "gapMetres": 0.009999999999999995,
+     "path": [
+      {
+       "kind": "parallelTangentWalls",
+       "walls": [
+        476,
+        472
+       ],
+       "axisGapMetres": 0.009999999999999995,
+       "residualMetres": 1.734723475976807e-18,
+       "from": 464,
+       "to": 468
+      }
+     ]
+    }
+   },
+   {
+    "ids": [
+     0,
+     2,
+     115,
+     342,
+     346,
+     1
+    ],
+    "leaf": 6,
+    "checked": 12,
+    "paths": 12,
+    "best": {
+     "stage": [
+      0,
+      null
+     ],
+     "gapMetres": 0.009999999999999995,
+     "path": [
+      {
+       "kind": "parallelTangentWalls",
+       "walls": [
+        354,
+        350
+       ],
+       "axisGapMetres": 0.009999999999999995,
+       "residualMetres": 1.734723475976807e-18,
+       "from": 342,
+       "to": 346
+      }
+     ]
+    }
+   },
+   {
+    "ids": [
+     0,
+     2,
+     115,
+     219,
+     223,
+     1
+    ],
+    "leaf": 8,
+    "checked": 12,
+    "paths": 12,
+    "best": {
+     "stage": [
+      0,
+      null
+     ],
+     "gapMetres": 0.01,
+     "path": [
+      {
+       "kind": "parallelTangentWalls",
+       "walls": [
+        231,
+        227
+       ],
+       "axisGapMetres": 0.01,
+       "residualMetres": 1.734723475976807e-18,
+       "from": 219,
+       "to": 223
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "file": "2da23264",
+  "stream": 8,
+  "code": 11000,
+  "comparisons": [
+   {
+    "ids": [
+     0,
+     2,
+     218,
+     436,
+     440,
+     1
+    ],
+    "leaf": 0,
+    "checked": 4,
+    "paths": 2,
+    "best": {
+     "stage": [
+      0,
+      1156
+     ],
+     "gapMetres": 0.010999999999999996,
+     "path": [
+      {
+       "kind": "parallelTangentWalls",
+       "walls": [
+        444,
+        448
+       ],
+       "axisGapMetres": 0.010999999999999996,
+       "residualMetres": 1.734723475976807e-18,
+       "from": 436,
+       "to": 440
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "file": "d1547012",
+  "stream": 8,
+  "code": 11000,
+  "comparisons": [
+   {
+    "ids": [
+     0,
+     2,
+     120,
+     1314,
+     1322,
+     1
+    ],
+    "leaf": 0,
+    "checked": 4,
+    "paths": 4,
+    "best": {
+     "stage": [
+      0,
+      null
+     ],
+     "gapMetres": 0.0034000000000000002,
+     "path": [
+      {
+       "kind": "parallelTangentWalls",
+       "walls": [
+        1338,
+        1326
+       ],
+       "axisGapMetres": 0.0034000000000000002,
+       "residualMetres": 0,
+       "from": 1314,
+       "to": 1322
+      }
+     ]
+    }
+   },
+   {
+    "ids": [
+     0,
+     2,
+     120,
+     1305,
+     1322,
+     1
+    ],
+    "leaf": 0,
+    "checked": 4,
+    "paths": 4,
+    "best": {
+     "stage": [
+      0,
+      null
+     ],
+     "gapMetres": 0.0034000000000000002,
+     "path": [
+      {
+       "kind": "parallelTangentWalls",
+       "walls": [
+        1334,
+        1330
+       ],
+       "axisGapMetres": 0.0034000000000000002,
+       "residualMetres": 0,
+       "from": 1305,
+       "to": 1318
+      },
+      {
+       "kind": "coaxial",
+       "residualMetres": 0,
+       "from": 1318,
+       "to": 1322
+      }
+     ]
+    }
+   },
+   {
+    "ids": [
+     0,
+     2,
+     120,
+     1314,
+     1318,
+     1
+    ],
+    "leaf": 0,
+    "checked": 4,
+    "paths": 4,
+    "best": {
+     "stage": [
+      0,
+      null
+     ],
+     "gapMetres": 0.0034000000000000002,
+     "path": [
+      {
+       "kind": "parallelTangentWalls",
+       "walls": [
+        1338,
+        1326
+       ],
+       "axisGapMetres": 0.0034000000000000002,
+       "residualMetres": 0,
+       "from": 1314,
+       "to": 1322
+      },
+      {
+       "kind": "coaxial",
+       "residualMetres": 0,
+       "from": 1322,
+       "to": 1318
+      }
+     ]
+    }
+   },
+   {
+    "ids": [
+     0,
+     2,
+     120,
+     733,
+     741,
+     1
+    ],
+    "leaf": 12,
+    "checked": 4,
+    "paths": 4,
+    "best": {
+     "stage": [
+      0,
+      null
+     ],
+     "gapMetres": 0.0034000000000000002,
+     "path": [
+      {
+       "kind": "parallelTangentWalls",
+       "walls": [
+        757,
+        745
+       ],
+       "axisGapMetres": 0.0034000000000000002,
+       "residualMetres": 0,
+       "from": 733,
+       "to": 741
+      }
+     ]
+    }
+   },
+   {
+    "ids": [
+     0,
+     2,
+     120,
+     724,
+     741,
+     1
+    ],
+    "leaf": 12,
+    "checked": 4,
+    "paths": 4,
+    "best": {
+     "stage": [
+      0,
+      null
+     ],
+     "gapMetres": 0.0034000000000000002,
+     "path": [
+      {
+       "kind": "parallelTangentWalls",
+       "walls": [
+        753,
+        749
+       ],
+       "axisGapMetres": 0.0034000000000000002,
+       "residualMetres": 0,
+       "from": 724,
+       "to": 737
+      },
+      {
+       "kind": "coaxial",
+       "residualMetres": 0,
+       "from": 737,
+       "to": 741
+      }
+     ]
+    }
+   },
+   {
+    "ids": [
+     0,
+     2,
+     120,
+     733,
+     737,
+     1
+    ],
+    "leaf": 12,
+    "checked": 4,
+    "paths": 4,
+    "best": {
+     "stage": [
+      0,
+      null
+     ],
+     "gapMetres": 0.0034000000000000002,
+     "path": [
+      {
+       "kind": "parallelTangentWalls",
+       "walls": [
+        757,
+        745
+       ],
+       "axisGapMetres": 0.0034000000000000002,
+       "residualMetres": 0,
+       "from": 733,
+       "to": 741
+      },
+      {
+       "kind": "coaxial",
+       "residualMetres": 0,
+       "from": 741,
+       "to": 737
+      }
+     ]
+    }
+   }
+  ]
+ }
+]
