@@ -1,0 +1,42 @@
+{
+  "affectedStreams": 48,
+  "byLabel": {
+    "camWorkpiece.segmentChainCount": 96,
+    "camWorkpiece.segmentChainDeclaration": 940,
+    "camWorkpiece.segmentChainPrefixFieldsUnknown": 2820,
+    "camWorkpiece.segmentChainShortTags": 2350,
+    "camWorkpiece.segmentChainTags": 188,
+    "camWorkpiece.segmentChainTrailerFieldsUnknown": 37128,
+    "camWorkpiece.workpieceCurveDeclaration": 611,
+    "camWorkpiece.workpieceFooterFieldsUnknown": 162,
+    "camWorkpiece.workpieceFrameFieldsUnknown": 5376,
+    "camWorkpiece.workpieceLineCount": 564,
+    "camWorkpiece.workpieceLineDeclaration": 564,
+    "camWorkpiece.workpieceLineFieldsUnknown": 80928,
+    "camWorkpiece.workpieceLinePrefixFieldsUnknown": 6768,
+    "camWorkpiece.workpieceLineShortTags": 5076,
+    "camWorkpiece.workpieceOffsetDeclaration": 483,
+    "camWorkpiece.workpieceOffsetFieldsUnknown": 1344,
+    "camWorkpiece.workpieceOffsetTag": 42
+  },
+  "conflicts": {},
+  "deltaSHA256": "3ad3008883763a38a7cf495e534225e278158c04df628ed5ea63cb4e6e8d2212",
+  "expandedExplicitUnknown": 179266,
+  "explicitUnknownChange": 134526,
+  "extractedExplicitUnknown": 16475284,
+  "newExtractedBytes": 145440,
+  "refinedByLabel": {},
+  "refinedExtractedBytes": 0,
+  "remainingBytes": {
+    "expanded": 13994,
+    "extracted": 7707991
+  },
+  "remainingCAMStream": 332068,
+  "remainingCMgr": 554629,
+  "remainingCnfgObjs": 37907,
+  "remainingConfigN": 938941,
+  "remainingDownstreamIdData": 0,
+  "remainingOleItems": 0,
+  "remainingResolvedFeatures": 3958218,
+  "remainingVisualStates": 341728
+}
