@@ -6,6 +6,7 @@ const P=require(reader+'/src/parasolid/partition'),XT=require(reader+'/src/paras
 const {build}=require(reader+'/src/brep/native'),{interval}=require(reader+'/src/brep/compare'),{delta}=require(scripts+'/EXP659/delta_with_forks.cjs');
 const codec={inflateRaw:z.inflateRawSync,inflate:z.inflateSync};
 const json=x=>JSON.parse(fs.readFileSync(x));
+const exportCharts=process.argv.includes('--emit-strip-charts');
 const C=json(children),E=json(groups),N=json(witness), W=new Map(),scope=new Map();
 const ck=(file,stream,at)=>[file,stream,at].join(':');
 const radi=new Map(json(radii).rows.map(r=>[ck(r.file,r.stream,r.parent),r.value]));
@@ -195,6 +196,7 @@ function predict(t,q,A,B){
  });
  const other=[...new Set(f.loops.flatMap(l=>l.coedges.map(x=>x.edge)))].map(id=>B.model.edges.get(id))
   .filter(e=>e?.v?.length===2&&e.v.every(x=>B.model.vertices.has(x)));
+ const cuts=[];
  const arcs=[0,1].map(k=>{
   if(rails.some(r=>r.length!==1)||predicted.length!==2)return {reason:'rail-not-unique'};
   const P=predicted.map(x=>x[k]);
@@ -206,7 +208,9 @@ function predict(t,q,A,B){
   const n=valid?plane[0].n:t0;
   const denom=G.dot(n,t0);
   const ellipse=G.norm(G.cross(n,t0))>1e-9;
-  const center=G.add(c0,G.mul(t0,valid?G.dot(G.sub(plane[0].p,c0),n)/denom:(axial[0]+axial[1])/2));
+  const h=valid?G.dot(G.sub(plane[0].p,c0),n)/denom:(axial[0]+axial[1])/2;
+  const center=G.add(c0,G.mul(t0,h));
+  cuts[k]={normal:n,height:h};
   const R=P.map(x=>{
    const w=G.sub(x,center);
    return G.unit(G.sub(w,G.mul(t0,G.dot(w,t0))));
@@ -247,7 +251,10 @@ function predict(t,q,A,B){
   }
   return {sweep,family:ellipse?'ellipse':'circle',typesAtPredictedEnds:close,arcs:hits};
  });
- return {face:f.id,loopSizes:f.loops.map(l=>l.coedges.length),turn,cos,rails,arcs,radiusError:Math.abs(S.r-q.radius),
+ const fixtureChart=exportCharts?{displayId:f.displayId,chart:{axis:t0,origin:c0,u:G.mul(n1,-polarity),
+  v:G.mul(n2,-polarity),radius:q.radius,cuts,basis:{turn:turn>0?1:-1,
+  finSenses:t.fins.map(id=>A.faces.get(id).sameSense)}}}:{};
+ return {face:f.id,...fixtureChart,loopSizes:f.loops.map(l=>l.coedges.length),turn,cos,rails,arcs,radiusError:Math.abs(S.r-q.radius),
          axisError:distance(q.radius,polarity),parallel:G.norm(G.cross(S.a,t0)),
          opposite:distance(q.radius,-polarity),larger:distance(q.radius+1e-6,polarity),
          smaller:distance(q.radius-1e-6,polarity)};

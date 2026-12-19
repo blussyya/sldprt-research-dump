@@ -1,0 +1,154 @@
+{
+ "net-source-fillet-strip-checks.json.xz": {
+  "allFaces": {
+   "matchedDisplayFaces": 48,
+   "predictedFaces": 134,
+   "triangles": 594
+  },
+  "angleRadiusCollisions": [
+   {
+    "angleRadians": 1.5708,
+    "radiusMetres": 0.002,
+    "sectors": {
+     "6": 10,
+     "7": 2
+    }
+   },
+   {
+    "angleRadians": 1.5708,
+    "radiusMetres": 0.003,
+    "sectors": {
+     "6": 4,
+     "7": 4
+    }
+   }
+  ],
+  "modes": {
+   "forward": 1,
+   "reverse": 35,
+   "single": 4
+  },
+  "regularTwoRows": {
+   "faces": 40,
+   "triangles": 490
+  },
+  "results": {
+   "allMatchedDisplay": {
+    "measured": {
+     "fullFaces": 40,
+     "orderedTriangles": 504
+    },
+    "measuredWrongMode": {
+     "fullFaces": 0,
+     "orderedTriangles": 0
+    },
+    "sameGridWrongMode": {
+     "fullFaces": 0,
+     "orderedTriangles": 0
+    },
+    "source": {
+     "fullFaces": 31,
+     "orderedTriangles": 382
+    },
+    "sourcePlusOne": {
+     "fullFaces": 7,
+     "orderedTriangles": 90
+    }
+   },
+   "regularTwoRows": {
+    "measured": {
+     "fullFaces": 38,
+     "orderedTriangles": 472
+    },
+    "measuredWrongMode": {
+     "fullFaces": 0,
+     "orderedTriangles": 0
+    },
+    "sameGridWrongMode": {
+     "fullFaces": 0,
+     "orderedTriangles": 0
+    },
+    "source": {
+     "fullFaces": 31,
+     "orderedTriangles": 382
+    },
+    "sourcePlusOne": {
+     "fullFaces": 7,
+     "orderedTriangles": 90
+    }
+   }
+  }
+ },
+ "original-source-fillet-strip-checks.json.xz": {
+  "allFaces": {
+   "matchedDisplayFaces": 150,
+   "predictedFaces": 177,
+   "triangles": 1832
+  },
+  "angleRadiusCollisions": [
+   {
+    "angleRadians": 1.5708,
+    "radiusMetres": 0.003,
+    "sectors": {
+     "6": 9,
+     "7": 1
+    }
+   }
+  ],
+  "modes": {
+   "forward": 54,
+   "reverse": 72,
+   "single": 12
+  },
+  "regularTwoRows": {
+   "faces": 138,
+   "triangles": 1642
+  },
+  "results": {
+   "allMatchedDisplay": {
+    "measured": {
+     "fullFaces": 138,
+     "orderedTriangles": 1642
+    },
+    "measuredWrongMode": {
+     "fullFaces": 0,
+     "orderedTriangles": 0
+    },
+    "sameGridWrongMode": {
+     "fullFaces": 0,
+     "orderedTriangles": 8
+    },
+    "source": {
+     "fullFaces": 136,
+     "orderedTriangles": 1621
+    },
+    "sourcePlusOne": {
+     "fullFaces": 1,
+     "orderedTriangles": 14
+    }
+   },
+   "regularTwoRows": {
+    "measured": {
+     "fullFaces": 138,
+     "orderedTriangles": 1642
+    },
+    "measuredWrongMode": {
+     "fullFaces": 0,
+     "orderedTriangles": 0
+    },
+    "sameGridWrongMode": {
+     "fullFaces": 0,
+     "orderedTriangles": 0
+    },
+    "source": {
+     "fullFaces": 136,
+     "orderedTriangles": 1612
+    },
+    "sourcePlusOne": {
+     "fullFaces": 1,
+     "orderedTriangles": 14
+    }
+   }
+  }
+ }
+}
