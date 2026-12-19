@@ -1,0 +1,234 @@
+{
+  "labelsSha": "89ec40a6b4e67dc6751ea3d56436b03c384948a60e2f70aea3bf16cd03efe584",
+  "inventory": {
+    "files": 1476,
+    "unique": 1476,
+    "duplicates": 0,
+    "unreadable": 0,
+    "allWriters": {
+      "1500": 1,
+      "1950": 1,
+      "2800": 1,
+      "3100": 1,
+      "3400": 18,
+      "3800": 22,
+      "4100": 14,
+      "4400": 72,
+      "4700": 73,
+      "5000": 201,
+      "6000": 82,
+      "7000": 125,
+      "8000": 50,
+      "9000": 334,
+      "10000": 60,
+      "11000": 183,
+      "12000": 31,
+      "13000": 53,
+      "14000": 15,
+      "15000": 64,
+      "16000": 23,
+      "17000": 20,
+      "18000": 14,
+      "19000": 11,
+      "unlabelled": 7
+    },
+    "labelledNative": {
+      "4700": {
+        "notOneSolidAndOneFace": 70,
+        "nativeWholeSphere": 1,
+        "notOneWholeSphere": 1,
+        "notOneSelectedConfig": 1
+      },
+      "15000": {
+        "notOneSolidAndOneFace": 61,
+        "nativeWholeSphere": 2,
+        "notOneWholeSphere": 1
+      }
+    },
+    "verifiedStlParts": 62,
+    "verifiedStlNativeWholeSpheres": [
+      "4811427e99a684c8076a502f433c06c6887e1205bbe836d7c9acceb226471ca7",
+      "03b72028c5a3169a2af63cb3da896f5df1546641f6a660f583d27e39431a36a1"
+    ],
+    "heldOutSameCodeNativeWholeSpheres": 1,
+    "heldOutSameCodeFullCharts": 1,
+    "heldOutSameCodeMatches": 1,
+    "heldOutSameCodeMisses": 0
+  },
+  "candidates": [
+    {
+      "sha": "03b72028c5a3169a2af63cb3da896f5df1546641f6a660f583d27e39431a36a1",
+      "sourceKnown": null,
+      "saveCode": 15000,
+      "writer": 15000,
+      "training": true,
+      "verifiedStl": true,
+      "native": "nativeWholeSphere",
+      "display": {
+        "state": "exactFullChart",
+        "chart": [
+          68,
+          34
+        ],
+        "maxAddressErrorRadians": 3.416964400315692e-8,
+        "maxRadiusErrorMetres": 2.2269571690186618e-10,
+        "facets": 4488,
+        "poleFacets": 136,
+        "diags": {
+          "rising": 0,
+          "falling": 2176
+        },
+        "diagonal": "falling"
+      },
+      "predicted": "falling",
+      "matches": true
+    },
+    {
+      "sha": "2c9f6a7950235a52e7dd9a8d11717c9c6ae859321ac005e697c0dff3342ed3ac",
+      "sourceKnown": "pongrobot",
+      "saveCode": 13000,
+      "writer": 13000,
+      "training": false,
+      "verifiedStl": false,
+      "native": "nativeWholeSphere",
+      "display": {
+        "state": "exactFullChart",
+        "chart": [
+          68,
+          34
+        ],
+        "maxAddressErrorRadians": 3.416964400315692e-8,
+        "maxRadiusErrorMetres": 8.907828641380178e-10,
+        "facets": 4488,
+        "poleFacets": 136,
+        "diags": {
+          "rising": 0,
+          "falling": 2176
+        },
+        "diagonal": "falling"
+      },
+      "predicted": null,
+      "matches": null
+    },
+    {
+      "sha": "4811427e99a684c8076a502f433c06c6887e1205bbe836d7c9acceb226471ca7",
+      "sourceKnown": null,
+      "saveCode": 4700,
+      "writer": 4700,
+      "training": true,
+      "verifiedStl": true,
+      "native": "nativeWholeSphere",
+      "display": {
+        "state": "exactFullChart",
+        "chart": [
+          68,
+          34
+        ],
+        "maxAddressErrorRadians": 3.416964400315692e-8,
+        "maxRadiusErrorMetres": 2.2269571690186618e-10,
+        "facets": 4488,
+        "poleFacets": 136,
+        "diags": {
+          "rising": 2176,
+          "falling": 0
+        },
+        "diagonal": "rising"
+      },
+      "predicted": "rising",
+      "matches": true
+    },
+    {
+      "sha": "55877f0df36b5bd8d2951d16d3263e65a12b7eac2094bb8374131783242b7805",
+      "sourceKnown": "net056926",
+      "saveCode": 9000,
+      "writer": 5000,
+      "training": false,
+      "verifiedStl": false,
+      "native": "nativeWholeSphere",
+      "display": {
+        "state": "exactFullChart",
+        "chart": [
+          68,
+          34
+        ],
+        "maxAddressErrorRadians": 3.4950923488707986e-8,
+        "maxRadiusErrorMetres": 2.2009544620865684e-10,
+        "facets": 4488,
+        "poleFacets": 136,
+        "diags": {
+          "rising": 2176,
+          "falling": 0
+        },
+        "diagonal": "rising"
+      },
+      "predicted": null,
+      "matches": null
+    },
+    {
+      "sha": "9cf43f08425054481a5f8440b8e7d51cfc88075849bfa38b159a1b68f0b2d840",
+      "sourceKnown": "olderSphere",
+      "saveCode": 4100,
+      "writer": 4100,
+      "training": false,
+      "verifiedStl": false,
+      "native": "nativeWholeSphere",
+      "display": {
+        "state": "exactFullChart",
+        "chart": [
+          129,
+          65
+        ],
+        "maxAddressErrorRadians": 4.410867937565399e-8,
+        "maxRadiusErrorMetres": 4.857502820115878e-10,
+        "facets": 16512,
+        "poleFacets": 258,
+        "diags": {
+          "rising": 8127,
+          "falling": 0
+        },
+        "diagonal": "rising"
+      },
+      "predicted": null,
+      "matches": null
+    },
+    {
+      "sha": "ab3f3674d6b35d3189f0821ce0817edc2383068b923dd1ed7cca415464de098a",
+      "sourceKnown": "trimmedControl",
+      "saveCode": 17000,
+      "writer": 17000,
+      "training": false,
+      "verifiedStl": false,
+      "native": "notOneSolidAndOneFace",
+      "display": null,
+      "predicted": null,
+      "matches": null
+    },
+    {
+      "sha": "c8d5882c9abda0060f70875b034110314b549168fb22f61a0cd8cb6919920b97",
+      "sourceKnown": "metalBall",
+      "saveCode": 15000,
+      "writer": 15000,
+      "training": false,
+      "verifiedStl": false,
+      "native": "nativeWholeSphere",
+      "display": {
+        "state": "exactFullChart",
+        "chart": [
+          68,
+          34
+        ],
+        "maxAddressErrorRadians": 7.474712271360318e-8,
+        "maxRadiusErrorMetres": 9.080539722927661e-10,
+        "facets": 4488,
+        "poleFacets": 136,
+        "diags": {
+          "rising": 0,
+          "falling": 2176
+        },
+        "diagonal": "falling"
+      },
+      "predicted": "falling",
+      "matches": true
+    }
+  ]
+}

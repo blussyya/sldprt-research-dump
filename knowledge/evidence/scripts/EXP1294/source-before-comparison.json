@@ -1,0 +1,88 @@
+[
+  {
+    "release": "SW2011",
+    "sha": "4811427e99a684c8076a502f433c06c6887e1205bbe836d7c9acceb226471ca7",
+    "ole": true,
+    "saveCode": 4700,
+    "displayCode": 4700,
+    "nativeConfig": 0,
+    "selector": "only-native-config",
+    "configCount": 1,
+    "definitionRoot": 20,
+    "definitionWords": [
+      80,
+      6,
+      50,
+      1
+    ],
+    "referenceWord": 95,
+    "stampWords": [
+      106,
+      106
+    ],
+    "stampsEqual": true,
+    "sameDisplayAndSaveCode": true,
+    "chart": "b45c163fc4ffed4b01ec08cf94a361304a858d84b2d4af029198ad2b7a76985e",
+    "budget": {
+      "definitionSplit": [
+        68,
+        34
+      ],
+      "definitionNoSplit": [
+        48,
+        24
+      ],
+      "fittedDisplayQ40": [
+        68,
+        34
+      ],
+      "fittedExportQ52": [
+        77,
+        39
+      ]
+    }
+  },
+  {
+    "release": "SW2022",
+    "sha": "03b72028c5a3169a2af63cb3da896f5df1546641f6a660f583d27e39431a36a1",
+    "ole": false,
+    "saveCode": 15000,
+    "displayCode": 15000,
+    "nativeConfig": 0,
+    "selector": "only-native-config",
+    "configCount": 1,
+    "definitionRoot": 20,
+    "definitionWords": [
+      80,
+      6,
+      50,
+      1
+    ],
+    "referenceWord": 95,
+    "stampWords": [
+      106,
+      106
+    ],
+    "stampsEqual": true,
+    "sameDisplayAndSaveCode": true,
+    "chart": "b45c163fc4ffed4b01ec08cf94a361304a858d84b2d4af029198ad2b7a76985e",
+    "budget": {
+      "definitionSplit": [
+        68,
+        34
+      ],
+      "definitionNoSplit": [
+        48,
+        24
+      ],
+      "fittedDisplayQ40": [
+        68,
+        34
+      ],
+      "fittedExportQ52": [
+        77,
+        39
+      ]
+    }
+  }
+]

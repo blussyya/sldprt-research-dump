@@ -1,0 +1,213 @@
+{
+  "sourceSha": "b15caeaf761abc1df0a726e435d0bcbdd70855847ed43891c9f6a5102a97721a",
+  "source": [
+    {
+      "release": "SW2011",
+      "sha": "4811427e99a684c8076a502f433c06c6887e1205bbe836d7c9acceb226471ca7",
+      "ole": true,
+      "saveCode": 4700,
+      "displayCode": 4700,
+      "nativeConfig": 0,
+      "selector": "only-native-config",
+      "configCount": 1,
+      "definitionRoot": 20,
+      "definitionWords": [
+        80,
+        6,
+        50,
+        1
+      ],
+      "referenceWord": 95,
+      "stampWords": [
+        106,
+        106
+      ],
+      "stampsEqual": true,
+      "sameDisplayAndSaveCode": true,
+      "chart": "b45c163fc4ffed4b01ec08cf94a361304a858d84b2d4af029198ad2b7a76985e",
+      "budget": {
+        "definitionSplit": [
+          68,
+          34
+        ],
+        "definitionNoSplit": [
+          48,
+          24
+        ],
+        "fittedDisplayQ40": [
+          68,
+          34
+        ],
+        "fittedExportQ52": [
+          77,
+          39
+        ]
+      }
+    },
+    {
+      "release": "SW2022",
+      "sha": "03b72028c5a3169a2af63cb3da896f5df1546641f6a660f583d27e39431a36a1",
+      "ole": false,
+      "saveCode": 15000,
+      "displayCode": 15000,
+      "nativeConfig": 0,
+      "selector": "only-native-config",
+      "configCount": 1,
+      "definitionRoot": 20,
+      "definitionWords": [
+        80,
+        6,
+        50,
+        1
+      ],
+      "referenceWord": 95,
+      "stampWords": [
+        106,
+        106
+      ],
+      "stampsEqual": true,
+      "sameDisplayAndSaveCode": true,
+      "chart": "b45c163fc4ffed4b01ec08cf94a361304a858d84b2d4af029198ad2b7a76985e",
+      "budget": {
+        "definitionSplit": [
+          68,
+          34
+        ],
+        "definitionNoSplit": [
+          48,
+          24
+        ],
+        "fittedDisplayQ40": [
+          68,
+          34
+        ],
+        "fittedExportQ52": [
+          77,
+          39
+        ]
+      }
+    }
+  ],
+  "samples": [
+    {
+      "release": "SW2011",
+      "display": {
+        "intervals": [
+          68,
+          34
+        ],
+        "triangles": 4488,
+        "strips": 198,
+        "digest": null,
+        "regularCells": {
+          "rising": 2176
+        },
+        "poleFacets": 136,
+        "measuredPhaseRad": -6.049881035822492e-12,
+        "maxAzimuthResidualRad": [
+          3.417569362777378e-8,
+          3.416964394006901e-8,
+          0.04619989196455578
+        ],
+        "maxLatitudeResidualRad": 3.04413192431241e-8,
+        "maxRadiusResidualMetres": 2.2269571690186618e-10,
+        "untranslatedRadiusResidualMetres": null,
+        "orderedAddressDigest": "16cc1143de0c28bbc97a7babc5166df240bc386f404043ce97b60ecbe528e6fb",
+        "unorientedAddressSetDigest": "15e009416a9e5950a7561f9515b8c96067c9c848077f75d5e19f9408fcaae18b",
+        "uniqueAddresses": 2246
+      },
+      "stl": {
+        "intervals": [
+          77,
+          39
+        ],
+        "triangles": 5852,
+        "strips": null,
+        "digest": "0ba1207e61cdcd29335c79e6401fc021e7ffe370fa6a5b1152961c784ada1d44",
+        "regularCells": {
+          "rising": 2849
+        },
+        "poleFacets": 154,
+        "measuredPhaseRad": 1.1344672129852914e-9,
+        "maxAzimuthResidualRad": [
+          0.0000013080023781172812,
+          0.0000013091368452291633,
+          0.040799904592075234
+        ],
+        "maxLatitudeResidualRad": 2.0379163900852149e-7,
+        "maxRadiusResidualMetres": 1.2512153466093245e-9,
+        "untranslatedRadiusResidualMetres": 0.008659940120868102,
+        "orderedAddressDigest": "cc0d8c34810af1bed8dadef7d2d8311147a448df6c13d62b587359cc04b11514",
+        "unorientedAddressSetDigest": "88629e747a0524f435bf85da116d65b837c4ccd438dc4dd5b8354e357e34917a",
+        "uniqueAddresses": 2928
+      }
+    },
+    {
+      "release": "SW2022",
+      "display": {
+        "intervals": [
+          68,
+          34
+        ],
+        "triangles": 4488,
+        "strips": 258,
+        "digest": null,
+        "regularCells": {
+          "falling": 2176
+        },
+        "poleFacets": 136,
+        "measuredPhaseRad": 9.244335174435147e-12,
+        "maxAzimuthResidualRad": [
+          3.4178888248812066e-8,
+          3.416964394006901e-8,
+          0.04619989196455578
+        ],
+        "maxLatitudeResidualRad": 3.04413192431241e-8,
+        "maxRadiusResidualMetres": 2.2269571690186618e-10,
+        "untranslatedRadiusResidualMetres": null,
+        "orderedAddressDigest": "4bb980e8448dd279f0941a2210acb03f82090b11939422d6b41994bccafe71af",
+        "unorientedAddressSetDigest": "5abdd45b092b483440e4c0f55fb5a7968bac662fa0517c390a60264761e8d6b5",
+        "uniqueAddresses": 2246
+      },
+      "stl": {
+        "intervals": [
+          77,
+          39
+        ],
+        "triangles": 5852,
+        "strips": null,
+        "digest": "01ed69254793cf83205b5b60fe5c7d87b6339460d6c1d9366f9295ede0d6cdd4",
+        "regularCells": {
+          "falling": 2849
+        },
+        "poleFacets": 154,
+        "measuredPhaseRad": 1.6857357495693531e-9,
+        "maxAzimuthResidualRad": [
+          0.0000010496566699811235,
+          0.0000010513424056764576,
+          0.040799904592075234
+        ],
+        "maxLatitudeResidualRad": 1.5153110111132406e-7,
+        "maxRadiusResidualMetres": 8.368497925875795e-10,
+        "untranslatedRadiusResidualMetres": 0.008659939849252368,
+        "orderedAddressDigest": "d9eb2036cfad54494826d30409c5eb8621732a534449fabff37914fe3399650e",
+        "unorientedAddressSetDigest": "97d2ef7cabee3eebd7d524293233de4d470443b7a8dd598a0eef34114b631093",
+        "uniqueAddresses": 2928
+      }
+    }
+  ],
+  "displayAcrossReleases": {
+    "ordered": 0,
+    "cyclicOrdered": 0,
+    "unorientedOrdered": 0,
+    "triangleSetOriented": 136,
+    "triangleSetUnoriented": 136
+  },
+  "stlAcrossReleases": {
+    "ordered": 1,
+    "cyclicOrdered": 1,
+    "unorientedOrdered": 1,
+    "triangleSetOriented": 154,
+    "triangleSetUnoriented": 154
+  }
+}

@@ -1,0 +1,5 @@
+# C14 diagonal labels and comparison scope (2026-12-19)
+
+Freeze only the two writer-code labels observed in EXP-1294. Use exact display writer codes 4700 and 15000; leave other versions unlabelled. Exclude both C14 training hashes and duplicate files from the holdout. A saved DisplayLists result cannot verify an STL export.
+
+Use the existing public part batches and named pinned sphere controls. Count the exact writer bins before choosing native geometry. A holdout needs one selected configuration, one solid native body with one untrimmed spherical face and one full saved chart that matches the native support. Find each interior cell's diagonal from the two incident triangles, exclude the poles and score the complete face. Require angular address and support checks without rotating the native basis. Retain excluded native parts or unreadable files in the inventory. Cross-check the 62 verified STL pairs from EXP-1292 for a non-C14 full sphere; do not add exports by filename or external report.
