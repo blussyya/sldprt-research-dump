@@ -1,7 +1,8 @@
 'use strict';
 
 const fs=require('node:fs'),p=require('node:path'),z=require('node:zlib'),{createHash}=require('node:crypto');
-const [root,maps,reader,scripts,report,earlierEdges,bevelComparison]=process.argv.slice(2).map(x=>p.resolve(x));
+const [root,maps,reader,scripts,report,earlierEdges,bevelComparison]=process.argv.slice(2,9).map(x=>p.resolve(x));
+const privateFaces=process.argv.includes('--private-faces');
 const P=require(reader+'/src/parasolid/partition'),XT=require(reader+'/src/parasolid/xt'),G=require(reader+'/src/geom/eval');
 const {build}=require(reader+'/src/brep/native');
 const {delta}=require(scripts+'/EXP659/delta_with_forks.cjs');
@@ -135,12 +136,12 @@ function compare(q,after,before,j,g){
  const a=attribute(after.nodes),entries=[...a.last].filter(([,j])=>j===q.owner);
  if(entries.length!==1)return {missingBody:true};
  const [[body]]=entries,atom=a.atom.get(body);
- const C=scope(after,q.owner,atom),B=scope(before,null,atom);
+ const C=privateFaces?{fid:q.owner}:scope(after,q.owner,atom),B=scope(before,null,atom);
  if(!B||!C||B.fid===C.fid)return {missingEarlierBody:true};
  const [d,t]=q.D,E=earlier(B,d,t),named=q.nameCheck.checks.map(r=>r.complete[0].edge);
  const keepSet=new Set(named),K=E.filter(e=>keepSet.has(e.id));
  const touches=(A,B)=>A.some(x=>B.includes(x));
- const earlierCandidates=new Map(),corners=cornerCandidates(B,K,d);
+ const earlierCandidates=new Map(),corners=cornerCandidates(B,K,d),pureBevels=[];
  for(const r of K){
   const v=B.m.edges.get(r.id).v;
   const initial=[r.rails[0],r.rails[2],r.rails[3],r.rails[1]];
@@ -152,10 +153,17 @@ function compare(q,after,before,j,g){
    const W=anchors.map(x=>[G.dist(x,v),x]).sort((a,b)=>a[0]-b[0]);
    return W[0][0]<=1e-12?W[0][1]:v;
   }));
+  if(privateFaces)
+   pureBevels.push({key:r.id,kind:'bevel',positions:by([...corner,...local]),
+                    axis:G.unit(G.sub(initial[1],initial[0])),normal:r.normal,raw:initial});
   earlierCandidates.set(r.id,{initial,edgeOnly:by(local),cornerOnly:by(corner),
    cornerThenEdge:by([...corner,...local]),edgeThenCorner:by([...local,...corner]),
    anchored: snap(by([...corner,...local])),
    localNeighbours:local.length,polarity:r.polarity});
+ }
+ if(privateFaces){
+  const pureCorners=corners.map(x=>({key:x.v,kind:'corner',positions:x.V,normal:x.normal}));
+  return {before:[j,g.id],beforeOwner:B.fid,faces:[...pureBevels,...pureCorners]};
  }
  const newPlanes=new Map(q.supportCheck.checks[0].proof.flatMap(r=>r.matches.map(m=>[m.edge,r.face])));
  const proof=[];
