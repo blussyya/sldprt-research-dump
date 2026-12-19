@@ -1,0 +1,50 @@
+{
+ "affectedStreams": 257,
+ "byLabel": {
+  "configCurvaturePlane.alternatingBitPatterns": 1648,
+  "configCurvaturePlane.clockHighLow": 2056,
+  "configCurvaturePlane.fiveCurvatureF64Unknown": 10280,
+  "configCurvaturePlane.legacyTrailingWordUnknown": 4,
+  "configCurvaturePlane.literalCurvatureClass": 6425,
+  "configCurvaturePlane.literalPlaneSettingsClass": 6939,
+  "configCurvaturePlane.planeFloatPairAndModeUnknown": 4700,
+  "configCurvaturePlane.planePrefixWordsUnknown": 5900,
+  "configCurvaturePlane.sixPlaneF64Unknown": 288
+ },
+ "byStream": {
+  "Config-N": 38240
+ },
+ "conflicts": {
+  "1161": {
+   "referencePlaneBox.centreMetresLE64x3": 5520,
+   "referencePlaneBox.upperBoundsMetresLE64x3": 5520
+  }
+ },
+ "deltaSHA256": "eef41ca867cc72e6723fba574ef5fc7146bf12ab6f8f667a5819e206eb193c5e",
+ "expandedExplicitUnknown": 179266,
+ "extractedExplicitUnknown": 14127815,
+ "newExtractedBytes": 38240,
+ "refinedByLabel": {},
+ "refinedExtractedBytes": 0,
+ "remainingBytes": {
+  "expanded": 13994,
+  "extracted": 10579917
+ },
+ "remainingCAMStream": 477508,
+ "remainingCMgr": 595513,
+ "remainingCnfgObjs": 37907,
+ "remainingConfigN": 1648392,
+ "remainingDisplayLists": 763357,
+ "remainingDownstreamIdData": 0,
+ "remainingExpanded": {
+  "DisplayLists__ZLB": 5338,
+  "DisplayLists__Zip": 410,
+  "VisualStates__ZLB": 8246
+ },
+ "remainingOleItems": 0,
+ "remainingResolvedFeatures": 5634674,
+ "remainingVisualStates": 641423,
+ "verifiedCompoundEdges": 231,
+ "verifiedCopiedShortNames": 7809,
+ "verifiedTerminalNames": 121
+}
