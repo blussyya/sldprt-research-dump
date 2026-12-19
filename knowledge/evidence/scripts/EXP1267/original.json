@@ -1,0 +1,219 @@
+{
+  "totals": {
+    "inputFiles": 217,
+    "distinctFiles": 217,
+    "readerErrors": 0,
+    "streamFiles": 52,
+    "empties": 49,
+    "sixByteNonzeroTail": 0,
+    "emptyAllZero": 49,
+    "nonemptyStreams": 3,
+    "nonemptyBytes": 130719
+  },
+  "sixByteLayouts": {
+    "0:0": 49
+  },
+  "rows": [
+    {
+      "sha": "273a8d53e3c70b274bc65e507ad24ceea6e8ce22f0eefae5e99eb5dcaf737abc",
+      "container": "modern",
+      "bytes": 60663,
+      "markers": [
+        {
+          "offset": 8,
+          "end": 30,
+          "schema": 1,
+          "literal": "FaceIdHolderBase"
+        },
+        {
+          "offset": 34,
+          "end": 59,
+          "schema": 1,
+          "literal": "moSimpleSurfIdRep_c"
+        },
+        {
+          "offset": 61,
+          "end": 73,
+          "schema": 1,
+          "literal": "moFR_c"
+        },
+        {
+          "offset": 73,
+          "end": 92,
+          "schema": 1,
+          "literal": "moExtObject_c"
+        },
+        {
+          "offset": 92,
+          "end": 115,
+          "schema": 1,
+          "literal": "moCStringHandle_c"
+        },
+        {
+          "offset": 882,
+          "end": 908,
+          "schema": 1,
+          "literal": "moEndFaceSurfIdRep_c"
+        },
+        {
+          "offset": 1023,
+          "end": 1052,
+          "schema": 1,
+          "literal": "moFromSktEntSurfIdRep_c"
+        },
+        {
+          "offset": 1141,
+          "end": 1166,
+          "schema": 1,
+          "literal": "moFilletSurfIdRep_c"
+        },
+        {
+          "offset": 1346,
+          "end": 1379,
+          "schema": 1,
+          "literal": "moFromSktEnt3IntSurfIdRep_c"
+        },
+        {
+          "offset": 6245,
+          "end": 6275,
+          "schema": 1,
+          "literal": "moEndFace3IntSurfIdRep_c"
+        },
+        {
+          "offset": 22381,
+          "end": 22407,
+          "schema": 1,
+          "literal": "moWzdHoleSurfIdRep_c"
+        }
+      ],
+      "startU32": 57,
+      "startU16At4": 0,
+      "firstStartAfterSix": false,
+      "trailerZeroByteCount": 8
+    },
+    {
+      "sha": "9cc04b03f157dca4173ca9ba912169c37e09160d2578d190a726605c17718ead",
+      "container": "modern",
+      "bytes": 39074,
+      "markers": [
+        {
+          "offset": 8,
+          "end": 30,
+          "schema": 1,
+          "literal": "FaceIdHolderBase"
+        },
+        {
+          "offset": 34,
+          "end": 59,
+          "schema": 1,
+          "literal": "moSimpleSurfIdRep_c"
+        },
+        {
+          "offset": 61,
+          "end": 73,
+          "schema": 1,
+          "literal": "moFR_c"
+        },
+        {
+          "offset": 73,
+          "end": 92,
+          "schema": 1,
+          "literal": "moExtObject_c"
+        },
+        {
+          "offset": 92,
+          "end": 115,
+          "schema": 1,
+          "literal": "moCStringHandle_c"
+        },
+        {
+          "offset": 700,
+          "end": 726,
+          "schema": 1,
+          "literal": "moEndFaceSurfIdRep_c"
+        },
+        {
+          "offset": 841,
+          "end": 870,
+          "schema": 1,
+          "literal": "moFromSktEntSurfIdRep_c"
+        },
+        {
+          "offset": 1893,
+          "end": 1926,
+          "schema": 1,
+          "literal": "moFromSktEnt3IntSurfIdRep_c"
+        },
+        {
+          "offset": 5680,
+          "end": 5710,
+          "schema": 1,
+          "literal": "moEndFace3IntSurfIdRep_c"
+        },
+        {
+          "offset": 25482,
+          "end": 25508,
+          "schema": 1,
+          "literal": "moWzdHoleSurfIdRep_c"
+        }
+      ],
+      "startU32": 32,
+      "startU16At4": 0,
+      "firstStartAfterSix": false,
+      "trailerZeroByteCount": 8
+    },
+    {
+      "sha": "db8a97e2e698bc6aa0e45eb2bf247019c0d10d18ca9751f9de789848e21ab502",
+      "container": "modern",
+      "bytes": 30982,
+      "markers": [
+        {
+          "offset": 8,
+          "end": 30,
+          "schema": 1,
+          "literal": "FaceIdHolderBase"
+        },
+        {
+          "offset": 34,
+          "end": 59,
+          "schema": 1,
+          "literal": "moSimpleSurfIdRep_c"
+        },
+        {
+          "offset": 61,
+          "end": 73,
+          "schema": 1,
+          "literal": "moFR_c"
+        },
+        {
+          "offset": 73,
+          "end": 92,
+          "schema": 1,
+          "literal": "moExtObject_c"
+        },
+        {
+          "offset": 92,
+          "end": 115,
+          "schema": 1,
+          "literal": "moCStringHandle_c"
+        },
+        {
+          "offset": 1516,
+          "end": 1541,
+          "schema": 1,
+          "literal": "moFilletSurfIdRep_c"
+        },
+        {
+          "offset": 13642,
+          "end": 13671,
+          "schema": 1,
+          "literal": "moFromSktEntSurfIdRep_c"
+        }
+      ],
+      "startU32": 26,
+      "startU16At4": 0,
+      "firstStartAfterSix": false,
+      "trailerZeroByteCount": 8
+    }
+  ]
+}

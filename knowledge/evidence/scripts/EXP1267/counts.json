@@ -1,0 +1,43 @@
+{
+  "affectedStreams": 52,
+  "byLabel": {
+    "mbLinkData.classDeclaration": 670,
+    "mbLinkData.classReference": 8616,
+    "mbLinkData.externalFlagsAndWordsUnknown": 9569,
+    "mbLinkData.externalFollowingWordsUnknown": 16404,
+    "mbLinkData.externalInlineWordsUnknown": 24606,
+    "mbLinkData.featureStoredSecondUnknown": 5456,
+    "mbLinkData.holderSlotCount": 920,
+    "mbLinkData.linkedCStringPayloadUnknown": 19398,
+    "mbLinkData.nullObjectTag": 3316,
+    "mbLinkData.objectReference": 5446,
+    "mbLinkData.pairCount": 208,
+    "mbLinkData.pairKeyUnknown": 460,
+    "mbLinkData.referencedFeatureId": 5456,
+    "mbLinkData.signedSelectorWords": 8572,
+    "mbLinkData.unicodeCStringHeader": 21916
+  },
+  "conflicts": {},
+  "deltaSHA256": "74f09edfd3e3b7aa335a5a62cb343d771ca9d782b4e7aa9c3dd915a26bb377fa",
+  "expandedExplicitUnknown": 179266,
+  "explicitUnknownChange": 75893,
+  "extractedExplicitUnknown": 16619513,
+  "newExtractedBytes": 131013,
+  "refinedByLabel": {},
+  "refinedExtractedBytes": 0,
+  "remainingBytes": {
+    "expanded": 13994,
+    "extracted": 7371775
+  },
+  "remainingCAMStream": 332068,
+  "remainingCMgr": 554629,
+  "remainingCnfgObjs": 37907,
+  "remainingConfigN": 938941,
+  "remainingDefinition": 163100,
+  "remainingDownstreamIdData": 0,
+  "remainingMATERIALTREE": 0,
+  "remainingMBLinkData": 0,
+  "remainingOleItems": 0,
+  "remainingResolvedFeatures": 3949068,
+  "remainingVisualStates": 341728
+}

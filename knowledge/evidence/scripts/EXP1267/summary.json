@@ -1,0 +1,290 @@
+{
+  "original": {
+    "parts": 217,
+    "streams": 52,
+    "empty": 49,
+    "streamBytes": 131013,
+    "pairCountsByNameHit": {
+      "both": 0,
+      "onlyA": 0,
+      "onlyB": 115,
+      "neither": 0
+    },
+    "holders": 230,
+    "names": 1364,
+    "documents": 1367,
+    "boundedCStrings": 5479,
+    "nativeNames": {
+      "A": {
+        "nonNullSlots": 697,
+        "pairHits": 0,
+        "nameHits": 0,
+        "uniqueNativeFaceHits": 0
+      },
+      "B": {
+        "nonNullSlots": 667,
+        "pairHits": 667,
+        "nameHits": 667,
+        "uniqueNativeFaceHits": 655
+      }
+    },
+    "nativeControlShifts": {
+      "featureTimeAndSelector": {
+        "0": 667,
+        "2": 0,
+        "4": 0,
+        "-4": 0,
+        "-2": 0
+      },
+      "selectorOnly": {
+        "0": 667,
+        "2": 32,
+        "4": 0,
+        "-4": 0,
+        "-2": 0
+      }
+    },
+    "nonempty": [
+      {
+        "sha": "273a8d53e3c70b274bc65e507ad24ceea6e8ce22f0eefae5e99eb5dcaf737abc",
+        "saveCode": 15000,
+        "streamBytes": 60663,
+        "pairs": 57,
+        "holders": 114,
+        "newNamingObjects": 628,
+        "tailStart": 60604,
+        "tailBytes": 59,
+        "nativeNames": {
+          "A": {
+            "nonNullSlots": 319,
+            "pairHits": 0,
+            "nameHits": 0,
+            "uniqueNativeFaceHits": 0
+          },
+          "B": {
+            "nonNullSlots": 309,
+            "pairHits": 309,
+            "nameHits": 309,
+            "uniqueNativeFaceHits": 309
+          }
+        }
+      },
+      {
+        "sha": "9cc04b03f157dca4173ca9ba912169c37e09160d2578d190a726605c17718ead",
+        "saveCode": 15000,
+        "streamBytes": 39074,
+        "pairs": 32,
+        "holders": 64,
+        "newNamingObjects": 404,
+        "tailStart": 39015,
+        "tailBytes": 59,
+        "nativeNames": {
+          "A": {
+            "nonNullSlots": 206,
+            "pairHits": 0,
+            "nameHits": 0,
+            "uniqueNativeFaceHits": 0
+          },
+          "B": {
+            "nonNullSlots": 198,
+            "pairHits": 198,
+            "nameHits": 198,
+            "uniqueNativeFaceHits": 186
+          }
+        }
+      },
+      {
+        "sha": "db8a97e2e698bc6aa0e45eb2bf247019c0d10d18ca9751f9de789848e21ab502",
+        "saveCode": 15000,
+        "streamBytes": 30982,
+        "pairs": 26,
+        "holders": 52,
+        "newNamingObjects": 332,
+        "tailStart": 30923,
+        "tailBytes": 59,
+        "nativeNames": {
+          "A": {
+            "nonNullSlots": 172,
+            "pairHits": 0,
+            "nameHits": 0,
+            "uniqueNativeFaceHits": 0
+          },
+          "B": {
+            "nonNullSlots": 160,
+            "pairHits": 160,
+            "nameHits": 160,
+            "uniqueNativeFaceHits": 160
+          }
+        }
+      }
+    ]
+  },
+  "net": {
+    "parts": 1000,
+    "streams": 608,
+    "empty": 603,
+    "streamBytes": 254319,
+    "pairCountsByNameHit": {
+      "both": 0,
+      "onlyA": 0,
+      "onlyB": 263,
+      "neither": 14
+    },
+    "holders": 554,
+    "names": 3092,
+    "documents": 2135,
+    "boundedCStrings": 7417,
+    "nativeNames": {
+      "A": {
+        "nonNullSlots": 1599,
+        "pairHits": 0,
+        "nameHits": 0,
+        "uniqueNativeFaceHits": 0
+      },
+      "B": {
+        "nonNullSlots": 1493,
+        "pairHits": 1418,
+        "nameHits": 1392,
+        "uniqueNativeFaceHits": 1242
+      }
+    },
+    "nativeControlShifts": {
+      "featureTimeAndSelector": {
+        "0": 1392,
+        "2": 0,
+        "4": 0,
+        "-4": 0,
+        "-2": 0
+      },
+      "selectorOnly": {
+        "0": 1392,
+        "2": 121,
+        "4": 0,
+        "-4": 0,
+        "-2": 0
+      }
+    },
+    "nonempty": [
+      {
+        "sha": "35ec24fb6da777a74ef4868d024467b8dd5940d068a8e5953877b81f33430ec5",
+        "saveCode": 15000,
+        "streamBytes": 138095,
+        "pairs": 94,
+        "holders": 188,
+        "newNamingObjects": 990,
+        "tailStart": 137932,
+        "tailBytes": 163,
+        "nativeNames": {
+          "A": {
+            "nonNullSlots": 522,
+            "pairHits": 0,
+            "nameHits": 0,
+            "uniqueNativeFaceHits": 0
+          },
+          "B": {
+            "nonNullSlots": 468,
+            "pairHits": 468,
+            "nameHits": 468,
+            "uniqueNativeFaceHits": 448
+          }
+        }
+      },
+      {
+        "sha": "a370584ae2fb2158178f42d42835e739e8d879e06b31324cc9cd89482d9f3271",
+        "saveCode": 12000,
+        "streamBytes": 22548,
+        "pairs": 91,
+        "holders": 182,
+        "newNamingObjects": 964,
+        "tailStart": 22470,
+        "tailBytes": 78,
+        "nativeNames": {
+          "A": {
+            "nonNullSlots": 501,
+            "pairHits": 0,
+            "nameHits": 0,
+            "uniqueNativeFaceHits": 0
+          },
+          "B": {
+            "nonNullSlots": 463,
+            "pairHits": 463,
+            "nameHits": 447,
+            "uniqueNativeFaceHits": 317
+          }
+        }
+      },
+      {
+        "sha": "b26f59193781050884491f671c2a32326c67df010130040a88e001fc603e9c44",
+        "saveCode": 11000,
+        "streamBytes": 12080,
+        "pairs": 13,
+        "holders": 26,
+        "newNamingObjects": 150,
+        "tailStart": 12026,
+        "tailBytes": 54,
+        "nativeNames": {
+          "A": {
+            "nonNullSlots": 75,
+            "pairHits": 0,
+            "nameHits": 0,
+            "uniqueNativeFaceHits": 0
+          },
+          "B": {
+            "nonNullSlots": 75,
+            "pairHits": 0,
+            "nameHits": 0,
+            "uniqueNativeFaceHits": 0
+          }
+        }
+      },
+      {
+        "sha": "b4fe0065f913a5f8937c0f076fdc4cbc402cc76980d3efd6f3c8788a307595af",
+        "saveCode": 11000,
+        "streamBytes": 4908,
+        "pairs": 8,
+        "holders": 16,
+        "newNamingObjects": 58,
+        "tailStart": 4854,
+        "tailBytes": 54,
+        "nativeNames": {
+          "A": {
+            "nonNullSlots": 36,
+            "pairHits": 0,
+            "nameHits": 0,
+            "uniqueNativeFaceHits": 0
+          },
+          "B": {
+            "nonNullSlots": 22,
+            "pairHits": 22,
+            "nameHits": 12,
+            "uniqueNativeFaceHits": 12
+          }
+        }
+      },
+      {
+        "sha": "ce40ca51844a7625f8c826a432439e2feccc39a59abaa1cb04a7a30e072249bf",
+        "saveCode": 10000,
+        "streamBytes": 73070,
+        "pairs": 71,
+        "holders": 142,
+        "newNamingObjects": 930,
+        "tailStart": 73016,
+        "tailBytes": 54,
+        "nativeNames": {
+          "A": {
+            "nonNullSlots": 465,
+            "pairHits": 0,
+            "nameHits": 0,
+            "uniqueNativeFaceHits": 0
+          },
+          "B": {
+            "nonNullSlots": 465,
+            "pairHits": 465,
+            "nameHits": 465,
+            "uniqueNativeFaceHits": 465
+          }
+        }
+      }
+    ]
+  }
+}
