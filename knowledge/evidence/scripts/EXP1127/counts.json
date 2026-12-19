@@ -1,0 +1,67 @@
+{
+  "affectedStreams": 254,
+  "byLabel": {
+    "style.boundedTemplateVariantUnknown": 396237
+  },
+  "byStream": {
+    "Config-N": 396237
+  },
+  "comparedBytesBeforeAtlas": 788419,
+  "conflicts": {
+    "1127": {
+      "dimensionStyleTail.betweenWordUnknown": 3468,
+      "dimensionStyleTail.firstF64Unknown": 13872,
+      "dimensionStyleTail.minusOneSentinel": 1734,
+      "dimensionStyleTail.rowWordUnknown": 6936,
+      "dimensionStyleTail.secondF64Unknown": 13872,
+      "dimensionStyleTail.tailCString": 6936,
+      "dimensionStyleTail.tailSmallWordGroupUnknown": 13872,
+      "dimensionStyleTail.tailValuesUnknown": 13872,
+      "dimensionStyleTail.tailWordGroupUnknown": 13872,
+      "dimensionStyleTail.terminalFieldsUnknown": 8670,
+      "dimensionStyleTail.terminalZeroU16": 1734,
+      "longStyle.beforeFollowingFontUnknown": 4368,
+      "longStyle.betweenScalarsUnknown": 9744,
+      "longStyle.firstHead": 1428,
+      "longStyle.fontRelativeScalarConstant": 2688,
+      "longStyle.laterMiddleUnknown": 27144,
+      "longStyle.laterNegativeF64Unknown": 5376,
+      "longStyle.laterPositiveF64Unknown": 5376,
+      "longStyle.laterScalarF64Unknown": 672,
+      "longStyle.modeWordUnknown": 9072,
+      "longStyle.negativeF64Unknown": 4032,
+      "longStyle.positiveF64Unknown": 4032,
+      "longStyle.repeatOfScalar98": 672,
+      "longStyle.scalarF64Unknown": 7392,
+      "longStyle.secondHead": 1428,
+      "style.line": 58196,
+      "style.null": 1734,
+      "style.unit": 148784,
+      "style.unitTag": 1206
+    }
+  },
+  "deltaSHA256": "c784c15b758e321d039903f1a423465d6f7233043226abb8ad39a194a5271c53",
+  "expandedExplicitUnknown": 179266,
+  "extractedExplicitUnknown": 14115523,
+  "newExtractedBytes": 396237,
+  "refinedByLabel": {},
+  "refinedExtractedBytes": 0,
+  "remainingBytes": {
+    "expanded": 13994,
+    "extracted": 10711384
+  },
+  "remainingCAMStream": 477508,
+  "remainingCMgr": 595513,
+  "remainingCnfgObjs": 37907,
+  "remainingConfigN": 1686632,
+  "remainingDisplayLists": 763357,
+  "remainingDownstreamIdData": 0,
+  "remainingExpanded": {
+    "DisplayLists__ZLB": 5338,
+    "DisplayLists__Zip": 410,
+    "VisualStates__ZLB": 8246
+  },
+  "remainingOleItems": 0,
+  "remainingResolvedFeatures": 5727901,
+  "remainingVisualStates": 641423
+}
