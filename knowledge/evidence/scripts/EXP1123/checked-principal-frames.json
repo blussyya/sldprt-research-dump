@@ -1,0 +1,76 @@
+{
+ "counts": {
+  "appearanceRows": 309,
+  "identity": 55,
+  "noUniqueCore": 251,
+  "rotated": 3
+ },
+ "rows": [
+  {
+   "at": 996,
+   "code": 15000,
+   "config": 0,
+   "determinantError": 2.220446049250313e-16,
+   "end": 1244,
+   "exactCopy": false,
+   "file": "10459a5680f95cb44ada97e1d215d92cd6741bb3464a17eab490975c313a14a1",
+   "identityRelative": 7.568134662911677e-09,
+   "order": 0,
+   "orthogonalError": 4.440892098500626e-16,
+   "rotatedRelative": 7.996388443789337e-16,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "signControlRelative": 1.5136269319134715e-08,
+   "stream": 2,
+   "transposedRelative": 1.5136269329167668e-08
+  },
+  {
+   "at": 1060,
+   "code": 16000,
+   "config": 0,
+   "determinantError": 2.220446049250313e-16,
+   "end": 1308,
+   "exactCopy": false,
+   "file": "0376487174fb6de90bc45d284800ecb425a989f5621f84fcff42ad8c406f87f9",
+   "identityRelative": 0.31629762571763187,
+   "order": 0,
+   "orthogonalError": 2.220446049250313e-16,
+   "rotatedRelative": 2.80154555662796e-15,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "signControlRelative": 0.19979321972971417,
+   "stream": 2,
+   "transposedRelative": 0.0932957573752616
+  },
+  {
+   "at": 1060,
+   "code": 16000,
+   "config": 0,
+   "determinantError": 0.0,
+   "end": 1308,
+   "exactCopy": false,
+   "file": "ef1d5cfe93f333f4a4cf27d8c2526510cff084bdcab4ba5cba8845ed69d63636",
+   "identityRelative": 0.22678496384528488,
+   "order": 0,
+   "orthogonalError": 1.1102230246251565e-16,
+   "rotatedRelative": 3.1898542229869958e-15,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "signControlRelative": 0.42249084080775284,
+   "stream": 2,
+   "transposedRelative": 0.41170229375317613
+  }
+ ]
+}
