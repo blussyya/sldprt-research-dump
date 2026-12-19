@@ -1,0 +1,50 @@
+{
+ "copiedScalarTypes": {
+  "Keywords:diameter": 3,
+  "Keywords:radius": 3,
+  "Keywords:unmarked": 96,
+  "PMI:Linear": 4,
+  "rows": 104
+ },
+ "counts": {
+  "acceptedWithNontrivialValue": 3206,
+  "active": 5031,
+  "records": 5070,
+  "skipped": 0
+ },
+ "selectorTypes": {
+  "0": {
+   "Keywords:diameter": 209,
+   "Keywords:radius": 38,
+   "Keywords:unmarked": 560,
+   "PMI:Diameter": 6,
+   "PMI:Linear": 31,
+   "PMI:Radial": 2,
+   "rows": 816
+  },
+  "1": {
+   "Keywords:diameter": 792,
+   "Keywords:radius": 79,
+   "Keywords:unmarked": 1228,
+   "PMI:Diameter": 18,
+   "PMI:Linear": 56,
+   "PMI:Radial": 9,
+   "rows": 2117
+  },
+  "12": {
+   "Keywords:unmarked": 8,
+   "PMI:Linear": 3,
+   "rows": 8
+  },
+  "5": {
+   "Keywords:unmarked": 1,
+   "rows": 1
+  },
+  "7": {
+   "Keywords:diameter": 243,
+   "Keywords:radius": 3,
+   "Keywords:unmarked": 18,
+   "rows": 264
+  }
+ }
+}
