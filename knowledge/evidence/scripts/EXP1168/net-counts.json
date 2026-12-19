@@ -1,0 +1,27 @@
+{
+ "counts": {
+  "accepted": 3,
+  "boundedPairs": 3,
+  "sameTagAsEarlierTopology": 3,
+  "shiftedEndSentinel-2": 0,
+  "shiftedEndSentinel-4": 0,
+  "shiftedEndSentinel2": 0,
+  "shiftedEndSentinel4": 0,
+  "shiftedInnerPrefix-2": 0,
+  "shiftedInnerPrefix-4": 0,
+  "shiftedInnerPrefix2": 0,
+  "shiftedInnerPrefix4": 0,
+  "zeroSuffixBeforeTag": 3
+ },
+ "suffixByCode": {
+  "11000": {
+   "27": 3
+  }
+ },
+ "widths": {
+  "110": {
+   "accepted": 3,
+   "boundedPairs": 3
+  }
+ }
+}

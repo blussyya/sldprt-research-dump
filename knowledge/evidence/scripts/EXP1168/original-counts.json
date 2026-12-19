@@ -1,0 +1,82 @@
+{
+ "counts": {
+  "accepted": 1957,
+  "boundedPairs": 1981,
+  "sameTagAsEarlierTopology": 1957,
+  "shiftedEndSentinel-2": 0,
+  "shiftedEndSentinel-4": 0,
+  "shiftedEndSentinel2": 0,
+  "shiftedEndSentinel4": 0,
+  "shiftedInnerPrefix-2": 0,
+  "shiftedInnerPrefix-4": 0,
+  "shiftedInnerPrefix2": 0,
+  "shiftedInnerPrefix4": 0,
+  "zeroSuffixBeforeTag": 1052
+ },
+ "suffixByCode": {
+  "11000": {
+   "26": 106,
+   "27": 35
+  },
+  "12000": {
+   "35": 1
+  },
+  "15000": {
+   "38": 19
+  },
+  "16000": {
+   "39": 891
+  },
+  "17000": {
+   "43": 905
+  }
+ },
+ "widths": {
+  "82": {
+   "boundedPairs": 13
+  },
+  "86": {
+   "boundedPairs": 2
+  },
+  "90": {
+   "boundedPairs": 2
+  },
+  "102": {
+   "boundedPairs": 1
+  },
+  "110": {
+   "accepted": 35,
+   "boundedPairs": 35
+  },
+  "126": {
+   "accepted": 1,
+   "boundedPairs": 1
+  },
+  "127": {
+   "accepted": 106,
+   "boundedPairs": 106
+  },
+  "130": {
+   "accepted": 891,
+   "boundedPairs": 891
+  },
+  "134": {
+   "accepted": 903,
+   "boundedPairs": 903
+  },
+  "142": {
+   "accepted": 2,
+   "boundedPairs": 2
+  },
+  "147": {
+   "accepted": 19,
+   "boundedPairs": 19
+  },
+  "150": {
+   "boundedPairs": 5
+  },
+  "170": {
+   "boundedPairs": 1
+  }
+ }
+}
