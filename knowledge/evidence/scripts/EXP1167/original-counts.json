@@ -1,0 +1,66 @@
+{
+ "byFamily": {
+  "CMgr": {
+   "anyShiftAtExactWord": 0,
+   "assigned": 36,
+   "bodyStateAvailable": 1896,
+   "bounded": 1896,
+   "exactWord": 36,
+   "oneNativeFace": 30,
+   "owningEvidence": 36,
+   "shiftOnly": 0
+  },
+  "Config-N": {
+   "anyShiftAtExactWord": 0,
+   "assigned": 13,
+   "bodyStateAvailable": 7547,
+   "bounded": 7547,
+   "exactWord": 13,
+   "oneNativeFace": 10,
+   "owningEvidence": 13,
+   "shiftOnly": 0
+  },
+  "VisualStates": {
+   "anyShiftAtExactWord": 0,
+   "assigned": 122,
+   "bodyStateAvailable": 10587,
+   "bounded": 10587,
+   "exactWord": 122,
+   "oneNativeFace": 102,
+   "owningEvidence": 129,
+   "shiftOnly": 0
+  }
+ },
+ "failures": {
+  "CMgr": {
+   "noOwnerAndStamp": 1860
+  },
+  "Config-N": {
+   "noOwnerAndStamp": 7534
+  },
+  "VisualStates": {
+   "noCompleteOneWordName": 7,
+   "noOwnerAndStamp": 10458
+  }
+ },
+ "filesWithAssignments": {
+  "CMgr": 4,
+  "Config-N": 2,
+  "VisualStates": 7
+ },
+ "types": {
+  "CMgr": {
+   "72": 24,
+   "74": 12
+  },
+  "Config-N": {
+   "72": 5,
+   "74": 8
+  },
+  "VisualStates": {
+   "72": 85,
+   "74": 32,
+   "77": 5
+  }
+ }
+}

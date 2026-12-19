@@ -1,0 +1,54 @@
+{
+ "byFamily": {
+  "CMgr": {
+   "anyShiftAtExactWord": 0,
+   "assigned": 41,
+   "bodyStateAvailable": 41,
+   "bounded": 41,
+   "exactWord": 41,
+   "oneNativeFace": 27,
+   "owningEvidence": 41,
+   "shiftOnly": 0
+  },
+  "Config-N": {
+   "anyShiftAtExactWord": 0,
+   "assigned": 3519,
+   "bodyStateAvailable": 3519,
+   "bounded": 3519,
+   "exactWord": 3519,
+   "oneNativeFace": 1574,
+   "owningEvidence": 3519,
+   "shiftOnly": 0
+  },
+  "VisualStates": {
+   "anyShiftAtExactWord": 0,
+   "assigned": 154,
+   "bodyStateAvailable": 154,
+   "bounded": 154,
+   "exactWord": 154,
+   "oneNativeFace": 101,
+   "owningEvidence": 154,
+   "shiftOnly": 0
+  }
+ },
+ "failures": {},
+ "filesWithAssignments": {
+  "CMgr": 10,
+  "Config-N": 102,
+  "VisualStates": 18
+ },
+ "types": {
+  "CMgr": {
+   "72": 6,
+   "74": 35
+  },
+  "Config-N": {
+   "72": 39,
+   "74": 3480
+  },
+  "VisualStates": {
+   "72": 51,
+   "74": 103
+  }
+ }
+}
