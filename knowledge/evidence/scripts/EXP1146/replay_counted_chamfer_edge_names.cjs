@@ -1,7 +1,8 @@
 'use strict';
 
 const fs=require('node:fs'),p=require('node:path'),z=require('node:zlib'),{createHash}=require('node:crypto');
-const [root,maps,reader,scripts,names]=process.argv.slice(2).map(x=>p.resolve(x));
+const [root,maps,reader,scripts,names]=process.argv.slice(2,7).map(x=>p.resolve(x));
+const wide=process.argv.includes('--wide-suffixes');
 const P=require(reader+'/src/parasolid/partition'),XT=require(reader+'/src/parasolid/xt');
 const {build}=require(reader+'/src/brep/native');
 const {delta}=require(scripts+'/EXP659/delta_with_forks.cjs');
@@ -25,7 +26,7 @@ function attributes(nodes){
    if(!shell?.values?.body)continue;
    const name=f.values.node_id??f.index,key=shell.values.body+':'+name;
    if(!labels.has(key))labels.set(key,[]);
-   labels.get(key).push([w[1],w[2]>>>0,w[4]]);
+   labels.get(key).push(wide?[w[1],w[2]>>>0,w[4],w[5],w[6],w[0]]:[w[1],w[2]>>>0,w[4]]);
   }else if(k==='ATOM_ID_2001'||k==='LAST_BODY_MODIFYING_FEATURE_ID'){
    const v=n.values.fields.flatMap(i=>N.get(i)?.type===82?Array.from(N.get(i).values.values):[]);
    if(v.length===1)(k==='ATOM_ID_2001'?atom:last).set(n.values.owner,v[0]);
@@ -50,12 +51,14 @@ function candidates(model,meta,body){
   const p=faces.find(x=>x[1]===true),n=faces.find(x=>x[1]===false);
   if(p&&n)eligible.push({id,plus:p[0],minus:n[0],walls:[p[2],n[2]],ends:e.v,curve:curve(e.curve)?.type});
  }
- const has=(f,v)=>meta.labels.get(body+':'+f)?.some(x=>x.every((n,j)=>n===v[j]))??false;
+ const words=(f,v)=>(meta.labels.get(body+':'+f)??[]).filter(x=>v.every((n,j)=>n===x[j]));
+ const has=(f,v)=>words(f,v).length>0;
  const at=(j,v)=>[...(ends.get(j)??[])].some(f=>has(f,v));
- return {eligible,has,at};
+ const atWords=(j,v)=>[...(ends.get(j)??[])].flatMap(f=>words(f,v));
+ return {eligible,has,at,words,atWords};
 }
 function choose(Q,A,body,E){
- const {eligible,has,at}=candidates(A,E,body),result=[];
+ const {eligible,has,at,words,atWords}=candidates(A,E,body),result=[];
  for(const r of Q.rows){
   const V=r.roleNames.map(x=>x.slice(1));
   const pair=W=>eligible.filter(e=>has(e.plus,W[0])&&has(e.minus,W[1]));
@@ -65,7 +68,22 @@ function choose(Q,A,body,E){
   const rev=ordered(first,[V[0],V[1],V[3],V[2]]);
   const biased=V.map(([a,b,c])=>[a,b,c+1]);
   const biasedPair=pair(biased),shift=ordered(biasedPair,biased);
-  result.push({at:r.at,finPair:first.map(e=>e.id),
+  const suffix=[];
+  if(wide&&matches.length===1){
+   const [e]=matches;
+   for(const t of r.extra){
+    const j=t.j,v=V[j];
+    const labels=(j===0?words(e.plus,v):j===1?words(e.minus,v):atWords(e.ends[j-2],v));
+    const pairs=[...new Map(labels.filter(q=>q[3]!==undefined&&q[4]!==undefined)
+      .map(q=>[q.slice(3,5).join(':'),q.slice(3,5)])).values()];
+    const types=[...new Set(labels.map(x=>x[5]))].sort((a,b)=>a-b);
+    const one=pairs.length===1;
+    const same=x=>one&&x.every((n,i)=>n===pairs[0][i]);
+    suffix.push({at:t.at,role:j,archive:t.archive,types,choices:pairs,exact:same(t.archive),
+      shifted:t.controls.map(same)});
+   }
+  }
+  result.push({at:r.at,...(wide?{suffix}:{}),finPair:first.map(e=>e.id),
                complete:matches.map(e=>({edge:e.id,curve:e.curve,walls:e.walls,fin:[e.plus,e.minus]})),
                swappedFins:flipped.map(e=>e.id),swappedEndpoints:rev.map(e=>e.id),
                shiftedKeys:shift.map(e=>e.id),shiftFirstTwo:biasedPair.map(e=>e.id)});
@@ -81,6 +99,17 @@ for(const rel of fs.readdirSync(root,{recursive:true}).sort()){
  const I=JSON.parse(z.gunzipSync(fs.readFileSync(p.join(maps,h+'.json.gz')))),S=P.streams(b,codec);
  for(const i of new Set(list.map(r=>r.stream))){
   const Q=list.filter(r=>r.stream===i),stem=I.streams.find(s=>s.id===i).name;
+  const buffer=Buffer.from(S[stem]);
+  if(wide)for(const q of Q)for(const r of q.rows){
+   const F=r.roleNames;
+   r.extra=[];
+   for(let j=0;j<F.length-1;j++){
+    const at=F[j][0];
+    if(F[j+1][0]-at!==28)continue;
+    const pair=(d)=>[buffer.readInt32LE(at+20+d),buffer.readInt32LE(at+24+d)];
+    r.extra.push({at,j,archive:pair(0),controls:[-4,-2,2,4].map(pair)});
+   }
+  }
   const raw=S[stem.replace(/-ResolvedFeatures$/,'-Partition')]??S[stem.replace(/Config-0-ResolvedFeatures$/,'Partition')];
   if(!raw){for(const q of Q)q.sections.push('no partition');continue;}
   const sections=P.sections(raw,0,codec).out;
