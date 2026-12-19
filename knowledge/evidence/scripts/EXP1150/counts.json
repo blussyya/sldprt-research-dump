@@ -1,0 +1,74 @@
+{
+ "affectedStreams": 150,
+ "byLabel": {
+  "inlineFaceName.configurationTailUnknown": 1788,
+  "inlineFaceName.documentHeaderFlagAndZero": 201,
+  "inlineFaceName.documentHeaderWordUnknown": 268,
+  "inlineFaceName.inlineDocumentShortTag": 134,
+  "inlineFaceName.literalFaceClass": 3949,
+  "inlineFaceName.literalFeatureLink": 1800,
+  "inlineFaceName.longDocumentTailZeroWord": 60,
+  "inlineFaceName.middleFieldsUnknown": 1139,
+  "inlineFaceName.namedFeatureOwner": 596,
+  "inlineFaceName.nativeIntegerWord5": 596,
+  "inlineFaceName.nativeIntegerWord6": 524,
+  "inlineFaceName.nativeNameStamp": 596,
+  "inlineFaceName.nullContext": 172,
+  "inlineFaceName.otherDocumentString": 168,
+  "inlineFaceName.savedConfigurationString": 1284,
+  "inlineFaceName.stringObjectReference": 268
+ },
+ "byStream": {
+  "Config-N-ResolvedFeatures": 13543
+ },
+ "conflicts": {
+  "1150": {
+   "externalDocument.classDeclaration": 1577,
+   "externalDocument.configurationString": 1434,
+   "externalDocument.featuresXmlCreationTime": 332,
+   "externalDocument.handleString1": 6514,
+   "externalDocument.handleString2": 1630,
+   "externalDocument.handleTag1": 1909,
+   "externalDocument.handleTag2": 166,
+   "externalDocument.headerFlag": 83,
+   "externalDocument.inlineString": 944,
+   "externalDocument.precedingFieldsUnknown": 1462,
+   "nsriRow.beforeNameFieldsUnknown": 18,
+   "nsriRow.configurationName": 18,
+   "nsriRow.featureId": 4,
+   "nsriRow.ordinal": 4,
+   "nsriRow.threeEmptyStrings": 12,
+   "nsriRow.zeroFieldsUnknown": 12,
+   "surfaceNaming.contextNull": 128
+  }
+ },
+ "deltaSHA256": "6f5808d05fe0d0cdf96edc6e6a70df6f43aefedfec274cc3fbad5aeaa2fb0b0a",
+ "expandedExplicitUnknown": 179266,
+ "extractedExplicitUnknown": 14112511,
+ "newExtractedBytes": 13543,
+ "refinedByLabel": {
+  "inlineFaceName.documentHeaderFlagAndZero": 166,
+  "inlineFaceName.longDocumentTailZeroWord": 4,
+  "inlineFaceName.nativeNameStamp": 4
+ },
+ "refinedExtractedBytes": 174,
+ "remainingBytes": {
+  "expanded": 13994,
+  "extracted": 10694631
+ },
+ "remainingCAMStream": 477508,
+ "remainingCMgr": 595513,
+ "remainingCnfgObjs": 37907,
+ "remainingConfigN": 1686632,
+ "remainingDisplayLists": 763357,
+ "remainingDownstreamIdData": 0,
+ "remainingExpanded": {
+  "DisplayLists__ZLB": 5338,
+  "DisplayLists__Zip": 410,
+  "VisualStates__ZLB": 8246
+ },
+ "remainingOleItems": 0,
+ "remainingResolvedFeatures": 5711148,
+ "remainingVisualStates": 641423,
+ "verifiedInlineRecords": 150
+}
