@@ -1,0 +1,882 @@
+{
+  "coneBandCheck": {
+    "counts": {
+      "excludedUnbounded": 48,
+      "faces": 46,
+      "over": 12,
+      "same": 28,
+      "under": 6
+    },
+    "parts": 26,
+    "rows": [
+      {
+        "body": 2,
+        "code": 5000,
+        "diagonalMetres": 0.03262284475639732,
+        "face": 203,
+        "file": "f802d6764049daaad0c3032d3359ba7d2dc5732424bb49be08afb119ffa27005",
+        "observed": 26,
+        "predicted": 44,
+        "radiusMetres": 0.008
+      },
+      {
+        "body": 2,
+        "code": 5000,
+        "diagonalMetres": 0.03262284475639732,
+        "face": 216,
+        "file": "f802d6764049daaad0c3032d3359ba7d2dc5732424bb49be08afb119ffa27005",
+        "observed": 26,
+        "predicted": 44,
+        "radiusMetres": 0.008
+      },
+      {
+        "body": 2,
+        "code": 9000,
+        "diagonalMetres": 0.061644140029689765,
+        "face": 199,
+        "file": "f4e7596d0caea0e432e015e750e6be06778a5cd22d38fcb879cfd38bc8c7f09e",
+        "observed": 26,
+        "predicted": 26,
+        "radiusMetres": 0.0050000000000000105
+      },
+      {
+        "body": 2,
+        "code": 9000,
+        "diagonalMetres": 0.061644140029689765,
+        "face": 212,
+        "file": "f4e7596d0caea0e432e015e750e6be06778a5cd22d38fcb879cfd38bc8c7f09e",
+        "observed": 26,
+        "predicted": 26,
+        "radiusMetres": 0.0050000000000000105
+      },
+      {
+        "body": 2,
+        "code": 5000,
+        "diagonalMetres": 0.043874821936960476,
+        "face": 307,
+        "file": "9b823189113785f85829d7c7f250298745a68f0249d0647ca7f40bb093f811d0",
+        "observed": 31,
+        "predicted": 31,
+        "radiusMetres": 0.005143373
+      },
+      {
+        "body": 2,
+        "code": 11000,
+        "diagonalMetres": 0.02286919325205854,
+        "face": 459,
+        "file": "6c2a5c6da223daadd6f0faaca5feacc21c68263435550c01c1e0249ac68d20b4",
+        "observed": 30,
+        "predicted": 30,
+        "radiusMetres": 0.0025
+      },
+      {
+        "body": 6,
+        "code": 12000,
+        "diagonalMetres": 0.05988321968631947,
+        "face": 223,
+        "file": "200baff9907af29eb49a3f9443113c3d65a83b98760f48c5ec1f78b6f1dba164",
+        "observed": 26,
+        "predicted": 26,
+        "radiusMetres": 0.005
+      },
+      {
+        "body": 6,
+        "code": 12000,
+        "diagonalMetres": 0.05988321968631947,
+        "face": 210,
+        "file": "200baff9907af29eb49a3f9443113c3d65a83b98760f48c5ec1f78b6f1dba164",
+        "observed": 32,
+        "predicted": 32,
+        "radiusMetres": 0.0075
+      },
+      {
+        "body": 2,
+        "code": 13000,
+        "diagonalMetres": 0.2917070448240837,
+        "face": 1922,
+        "file": "4986c76513cafea6dd1c845331d559e9130f77ef5977ca49a182c4771328adf3",
+        "observed": 31,
+        "predicted": 31,
+        "radiusMetres": 0.03550000000000003
+      },
+      {
+        "body": 2,
+        "code": 9000,
+        "diagonalMetres": 0.19277966697761464,
+        "face": 167,
+        "file": "6af4c946b9ac3c4225c55e29d351e5035971724574b44785b239ad6692c53c61",
+        "observed": 52,
+        "predicted": 52,
+        "radiusMetres": 0.065
+      },
+      {
+        "body": 2,
+        "code": 9000,
+        "diagonalMetres": 0.19277966697761464,
+        "face": 193,
+        "file": "6af4c946b9ac3c4225c55e29d351e5035971724574b44785b239ad6692c53c61",
+        "observed": 52,
+        "predicted": 52,
+        "radiusMetres": 0.065
+      },
+      {
+        "body": 2,
+        "code": 9000,
+        "diagonalMetres": 0.028309715646752793,
+        "face": 138,
+        "file": "6c54cc45ac29ca494e6197a1125462394646ed6b63361daa133f8710e3f4ae18",
+        "observed": 54,
+        "predicted": 53,
+        "radiusMetres": 0.01
+      },
+      {
+        "body": 2,
+        "code": 9000,
+        "diagonalMetres": 0.028309715646752793,
+        "face": 151,
+        "file": "6c54cc45ac29ca494e6197a1125462394646ed6b63361daa133f8710e3f4ae18",
+        "observed": 54,
+        "predicted": 53,
+        "radiusMetres": 0.01
+      },
+      {
+        "body": 2,
+        "code": 11000,
+        "diagonalMetres": 0.05640257086339239,
+        "face": 266,
+        "file": "bc665d1e7996f1264b7807b7b78f3b9ef36d5fdfe373eea503df0dcdf39da453",
+        "observed": 29,
+        "predicted": 29,
+        "radiusMetres": 0.006
+      },
+      {
+        "body": 2,
+        "code": 11000,
+        "diagonalMetres": 0.0714142842854285,
+        "face": 166,
+        "file": "071414e12e8239b602cd85b1429b58c8337b2a0180b7f2ef5e7c841faf9e5bf0",
+        "observed": 30,
+        "predicted": 53,
+        "radiusMetres": 0.025
+      },
+      {
+        "body": 2,
+        "code": 11000,
+        "diagonalMetres": 0.0714142842854285,
+        "face": 179,
+        "file": "071414e12e8239b602cd85b1429b58c8337b2a0180b7f2ef5e7c841faf9e5bf0",
+        "observed": 30,
+        "predicted": 53,
+        "radiusMetres": 0.025
+      },
+      {
+        "body": 2,
+        "code": 11000,
+        "diagonalMetres": 0.07356629663099809,
+        "face": 118,
+        "file": "61090133d54ec423bd1bd77bfab0d94f59ff1d0d98a9f3ca5e4dd45c2b907bae",
+        "observed": 30,
+        "predicted": 30,
+        "radiusMetres": 0.008
+      },
+      {
+        "body": 2,
+        "code": 11000,
+        "diagonalMetres": 0.07356629663099809,
+        "face": 105,
+        "file": "61090133d54ec423bd1bd77bfab0d94f59ff1d0d98a9f3ca5e4dd45c2b907bae",
+        "observed": 30,
+        "predicted": 30,
+        "radiusMetres": 0.008
+      },
+      {
+        "body": 2,
+        "code": 11000,
+        "diagonalMetres": 0.04834252786108728,
+        "face": 148,
+        "file": "f019a7c8bea497adb4e1171c79b81c63f9c9757df720f344f259c62e8c46002a",
+        "observed": 26,
+        "predicted": 26,
+        "radiusMetres": 0.004
+      },
+      {
+        "body": 2,
+        "code": 7000,
+        "diagonalMetres": 0.05478211386940084,
+        "face": 276,
+        "file": "eaea73be3ce48334b1add7735696615b7656ce3e1d5d4b6d68d9e2642402487d",
+        "observed": 27,
+        "predicted": 26,
+        "radiusMetres": 0.0047
+      },
+      {
+        "body": 2,
+        "code": 7000,
+        "diagonalMetres": 0.05478211386940084,
+        "face": 246,
+        "file": "eaea73be3ce48334b1add7735696615b7656ce3e1d5d4b6d68d9e2642402487d",
+        "observed": 27,
+        "predicted": 27,
+        "radiusMetres": 0.004900000000000001
+      },
+      {
+        "body": 2,
+        "code": 7000,
+        "diagonalMetres": 0.05478211386940084,
+        "face": 216,
+        "file": "eaea73be3ce48334b1add7735696615b7656ce3e1d5d4b6d68d9e2642402487d",
+        "observed": 27,
+        "predicted": 26,
+        "radiusMetres": 0.0047
+      },
+      {
+        "body": 2,
+        "code": 11000,
+        "diagonalMetres": 0.031176914536239792,
+        "face": 162,
+        "file": "fcc559b2a1f0124f7a156d3f6dfc53d6c11acfc1c7679c11dadb70241880a4d8",
+        "observed": 28,
+        "predicted": 28,
+        "radiusMetres": 0.003
+      },
+      {
+        "body": 2,
+        "code": 11000,
+        "diagonalMetres": 0.031176914536239792,
+        "face": 175,
+        "file": "fcc559b2a1f0124f7a156d3f6dfc53d6c11acfc1c7679c11dadb70241880a4d8",
+        "observed": 28,
+        "predicted": 28,
+        "radiusMetres": 0.003
+      },
+      {
+        "body": 2,
+        "code": 6000,
+        "diagonalMetres": 0.09437690395430443,
+        "face": 1413,
+        "file": "88b985183c0db2c57c5beead97d29166eea206a3b51e5610cda48e8231371ba4",
+        "observed": 25,
+        "predicted": 25,
+        "radiusMetres": 0.0069999999999998865
+      },
+      {
+        "body": 2,
+        "code": 8000,
+        "diagonalMetres": 0.04579301256742124,
+        "face": 238,
+        "file": "131a1d6e3f42768cc764e83d327a32ff86028c82b40ca1bf1b85cd3cb6653eec",
+        "observed": 28,
+        "predicted": 50,
+        "radiusMetres": 0.014
+      },
+      {
+        "body": 2,
+        "code": 8000,
+        "diagonalMetres": 0.04579301256742124,
+        "face": 264,
+        "file": "131a1d6e3f42768cc764e83d327a32ff86028c82b40ca1bf1b85cd3cb6653eec",
+        "observed": 28,
+        "predicted": 50,
+        "radiusMetres": 0.014
+      },
+      {
+        "body": 2,
+        "code": 12000,
+        "diagonalMetres": 0.09052071586106684,
+        "face": 224,
+        "file": "d3c757cca1dea95ac6101f4c7ea53cda888c76d64e4f9ec0a353882340bd147c",
+        "observed": 26,
+        "predicted": 26,
+        "radiusMetres": 0.007500000000000001
+      },
+      {
+        "body": 2,
+        "code": 12000,
+        "diagonalMetres": 0.09052071586106684,
+        "face": 237,
+        "file": "d3c757cca1dea95ac6101f4c7ea53cda888c76d64e4f9ec0a353882340bd147c",
+        "observed": 26,
+        "predicted": 26,
+        "radiusMetres": 0.007500000000000001
+      },
+      {
+        "body": 2,
+        "code": 14000,
+        "diagonalMetres": 0.02268391500601252,
+        "face": 56,
+        "file": "e6b41b56e317a4bf4767a6dfe85c2fd5be707dcc31b8115e1bf0ef1b54aa93c8",
+        "observed": 42,
+        "predicted": 53,
+        "radiusMetres": 0.008
+      },
+      {
+        "body": 2,
+        "code": 14000,
+        "diagonalMetres": 0.04570557952810575,
+        "face": 227,
+        "file": "5ef08bdb1d0f4945d74b1da73fdbaca8e250d38a187e73449b989584efc44553",
+        "observed": 30,
+        "predicted": 51,
+        "radiusMetres": 0.015
+      },
+      {
+        "body": 2,
+        "code": 14000,
+        "diagonalMetres": 0.04570557952810575,
+        "face": 240,
+        "file": "5ef08bdb1d0f4945d74b1da73fdbaca8e250d38a187e73449b989584efc44553",
+        "observed": 30,
+        "predicted": 51,
+        "radiusMetres": 0.015
+      },
+      {
+        "body": 2,
+        "code": 14000,
+        "diagonalMetres": 0.04570557952810575,
+        "face": 253,
+        "file": "5ef08bdb1d0f4945d74b1da73fdbaca8e250d38a187e73449b989584efc44553",
+        "observed": 26,
+        "predicted": 46,
+        "radiusMetres": 0.012
+      },
+      {
+        "body": 2,
+        "code": 10000,
+        "diagonalMetres": 0.044933283877321935,
+        "face": 155,
+        "file": "d814270d1cb26a7ce6c75ecc1016d260bf43568f65f5a727f9d829f98150642b",
+        "observed": 27,
+        "predicted": 27,
+        "radiusMetres": 0.004
+      },
+      {
+        "body": 2,
+        "code": 5000,
+        "diagonalMetres": 0.08121576201698781,
+        "face": 167,
+        "file": "1e019e5bd11abf99e0b27db96d7878577ca16dd21bc8a23bd8993006178352bb",
+        "observed": 28,
+        "predicted": 28,
+        "radiusMetres": 0.008
+      },
+      {
+        "body": 2,
+        "code": 5000,
+        "diagonalMetres": 0.08121576201698781,
+        "face": 180,
+        "file": "1e019e5bd11abf99e0b27db96d7878577ca16dd21bc8a23bd8993006178352bb",
+        "observed": 28,
+        "predicted": 28,
+        "radiusMetres": 0.008
+      },
+      {
+        "body": 2,
+        "code": 15000,
+        "diagonalMetres": 0.08429709366283039,
+        "face": 237,
+        "file": "0b8271f719694588ebe4e935d40823af6d2232f30e76b3429d8c77a4b4abcf3b",
+        "observed": 48,
+        "predicted": 48,
+        "radiusMetres": 0.0245
+      },
+      {
+        "body": 2,
+        "code": 15000,
+        "diagonalMetres": 0.08429709366283039,
+        "face": 284,
+        "file": "0b8271f719694588ebe4e935d40823af6d2232f30e76b3429d8c77a4b4abcf3b",
+        "observed": 48,
+        "predicted": 48,
+        "radiusMetres": 0.0245
+      },
+      {
+        "body": 2,
+        "code": 3400,
+        "diagonalMetres": 0.035114099732158885,
+        "face": 179,
+        "file": "dd95c2a7b9e22992303919006f1b4f328e9635826ed10754a55909b401b62669",
+        "observed": 30,
+        "predicted": 52,
+        "radiusMetres": 0.012000000000000002
+      },
+      {
+        "body": 2,
+        "code": 3400,
+        "diagonalMetres": 0.035114099732158885,
+        "face": 166,
+        "file": "dd95c2a7b9e22992303919006f1b4f328e9635826ed10754a55909b401b62669",
+        "observed": 30,
+        "predicted": 52,
+        "radiusMetres": 0.012000000000000002
+      },
+      {
+        "body": 2,
+        "code": 5000,
+        "diagonalMetres": 0.047370877129308056,
+        "face": 97,
+        "file": "9f10155269e21f3ebcb18d71b248fc64bc175ba45150568c3dc05c16ae95a2d0",
+        "observed": 26,
+        "predicted": 26,
+        "radiusMetres": 0.004
+      },
+      {
+        "body": 2,
+        "code": 5000,
+        "diagonalMetres": 0.047370877129308056,
+        "face": 84,
+        "file": "9f10155269e21f3ebcb18d71b248fc64bc175ba45150568c3dc05c16ae95a2d0",
+        "observed": 26,
+        "predicted": 26,
+        "radiusMetres": 0.004
+      },
+      {
+        "body": 2,
+        "code": 14000,
+        "diagonalMetres": 0.07021139508655272,
+        "face": 707,
+        "file": "8c53bb66f08c15015eb0452d1ccc816ef95fa538f94d45b40c32bb206a1e418d",
+        "observed": 26,
+        "predicted": 26,
+        "radiusMetres": 0.006
+      },
+      {
+        "body": 2,
+        "code": 14000,
+        "diagonalMetres": 0.07021139508655272,
+        "face": 694,
+        "file": "8c53bb66f08c15015eb0452d1ccc816ef95fa538f94d45b40c32bb206a1e418d",
+        "observed": 30,
+        "predicted": 29,
+        "radiusMetres": 0.007499999999999996
+      },
+      {
+        "body": 2,
+        "code": 14000,
+        "diagonalMetres": 0.07021139508655272,
+        "face": 336,
+        "file": "8c53bb66f08c15015eb0452d1ccc816ef95fa538f94d45b40c32bb206a1e418d",
+        "observed": 30,
+        "predicted": 29,
+        "radiusMetres": 0.007499999999999996
+      },
+      {
+        "body": 2,
+        "code": 15000,
+        "diagonalMetres": 0.04830745284115071,
+        "face": 52,
+        "file": "0c3b6118cc6049c6819e60a477c6329f5239295b180089191a8a2d502bf68693",
+        "observed": 52,
+        "predicted": 52,
+        "radiusMetres": 0.016
+      }
+    ]
+  },
+  "primitiveHoldout": [
+    {
+      "controls": {
+        "noSplit46": [
+          48,
+          24
+        ],
+        "old40": [
+          68,
+          34
+        ],
+        "q45": [
+          67,
+          34
+        ],
+        "q47": [
+          69,
+          35
+        ],
+        "splitAll46": [
+          68,
+          34
+        ]
+      },
+      "diagonalMetres": 0.017320508075688773,
+      "family": "sphere",
+      "file": "03b72028c5a3169a2af63cb3da896f5df1546641f6a660f583d27e39431a36a1",
+      "observed": [
+        68,
+        34
+      ],
+      "predicted": [
+        68,
+        34
+      ],
+      "radiiAndSpans": [
+        [
+          0.005,
+          6.283185307179586
+        ],
+        [
+          0.005,
+          3.141592653589793
+        ]
+      ],
+      "same": true,
+      "schema": "SCH_3301247_33103_13006"
+    },
+    {
+      "controls": {
+        "noSplit46": [
+          48,
+          24
+        ],
+        "old40": [
+          68,
+          34
+        ],
+        "q45": [
+          67,
+          34
+        ],
+        "q47": [
+          69,
+          35
+        ],
+        "splitAll46": [
+          68,
+          34
+        ]
+      },
+      "diagonalMetres": 0.02078460969082652,
+      "family": "sphere",
+      "file": "55877f0df36b5bd8d2951d16d3263e65a12b7eac2094bb8374131783242b7805",
+      "observed": [
+        68,
+        34
+      ],
+      "predicted": [
+        68,
+        34
+      ],
+      "radiiAndSpans": [
+        [
+          0.005999999999999998,
+          6.283185307179586
+        ],
+        [
+          0.005999999999999998,
+          3.141592653589793
+        ]
+      ],
+      "same": true,
+      "schema": "SCH_2800224_28002_13006"
+    },
+    {
+      "controls": {
+        "noSplit46": [
+          48
+        ],
+        "old40": [
+          48
+        ],
+        "q45": [
+          48
+        ],
+        "q47": [
+          49
+        ],
+        "splitAll46": [
+          68
+        ]
+      },
+      "diagonalMetres": 0.017320508075688773,
+      "family": "cone",
+      "file": "6c0a13cae5a8df74a463681cc50f3dd550359e463da0935a293fec3865db87b0",
+      "observed": [
+        48
+      ],
+      "predicted": [
+        48
+      ],
+      "radiiAndSpans": [
+        [
+          0.005,
+          6.283185307179586
+        ]
+      ],
+      "same": true,
+      "schema": "SCH_3301247_33103_13006"
+    },
+    {
+      "controls": {
+        "noSplit46": [
+          53,
+          28
+        ],
+        "old40": [
+          74,
+          40
+        ],
+        "q45": [
+          74,
+          40
+        ],
+        "q47": [
+          75,
+          40
+        ],
+        "splitAll46": [
+          74,
+          40
+        ]
+      },
+      "diagonalMetres": 0.02019900987672416,
+      "family": "torus",
+      "file": "7a8913cb596e547045b6e0c81aea11559b2c49350331334cd3cdcd2c33fa527e",
+      "observed": [
+        74,
+        40
+      ],
+      "predicted": [
+        74,
+        40
+      ],
+      "radiiAndSpans": [
+        [
+          0.007000000000000001,
+          6.283185307179586
+        ],
+        [
+          0.0020000000000000005,
+          6.283185307179586
+        ]
+      ],
+      "same": true,
+      "schema": "SCH_2201236_20000_13006"
+    },
+    {
+      "controls": {
+        "noSplit46": [
+          18,
+          39
+        ],
+        "old40": [
+          26,
+          55
+        ],
+        "q45": [
+          26,
+          54
+        ],
+        "q47": [
+          26,
+          55
+        ],
+        "splitAll46": [
+          26,
+          55
+        ]
+      },
+      "diagonalMetres": 0.010677078252031314,
+      "family": "quarter-torus",
+      "file": "c81ff69b02e1c71f004f6667f56053a2c6f3b525075a4954dd612cba5ad8f2dc",
+      "observed": [
+        26,
+        55
+      ],
+      "predicted": [
+        26,
+        55
+      ],
+      "radiiAndSpans": [
+        [
+          0.007000000000000001,
+          1.5707963267948966
+        ],
+        [
+          0.0020000000000000005,
+          6.283185307179586
+        ]
+      ],
+      "same": true,
+      "schema": "SCH_2201236_20000_13006"
+    },
+    {
+      "controls": {
+        "noSplit46": [
+          18,
+          39
+        ],
+        "old40": [
+          26,
+          55
+        ],
+        "q45": [
+          26,
+          54
+        ],
+        "q47": [
+          26,
+          55
+        ],
+        "splitAll46": [
+          26,
+          55
+        ]
+      },
+      "diagonalMetres": 0.010677078252031314,
+      "family": "quarter-torus",
+      "file": "ebb542a67576f19f8831e665e265fc0a970cc4529383b3c8a79c38e2cf784926",
+      "observed": [
+        26,
+        55
+      ],
+      "predicted": [
+        26,
+        55
+      ],
+      "radiiAndSpans": [
+        [
+          0.007000000000000001,
+          1.5707963267948966
+        ],
+        [
+          0.0020000000000000005,
+          6.283185307179586
+        ]
+      ],
+      "same": true,
+      "schema": "SCH_3301247_33103_13006"
+    },
+    {
+      "controls": {
+        "noSplit46": [
+          53,
+          28
+        ],
+        "old40": [
+          74,
+          40
+        ],
+        "q45": [
+          74,
+          40
+        ],
+        "q47": [
+          75,
+          40
+        ],
+        "splitAll46": [
+          74,
+          40
+        ]
+      },
+      "diagonalMetres": 0.02019900987672416,
+      "family": "torus",
+      "file": "f2981cb684eb6bb0d3ad697ff223bf061c0dce4ff729d5254473579f0d194cee",
+      "observed": [
+        74,
+        40
+      ],
+      "predicted": [
+        74,
+        40
+      ],
+      "radiiAndSpans": [
+        [
+          0.007000000000000001,
+          6.283185307179586
+        ],
+        [
+          0.0020000000000000005,
+          6.283185307179586
+        ]
+      ],
+      "same": true,
+      "schema": "SCH_3301247_33103_13006"
+    }
+  ],
+  "training": [
+    {
+      "controls": {
+        "noSplit46": [
+          48,
+          24
+        ],
+        "old40": [
+          68,
+          34
+        ],
+        "q45": [
+          67,
+          34
+        ],
+        "q47": [
+          69,
+          35
+        ],
+        "splitAll46": [
+          68,
+          34
+        ]
+      },
+      "diagonalMetres": 0.017320508075688773,
+      "family": "sphere",
+      "file": "4811427e99a684c8076a502f433c06c6887e1205bbe836d7c9acceb226471ca7",
+      "observed": [
+        68,
+        34
+      ],
+      "predicted": [
+        68,
+        34
+      ],
+      "radiiAndSpans": [
+        [
+          0.005,
+          6.283185307179586
+        ],
+        [
+          0.005,
+          3.141592653589793
+        ]
+      ],
+      "same": true,
+      "schema": "SCH_2201236_20000_13006"
+    },
+    {
+      "controls": {
+        "noSplit46": [
+          48
+        ],
+        "old40": [
+          48
+        ],
+        "q45": [
+          48
+        ],
+        "q47": [
+          49
+        ],
+        "splitAll46": [
+          68
+        ]
+      },
+      "diagonalMetres": 0.017320508075688773,
+      "family": "cone",
+      "file": "e241ae1143bae9d6492436779c305c31aa443151f9bc767ce2edcdd230d712fd",
+      "observed": [
+        48
+      ],
+      "predicted": [
+        48
+      ],
+      "radiiAndSpans": [
+        [
+          0.005,
+          6.283185307179586
+        ]
+      ],
+      "same": true,
+      "schema": "SCH_2201236_20000_13006"
+    }
+  ],
+  "uniqueTrainingPreset": [
+    46
+  ]
+}

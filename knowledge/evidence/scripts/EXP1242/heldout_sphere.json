@@ -1,0 +1,66 @@
+{
+  "training": {
+    "sha": "4811427e99a684c8076a502f433c06c6887e1205bbe836d7c9acceb226471ca7",
+    "schema": "SCH_2201236_20000_13006",
+    "grid": [
+      68,
+      34
+    ],
+    "radiusMetres": 0.005,
+    "seedDigest": "0fa4bc06897afdded439b860c68bfb4763d64b4f18ceb01a28464f90582260fd"
+  },
+  "holdout": {
+    "sha": "55877f0df36b5bd8d2951d16d3263e65a12b7eac2094bb8374131783242b7805",
+    "schema": "SCH_2800224_28002_13006",
+    "grid": [
+      68,
+      34
+    ],
+    "radiusMetres": 0.005999999999999998,
+    "rawPositions": 4884,
+    "strips": 198,
+    "triangles": 4488,
+    "maxAddressResidualRad": 3.4950923488707986e-8
+  },
+  "results": {
+    "legacyTrainingSeeds": {
+      "predictedCoverage": 4488,
+      "predictedVertices": 4884,
+      "predictedTriangles": 4488,
+      "exactStripLengths": 198,
+      "exactRawIndices": 4884,
+      "exactRawBits": 4884,
+      "coordinatesIgnoringZeroSign": 4884,
+      "exactOrderedTriangles": 4488,
+      "exactTriangleBits": 4488,
+      "exactTriangleCoordinatesIgnoringZeroSign": 4488,
+      "maxMetres": 0
+    },
+    "oneSectorShift": {
+      "predictedCoverage": 4488,
+      "predictedVertices": 4884,
+      "predictedTriangles": 4488,
+      "exactStripLengths": 198,
+      "exactRawIndices": 136,
+      "exactRawBits": 136,
+      "coordinatesIgnoringZeroSign": 136,
+      "exactOrderedTriangles": 0,
+      "exactTriangleBits": 0,
+      "exactTriangleCoordinatesIgnoringZeroSign": 0,
+      "maxMetres": 0.0005542016780192778
+    },
+    "fallingDiagonal": {
+      "predictedCoverage": 204,
+      "predictedVertices": 224,
+      "predictedTriangles": 204,
+      "exactStripLengths": 8,
+      "exactRawIndices": 1,
+      "exactRawBits": 1,
+      "coordinatesIgnoringZeroSign": 1,
+      "exactOrderedTriangles": 0,
+      "exactTriangleBits": 0,
+      "exactTriangleCoordinatesIgnoringZeroSign": 0,
+      "maxMetres": 0.011999567949013044
+    }
+  }
+}
