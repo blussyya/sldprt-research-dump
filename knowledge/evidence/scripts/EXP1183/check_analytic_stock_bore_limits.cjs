@@ -12,6 +12,7 @@ const TAU=2*Math.PI;
 const {delta}=require('../EXP659/delta_with_forks.cjs');
 const E=1e-9,H=1e-12,W=new Map(),V=new Map(),K=new Map(),summary={},rows=[];
 const compared=new Map(),sizes=new Map();
+const localCharts=process.argv.includes("--local-chart-witnesses");
 for(const row of JSON.parse(fs.readFileSync(diameters)).rows){
   const [h,i,code,owner,at,kind,role,child,name,p,value,observed,agrees,face]=row;
   if(!agrees||role.startsWith('nearCountersink'))continue;
@@ -27,7 +28,11 @@ function compareRings(face,M,point,normal,levels,radius){
   if(face.loops.length!==2)return {status:'nativeLoopCount:'+face.loops.length};
   const loops=face.loops.map(lp=>closedCircularLoop(lp,M));
   if(loops.some(q=>q===null))return {status:'loopNotCompleteCircle'};
+  const firstEnd=sum(diff(loops[0].centre,point),normal);
   loops.sort((a,b)=>sum(diff(a.centre,point),normal)-sum(diff(b.centre,point),normal));
+  // These frame values stay in the caller's local workspace unless explicitly shared.
+  const chart=localCharts?{offset:s.p,axis:s.a,x:s.x,radius:s.r,sense:face.sameSense,loops,
+    firstRail:Math.abs(firstEnd-levels[0])<=E?0:1}:null;
   const match=[],controls=[];
   for(const [k,ring]of loops.entries()){
     if(norm(G.cross(ring.normal,normal))>H)return {status:'differentRingNormal'};
@@ -36,7 +41,7 @@ function compareRings(face,M,point,normal,levels,radius){
     controls.push(Math.max(dist(ring.centre,expected),Math.abs(ring.radius-radius-1e-6)));
   }
   return {status:Math.max(...match)<=E?'bothBoundaryRings':'differentRingGeometry',
-          ringResidualMetres:Math.max(...match),shiftedRadiusResidualMetres:Math.max(...controls)};
+          ...(chart?{chart}:{}),ringResidualMetres:Math.max(...match),shiftedRadiusResidualMetres:Math.max(...controls)};
 }
 const key=(h,i,a)=>[h,i,a].join(':');
 const sum=(a,b)=>a.reduce((v,x,j)=>v+x*b[j],0);
@@ -110,7 +115,7 @@ function closedCircularLoop(lp,M){
     if(Math.abs(a-end)>E)return null;
     end=b;
   }
-  return Math.abs(end-TAU)<=E?{centre:first.c,radius:first.r,normal:first.n}:null;
+  return Math.abs(end-TAU)<=E?{centre:first.c,radius:first.r,normal:first.n,x:first.x}:null;
 }
 function loops(face,M){
   const out=[];
