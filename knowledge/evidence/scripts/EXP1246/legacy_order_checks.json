@@ -1,0 +1,666 @@
+{
+  "grid": [
+    68,
+    34
+  ],
+  "seedDigest": "0fa4bc06897afdded439b860c68bfb4763d64b4f18ceb01a28464f90582260fd",
+  "independentFiles": [
+    {
+      "sha": "4811427e99a684c8076a502f433c06c6887e1205bbe836d7c9acceb226471ca7",
+      "schema": "SCH_2201236_20000_13006",
+      "sphere": {
+        "r": 0.005,
+        "axis": [
+          0,
+          -1,
+          0
+        ],
+        "x": [
+          -1,
+          0,
+          0
+        ],
+        "sense": 1
+      },
+      "reference": {
+        "vertices": 4884,
+        "strips": 198,
+        "triangles": 4488,
+        "maxAddressErrorRad": 3.416964400315692e-8
+      },
+      "byteChecks": {
+        "predictedPositions": "7f571366e64ebd68d7682fc93cd46e09ebce3547c79172ad2d25d47c40ec5d79",
+        "observedPositions": "7f571366e64ebd68d7682fc93cd46e09ebce3547c79172ad2d25d47c40ec5d79",
+        "predictedIndices": "333a10f37829b9846c042e6758885d4aceec9d5def92360828c1c15eed51c586",
+        "observedIndices": "333a10f37829b9846c042e6758885d4aceec9d5def92360828c1c15eed51c586"
+      },
+      "checks": {
+        "twoFronts": {
+          "predictedCoverage": 4488,
+          "predictedVertices": 4884,
+          "predictedTriangles": 4488,
+          "exactStripLengths": 198,
+          "exactRawIndices": 4884,
+          "exactRawBits": 4884,
+          "coordinatesIgnoringZeroSign": 4884,
+          "exactOrderedTriangles": 4488,
+          "exactTriangleBits": 4488,
+          "exactTriangleCoordinatesIgnoringZeroSign": 4488,
+          "maxMetres": 0,
+          "orientedTriangleSet": 4488
+        },
+        "oneSectorShift": {
+          "predictedCoverage": 4488,
+          "predictedVertices": 4884,
+          "predictedTriangles": 4488,
+          "exactStripLengths": 198,
+          "exactRawIndices": 136,
+          "exactRawBits": 136,
+          "coordinatesIgnoringZeroSign": 136,
+          "exactOrderedTriangles": 0,
+          "exactTriangleBits": 0,
+          "exactTriangleCoordinatesIgnoringZeroSign": 0,
+          "maxMetres": 0.00046183480080834184,
+          "orientedTriangleSet": 4488
+        },
+        "halfTurn": {
+          "predictedCoverage": 4488,
+          "predictedVertices": 4884,
+          "predictedTriangles": 4488,
+          "exactStripLengths": 198,
+          "exactRawIndices": 136,
+          "exactRawBits": 136,
+          "coordinatesIgnoringZeroSign": 136,
+          "exactOrderedTriangles": 0,
+          "exactTriangleBits": 0,
+          "exactTriangleCoordinatesIgnoringZeroSign": 0,
+          "maxMetres": 0.010000000226884711,
+          "orientedTriangleSet": 4488
+        },
+        "emittedCycle": {
+          "predictedCoverage": 4488,
+          "predictedVertices": 4884,
+          "predictedTriangles": 4488,
+          "exactStripLengths": 9,
+          "exactRawIndices": 1,
+          "exactRawBits": 1,
+          "coordinatesIgnoringZeroSign": 1,
+          "exactOrderedTriangles": 0,
+          "exactTriangleBits": 0,
+          "exactTriangleCoordinatesIgnoringZeroSign": 0,
+          "maxMetres": 0.009999908922804137,
+          "orientedTriangleSet": 4488
+        },
+        "fallingDiagonal": {
+          "predictedCoverage": 204,
+          "predictedVertices": 224,
+          "predictedTriangles": 204,
+          "exactStripLengths": 8,
+          "exactRawIndices": 1,
+          "exactRawBits": 1,
+          "coordinatesIgnoringZeroSign": 1,
+          "exactOrderedTriangles": 0,
+          "exactTriangleBits": 0,
+          "exactTriangleCoordinatesIgnoringZeroSign": 0,
+          "maxMetres": 0.009999639648940501,
+          "orientedTriangleSet": 12
+        },
+        "straightMeridians": {
+          "predictedCoverage": 4488,
+          "predictedVertices": 4624,
+          "predictedTriangles": 4488,
+          "exactStripLengths": 0,
+          "exactRawIndices": 0,
+          "exactRawBits": 0,
+          "coordinatesIgnoringZeroSign": 0,
+          "exactOrderedTriangles": 0,
+          "exactTriangleBits": 0,
+          "exactTriangleCoordinatesIgnoringZeroSign": 0,
+          "maxMetres": 0.010000000243238783,
+          "orientedTriangleSet": 4488
+        }
+      },
+      "normals": {
+        "records": 4884,
+        "comparable": 4884,
+        "chartBitsExact": 4653,
+        "chartIgnoringZeroSign": 4749,
+        "chartMaxAbs": 1.2246468525851679e-16,
+        "radialNormalizedBitsExact": 2179,
+        "radialNormalizedMaxAbs": 5.960464477539063e-8,
+        "chartMismatchAtPoles": 135,
+        "poleAware": {
+          "wrapped": {
+            "exact": 4781,
+            "ignoringZeroSign": 4877
+          },
+          "unwrapped": {
+            "exact": 4781,
+            "ignoringZeroSign": 4877
+          },
+          "positiveZeros": {
+            "exact": 4877,
+            "ignoringZeroSign": 4877
+          },
+          "scalarAtPole": {
+            "exact": 4883,
+            "ignoringZeroSign": 4883
+          },
+          "scalarEverywhere": {
+            "exact": 4681,
+            "ignoringZeroSign": 4681
+          },
+          "wrongPoleEnd": {
+            "exact": 4748,
+            "ignoringZeroSign": 4748
+          }
+        },
+        "poleAddresses": 136,
+        "poleAddressMatches": 136,
+        "poleMaxAzimuthErrorSectors": 2.3601031173825504e-7,
+        "lateFailures": [
+          {
+            "i": -1,
+            "j": 0,
+            "address": 51,
+            "slot": 2685,
+            "predicted": [
+              "8bfd2ead",
+              "3f800000",
+              "248d3132"
+            ],
+            "wanted": [
+              "8c120f25",
+              "3f800000",
+              "248d3132"
+            ]
+          }
+        ],
+        "maximumPoleAwareError": 1.4997597572211942e-32
+      }
+    },
+    {
+      "sha": "55877f0df36b5bd8d2951d16d3263e65a12b7eac2094bb8374131783242b7805",
+      "schema": "SCH_2800224_28002_13006",
+      "sphere": {
+        "r": 0.005999999999999998,
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ],
+        "sense": -1
+      },
+      "reference": {
+        "vertices": 4884,
+        "strips": 198,
+        "triangles": 4488,
+        "maxAddressErrorRad": 3.4950923488707986e-8
+      },
+      "byteChecks": {
+        "predictedPositions": "65b756dcbbadc755560eed03fde9793b98c40eca17be949a5839d85d1cc9821e",
+        "observedPositions": "65b756dcbbadc755560eed03fde9793b98c40eca17be949a5839d85d1cc9821e",
+        "predictedIndices": "333a10f37829b9846c042e6758885d4aceec9d5def92360828c1c15eed51c586",
+        "observedIndices": "333a10f37829b9846c042e6758885d4aceec9d5def92360828c1c15eed51c586"
+      },
+      "checks": {
+        "twoFronts": {
+          "predictedCoverage": 4488,
+          "predictedVertices": 4884,
+          "predictedTriangles": 4488,
+          "exactStripLengths": 198,
+          "exactRawIndices": 4884,
+          "exactRawBits": 4884,
+          "coordinatesIgnoringZeroSign": 4884,
+          "exactOrderedTriangles": 4488,
+          "exactTriangleBits": 4488,
+          "exactTriangleCoordinatesIgnoringZeroSign": 4488,
+          "maxMetres": 0,
+          "orientedTriangleSet": 4488
+        },
+        "oneSectorShift": {
+          "predictedCoverage": 4488,
+          "predictedVertices": 4884,
+          "predictedTriangles": 4488,
+          "exactStripLengths": 198,
+          "exactRawIndices": 136,
+          "exactRawBits": 136,
+          "coordinatesIgnoringZeroSign": 136,
+          "exactOrderedTriangles": 0,
+          "exactTriangleBits": 0,
+          "exactTriangleCoordinatesIgnoringZeroSign": 0,
+          "maxMetres": 0.0005542016780192778,
+          "orientedTriangleSet": 4488
+        },
+        "halfTurn": {
+          "predictedCoverage": 4488,
+          "predictedVertices": 4884,
+          "predictedTriangles": 4488,
+          "exactStripLengths": 198,
+          "exactRawIndices": 136,
+          "exactRawBits": 136,
+          "coordinatesIgnoringZeroSign": 136,
+          "exactOrderedTriangles": 0,
+          "exactTriangleBits": 0,
+          "exactTriangleCoordinatesIgnoringZeroSign": 0,
+          "maxMetres": 0.012000000146910625,
+          "orientedTriangleSet": 4488
+        },
+        "emittedCycle": {
+          "predictedCoverage": 4488,
+          "predictedVertices": 4884,
+          "predictedTriangles": 4488,
+          "exactStripLengths": 9,
+          "exactRawIndices": 1,
+          "exactRawBits": 1,
+          "coordinatesIgnoringZeroSign": 1,
+          "exactOrderedTriangles": 0,
+          "exactTriangleBits": 0,
+          "exactTriangleCoordinatesIgnoringZeroSign": 0,
+          "maxMetres": 0.011999890894298471,
+          "orientedTriangleSet": 4488
+        },
+        "fallingDiagonal": {
+          "predictedCoverage": 204,
+          "predictedVertices": 224,
+          "predictedTriangles": 204,
+          "exactStripLengths": 8,
+          "exactRawIndices": 1,
+          "exactRawBits": 1,
+          "coordinatesIgnoringZeroSign": 1,
+          "exactOrderedTriangles": 0,
+          "exactTriangleBits": 0,
+          "exactTriangleCoordinatesIgnoringZeroSign": 0,
+          "maxMetres": 0.011999567949013044,
+          "orientedTriangleSet": 12
+        },
+        "straightMeridians": {
+          "predictedCoverage": 4488,
+          "predictedVertices": 4624,
+          "predictedTriangles": 4488,
+          "exactStripLengths": 0,
+          "exactRawIndices": 0,
+          "exactRawBits": 0,
+          "coordinatesIgnoringZeroSign": 0,
+          "exactOrderedTriangles": 0,
+          "exactTriangleBits": 0,
+          "exactTriangleCoordinatesIgnoringZeroSign": 0,
+          "maxMetres": 0.012000000381223687,
+          "orientedTriangleSet": 4488
+        }
+      },
+      "normals": {
+        "records": 4884,
+        "comparable": 4884,
+        "chartBitsExact": 4691,
+        "chartIgnoringZeroSign": 4749,
+        "chartMaxAbs": 1.2246468525851679e-16,
+        "radialNormalizedBitsExact": 2179,
+        "radialNormalizedMaxAbs": 5.960464477539063e-8,
+        "chartMismatchAtPoles": 135,
+        "poleAware": {
+          "wrapped": {
+            "exact": 4819,
+            "ignoringZeroSign": 4877
+          },
+          "unwrapped": {
+            "exact": 4819,
+            "ignoringZeroSign": 4877
+          },
+          "positiveZeros": {
+            "exact": 4877,
+            "ignoringZeroSign": 4877
+          },
+          "scalarAtPole": {
+            "exact": 4883,
+            "ignoringZeroSign": 4883
+          },
+          "scalarEverywhere": {
+            "exact": 4681,
+            "ignoringZeroSign": 4681
+          },
+          "wrongPoleEnd": {
+            "exact": 4748,
+            "ignoringZeroSign": 4748
+          }
+        },
+        "poleAddresses": 136,
+        "poleAddressMatches": 136,
+        "poleMaxAzimuthErrorSectors": 2.3601031173825504e-7,
+        "lateFailures": [
+          {
+            "i": -1,
+            "j": 0,
+            "address": 51,
+            "slot": 2685,
+            "predicted": [
+              "0bfd2ead",
+              "bf800000",
+              "248d3132"
+            ],
+            "wanted": [
+              "0c120f25",
+              "bf800000",
+              "248d3132"
+            ]
+          }
+        ],
+        "maximumPoleAwareError": 1.4997597572211942e-32
+      }
+    },
+    {
+      "sha": "03b72028c5a3169a2af63cb3da896f5df1546641f6a660f583d27e39431a36a1",
+      "schema": "SCH_3301247_33103_13006",
+      "sphere": {
+        "r": 0.005,
+        "axis": [
+          0,
+          -1,
+          0
+        ],
+        "x": [
+          -1,
+          0,
+          0
+        ],
+        "sense": 1
+      },
+      "reference": {
+        "vertices": 5004,
+        "strips": 258,
+        "triangles": 4488,
+        "maxAddressErrorRad": 3.416964400315692e-8
+      },
+      "byteChecks": {
+        "predictedPositions": "7f571366e64ebd68d7682fc93cd46e09ebce3547c79172ad2d25d47c40ec5d79",
+        "observedPositions": "9853479dc904c89859746a8df4f3b7cb58336d2e315eb1455f70b80cee3edc59",
+        "predictedIndices": "333a10f37829b9846c042e6758885d4aceec9d5def92360828c1c15eed51c586",
+        "observedIndices": "e78289eb8c4d8584b05f525268130990a45eca505615e8758a05cfd93de78f35"
+      },
+      "checks": {
+        "twoFronts": {
+          "predictedCoverage": 4488,
+          "predictedVertices": 4884,
+          "predictedTriangles": 4488,
+          "exactStripLengths": 48,
+          "exactRawIndices": 8,
+          "exactRawBits": 8,
+          "coordinatesIgnoringZeroSign": 8,
+          "exactOrderedTriangles": 0,
+          "exactTriangleBits": 0,
+          "exactTriangleCoordinatesIgnoringZeroSign": 0,
+          "maxMetres": 0.009999637313246287,
+          "orientedTriangleSet": 136
+        },
+        "oneSectorShift": {
+          "predictedCoverage": 4488,
+          "predictedVertices": 4884,
+          "predictedTriangles": 4488,
+          "exactStripLengths": 48,
+          "exactRawIndices": 10,
+          "exactRawBits": 10,
+          "coordinatesIgnoringZeroSign": 10,
+          "exactOrderedTriangles": 0,
+          "exactTriangleBits": 0,
+          "exactTriangleCoordinatesIgnoringZeroSign": 0,
+          "maxMetres": 0.009999187192417219,
+          "orientedTriangleSet": 136
+        },
+        "halfTurn": {
+          "predictedCoverage": 4488,
+          "predictedVertices": 4884,
+          "predictedTriangles": 4488,
+          "exactStripLengths": 48,
+          "exactRawIndices": 3,
+          "exactRawBits": 3,
+          "coordinatesIgnoringZeroSign": 3,
+          "exactOrderedTriangles": 0,
+          "exactTriangleBits": 0,
+          "exactTriangleCoordinatesIgnoringZeroSign": 0,
+          "maxMetres": 0.00999856239544122,
+          "orientedTriangleSet": 136
+        },
+        "emittedCycle": {
+          "predictedCoverage": 4488,
+          "predictedVertices": 4884,
+          "predictedTriangles": 4488,
+          "exactStripLengths": 43,
+          "exactRawIndices": 12,
+          "exactRawBits": 12,
+          "coordinatesIgnoringZeroSign": 12,
+          "exactOrderedTriangles": 1,
+          "exactTriangleBits": 1,
+          "exactTriangleCoordinatesIgnoringZeroSign": 1,
+          "maxMetres": 0.009999999776482582,
+          "orientedTriangleSet": 136
+        },
+        "fallingDiagonal": {
+          "predictedCoverage": 204,
+          "predictedVertices": 224,
+          "predictedTriangles": 204,
+          "exactStripLengths": 4,
+          "exactRawIndices": 0,
+          "exactRawBits": 0,
+          "coordinatesIgnoringZeroSign": 0,
+          "exactOrderedTriangles": 0,
+          "exactTriangleBits": 0,
+          "exactTriangleCoordinatesIgnoringZeroSign": 0,
+          "maxMetres": 0.009999999776482582,
+          "orientedTriangleSet": 204
+        },
+        "straightMeridians": {
+          "predictedCoverage": 4488,
+          "predictedVertices": 4624,
+          "predictedTriangles": 4488,
+          "exactStripLengths": 0,
+          "exactRawIndices": 2,
+          "exactRawBits": 2,
+          "coordinatesIgnoringZeroSign": 2,
+          "exactOrderedTriangles": 0,
+          "exactTriangleBits": 0,
+          "exactTriangleCoordinatesIgnoringZeroSign": 0,
+          "maxMetres": 0.009999999776482582,
+          "orientedTriangleSet": 136
+        }
+      },
+      "normals": null
+    }
+  ],
+  "syntheticCoverage": [
+    {
+      "grid": [
+        24,
+        12
+      ],
+      "strips": 66,
+      "nonempty": 66,
+      "covered": 528,
+      "expected": 528
+    },
+    {
+      "grid": [
+        26,
+        13
+      ],
+      "strips": 72,
+      "nonempty": 72,
+      "covered": 624,
+      "expected": 624
+    },
+    {
+      "grid": [
+        28,
+        14
+      ],
+      "strips": 78,
+      "nonempty": 78,
+      "covered": 728,
+      "expected": 728
+    },
+    {
+      "grid": [
+        32,
+        16
+      ],
+      "strips": 90,
+      "nonempty": 90,
+      "covered": 960,
+      "expected": 960
+    },
+    {
+      "grid": [
+        40,
+        20
+      ],
+      "strips": 114,
+      "nonempty": 114,
+      "covered": 1520,
+      "expected": 1520
+    },
+    {
+      "grid": [
+        48,
+        24
+      ],
+      "strips": 138,
+      "nonempty": 138,
+      "covered": 2208,
+      "expected": 2208
+    },
+    {
+      "grid": [
+        62,
+        31
+      ],
+      "strips": 180,
+      "nonempty": 180,
+      "covered": 3720,
+      "expected": 3720
+    },
+    {
+      "grid": [
+        64,
+        32
+      ],
+      "strips": 186,
+      "nonempty": 186,
+      "covered": 3968,
+      "expected": 3968
+    },
+    {
+      "grid": [
+        66,
+        33
+      ],
+      "strips": 192,
+      "nonempty": 192,
+      "covered": 4224,
+      "expected": 4224
+    },
+    {
+      "grid": [
+        68,
+        34
+      ],
+      "strips": 198,
+      "nonempty": 198,
+      "covered": 4488,
+      "expected": 4488
+    },
+    {
+      "grid": [
+        70,
+        35
+      ],
+      "strips": 204,
+      "nonempty": 204,
+      "covered": 4760,
+      "expected": 4760
+    },
+    {
+      "grid": [
+        72,
+        36
+      ],
+      "strips": 210,
+      "nonempty": 210,
+      "covered": 5040,
+      "expected": 5040
+    },
+    {
+      "grid": [
+        74,
+        37
+      ],
+      "strips": 216,
+      "nonempty": 216,
+      "covered": 5328,
+      "expected": 5328
+    },
+    {
+      "grid": [
+        80,
+        40
+      ],
+      "strips": 234,
+      "nonempty": 234,
+      "covered": 6240,
+      "expected": 6240
+    },
+    {
+      "grid": [
+        96,
+        48
+      ],
+      "strips": 282,
+      "nonempty": 282,
+      "covered": 9024,
+      "expected": 9024
+    },
+    {
+      "grid": [
+        100,
+        50
+      ],
+      "strips": 294,
+      "nonempty": 294,
+      "covered": 9800,
+      "expected": 9800
+    },
+    {
+      "grid": [
+        128,
+        64
+      ],
+      "strips": 378,
+      "nonempty": 378,
+      "covered": 16128,
+      "expected": 16128
+    },
+    {
+      "grid": [
+        154,
+        77
+      ],
+      "strips": 456,
+      "nonempty": 456,
+      "covered": 23408,
+      "expected": 23408
+    },
+    {
+      "grid": [
+        180,
+        90
+      ],
+      "strips": 534,
+      "nonempty": 534,
+      "covered": 32040,
+      "expected": 32040
+    }
+  ]
+}
