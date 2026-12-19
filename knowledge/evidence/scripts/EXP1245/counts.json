@@ -1,0 +1,42 @@
+{
+  "affectedStreams": 84,
+  "byLabel": {
+    "facePlaneBoxPrelude.beforeCStringUnknown": 1638,
+    "facePlaneBoxPrelude.beforeClockMarkerUnknown": 6552,
+    "facePlaneBoxPrelude.beforeCornerZerosUnknown": 6552,
+    "facePlaneBoxPrelude.beforeReleaseUnknown": 7252,
+    "facePlaneBoxPrelude.beforeSentinelsUnknown": 1638,
+    "facePlaneBoxPrelude.clockMarkerUnknown": 1092,
+    "facePlaneBoxPrelude.earlierEmptyCString": 784,
+    "facePlaneBoxPrelude.interveningUnknown": 27218,
+    "facePlaneBoxPrelude.negativeUnitF32Unknown": 1092,
+    "facePlaneBoxPrelude.partSpaceMinXMaxYCorner": 6552,
+    "facePlaneBoxPrelude.releaseEmptyCString": 1092,
+    "facePlaneBoxPrelude.releaseZerosUnknown": 2184,
+    "facePlaneBoxPrelude.savedRelease": 1092,
+    "facePlaneBoxPrelude.sentinelsUnknown": 2184,
+    "facePlaneBoxPrelude.terminalFourUnknown": 1092,
+    "facePlaneBoxPrelude.terminalZerosUnknown": 2246,
+    "facePlaneBoxPrelude.wordPairUnknown": 2184
+  },
+  "conflicts": {},
+  "deltaSHA256": "01599beaf2e7b51f7c40d5d86fe98eb207d08485f23eb3721aaaa9f57240b5a1",
+  "expandedExplicitUnknown": 179266,
+  "explicitUnknownChange": 62924,
+  "extractedExplicitUnknown": 16114661,
+  "newExtractedBytes": 72444,
+  "refinedByLabel": {},
+  "refinedExtractedBytes": 0,
+  "remainingBytes": {
+    "expanded": 13994,
+    "extracted": 8233081
+  },
+  "remainingCAMStream": 477508,
+  "remainingCMgr": 554629,
+  "remainingCnfgObjs": 37907,
+  "remainingConfigN": 1119098,
+  "remainingDownstreamIdData": 0,
+  "remainingOleItems": 0,
+  "remainingResolvedFeatures": 4157711,
+  "remainingVisualStates": 341728
+}
