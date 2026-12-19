@@ -1,0 +1,114 @@
+{
+ "net-child-edge-order.json.xz": {
+  "maxResidual": {
+   "normalError": 3.4785997162234506e-16,
+   "parallel": 6.938893903907232e-16,
+   "planeResidual": 3.0081141570714836e-12,
+   "tangent": 2.3191518150333934e-14
+  },
+  "saveCodes": [
+   4700,
+   5000,
+   6000,
+   7000,
+   8000,
+   9000,
+   10000,
+   11000,
+   12000,
+   13000,
+   14000,
+   15000,
+   16000,
+   17000
+  ],
+  "shifts": {
+   "-2": {
+    "checked": 422,
+    "exact": 0
+   },
+   "-1": {
+    "checked": 621,
+    "exact": 0
+   },
+   "0": {
+    "checked": 846,
+    "exact": 846
+   },
+   "1": {
+    "checked": 622,
+    "exact": 0
+   },
+   "2": {
+    "checked": 420,
+    "exact": 0
+   }
+  },
+  "tally": {
+   "ambiguous": 16,
+   "ambiguousWithExpectedKey": 16,
+   "completeGroups": 213,
+   "cylinder": 266,
+   "groupsWithNativeEdges": 246,
+   "noMatch": 11,
+   "not-line": 20,
+   "not-two-planes": 11,
+   "plane": 580,
+   "sameIndex": 846,
+   "testedStraightTwoPlaneEdges": 873
+  }
+ },
+ "original-child-edge-order.json.xz": {
+  "maxResidual": {
+   "normalError": 1.3620416125148204e-17,
+   "parallel": 0,
+   "planeResidual": 1.734723475976807e-18,
+   "tangent": 2.7755575615628914e-17
+  },
+  "saveCodes": [
+   4700,
+   9000,
+   11000,
+   12000,
+   13000,
+   15000,
+   16000,
+   17000,
+   18000
+  ],
+  "shifts": {
+   "-2": {
+    "checked": 147,
+    "exact": 0
+   },
+   "-1": {
+    "checked": 170,
+    "exact": 0
+   },
+   "0": {
+    "checked": 204,
+    "exact": 204
+   },
+   "1": {
+    "checked": 170,
+    "exact": 0
+   },
+   "2": {
+    "checked": 149,
+    "exact": 0
+   }
+  },
+  "tally": {
+   "ambiguous": 12,
+   "ambiguousWithExpectedKey": 12,
+   "completeGroups": 28,
+   "cylinder": 191,
+   "groupsWithNativeEdges": 40,
+   "noMatch": 10,
+   "not-two-planes": 5,
+   "plane": 13,
+   "sameIndex": 204,
+   "testedStraightTwoPlaneEdges": 226
+  }
+ }
+}
