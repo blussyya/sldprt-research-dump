@@ -1,0 +1,76 @@
+{
+ "net-fillet-end-curves.json.xz": {
+  "families": {
+   "circle": {
+    "exact": 272,
+    "opposite": 0,
+    "tested": 279
+   },
+   "ellipse": {
+    "exact": 2,
+    "opposite": 0,
+    "tested": 4
+   }
+  },
+  "maxResidual": {
+   "circle": {
+    "axis": 9.813077866773583e-15,
+    "center": 5.820766785236172e-11,
+    "endpoints": 1.164152732546777e-10,
+    "midpoint": 5.820766091346782e-11,
+    "radius": 0,
+    "sweep": 3.68594044175552e-14
+   },
+   "ellipse": {
+    "axis": 0,
+    "center": 1.0408340855860843e-17,
+    "endpoints": 1.0408340855860843e-17,
+    "projectedSamples": 6.992893892674703e-18,
+    "radius": 8.673617379884035e-19
+   }
+  },
+  "totals": {
+   "different-axial-endpoints": 15,
+   "ends": 298,
+   "facesWithBothEnds": 134,
+   "oneFourEdgeLoop": 134
+  }
+ },
+ "original-fillet-end-curves.json.xz": {
+  "families": {
+   "circle": {
+    "exact": 356,
+    "opposite": 0,
+    "tested": 366
+   },
+   "ellipse": {
+    "exact": 12,
+    "opposite": 0,
+    "tested": 12
+   }
+  },
+  "maxResidual": {
+   "circle": {
+    "axis": 1.2414557179060928e-13,
+    "center": 2.7755575615628914e-17,
+    "endpoints": 4.163336342344337e-17,
+    "midpoint": 3.1031676915590914e-17,
+    "radius": 0,
+    "sweep": 1.0480505352461478e-13
+   },
+   "ellipse": {
+    "axis": 0,
+    "center": 2.742838647325548e-18,
+    "endpoints": 4.4226944273466224e-18,
+    "projectedSamples": 2.742838647325548e-18,
+    "radius": 1.0842021724855044e-19
+   }
+  },
+  "totals": {
+   "different-axial-endpoints": 4,
+   "ends": 382,
+   "facesWithBothEnds": 177,
+   "oneFourEdgeLoop": 177
+  }
+ }
+}
