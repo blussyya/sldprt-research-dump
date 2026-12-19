@@ -1,0 +1,72 @@
+{
+  "affectedStreams": 182,
+  "byLabel": {
+    "parallelLength.dimensionDeclaration": 5824,
+    "parallelLength.handleBodyUnknown": 15490,
+    "parallelLength.handleDeclaration": 2470,
+    "parallelLength.modeUnknown": 728,
+    "parallelLength.parameterClassTag": 238,
+    "parallelLength.parameterDeclaration": 1575,
+    "parallelLength.prefixUnknown": 156,
+    "parallelLength.scalarMetres": 200
+  },
+  "byStream": {
+    "Config-N-ResolvedFeatures": 26681
+  },
+  "checkedRareCopiedNames": {
+    "100": 1,
+    "44": 3,
+    "46": 52,
+    "78": 1
+  },
+  "conflicts": {
+    "1200": {
+      "checkedDimensionDisplayPrefix.namedScalarF64": 112,
+      "displayDimension.handleDeclaration": 2054,
+      "endSpec.depthMetres": 152,
+      "extrusionDepth.magnitude": 216,
+      "legacyTypedParameter.valueF64": 24,
+      "legacyTypedParameter.zeroPrefixUnknown": 12,
+      "namedScalar.flagUnknown": 39,
+      "namedScalar.headerTailUnknown": 78,
+      "namedScalar.headerZeros": 273,
+      "namedScalar.nameNode": 408,
+      "namedScalar.signedSentinel": 156,
+      "offsetSketch.checkedExtrusionDepth": 32,
+      "parameter.header": 1716,
+      "parameter.headerTailUnknown": 1230,
+      "parameter.nameNode": 1430,
+      "parameter.scalarF64": 688,
+      "surfaceOffsetReference.typedOffsetMetres": 8,
+      "typedDisplay.lengthMetres": 24
+    }
+  },
+  "deltaSHA256": "c484ec787dd997d215159c1eb53de6493bf821b92eaba56b7c9f36c7fd10f847",
+  "expandedExplicitUnknown": 179266,
+  "extractedExplicitUnknown": 15169866,
+  "newExtractedBytes": 26681,
+  "refinedByLabel": {},
+  "refinedExtractedBytes": 0,
+  "refinedPlacementBytes": 44,
+  "remainingBytes": {
+    "expanded": 13994,
+    "extracted": 9429455
+  },
+  "remainingCAMStream": 477508,
+  "remainingCMgr": 566859,
+  "remainingCnfgObjs": 37907,
+  "remainingConfigN": 1518008,
+  "remainingDisplayLists": 763357,
+  "remainingDownstreamIdData": 0,
+  "remainingExpanded": {
+    "DisplayLists__ZLB": 5338,
+    "DisplayLists__Zip": 410,
+    "VisualStates__ZLB": 8246
+  },
+  "remainingOleItems": 0,
+  "remainingResolvedFeatures": 4942945,
+  "remainingVisualStates": 341728,
+  "verifiedCompoundEdges": 231,
+  "verifiedCopiedShortNames": 7809,
+  "verifiedTerminalNames": 121
+}
