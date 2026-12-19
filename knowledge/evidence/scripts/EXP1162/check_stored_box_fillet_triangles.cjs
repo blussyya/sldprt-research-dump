@@ -55,14 +55,24 @@ function check(c,F,box){
   const S=c.cuts[k],h=S.height-G.dot(S.normal,offset)/G.dot(S.normal,d);
   return G.add(c.origin,G.add(offset,G.mul(d,h)));
  };
+ function nativeRaster(j,k,count){
+  const N=c.native;
+  const y=G.cross(N.axis,N.x),sign=G.dot(N.axis,d)>=0?1:-1;
+  const t0=Math.atan2(G.dot(c.u,y),G.dot(c.u,N.x));
+  const t=t0+sign*sweep*j/count;
+  const rho=G.mul(G.add(G.mul(N.x,Math.cos(t)),G.mul(y,Math.sin(t))),N.radius);
+  const S=c.cuts[k],p=G.add(c.origin,G.mul(d,S.height));
+  const h=G.dot(S.normal,G.sub(p,G.add(N.origin,rho)))/G.dot(S.normal,N.axis);
+  return G.add(N.origin,G.add(rho,G.mul(N.axis,h)));
+ }
  const mode=c.basis.turn<0?'single':c.basis.finSenses[0]===c.basis.finSenses[1]?'reverse':'forward';
  const streamMode=(m,j)=>m==='single'?[[j,1],[j,0],[j+1,1],[j+1,1],[j,0],[j+1,0]]:
     m==='reverse'?[[j+1,0],[j+1,1],[j,1],[j+1,0],[j,1],[j,0]]:
                   [[j,1],[j,0],[j+1,0],[j,1],[j+1,0],[j+1,1]];
  const actual=Array.from(F.triangleIndices, i=>positions[i].point.map(f32));
- function ordered(count,m){
+ function ordered(count,m,sample=raster){
   const span=Array.from({length:count},(_,j)=>streamMode(m,m==='reverse'?count-1-j:j)).flat();
-  const at=span.map(([j,k])=>raster(j,k,count).map(f32));
+  const at=span.map(([j,k])=>sample(j,k,count).map(f32));
   let tris=0;
   for(let i=0;i+2<Math.min(at.length,actual.length);i+=3){
    let good=true;
@@ -77,6 +87,11 @@ function check(c,F,box){
  const known={mode,source:ordered(count,mode),sameGridWrongMode:ordered(count,shadow),
               measured:n>0?ordered(n,mode):null,measuredWrongMode:n>0?ordered(n,shadow):null,
               sourcePlusOne:ordered(count+1,mode)};
+ if(c.native){
+  known.nativeSource=ordered(count,mode,nativeRaster);
+  known.nativeMeasured=n>0?ordered(n,mode,nativeRaster):null;
+  if(box)known.nativeArchived21=ordered(sourceCount(box,Math.abs(sweep),c.radius,21,.025),mode,nativeRaster);
+ }
  if(box){
   known.archived21=ordered(sourceCount(box,Math.abs(sweep),c.radius,21,.025),mode);
   known.archived45=ordered(sourceCount(box,Math.abs(sweep),c.radius,45,.05),mode);

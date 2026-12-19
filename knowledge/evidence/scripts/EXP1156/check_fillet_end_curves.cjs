@@ -7,6 +7,7 @@ const {build}=require(reader+'/src/brep/native'),{interval}=require(reader+'/src
 const codec={inflateRaw:z.inflateRawSync,inflate:z.inflateSync};
 const json=x=>JSON.parse(fs.readFileSync(x));
 const exportCharts=process.argv.includes('--emit-strip-charts');
+const exportNativeFrame=process.argv.includes('--emit-native-cylinder-frame');
 const C=json(children),E=json(groups),N=json(witness), W=new Map(),scope=new Map();
 const ck=(file,stream,at)=>[file,stream,at].join(':');
 const radi=new Map(json(radii).rows.map(r=>[ck(r.file,r.stream,r.parent),r.value]));
@@ -252,7 +253,7 @@ function predict(t,q,A,B){
   return {sweep,family:ellipse?'ellipse':'circle',typesAtPredictedEnds:close,arcs:hits};
  });
  const fixtureChart=exportCharts?{displayId:f.displayId,chart:{axis:t0,origin:c0,u:G.mul(n1,-polarity),
-  v:G.mul(n2,-polarity),radius:q.radius,cuts,basis:{turn:turn>0?1:-1,
+  v:G.mul(n2,-polarity),radius:q.radius,cuts,...(exportNativeFrame?{native:{axis:S.a,x:S.x,origin:S.p,radius:S.r}}:{}),basis:{turn:turn>0?1:-1,
   finSenses:t.fins.map(id=>A.faces.get(id).sameSense)}}}:{};
  return {face:f.id,...fixtureChart,loopSizes:f.loops.map(l=>l.coedges.length),turn,cos,rails,arcs,radiusError:Math.abs(S.r-q.radius),
          axisError:distance(q.radius,polarity),parallel:G.norm(G.cross(S.a,t0)),
