@@ -1,0 +1,1920 @@
+{
+ "counts": {
+  "sameSpan": {
+   "records": 130,
+   "withCylindersInReadableState": 130,
+   "src": 52,
+   "cached": 52,
+   "cachedExtraAsRadius": 0,
+   "cachedExtraAsDiameter": 0,
+   "shifted": 0
+  },
+  "changedSpan": {
+   "records": 20,
+   "withCylindersInReadableState": 20,
+   "src": 20,
+   "cached": 0,
+   "cachedExtraAsRadius": 0,
+   "cachedExtraAsDiameter": 0,
+   "shifted": 0
+  }
+ },
+ "rows": [
+  [
+   "118a3cb0",
+   7,
+   9000,
+   77,
+   68598,
+   false,
+   {
+    "readable": 5,
+    "src": [
+     0,
+     null,
+     741,
+     5.637851296924623e-18,
+     0
+    ],
+    "cached": [
+     0,
+     null,
+     741,
+     5.637851296924623e-18,
+     0
+    ],
+    "cachedExtraAsRadius": null,
+    "cachedExtraAsDiameter": null,
+    "shifted": null
+   }
+  ],
+  [
+   "118a3cb0",
+   7,
+   9000,
+   125,
+   90358,
+   false,
+   {
+    "readable": 5,
+    "src": [
+     0,
+     null,
+     692,
+     6.6198511613672164e-18,
+     0
+    ],
+    "cached": [
+     0,
+     null,
+     692,
+     6.6198511613672164e-18,
+     0
+    ],
+    "cachedExtraAsRadius": null,
+    "cachedExtraAsDiameter": null,
+    "shifted": null
+   }
+  ],
+  [
+   "118a3cb0",
+   7,
+   9000,
+   178,
+   145827,
+   false,
+   {
+    "readable": 5,
+    "src": [
+     0,
+     null,
+     741,
+     0,
+     0
+    ],
+    "cached": [
+     0,
+     null,
+     741,
+     0,
+     0
+    ],
+    "cachedExtraAsRadius": null,
+    "cachedExtraAsDiameter": null,
+    "shifted": null
+   }
+  ],
+  [
+   "118a3cb0",
+   7,
+   9000,
+   179,
+   146568,
+   false,
+   {
+    "readable": 5,
+    "src": [
+     0,
+     null,
+     692,
+     0,
+     0
+    ],
+    "cached": [
+     0,
+     null,
+     692,
+     0,
+     0
+    ],
+    "cachedExtraAsRadius": null,
+    "cachedExtraAsDiameter": null,
+    "shifted": null
+   }
+  ],
+  [
+   "118a3cb0",
+   12,
+   9000,
+   77,
+   68283,
+   true,
+   {
+    "readable": 7,
+    "src": [
+     0,
+     null,
+     569,
+     0,
+     0
+    ],
+    "cached": null,
+    "cachedExtraAsRadius": null,
+    "cachedExtraAsDiameter": null,
+    "shifted": null
+   }
+  ],
+  [
+   "118a3cb0",
+   12,
+   9000,
+   80,
+   69024,
+   true,
+   {
+    "readable": 7,
+    "src": [
+     0,
+     null,
+     538,
+     0,
+     0
+    ],
+    "cached": null,
+    "cachedExtraAsRadius": null,
+    "cachedExtraAsDiameter": null,
+    "shifted": null
+   }
+  ],
+  [
+   "118a3cb0",
+   12,
+   9000,
+   124,
+   89326,
+   true,
+   {
+    "readable": 7,
+    "src": [
+     0,
+     null,
+     600,
+     0,
+     0
+    ],
+    "cached": null,
+    "cachedExtraAsRadius": null,
+    "cachedExtraAsDiameter": null,
+    "shifted": null
+   }
+  ],
+  [
+   "118a3cb0",
+   12,
+   9000,
+   125,
+   90067,
+   true,
+   {
+    "readable": 7,
+    "src": [
+     0,
+     null,
+     631,
+     0,
+     0
+    ],
+    "cached": null,
+    "cachedExtraAsRadius": null,
+    "cachedExtraAsDiameter": null,
+    "shifted": null
+   }
+  ],
+  [
+   "118a3cb0",
+   138,
+   9000,
+   77,
+   69092,
+   false,
+   {
+    "readable": 7,
+    "src": [
+     0,
+     null,
+     569,
+     0,
+     0
+    ],
+    "cached": [
+     0,
+     null,
+     569,
+     0,
+     0
+    ],
+    "cachedExtraAsRadius": null,
+    "cachedExtraAsDiameter": null,
+    "shifted": null
+   }
+  ],
+  [
+   "118a3cb0",
+   138,
+   9000,
+   80,
+   69833,
+   false,
+   {
+    "readable": 7,
+    "src": [
+     0,
+     null,
+     538,
+     0,
+     0
+    ],
+    "cached": [
+     0,
+     null,
+     538,
+     0,
+     0
+    ],
+    "cachedExtraAsRadius": null,
+    "cachedExtraAsDiameter": null,
+    "shifted": null
+   }
+  ],
+  [
+   "118a3cb0",
+   138,
+   9000,
+   124,
+   93207,
+   false,
+   {
+    "readable": 7,
+    "src": [
+     0,
+     null,
+     600,
+     0,
+     0
+    ],
+    "cached": [
+     0,
+     null,
+     600,
+     0,
+     0
+    ],
+    "cachedExtraAsRadius": null,
+    "cachedExtraAsDiameter": null,
+    "shifted": null
+   }
+  ],
+  [
+   "118a3cb0",
+   138,
+   9000,
+   125,
+   93948,
+   false,
+   {
+    "readable": 7,
+    "src": [
+     0,
+     null,
+     631,
+     0,
+     0
+    ],
+    "cached": [
+     0,
+     null,
+     631,
+     0,
+     0
+    ],
+    "cachedExtraAsRadius": null,
+    "cachedExtraAsDiameter": null,
+    "shifted": null
+   }
+  ],
+  [
+   "118a3cb0",
+   138,
+   9000,
+   178,
+   154837,
+   false,
+   {
+    "readable": 7,
+    "src": [
+     0,
+     null,
+     569,
+     5.637851296924623e-18,
+     0
+    ],
+    "cached": [
+     0,
+     null,
+     569,
+     5.637851296924623e-18,
+     0
+    ],
+    "cachedExtraAsRadius": null,
+    "cachedExtraAsDiameter": null,
+    "shifted": null
+   }
+  ],
+  [
+   "118a3cb0",
+   138,
+   9000,
+   179,
+   155578,
+   false,
+   {
+    "readable": 7,
+    "src": [
+     0,
+     null,
+     631,
+     6.6198511613672164e-18,
+     0
+    ],
+    "cached": [
+     0,
+     null,
+     631,
+     6.6198511613672164e-18,
+     0
+    ],
+    "cachedExtraAsRadius": null,
+    "cachedExtraAsDiameter": null,
+    "shifted": null
+   }
+  ],
+  [
+   "118a3cb0",
+   143,
+   9000,
+   77,
+   68452,
+   false,
+   {
+    "readable": 8,
+    "src": [
+     0,
+     null,
+     569,
+     0,
+     0
+    ],
+    "cached": [
+     0,
+     null,
+     569,
+     0,
+     0
+    ],
+    "cachedExtraAsRadius": null,
+    "cachedExtraAsDiameter": null,
+    "shifted": null
+   }
+  ],
+  [
+   "118a3cb0",
+   143,
+   9000,
+   80,
+   69193,
+   false,
+   {
+    "readable": 8,
+    "src": [
+     0,
+     null,
+     538,
+     0,
+     0
+    ],
+    "cached": [
+     0,
+     null,
+     538,
+     0,
+     0
+    ],
+    "cachedExtraAsRadius": null,
+    "cachedExtraAsDiameter": null,
+    "shifted": null
+   }
+  ],
+  [
+   "118a3cb0",
+   143,
+   9000,
+   124,
+   89495,
+   false,
+   {
+    "readable": 8,
+    "src": [
+     0,
+     null,
+     600,
+     0,
+     0
+    ],
+    "cached": [
+     0,
+     null,
+     600,
+     0,
+     0
+    ],
+    "cachedExtraAsRadius": null,
+    "cachedExtraAsDiameter": null,
+    "shifted": null
+   }
+  ],
+  [
+   "118a3cb0",
+   143,
+   9000,
+   125,
+   90236,
+   false,
+   {
+    "readable": 8,
+    "src": [
+     0,
+     null,
+     631,
+     0,
+     0
+    ],
+    "cached": [
+     0,
+     null,
+     631,
+     0,
+     0
+    ],
+    "cachedExtraAsRadius": null,
+    "cachedExtraAsDiameter": null,
+    "shifted": null
+   }
+  ],
+  [
+   "118a3cb0",
+   143,
+   9000,
+   178,
+   148280,
+   false,
+   {
+    "readable": 8,
+    "src": [
+     0,
+     null,
+     569,
+     5.637851296924623e-18,
+     0
+    ],
+    "cached": [
+     0,
+     null,
+     569,
+     5.637851296924623e-18,
+     0
+    ],
+    "cachedExtraAsRadius": null,
+    "cachedExtraAsDiameter": null,
+    "shifted": null
+   }
+  ],
+  [
+   "118a3cb0",
+   143,
+   9000,
+   179,
+   149021,
+   false,
+   {
+    "readable": 8,
+    "src": [
+     0,
+     null,
+     631,
+     6.6198511613672164e-18,
+     0
+    ],
+    "cached": [
+     0,
+     null,
+     631,
+     6.6198511613672164e-18,
+     0
+    ],
+    "cachedExtraAsRadius": null,
+    "cachedExtraAsDiameter": null,
+    "shifted": null
+   }
+  ],
+  [
+   "118a3cb0",
+   148,
+   9000,
+   77,
+   68306,
+   false,
+   {
+    "readable": 5,
+    "src": [
+     0,
+     null,
+     741,
+     5.637851296924623e-18,
+     0
+    ],
+    "cached": [
+     0,
+     null,
+     741,
+     5.637851296924623e-18,
+     0
+    ],
+    "cachedExtraAsRadius": null,
+    "cachedExtraAsDiameter": null,
+    "shifted": null
+   }
+  ],
+  [
+   "118a3cb0",
+   148,
+   9000,
+   125,
+   90066,
+   false,
+   {
+    "readable": 5,
+    "src": [
+     0,
+     null,
+     692,
+     6.6198511613672164e-18,
+     0
+    ],
+    "cached": [
+     0,
+     null,
+     692,
+     6.6198511613672164e-18,
+     0
+    ],
+    "cachedExtraAsRadius": null,
+    "cachedExtraAsDiameter": null,
+    "shifted": null
+   }
+  ],
+  [
+   "118a3cb0",
+   148,
+   9000,
+   178,
+   145344,
+   false,
+   {
+    "readable": 5,
+    "src": [
+     0,
+     null,
+     741,
+     0,
+     0
+    ],
+    "cached": [
+     0,
+     null,
+     741,
+     0,
+     0
+    ],
+    "cachedExtraAsRadius": null,
+    "cachedExtraAsDiameter": null,
+    "shifted": null
+   }
+  ],
+  [
+   "118a3cb0",
+   148,
+   9000,
+   179,
+   146085,
+   false,
+   {
+    "readable": 5,
+    "src": [
+     0,
+     null,
+     692,
+     0,
+     0
+    ],
+    "cached": [
+     0,
+     null,
+     692,
+     0,
+     0
+    ],
+    "cachedExtraAsRadius": null,
+    "cachedExtraAsDiameter": null,
+    "shifted": null
+   }
+  ],
+  [
+   "118a3cb0",
+   153,
+   9000,
+   77,
+   68304,
+   false,
+   {
+    "readable": 5,
+    "src": [
+     0,
+     null,
+     741,
+     5.637851296924623e-18,
+     0
+    ],
+    "cached": [
+     0,
+     null,
+     741,
+     5.637851296924623e-18,
+     0
+    ],
+    "cachedExtraAsRadius": null,
+    "cachedExtraAsDiameter": null,
+    "shifted": null
+   }
+  ],
+  [
+   "118a3cb0",
+   153,
+   9000,
+   125,
+   90064,
+   false,
+   {
+    "readable": 5,
+    "src": [
+     0,
+     null,
+     692,
+     6.6198511613672164e-18,
+     0
+    ],
+    "cached": [
+     0,
+     null,
+     692,
+     6.6198511613672164e-18,
+     0
+    ],
+    "cachedExtraAsRadius": null,
+    "cachedExtraAsDiameter": null,
+    "shifted": null
+   }
+  ],
+  [
+   "118a3cb0",
+   153,
+   9000,
+   178,
+   145344,
+   false,
+   {
+    "readable": 5,
+    "src": [
+     0,
+     null,
+     741,
+     0,
+     0
+    ],
+    "cached": [
+     0,
+     null,
+     741,
+     0,
+     0
+    ],
+    "cachedExtraAsRadius": null,
+    "cachedExtraAsDiameter": null,
+    "shifted": null
+   }
+  ],
+  [
+   "118a3cb0",
+   153,
+   9000,
+   179,
+   146085,
+   false,
+   {
+    "readable": 5,
+    "src": [
+     0,
+     null,
+     692,
+     0,
+     0
+    ],
+    "cached": [
+     0,
+     null,
+     692,
+     0,
+     0
+    ],
+    "cachedExtraAsRadius": null,
+    "cachedExtraAsDiameter": null,
+    "shifted": null
+   }
+  ],
+  [
+   "118a3cb0",
+   158,
+   9000,
+   77,
+   68300,
+   true,
+   {
+    "readable": 7,
+    "src": [
+     0,
+     null,
+     569,
+     0,
+     0
+    ],
+    "cached": null,
+    "cachedExtraAsRadius": null,
+    "cachedExtraAsDiameter": null,
+    "shifted": null
+   }
+  ],
+  [
+   "118a3cb0",
+   158,
+   9000,
+   80,
+   69041,
+   true,
+   {
+    "readable": 7,
+    "src": [
+     0,
+     null,
+     538,
+     0,
+     0
+    ],
+    "cached": null,
+    "cachedExtraAsRadius": null,
+    "cachedExtraAsDiameter": null,
+    "shifted": null
+   }
+  ],
+  [
+   "118a3cb0",
+   158,
+   9000,
+   124,
+   89343,
+   true,
+   {
+    "readable": 7,
+    "src": [
+     0,
+     null,
+     600,
+     0,
+     0
+    ],
+    "cached": null,
+    "cachedExtraAsRadius": null,
+    "cachedExtraAsDiameter": null,
+    "shifted": null
+   }
+  ],
+  [
+   "118a3cb0",
+   158,
+   9000,
+   125,
+   90084,
+   true,
+   {
+    "readable": 7,
+    "src": [
+     0,
+     null,
+     631,
+     0,
+     0
+    ],
+    "cached": null,
+    "cachedExtraAsRadius": null,
+    "cachedExtraAsDiameter": null,
+    "shifted": null
+   }
+  ],
+  [
+   "118a3cb0",
+   173,
+   9000,
+   77,
+   68303,
+   true,
+   {
+    "readable": 7,
+    "src": [
+     0,
+     null,
+     569,
+     0,
+     0
+    ],
+    "cached": null,
+    "cachedExtraAsRadius": null,
+    "cachedExtraAsDiameter": null,
+    "shifted": null
+   }
+  ],
+  [
+   "118a3cb0",
+   173,
+   9000,
+   80,
+   69044,
+   true,
+   {
+    "readable": 7,
+    "src": [
+     0,
+     null,
+     538,
+     0,
+     0
+    ],
+    "cached": null,
+    "cachedExtraAsRadius": null,
+    "cachedExtraAsDiameter": null,
+    "shifted": null
+   }
+  ],
+  [
+   "118a3cb0",
+   173,
+   9000,
+   124,
+   89346,
+   true,
+   {
+    "readable": 7,
+    "src": [
+     0,
+     null,
+     600,
+     0,
+     0
+    ],
+    "cached": null,
+    "cachedExtraAsRadius": null,
+    "cachedExtraAsDiameter": null,
+    "shifted": null
+   }
+  ],
+  [
+   "118a3cb0",
+   173,
+   9000,
+   125,
+   90087,
+   true,
+   {
+    "readable": 7,
+    "src": [
+     0,
+     null,
+     631,
+     0,
+     0
+    ],
+    "cached": null,
+    "cachedExtraAsRadius": null,
+    "cachedExtraAsDiameter": null,
+    "shifted": null
+   }
+  ],
+  [
+   "118a3cb0",
+   193,
+   9000,
+   77,
+   68467,
+   false,
+   {
+    "readable": 8,
+    "src": [
+     0,
+     null,
+     569,
+     0,
+     0
+    ],
+    "cached": [
+     0,
+     null,
+     569,
+     0,
+     0
+    ],
+    "cachedExtraAsRadius": null,
+    "cachedExtraAsDiameter": null,
+    "shifted": null
+   }
+  ],
+  [
+   "118a3cb0",
+   193,
+   9000,
+   80,
+   69208,
+   false,
+   {
+    "readable": 8,
+    "src": [
+     0,
+     null,
+     538,
+     0,
+     0
+    ],
+    "cached": [
+     0,
+     null,
+     538,
+     0,
+     0
+    ],
+    "cachedExtraAsRadius": null,
+    "cachedExtraAsDiameter": null,
+    "shifted": null
+   }
+  ],
+  [
+   "118a3cb0",
+   193,
+   9000,
+   124,
+   89510,
+   false,
+   {
+    "readable": 8,
+    "src": [
+     0,
+     null,
+     600,
+     0,
+     0
+    ],
+    "cached": [
+     0,
+     null,
+     600,
+     0,
+     0
+    ],
+    "cachedExtraAsRadius": null,
+    "cachedExtraAsDiameter": null,
+    "shifted": null
+   }
+  ],
+  [
+   "118a3cb0",
+   193,
+   9000,
+   125,
+   90251,
+   false,
+   {
+    "readable": 8,
+    "src": [
+     0,
+     null,
+     631,
+     0,
+     0
+    ],
+    "cached": [
+     0,
+     null,
+     631,
+     0,
+     0
+    ],
+    "cachedExtraAsRadius": null,
+    "cachedExtraAsDiameter": null,
+    "shifted": null
+   }
+  ],
+  [
+   "118a3cb0",
+   193,
+   9000,
+   178,
+   148211,
+   false,
+   {
+    "readable": 8,
+    "src": [
+     0,
+     null,
+     569,
+     5.637851296924623e-18,
+     0
+    ],
+    "cached": [
+     0,
+     null,
+     569,
+     5.637851296924623e-18,
+     0
+    ],
+    "cachedExtraAsRadius": null,
+    "cachedExtraAsDiameter": null,
+    "shifted": null
+   }
+  ],
+  [
+   "118a3cb0",
+   193,
+   9000,
+   179,
+   148952,
+   false,
+   {
+    "readable": 8,
+    "src": [
+     0,
+     null,
+     631,
+     6.6198511613672164e-18,
+     0
+    ],
+    "cached": [
+     0,
+     null,
+     631,
+     6.6198511613672164e-18,
+     0
+    ],
+    "cachedExtraAsRadius": null,
+    "cachedExtraAsDiameter": null,
+    "shifted": null
+   }
+  ],
+  [
+   "118a3cb0",
+   198,
+   9000,
+   77,
+   68309,
+   false,
+   {
+    "readable": 5,
+    "src": [
+     0,
+     null,
+     737,
+     5.637851296924623e-18,
+     0
+    ],
+    "cached": [
+     0,
+     null,
+     737,
+     5.637851296924623e-18,
+     0
+    ],
+    "cachedExtraAsRadius": null,
+    "cachedExtraAsDiameter": null,
+    "shifted": null
+   }
+  ],
+  [
+   "118a3cb0",
+   198,
+   9000,
+   125,
+   90069,
+   false,
+   {
+    "readable": 5,
+    "src": [
+     0,
+     null,
+     704,
+     6.6198511613672164e-18,
+     0
+    ],
+    "cached": [
+     0,
+     null,
+     704,
+     6.6198511613672164e-18,
+     0
+    ],
+    "cachedExtraAsRadius": null,
+    "cachedExtraAsDiameter": null,
+    "shifted": null
+   }
+  ],
+  [
+   "118a3cb0",
+   198,
+   9000,
+   178,
+   145578,
+   false,
+   {
+    "readable": 5,
+    "src": [
+     0,
+     null,
+     737,
+     0,
+     0
+    ],
+    "cached": [
+     0,
+     null,
+     737,
+     0,
+     0
+    ],
+    "cachedExtraAsRadius": null,
+    "cachedExtraAsDiameter": null,
+    "shifted": null
+   }
+  ],
+  [
+   "118a3cb0",
+   198,
+   9000,
+   179,
+   146319,
+   false,
+   {
+    "readable": 5,
+    "src": [
+     0,
+     null,
+     704,
+     0,
+     0
+    ],
+    "cached": [
+     0,
+     null,
+     704,
+     0,
+     0
+    ],
+    "cachedExtraAsRadius": null,
+    "cachedExtraAsDiameter": null,
+    "shifted": null
+   }
+  ],
+  [
+   "118a3cb0",
+   203,
+   9000,
+   77,
+   68305,
+   false,
+   {
+    "readable": 5,
+    "src": [
+     0,
+     null,
+     737,
+     5.637851296924623e-18,
+     0
+    ],
+    "cached": [
+     0,
+     null,
+     737,
+     5.637851296924623e-18,
+     0
+    ],
+    "cachedExtraAsRadius": null,
+    "cachedExtraAsDiameter": null,
+    "shifted": null
+   }
+  ],
+  [
+   "118a3cb0",
+   203,
+   9000,
+   125,
+   90065,
+   false,
+   {
+    "readable": 5,
+    "src": [
+     0,
+     null,
+     704,
+     6.6198511613672164e-18,
+     0
+    ],
+    "cached": [
+     0,
+     null,
+     704,
+     6.6198511613672164e-18,
+     0
+    ],
+    "cachedExtraAsRadius": null,
+    "cachedExtraAsDiameter": null,
+    "shifted": null
+   }
+  ],
+  [
+   "118a3cb0",
+   203,
+   9000,
+   178,
+   145654,
+   false,
+   {
+    "readable": 5,
+    "src": [
+     0,
+     null,
+     737,
+     0,
+     0
+    ],
+    "cached": [
+     0,
+     null,
+     737,
+     0,
+     0
+    ],
+    "cachedExtraAsRadius": null,
+    "cachedExtraAsDiameter": null,
+    "shifted": null
+   }
+  ],
+  [
+   "118a3cb0",
+   203,
+   9000,
+   179,
+   146395,
+   false,
+   {
+    "readable": 5,
+    "src": [
+     0,
+     null,
+     704,
+     0,
+     0
+    ],
+    "cached": [
+     0,
+     null,
+     704,
+     0,
+     0
+    ],
+    "cachedExtraAsRadius": null,
+    "cachedExtraAsDiameter": null,
+    "shifted": null
+   }
+  ],
+  [
+   "118a3cb0",
+   208,
+   9000,
+   77,
+   68306,
+   false,
+   {
+    "readable": 5,
+    "src": [
+     0,
+     null,
+     737,
+     5.637851296924623e-18,
+     0
+    ],
+    "cached": [
+     0,
+     null,
+     737,
+     5.637851296924623e-18,
+     0
+    ],
+    "cachedExtraAsRadius": null,
+    "cachedExtraAsDiameter": null,
+    "shifted": null
+   }
+  ],
+  [
+   "118a3cb0",
+   208,
+   9000,
+   125,
+   90066,
+   false,
+   {
+    "readable": 5,
+    "src": [
+     0,
+     null,
+     704,
+     6.6198511613672164e-18,
+     0
+    ],
+    "cached": [
+     0,
+     null,
+     704,
+     6.6198511613672164e-18,
+     0
+    ],
+    "cachedExtraAsRadius": null,
+    "cachedExtraAsDiameter": null,
+    "shifted": null
+   }
+  ],
+  [
+   "118a3cb0",
+   208,
+   9000,
+   178,
+   145657,
+   false,
+   {
+    "readable": 5,
+    "src": [
+     0,
+     null,
+     737,
+     0,
+     0
+    ],
+    "cached": [
+     0,
+     null,
+     737,
+     0,
+     0
+    ],
+    "cachedExtraAsRadius": null,
+    "cachedExtraAsDiameter": null,
+    "shifted": null
+   }
+  ],
+  [
+   "118a3cb0",
+   208,
+   9000,
+   179,
+   146398,
+   false,
+   {
+    "readable": 5,
+    "src": [
+     0,
+     null,
+     704,
+     0,
+     0
+    ],
+    "cached": [
+     0,
+     null,
+     704,
+     0,
+     0
+    ],
+    "cachedExtraAsRadius": null,
+    "cachedExtraAsDiameter": null,
+    "shifted": null
+   }
+  ],
+  [
+   "118a3cb0",
+   233,
+   9000,
+   77,
+   68297,
+   true,
+   {
+    "readable": 7,
+    "src": [
+     0,
+     null,
+     569,
+     0,
+     0
+    ],
+    "cached": null,
+    "cachedExtraAsRadius": null,
+    "cachedExtraAsDiameter": null,
+    "shifted": null
+   }
+  ],
+  [
+   "118a3cb0",
+   233,
+   9000,
+   80,
+   69038,
+   true,
+   {
+    "readable": 7,
+    "src": [
+     0,
+     null,
+     538,
+     0,
+     0
+    ],
+    "cached": null,
+    "cachedExtraAsRadius": null,
+    "cachedExtraAsDiameter": null,
+    "shifted": null
+   }
+  ],
+  [
+   "118a3cb0",
+   233,
+   9000,
+   124,
+   89340,
+   true,
+   {
+    "readable": 7,
+    "src": [
+     0,
+     null,
+     600,
+     0,
+     0
+    ],
+    "cached": null,
+    "cachedExtraAsRadius": null,
+    "cachedExtraAsDiameter": null,
+    "shifted": null
+   }
+  ],
+  [
+   "118a3cb0",
+   233,
+   9000,
+   125,
+   90081,
+   true,
+   {
+    "readable": 7,
+    "src": [
+     0,
+     null,
+     631,
+     0,
+     0
+    ],
+    "cached": null,
+    "cachedExtraAsRadius": null,
+    "cachedExtraAsDiameter": null,
+    "shifted": null
+   }
+  ],
+  [
+   "118a3cb0",
+   238,
+   9000,
+   77,
+   68136,
+   false,
+   {
+    "readable": 7,
+    "src": [
+     0,
+     null,
+     566,
+     0,
+     0
+    ],
+    "cached": [
+     0,
+     null,
+     566,
+     0,
+     0
+    ],
+    "cachedExtraAsRadius": null,
+    "cachedExtraAsDiameter": null,
+    "shifted": null
+   }
+  ],
+  [
+   "118a3cb0",
+   238,
+   9000,
+   80,
+   68877,
+   false,
+   {
+    "readable": 7,
+    "src": [
+     0,
+     null,
+     535,
+     0,
+     0
+    ],
+    "cached": [
+     0,
+     null,
+     535,
+     0,
+     0
+    ],
+    "cachedExtraAsRadius": null,
+    "cachedExtraAsDiameter": null,
+    "shifted": null
+   }
+  ],
+  [
+   "118a3cb0",
+   238,
+   9000,
+   124,
+   89179,
+   false,
+   {
+    "readable": 7,
+    "src": [
+     0,
+     null,
+     597,
+     0,
+     0
+    ],
+    "cached": [
+     0,
+     null,
+     597,
+     0,
+     0
+    ],
+    "cachedExtraAsRadius": null,
+    "cachedExtraAsDiameter": null,
+    "shifted": null
+   }
+  ],
+  [
+   "118a3cb0",
+   238,
+   9000,
+   125,
+   89920,
+   false,
+   {
+    "readable": 7,
+    "src": [
+     0,
+     null,
+     628,
+     0,
+     0
+    ],
+    "cached": [
+     0,
+     null,
+     628,
+     0,
+     0
+    ],
+    "cachedExtraAsRadius": null,
+    "cachedExtraAsDiameter": null,
+    "shifted": null
+   }
+  ],
+  [
+   "118a3cb0",
+   238,
+   9000,
+   178,
+   141044,
+   false,
+   {
+    "readable": 7,
+    "src": [
+     0,
+     null,
+     566,
+     5.637851296924623e-18,
+     0
+    ],
+    "cached": [
+     0,
+     null,
+     566,
+     5.637851296924623e-18,
+     0
+    ],
+    "cachedExtraAsRadius": null,
+    "cachedExtraAsDiameter": null,
+    "shifted": null
+   }
+  ],
+  [
+   "118a3cb0",
+   238,
+   9000,
+   179,
+   141785,
+   false,
+   {
+    "readable": 7,
+    "src": [
+     0,
+     null,
+     628,
+     6.6198511613672164e-18,
+     0
+    ],
+    "cached": [
+     0,
+     null,
+     628,
+     6.6198511613672164e-18,
+     0
+    ],
+    "cachedExtraAsRadius": null,
+    "cachedExtraAsDiameter": null,
+    "shifted": null
+   }
+  ],
+  [
+   "118a3cb0",
+   243,
+   9000,
+   77,
+   68448,
+   true,
+   {
+    "readable": 8,
+    "src": [
+     0,
+     null,
+     569,
+     0,
+     0
+    ],
+    "cached": null,
+    "cachedExtraAsRadius": null,
+    "cachedExtraAsDiameter": null,
+    "shifted": null
+   }
+  ],
+  [
+   "118a3cb0",
+   243,
+   9000,
+   80,
+   69189,
+   true,
+   {
+    "readable": 8,
+    "src": [
+     0,
+     null,
+     538,
+     0,
+     0
+    ],
+    "cached": null,
+    "cachedExtraAsRadius": null,
+    "cachedExtraAsDiameter": null,
+    "shifted": null
+   }
+  ],
+  [
+   "118a3cb0",
+   243,
+   9000,
+   124,
+   89491,
+   true,
+   {
+    "readable": 8,
+    "src": [
+     0,
+     null,
+     600,
+     0,
+     0
+    ],
+    "cached": null,
+    "cachedExtraAsRadius": null,
+    "cachedExtraAsDiameter": null,
+    "shifted": null
+   }
+  ],
+  [
+   "118a3cb0",
+   243,
+   9000,
+   125,
+   90232,
+   true,
+   {
+    "readable": 8,
+    "src": [
+     0,
+     null,
+     631,
+     0,
+     0
+    ],
+    "cached": null,
+    "cachedExtraAsRadius": null,
+    "cachedExtraAsDiameter": null,
+    "shifted": null
+   }
+  ],
+  [
+   "118a3cb0",
+   248,
+   9000,
+   77,
+   64626,
+   false,
+   {
+    "readable": 5,
+    "src": [
+     0,
+     null,
+     738,
+     5.637851296924623e-18,
+     0
+    ],
+    "cached": [
+     0,
+     null,
+     738,
+     5.637851296924623e-18,
+     0
+    ],
+    "cachedExtraAsRadius": null,
+    "cachedExtraAsDiameter": null,
+    "shifted": null
+   }
+  ],
+  [
+   "118a3cb0",
+   248,
+   9000,
+   125,
+   86386,
+   false,
+   {
+    "readable": 5,
+    "src": [
+     0,
+     null,
+     689,
+     6.6198511613672164e-18,
+     0
+    ],
+    "cached": [
+     0,
+     null,
+     689,
+     6.6198511613672164e-18,
+     0
+    ],
+    "cachedExtraAsRadius": null,
+    "cachedExtraAsDiameter": null,
+    "shifted": null
+   }
+  ],
+  [
+   "118a3cb0",
+   248,
+   9000,
+   178,
+   141777,
+   false,
+   {
+    "readable": 5,
+    "src": [
+     0,
+     null,
+     738,
+     0,
+     0
+    ],
+    "cached": [
+     0,
+     null,
+     738,
+     0,
+     0
+    ],
+    "cachedExtraAsRadius": null,
+    "cachedExtraAsDiameter": null,
+    "shifted": null
+   }
+  ],
+  [
+   "118a3cb0",
+   248,
+   9000,
+   179,
+   142518,
+   false,
+   {
+    "readable": 5,
+    "src": [
+     0,
+     null,
+     689,
+     0,
+     0
+    ],
+    "cached": [
+     0,
+     null,
+     689,
+     0,
+     0
+    ],
+    "cachedExtraAsRadius": null,
+    "cachedExtraAsDiameter": null,
+    "shifted": null
+   }
+  ]
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "counts": {
+  "checkedCache": 2,
+  "differentObjectInOtherConfig": 0,
+  "directionWithin1e12": 2,
+  "lengthBits": 1,
+  "lengthWithin1nm": 1,
+  "literalSources": 3,
+  "mismatchedOwn": 1,
+  "mismatchedOwnSameEndPoint": 1,
+  "mismatchedOwnSameInfiniteAxis": 1,
+  "noCheckedSource": 1,
+  "otherObjectInSameConfig": 0,
+  "sameEndPoint": 2,
+  "sameInfiniteAxis": 2,
+  "sameObjectInOtherConfig": 0,
+  "shiftedDirectionMatches": 0,
+  "shiftedLengthMatches": 0,
+  "shiftedStartMatches": 0,
+  "shortSources": 0,
+  "startBits": 1,
+  "startWithin1nm": 1,
+  "tailRepeatsHalfLength": 0,
+  "tailRepeatsLength": 0,
+  "testedIntervals": 3
+ },
+ "rows": [
+  [
+   "cc601f9c",
+   7,
+   10000,
+   40,
+   41,
+   24840,
+   24553,
+   true,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   [],
+   0.0
+  ],
+  [
+   "9daec1bb",
+   27,
+   7000,
+   97,
+   98,
+   35698,
+   35251,
+   true,
+   0.2559999999999999,
+   0.256,
+   0.0,
+   1.1102230246251565e-16,
+   [],
+   0.0
+  ]
+ ]
+}

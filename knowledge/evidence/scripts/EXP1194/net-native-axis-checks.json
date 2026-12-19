@@ -1,0 +1,90 @@
+{
+ "counts": {
+  "sameSpan": {
+   "records": 1,
+   "withCylindersInReadableState": 1,
+   "src": 1,
+   "cached": 1,
+   "cachedExtraAsRadius": 1,
+   "cachedExtraAsDiameter": 0,
+   "shifted": 0
+  },
+  "changedSpan": {
+   "records": 1,
+   "withCylindersInReadableState": 1,
+   "src": 1,
+   "cached": 1,
+   "cachedExtraAsRadius": 1,
+   "cachedExtraAsDiameter": 0,
+   "shifted": 0
+  }
+ },
+ "rows": [
+  [
+   "9daec1bb",
+   27,
+   7000,
+   97,
+   35698,
+   true,
+   {
+    "readable": 7,
+    "src": [
+     0,
+     null,
+     721,
+     0,
+     0
+    ],
+    "cached": [
+     0,
+     null,
+     721,
+     0,
+     0
+    ],
+    "cachedExtraAsRadius": [
+     0,
+     null,
+     721,
+     0
+    ],
+    "cachedExtraAsDiameter": null,
+    "shifted": null
+   }
+  ],
+  [
+   "cc601f9c",
+   7,
+   10000,
+   40,
+   24840,
+   false,
+   {
+    "readable": 3,
+    "src": [
+     0,
+     null,
+     25,
+     0,
+     0
+    ],
+    "cached": [
+     0,
+     null,
+     25,
+     0,
+     0
+    ],
+    "cachedExtraAsRadius": [
+     0,
+     null,
+     55,
+     0
+    ],
+    "cachedExtraAsDiameter": null,
+    "shifted": null
+   }
+  ]
+ ]
+}
