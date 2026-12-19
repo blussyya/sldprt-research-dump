@@ -1,0 +1,336 @@
+[
+ {
+  "file": "afbee158fc56f49a436d36ef0b72db51c336ba3082f70c289186fe1239480ce4",
+  "code": 10000,
+  "face": 2354,
+  "stage": [
+   0,
+   2037
+  ],
+  "seed": 1556,
+  "previous": [
+   0,
+   2038
+  ],
+  "evidence": [
+   {
+    "id": 2293,
+    "type": "spcurve",
+    "sameChart": true,
+    "samples": 71,
+    "maxEarlier": 0.000002141875796288054,
+    "aboveNanometre": 13,
+    "domain": [
+     1.9742847572171172e-16,
+     0.4278471961541493
+    ],
+    "endResidual": 1.8226209247739323e-17,
+    "interval": "stored trim"
+   },
+   {
+    "id": 2299,
+    "type": "intersection",
+    "sameChart": false,
+    "samples": 0,
+    "maxEarlier": 0,
+    "aboveNanometre": 0,
+    "domain": null,
+    "endResidual": null
+   },
+   {
+    "id": 2308,
+    "type": "spcurve",
+    "sameChart": true,
+    "samples": 71,
+    "maxEarlier": 0.0000021418757962937685,
+    "aboveNanometre": 13,
+    "domain": [
+     0,
+     0.45238530481841577
+    ],
+    "endResidual": 2.1942709178604383e-17,
+    "interval": "stored trim"
+   }
+  ]
+ },
+ {
+  "file": "afbee158fc56f49a436d36ef0b72db51c336ba3082f70c289186fe1239480ce4",
+  "code": 10000,
+  "face": 2350,
+  "stage": [
+   0,
+   2037
+  ],
+  "seed": 1578,
+  "previous": [
+   0,
+   2038
+  ],
+  "evidence": [
+   {
+    "id": 2311,
+    "type": "spcurve",
+    "sameChart": true,
+    "samples": 71,
+    "maxEarlier": 6.523129843703162e-7,
+    "aboveNanometre": 12,
+    "domain": [
+     0,
+     0.33670699017577227
+    ],
+    "endResidual": 7.05981306231723e-18,
+    "interval": "projected native endpoints"
+   },
+   {
+    "id": 2300,
+    "type": "intersection",
+    "sameChart": false,
+    "samples": 0,
+    "maxEarlier": 0,
+    "aboveNanometre": 0,
+    "domain": null,
+    "endResidual": null
+   },
+   {
+    "id": 2318,
+    "type": "spcurve",
+    "sameChart": true,
+    "samples": 71,
+    "maxEarlier": 6.523129843617644e-7,
+    "aboveNanometre": 11,
+    "domain": [
+     0,
+     0.34190808972536174
+    ],
+    "endResidual": 2.1174998587429786e-17,
+    "interval": "projected native endpoints"
+   }
+  ]
+ },
+ {
+  "file": "afbee158fc56f49a436d36ef0b72db51c336ba3082f70c289186fe1239480ce4",
+  "code": 10000,
+  "face": 2399,
+  "stage": [
+   0,
+   2037
+  ],
+  "seed": 1600,
+  "previous": [
+   0,
+   2038
+  ],
+  "evidence": [
+   {
+    "id": 2320,
+    "type": "spcurve",
+    "sameChart": true,
+    "samples": 71,
+    "maxEarlier": 7.61830623625663e-7,
+    "aboveNanometre": 12,
+    "domain": [
+     0.6707360951994685,
+     1
+    ],
+    "endResidual": 8.182674270850422e-18,
+    "interval": "projected native endpoints"
+   },
+   {
+    "id": 2301,
+    "type": "intersection",
+    "sameChart": false,
+    "samples": 0,
+    "maxEarlier": 0,
+    "aboveNanometre": 0,
+    "domain": null,
+    "endResidual": null
+   },
+   {
+    "id": 2305,
+    "type": "spcurve",
+    "sameChart": true,
+    "samples": 71,
+    "maxEarlier": 7.618306236405686e-7,
+    "aboveNanometre": 13,
+    "domain": [
+     0.6760319976066583,
+     0.9999999999999959
+    ],
+    "endResidual": 4.682197095684425e-18,
+    "interval": "projected native endpoints"
+   }
+  ]
+ },
+ {
+  "file": "afbee158fc56f49a436d36ef0b72db51c336ba3082f70c289186fe1239480ce4",
+  "code": 10000,
+  "face": 2403,
+  "stage": [
+   0,
+   2037
+  ],
+  "seed": 1622,
+  "previous": [
+   0,
+   2038
+  ],
+  "evidence": [
+   {
+    "id": 2297,
+    "type": "spcurve",
+    "sameChart": true,
+    "samples": 71,
+    "maxEarlier": 8.820484771811016e-7,
+    "aboveNanometre": 12,
+    "domain": [
+     0.6370025375451738,
+     1
+    ],
+    "endResidual": 7.142580403865768e-18,
+    "interval": "projected native endpoints"
+   },
+   {
+    "id": 2303,
+    "type": "intersection",
+    "sameChart": false,
+    "samples": 0,
+    "maxEarlier": 0,
+    "aboveNanometre": 0,
+    "domain": null,
+    "endResidual": null
+   },
+   {
+    "id": 2313,
+    "type": "spcurve",
+    "sameChart": true,
+    "samples": 71,
+    "maxEarlier": 8.820484771818675e-7,
+    "aboveNanometre": 12,
+    "domain": [
+     0.6370025375451733,
+     1
+    ],
+    "endResidual": 2.2020784036932247e-17,
+    "interval": "projected native endpoints"
+   }
+  ]
+ },
+ {
+  "file": "afbee158fc56f49a436d36ef0b72db51c336ba3082f70c289186fe1239480ce4",
+  "code": 10000,
+  "face": 2407,
+  "stage": [
+   0,
+   2037
+  ],
+  "seed": 1644,
+  "previous": [
+   0,
+   2038
+  ],
+  "evidence": [
+   {
+    "id": 2316,
+    "type": "spcurve",
+    "sameChart": true,
+    "samples": 71,
+    "maxEarlier": 0.0000021986885078914553,
+    "aboveNanometre": 13,
+    "domain": [
+     0.5475801728360247,
+     1
+    ],
+    "endResidual": 1.8805204612058253e-17,
+    "interval": "stored trim"
+   },
+   {
+    "id": 2304,
+    "type": "intersection",
+    "sameChart": false,
+    "samples": 0,
+    "maxEarlier": 0,
+    "aboveNanometre": 0,
+    "domain": null,
+    "endResidual": null
+   },
+   {
+    "id": 2290,
+    "type": "spcurve",
+    "sameChart": true,
+    "samples": 71,
+    "maxEarlier": 0.000002198688507877641,
+    "aboveNanometre": 13,
+    "domain": [
+     0.5721167345858745,
+     1
+    ],
+    "endResidual": 5.222209201006511e-18,
+    "interval": "stored trim"
+   }
+  ]
+ },
+ {
+  "file": "afbee158fc56f49a436d36ef0b72db51c336ba3082f70c289186fe1239480ce4",
+  "code": 10000,
+  "face": 2411,
+  "stage": [
+   0,
+   2037
+  ],
+  "seed": 1742,
+  "previous": [
+   0,
+   2038
+  ],
+  "evidence": [
+   {
+    "id": 2306,
+    "type": "spcurve",
+    "sameChart": true,
+    "samples": 71,
+    "maxEarlier": 0,
+    "aboveNanometre": 0,
+    "domain": [
+     0.2619775063721632,
+     0.8014200259899548
+    ],
+    "endResidual": 2.9751424271271155e-18,
+    "interval": "projected native endpoints"
+   },
+   {
+    "id": 2302,
+    "type": "intersection",
+    "sameChart": false,
+    "samples": 0,
+    "maxEarlier": 0,
+    "aboveNanometre": 0,
+    "domain": null,
+    "endResidual": null
+   },
+   {
+    "id": 2295,
+    "type": "spcurve",
+    "sameChart": true,
+    "samples": 71,
+    "maxEarlier": 0,
+    "aboveNanometre": 0,
+    "domain": [
+     0.24586956176413358,
+     0.8014200259899548
+    ],
+    "endResidual": 4.722145448560269e-17,
+    "interval": "projected native endpoints"
+   },
+   {
+    "id": 2323,
+    "type": "intersection",
+    "sameChart": false,
+    "samples": 0,
+    "maxEarlier": 0,
+    "aboveNanometre": 0,
+    "domain": null,
+    "endResidual": null
+   }
+  ]
+ }
+]
