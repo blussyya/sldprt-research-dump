@@ -1,0 +1,317 @@
+{
+ "file": "f0b9a118",
+ "code": 18000,
+ "helix": 77,
+ "sweep": 84,
+ "body": 2,
+ "axisFace": 27,
+ "chartSamples": 4001,
+ "edgeSamples": 3201,
+ "charts": [
+  {
+   "face": 169,
+   "nativeWords": [
+    9,
+    1
+   ],
+   "degrees": [
+    1,
+    2
+   ],
+   "controlCounts": [
+    2,
+    169
+   ],
+   "rails": [
+    {
+     "turns": 13.888894933109729,
+     "axialSpanMetres": 0.006249479191684687,
+     "radiusMetres": [
+      0.0010064374999999995,
+      0.0010064375000000006
+     ],
+     "pitchResidualMetres": 6.778253567847961e-7,
+     "reversePitchResidualMetres": 0.012499481911584065,
+     "largerPitchResidualMetres": 0.00006309902160628843,
+     "smallerPitchResidualMetres": 0.00006277997287954407,
+     "turnExcess": 1.0000060442208412,
+     "heightExcessMetres": 0.00044947919168468724
+    },
+    {
+     "turns": 13.888894933109729,
+     "axialSpanMetres": 0.006249479191684687,
+     "radiusMetres": [
+      0.0011282187499999994,
+      0.0011282187500000005
+     ],
+     "pitchResidualMetres": 6.778253567839287e-7,
+     "reversePitchResidualMetres": 0.012499481911584065,
+     "largerPitchResidualMetres": 0.00006309902160628843,
+     "smallerPitchResidualMetres": 0.00006277997287954494,
+     "turnExcess": 1.0000060442208412,
+     "heightExcessMetres": 0.00044947919168468724
+    },
+    {
+     "turns": 13.888894933109729,
+     "axialSpanMetres": 0.006249479191684687,
+     "radiusMetres": [
+      0.0012499999999999994,
+      0.0012500000000000005
+     ],
+     "pitchResidualMetres": 6.778253567847961e-7,
+     "reversePitchResidualMetres": 0.012499481911584065,
+     "largerPitchResidualMetres": 0.00006309902160628843,
+     "smallerPitchResidualMetres": 0.00006277997287954407,
+     "turnExcess": 1.0000060442208412,
+     "heightExcessMetres": 0.00044947919168468724
+    }
+   ]
+  },
+  {
+   "face": 172,
+   "nativeWords": [
+    6,
+    1
+   ],
+   "degrees": [
+    1,
+    2
+   ],
+   "controlCounts": [
+    2,
+    169
+   ],
+   "rails": [
+    {
+     "turns": 13.888894933109727,
+     "axialSpanMetres": 0.006249479191684686,
+     "radiusMetres": [
+      0.0010064374999999995,
+      0.0010064375000000004
+     ],
+     "pitchResidualMetres": 6.778253567856635e-7,
+     "reversePitchResidualMetres": 0.012499481911584061,
+     "largerPitchResidualMetres": 0.00006309902160628843,
+     "smallerPitchResidualMetres": 0.00006277997287954494,
+     "turnExcess": 1.0000060442208394,
+     "heightExcessMetres": 0.0004494791916846864
+    },
+    {
+     "turns": 13.888894933109727,
+     "axialSpanMetres": 0.006249479191684686,
+     "radiusMetres": [
+      0.0010064374999999993,
+      0.0010064375000000004
+     ],
+     "pitchResidualMetres": 6.778253567856635e-7,
+     "reversePitchResidualMetres": 0.012499481911584061,
+     "largerPitchResidualMetres": 0.00006309902160628843,
+     "smallerPitchResidualMetres": 0.00006277997287954494,
+     "turnExcess": 1.0000060442208394,
+     "heightExcessMetres": 0.0004494791916846864
+    },
+    {
+     "turns": 13.888894933109727,
+     "axialSpanMetres": 0.006249479191684686,
+     "radiusMetres": [
+      0.0010064374999999995,
+      0.0010064375000000004
+     ],
+     "pitchResidualMetres": 6.778253567856635e-7,
+     "reversePitchResidualMetres": 0.012499481911584061,
+     "largerPitchResidualMetres": 0.00006309902160628843,
+     "smallerPitchResidualMetres": 0.00006277997287954494,
+     "turnExcess": 1.0000060442208394,
+     "heightExcessMetres": 0.0004494791916846864
+    }
+   ]
+  },
+  {
+   "face": 175,
+   "nativeWords": [
+    10,
+    1
+   ],
+   "degrees": [
+    1,
+    2
+   ],
+   "controlCounts": [
+    2,
+    169
+   ],
+   "rails": [
+    {
+     "turns": 13.888892814543937,
+     "axialSpanMetres": 0.006249478208495837,
+     "radiusMetres": [
+      0.0012499999999999994,
+      0.0012500000000000005
+     ],
+     "pitchResidualMetres": 6.778238505356776e-7,
+     "reversePitchResidualMetres": 0.012499479975040608,
+     "largerPitchResidualMetres": 0.00006309902279355486,
+     "smallerPitchResidualMetres": 0.00006277997395654454,
+     "turnExcess": 1.000003925655049,
+     "heightExcessMetres": 0.00044947820849583747
+    },
+    {
+     "turns": 13.888892814543937,
+     "axialSpanMetres": 0.006249478208495837,
+     "radiusMetres": [
+      0.0011282187499999992,
+      0.0011282187500000007
+     ],
+     "pitchResidualMetres": 6.778238505356776e-7,
+     "reversePitchResidualMetres": 0.012499479975040608,
+     "largerPitchResidualMetres": 0.00006309902279355573,
+     "smallerPitchResidualMetres": 0.00006277997395654454,
+     "turnExcess": 1.000003925655049,
+     "heightExcessMetres": 0.00044947820849583747
+    },
+    {
+     "turns": 13.888892814543937,
+     "axialSpanMetres": 0.006249478208495837,
+     "radiusMetres": [
+      0.0010064374999999995,
+      0.0010064375000000004
+     ],
+     "pitchResidualMetres": 6.778238505356776e-7,
+     "reversePitchResidualMetres": 0.012499479975040608,
+     "largerPitchResidualMetres": 0.00006309902279355486,
+     "smallerPitchResidualMetres": 0.00006277997395654454,
+     "turnExcess": 1.000003925655049,
+     "heightExcessMetres": 0.00044947820849583747
+    }
+   ]
+  }
+ ],
+ "evaluatedEdges": [
+  {
+   "edge": 136,
+   "basis": "spcurve",
+   "turns": 7.067899292141149e-17,
+   "axialSpanMetres": 0.000140620874939496,
+   "radiusMetres": [
+    0.0010064374999999997,
+    0.0012499999999999998
+   ],
+   "pitchResidualMetres": 0.00014062087493949598,
+   "reversePitchResidualMetres": 0.00014062087493949604,
+   "largerPitchResidualMetres": 0.00014062087493949598,
+   "smallerPitchResidualMetres": 0.00014062087493949598,
+   "turnExcess": -12.888888888888888,
+   "heightExcessMetres": -0.005659379125060504
+  },
+  {
+   "edge": 137,
+   "basis": "spcurve",
+   "turns": 0,
+   "axialSpanMetres": 0.00011249669995159854,
+   "radiusMetres": [
+    0.0010064375,
+    0.0010064375000000004
+   ],
+   "pitchResidualMetres": 0.00011249669995159854,
+   "reversePitchResidualMetres": 0.00011249669995159854,
+   "largerPitchResidualMetres": 0.00011249669995159854,
+   "smallerPitchResidualMetres": 0.00011249669995159854,
+   "turnExcess": -12.888888888888888,
+   "heightExcessMetres": -0.005687503300048401
+  },
+  {
+   "edge": 138,
+   "basis": "spcurve",
+   "turns": 0,
+   "axialSpanMetres": 0.000140620874939496,
+   "radiusMetres": [
+    0.0010064375000000002,
+    0.0012500000000000002
+   ],
+   "pitchResidualMetres": 0.000140620874939496,
+   "reversePitchResidualMetres": 0.000140620874939496,
+   "largerPitchResidualMetres": 0.000140620874939496,
+   "smallerPitchResidualMetres": 0.000140620874939496,
+   "turnExcess": -12.888888888888888,
+   "heightExcessMetres": -0.005659379125060504
+  },
+  {
+   "edge": 142,
+   "basis": "bspline",
+   "turns": 12.765349904430646,
+   "axialSpanMetres": 0.005743230841708887,
+   "radiusMetres": [
+    0.0010064374999999995,
+    0.0010064375000000004
+   ],
+   "pitchResidualMetres": 0.0000013312062155971475,
+   "reversePitchResidualMetres": 0.011487638298702679,
+   "largerPitchResidualMetres": 0.000058695646235511385,
+   "smallerPitchResidualMetres": 0.000057070990133420776,
+   "turnExcess": -0.12353898445824107,
+   "heightExcessMetres": -0.00005676915829111277
+  },
+  {
+   "edge": 144,
+   "basis": "spcurve",
+   "turns": 13.012437843223013,
+   "axialSpanMetres": 0.005855726558471636,
+   "radiusMetres": [
+    0.0010064374999999995,
+    0.0010064375000000004
+   ],
+   "pitchResidualMetres": 0.0000013312062105729546,
+   "reversePitchResidualMetres": 0.011711323587921992,
+   "largerPitchResidualMetres": 0.0000585010061195778,
+   "smallerPitchResidualMetres": 0.000059487305984639964,
+   "turnExcess": 0.12354895433412594,
+   "heightExcessMetres": 0.00005572655847163599
+  },
+  {
+   "edge": 146,
+   "basis": "spcurve",
+   "turns": 13.325489747463129,
+   "axialSpanMetres": 0.005996345611590289,
+   "radiusMetres": [
+    0.0012499999999999998,
+    0.0012500000000000005
+   ],
+   "pitchResidualMetres": 0.0000012145204344483906,
+   "reversePitchResidualMetres": 0.011992815997948696,
+   "largerPitchResidualMetres": 0.000060160339796863464,
+   "smallerPitchResidualMetres": 0.00006064820627933124,
+   "turnExcess": 0.43660085857424136,
+   "heightExcessMetres": 0.00019634561159028938
+  },
+  {
+   "edge": 152,
+   "basis": "spcurve",
+   "turns": 12.45229407453552,
+   "axialSpanMetres": 0.005602609966769391,
+   "radiusMetres": [
+    0.0012499999999999994,
+    0.0012500000000000007
+   ],
+   "pitchResidualMetres": 0.000001076957691011158,
+   "reversePitchResidualMetres": 0.011206142300310374,
+   "largerPitchResidualMetres": 0.000057033005397535454,
+   "smallerPitchResidualMetres": 0.000055915119573919474,
+   "turnExcess": -0.4365948143533682,
+   "heightExcessMetres": -0.00019739003323060878
+  }
+ ],
+ "unevaluatedEdges": [
+  [
+   141,
+   "intersection"
+  ],
+  [
+   143,
+   "intersection"
+  ],
+  [
+   145,
+   "intersection"
+  ]
+ ]
+}
