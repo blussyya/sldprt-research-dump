@@ -1,0 +1,97 @@
+{
+ "counts": {
+  "checkedCandidates": 2,
+  "checkedWireContacts": 5,
+  "matchedIndexedTarget": 2,
+  "oneMarkerRun": 2,
+  "uniqueIDAndUnitRead": 2,
+  "wordEqualsSavedCode": 0
+ },
+ "rows": [
+  {
+   "childAt": 73128,
+   "code": 10000,
+   "contact": 73045,
+   "file": "d799e9a3",
+   "form": 2,
+   "stream": 7,
+   "unread": "short"
+  },
+  {
+   "childAt": 54235,
+   "code": 15000,
+   "contact": 54152,
+   "file": "0d68d32d",
+   "form": 2,
+   "idControls": [
+    0
+   ],
+   "kind": "shortThenReferenceCurve",
+   "kinds": [
+    "Feature"
+   ],
+   "literalTargetClass": [
+    "moHelix_c"
+   ],
+   "markers": [
+    3
+   ],
+   "nextRecordFrom": "short",
+   "retainedWord": 4400,
+   "stream": 9,
+   "target": 382,
+   "targetAt": 54346,
+   "unitAt": 54418,
+   "unitControls": [
+    0
+   ]
+  },
+  {
+   "childAt": 145915,
+   "code": 16000,
+   "contact": 145832,
+   "file": "2f121983",
+   "form": 2,
+   "stream": 9,
+   "unread": "circle"
+  },
+  {
+   "childAt": 69489,
+   "code": 16000,
+   "contact": 69428,
+   "file": "d0d61cde",
+   "form": 1,
+   "stream": 10,
+   "unread": "synchronization"
+  },
+  {
+   "childAt": 59410,
+   "code": 18000,
+   "contact": 59327,
+   "file": "f0b9a118",
+   "form": 2,
+   "idControls": [
+    0
+   ],
+   "kind": "shortThenReferenceCurve",
+   "kinds": [
+    "Feature"
+   ],
+   "literalTargetClass": [
+    "moHelix_c"
+   ],
+   "markers": [
+    3
+   ],
+   "nextRecordFrom": "short",
+   "retainedWord": 16000,
+   "stream": 10,
+   "target": 77,
+   "targetAt": 59525,
+   "unitAt": 59601,
+   "unitControls": [
+    0
+   ]
+  }
+ ]
+}

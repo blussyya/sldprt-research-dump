@@ -1,0 +1,53 @@
+{
+ "affectedStreams": 2,
+ "byLabel": {
+  "wirePathComponent.componentSelectorUnknown": 8,
+  "wirePathComponent.componentTag": 4,
+  "wirePathComponent.featureId": 8,
+  "wirePathComponent.literalClassName": 44,
+  "wirePathComponent.literalDeclaration": 12,
+  "wirePathComponent.markerZero": 8,
+  "wirePathComponent.retainedReleaseWordUnknown": 8,
+  "wirePathComponent.sentinelWords": 24,
+  "wirePathComponent.unitValueUnknown": 16,
+  "wirePathComponent.wrapperTag": 4
+ },
+ "byStream": {
+  "Config-N-ResolvedFeatures": 136
+ },
+ "checkedRareCopiedNames": {
+  "100": 1,
+  "44": 3,
+  "46": 52,
+  "78": 1
+ },
+ "conflicts": {},
+ "deltaSHA256": "486a7c14a6fbf515ac657c537e8d96b0264ca2b48e03c2d21c292ac8f029ea2d",
+ "expandedExplicitUnknown": 179266,
+ "extractedExplicitUnknown": 15092142,
+ "newExtractedBytes": 136,
+ "refinedByLabel": {},
+ "refinedExtractedBytes": 0,
+ "refinedPlacementBytes": 44,
+ "remainingBytes": {
+  "expanded": 13994,
+  "extracted": 9562972
+ },
+ "remainingCAMStream": 477508,
+ "remainingCMgr": 566859,
+ "remainingCnfgObjs": 37907,
+ "remainingConfigN": 1538334,
+ "remainingDisplayLists": 763357,
+ "remainingDownstreamIdData": 0,
+ "remainingExpanded": {
+  "DisplayLists__ZLB": 5338,
+  "DisplayLists__Zip": 410,
+  "VisualStates__ZLB": 8246
+ },
+ "remainingOleItems": 0,
+ "remainingResolvedFeatures": 5056136,
+ "remainingVisualStates": 341728,
+ "verifiedCompoundEdges": 231,
+ "verifiedCopiedShortNames": 7809,
+ "verifiedTerminalNames": 121
+}
