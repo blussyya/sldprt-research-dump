@@ -1,0 +1,9 @@
+# Planar rectangle diagonal transfer plan (2026-12-19)
+
+Test the C14 sphere labels at exact writer codes 4700 (rising) and 15000 (falling) on native rectangles in the 62 EXP-1292 documented SolidWorks part/STL pairs. Use no saved display bytes. The sphere inputs set the labels and supply no rectangle test cases.
+
+A source candidate is on the selected solid head, has one closed loop with four straight coedges, and uses exactly two locations along each axis of its saved plane chart. Use a 20 nm projection and rectangularity limit. Preserve the four native corners in FIN traversal order and classify the chart low/low to high/high diagonal as rising. Use the selected source for the archived frame and the EXP-160 millimetre unit witness.
+
+Require a native proof of no positive-space translation before scoring. Bound the complete solid using plane, cone and cylinder generator extrema and analytic line, circle and ellipse trim intervals as available. Allow a 1 pm numerical guard on the computed lower bounds. No archive setting is assigned from this proof. It removes the distinction between unshifted and positive-space translation for these controls, to the stated bound; exact unshifted output bits are still the score. Exclude unsupported surfaces or unresolved trim bounds rather than choose a translation using an STL. No fit to the STL position or to the parts that fail the unshifted check.
+
+Freeze the source corner encodings and both diagonal labels before opening the binary STL. Compare each of the four native three-corner subsets against stored facets. Require unique native ownership and one occurrence each of two triangles sharing a diagonal. Compare raw binary32 corner bits and a separate control that ignores only zero signs. Keep unmatched and ambiguous faces. Report the subset outside EXP-1049's previously compared six-face STL payloads separately. These are file-level holdouts, without a claim of independent CAD design histories.
