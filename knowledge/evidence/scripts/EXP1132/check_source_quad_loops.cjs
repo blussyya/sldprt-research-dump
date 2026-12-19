@@ -1,7 +1,8 @@
 'use strict';
 
 const fs=require('node:fs'),p=require('node:path'),z=require('node:zlib'),{createHash}=require('node:crypto');
-const [root,maps,reader,scripts,source,depthReport,orientationReport]=process.argv.slice(2).map(x=>p.resolve(x));
+const [root,maps,reader,scripts,source,depthReport,orientationReport]=process.argv.slice(2).filter(x=>!x.startsWith("--owner=")).map(x=>p.resolve(x));
+const owner=Number(process.argv.find(x=>x.startsWith("--owner="))?.slice(8)??139);
 const P=require(reader+'/src/parasolid/partition'),XT=require(reader+'/src/parasolid/xt'),G=require(reader+'/src/geom/eval');
 const {delta}=require(scripts+'/EXP659/delta_with_forks.cjs');
 const codec={inflateRaw:z.inflateRawSync,inflate:z.inflateSync},T=1e-9;
@@ -14,7 +15,7 @@ const pointKey=v=>v.map(x=>Math.fround(x)||0).join(':');
 const group=v=>[...new Set(v.map(pointKey))].sort().join('|');
 const loopTris=[2,3,1,1,3,0];
 const depths=JSON.parse(fs.readFileSync(depthReport)),height=new Map(depths.map(x=>[x.stream,[x.nearLevel,x.farLevel]])),out=[];
-const W=JSON.parse(fs.readFileSync(source)).rows.filter(r=>r.owner===139&&r.primary.some(x=>x[2]==='line'));
+const W=JSON.parse(fs.readFileSync(source)).rows.filter(r=>r.owner===owner&&r.primary.some(x=>x[2]==='line'));
 for(const r of W){
  r.states=0;r.pairs=[];r.closedCount=0;r.unmatchedName=0;
  const H=height.get(r.stream);
