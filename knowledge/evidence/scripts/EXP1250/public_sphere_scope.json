@@ -1,0 +1,158 @@
+[
+  {
+    "sha": "2c9f6a7950235a52e7dd9a8d11717c9c6ae859321ac005e697c0dff3342ed3ac",
+    "ole": false,
+    "schema": "SCH_3101284_31100_13006",
+    "declaredSaveCodes": [
+      13000
+    ],
+    "displayWriter": 13000,
+    "faceCount": 1,
+    "nativeSphereFaces": [
+      {
+        "id": 40,
+        "loops": [],
+        "radiusMetres": 0.019999999999999997
+      }
+    ],
+    "savedFaces": [
+      {
+        "vertices": 5004,
+        "strips": 258,
+        "triangles": 4488
+      }
+    ]
+  },
+  {
+    "sha": "9cf43f08425054481a5f8440b8e7d51cfc88075849bfa38b159a1b68f0b2d840",
+    "ole": true,
+    "schema": "SCH_1901315_19008_13006",
+    "declaredSaveCodes": [],
+    "displayWriter": null,
+    "faceCount": 1,
+    "nativeSphereFaces": [
+      {
+        "id": 29,
+        "loops": [],
+        "radiusMetres": 0.01
+      }
+    ],
+    "savedFaces": [
+      {
+        "vertices": 17276,
+        "strips": 382,
+        "triangles": 16512
+      }
+    ]
+  },
+  {
+    "sha": "ab3f3674d6b35d3189f0821ce0817edc2383068b923dd1ed7cca415464de098a",
+    "ole": false,
+    "schema": "SCH_3501251_35102_13006",
+    "declaredSaveCodes": [
+      17000
+    ],
+    "displayWriter": 17000,
+    "faceCount": 8,
+    "nativeSphereFaces": [
+      {
+        "id": 157,
+        "loops": [
+          3
+        ],
+        "radiusMetres": 0.027
+      },
+      {
+        "id": 159,
+        "loops": [
+          3
+        ],
+        "radiusMetres": 0.027
+      },
+      {
+        "id": 161,
+        "loops": [
+          3
+        ],
+        "radiusMetres": 0.027
+      },
+      {
+        "id": 163,
+        "loops": [
+          3
+        ],
+        "radiusMetres": 0.027
+      },
+      {
+        "id": 165,
+        "loops": [
+          3
+        ],
+        "radiusMetres": 0.027
+      },
+      {
+        "id": 167,
+        "loops": [
+          3
+        ],
+        "radiusMetres": 0.027
+      },
+      {
+        "id": 169,
+        "loops": [
+          3
+        ],
+        "radiusMetres": 0.027
+      },
+      {
+        "id": 171,
+        "loops": [
+          3
+        ],
+        "radiusMetres": 0.027
+      }
+    ],
+    "savedFaces": [
+      {
+        "vertices": 657,
+        "strips": 48,
+        "triangles": 561
+      },
+      {
+        "vertices": 657,
+        "strips": 48,
+        "triangles": 561
+      },
+      {
+        "vertices": 657,
+        "strips": 48,
+        "triangles": 561
+      },
+      {
+        "vertices": 657,
+        "strips": 48,
+        "triangles": 561
+      },
+      {
+        "vertices": 657,
+        "strips": 48,
+        "triangles": 561
+      },
+      {
+        "vertices": 657,
+        "strips": 48,
+        "triangles": 561
+      },
+      {
+        "vertices": 657,
+        "strips": 48,
+        "triangles": 561
+      },
+      {
+        "vertices": 657,
+        "strips": 48,
+        "triangles": 561
+      }
+    ]
+  }
+]

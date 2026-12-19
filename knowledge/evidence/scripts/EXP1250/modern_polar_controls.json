@@ -1,0 +1,217 @@
+[
+  {
+    "sha": "03b72028c5a3169a2af63cb3da896f5df1546641f6a660f583d27e39431a36a1",
+    "schema": "SCH_3301247_33103_13006",
+    "sense": 1,
+    "nativeAxis": [
+      0,
+      -1,
+      0
+    ],
+    "exactOrderedIndices": 4488,
+    "rawPositionCount": 5004,
+    "observedPositionsSHA256": "9853479dc904c89859746a8df4f3b7cb58336d2e315eb1455f70b80cee3edc59",
+    "results": {
+      "senseSelected": {
+        "records": 5004,
+        "trianglePositionTriples": 4488,
+        "mismatchRows": {},
+        "badAxes": [
+          0,
+          0,
+          0
+        ],
+        "maxMetres": [
+          0,
+          0,
+          0
+        ],
+        "positionSHA256": "9853479dc904c89859746a8df4f3b7cb58336d2e315eb1455f70b80cee3edc59",
+        "normalRecords": 4998,
+        "normalMisses": {
+          "0": 4,
+          "34": 2
+        },
+        "maxNormalError": 9.78934365639334e-30
+      },
+      "fixedNegative": {
+        "records": 5004,
+        "trianglePositionTriples": 4488,
+        "mismatchRows": {},
+        "badAxes": [
+          0,
+          0,
+          0
+        ],
+        "maxMetres": [
+          0,
+          0,
+          0
+        ],
+        "positionSHA256": "9853479dc904c89859746a8df4f3b7cb58336d2e315eb1455f70b80cee3edc59",
+        "normalRecords": 4998,
+        "normalMisses": {
+          "0": 4,
+          "34": 2
+        },
+        "maxNormalError": 9.78934365639334e-30
+      },
+      "fixedPositive": {
+        "records": 4860,
+        "trianglePositionTriples": 4216,
+        "mismatchRows": {
+          "17": 144
+        },
+        "badAxes": [
+          0,
+          144,
+          0
+        ],
+        "maxMetres": [
+          0,
+          1.595945626849984e-18,
+          0
+        ],
+        "positionSHA256": "7da09862ae788b57aee478b7a5309f61a213c9fd06cfaef647fb45d29353ad28",
+        "normalRecords": 4854,
+        "normalMisses": {
+          "0": 4,
+          "17": 144,
+          "34": 2
+        },
+        "maxNormalError": 3.191891195797325e-16
+      },
+      "directLatitude": {
+        "records": 5004,
+        "trianglePositionTriples": 4488,
+        "mismatchRows": {},
+        "badAxes": [
+          0,
+          0,
+          0
+        ],
+        "maxMetres": [
+          0,
+          0,
+          0
+        ],
+        "positionSHA256": "9853479dc904c89859746a8df4f3b7cb58336d2e315eb1455f70b80cee3edc59",
+        "normalRecords": 4998,
+        "normalMisses": {
+          "0": 4,
+          "34": 2
+        },
+        "maxNormalError": 9.78934365639334e-30
+      }
+    }
+  },
+  {
+    "sha": "2c9f6a7950235a52e7dd9a8d11717c9c6ae859321ac005e697c0dff3342ed3ac",
+    "schema": "SCH_3101284_31100_13006",
+    "sense": -1,
+    "nativeAxis": [
+      0,
+      -1,
+      0
+    ],
+    "exactOrderedIndices": 4488,
+    "rawPositionCount": 5004,
+    "observedPositionsSHA256": "a51d3a05e898a1a60adbe2d2d9710a1852479f23720545ad3772b30f9cddca16",
+    "results": {
+      "senseSelected": {
+        "records": 4860,
+        "trianglePositionTriples": 4216,
+        "mismatchRows": {
+          "17": 144
+        },
+        "badAxes": [
+          0,
+          144,
+          0
+        ],
+        "maxMetres": [
+          0,
+          6.383782507399936e-18,
+          0
+        ],
+        "positionSHA256": "8cc125084ab8307d2c7a3667068ef0251bdb13a3a0f73b18926ee8607a87761e",
+        "normalRecords": 4854,
+        "normalMisses": {
+          "0": 4,
+          "17": 144,
+          "34": 2
+        },
+        "maxNormalError": 3.191891195797325e-16
+      },
+      "fixedNegative": {
+        "records": 5004,
+        "trianglePositionTriples": 4488,
+        "mismatchRows": {},
+        "badAxes": [
+          0,
+          0,
+          0
+        ],
+        "maxMetres": [
+          0,
+          0,
+          0
+        ],
+        "positionSHA256": "a51d3a05e898a1a60adbe2d2d9710a1852479f23720545ad3772b30f9cddca16",
+        "normalRecords": 4998,
+        "normalMisses": {
+          "0": 4,
+          "34": 2
+        },
+        "maxNormalError": 9.78934365639334e-30
+      },
+      "fixedPositive": {
+        "records": 4860,
+        "trianglePositionTriples": 4216,
+        "mismatchRows": {
+          "17": 144
+        },
+        "badAxes": [
+          0,
+          144,
+          0
+        ],
+        "maxMetres": [
+          0,
+          6.383782507399936e-18,
+          0
+        ],
+        "positionSHA256": "8cc125084ab8307d2c7a3667068ef0251bdb13a3a0f73b18926ee8607a87761e",
+        "normalRecords": 4854,
+        "normalMisses": {
+          "0": 4,
+          "17": 144,
+          "34": 2
+        },
+        "maxNormalError": 3.191891195797325e-16
+      },
+      "directLatitude": {
+        "records": 5004,
+        "trianglePositionTriples": 4488,
+        "mismatchRows": {},
+        "badAxes": [
+          0,
+          0,
+          0
+        ],
+        "maxMetres": [
+          0,
+          0,
+          0
+        ],
+        "positionSHA256": "a51d3a05e898a1a60adbe2d2d9710a1852479f23720545ad3772b30f9cddca16",
+        "normalRecords": 4998,
+        "normalMisses": {
+          "0": 4,
+          "34": 2
+        },
+        "maxNormalError": 9.78934365639334e-30
+      }
+    }
+  }
+]
