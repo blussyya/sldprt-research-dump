@@ -1,0 +1,60 @@
+{
+ "affectedStreams": 15,
+ "byLabel": {
+  "countedChamfer.endFaceKey": 60,
+  "countedChamfer.endpointKey": 4,
+  "countedChamfer.faceOwner": 76,
+  "countedChamfer.nativeFaceStamp": 76,
+  "countedChamfer.negativeFinKey": 36,
+  "countedChamfer.positiveFinKey": 48,
+  "countedChamfer.sourceCount": 24,
+  "countedChamfer.startFaceKey": 20
+ },
+ "byStream": {
+  "Config-N-ResolvedFeatures": 344
+ },
+ "conflicts": {
+  "1147": {
+   "chamferRecordSubset.supportName": 4,
+   "copiedNamingLink.featureId": 340,
+   "copiedNamingLink.savedSecond": 340,
+   "preloadedSideName.primarySketchKey": 64,
+   "topologyNaming.featureId": 56,
+   "topologyNaming.nodeSecond": 56,
+   "topologyReference.doubleSentinel": 592,
+   "topologyReference.namingFeatureId": 120,
+   "topologyReference.namingSavedSecond": 120
+  }
+ },
+ "deltaSHA256": "351d492373dc90b0ec3c5c6c12e11d292b6d99d0f2288a89297cb85ec1cfee83",
+ "expandedExplicitUnknown": 179266,
+ "extractedExplicitUnknown": 14110922,
+ "newExtractedBytes": 344,
+ "refinedByLabel": {
+  "countedChamfer.endFaceKey": 36,
+  "countedChamfer.endpointKey": 32,
+  "countedChamfer.negativeFinKey": 104,
+  "countedChamfer.positiveFinKey": 92,
+  "countedChamfer.sharedFinKey": 16,
+  "countedChamfer.startFaceKey": 76
+ },
+ "refinedExtractedBytes": 356,
+ "remainingBytes": {
+  "expanded": 13994,
+  "extracted": 10709550
+ },
+ "remainingCAMStream": 477508,
+ "remainingCMgr": 595513,
+ "remainingCnfgObjs": 37907,
+ "remainingConfigN": 1686632,
+ "remainingDisplayLists": 763357,
+ "remainingDownstreamIdData": 0,
+ "remainingExpanded": {
+  "DisplayLists__ZLB": 5338,
+  "DisplayLists__Zip": 410,
+  "VisualStates__ZLB": 8246
+ },
+ "remainingOleItems": 0,
+ "remainingResolvedFeatures": 5726067,
+ "remainingVisualStates": 641423
+}
