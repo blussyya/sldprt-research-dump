@@ -1,0 +1,4744 @@
+{
+ "counts": {
+  "keyShift-2": 0,
+  "keyShift-4": 0,
+  "keyShift2": 0,
+  "keyShift4": 25,
+  "linkedFeatureGeometry": 25,
+  "linkedPointAndLength": 20,
+  "linkedVector": 25,
+  "peerFeatureGeometry": 25,
+  "referenceAxis": 25,
+  "sameGeometryAsAxis178": 25,
+  "sketchLine": 125
+ },
+ "file": "118a3cb020176df010d601ce87296bcb383ce4a672756d0b0c70b0a7a6f5c56d",
+ "rows": [
+  {
+   "axisMatches": [
+    [
+     77,
+     0.0,
+     0.0,
+     0.0,
+     3.469446951953614e-18,
+     true
+    ],
+    [
+     178,
+     0.0,
+     5.637851296924623e-18,
+     0.0,
+     2.168404344971009e-18,
+     true
+    ]
+   ],
+   "cacheAt": 77947,
+   "feature": 105,
+   "fields": [
+    77832,
+    77836,
+    77881,
+    77889
+   ],
+   "handleTag": 34334,
+   "namedPointAndLength": true,
+   "owner": 77,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 7,
+   "wrapperTag": 34332
+  },
+  {
+   "cacheAt": 87402,
+   "directionResidual": 0.0,
+   "feature": 114,
+   "fields": [
+    87273,
+    87277,
+    87322,
+    87330
+   ],
+   "handleTag": 33154,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 0.0,
+   "lineKey": 2,
+   "lineKeyAt": 87342,
+   "owner": 106,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 7,
+   "wrapperTag": 34332
+  },
+  {
+   "cacheAt": 98078,
+   "directionResidual": 1.1102230246251565e-16,
+   "feature": 135,
+   "fields": [
+    97949,
+    97953,
+    97998,
+    98006
+   ],
+   "handleTag": 33154,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 2.168404344971009e-19,
+   "lineKey": 2,
+   "lineKeyAt": 98018,
+   "owner": 127,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 7,
+   "wrapperTag": 34332
+  },
+  {
+   "cacheAt": 106284,
+   "directionResidual": 1.1102230246251565e-16,
+   "feature": 144,
+   "fields": [
+    106155,
+    106159,
+    106204,
+    106212
+   ],
+   "handleTag": 33154,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 2.168404344971009e-19,
+   "lineKey": 2,
+   "lineKeyAt": 106224,
+   "owner": 136,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 7,
+   "wrapperTag": 34332
+  },
+  {
+   "cacheAt": 154885,
+   "directionResidual": 1.1102230246251565e-16,
+   "feature": 189,
+   "fields": [
+    154756,
+    154760,
+    154805,
+    154813
+   ],
+   "handleTag": 33154,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 2.168404344971009e-19,
+   "lineKey": 2,
+   "lineKeyAt": 154825,
+   "owner": 181,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 7,
+   "wrapperTag": 34332
+  },
+  {
+   "cacheAt": 163688,
+   "directionResidual": 0.0,
+   "feature": 198,
+   "fields": [
+    163559,
+    163563,
+    163608,
+    163616
+   ],
+   "handleTag": 33154,
+   "keyControls": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "lengthResidual": 0.0,
+   "lineKey": 1,
+   "lineKeyAt": 163628,
+   "owner": 190,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 7,
+   "wrapperTag": 34332
+  },
+  {
+   "axisMatches": [
+    [
+     77,
+     0.009650000000000002,
+     0.02767620819404277,
+     0.0,
+     5.204170427930421e-18,
+     true
+    ],
+    [
+     178,
+     0.0,
+     5.637851296924623e-18,
+     0.0,
+     0.017240939649566668,
+     true
+    ]
+   ],
+   "cacheAt": 77644,
+   "feature": 105,
+   "fields": [
+    77529,
+    77533,
+    77578,
+    77586
+   ],
+   "handleTag": 34338,
+   "namedPointAndLength": false,
+   "owner": 77,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 12,
+   "wrapperTag": 34336
+  },
+  {
+   "cacheAt": 87111,
+   "directionResidual": 0.0,
+   "feature": 114,
+   "fields": [
+    86982,
+    86986,
+    87031,
+    87039
+   ],
+   "handleTag": 33157,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 0.0,
+   "lineKey": 2,
+   "lineKeyAt": 87051,
+   "owner": 106,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 12,
+   "wrapperTag": 34336
+  },
+  {
+   "cacheAt": 97799,
+   "directionResidual": 0.0,
+   "feature": 135,
+   "fields": [
+    97670,
+    97674,
+    97719,
+    97727
+   ],
+   "handleTag": 33157,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 0.0,
+   "lineKey": 2,
+   "lineKeyAt": 97739,
+   "owner": 127,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 12,
+   "wrapperTag": 34336
+  },
+  {
+   "cacheAt": 106017,
+   "directionResidual": 0.0,
+   "feature": 144,
+   "fields": [
+    105888,
+    105892,
+    105937,
+    105945
+   ],
+   "handleTag": 33157,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 0.0,
+   "lineKey": 2,
+   "lineKeyAt": 105957,
+   "owner": 136,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 12,
+   "wrapperTag": 34336
+  },
+  {
+   "cacheAt": 155084,
+   "directionResidual": 1.1102230246251565e-16,
+   "feature": 189,
+   "fields": [
+    154955,
+    154959,
+    155004,
+    155012
+   ],
+   "handleTag": 33157,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 2.168404344971009e-19,
+   "lineKey": 2,
+   "lineKeyAt": 155024,
+   "owner": 181,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 12,
+   "wrapperTag": 34336
+  },
+  {
+   "cacheAt": 163875,
+   "directionResidual": 0.0,
+   "feature": 198,
+   "fields": [
+    163746,
+    163750,
+    163795,
+    163803
+   ],
+   "handleTag": 33157,
+   "keyControls": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "lengthResidual": 0.0,
+   "lineKey": 1,
+   "lineKeyAt": 163815,
+   "owner": 190,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 12,
+   "wrapperTag": 34336
+  },
+  {
+   "axisMatches": [
+    [
+     77,
+     0.0,
+     0.0,
+     0.0,
+     3.469446951953614e-18,
+     true
+    ],
+    [
+     178,
+     0.0,
+     5.637851296924623e-18,
+     0.0,
+     2.168404344971009e-18,
+     true
+    ]
+   ],
+   "cacheAt": 79989,
+   "feature": 105,
+   "fields": [
+    79874,
+    79878,
+    79923,
+    79931
+   ],
+   "handleTag": 34326,
+   "namedPointAndLength": true,
+   "owner": 77,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 138,
+   "wrapperTag": 34324
+  },
+  {
+   "cacheAt": 90992,
+   "directionResidual": 0.0,
+   "feature": 114,
+   "fields": [
+    90863,
+    90867,
+    90912,
+    90920
+   ],
+   "handleTag": 33143,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 0.0,
+   "lineKey": 2,
+   "lineKeyAt": 90932,
+   "owner": 106,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 138,
+   "wrapperTag": 34324
+  },
+  {
+   "cacheAt": 103216,
+   "directionResidual": 1.1102230246251565e-16,
+   "feature": 135,
+   "fields": [
+    103087,
+    103091,
+    103136,
+    103144
+   ],
+   "handleTag": 33143,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 2.168404344971009e-19,
+   "lineKey": 2,
+   "lineKeyAt": 103156,
+   "owner": 127,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 138,
+   "wrapperTag": 34324
+  },
+  {
+   "cacheAt": 112970,
+   "directionResidual": 1.1102230246251565e-16,
+   "feature": 144,
+   "fields": [
+    112841,
+    112845,
+    112890,
+    112898
+   ],
+   "handleTag": 33143,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 2.168404344971009e-19,
+   "lineKey": 2,
+   "lineKeyAt": 112910,
+   "owner": 136,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 138,
+   "wrapperTag": 34324
+  },
+  {
+   "cacheAt": 165419,
+   "directionResidual": 0.0,
+   "feature": 189,
+   "fields": [
+    165290,
+    165294,
+    165339,
+    165347
+   ],
+   "handleTag": 33143,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 0.0,
+   "lineKey": 2,
+   "lineKeyAt": 165359,
+   "owner": 181,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 138,
+   "wrapperTag": 34324
+  },
+  {
+   "cacheAt": 175746,
+   "directionResidual": 0.0,
+   "feature": 198,
+   "fields": [
+    175617,
+    175621,
+    175666,
+    175674
+   ],
+   "handleTag": 33143,
+   "keyControls": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "lengthResidual": 0.0,
+   "lineKey": 1,
+   "lineKeyAt": 175686,
+   "owner": 190,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 138,
+   "wrapperTag": 34324
+  },
+  {
+   "axisMatches": [
+    [
+     77,
+     0.0,
+     0.0,
+     0.0,
+     3.469446951953614e-18,
+     true
+    ],
+    [
+     178,
+     0.0,
+     5.637851296924623e-18,
+     0.0,
+     2.168404344971009e-18,
+     true
+    ]
+   ],
+   "cacheAt": 77813,
+   "feature": 105,
+   "fields": [
+    77698,
+    77702,
+    77747,
+    77755
+   ],
+   "handleTag": 34333,
+   "namedPointAndLength": true,
+   "owner": 77,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 143,
+   "wrapperTag": 34331
+  },
+  {
+   "cacheAt": 87280,
+   "directionResidual": 1.1102230246251565e-16,
+   "feature": 114,
+   "fields": [
+    87151,
+    87155,
+    87200,
+    87208
+   ],
+   "handleTag": 33152,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 2.168404344971009e-19,
+   "lineKey": 2,
+   "lineKeyAt": 87220,
+   "owner": 106,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 143,
+   "wrapperTag": 34331
+  },
+  {
+   "cacheAt": 97968,
+   "directionResidual": 1.1102230246251565e-16,
+   "feature": 135,
+   "fields": [
+    97839,
+    97843,
+    97888,
+    97896
+   ],
+   "handleTag": 33152,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 2.168404344971009e-19,
+   "lineKey": 2,
+   "lineKeyAt": 97908,
+   "owner": 127,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 143,
+   "wrapperTag": 34331
+  },
+  {
+   "cacheAt": 106186,
+   "directionResidual": 0.0,
+   "feature": 144,
+   "fields": [
+    106057,
+    106061,
+    106106,
+    106114
+   ],
+   "handleTag": 33152,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 0.0,
+   "lineKey": 2,
+   "lineKeyAt": 106126,
+   "owner": 136,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 143,
+   "wrapperTag": 34331
+  },
+  {
+   "cacheAt": 157326,
+   "directionResidual": 0.0,
+   "feature": 189,
+   "fields": [
+    157197,
+    157201,
+    157246,
+    157254
+   ],
+   "handleTag": 33152,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 0.0,
+   "lineKey": 2,
+   "lineKeyAt": 157266,
+   "owner": 181,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 143,
+   "wrapperTag": 34331
+  },
+  {
+   "cacheAt": 166117,
+   "directionResidual": 0.0,
+   "feature": 198,
+   "fields": [
+    165988,
+    165992,
+    166037,
+    166045
+   ],
+   "handleTag": 33152,
+   "keyControls": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "lengthResidual": 0.0,
+   "lineKey": 1,
+   "lineKeyAt": 166057,
+   "owner": 190,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 143,
+   "wrapperTag": 34331
+  },
+  {
+   "axisMatches": [
+    [
+     77,
+     0.0,
+     0.0,
+     0.0,
+     3.469446951953614e-18,
+     true
+    ],
+    [
+     178,
+     0.0,
+     5.637851296924623e-18,
+     0.0,
+     2.168404344971009e-18,
+     true
+    ]
+   ],
+   "cacheAt": 77655,
+   "feature": 105,
+   "fields": [
+    77540,
+    77544,
+    77589,
+    77597
+   ],
+   "handleTag": 34334,
+   "namedPointAndLength": true,
+   "owner": 77,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 148,
+   "wrapperTag": 34332
+  },
+  {
+   "cacheAt": 87110,
+   "directionResidual": 0.0,
+   "feature": 114,
+   "fields": [
+    86981,
+    86985,
+    87030,
+    87038
+   ],
+   "handleTag": 33154,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 0.0,
+   "lineKey": 2,
+   "lineKeyAt": 87050,
+   "owner": 106,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 148,
+   "wrapperTag": 34332
+  },
+  {
+   "cacheAt": 97786,
+   "directionResidual": 1.1102230246251565e-16,
+   "feature": 135,
+   "fields": [
+    97657,
+    97661,
+    97706,
+    97714
+   ],
+   "handleTag": 33154,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 2.168404344971009e-19,
+   "lineKey": 2,
+   "lineKeyAt": 97726,
+   "owner": 127,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 148,
+   "wrapperTag": 34332
+  },
+  {
+   "cacheAt": 105992,
+   "directionResidual": 1.1102230246251565e-16,
+   "feature": 144,
+   "fields": [
+    105863,
+    105867,
+    105912,
+    105920
+   ],
+   "handleTag": 33154,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 2.168404344971009e-19,
+   "lineKey": 2,
+   "lineKeyAt": 105932,
+   "owner": 136,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 148,
+   "wrapperTag": 34332
+  },
+  {
+   "cacheAt": 154402,
+   "directionResidual": 1.1102230246251565e-16,
+   "feature": 189,
+   "fields": [
+    154273,
+    154277,
+    154322,
+    154330
+   ],
+   "handleTag": 33154,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 2.168404344971009e-19,
+   "lineKey": 2,
+   "lineKeyAt": 154342,
+   "owner": 181,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 148,
+   "wrapperTag": 34332
+  },
+  {
+   "cacheAt": 163205,
+   "directionResidual": 0.0,
+   "feature": 198,
+   "fields": [
+    163076,
+    163080,
+    163125,
+    163133
+   ],
+   "handleTag": 33154,
+   "keyControls": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "lengthResidual": 0.0,
+   "lineKey": 1,
+   "lineKeyAt": 163145,
+   "owner": 190,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 148,
+   "wrapperTag": 34332
+  },
+  {
+   "axisMatches": [
+    [
+     77,
+     0.0,
+     0.0,
+     0.0,
+     3.469446951953614e-18,
+     true
+    ],
+    [
+     178,
+     0.0,
+     5.637851296924623e-18,
+     0.0,
+     2.168404344971009e-18,
+     true
+    ]
+   ],
+   "cacheAt": 77653,
+   "feature": 105,
+   "fields": [
+    77538,
+    77542,
+    77587,
+    77595
+   ],
+   "handleTag": 34334,
+   "namedPointAndLength": true,
+   "owner": 77,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 153,
+   "wrapperTag": 34332
+  },
+  {
+   "cacheAt": 87108,
+   "directionResidual": 0.0,
+   "feature": 114,
+   "fields": [
+    86979,
+    86983,
+    87028,
+    87036
+   ],
+   "handleTag": 33154,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 0.0,
+   "lineKey": 2,
+   "lineKeyAt": 87048,
+   "owner": 106,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 153,
+   "wrapperTag": 34332
+  },
+  {
+   "cacheAt": 97784,
+   "directionResidual": 1.1102230246251565e-16,
+   "feature": 135,
+   "fields": [
+    97655,
+    97659,
+    97704,
+    97712
+   ],
+   "handleTag": 33154,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 2.168404344971009e-19,
+   "lineKey": 2,
+   "lineKeyAt": 97724,
+   "owner": 127,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 153,
+   "wrapperTag": 34332
+  },
+  {
+   "cacheAt": 105990,
+   "directionResidual": 1.1102230246251565e-16,
+   "feature": 144,
+   "fields": [
+    105861,
+    105865,
+    105910,
+    105918
+   ],
+   "handleTag": 33154,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 2.168404344971009e-19,
+   "lineKey": 2,
+   "lineKeyAt": 105930,
+   "owner": 136,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 153,
+   "wrapperTag": 34332
+  },
+  {
+   "cacheAt": 154402,
+   "directionResidual": 1.1102230246251565e-16,
+   "feature": 189,
+   "fields": [
+    154273,
+    154277,
+    154322,
+    154330
+   ],
+   "handleTag": 33154,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 2.168404344971009e-19,
+   "lineKey": 2,
+   "lineKeyAt": 154342,
+   "owner": 181,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 153,
+   "wrapperTag": 34332
+  },
+  {
+   "cacheAt": 163205,
+   "directionResidual": 0.0,
+   "feature": 198,
+   "fields": [
+    163076,
+    163080,
+    163125,
+    163133
+   ],
+   "handleTag": 33154,
+   "keyControls": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "lengthResidual": 0.0,
+   "lineKey": 1,
+   "lineKeyAt": 163145,
+   "owner": 190,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 153,
+   "wrapperTag": 34332
+  },
+  {
+   "axisMatches": [
+    [
+     77,
+     0.0036000000000000025,
+     0.011576268828944851,
+     0.0,
+     7.806255641895632e-18,
+     true
+    ],
+    [
+     178,
+     0.0,
+     5.637851296924623e-18,
+     0.0,
+     0.008732124598286501,
+     true
+    ]
+   ],
+   "cacheAt": 77661,
+   "feature": 105,
+   "fields": [
+    77546,
+    77550,
+    77595,
+    77603
+   ],
+   "handleTag": 34337,
+   "namedPointAndLength": false,
+   "owner": 77,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 158,
+   "wrapperTag": 34335
+  },
+  {
+   "cacheAt": 87128,
+   "directionResidual": 0.0,
+   "feature": 114,
+   "fields": [
+    86999,
+    87003,
+    87048,
+    87056
+   ],
+   "handleTag": 33156,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 0.0,
+   "lineKey": 2,
+   "lineKeyAt": 87068,
+   "owner": 106,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 158,
+   "wrapperTag": 34335
+  },
+  {
+   "cacheAt": 97816,
+   "directionResidual": 0.0,
+   "feature": 135,
+   "fields": [
+    97687,
+    97691,
+    97736,
+    97744
+   ],
+   "handleTag": 33156,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 0.0,
+   "lineKey": 2,
+   "lineKeyAt": 97756,
+   "owner": 127,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 158,
+   "wrapperTag": 34335
+  },
+  {
+   "cacheAt": 106034,
+   "directionResidual": 0.0,
+   "feature": 144,
+   "fields": [
+    105905,
+    105909,
+    105954,
+    105962
+   ],
+   "handleTag": 33156,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 0.0,
+   "lineKey": 2,
+   "lineKeyAt": 105974,
+   "owner": 136,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 158,
+   "wrapperTag": 34335
+  },
+  {
+   "cacheAt": 154821,
+   "directionResidual": 1.1102230246251565e-16,
+   "feature": 189,
+   "fields": [
+    154692,
+    154696,
+    154741,
+    154749
+   ],
+   "handleTag": 33156,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 2.168404344971009e-19,
+   "lineKey": 2,
+   "lineKeyAt": 154761,
+   "owner": 181,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 158,
+   "wrapperTag": 34335
+  },
+  {
+   "cacheAt": 163612,
+   "directionResidual": 0.0,
+   "feature": 198,
+   "fields": [
+    163483,
+    163487,
+    163532,
+    163540
+   ],
+   "handleTag": 33156,
+   "keyControls": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "lengthResidual": 0.0,
+   "lineKey": 1,
+   "lineKeyAt": 163552,
+   "owner": 190,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 158,
+   "wrapperTag": 34335
+  },
+  {
+   "axisMatches": [
+    [
+     77,
+     0.0,
+     0.0,
+     0.0,
+     3.469446951953614e-18,
+     true
+    ],
+    [
+     178,
+     0.0,
+     5.637851296924623e-18,
+     0.0,
+     2.168404344971009e-18,
+     true
+    ]
+   ],
+   "cacheAt": 77641,
+   "feature": 105,
+   "fields": [
+    77526,
+    77530,
+    77575,
+    77583
+   ],
+   "handleTag": 34333,
+   "namedPointAndLength": true,
+   "owner": 77,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 163,
+   "wrapperTag": 34331
+  },
+  {
+   "cacheAt": 87096,
+   "directionResidual": 0.0,
+   "feature": 114,
+   "fields": [
+    86967,
+    86971,
+    87016,
+    87024
+   ],
+   "handleTag": 33152,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 0.0,
+   "lineKey": 2,
+   "lineKeyAt": 87036,
+   "owner": 106,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 163,
+   "wrapperTag": 34331
+  },
+  {
+   "cacheAt": 97772,
+   "directionResidual": 1.1102230246251565e-16,
+   "feature": 135,
+   "fields": [
+    97643,
+    97647,
+    97692,
+    97700
+   ],
+   "handleTag": 33152,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 2.168404344971009e-19,
+   "lineKey": 2,
+   "lineKeyAt": 97712,
+   "owner": 127,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 163,
+   "wrapperTag": 34331
+  },
+  {
+   "cacheAt": 105978,
+   "directionResidual": 1.1102230246251565e-16,
+   "feature": 144,
+   "fields": [
+    105849,
+    105853,
+    105898,
+    105906
+   ],
+   "handleTag": 33152,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 2.168404344971009e-19,
+   "lineKey": 2,
+   "lineKeyAt": 105918,
+   "owner": 136,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 163,
+   "wrapperTag": 34331
+  },
+  {
+   "cacheAt": 154742,
+   "directionResidual": 1.1102230246251565e-16,
+   "feature": 189,
+   "fields": [
+    154613,
+    154617,
+    154662,
+    154670
+   ],
+   "handleTag": 33152,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 2.168404344971009e-19,
+   "lineKey": 2,
+   "lineKeyAt": 154682,
+   "owner": 181,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 163,
+   "wrapperTag": 34331
+  },
+  {
+   "cacheAt": 163533,
+   "directionResidual": 0.0,
+   "feature": 198,
+   "fields": [
+    163404,
+    163408,
+    163453,
+    163461
+   ],
+   "handleTag": 33152,
+   "keyControls": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "lengthResidual": 0.0,
+   "lineKey": 1,
+   "lineKeyAt": 163473,
+   "owner": 190,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 163,
+   "wrapperTag": 34331
+  },
+  {
+   "axisMatches": [
+    [
+     77,
+     0.0,
+     0.0,
+     0.0,
+     3.469446951953614e-18,
+     true
+    ],
+    [
+     178,
+     0.0,
+     5.637851296924623e-18,
+     0.0,
+     2.168404344971009e-18,
+     true
+    ]
+   ],
+   "cacheAt": 77639,
+   "feature": 105,
+   "fields": [
+    77524,
+    77528,
+    77573,
+    77581
+   ],
+   "handleTag": 34333,
+   "namedPointAndLength": true,
+   "owner": 77,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 168,
+   "wrapperTag": 34331
+  },
+  {
+   "cacheAt": 87094,
+   "directionResidual": 0.0,
+   "feature": 114,
+   "fields": [
+    86965,
+    86969,
+    87014,
+    87022
+   ],
+   "handleTag": 33152,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 0.0,
+   "lineKey": 2,
+   "lineKeyAt": 87034,
+   "owner": 106,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 168,
+   "wrapperTag": 34331
+  },
+  {
+   "cacheAt": 97770,
+   "directionResidual": 1.1102230246251565e-16,
+   "feature": 135,
+   "fields": [
+    97641,
+    97645,
+    97690,
+    97698
+   ],
+   "handleTag": 33152,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 2.168404344971009e-19,
+   "lineKey": 2,
+   "lineKeyAt": 97710,
+   "owner": 127,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 168,
+   "wrapperTag": 34331
+  },
+  {
+   "cacheAt": 105976,
+   "directionResidual": 1.1102230246251565e-16,
+   "feature": 144,
+   "fields": [
+    105847,
+    105851,
+    105896,
+    105904
+   ],
+   "handleTag": 33152,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 2.168404344971009e-19,
+   "lineKey": 2,
+   "lineKeyAt": 105916,
+   "owner": 136,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 168,
+   "wrapperTag": 34331
+  },
+  {
+   "cacheAt": 154735,
+   "directionResidual": 1.1102230246251565e-16,
+   "feature": 189,
+   "fields": [
+    154606,
+    154610,
+    154655,
+    154663
+   ],
+   "handleTag": 33152,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 2.168404344971009e-19,
+   "lineKey": 2,
+   "lineKeyAt": 154675,
+   "owner": 181,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 168,
+   "wrapperTag": 34331
+  },
+  {
+   "cacheAt": 163526,
+   "directionResidual": 0.0,
+   "feature": 198,
+   "fields": [
+    163397,
+    163401,
+    163446,
+    163454
+   ],
+   "handleTag": 33152,
+   "keyControls": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "lengthResidual": 0.0,
+   "lineKey": 1,
+   "lineKeyAt": 163466,
+   "owner": 190,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 168,
+   "wrapperTag": 34331
+  },
+  {
+   "axisMatches": [
+    [
+     77,
+     0.009650000000000002,
+     0.02767620819404277,
+     0.0,
+     5.204170427930421e-18,
+     true
+    ],
+    [
+     178,
+     0.0,
+     5.637851296924623e-18,
+     0.0,
+     0.017240939649566668,
+     true
+    ]
+   ],
+   "cacheAt": 77664,
+   "feature": 105,
+   "fields": [
+    77549,
+    77553,
+    77598,
+    77606
+   ],
+   "handleTag": 34337,
+   "namedPointAndLength": false,
+   "owner": 77,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 173,
+   "wrapperTag": 34335
+  },
+  {
+   "cacheAt": 87131,
+   "directionResidual": 0.0,
+   "feature": 114,
+   "fields": [
+    87002,
+    87006,
+    87051,
+    87059
+   ],
+   "handleTag": 33156,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 0.0,
+   "lineKey": 2,
+   "lineKeyAt": 87071,
+   "owner": 106,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 173,
+   "wrapperTag": 34335
+  },
+  {
+   "cacheAt": 97819,
+   "directionResidual": 0.0,
+   "feature": 135,
+   "fields": [
+    97690,
+    97694,
+    97739,
+    97747
+   ],
+   "handleTag": 33156,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 0.0,
+   "lineKey": 2,
+   "lineKeyAt": 97759,
+   "owner": 127,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 173,
+   "wrapperTag": 34335
+  },
+  {
+   "cacheAt": 106037,
+   "directionResidual": 0.0,
+   "feature": 144,
+   "fields": [
+    105908,
+    105912,
+    105957,
+    105965
+   ],
+   "handleTag": 33156,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 0.0,
+   "lineKey": 2,
+   "lineKeyAt": 105977,
+   "owner": 136,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 173,
+   "wrapperTag": 34335
+  },
+  {
+   "cacheAt": 154838,
+   "directionResidual": 1.1102230246251565e-16,
+   "feature": 189,
+   "fields": [
+    154709,
+    154713,
+    154758,
+    154766
+   ],
+   "handleTag": 33156,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 2.168404344971009e-19,
+   "lineKey": 2,
+   "lineKeyAt": 154778,
+   "owner": 181,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 173,
+   "wrapperTag": 34335
+  },
+  {
+   "cacheAt": 163629,
+   "directionResidual": 0.0,
+   "feature": 198,
+   "fields": [
+    163500,
+    163504,
+    163549,
+    163557
+   ],
+   "handleTag": 33156,
+   "keyControls": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "lengthResidual": 0.0,
+   "lineKey": 1,
+   "lineKeyAt": 163569,
+   "owner": 190,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 173,
+   "wrapperTag": 34335
+  },
+  {
+   "axisMatches": [
+    [
+     77,
+     0.0,
+     0.0,
+     0.0,
+     3.469446951953614e-18,
+     true
+    ],
+    [
+     178,
+     0.0,
+     5.637851296924623e-18,
+     0.0,
+     2.168404344971009e-18,
+     true
+    ]
+   ],
+   "cacheAt": 77649,
+   "feature": 105,
+   "fields": [
+    77534,
+    77538,
+    77583,
+    77591
+   ],
+   "handleTag": 34333,
+   "namedPointAndLength": true,
+   "owner": 77,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 178,
+   "wrapperTag": 34331
+  },
+  {
+   "cacheAt": 87104,
+   "directionResidual": 0.0,
+   "feature": 114,
+   "fields": [
+    86975,
+    86979,
+    87024,
+    87032
+   ],
+   "handleTag": 33152,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 0.0,
+   "lineKey": 2,
+   "lineKeyAt": 87044,
+   "owner": 106,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 178,
+   "wrapperTag": 34331
+  },
+  {
+   "cacheAt": 97780,
+   "directionResidual": 1.1102230246251565e-16,
+   "feature": 135,
+   "fields": [
+    97651,
+    97655,
+    97700,
+    97708
+   ],
+   "handleTag": 33152,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 2.168404344971009e-19,
+   "lineKey": 2,
+   "lineKeyAt": 97720,
+   "owner": 127,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 178,
+   "wrapperTag": 34331
+  },
+  {
+   "cacheAt": 105986,
+   "directionResidual": 1.1102230246251565e-16,
+   "feature": 144,
+   "fields": [
+    105857,
+    105861,
+    105906,
+    105914
+   ],
+   "handleTag": 33152,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 2.168404344971009e-19,
+   "lineKey": 2,
+   "lineKeyAt": 105926,
+   "owner": 136,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 178,
+   "wrapperTag": 34331
+  },
+  {
+   "cacheAt": 154760,
+   "directionResidual": 1.1102230246251565e-16,
+   "feature": 189,
+   "fields": [
+    154631,
+    154635,
+    154680,
+    154688
+   ],
+   "handleTag": 33152,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 2.168404344971009e-19,
+   "lineKey": 2,
+   "lineKeyAt": 154700,
+   "owner": 181,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 178,
+   "wrapperTag": 34331
+  },
+  {
+   "cacheAt": 163551,
+   "directionResidual": 0.0,
+   "feature": 198,
+   "fields": [
+    163422,
+    163426,
+    163471,
+    163479
+   ],
+   "handleTag": 33152,
+   "keyControls": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "lengthResidual": 0.0,
+   "lineKey": 1,
+   "lineKeyAt": 163491,
+   "owner": 190,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 178,
+   "wrapperTag": 34331
+  },
+  {
+   "axisMatches": [
+    [
+     77,
+     0.0,
+     0.0,
+     0.0,
+     3.469446951953614e-18,
+     true
+    ],
+    [
+     178,
+     0.0,
+     5.637851296924623e-18,
+     0.0,
+     2.168404344971009e-18,
+     true
+    ]
+   ],
+   "cacheAt": 77626,
+   "feature": 105,
+   "fields": [
+    77511,
+    77515,
+    77560,
+    77568
+   ],
+   "handleTag": 34333,
+   "namedPointAndLength": true,
+   "owner": 77,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 183,
+   "wrapperTag": 34331
+  },
+  {
+   "cacheAt": 87081,
+   "directionResidual": 0.0,
+   "feature": 114,
+   "fields": [
+    86952,
+    86956,
+    87001,
+    87009
+   ],
+   "handleTag": 33152,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 0.0,
+   "lineKey": 2,
+   "lineKeyAt": 87021,
+   "owner": 106,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 183,
+   "wrapperTag": 34331
+  },
+  {
+   "cacheAt": 97757,
+   "directionResidual": 1.1102230246251565e-16,
+   "feature": 135,
+   "fields": [
+    97628,
+    97632,
+    97677,
+    97685
+   ],
+   "handleTag": 33152,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 2.168404344971009e-19,
+   "lineKey": 2,
+   "lineKeyAt": 97697,
+   "owner": 127,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 183,
+   "wrapperTag": 34331
+  },
+  {
+   "cacheAt": 105963,
+   "directionResidual": 1.1102230246251565e-16,
+   "feature": 144,
+   "fields": [
+    105834,
+    105838,
+    105883,
+    105891
+   ],
+   "handleTag": 33152,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 2.168404344971009e-19,
+   "lineKey": 2,
+   "lineKeyAt": 105903,
+   "owner": 136,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 183,
+   "wrapperTag": 34331
+  },
+  {
+   "cacheAt": 154748,
+   "directionResidual": 1.1102230246251565e-16,
+   "feature": 189,
+   "fields": [
+    154619,
+    154623,
+    154668,
+    154676
+   ],
+   "handleTag": 33152,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 2.168404344971009e-19,
+   "lineKey": 2,
+   "lineKeyAt": 154688,
+   "owner": 181,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 183,
+   "wrapperTag": 34331
+  },
+  {
+   "cacheAt": 163539,
+   "directionResidual": 0.0,
+   "feature": 198,
+   "fields": [
+    163410,
+    163414,
+    163459,
+    163467
+   ],
+   "handleTag": 33152,
+   "keyControls": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "lengthResidual": 0.0,
+   "lineKey": 1,
+   "lineKeyAt": 163479,
+   "owner": 190,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 183,
+   "wrapperTag": 34331
+  },
+  {
+   "axisMatches": [
+    [
+     77,
+     0.0,
+     0.0,
+     0.0,
+     3.469446951953614e-18,
+     true
+    ],
+    [
+     178,
+     0.0,
+     5.637851296924623e-18,
+     0.0,
+     2.168404344971009e-18,
+     true
+    ]
+   ],
+   "cacheAt": 77635,
+   "feature": 105,
+   "fields": [
+    77520,
+    77524,
+    77569,
+    77577
+   ],
+   "handleTag": 34333,
+   "namedPointAndLength": true,
+   "owner": 77,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 188,
+   "wrapperTag": 34331
+  },
+  {
+   "cacheAt": 87090,
+   "directionResidual": 0.0,
+   "feature": 114,
+   "fields": [
+    86961,
+    86965,
+    87010,
+    87018
+   ],
+   "handleTag": 33152,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 0.0,
+   "lineKey": 2,
+   "lineKeyAt": 87030,
+   "owner": 106,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 188,
+   "wrapperTag": 34331
+  },
+  {
+   "cacheAt": 97766,
+   "directionResidual": 1.1102230246251565e-16,
+   "feature": 135,
+   "fields": [
+    97637,
+    97641,
+    97686,
+    97694
+   ],
+   "handleTag": 33152,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 2.168404344971009e-19,
+   "lineKey": 2,
+   "lineKeyAt": 97706,
+   "owner": 127,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 188,
+   "wrapperTag": 34331
+  },
+  {
+   "cacheAt": 105972,
+   "directionResidual": 1.1102230246251565e-16,
+   "feature": 144,
+   "fields": [
+    105843,
+    105847,
+    105892,
+    105900
+   ],
+   "handleTag": 33152,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 2.168404344971009e-19,
+   "lineKey": 2,
+   "lineKeyAt": 105912,
+   "owner": 136,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 188,
+   "wrapperTag": 34331
+  },
+  {
+   "cacheAt": 154731,
+   "directionResidual": 1.1102230246251565e-16,
+   "feature": 189,
+   "fields": [
+    154602,
+    154606,
+    154651,
+    154659
+   ],
+   "handleTag": 33152,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 2.168404344971009e-19,
+   "lineKey": 2,
+   "lineKeyAt": 154671,
+   "owner": 181,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 188,
+   "wrapperTag": 34331
+  },
+  {
+   "cacheAt": 163522,
+   "directionResidual": 0.0,
+   "feature": 198,
+   "fields": [
+    163393,
+    163397,
+    163442,
+    163450
+   ],
+   "handleTag": 33152,
+   "keyControls": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "lengthResidual": 0.0,
+   "lineKey": 1,
+   "lineKeyAt": 163462,
+   "owner": 190,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 188,
+   "wrapperTag": 34331
+  },
+  {
+   "axisMatches": [
+    [
+     77,
+     0.0,
+     0.0,
+     0.0,
+     3.469446951953614e-18,
+     true
+    ],
+    [
+     178,
+     0.0,
+     5.637851296924623e-18,
+     0.0,
+     2.168404344971009e-18,
+     true
+    ]
+   ],
+   "cacheAt": 77828,
+   "feature": 105,
+   "fields": [
+    77713,
+    77717,
+    77762,
+    77770
+   ],
+   "handleTag": 34333,
+   "namedPointAndLength": true,
+   "owner": 77,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 193,
+   "wrapperTag": 34331
+  },
+  {
+   "cacheAt": 87295,
+   "directionResidual": 0.0,
+   "feature": 114,
+   "fields": [
+    87166,
+    87170,
+    87215,
+    87223
+   ],
+   "handleTag": 33152,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 0.0,
+   "lineKey": 2,
+   "lineKeyAt": 87235,
+   "owner": 106,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 193,
+   "wrapperTag": 34331
+  },
+  {
+   "cacheAt": 97983,
+   "directionResidual": 1.1102230246251565e-16,
+   "feature": 135,
+   "fields": [
+    97854,
+    97858,
+    97903,
+    97911
+   ],
+   "handleTag": 33152,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 2.168404344971009e-19,
+   "lineKey": 2,
+   "lineKeyAt": 97923,
+   "owner": 127,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 193,
+   "wrapperTag": 34331
+  },
+  {
+   "cacheAt": 106201,
+   "directionResidual": 1.1102230246251565e-16,
+   "feature": 144,
+   "fields": [
+    106072,
+    106076,
+    106121,
+    106129
+   ],
+   "handleTag": 33152,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 2.168404344971009e-19,
+   "lineKey": 2,
+   "lineKeyAt": 106141,
+   "owner": 136,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 193,
+   "wrapperTag": 34331
+  },
+  {
+   "cacheAt": 157257,
+   "directionResidual": 0.0,
+   "feature": 189,
+   "fields": [
+    157128,
+    157132,
+    157177,
+    157185
+   ],
+   "handleTag": 33152,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 0.0,
+   "lineKey": 2,
+   "lineKeyAt": 157197,
+   "owner": 181,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 193,
+   "wrapperTag": 34331
+  },
+  {
+   "cacheAt": 166048,
+   "directionResidual": 0.0,
+   "feature": 198,
+   "fields": [
+    165919,
+    165923,
+    165968,
+    165976
+   ],
+   "handleTag": 33152,
+   "keyControls": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "lengthResidual": 0.0,
+   "lineKey": 1,
+   "lineKeyAt": 165988,
+   "owner": 190,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 193,
+   "wrapperTag": 34331
+  },
+  {
+   "axisMatches": [
+    [
+     77,
+     0.0,
+     0.0,
+     0.0,
+     3.469446951953614e-18,
+     true
+    ],
+    [
+     178,
+     0.0,
+     5.637851296924623e-18,
+     0.0,
+     2.168404344971009e-18,
+     true
+    ]
+   ],
+   "cacheAt": 77658,
+   "feature": 105,
+   "fields": [
+    77543,
+    77547,
+    77592,
+    77600
+   ],
+   "handleTag": 34335,
+   "namedPointAndLength": true,
+   "owner": 77,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 198,
+   "wrapperTag": 34333
+  },
+  {
+   "cacheAt": 87113,
+   "directionResidual": 0.0,
+   "feature": 114,
+   "fields": [
+    86984,
+    86988,
+    87033,
+    87041
+   ],
+   "handleTag": 33155,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 0.0,
+   "lineKey": 2,
+   "lineKeyAt": 87053,
+   "owner": 106,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 198,
+   "wrapperTag": 34333
+  },
+  {
+   "cacheAt": 97789,
+   "directionResidual": 1.1102230246251565e-16,
+   "feature": 135,
+   "fields": [
+    97660,
+    97664,
+    97709,
+    97717
+   ],
+   "handleTag": 33155,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 2.168404344971009e-19,
+   "lineKey": 2,
+   "lineKeyAt": 97729,
+   "owner": 127,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 198,
+   "wrapperTag": 34333
+  },
+  {
+   "cacheAt": 105995,
+   "directionResidual": 1.1102230246251565e-16,
+   "feature": 144,
+   "fields": [
+    105866,
+    105870,
+    105915,
+    105923
+   ],
+   "handleTag": 33155,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 2.168404344971009e-19,
+   "lineKey": 2,
+   "lineKeyAt": 105935,
+   "owner": 136,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 198,
+   "wrapperTag": 34333
+  },
+  {
+   "cacheAt": 154636,
+   "directionResidual": 1.1102230246251565e-16,
+   "feature": 189,
+   "fields": [
+    154507,
+    154511,
+    154556,
+    154564
+   ],
+   "handleTag": 33155,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 2.168404344971009e-19,
+   "lineKey": 2,
+   "lineKeyAt": 154576,
+   "owner": 181,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 198,
+   "wrapperTag": 34333
+  },
+  {
+   "cacheAt": 163439,
+   "directionResidual": 0.0,
+   "feature": 198,
+   "fields": [
+    163310,
+    163314,
+    163359,
+    163367
+   ],
+   "handleTag": 33155,
+   "keyControls": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "lengthResidual": 0.0,
+   "lineKey": 1,
+   "lineKeyAt": 163379,
+   "owner": 190,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 198,
+   "wrapperTag": 34333
+  },
+  {
+   "axisMatches": [
+    [
+     77,
+     0.0,
+     0.0,
+     0.0,
+     3.469446951953614e-18,
+     true
+    ],
+    [
+     178,
+     0.0,
+     5.637851296924623e-18,
+     0.0,
+     2.168404344971009e-18,
+     true
+    ]
+   ],
+   "cacheAt": 77654,
+   "feature": 105,
+   "fields": [
+    77539,
+    77543,
+    77588,
+    77596
+   ],
+   "handleTag": 34335,
+   "namedPointAndLength": true,
+   "owner": 77,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 203,
+   "wrapperTag": 34333
+  },
+  {
+   "cacheAt": 87109,
+   "directionResidual": 0.0,
+   "feature": 114,
+   "fields": [
+    86980,
+    86984,
+    87029,
+    87037
+   ],
+   "handleTag": 33155,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 0.0,
+   "lineKey": 2,
+   "lineKeyAt": 87049,
+   "owner": 106,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 203,
+   "wrapperTag": 34333
+  },
+  {
+   "cacheAt": 97785,
+   "directionResidual": 1.1102230246251565e-16,
+   "feature": 135,
+   "fields": [
+    97656,
+    97660,
+    97705,
+    97713
+   ],
+   "handleTag": 33155,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 2.168404344971009e-19,
+   "lineKey": 2,
+   "lineKeyAt": 97725,
+   "owner": 127,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 203,
+   "wrapperTag": 34333
+  },
+  {
+   "cacheAt": 105991,
+   "directionResidual": 1.1102230246251565e-16,
+   "feature": 144,
+   "fields": [
+    105862,
+    105866,
+    105911,
+    105919
+   ],
+   "handleTag": 33155,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 2.168404344971009e-19,
+   "lineKey": 2,
+   "lineKeyAt": 105931,
+   "owner": 136,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 203,
+   "wrapperTag": 34333
+  },
+  {
+   "cacheAt": 154712,
+   "directionResidual": 1.1102230246251565e-16,
+   "feature": 189,
+   "fields": [
+    154583,
+    154587,
+    154632,
+    154640
+   ],
+   "handleTag": 33155,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 2.168404344971009e-19,
+   "lineKey": 2,
+   "lineKeyAt": 154652,
+   "owner": 181,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 203,
+   "wrapperTag": 34333
+  },
+  {
+   "cacheAt": 163515,
+   "directionResidual": 0.0,
+   "feature": 198,
+   "fields": [
+    163386,
+    163390,
+    163435,
+    163443
+   ],
+   "handleTag": 33155,
+   "keyControls": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "lengthResidual": 0.0,
+   "lineKey": 1,
+   "lineKeyAt": 163455,
+   "owner": 190,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 203,
+   "wrapperTag": 34333
+  },
+  {
+   "axisMatches": [
+    [
+     77,
+     0.0,
+     0.0,
+     0.0,
+     3.469446951953614e-18,
+     true
+    ],
+    [
+     178,
+     0.0,
+     5.637851296924623e-18,
+     0.0,
+     2.168404344971009e-18,
+     true
+    ]
+   ],
+   "cacheAt": 77655,
+   "feature": 105,
+   "fields": [
+    77540,
+    77544,
+    77589,
+    77597
+   ],
+   "handleTag": 34335,
+   "namedPointAndLength": true,
+   "owner": 77,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 208,
+   "wrapperTag": 34333
+  },
+  {
+   "cacheAt": 87110,
+   "directionResidual": 0.0,
+   "feature": 114,
+   "fields": [
+    86981,
+    86985,
+    87030,
+    87038
+   ],
+   "handleTag": 33155,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 0.0,
+   "lineKey": 2,
+   "lineKeyAt": 87050,
+   "owner": 106,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 208,
+   "wrapperTag": 34333
+  },
+  {
+   "cacheAt": 97786,
+   "directionResidual": 1.1102230246251565e-16,
+   "feature": 135,
+   "fields": [
+    97657,
+    97661,
+    97706,
+    97714
+   ],
+   "handleTag": 33155,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 2.168404344971009e-19,
+   "lineKey": 2,
+   "lineKeyAt": 97726,
+   "owner": 127,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 208,
+   "wrapperTag": 34333
+  },
+  {
+   "cacheAt": 105992,
+   "directionResidual": 1.1102230246251565e-16,
+   "feature": 144,
+   "fields": [
+    105863,
+    105867,
+    105912,
+    105920
+   ],
+   "handleTag": 33155,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 2.168404344971009e-19,
+   "lineKey": 2,
+   "lineKeyAt": 105932,
+   "owner": 136,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 208,
+   "wrapperTag": 34333
+  },
+  {
+   "cacheAt": 154715,
+   "directionResidual": 1.1102230246251565e-16,
+   "feature": 189,
+   "fields": [
+    154586,
+    154590,
+    154635,
+    154643
+   ],
+   "handleTag": 33155,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 2.168404344971009e-19,
+   "lineKey": 2,
+   "lineKeyAt": 154655,
+   "owner": 181,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 208,
+   "wrapperTag": 34333
+  },
+  {
+   "cacheAt": 163518,
+   "directionResidual": 0.0,
+   "feature": 198,
+   "fields": [
+    163389,
+    163393,
+    163438,
+    163446
+   ],
+   "handleTag": 33155,
+   "keyControls": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "lengthResidual": 0.0,
+   "lineKey": 1,
+   "lineKeyAt": 163458,
+   "owner": 190,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 208,
+   "wrapperTag": 34333
+  },
+  {
+   "axisMatches": [
+    [
+     77,
+     0.0,
+     0.0,
+     0.0,
+     3.469446951953614e-18,
+     true
+    ],
+    [
+     178,
+     0.0,
+     5.637851296924623e-18,
+     0.0,
+     2.168404344971009e-18,
+     true
+    ]
+   ],
+   "cacheAt": 77633,
+   "feature": 105,
+   "fields": [
+    77518,
+    77522,
+    77567,
+    77575
+   ],
+   "handleTag": 34334,
+   "namedPointAndLength": true,
+   "owner": 77,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 213,
+   "wrapperTag": 34332
+  },
+  {
+   "cacheAt": 87088,
+   "directionResidual": 0.0,
+   "feature": 114,
+   "fields": [
+    86959,
+    86963,
+    87008,
+    87016
+   ],
+   "handleTag": 33153,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 0.0,
+   "lineKey": 2,
+   "lineKeyAt": 87028,
+   "owner": 106,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 213,
+   "wrapperTag": 34332
+  },
+  {
+   "cacheAt": 97764,
+   "directionResidual": 1.1102230246251565e-16,
+   "feature": 135,
+   "fields": [
+    97635,
+    97639,
+    97684,
+    97692
+   ],
+   "handleTag": 33153,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 2.168404344971009e-19,
+   "lineKey": 2,
+   "lineKeyAt": 97704,
+   "owner": 127,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 213,
+   "wrapperTag": 34332
+  },
+  {
+   "cacheAt": 105970,
+   "directionResidual": 1.1102230246251565e-16,
+   "feature": 144,
+   "fields": [
+    105841,
+    105845,
+    105890,
+    105898
+   ],
+   "handleTag": 33153,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 2.168404344971009e-19,
+   "lineKey": 2,
+   "lineKeyAt": 105910,
+   "owner": 136,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 213,
+   "wrapperTag": 34332
+  },
+  {
+   "cacheAt": 155025,
+   "directionResidual": 1.1102230246251565e-16,
+   "feature": 189,
+   "fields": [
+    154896,
+    154900,
+    154945,
+    154953
+   ],
+   "handleTag": 33153,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 2.168404344971009e-19,
+   "lineKey": 2,
+   "lineKeyAt": 154965,
+   "owner": 181,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 213,
+   "wrapperTag": 34332
+  },
+  {
+   "cacheAt": 163816,
+   "directionResidual": 0.0,
+   "feature": 198,
+   "fields": [
+    163687,
+    163691,
+    163736,
+    163744
+   ],
+   "handleTag": 33153,
+   "keyControls": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "lengthResidual": 0.0,
+   "lineKey": 1,
+   "lineKeyAt": 163756,
+   "owner": 190,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 213,
+   "wrapperTag": 34332
+  },
+  {
+   "axisMatches": [
+    [
+     77,
+     0.0,
+     0.0,
+     0.0,
+     3.469446951953614e-18,
+     true
+    ],
+    [
+     178,
+     0.0,
+     5.637851296924623e-18,
+     0.0,
+     2.168404344971009e-18,
+     true
+    ]
+   ],
+   "cacheAt": 77676,
+   "feature": 105,
+   "fields": [
+    77561,
+    77565,
+    77610,
+    77618
+   ],
+   "handleTag": 34334,
+   "namedPointAndLength": true,
+   "owner": 77,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 218,
+   "wrapperTag": 34332
+  },
+  {
+   "cacheAt": 87131,
+   "directionResidual": 0.0,
+   "feature": 114,
+   "fields": [
+    87002,
+    87006,
+    87051,
+    87059
+   ],
+   "handleTag": 33153,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 0.0,
+   "lineKey": 2,
+   "lineKeyAt": 87071,
+   "owner": 106,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 218,
+   "wrapperTag": 34332
+  },
+  {
+   "cacheAt": 97807,
+   "directionResidual": 1.1102230246251565e-16,
+   "feature": 135,
+   "fields": [
+    97678,
+    97682,
+    97727,
+    97735
+   ],
+   "handleTag": 33153,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 2.168404344971009e-19,
+   "lineKey": 2,
+   "lineKeyAt": 97747,
+   "owner": 127,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 218,
+   "wrapperTag": 34332
+  },
+  {
+   "cacheAt": 106013,
+   "directionResidual": 1.1102230246251565e-16,
+   "feature": 144,
+   "fields": [
+    105884,
+    105888,
+    105933,
+    105941
+   ],
+   "handleTag": 33153,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 2.168404344971009e-19,
+   "lineKey": 2,
+   "lineKeyAt": 105953,
+   "owner": 136,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 218,
+   "wrapperTag": 34332
+  },
+  {
+   "cacheAt": 155127,
+   "directionResidual": 1.1102230246251565e-16,
+   "feature": 189,
+   "fields": [
+    154998,
+    155002,
+    155047,
+    155055
+   ],
+   "handleTag": 33153,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 2.168404344971009e-19,
+   "lineKey": 2,
+   "lineKeyAt": 155067,
+   "owner": 181,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 218,
+   "wrapperTag": 34332
+  },
+  {
+   "cacheAt": 163918,
+   "directionResidual": 0.0,
+   "feature": 198,
+   "fields": [
+    163789,
+    163793,
+    163838,
+    163846
+   ],
+   "handleTag": 33153,
+   "keyControls": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "lengthResidual": 0.0,
+   "lineKey": 1,
+   "lineKeyAt": 163858,
+   "owner": 190,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 218,
+   "wrapperTag": 34332
+  },
+  {
+   "axisMatches": [
+    [
+     77,
+     0.0,
+     0.0,
+     0.0,
+     3.469446951953614e-18,
+     true
+    ],
+    [
+     178,
+     0.0,
+     5.637851296924623e-18,
+     0.0,
+     2.168404344971009e-18,
+     true
+    ]
+   ],
+   "cacheAt": 77675,
+   "feature": 105,
+   "fields": [
+    77560,
+    77564,
+    77609,
+    77617
+   ],
+   "handleTag": 34334,
+   "namedPointAndLength": true,
+   "owner": 77,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 223,
+   "wrapperTag": 34332
+  },
+  {
+   "cacheAt": 87130,
+   "directionResidual": 0.0,
+   "feature": 114,
+   "fields": [
+    87001,
+    87005,
+    87050,
+    87058
+   ],
+   "handleTag": 33153,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 0.0,
+   "lineKey": 2,
+   "lineKeyAt": 87070,
+   "owner": 106,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 223,
+   "wrapperTag": 34332
+  },
+  {
+   "cacheAt": 97806,
+   "directionResidual": 1.1102230246251565e-16,
+   "feature": 135,
+   "fields": [
+    97677,
+    97681,
+    97726,
+    97734
+   ],
+   "handleTag": 33153,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 2.168404344971009e-19,
+   "lineKey": 2,
+   "lineKeyAt": 97746,
+   "owner": 127,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 223,
+   "wrapperTag": 34332
+  },
+  {
+   "cacheAt": 106012,
+   "directionResidual": 1.1102230246251565e-16,
+   "feature": 144,
+   "fields": [
+    105883,
+    105887,
+    105932,
+    105940
+   ],
+   "handleTag": 33153,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 2.168404344971009e-19,
+   "lineKey": 2,
+   "lineKeyAt": 105952,
+   "owner": 136,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 223,
+   "wrapperTag": 34332
+  },
+  {
+   "cacheAt": 155126,
+   "directionResidual": 1.1102230246251565e-16,
+   "feature": 189,
+   "fields": [
+    154997,
+    155001,
+    155046,
+    155054
+   ],
+   "handleTag": 33153,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 2.168404344971009e-19,
+   "lineKey": 2,
+   "lineKeyAt": 155066,
+   "owner": 181,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 223,
+   "wrapperTag": 34332
+  },
+  {
+   "cacheAt": 163917,
+   "directionResidual": 0.0,
+   "feature": 198,
+   "fields": [
+    163788,
+    163792,
+    163837,
+    163845
+   ],
+   "handleTag": 33153,
+   "keyControls": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "lengthResidual": 0.0,
+   "lineKey": 1,
+   "lineKeyAt": 163857,
+   "owner": 190,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 223,
+   "wrapperTag": 34332
+  },
+  {
+   "axisMatches": [
+    [
+     77,
+     0.0,
+     0.0,
+     0.0,
+     3.469446951953614e-18,
+     true
+    ],
+    [
+     178,
+     0.0,
+     5.637851296924623e-18,
+     0.0,
+     2.168404344971009e-18,
+     true
+    ]
+   ],
+   "cacheAt": 77641,
+   "feature": 105,
+   "fields": [
+    77526,
+    77530,
+    77575,
+    77583
+   ],
+   "handleTag": 34334,
+   "namedPointAndLength": true,
+   "owner": 77,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 228,
+   "wrapperTag": 34332
+  },
+  {
+   "cacheAt": 87096,
+   "directionResidual": 0.0,
+   "feature": 114,
+   "fields": [
+    86967,
+    86971,
+    87016,
+    87024
+   ],
+   "handleTag": 33153,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 0.0,
+   "lineKey": 2,
+   "lineKeyAt": 87036,
+   "owner": 106,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 228,
+   "wrapperTag": 34332
+  },
+  {
+   "cacheAt": 97772,
+   "directionResidual": 1.1102230246251565e-16,
+   "feature": 135,
+   "fields": [
+    97643,
+    97647,
+    97692,
+    97700
+   ],
+   "handleTag": 33153,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 2.168404344971009e-19,
+   "lineKey": 2,
+   "lineKeyAt": 97712,
+   "owner": 127,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 228,
+   "wrapperTag": 34332
+  },
+  {
+   "cacheAt": 105978,
+   "directionResidual": 1.1102230246251565e-16,
+   "feature": 144,
+   "fields": [
+    105849,
+    105853,
+    105898,
+    105906
+   ],
+   "handleTag": 33153,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 2.168404344971009e-19,
+   "lineKey": 2,
+   "lineKeyAt": 105918,
+   "owner": 136,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 228,
+   "wrapperTag": 34332
+  },
+  {
+   "cacheAt": 155060,
+   "directionResidual": 1.1102230246251565e-16,
+   "feature": 189,
+   "fields": [
+    154931,
+    154935,
+    154980,
+    154988
+   ],
+   "handleTag": 33153,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 2.168404344971009e-19,
+   "lineKey": 2,
+   "lineKeyAt": 155000,
+   "owner": 181,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 228,
+   "wrapperTag": 34332
+  },
+  {
+   "cacheAt": 163851,
+   "directionResidual": 0.0,
+   "feature": 198,
+   "fields": [
+    163722,
+    163726,
+    163771,
+    163779
+   ],
+   "handleTag": 33153,
+   "keyControls": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "lengthResidual": 0.0,
+   "lineKey": 1,
+   "lineKeyAt": 163791,
+   "owner": 190,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 228,
+   "wrapperTag": 34332
+  },
+  {
+   "axisMatches": [
+    [
+     77,
+     0.013500000000000009,
+     0.04191061917939178,
+     0.0,
+     0.0,
+     true
+    ],
+    [
+     178,
+     0.0,
+     5.637851296924623e-18,
+     0.0,
+     0.02874456470360965,
+     true
+    ]
+   ],
+   "cacheAt": 77658,
+   "feature": 105,
+   "fields": [
+    77543,
+    77547,
+    77592,
+    77600
+   ],
+   "handleTag": 34338,
+   "namedPointAndLength": false,
+   "owner": 77,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 233,
+   "wrapperTag": 34336
+  },
+  {
+   "cacheAt": 87125,
+   "directionResidual": 0.0,
+   "feature": 114,
+   "fields": [
+    86996,
+    87000,
+    87045,
+    87053
+   ],
+   "handleTag": 33157,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 0.0,
+   "lineKey": 2,
+   "lineKeyAt": 87065,
+   "owner": 106,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 233,
+   "wrapperTag": 34336
+  },
+  {
+   "cacheAt": 97813,
+   "directionResidual": 0.0,
+   "feature": 135,
+   "fields": [
+    97684,
+    97688,
+    97733,
+    97741
+   ],
+   "handleTag": 33157,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 0.0,
+   "lineKey": 2,
+   "lineKeyAt": 97753,
+   "owner": 127,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 233,
+   "wrapperTag": 34336
+  },
+  {
+   "cacheAt": 106031,
+   "directionResidual": 0.0,
+   "feature": 144,
+   "fields": [
+    105902,
+    105906,
+    105951,
+    105959
+   ],
+   "handleTag": 33157,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 0.0,
+   "lineKey": 2,
+   "lineKeyAt": 105971,
+   "owner": 136,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 233,
+   "wrapperTag": 34336
+  },
+  {
+   "cacheAt": 155125,
+   "directionResidual": 1.1102230246251565e-16,
+   "feature": 189,
+   "fields": [
+    154996,
+    155000,
+    155045,
+    155053
+   ],
+   "handleTag": 33157,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 2.168404344971009e-19,
+   "lineKey": 2,
+   "lineKeyAt": 155065,
+   "owner": 181,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 233,
+   "wrapperTag": 34336
+  },
+  {
+   "cacheAt": 163916,
+   "directionResidual": 0.0,
+   "feature": 198,
+   "fields": [
+    163787,
+    163791,
+    163836,
+    163844
+   ],
+   "handleTag": 33157,
+   "keyControls": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "lengthResidual": 0.0,
+   "lineKey": 1,
+   "lineKeyAt": 163856,
+   "owner": 190,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 233,
+   "wrapperTag": 34336
+  },
+  {
+   "axisMatches": [
+    [
+     77,
+     0.0,
+     0.0,
+     0.0,
+     3.469446951953614e-18,
+     true
+    ],
+    [
+     178,
+     0.0,
+     5.637851296924623e-18,
+     0.0,
+     2.168404344971009e-18,
+     true
+    ]
+   ],
+   "cacheAt": 77497,
+   "feature": 105,
+   "fields": [
+    77382,
+    77386,
+    77431,
+    77439
+   ],
+   "handleTag": 34328,
+   "namedPointAndLength": true,
+   "owner": 77,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 238,
+   "wrapperTag": 34326
+  },
+  {
+   "cacheAt": 86964,
+   "directionResidual": 0.0,
+   "feature": 114,
+   "fields": [
+    86835,
+    86839,
+    86884,
+    86892
+   ],
+   "handleTag": 33147,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 0.0,
+   "lineKey": 2,
+   "lineKeyAt": 86904,
+   "owner": 106,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 238,
+   "wrapperTag": 34326
+  },
+  {
+   "cacheAt": 97652,
+   "directionResidual": 1.1102230246251565e-16,
+   "feature": 135,
+   "fields": [
+    97523,
+    97527,
+    97572,
+    97580
+   ],
+   "handleTag": 33147,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 2.168404344971009e-19,
+   "lineKey": 2,
+   "lineKeyAt": 97592,
+   "owner": 127,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 238,
+   "wrapperTag": 34326
+  },
+  {
+   "cacheAt": 105870,
+   "directionResidual": 1.1102230246251565e-16,
+   "feature": 144,
+   "fields": [
+    105741,
+    105745,
+    105790,
+    105798
+   ],
+   "handleTag": 33147,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 2.168404344971009e-19,
+   "lineKey": 2,
+   "lineKeyAt": 105810,
+   "owner": 136,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 238,
+   "wrapperTag": 34326
+  },
+  {
+   "cacheAt": 150090,
+   "directionResidual": 1.1102230246251565e-16,
+   "feature": 189,
+   "fields": [
+    149961,
+    149965,
+    150010,
+    150018
+   ],
+   "handleTag": 33147,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 2.168404344971009e-19,
+   "lineKey": 2,
+   "lineKeyAt": 150030,
+   "owner": 181,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 238,
+   "wrapperTag": 34326
+  },
+  {
+   "cacheAt": 158881,
+   "directionResidual": 0.0,
+   "feature": 198,
+   "fields": [
+    158752,
+    158756,
+    158801,
+    158809
+   ],
+   "handleTag": 33147,
+   "keyControls": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "lengthResidual": 0.0,
+   "lineKey": 1,
+   "lineKeyAt": 158821,
+   "owner": 190,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 238,
+   "wrapperTag": 34326
+  },
+  {
+   "axisMatches": [
+    [
+     77,
+     0.0036000000000000025,
+     0.011576268828944851,
+     0.0,
+     7.806255641895632e-18,
+     true
+    ],
+    [
+     178,
+     0.0,
+     5.637851296924623e-18,
+     0.0,
+     0.008732124598286501,
+     true
+    ]
+   ],
+   "cacheAt": 77809,
+   "feature": 105,
+   "fields": [
+    77694,
+    77698,
+    77743,
+    77751
+   ],
+   "handleTag": 34333,
+   "namedPointAndLength": false,
+   "owner": 77,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 243,
+   "wrapperTag": 34331
+  },
+  {
+   "cacheAt": 87276,
+   "directionResidual": 0.0,
+   "feature": 114,
+   "fields": [
+    87147,
+    87151,
+    87196,
+    87204
+   ],
+   "handleTag": 33152,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 0.0,
+   "lineKey": 2,
+   "lineKeyAt": 87216,
+   "owner": 106,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 243,
+   "wrapperTag": 34331
+  },
+  {
+   "cacheAt": 97964,
+   "directionResidual": 0.0,
+   "feature": 135,
+   "fields": [
+    97835,
+    97839,
+    97884,
+    97892
+   ],
+   "handleTag": 33152,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 0.0,
+   "lineKey": 2,
+   "lineKeyAt": 97904,
+   "owner": 127,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 243,
+   "wrapperTag": 34331
+  },
+  {
+   "cacheAt": 106182,
+   "directionResidual": 0.0,
+   "feature": 144,
+   "fields": [
+    106053,
+    106057,
+    106102,
+    106110
+   ],
+   "handleTag": 33152,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 0.0,
+   "lineKey": 2,
+   "lineKeyAt": 106122,
+   "owner": 136,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 243,
+   "wrapperTag": 34331
+  },
+  {
+   "cacheAt": 154262,
+   "directionResidual": 0.0,
+   "feature": 189,
+   "fields": [
+    154133,
+    154137,
+    154182,
+    154190
+   ],
+   "handleTag": 33152,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 0.0,
+   "lineKey": 2,
+   "lineKeyAt": 154202,
+   "owner": 181,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 243,
+   "wrapperTag": 34331
+  },
+  {
+   "cacheAt": 163053,
+   "directionResidual": 0.0,
+   "feature": 198,
+   "fields": [
+    162924,
+    162928,
+    162973,
+    162981
+   ],
+   "handleTag": 33152,
+   "keyControls": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "lengthResidual": 0.0,
+   "lineKey": 1,
+   "lineKeyAt": 162993,
+   "owner": 190,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 243,
+   "wrapperTag": 34331
+  },
+  {
+   "axisMatches": [
+    [
+     77,
+     0.0,
+     0.0,
+     0.0,
+     3.469446951953614e-18,
+     true
+    ],
+    [
+     178,
+     0.0,
+     5.637851296924623e-18,
+     0.0,
+     2.168404344971009e-18,
+     true
+    ]
+   ],
+   "cacheAt": 73975,
+   "feature": 105,
+   "fields": [
+    73860,
+    73864,
+    73909,
+    73917
+   ],
+   "handleTag": 34334,
+   "namedPointAndLength": true,
+   "owner": 77,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 248,
+   "wrapperTag": 34332
+  },
+  {
+   "cacheAt": 83430,
+   "directionResidual": 0.0,
+   "feature": 114,
+   "fields": [
+    83301,
+    83305,
+    83350,
+    83358
+   ],
+   "handleTag": 33154,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 0.0,
+   "lineKey": 2,
+   "lineKeyAt": 83370,
+   "owner": 106,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 248,
+   "wrapperTag": 34332
+  },
+  {
+   "cacheAt": 94106,
+   "directionResidual": 1.1102230246251565e-16,
+   "feature": 135,
+   "fields": [
+    93977,
+    93981,
+    94026,
+    94034
+   ],
+   "handleTag": 33154,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 2.168404344971009e-19,
+   "lineKey": 2,
+   "lineKeyAt": 94046,
+   "owner": 127,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 248,
+   "wrapperTag": 34332
+  },
+  {
+   "cacheAt": 102312,
+   "directionResidual": 1.1102230246251565e-16,
+   "feature": 144,
+   "fields": [
+    102183,
+    102187,
+    102232,
+    102240
+   ],
+   "handleTag": 33154,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 2.168404344971009e-19,
+   "lineKey": 2,
+   "lineKeyAt": 102252,
+   "owner": 136,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 248,
+   "wrapperTag": 34332
+  },
+  {
+   "cacheAt": 150835,
+   "directionResidual": 1.1102230246251565e-16,
+   "feature": 189,
+   "fields": [
+    150706,
+    150710,
+    150755,
+    150763
+   ],
+   "handleTag": 33154,
+   "keyControls": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "lengthResidual": 2.168404344971009e-19,
+   "lineKey": 2,
+   "lineKeyAt": 150775,
+   "owner": 181,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 248,
+   "wrapperTag": 34332
+  },
+  {
+   "cacheAt": 159638,
+   "directionResidual": 0.0,
+   "feature": 198,
+   "fields": [
+    159509,
+    159513,
+    159558,
+    159566
+   ],
+   "handleTag": 33154,
+   "keyControls": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "lengthResidual": 0.0,
+   "lineKey": 1,
+   "lineKeyAt": 159578,
+   "owner": 190,
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "stream": 248,
+   "wrapperTag": 34332
+  }
+ ],
+ "save": 9000
+}
