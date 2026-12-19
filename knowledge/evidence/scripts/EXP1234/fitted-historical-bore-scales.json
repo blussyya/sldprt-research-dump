@@ -1,0 +1,369 @@
+{
+ "counts": {
+  "faces": 435,
+  "fullGroups": 72,
+  "missing": 2
+ },
+ "scales": [
+  {
+   "rawToleranceOnSameParts": {
+    "factor": 2.3696159181324516e-05,
+    "holdout": 22,
+    "holdoutFeasible": 22,
+    "holdoutMatches": 0,
+    "train": 29,
+    "trainFeasible": 29,
+    "trainMatches": 4
+   },
+   "savedDiagonalOnSameParts": {
+    "factor": 0.000608822486603073,
+    "holdout": 22,
+    "holdoutFeasible": 22,
+    "holdoutMatches": 7,
+    "train": 29,
+    "trainFeasible": 29,
+    "trainMatches": 14
+   },
+   "scale": "earlierBody/boundary",
+   "source": {
+    "factor": 0.000608822486603071,
+    "holdout": 22,
+    "holdoutFeasible": 22,
+    "holdoutMatches": 7,
+    "train": 29,
+    "trainFeasible": 29,
+    "trainMatches": 14
+   }
+  },
+  {
+   "rawToleranceOnSameParts": {
+    "factor": 4.0458345347847756e-05,
+    "holdout": 26,
+    "holdoutFeasible": 26,
+    "holdoutMatches": 1,
+    "train": 30,
+    "trainFeasible": 30,
+    "trainMatches": 4
+   },
+   "savedDiagonalOnSameParts": {
+    "factor": 0.0006172812060810252,
+    "holdout": 26,
+    "holdoutFeasible": 26,
+    "holdoutMatches": 12,
+    "train": 30,
+    "trainFeasible": 30,
+    "trainMatches": 14
+   },
+   "scale": "earlierBody/vertex",
+   "source": {
+    "factor": 0.000608822486603071,
+    "holdout": 26,
+    "holdoutFeasible": 26,
+    "holdoutMatches": 7,
+    "train": 30,
+    "trainFeasible": 30,
+    "trainMatches": 11
+   }
+  },
+  {
+   "rawToleranceOnSameParts": {
+    "factor": 2.3696159181324516e-05,
+    "holdout": 24,
+    "holdoutFeasible": 24,
+    "holdoutMatches": 0,
+    "train": 35,
+    "trainFeasible": 35,
+    "trainMatches": 4
+   },
+   "savedDiagonalOnSameParts": {
+    "factor": 0.0006164501722858136,
+    "holdout": 24,
+    "holdoutFeasible": 24,
+    "holdoutMatches": 11,
+    "train": 35,
+    "trainFeasible": 35,
+    "trainMatches": 17
+   },
+   "scale": "firstBody/boundary",
+   "source": {
+    "factor": 0.0006164501722858034,
+    "holdout": 24,
+    "holdoutFeasible": 24,
+    "holdoutMatches": 11,
+    "train": 35,
+    "trainFeasible": 35,
+    "trainMatches": 17
+   }
+  },
+  {
+   "rawToleranceOnSameParts": {
+    "factor": 4.0458345347847756e-05,
+    "holdout": 26,
+    "holdoutFeasible": 26,
+    "holdoutMatches": 1,
+    "train": 34,
+    "trainFeasible": 34,
+    "trainMatches": 4
+   },
+   "savedDiagonalOnSameParts": {
+    "factor": 0.0006172812060810252,
+    "holdout": 26,
+    "holdoutFeasible": 26,
+    "holdoutMatches": 12,
+    "train": 34,
+    "trainFeasible": 34,
+    "trainMatches": 17
+   },
+   "scale": "firstBody/vertex",
+   "source": {
+    "factor": 0.0006164501722858034,
+    "holdout": 26,
+    "holdoutFeasible": 26,
+    "holdoutMatches": 9,
+    "train": 34,
+    "trainFeasible": 34,
+    "trainMatches": 13
+   }
+  },
+  {
+   "rawToleranceOnSameParts": {
+    "factor": 2.3696159181324516e-05,
+    "holdout": 27,
+    "holdoutFeasible": 27,
+    "holdoutMatches": 0,
+    "train": 39,
+    "trainFeasible": 39,
+    "trainMatches": 4
+   },
+   "savedDiagonalOnSameParts": {
+    "factor": 0.0006172812060810252,
+    "holdout": 27,
+    "holdoutFeasible": 27,
+    "holdoutMatches": 13,
+    "train": 39,
+    "trainFeasible": 39,
+    "trainMatches": 20
+   },
+   "scale": "firstOwner/boundary",
+   "source": {
+    "factor": 0.0007259384775730112,
+    "holdout": 27,
+    "holdoutFeasible": 13,
+    "holdoutMatches": 0,
+    "train": 39,
+    "trainFeasible": 20,
+    "trainMatches": 4
+   }
+  },
+  {
+   "rawToleranceOnSameParts": {
+    "factor": 2.3696159181324516e-05,
+    "holdout": 29,
+    "holdoutFeasible": 29,
+    "holdoutMatches": 0,
+    "train": 42,
+    "trainFeasible": 42,
+    "trainMatches": 4
+   },
+   "savedDiagonalOnSameParts": {
+    "factor": 0.0006172812060810252,
+    "holdout": 29,
+    "holdoutFeasible": 29,
+    "holdoutMatches": 14,
+    "train": 42,
+    "trainFeasible": 42,
+    "trainMatches": 20
+   },
+   "scale": "nativeDepth",
+   "source": {
+    "factor": 0.00629038313109069,
+    "holdout": 29,
+    "holdoutFeasible": 13,
+    "holdoutMatches": 2,
+    "train": 42,
+    "trainFeasible": 19,
+    "trainMatches": 3
+   }
+  },
+  {
+   "rawToleranceOnSameParts": {
+    "factor": 2.3696159181324516e-05,
+    "holdout": 29,
+    "holdoutFeasible": 29,
+    "holdoutMatches": 0,
+    "train": 42,
+    "trainFeasible": 42,
+    "trainMatches": 4
+   },
+   "savedDiagonalOnSameParts": {
+    "factor": 0.0006172812060810252,
+    "holdout": 29,
+    "holdoutFeasible": 29,
+    "holdoutMatches": 14,
+    "train": 42,
+    "trainFeasible": 42,
+    "trainMatches": 20
+   },
+   "scale": "nativeRadius",
+   "source": {
+    "factor": null,
+    "holdout": 29,
+    "holdoutFeasible": 0,
+    "holdoutMatches": 0,
+    "train": 42,
+    "trainFeasible": 0,
+    "trainMatches": 0
+   }
+  },
+  {
+   "rawToleranceOnSameParts": {
+    "factor": 4.0458345347847756e-05,
+    "holdout": 23,
+    "holdoutFeasible": 23,
+    "holdoutMatches": 1,
+    "train": 30,
+    "trainFeasible": 30,
+    "trainMatches": 4
+   },
+   "savedDiagonalOnSameParts": {
+    "factor": 0.0006164501722858136,
+    "holdout": 23,
+    "holdoutFeasible": 23,
+    "holdoutMatches": 10,
+    "train": 30,
+    "trainFeasible": 30,
+    "trainMatches": 15
+   },
+   "scale": "primaryBody/boundary",
+   "source": {
+    "factor": 0.0006164501722858034,
+    "holdout": 23,
+    "holdoutFeasible": 23,
+    "holdoutMatches": 10,
+    "train": 30,
+    "trainFeasible": 30,
+    "trainMatches": 15
+   }
+  },
+  {
+   "rawToleranceOnSameParts": {
+    "factor": 4.0458345347847756e-05,
+    "holdout": 26,
+    "holdoutFeasible": 26,
+    "holdoutMatches": 1,
+    "train": 38,
+    "trainFeasible": 38,
+    "trainMatches": 4
+   },
+   "savedDiagonalOnSameParts": {
+    "factor": 0.0006172812060810252,
+    "holdout": 26,
+    "holdoutFeasible": 26,
+    "holdoutMatches": 12,
+    "train": 38,
+    "trainFeasible": 38,
+    "trainMatches": 18
+   },
+   "scale": "primaryBody/vertex",
+   "source": {
+    "factor": 0.000617281206081023,
+    "holdout": 26,
+    "holdoutFeasible": 26,
+    "holdoutMatches": 10,
+    "train": 38,
+    "trainFeasible": 38,
+    "trainMatches": 14
+   }
+  },
+  {
+   "rawToleranceOnSameParts": {
+    "factor": 2.3696159181324516e-05,
+    "holdout": 27,
+    "holdoutFeasible": 27,
+    "holdoutMatches": 0,
+    "train": 37,
+    "trainFeasible": 37,
+    "trainMatches": 4
+   },
+   "savedDiagonalOnSameParts": {
+    "factor": 0.0006172812060810252,
+    "holdout": 27,
+    "holdoutFeasible": 27,
+    "holdoutMatches": 13,
+    "train": 37,
+    "trainFeasible": 37,
+    "trainMatches": 20
+   },
+   "scale": "primaryOwner/boundary",
+   "source": {
+    "factor": 0.0007259384775730112,
+    "holdout": 27,
+    "holdoutFeasible": 13,
+    "holdoutMatches": 0,
+    "train": 37,
+    "trainFeasible": 20,
+    "trainMatches": 4
+   }
+  },
+  {
+   "rawToleranceOnSameParts": {
+    "factor": 4.1078783427633546e-05,
+    "holdout": 0,
+    "holdoutFeasible": 0,
+    "holdoutMatches": 0,
+    "train": 3,
+    "trainFeasible": 3,
+    "trainMatches": 1
+   },
+   "savedDiagonalOnSameParts": {
+    "factor": 0.00030382549122941963,
+    "holdout": 0,
+    "holdoutFeasible": 0,
+    "holdoutMatches": 0,
+    "train": 3,
+    "trainFeasible": 3,
+    "trainMatches": 1
+   },
+   "scale": "primaryOwner/vertex",
+   "source": {
+    "factor": 0.0006649823003983198,
+    "holdout": 0,
+    "holdoutFeasible": 0,
+    "holdoutMatches": 0,
+    "train": 3,
+    "trainFeasible": 2,
+    "trainMatches": 1
+   }
+  },
+  {
+   "rawToleranceOnSameParts": {
+    "factor": 2.3696159181324516e-05,
+    "holdout": 29,
+    "holdoutFeasible": 29,
+    "holdoutMatches": 0,
+    "train": 42,
+    "trainFeasible": 42,
+    "trainMatches": 4
+   },
+   "savedDiagonalOnSameParts": {
+    "factor": 0.0006172812060810252,
+    "holdout": 29,
+    "holdoutFeasible": 29,
+    "holdoutMatches": 14,
+    "train": 42,
+    "trainFeasible": 42,
+    "trainMatches": 20
+   },
+   "scale": "ring/boundary",
+   "source": {
+    "factor": 0.002417723698444108,
+    "holdout": 29,
+    "holdoutFeasible": 7,
+    "holdoutMatches": 1,
+    "train": 42,
+    "trainFeasible": 13,
+    "trainMatches": 4
+   }
+  }
+ ]
+}
