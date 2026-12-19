@@ -1,0 +1,35 @@
+{
+ "counts": {
+  "literalFamilies": 3,
+  "skip:sameFeatureAxisClass:ValueError": 2,
+  "skip:sketchIndex:ValueError": 1
+ },
+ "by": [
+  [
+   9000,
+   "literalFamilies",
+   1
+  ],
+  [
+   9000,
+   "skip:sameFeatureAxisClass:ValueError",
+   1
+  ],
+  [
+   11000,
+   "literalFamilies",
+   2
+  ],
+  [
+   11000,
+   "skip:sameFeatureAxisClass:ValueError",
+   1
+  ],
+  [
+   11000,
+   "skip:sketchIndex:ValueError",
+   1
+  ]
+ ],
+ "rows": []
+}

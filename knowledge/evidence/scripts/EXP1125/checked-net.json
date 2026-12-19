@@ -1,0 +1,2611 @@
+{
+ "counts": {
+  "literalFamilies": 161,
+  "compared": 69,
+  "forward": 68,
+  "shortHandle": 39,
+  "skip:sameFeatureAxisClass:ValueError": 54,
+  "literalHandle": 30,
+  "skip:featureIndex:AssertionError": 12,
+  "skip:sketchIndex:ValueError": 10,
+  "skip:axisBody:ValueError": 1,
+  "skip:archivePose:ValueError": 15,
+  "mixed": 1
+ },
+ "by": [
+  [
+   4700,
+   "compared",
+   1
+  ],
+  [
+   4700,
+   "forward",
+   1
+  ],
+  [
+   4700,
+   "literalFamilies",
+   5
+  ],
+  [
+   4700,
+   "skip:archivePose:ValueError",
+   2
+  ],
+  [
+   4700,
+   "skip:featureIndex:AssertionError",
+   2
+  ],
+  [
+   5000,
+   "compared",
+   6
+  ],
+  [
+   5000,
+   "forward",
+   6
+  ],
+  [
+   5000,
+   "literalFamilies",
+   23
+  ],
+  [
+   5000,
+   "skip:archivePose:ValueError",
+   1
+  ],
+  [
+   5000,
+   "skip:featureIndex:AssertionError",
+   10
+  ],
+  [
+   5000,
+   "skip:sameFeatureAxisClass:ValueError",
+   5
+  ],
+  [
+   5000,
+   "skip:sketchIndex:ValueError",
+   1
+  ],
+  [
+   6000,
+   "compared",
+   9
+  ],
+  [
+   6000,
+   "forward",
+   9
+  ],
+  [
+   6000,
+   "literalFamilies",
+   27
+  ],
+  [
+   6000,
+   "skip:archivePose:ValueError",
+   2
+  ],
+  [
+   6000,
+   "skip:sameFeatureAxisClass:ValueError",
+   14
+  ],
+  [
+   6000,
+   "skip:sketchIndex:ValueError",
+   2
+  ],
+  [
+   7000,
+   "compared",
+   5
+  ],
+  [
+   7000,
+   "forward",
+   5
+  ],
+  [
+   7000,
+   "literalFamilies",
+   14
+  ],
+  [
+   7000,
+   "skip:archivePose:ValueError",
+   2
+  ],
+  [
+   7000,
+   "skip:sameFeatureAxisClass:ValueError",
+   5
+  ],
+  [
+   7000,
+   "skip:sketchIndex:ValueError",
+   2
+  ],
+  [
+   8000,
+   "compared",
+   4
+  ],
+  [
+   8000,
+   "forward",
+   4
+  ],
+  [
+   8000,
+   "literalFamilies",
+   7
+  ],
+  [
+   8000,
+   "skip:archivePose:ValueError",
+   1
+  ],
+  [
+   8000,
+   "skip:sameFeatureAxisClass:ValueError",
+   2
+  ],
+  [
+   9000,
+   "compared",
+   13
+  ],
+  [
+   9000,
+   "forward",
+   13
+  ],
+  [
+   9000,
+   "literalFamilies",
+   27
+  ],
+  [
+   9000,
+   "skip:archivePose:ValueError",
+   3
+  ],
+  [
+   9000,
+   "skip:sameFeatureAxisClass:ValueError",
+   11
+  ],
+  [
+   10000,
+   "compared",
+   5
+  ],
+  [
+   10000,
+   "forward",
+   5
+  ],
+  [
+   10000,
+   "literalFamilies",
+   11
+  ],
+  [
+   10000,
+   "skip:axisBody:ValueError",
+   1
+  ],
+  [
+   10000,
+   "skip:sameFeatureAxisClass:ValueError",
+   3
+  ],
+  [
+   10000,
+   "skip:sketchIndex:ValueError",
+   2
+  ],
+  [
+   11000,
+   "compared",
+   15
+  ],
+  [
+   11000,
+   "forward",
+   15
+  ],
+  [
+   11000,
+   "literalFamilies",
+   32
+  ],
+  [
+   11000,
+   "skip:archivePose:ValueError",
+   4
+  ],
+  [
+   11000,
+   "skip:sameFeatureAxisClass:ValueError",
+   11
+  ],
+  [
+   11000,
+   "skip:sketchIndex:ValueError",
+   2
+  ],
+  [
+   12000,
+   "compared",
+   2
+  ],
+  [
+   12000,
+   "forward",
+   2
+  ],
+  [
+   12000,
+   "literalFamilies",
+   2
+  ],
+  [
+   13000,
+   "compared",
+   3
+  ],
+  [
+   13000,
+   "forward",
+   2
+  ],
+  [
+   13000,
+   "literalFamilies",
+   4
+  ],
+  [
+   13000,
+   "mixed",
+   1
+  ],
+  [
+   13000,
+   "skip:sameFeatureAxisClass:ValueError",
+   1
+  ],
+  [
+   14000,
+   "compared",
+   5
+  ],
+  [
+   14000,
+   "forward",
+   5
+  ],
+  [
+   14000,
+   "literalFamilies",
+   7
+  ],
+  [
+   14000,
+   "skip:sameFeatureAxisClass:ValueError",
+   1
+  ],
+  [
+   14000,
+   "skip:sketchIndex:ValueError",
+   1
+  ],
+  [
+   15000,
+   "compared",
+   1
+  ],
+  [
+   15000,
+   "forward",
+   1
+  ],
+  [
+   15000,
+   "literalFamilies",
+   2
+  ],
+  [
+   15000,
+   "skip:sameFeatureAxisClass:ValueError",
+   1
+  ]
+ ],
+ "rows": [
+  {
+   "file": "902c105a3d56ab548d8beade5207002e3dc56f4bd9aac7feb16190bbdf32aaa1",
+   "code": 7000,
+   "stream": 27,
+   "revolve": 91,
+   "child": 67,
+   "key": 1,
+   "at": 20719,
+   "ref": 20600,
+   "bodyAt": 20604,
+   "entityAt": 20647,
+   "literal": false,
+   "ends": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.01355501222493887,
+     2.0
+    ]
+   ],
+   "result": "forward",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "other"
+  },
+  {
+   "file": "498dca0680192eaa50929d8504bc6cc19640f5659f3609e6f98f1298c65adec7",
+   "code": 10000,
+   "stream": 6,
+   "revolve": 22,
+   "child": 17,
+   "key": 1,
+   "at": 9995,
+   "ref": 9841,
+   "bodyAt": 9872,
+   "entityAt": 9915,
+   "literal": true,
+   "ends": [
+    [
+     6.938893903907228e-18,
+     0.0,
+     1.1102230246251565e-16
+    ],
+    [
+     6.938893903907228e-18,
+     0.059000000000000004,
+     2.0
+    ]
+   ],
+   "result": "forward",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "other"
+  },
+  {
+   "file": "f4e7596d0caea0e432e015e750e6be06778a5cd22d38fcb879cfd38bc8c7f09e",
+   "code": 9000,
+   "stream": 7,
+   "revolve": 25,
+   "child": 16,
+   "key": 1,
+   "at": 12246,
+   "ref": 12119,
+   "bodyAt": 12123,
+   "entityAt": 12166,
+   "literal": false,
+   "ends": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.059621115525463356,
+     2.0
+    ]
+   ],
+   "result": "forward",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "other"
+  },
+  {
+   "file": "af17ae47dec9fb339886c550159d116224a88a6c095223431f9f90aae91839ec",
+   "code": 5000,
+   "stream": 23,
+   "revolve": 22,
+   "child": 17,
+   "key": 1,
+   "at": 7135,
+   "ref": 6993,
+   "bodyAt": 7024,
+   "entityAt": 7067,
+   "literal": true,
+   "ends": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.007,
+     2.0
+    ]
+   ],
+   "result": "forward",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "other"
+  },
+  {
+   "file": "ea1ed835d79d7e2861407f5baaf4aaf2905b18be6824ae2238ac1ad674b16127",
+   "code": 11000,
+   "stream": 7,
+   "revolve": 22,
+   "child": 17,
+   "key": 1,
+   "at": 7523,
+   "ref": 7345,
+   "bodyAt": 7376,
+   "entityAt": 7443,
+   "literal": true,
+   "ends": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.006,
+     2.0
+    ]
+   ],
+   "result": "forward",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "other"
+  },
+  {
+   "file": "ffc6102631d8153b97a307e5383e32f21d31addf6ccd0304a14830201f46902d",
+   "code": 15000,
+   "stream": 9,
+   "revolve": 908,
+   "child": 882,
+   "key": 2,
+   "at": 23276,
+   "ref": 23105,
+   "bodyAt": 23109,
+   "entityAt": 23188,
+   "literal": false,
+   "ends": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.027,
+     2.0
+    ]
+   ],
+   "result": "forward",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "other"
+  },
+  {
+   "file": "95c5930b03269ec11a0939b4ef087d2755a28318ae9d08e7c6b6993746e0d046",
+   "code": 7000,
+   "stream": 32,
+   "revolve": 223,
+   "child": 218,
+   "key": 1,
+   "at": 9381,
+   "ref": 9235,
+   "bodyAt": 9266,
+   "entityAt": 9309,
+   "literal": true,
+   "ends": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.016,
+     2.0
+    ]
+   ],
+   "result": "forward",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "other"
+  },
+  {
+   "file": "3c7b9938617b5604599604e5b8883cf3952a6a4e4276ebf90a78d29d001692ea",
+   "code": 7000,
+   "stream": 24,
+   "revolve": 25,
+   "child": 20,
+   "key": 1,
+   "at": 7113,
+   "ref": 6967,
+   "bodyAt": 6998,
+   "entityAt": 7041,
+   "literal": true,
+   "ends": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.041,
+     2.0
+    ]
+   ],
+   "result": "forward",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "other"
+  },
+  {
+   "file": "6c2a5c6da223daadd6f0faaca5feacc21c68263435550c01c1e0249ac68d20b4",
+   "code": 11000,
+   "stream": 7,
+   "revolve": 21,
+   "child": 18,
+   "key": 1,
+   "at": 8742,
+   "ref": 8564,
+   "bodyAt": 8595,
+   "entityAt": 8662,
+   "literal": true,
+   "ends": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0121,
+     2.0
+    ]
+   ],
+   "result": "forward",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "other"
+  },
+  {
+   "file": "0f10b0c67dbf5b5cc7a3231bd742aaf39e59d3ab42dcc27e8b868d7a2df27b21",
+   "code": 9000,
+   "stream": 7,
+   "revolve": 421,
+   "child": 416,
+   "key": 1,
+   "at": 8394,
+   "ref": 8240,
+   "bodyAt": 8271,
+   "entityAt": 8314,
+   "literal": true,
+   "ends": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.008,
+     2.0
+    ]
+   ],
+   "result": "forward",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "other"
+  },
+  {
+   "file": "78788e232c26de086742defba919a256e427a1b4ac0f925f9a22163c0b4a7326",
+   "code": 14000,
+   "stream": 9,
+   "revolve": 68,
+   "child": 63,
+   "key": 1,
+   "at": 10354,
+   "ref": 10156,
+   "bodyAt": 10187,
+   "entityAt": 10266,
+   "literal": true,
+   "ends": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.01593614743543518,
+     2.0
+    ]
+   ],
+   "result": "forward",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "other"
+  },
+  {
+   "file": "200baff9907af29eb49a3f9443113c3d65a83b98760f48c5ec1f78b6f1dba164",
+   "code": 12000,
+   "stream": 8,
+   "revolve": 93,
+   "child": 71,
+   "key": 2,
+   "at": 23147,
+   "ref": 22984,
+   "bodyAt": 22988,
+   "entityAt": 23063,
+   "literal": false,
+   "ends": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.023674033149171277,
+     2.0
+    ]
+   ],
+   "result": "forward",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "other"
+  },
+  {
+   "file": "05dc1742a364ad8b83e069c842388dfa70320c7bf807717d7d88b71f95a97de0",
+   "code": 11000,
+   "stream": 8,
+   "revolve": 37,
+   "child": 27,
+   "key": 1,
+   "at": 18180,
+   "ref": 18029,
+   "bodyAt": 18033,
+   "entityAt": 18100,
+   "literal": false,
+   "ends": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.09251369014236052,
+     2.0
+    ]
+   ],
+   "result": "forward",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "other"
+  },
+  {
+   "file": "21d53c082285aec1131b33e47d66ae01dc24a886b67bcbe179b1c2baebb833d0",
+   "code": 9000,
+   "stream": 7,
+   "revolve": 33,
+   "child": 20,
+   "key": 1,
+   "at": 15160,
+   "ref": 15033,
+   "bodyAt": 15037,
+   "entityAt": 15080,
+   "literal": false,
+   "ends": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.05731254331136268,
+     2.0
+    ]
+   ],
+   "result": "forward",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "other"
+  },
+  {
+   "file": "164a061cc6adc352788ae2f8dfe748101eb58bce2f3704e01fe1070a20a1f911",
+   "code": 11000,
+   "stream": 7,
+   "revolve": 22,
+   "child": 17,
+   "key": 1,
+   "at": 8084,
+   "ref": 7906,
+   "bodyAt": 7937,
+   "entityAt": 8004,
+   "literal": true,
+   "ends": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.067,
+     2.0
+    ]
+   ],
+   "result": "forward",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "other"
+  },
+  {
+   "file": "ed046ef11791b5170cee6db992e4307e5e8ba0986d9540400b4a82ab61dcd7a9",
+   "code": 11000,
+   "stream": 8,
+   "revolve": 93,
+   "child": 68,
+   "key": 5,
+   "at": 23359,
+   "ref": 23208,
+   "bodyAt": 23212,
+   "entityAt": 23279,
+   "literal": false,
+   "ends": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.04720000000000001,
+     2.0
+    ]
+   ],
+   "result": "forward",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "other"
+  },
+  {
+   "file": "55877f0df36b5bd8d2951d16d3263e65a12b7eac2094bb8374131783242b7805",
+   "code": 9000,
+   "stream": 7,
+   "revolve": 72,
+   "child": 65,
+   "key": 2,
+   "at": 9361,
+   "ref": 9234,
+   "bodyAt": 9238,
+   "entityAt": 9281,
+   "literal": false,
+   "ends": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.011999999999999997,
+     2.0
+    ]
+   ],
+   "result": "forward",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "other"
+  },
+  {
+   "file": "61b68b9bd4964c4119bf25546f7d9a412e7689c51ac6a07191d7469f323e96ba",
+   "code": 14000,
+   "stream": 9,
+   "revolve": 108,
+   "child": 88,
+   "key": 2,
+   "at": 18572,
+   "ref": 18401,
+   "bodyAt": 18405,
+   "entityAt": 18484,
+   "literal": false,
+   "ends": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.08105414686993911,
+     2.0
+    ]
+   ],
+   "result": "forward",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "other"
+  },
+  {
+   "file": "67c46f7c0731934eeeaa0baf6c853b19fcee3ea739f5b8f59c8ecef6d6154234",
+   "code": 14000,
+   "stream": 9,
+   "revolve": 34,
+   "child": 18,
+   "key": 1,
+   "at": 21589,
+   "ref": 21418,
+   "bodyAt": 21422,
+   "entityAt": 21501,
+   "literal": false,
+   "ends": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.10898542568542569,
+     2.0
+    ]
+   ],
+   "result": "forward",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "other"
+  },
+  {
+   "file": "0582848e299e7637bfc2d82106473e3a562afaabced3d76431847c7827e5cb02",
+   "code": 11000,
+   "stream": 8,
+   "revolve": 122,
+   "child": 77,
+   "key": 6,
+   "at": 35954,
+   "ref": 35803,
+   "bodyAt": 35807,
+   "entityAt": 35874,
+   "literal": false,
+   "ends": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.10462040816326537,
+     2.0
+    ]
+   ],
+   "result": "forward",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "other"
+  },
+  {
+   "file": "d35d621ef62aee1529aa9f2c41c9f9f14d0905265755717031d4e477cd26bd2d",
+   "code": 9000,
+   "stream": 6,
+   "revolve": 73,
+   "child": 68,
+   "key": 1,
+   "at": 8674,
+   "ref": 8520,
+   "bodyAt": 8551,
+   "entityAt": 8594,
+   "literal": true,
+   "ends": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.002,
+     2.0
+    ]
+   ],
+   "result": "forward",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "other"
+  },
+  {
+   "file": "27b825b2d0cf3b8ff49badc67e87d508f17394e7eb6412d209444cc451f434d9",
+   "code": 5000,
+   "stream": 32,
+   "revolve": 37,
+   "child": 34,
+   "key": 1,
+   "at": 23167,
+   "ref": 23025,
+   "bodyAt": 23056,
+   "entityAt": 23099,
+   "literal": true,
+   "ends": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.008500000000000014,
+     2.0
+    ]
+   ],
+   "result": "forward",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "other"
+  },
+  {
+   "file": "3184002e3b563d138811980f2dd76f30b243628ea3e2c966bfd9502334388e35",
+   "code": 5000,
+   "stream": 33,
+   "revolve": 46,
+   "child": 18,
+   "key": 1,
+   "at": 17396,
+   "ref": 17281,
+   "bodyAt": 17285,
+   "entityAt": 17328,
+   "literal": false,
+   "ends": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.051,
+     2.0
+    ]
+   ],
+   "result": "forward",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "other"
+  },
+  {
+   "file": "435cee96fc4ae4927c7fee707852f14a5cbc332a65eef848b628684372e8fff8",
+   "code": 5000,
+   "stream": 24,
+   "revolve": 29,
+   "child": 20,
+   "key": 1,
+   "at": 9665,
+   "ref": 9523,
+   "bodyAt": 9554,
+   "entityAt": 9597,
+   "literal": true,
+   "ends": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.052033392847288085,
+     2.0
+    ]
+   ],
+   "result": "forward",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "other"
+  },
+  {
+   "file": "13821a96ae6c9863c317a4f4170db9ce0886b58893102217f4b3bd39b56659c7",
+   "code": 6000,
+   "stream": 27,
+   "revolve": 167,
+   "child": 127,
+   "key": 15,
+   "at": 115773,
+   "ref": 115658,
+   "bodyAt": 115662,
+   "entityAt": 115705,
+   "literal": false,
+   "ends": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.039,
+     2.0
+    ]
+   ],
+   "result": "forward",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "other"
+  },
+  {
+   "file": "a83b2be805cf4fe701ba7999ec5fca1a8c4e4d853af4073431696d22865b9950",
+   "code": 6000,
+   "stream": 27,
+   "revolve": 22,
+   "child": 17,
+   "key": 1,
+   "at": 7485,
+   "ref": 7343,
+   "bodyAt": 7374,
+   "entityAt": 7417,
+   "literal": true,
+   "ends": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.005,
+     2.0
+    ]
+   ],
+   "result": "forward",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "other"
+  },
+  {
+   "file": "a83b2be805cf4fe701ba7999ec5fca1a8c4e4d853af4073431696d22865b9950",
+   "code": 6000,
+   "stream": 31,
+   "revolve": 22,
+   "child": 17,
+   "key": 1,
+   "at": 7485,
+   "ref": 7343,
+   "bodyAt": 7374,
+   "entityAt": 7417,
+   "literal": true,
+   "ends": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.005,
+     2.0
+    ]
+   ],
+   "result": "forward",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "other"
+  },
+  {
+   "file": "a83b2be805cf4fe701ba7999ec5fca1a8c4e4d853af4073431696d22865b9950",
+   "code": 6000,
+   "stream": 35,
+   "revolve": 22,
+   "child": 17,
+   "key": 1,
+   "at": 7533,
+   "ref": 7391,
+   "bodyAt": 7422,
+   "entityAt": 7465,
+   "literal": true,
+   "ends": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.005,
+     2.0
+    ]
+   ],
+   "result": "forward",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "other"
+  },
+  {
+   "file": "454910e6ce1a193ea7b40b1d7753ac939cb4d54d582d30129e653a7bbaa8a32a",
+   "code": 6000,
+   "stream": 27,
+   "revolve": 82,
+   "child": 77,
+   "key": 1,
+   "at": 9098,
+   "ref": 8956,
+   "bodyAt": 8987,
+   "entityAt": 9030,
+   "literal": true,
+   "ends": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.031,
+     2.0
+    ]
+   ],
+   "result": "forward",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "other"
+  },
+  {
+   "file": "1daf465aca35c2b12f862ce73f388a4c5aa78751aaea88282c7c4963cbf99990",
+   "code": 8000,
+   "stream": 6,
+   "revolve": 60,
+   "child": 39,
+   "key": 1,
+   "at": 30402,
+   "ref": 30256,
+   "bodyAt": 30287,
+   "entityAt": 30330,
+   "literal": true,
+   "ends": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.16138579014707274,
+     2.0
+    ]
+   ],
+   "result": "forward",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "other"
+  },
+  {
+   "file": "fac376c07abbb220731b73ad82645ad6ea666b6449bf97597f072fb96196848c",
+   "code": 6000,
+   "stream": 27,
+   "revolve": 22,
+   "child": 17,
+   "key": 1,
+   "at": 8876,
+   "ref": 8734,
+   "bodyAt": 8765,
+   "entityAt": 8808,
+   "literal": true,
+   "ends": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.00092,
+     2.0
+    ]
+   ],
+   "result": "forward",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "other"
+  },
+  {
+   "file": "fac376c07abbb220731b73ad82645ad6ea666b6449bf97597f072fb96196848c",
+   "code": 6000,
+   "stream": 31,
+   "revolve": 22,
+   "child": 17,
+   "key": 1,
+   "at": 8876,
+   "ref": 8734,
+   "bodyAt": 8765,
+   "entityAt": 8808,
+   "literal": true,
+   "ends": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.00092,
+     2.0
+    ]
+   ],
+   "result": "forward",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "other"
+  },
+  {
+   "file": "fac376c07abbb220731b73ad82645ad6ea666b6449bf97597f072fb96196848c",
+   "code": 6000,
+   "stream": 35,
+   "revolve": 22,
+   "child": 17,
+   "key": 1,
+   "at": 8876,
+   "ref": 8734,
+   "bodyAt": 8765,
+   "entityAt": 8808,
+   "literal": true,
+   "ends": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.00092,
+     2.0
+    ]
+   ],
+   "result": "forward",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "other"
+  },
+  {
+   "file": "f39240cbc1a943d4e6440b29724f07c30cffa5626b787a61482ab528f7a543cb",
+   "code": 9000,
+   "stream": 7,
+   "revolve": 63,
+   "child": 43,
+   "key": 1,
+   "at": 20043,
+   "ref": 19916,
+   "bodyAt": 19920,
+   "entityAt": 19963,
+   "literal": false,
+   "ends": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.1302490368743997,
+     2.0
+    ]
+   ],
+   "result": "forward",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "other"
+  },
+  {
+   "file": "0fae4a962161aaddbe89bfd1731ecf6c6aecbabec5fc90aef7f8da458c40e864",
+   "code": 10000,
+   "stream": 6,
+   "revolve": 26,
+   "child": 21,
+   "key": 1,
+   "at": 8808,
+   "ref": 8654,
+   "bodyAt": 8685,
+   "entityAt": 8728,
+   "literal": true,
+   "ends": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.007,
+     2.0
+    ]
+   ],
+   "result": "forward",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "other"
+  },
+  {
+   "file": "bc3a6b415a47bdb0f8e512b078d0ac666856b78023f18f7a06b804bb59327352",
+   "code": 11000,
+   "stream": 8,
+   "revolve": 122,
+   "child": 77,
+   "key": 1,
+   "at": 27794,
+   "ref": 27643,
+   "bodyAt": 27647,
+   "entityAt": 27714,
+   "literal": false,
+   "ends": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     2.01,
+     2.0
+    ]
+   ],
+   "result": "forward",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "other"
+  },
+  {
+   "file": "7f18e394e9800b1efb512703607bd09dbe684ab33df43705c8dd835c15bec176",
+   "code": 6000,
+   "stream": 27,
+   "revolve": 111,
+   "child": 106,
+   "key": 1,
+   "at": 18904,
+   "ref": 18789,
+   "bodyAt": 18793,
+   "entityAt": 18836,
+   "literal": false,
+   "ends": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0185,
+     2.0
+    ]
+   ],
+   "result": "forward",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "other"
+  },
+  {
+   "file": "6b6e377706436b232a759cc58cdad2812dcb79ee5e3a20e66fa42f0b14a256a3",
+   "code": 8000,
+   "stream": 7,
+   "revolve": 85,
+   "child": 68,
+   "key": 1,
+   "at": 18409,
+   "ref": 18290,
+   "bodyAt": 18294,
+   "entityAt": 18337,
+   "literal": false,
+   "ends": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.004,
+     2.0
+    ]
+   ],
+   "result": "forward",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "other"
+  },
+  {
+   "file": "9f7f862e1cda3c1b2a31aa21342ad6613e10afdbcf970d63279089a177b82811",
+   "code": 5000,
+   "stream": 33,
+   "revolve": 43,
+   "child": 18,
+   "key": 1,
+   "at": 17690,
+   "ref": 17575,
+   "bodyAt": 17579,
+   "entityAt": 17622,
+   "literal": false,
+   "ends": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.09666517173100414,
+     2.0
+    ]
+   ],
+   "result": "forward",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "other"
+  },
+  {
+   "file": "5ef85ed8adaf9c144f471af70df28bb77581faa3eec08b6017e29bb251c81a9d",
+   "code": 5000,
+   "stream": 23,
+   "revolve": 26,
+   "child": 20,
+   "key": 4,
+   "at": 8124,
+   "ref": 7982,
+   "bodyAt": 8013,
+   "entityAt": 8056,
+   "literal": true,
+   "ends": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.21574284477082306,
+     2.0
+    ]
+   ],
+   "result": "forward",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "other"
+  },
+  {
+   "file": "a370584ae2fb2158178f42d42835e739e8d879e06b31324cc9cd89482d9f3271",
+   "code": 12000,
+   "stream": 8,
+   "revolve": 93,
+   "child": 88,
+   "key": 1,
+   "at": 54976,
+   "ref": 54813,
+   "bodyAt": 54817,
+   "entityAt": 54892,
+   "literal": false,
+   "ends": [
+    [
+     3.469446951953614e-18,
+     0.0,
+     1.1102230246251565e-16
+    ],
+    [
+     3.469446951953614e-18,
+     0.026000000000000023,
+     2.0
+    ]
+   ],
+   "result": "forward",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "other"
+  },
+  {
+   "file": "2247fb9f124b7eb63738f6bd69075c708a2024381613c8585b6dbe98cb19541b",
+   "code": 9000,
+   "stream": 6,
+   "revolve": 26,
+   "child": 21,
+   "key": 1,
+   "at": 9114,
+   "ref": 8960,
+   "bodyAt": 8991,
+   "entityAt": 9034,
+   "literal": true,
+   "ends": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.016,
+     2.0
+    ]
+   ],
+   "result": "forward",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "other"
+  },
+  {
+   "file": "32516c9367ced5f3e0c1b69089f6ca7f6451d09b7171ae9613e27ffc21336f6f",
+   "code": 9000,
+   "stream": 7,
+   "revolve": 60,
+   "child": 17,
+   "key": 2,
+   "at": 33514,
+   "ref": 33387,
+   "bodyAt": 33391,
+   "entityAt": 33434,
+   "literal": false,
+   "ends": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.06483684210526314,
+     2.0
+    ]
+   ],
+   "result": "forward",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "other"
+  },
+  {
+   "file": "88dd84463bbae15c12c2e26547a58162349be8b14964dcc1ad956fee415d14a8",
+   "code": 9000,
+   "stream": 7,
+   "revolve": 43,
+   "child": 23,
+   "key": 3,
+   "at": 38504,
+   "ref": 38377,
+   "bodyAt": 38381,
+   "entityAt": 38424,
+   "literal": false,
+   "ends": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.13887374903377747,
+     2.0
+    ]
+   ],
+   "result": "forward",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "other"
+  },
+  {
+   "file": "e6b41b56e317a4bf4767a6dfe85c2fd5be707dcc31b8115e1bf0ef1b54aa93c8",
+   "code": 14000,
+   "stream": 9,
+   "revolve": 31,
+   "child": 9,
+   "key": 10,
+   "at": 28143,
+   "ref": 27972,
+   "bodyAt": 27976,
+   "entityAt": 28055,
+   "literal": false,
+   "ends": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.05273183098591548,
+     2.0
+    ]
+   ],
+   "result": "forward",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "other"
+  },
+  {
+   "file": "fbd911d1b1390fad36f9398d3255fbabc13b998eea8e1515f7c78993ed46676c",
+   "code": 7000,
+   "stream": 28,
+   "revolve": 41,
+   "child": 36,
+   "key": 1,
+   "at": 11471,
+   "ref": 11325,
+   "bodyAt": 11356,
+   "entityAt": 11399,
+   "literal": true,
+   "ends": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.028,
+     2.0
+    ]
+   ],
+   "result": "forward",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "other"
+  },
+  {
+   "file": "d814270d1cb26a7ce6c75ecc1016d260bf43568f65f5a727f9d829f98150642b",
+   "code": 10000,
+   "stream": 7,
+   "revolve": 95,
+   "child": 67,
+   "key": 1,
+   "at": 31986,
+   "ref": 31859,
+   "bodyAt": 31863,
+   "entityAt": 31906,
+   "literal": false,
+   "ends": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.040999999999999995,
+     2.0
+    ]
+   ],
+   "result": "forward",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "other"
+  },
+  {
+   "file": "95d6acf03b158c996a8b888b331b7c55ad1f18ff8dd8ba636a43457411e07bfc",
+   "code": 9000,
+   "stream": 7,
+   "revolve": 54,
+   "child": 18,
+   "key": 1,
+   "at": 27643,
+   "ref": 27516,
+   "bodyAt": 27520,
+   "entityAt": 27563,
+   "literal": false,
+   "ends": [
+    [
+     1.3877787807814457e-17,
+     0.0,
+     1.1102230246251565e-16
+    ],
+    [
+     1.3877787807814457e-17,
+     0.11882892015005356,
+     2.0
+    ]
+   ],
+   "result": "forward",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "other"
+  },
+  {
+   "file": "e3c57dff96627496579b3b14f794129180924af37810e1db800096a2ee8770ef",
+   "code": 13000,
+   "stream": 9,
+   "revolve": 436,
+   "child": 415,
+   "key": 6,
+   "at": 19956,
+   "ref": 19785,
+   "bodyAt": 19789,
+   "entityAt": 19868,
+   "literal": false,
+   "ends": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0087,
+     2.0
+    ]
+   ],
+   "result": "forward",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "other"
+  },
+  {
+   "file": "05f2db1722dafa9ade700d63dc1046f98fcbb798451ffd068aec84353b7b92a0",
+   "code": 7000,
+   "stream": 27,
+   "revolve": 165,
+   "child": 160,
+   "key": 1,
+   "at": 11942,
+   "ref": 11823,
+   "bodyAt": 11827,
+   "entityAt": 11870,
+   "literal": false,
+   "ends": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.551,
+     2.0
+    ]
+   ],
+   "result": "forward",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "other"
+  },
+  {
+   "file": "f79afd831dcc22d3f42b5fa9f686e8ce7cf5562815b14aed3dc3302232adf1c3",
+   "code": 13000,
+   "stream": 8,
+   "revolve": 64,
+   "child": 39,
+   "key": 8,
+   "at": 25842,
+   "ref": 25671,
+   "bodyAt": 25675,
+   "entityAt": 25754,
+   "literal": false,
+   "ends": [
+    [
+     0.9814531876554621,
+     0.0,
+     0.0
+    ],
+    [
+     0.9814531876554621,
+     0.018546812344537894,
+     2.0
+    ]
+   ],
+   "result": "mixed",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "one"
+  },
+  {
+   "file": "b4fe0065f913a5f8937c0f076fdc4cbc402cc76980d3efd6f3c8788a307595af",
+   "code": 11000,
+   "stream": 8,
+   "revolve": 79,
+   "child": 74,
+   "key": 1,
+   "at": 14021,
+   "ref": 13870,
+   "bodyAt": 13874,
+   "entityAt": 13941,
+   "literal": false,
+   "ends": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.01200000000000001,
+     2.0
+    ]
+   ],
+   "result": "forward",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "other"
+  },
+  {
+   "file": "506e3c6da910cc6194ead6689b849e468c11383e885ea65db5a8c5871816bf5e",
+   "code": 10000,
+   "stream": 7,
+   "revolve": 26,
+   "child": 21,
+   "key": 1,
+   "at": 13166,
+   "ref": 13012,
+   "bodyAt": 13043,
+   "entityAt": 13086,
+   "literal": true,
+   "ends": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.034,
+     2.0
+    ]
+   ],
+   "result": "forward",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "other"
+  },
+  {
+   "file": "19baccf83e11125f1d22ebd1e988c50470b6331b7e3c5911627445914b347102",
+   "code": 10000,
+   "stream": 7,
+   "revolve": 34,
+   "child": 29,
+   "key": 1,
+   "at": 8811,
+   "ref": 8657,
+   "bodyAt": 8688,
+   "entityAt": 8731,
+   "literal": true,
+   "ends": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.021500000000000002,
+     2.0
+    ]
+   ],
+   "result": "forward",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "other"
+  },
+  {
+   "file": "68a07a7846b276b209e4823d3b0a9016b7f8707a1534308845c5047f1b30600b",
+   "code": 11000,
+   "stream": 7,
+   "revolve": 22,
+   "child": 17,
+   "key": 1,
+   "at": 8624,
+   "ref": 8446,
+   "bodyAt": 8477,
+   "entityAt": 8544,
+   "literal": true,
+   "ends": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0045000000000000005,
+     2.0
+    ]
+   ],
+   "result": "forward",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "other"
+  },
+  {
+   "file": "dbd8fab672b96e9729c46bad3c17917f9f5d9429c5943ff22675036c6de39fb1",
+   "code": 9000,
+   "stream": 7,
+   "revolve": 87,
+   "child": 67,
+   "key": 1,
+   "at": 19889,
+   "ref": 19762,
+   "bodyAt": 19766,
+   "entityAt": 19809,
+   "literal": false,
+   "ends": [
+    [
+     0.0,
+     0.0,
+     3.0814879110195774e-33
+    ],
+    [
+     0.0,
+     0.9999999999999999,
+     2.0
+    ]
+   ],
+   "result": "forward",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "other"
+  },
+  {
+   "file": "d1b1270e507332f2d4270eb4e1e1fa88c32820646cfeb5a049f50b6c929470a1",
+   "code": 8000,
+   "stream": 7,
+   "revolve": 26,
+   "child": 18,
+   "key": 6,
+   "at": 9147,
+   "ref": 9028,
+   "bodyAt": 9032,
+   "entityAt": 9075,
+   "literal": false,
+   "ends": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.010199999999999999,
+     2.0
+    ]
+   ],
+   "result": "forward",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "other"
+  },
+  {
+   "file": "03865ef526b1fb95765a2ed4f6155eca1d2be30b7b3c011929288676e993df32",
+   "code": 13000,
+   "stream": 9,
+   "revolve": 79,
+   "child": 74,
+   "key": 1,
+   "at": 10264,
+   "ref": 10066,
+   "bodyAt": 10097,
+   "entityAt": 10176,
+   "literal": true,
+   "ends": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.006,
+     2.0
+    ]
+   ],
+   "result": "forward",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "other"
+  },
+  {
+   "file": "62c8fa7d5da486dd752cd4c510453468d0c9430a710c32d6a95fb586b405e0a3",
+   "code": 11000,
+   "stream": 7,
+   "revolve": 22,
+   "child": 17,
+   "key": 1,
+   "at": 7523,
+   "ref": 7345,
+   "bodyAt": 7376,
+   "entityAt": 7443,
+   "literal": true,
+   "ends": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.1,
+     2.0
+    ]
+   ],
+   "result": "forward",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "other"
+  },
+  {
+   "file": "3d3b65c2a54be0301af216f11f55ca7d538cf4f714c1619ef2918cc9e2dafab2",
+   "code": 11000,
+   "stream": 8,
+   "revolve": 114,
+   "child": 91,
+   "key": 3,
+   "at": 279293,
+   "ref": 279142,
+   "bodyAt": 279146,
+   "entityAt": 279213,
+   "literal": false,
+   "ends": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.055,
+     2.0
+    ]
+   ],
+   "result": "forward",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "other"
+  },
+  {
+   "file": "2f2f9c14aef9d4aa4a728dae2dcb1fc1b7f4e1bf836465d369896342861d9286",
+   "code": 11000,
+   "stream": 8,
+   "revolve": 74,
+   "child": 55,
+   "key": 4,
+   "at": 199130,
+   "ref": 198979,
+   "bodyAt": 198983,
+   "entityAt": 199050,
+   "literal": false,
+   "ends": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.015328296205847435,
+     2.0
+    ]
+   ],
+   "result": "forward",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "other"
+  },
+  {
+   "file": "8c53bb66f08c15015eb0452d1ccc816ef95fa538f94d45b40c32bb206a1e418d",
+   "code": 14000,
+   "stream": 9,
+   "revolve": 57,
+   "child": 18,
+   "key": 1,
+   "at": 42059,
+   "ref": 41888,
+   "bodyAt": 41892,
+   "entityAt": 41971,
+   "literal": false,
+   "ends": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.2783528786455082,
+     2.0
+    ]
+   ],
+   "result": "forward",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "other"
+  },
+  {
+   "file": "319c56b00a84f85596ed119c014d9cb7ceb95813ec8320cea990471a8b9746f3",
+   "code": 9000,
+   "stream": 7,
+   "revolve": 54,
+   "child": 18,
+   "key": 1,
+   "at": 26358,
+   "ref": 26231,
+   "bodyAt": 26235,
+   "entityAt": 26278,
+   "literal": false,
+   "ends": [
+    [
+     1.3877787807814457e-17,
+     0.0,
+     1.1102230246251565e-16
+    ],
+    [
+     1.3877787807814457e-17,
+     0.11882892015005356,
+     2.0
+    ]
+   ],
+   "result": "forward",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "other"
+  },
+  {
+   "file": "7c882fd1f5db725de4fde5bb9d0785ce2fe5b6028bb8af8d8e5514590b608ea5",
+   "code": 11000,
+   "stream": 8,
+   "revolve": 49,
+   "child": 32,
+   "key": 1,
+   "at": 19272,
+   "ref": 19121,
+   "bodyAt": 19125,
+   "entityAt": 19192,
+   "literal": false,
+   "ends": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0478331197094166,
+     2.0
+    ]
+   ],
+   "result": "forward",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "other"
+  },
+  {
+   "file": "c2dafdbeb1844f696f7a1fc9b92c5e5e74876f2068469945cb9a6a0a242f5de8",
+   "code": 4700,
+   "stream": 33,
+   "revolve": 29,
+   "child": 18,
+   "key": 2,
+   "at": 12504,
+   "ref": 12389,
+   "bodyAt": 12393,
+   "entityAt": 12436,
+   "literal": false,
+   "ends": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     50.0,
+     2.0
+    ]
+   ],
+   "result": "forward",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "other"
+  },
+  {
+   "file": "16b47c73f218edf4db9032436d6973f4a08d97e0f512d1a2e128bb9377b37c79",
+   "code": 11000,
+   "stream": 8,
+   "revolve": 42,
+   "child": 21,
+   "key": 1,
+   "at": 22078,
+   "ref": 21927,
+   "bodyAt": 21931,
+   "entityAt": 21998,
+   "literal": false,
+   "ends": [
+    [
+     3.469446951953614e-18,
+     0.0,
+     1.1102230246251565e-16
+    ],
+    [
+     3.469446951953614e-18,
+     0.02719999999999999,
+     2.0
+    ]
+   ],
+   "result": "forward",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "other"
+  },
+  {
+   "file": "4405154dd2b44d753489e5d1cde21e95429af560314e3c508994ce7bf1f7f3cc",
+   "code": 11000,
+   "stream": 8,
+   "revolve": 89,
+   "child": 70,
+   "key": 1,
+   "at": 25802,
+   "ref": 25651,
+   "bodyAt": 25655,
+   "entityAt": 25722,
+   "literal": false,
+   "ends": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.115,
+     2.0
+    ]
+   ],
+   "result": "forward",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "other"
+  },
+  {
+   "file": "1b69f3ff441f5214d9e11bd26b69dd55c39862ea1dbb944c9d0407b7d55c4c98",
+   "code": 8000,
+   "stream": 7,
+   "revolve": 146,
+   "child": 123,
+   "key": 1,
+   "at": 30064,
+   "ref": 29945,
+   "bodyAt": 29949,
+   "entityAt": 29992,
+   "literal": false,
+   "ends": [
+    [
+     5.551115123125783e-17,
+     0.0,
+     1.1102230246251565e-16
+    ],
+    [
+     5.551115123125783e-17,
+     0.435,
+     2.0
+    ]
+   ],
+   "result": "forward",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "other"
+  },
+  {
+   "file": "2acc3917c904276d1991dbbe2d5c6d71bb58315766ee4a20af43c14190bdc8c1",
+   "code": 9000,
+   "stream": 6,
+   "revolve": 36,
+   "child": 23,
+   "key": 4,
+   "at": 16108,
+   "ref": 15954,
+   "bodyAt": 15985,
+   "entityAt": 16028,
+   "literal": true,
+   "ends": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.06570704541874371,
+     2.0
+    ]
+   ],
+   "result": "forward",
+   "shifted": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "rawScalarType": "other"
+  }
+ ]
+}
