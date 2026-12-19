@@ -1,0 +1,64 @@
+{
+ "affectedStreams": 51,
+ "byLabel": {
+  "compoundFilletName.contextReference": 102,
+  "compoundFilletName.documentReference": 18,
+  "compoundFilletName.featureLinkTagUnknown": 18,
+  "compoundFilletName.followingEdgeCount": 90,
+  "compoundFilletName.literalCompoundClass": 1122,
+  "compoundFilletName.namedFeatureOwner": 36,
+  "compoundFilletName.nativeNameStamp": 36
+ },
+ "byStream": {
+  "Config-N-ResolvedFeatures": 1422
+ },
+ "conflicts": {
+  "1151": {
+   "copiedNamingFrame.classTag": 376,
+   "copiedNamingLink.documentSlot": 540,
+   "copiedNamingLink.featureId": 1080,
+   "copiedNamingLink.savedSecond": 1080,
+   "copiedNamingLink.shortTag": 540,
+   "countedChamfer.sourceCount": 12,
+   "nestedChamferSelector.resultFaceName": 60,
+   "surfaceName.filletKey": 216,
+   "surfaceName.filletShortTag": 18,
+   "surfaceName.literalMarker": 98,
+   "surfaceName.literalName": 931,
+   "surfaceName.literalNameBytes": 98,
+   "surfaceName.literalSchema": 98,
+   "surfaceName.ownerDocumentWord": 36,
+   "surfaceName.ownerFeatureId": 52,
+   "surfaceName.ownerReferenceClass": 36,
+   "surfaceName.ownerSavedSecond": 52,
+   "surfaceNaming.enclosingFeatureRef": 22
+  }
+ },
+ "deltaSHA256": "c6f070ef7fb03c8254e86bc8defb5ba805f5a18accf731f397ceb8750acc0419",
+ "expandedExplicitUnknown": 179266,
+ "extractedExplicitUnknown": 14111311,
+ "newExtractedBytes": 1422,
+ "refinedByLabel": {
+  "compoundFilletName.contextReference": 470,
+  "compoundFilletName.nativeFilletKey": 748
+ },
+ "refinedExtractedBytes": 1218,
+ "remainingBytes": {
+  "expanded": 13994,
+  "extracted": 10693209
+ },
+ "remainingCAMStream": 477508,
+ "remainingCMgr": 595513,
+ "remainingCnfgObjs": 37907,
+ "remainingConfigN": 1686632,
+ "remainingDisplayLists": 763357,
+ "remainingDownstreamIdData": 0,
+ "remainingExpanded": {
+  "DisplayLists__ZLB": 5338,
+  "DisplayLists__Zip": 410,
+  "VisualStates__ZLB": 8246
+ },
+ "remainingOleItems": 0,
+ "remainingResolvedFeatures": 5709726,
+ "remainingVisualStates": 641423
+}
