@@ -1,0 +1,82 @@
+{
+ "affectedStreams": 40,
+ "byLabel": {
+  "compoundEdgeName.endpointKey": 8,
+  "compoundEdgeName.firstEndpointFeatureId": 140,
+  "compoundEdgeName.firstEndpointKey": 24,
+  "compoundEdgeName.firstEndpointStamp": 112,
+  "compoundEdgeName.forwardFinFeatureId": 32,
+  "compoundEdgeName.forwardFinKey": 164,
+  "compoundEdgeName.forwardFinStamp": 28,
+  "compoundEdgeName.reverseFinFeatureId": 168,
+  "compoundEdgeName.reverseFinKey": 152,
+  "compoundEdgeName.reverseFinStamp": 124,
+  "compoundEdgeName.secondEndpointFeatureId": 24,
+  "compoundEdgeName.secondEndpointKey": 272,
+  "compoundEdgeName.secondEndpointStamp": 24
+ },
+ "byStream": {
+  "Config-N-ResolvedFeatures": 1272
+ },
+ "conflicts": {
+  "1152": {
+   "copiedNamingLink.featureId": 2288,
+   "copiedNamingLink.savedSecond": 1988,
+   "countedChamfer.endFaceKey": 60,
+   "countedChamfer.faceOwner": 44,
+   "countedChamfer.nativeFaceStamp": 44,
+   "countedChamfer.negativeFinKey": 60,
+   "countedChamfer.positiveFinKey": 60,
+   "countedChamfer.startFaceKey": 60,
+   "namedFillet.endFaceKey": 124,
+   "namedFillet.nativeFaceStamp": 496,
+   "namedFillet.negativeFinKey": 124,
+   "namedFillet.positiveFinKey": 124,
+   "namedFillet.startFaceKey": 124,
+   "topologyNaming.featureId": 196,
+   "topologyNaming.nodeSecond": 196,
+   "topologyReference.declaration": 323,
+   "topologyReference.doubleSentinel": 3696,
+   "topologyReference.namingFeatureId": 804,
+   "topologyReference.namingSavedSecond": 684,
+   "topologyReference.notNativeIdUnknown": 924,
+   "topologyReference.prefixFlagsUnknown": 924,
+   "topologyReference.prefixVariant": 924,
+   "topologyReference.shortTag": 424,
+   "topologyReference.zeroWordUnknown": 462
+  }
+ },
+ "deltaSHA256": "0e4e29eb9fcf501a7f2202963ecc731804b437924bd5aed5b61d0c3cfc9d18e1",
+ "expandedExplicitUnknown": 179266,
+ "extractedExplicitUnknown": 14107123,
+ "newExtractedBytes": 1272,
+ "refinedByLabel": {
+  "compoundEdgeName.edgeKindHeader": 1848,
+  "compoundEdgeName.endpointKey": 8,
+  "compoundEdgeName.finKey": 8,
+  "compoundEdgeName.firstEndpointKey": 708,
+  "compoundEdgeName.forwardFinKey": 572,
+  "compoundEdgeName.reverseFinKey": 584,
+  "compoundEdgeName.secondEndpointKey": 460
+ },
+ "refinedExtractedBytes": 4188,
+ "remainingBytes": {
+  "expanded": 13994,
+  "extracted": 10691937
+ },
+ "remainingCAMStream": 477508,
+ "remainingCMgr": 595513,
+ "remainingCnfgObjs": 37907,
+ "remainingConfigN": 1686632,
+ "remainingDisplayLists": 763357,
+ "remainingDownstreamIdData": 0,
+ "remainingExpanded": {
+  "DisplayLists__ZLB": 5338,
+  "DisplayLists__Zip": 410,
+  "VisualStates__ZLB": 8246
+ },
+ "remainingOleItems": 0,
+ "remainingResolvedFeatures": 5708454,
+ "remainingVisualStates": 641423,
+ "verifiedCompoundEdges": 231
+}
