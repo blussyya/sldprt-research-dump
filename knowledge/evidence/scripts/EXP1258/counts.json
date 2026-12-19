@@ -1,0 +1,51 @@
+{
+  "affectedStreams": 25,
+  "byLabel": {
+    "axisDefinedLegacyPlane.beforeFirstAxisGeometryUnknown": 3500,
+    "axisDefinedLegacyPlane.beforeFirstAxisIdentityUnknown": 3900,
+    "axisDefinedLegacyPlane.beforePlaneMarkerUnknown": 5600,
+    "axisDefinedLegacyPlane.beforePlaneTagUnknown": 500,
+    "axisDefinedLegacyPlane.beforeSecondAxisGeometryUnknown": 3500,
+    "axisDefinedLegacyPlane.beforeSketchNodeUnknown": 4550,
+    "axisDefinedLegacyPlane.betweenAxesUnknown": 4600,
+    "axisDefinedLegacyPlane.firstAxisDirectionXYZ": 1200,
+    "axisDefinedLegacyPlane.firstAxisFeatureId": 200,
+    "axisDefinedLegacyPlane.firstAxisStartMetres": 1200,
+    "axisDefinedLegacyPlane.secondAxisDirectionXYZ": 1200,
+    "axisDefinedLegacyPlane.secondAxisFeatureId": 200,
+    "axisDefinedLegacyPlane.secondAxisStartMetres": 1200
+  },
+  "conflicts": {
+    "1258": {
+      "indexedReferencePlaneBounds.partSpaceMarkerXYZ": 1200,
+      "indexedReferencePlaneBounds.savedPlaneLimits": 1600,
+      "indexedReferencePlaneBounds.separatorUnknown": 50,
+      "indexedReferencePlanePose.normalXYZ": 1200,
+      "indexedReferencePlanePose.originXYZ": 1200,
+      "indexedReferencePlanePose.rotationFlag": 50,
+      "indexedReferencePlanePose.rotationMatrix": 3600,
+      "indexedReferencePlanePose.shortPoseTag": 100,
+      "indexedReferencePlanePose.translationXYZ": 1200,
+      "indexedReferencePlanePose.unitScaleF64": 400
+    }
+  },
+  "deltaSHA256": "b60364f0194daaf0ef1f5302ac6f22be090c38b856e482a19285b529c2c9a529",
+  "expandedExplicitUnknown": 179266,
+  "explicitUnknownChange": 26150,
+  "extractedExplicitUnknown": 16300419,
+  "newExtractedBytes": 31350,
+  "refinedByLabel": {},
+  "refinedExtractedBytes": 0,
+  "remainingBytes": {
+    "expanded": 13994,
+    "extracted": 7976849
+  },
+  "remainingCAMStream": 477508,
+  "remainingCMgr": 554629,
+  "remainingCnfgObjs": 37907,
+  "remainingConfigN": 1062359,
+  "remainingDownstreamIdData": 0,
+  "remainingOleItems": 0,
+  "remainingResolvedFeatures": 3958218,
+  "remainingVisualStates": 341728
+}
