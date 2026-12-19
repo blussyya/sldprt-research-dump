@@ -1,0 +1,4588 @@
+{
+ "code": 9000,
+ "file": "118a3cb020176df010d601ce87296bcb383ce4a672756d0b0c70b0a7a6f5c56d",
+ "groups": {
+  "105": {
+   "axis": 25,
+   "axisShifted": 0,
+   "mouth": 20,
+   "onAxis": 20,
+   "opposite": 0,
+   "otherMouth": 25,
+   "pairShifted": 0,
+   "records": 25
+  },
+  "114": {
+   "axis": 25,
+   "axisShifted": 0,
+   "mouth": 25,
+   "onAxis": 25,
+   "opposite": 25,
+   "otherMouth": 0,
+   "pairShifted": 0,
+   "records": 25
+  },
+  "135": {
+   "axis": 25,
+   "axisShifted": 0,
+   "mouth": 25,
+   "onAxis": 25,
+   "opposite": 25,
+   "otherMouth": 20,
+   "pairShifted": 0,
+   "records": 25
+  },
+  "144": {
+   "axis": 25,
+   "axisShifted": 0,
+   "mouth": 25,
+   "onAxis": 25,
+   "opposite": 25,
+   "otherMouth": 0,
+   "pairShifted": 0,
+   "records": 25
+  },
+  "189": {
+   "axis": 25,
+   "axisShifted": 0,
+   "mouth": 25,
+   "onAxis": 25,
+   "opposite": 25,
+   "otherMouth": 20,
+   "pairShifted": 0,
+   "records": 25
+  },
+  "198": {
+   "axis": 25,
+   "axisShifted": 0,
+   "mouth": 25,
+   "onAxis": 25,
+   "opposite": 25,
+   "otherMouth": 20,
+   "pairShifted": 0,
+   "records": 25
+  }
+ },
+ "rows": [
+  {
+   "alternativeFeatures": [
+    198
+   ],
+   "at": 77955,
+   "axialLineError": 3.469446951953614e-18,
+   "axisError": 0.0,
+   "end": 78003,
+   "feature": 105,
+   "mouthError": 3.469446951953614e-18,
+   "opposite": 0,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 7
+  },
+  {
+   "alternativeFeatures": [],
+   "at": 87410,
+   "axialLineError": 0.0,
+   "axisError": 0.0,
+   "end": 87458,
+   "feature": 114,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 7
+  },
+  {
+   "alternativeFeatures": [
+    189
+   ],
+   "at": 98086,
+   "axialLineError": 0.0,
+   "axisError": 1.1102230246251565e-16,
+   "end": 98134,
+   "feature": 135,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 7
+  },
+  {
+   "alternativeFeatures": [],
+   "at": 106292,
+   "axialLineError": 0.0,
+   "axisError": 1.1102230246251565e-16,
+   "end": 106340,
+   "feature": 144,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 7
+  },
+  {
+   "alternativeFeatures": [
+    135
+   ],
+   "at": 154893,
+   "axialLineError": 0.0,
+   "axisError": 1.1102230246251565e-16,
+   "end": 154941,
+   "feature": 189,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 7
+  },
+  {
+   "alternativeFeatures": [
+    105
+   ],
+   "at": 163696,
+   "axialLineError": 0.0,
+   "axisError": 0.0,
+   "end": 163744,
+   "feature": 198,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 7
+  },
+  {
+   "alternativeFeatures": [
+    198
+   ],
+   "at": 77652,
+   "axialLineError": 0.01724093964956667,
+   "axisError": 0.0,
+   "end": 77700,
+   "feature": 105,
+   "mouthError": 0.027676208194042772,
+   "opposite": 0,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 12
+  },
+  {
+   "alternativeFeatures": [],
+   "at": 87119,
+   "axialLineError": 0.0,
+   "axisError": 0.0,
+   "end": 87167,
+   "feature": 114,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 12
+  },
+  {
+   "alternativeFeatures": [],
+   "at": 97807,
+   "axialLineError": 0.0,
+   "axisError": 0.0,
+   "end": 97855,
+   "feature": 135,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 12
+  },
+  {
+   "alternativeFeatures": [],
+   "at": 106025,
+   "axialLineError": 0.0,
+   "axisError": 0.0,
+   "end": 106073,
+   "feature": 144,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 12
+  },
+  {
+   "alternativeFeatures": [],
+   "at": 155092,
+   "axialLineError": 0.0,
+   "axisError": 1.1102230246251565e-16,
+   "end": 155140,
+   "feature": 189,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 12
+  },
+  {
+   "alternativeFeatures": [],
+   "at": 163883,
+   "axialLineError": 0.0,
+   "axisError": 0.0,
+   "end": 163931,
+   "feature": 198,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 12
+  },
+  {
+   "alternativeFeatures": [
+    198
+   ],
+   "at": 79997,
+   "axialLineError": 3.469446951953614e-18,
+   "axisError": 0.0,
+   "end": 80045,
+   "feature": 105,
+   "mouthError": 3.469446951953614e-18,
+   "opposite": 0,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 138
+  },
+  {
+   "alternativeFeatures": [],
+   "at": 91000,
+   "axialLineError": 0.0,
+   "axisError": 0.0,
+   "end": 91048,
+   "feature": 114,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 138
+  },
+  {
+   "alternativeFeatures": [
+    189
+   ],
+   "at": 103224,
+   "axialLineError": 0.0,
+   "axisError": 1.1102230246251565e-16,
+   "end": 103272,
+   "feature": 135,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 138
+  },
+  {
+   "alternativeFeatures": [],
+   "at": 112978,
+   "axialLineError": 0.0,
+   "axisError": 1.1102230246251565e-16,
+   "end": 113026,
+   "feature": 144,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 138
+  },
+  {
+   "alternativeFeatures": [
+    135
+   ],
+   "at": 165427,
+   "axialLineError": 0.0,
+   "axisError": 0.0,
+   "end": 165475,
+   "feature": 189,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 138
+  },
+  {
+   "alternativeFeatures": [
+    105
+   ],
+   "at": 175754,
+   "axialLineError": 0.0,
+   "axisError": 0.0,
+   "end": 175802,
+   "feature": 198,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 138
+  },
+  {
+   "alternativeFeatures": [
+    198
+   ],
+   "at": 77821,
+   "axialLineError": 3.469446951953614e-18,
+   "axisError": 0.0,
+   "end": 77869,
+   "feature": 105,
+   "mouthError": 3.469446951953614e-18,
+   "opposite": 0,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 143
+  },
+  {
+   "alternativeFeatures": [],
+   "at": 87288,
+   "axialLineError": 0.0,
+   "axisError": 1.1102230246251565e-16,
+   "end": 87336,
+   "feature": 114,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 143
+  },
+  {
+   "alternativeFeatures": [
+    189
+   ],
+   "at": 97976,
+   "axialLineError": 0.0,
+   "axisError": 1.1102230246251565e-16,
+   "end": 98024,
+   "feature": 135,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 143
+  },
+  {
+   "alternativeFeatures": [],
+   "at": 106194,
+   "axialLineError": 0.0,
+   "axisError": 0.0,
+   "end": 106242,
+   "feature": 144,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 143
+  },
+  {
+   "alternativeFeatures": [
+    135
+   ],
+   "at": 157334,
+   "axialLineError": 0.0,
+   "axisError": 0.0,
+   "end": 157382,
+   "feature": 189,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 143
+  },
+  {
+   "alternativeFeatures": [
+    105
+   ],
+   "at": 166125,
+   "axialLineError": 0.0,
+   "axisError": 0.0,
+   "end": 166173,
+   "feature": 198,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 143
+  },
+  {
+   "alternativeFeatures": [
+    198
+   ],
+   "at": 77663,
+   "axialLineError": 3.469446951953614e-18,
+   "axisError": 0.0,
+   "end": 77711,
+   "feature": 105,
+   "mouthError": 3.469446951953614e-18,
+   "opposite": 0,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 148
+  },
+  {
+   "alternativeFeatures": [],
+   "at": 87118,
+   "axialLineError": 0.0,
+   "axisError": 0.0,
+   "end": 87166,
+   "feature": 114,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 148
+  },
+  {
+   "alternativeFeatures": [
+    189
+   ],
+   "at": 97794,
+   "axialLineError": 0.0,
+   "axisError": 1.1102230246251565e-16,
+   "end": 97842,
+   "feature": 135,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 148
+  },
+  {
+   "alternativeFeatures": [],
+   "at": 106000,
+   "axialLineError": 0.0,
+   "axisError": 1.1102230246251565e-16,
+   "end": 106048,
+   "feature": 144,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 148
+  },
+  {
+   "alternativeFeatures": [
+    135
+   ],
+   "at": 154410,
+   "axialLineError": 0.0,
+   "axisError": 1.1102230246251565e-16,
+   "end": 154458,
+   "feature": 189,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 148
+  },
+  {
+   "alternativeFeatures": [
+    105
+   ],
+   "at": 163213,
+   "axialLineError": 0.0,
+   "axisError": 0.0,
+   "end": 163261,
+   "feature": 198,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 148
+  },
+  {
+   "alternativeFeatures": [
+    198
+   ],
+   "at": 77661,
+   "axialLineError": 3.469446951953614e-18,
+   "axisError": 0.0,
+   "end": 77709,
+   "feature": 105,
+   "mouthError": 3.469446951953614e-18,
+   "opposite": 0,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 153
+  },
+  {
+   "alternativeFeatures": [],
+   "at": 87116,
+   "axialLineError": 0.0,
+   "axisError": 0.0,
+   "end": 87164,
+   "feature": 114,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 153
+  },
+  {
+   "alternativeFeatures": [
+    189
+   ],
+   "at": 97792,
+   "axialLineError": 0.0,
+   "axisError": 1.1102230246251565e-16,
+   "end": 97840,
+   "feature": 135,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 153
+  },
+  {
+   "alternativeFeatures": [],
+   "at": 105998,
+   "axialLineError": 0.0,
+   "axisError": 1.1102230246251565e-16,
+   "end": 106046,
+   "feature": 144,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 153
+  },
+  {
+   "alternativeFeatures": [
+    135
+   ],
+   "at": 154410,
+   "axialLineError": 0.0,
+   "axisError": 1.1102230246251565e-16,
+   "end": 154458,
+   "feature": 189,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 153
+  },
+  {
+   "alternativeFeatures": [
+    105
+   ],
+   "at": 163213,
+   "axialLineError": 0.0,
+   "axisError": 0.0,
+   "end": 163261,
+   "feature": 198,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 153
+  },
+  {
+   "alternativeFeatures": [
+    198
+   ],
+   "at": 77669,
+   "axialLineError": 0.008732124598286518,
+   "axisError": 2.3096517508959575e-15,
+   "end": 77717,
+   "feature": 105,
+   "mouthError": 0.011576268828944854,
+   "opposite": 0,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 158
+  },
+  {
+   "alternativeFeatures": [],
+   "at": 87136,
+   "axialLineError": 0.0,
+   "axisError": 0.0,
+   "end": 87184,
+   "feature": 114,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 158
+  },
+  {
+   "alternativeFeatures": [],
+   "at": 97824,
+   "axialLineError": 0.0,
+   "axisError": 0.0,
+   "end": 97872,
+   "feature": 135,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 158
+  },
+  {
+   "alternativeFeatures": [],
+   "at": 106042,
+   "axialLineError": 0.0,
+   "axisError": 0.0,
+   "end": 106090,
+   "feature": 144,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 158
+  },
+  {
+   "alternativeFeatures": [],
+   "at": 154829,
+   "axialLineError": 0.0,
+   "axisError": 1.1102230246251565e-16,
+   "end": 154877,
+   "feature": 189,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 158
+  },
+  {
+   "alternativeFeatures": [],
+   "at": 163620,
+   "axialLineError": 0.0,
+   "axisError": 0.0,
+   "end": 163668,
+   "feature": 198,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 158
+  },
+  {
+   "alternativeFeatures": [
+    198
+   ],
+   "at": 77649,
+   "axialLineError": 3.469446951953614e-18,
+   "axisError": 0.0,
+   "end": 77697,
+   "feature": 105,
+   "mouthError": 3.469446951953614e-18,
+   "opposite": 0,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 163
+  },
+  {
+   "alternativeFeatures": [],
+   "at": 87104,
+   "axialLineError": 0.0,
+   "axisError": 0.0,
+   "end": 87152,
+   "feature": 114,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 163
+  },
+  {
+   "alternativeFeatures": [
+    189
+   ],
+   "at": 97780,
+   "axialLineError": 0.0,
+   "axisError": 1.1102230246251565e-16,
+   "end": 97828,
+   "feature": 135,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 163
+  },
+  {
+   "alternativeFeatures": [],
+   "at": 105986,
+   "axialLineError": 0.0,
+   "axisError": 1.1102230246251565e-16,
+   "end": 106034,
+   "feature": 144,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 163
+  },
+  {
+   "alternativeFeatures": [
+    135
+   ],
+   "at": 154750,
+   "axialLineError": 0.0,
+   "axisError": 1.1102230246251565e-16,
+   "end": 154798,
+   "feature": 189,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 163
+  },
+  {
+   "alternativeFeatures": [
+    105
+   ],
+   "at": 163541,
+   "axialLineError": 0.0,
+   "axisError": 0.0,
+   "end": 163589,
+   "feature": 198,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 163
+  },
+  {
+   "alternativeFeatures": [
+    198
+   ],
+   "at": 77647,
+   "axialLineError": 3.469446951953614e-18,
+   "axisError": 0.0,
+   "end": 77695,
+   "feature": 105,
+   "mouthError": 3.469446951953614e-18,
+   "opposite": 0,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 168
+  },
+  {
+   "alternativeFeatures": [],
+   "at": 87102,
+   "axialLineError": 0.0,
+   "axisError": 0.0,
+   "end": 87150,
+   "feature": 114,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 168
+  },
+  {
+   "alternativeFeatures": [
+    189
+   ],
+   "at": 97778,
+   "axialLineError": 0.0,
+   "axisError": 1.1102230246251565e-16,
+   "end": 97826,
+   "feature": 135,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 168
+  },
+  {
+   "alternativeFeatures": [],
+   "at": 105984,
+   "axialLineError": 0.0,
+   "axisError": 1.1102230246251565e-16,
+   "end": 106032,
+   "feature": 144,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 168
+  },
+  {
+   "alternativeFeatures": [
+    135
+   ],
+   "at": 154743,
+   "axialLineError": 0.0,
+   "axisError": 1.1102230246251565e-16,
+   "end": 154791,
+   "feature": 189,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 168
+  },
+  {
+   "alternativeFeatures": [
+    105
+   ],
+   "at": 163534,
+   "axialLineError": 0.0,
+   "axisError": 0.0,
+   "end": 163582,
+   "feature": 198,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 168
+  },
+  {
+   "alternativeFeatures": [
+    198
+   ],
+   "at": 77672,
+   "axialLineError": 0.01724093964956667,
+   "axisError": 0.0,
+   "end": 77720,
+   "feature": 105,
+   "mouthError": 0.027676208194042772,
+   "opposite": 0,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 173
+  },
+  {
+   "alternativeFeatures": [],
+   "at": 87139,
+   "axialLineError": 0.0,
+   "axisError": 0.0,
+   "end": 87187,
+   "feature": 114,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 173
+  },
+  {
+   "alternativeFeatures": [],
+   "at": 97827,
+   "axialLineError": 0.0,
+   "axisError": 0.0,
+   "end": 97875,
+   "feature": 135,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 173
+  },
+  {
+   "alternativeFeatures": [],
+   "at": 106045,
+   "axialLineError": 0.0,
+   "axisError": 0.0,
+   "end": 106093,
+   "feature": 144,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 173
+  },
+  {
+   "alternativeFeatures": [],
+   "at": 154846,
+   "axialLineError": 0.0,
+   "axisError": 1.1102230246251565e-16,
+   "end": 154894,
+   "feature": 189,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 173
+  },
+  {
+   "alternativeFeatures": [],
+   "at": 163637,
+   "axialLineError": 0.0,
+   "axisError": 0.0,
+   "end": 163685,
+   "feature": 198,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 173
+  },
+  {
+   "alternativeFeatures": [
+    198
+   ],
+   "at": 77657,
+   "axialLineError": 3.469446951953614e-18,
+   "axisError": 0.0,
+   "end": 77705,
+   "feature": 105,
+   "mouthError": 3.469446951953614e-18,
+   "opposite": 0,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 178
+  },
+  {
+   "alternativeFeatures": [],
+   "at": 87112,
+   "axialLineError": 0.0,
+   "axisError": 0.0,
+   "end": 87160,
+   "feature": 114,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 178
+  },
+  {
+   "alternativeFeatures": [
+    189
+   ],
+   "at": 97788,
+   "axialLineError": 0.0,
+   "axisError": 1.1102230246251565e-16,
+   "end": 97836,
+   "feature": 135,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 178
+  },
+  {
+   "alternativeFeatures": [],
+   "at": 105994,
+   "axialLineError": 0.0,
+   "axisError": 1.1102230246251565e-16,
+   "end": 106042,
+   "feature": 144,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 178
+  },
+  {
+   "alternativeFeatures": [
+    135
+   ],
+   "at": 154768,
+   "axialLineError": 0.0,
+   "axisError": 1.1102230246251565e-16,
+   "end": 154816,
+   "feature": 189,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 178
+  },
+  {
+   "alternativeFeatures": [
+    105
+   ],
+   "at": 163559,
+   "axialLineError": 0.0,
+   "axisError": 0.0,
+   "end": 163607,
+   "feature": 198,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 178
+  },
+  {
+   "alternativeFeatures": [
+    198
+   ],
+   "at": 77634,
+   "axialLineError": 3.469446951953614e-18,
+   "axisError": 0.0,
+   "end": 77682,
+   "feature": 105,
+   "mouthError": 3.469446951953614e-18,
+   "opposite": 0,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 183
+  },
+  {
+   "alternativeFeatures": [],
+   "at": 87089,
+   "axialLineError": 0.0,
+   "axisError": 0.0,
+   "end": 87137,
+   "feature": 114,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 183
+  },
+  {
+   "alternativeFeatures": [
+    189
+   ],
+   "at": 97765,
+   "axialLineError": 0.0,
+   "axisError": 1.1102230246251565e-16,
+   "end": 97813,
+   "feature": 135,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 183
+  },
+  {
+   "alternativeFeatures": [],
+   "at": 105971,
+   "axialLineError": 0.0,
+   "axisError": 1.1102230246251565e-16,
+   "end": 106019,
+   "feature": 144,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 183
+  },
+  {
+   "alternativeFeatures": [
+    135
+   ],
+   "at": 154756,
+   "axialLineError": 0.0,
+   "axisError": 1.1102230246251565e-16,
+   "end": 154804,
+   "feature": 189,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 183
+  },
+  {
+   "alternativeFeatures": [
+    105
+   ],
+   "at": 163547,
+   "axialLineError": 0.0,
+   "axisError": 0.0,
+   "end": 163595,
+   "feature": 198,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 183
+  },
+  {
+   "alternativeFeatures": [
+    198
+   ],
+   "at": 77643,
+   "axialLineError": 3.469446951953614e-18,
+   "axisError": 0.0,
+   "end": 77691,
+   "feature": 105,
+   "mouthError": 3.469446951953614e-18,
+   "opposite": 0,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 188
+  },
+  {
+   "alternativeFeatures": [],
+   "at": 87098,
+   "axialLineError": 0.0,
+   "axisError": 0.0,
+   "end": 87146,
+   "feature": 114,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 188
+  },
+  {
+   "alternativeFeatures": [
+    189
+   ],
+   "at": 97774,
+   "axialLineError": 0.0,
+   "axisError": 1.1102230246251565e-16,
+   "end": 97822,
+   "feature": 135,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 188
+  },
+  {
+   "alternativeFeatures": [],
+   "at": 105980,
+   "axialLineError": 0.0,
+   "axisError": 1.1102230246251565e-16,
+   "end": 106028,
+   "feature": 144,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 188
+  },
+  {
+   "alternativeFeatures": [
+    135
+   ],
+   "at": 154739,
+   "axialLineError": 0.0,
+   "axisError": 1.1102230246251565e-16,
+   "end": 154787,
+   "feature": 189,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 188
+  },
+  {
+   "alternativeFeatures": [
+    105
+   ],
+   "at": 163530,
+   "axialLineError": 0.0,
+   "axisError": 0.0,
+   "end": 163578,
+   "feature": 198,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 188
+  },
+  {
+   "alternativeFeatures": [
+    198
+   ],
+   "at": 77836,
+   "axialLineError": 3.469446951953614e-18,
+   "axisError": 0.0,
+   "end": 77884,
+   "feature": 105,
+   "mouthError": 3.469446951953614e-18,
+   "opposite": 0,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 193
+  },
+  {
+   "alternativeFeatures": [],
+   "at": 87303,
+   "axialLineError": 0.0,
+   "axisError": 0.0,
+   "end": 87351,
+   "feature": 114,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 193
+  },
+  {
+   "alternativeFeatures": [
+    189
+   ],
+   "at": 97991,
+   "axialLineError": 0.0,
+   "axisError": 1.1102230246251565e-16,
+   "end": 98039,
+   "feature": 135,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 193
+  },
+  {
+   "alternativeFeatures": [],
+   "at": 106209,
+   "axialLineError": 0.0,
+   "axisError": 1.1102230246251565e-16,
+   "end": 106257,
+   "feature": 144,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 193
+  },
+  {
+   "alternativeFeatures": [
+    135
+   ],
+   "at": 157265,
+   "axialLineError": 0.0,
+   "axisError": 0.0,
+   "end": 157313,
+   "feature": 189,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 193
+  },
+  {
+   "alternativeFeatures": [
+    105
+   ],
+   "at": 166056,
+   "axialLineError": 0.0,
+   "axisError": 0.0,
+   "end": 166104,
+   "feature": 198,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 193
+  },
+  {
+   "alternativeFeatures": [
+    198
+   ],
+   "at": 77666,
+   "axialLineError": 3.469446951953614e-18,
+   "axisError": 0.0,
+   "end": 77714,
+   "feature": 105,
+   "mouthError": 3.469446951953614e-18,
+   "opposite": 0,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 198
+  },
+  {
+   "alternativeFeatures": [],
+   "at": 87121,
+   "axialLineError": 0.0,
+   "axisError": 0.0,
+   "end": 87169,
+   "feature": 114,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 198
+  },
+  {
+   "alternativeFeatures": [
+    189
+   ],
+   "at": 97797,
+   "axialLineError": 0.0,
+   "axisError": 1.1102230246251565e-16,
+   "end": 97845,
+   "feature": 135,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 198
+  },
+  {
+   "alternativeFeatures": [],
+   "at": 106003,
+   "axialLineError": 0.0,
+   "axisError": 1.1102230246251565e-16,
+   "end": 106051,
+   "feature": 144,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 198
+  },
+  {
+   "alternativeFeatures": [
+    135
+   ],
+   "at": 154644,
+   "axialLineError": 0.0,
+   "axisError": 1.1102230246251565e-16,
+   "end": 154692,
+   "feature": 189,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 198
+  },
+  {
+   "alternativeFeatures": [
+    105
+   ],
+   "at": 163447,
+   "axialLineError": 0.0,
+   "axisError": 0.0,
+   "end": 163495,
+   "feature": 198,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 198
+  },
+  {
+   "alternativeFeatures": [
+    198
+   ],
+   "at": 77662,
+   "axialLineError": 3.469446951953614e-18,
+   "axisError": 0.0,
+   "end": 77710,
+   "feature": 105,
+   "mouthError": 3.469446951953614e-18,
+   "opposite": 0,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 203
+  },
+  {
+   "alternativeFeatures": [],
+   "at": 87117,
+   "axialLineError": 0.0,
+   "axisError": 0.0,
+   "end": 87165,
+   "feature": 114,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 203
+  },
+  {
+   "alternativeFeatures": [
+    189
+   ],
+   "at": 97793,
+   "axialLineError": 0.0,
+   "axisError": 1.1102230246251565e-16,
+   "end": 97841,
+   "feature": 135,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 203
+  },
+  {
+   "alternativeFeatures": [],
+   "at": 105999,
+   "axialLineError": 0.0,
+   "axisError": 1.1102230246251565e-16,
+   "end": 106047,
+   "feature": 144,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 203
+  },
+  {
+   "alternativeFeatures": [
+    135
+   ],
+   "at": 154720,
+   "axialLineError": 0.0,
+   "axisError": 1.1102230246251565e-16,
+   "end": 154768,
+   "feature": 189,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 203
+  },
+  {
+   "alternativeFeatures": [
+    105
+   ],
+   "at": 163523,
+   "axialLineError": 0.0,
+   "axisError": 0.0,
+   "end": 163571,
+   "feature": 198,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 203
+  },
+  {
+   "alternativeFeatures": [
+    198
+   ],
+   "at": 77663,
+   "axialLineError": 3.469446951953614e-18,
+   "axisError": 0.0,
+   "end": 77711,
+   "feature": 105,
+   "mouthError": 3.469446951953614e-18,
+   "opposite": 0,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 208
+  },
+  {
+   "alternativeFeatures": [],
+   "at": 87118,
+   "axialLineError": 0.0,
+   "axisError": 0.0,
+   "end": 87166,
+   "feature": 114,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 208
+  },
+  {
+   "alternativeFeatures": [
+    189
+   ],
+   "at": 97794,
+   "axialLineError": 0.0,
+   "axisError": 1.1102230246251565e-16,
+   "end": 97842,
+   "feature": 135,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 208
+  },
+  {
+   "alternativeFeatures": [],
+   "at": 106000,
+   "axialLineError": 0.0,
+   "axisError": 1.1102230246251565e-16,
+   "end": 106048,
+   "feature": 144,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 208
+  },
+  {
+   "alternativeFeatures": [
+    135
+   ],
+   "at": 154723,
+   "axialLineError": 0.0,
+   "axisError": 1.1102230246251565e-16,
+   "end": 154771,
+   "feature": 189,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 208
+  },
+  {
+   "alternativeFeatures": [
+    105
+   ],
+   "at": 163526,
+   "axialLineError": 0.0,
+   "axisError": 0.0,
+   "end": 163574,
+   "feature": 198,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 208
+  },
+  {
+   "alternativeFeatures": [
+    198
+   ],
+   "at": 77641,
+   "axialLineError": 3.469446951953614e-18,
+   "axisError": 0.0,
+   "end": 77689,
+   "feature": 105,
+   "mouthError": 3.469446951953614e-18,
+   "opposite": 0,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 213
+  },
+  {
+   "alternativeFeatures": [],
+   "at": 87096,
+   "axialLineError": 0.0,
+   "axisError": 0.0,
+   "end": 87144,
+   "feature": 114,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 213
+  },
+  {
+   "alternativeFeatures": [
+    189
+   ],
+   "at": 97772,
+   "axialLineError": 0.0,
+   "axisError": 1.1102230246251565e-16,
+   "end": 97820,
+   "feature": 135,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 213
+  },
+  {
+   "alternativeFeatures": [],
+   "at": 105978,
+   "axialLineError": 0.0,
+   "axisError": 1.1102230246251565e-16,
+   "end": 106026,
+   "feature": 144,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 213
+  },
+  {
+   "alternativeFeatures": [
+    135
+   ],
+   "at": 155033,
+   "axialLineError": 0.0,
+   "axisError": 1.1102230246251565e-16,
+   "end": 155081,
+   "feature": 189,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 213
+  },
+  {
+   "alternativeFeatures": [
+    105
+   ],
+   "at": 163824,
+   "axialLineError": 0.0,
+   "axisError": 0.0,
+   "end": 163872,
+   "feature": 198,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 213
+  },
+  {
+   "alternativeFeatures": [
+    198
+   ],
+   "at": 77684,
+   "axialLineError": 3.469446951953614e-18,
+   "axisError": 0.0,
+   "end": 77732,
+   "feature": 105,
+   "mouthError": 3.469446951953614e-18,
+   "opposite": 0,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 218
+  },
+  {
+   "alternativeFeatures": [],
+   "at": 87139,
+   "axialLineError": 0.0,
+   "axisError": 0.0,
+   "end": 87187,
+   "feature": 114,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 218
+  },
+  {
+   "alternativeFeatures": [
+    189
+   ],
+   "at": 97815,
+   "axialLineError": 0.0,
+   "axisError": 1.1102230246251565e-16,
+   "end": 97863,
+   "feature": 135,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 218
+  },
+  {
+   "alternativeFeatures": [],
+   "at": 106021,
+   "axialLineError": 0.0,
+   "axisError": 1.1102230246251565e-16,
+   "end": 106069,
+   "feature": 144,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 218
+  },
+  {
+   "alternativeFeatures": [
+    135
+   ],
+   "at": 155135,
+   "axialLineError": 0.0,
+   "axisError": 1.1102230246251565e-16,
+   "end": 155183,
+   "feature": 189,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 218
+  },
+  {
+   "alternativeFeatures": [
+    105
+   ],
+   "at": 163926,
+   "axialLineError": 0.0,
+   "axisError": 0.0,
+   "end": 163974,
+   "feature": 198,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 218
+  },
+  {
+   "alternativeFeatures": [
+    198
+   ],
+   "at": 77683,
+   "axialLineError": 3.469446951953614e-18,
+   "axisError": 0.0,
+   "end": 77731,
+   "feature": 105,
+   "mouthError": 3.469446951953614e-18,
+   "opposite": 0,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 223
+  },
+  {
+   "alternativeFeatures": [],
+   "at": 87138,
+   "axialLineError": 0.0,
+   "axisError": 0.0,
+   "end": 87186,
+   "feature": 114,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 223
+  },
+  {
+   "alternativeFeatures": [
+    189
+   ],
+   "at": 97814,
+   "axialLineError": 0.0,
+   "axisError": 1.1102230246251565e-16,
+   "end": 97862,
+   "feature": 135,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 223
+  },
+  {
+   "alternativeFeatures": [],
+   "at": 106020,
+   "axialLineError": 0.0,
+   "axisError": 1.1102230246251565e-16,
+   "end": 106068,
+   "feature": 144,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 223
+  },
+  {
+   "alternativeFeatures": [
+    135
+   ],
+   "at": 155134,
+   "axialLineError": 0.0,
+   "axisError": 1.1102230246251565e-16,
+   "end": 155182,
+   "feature": 189,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 223
+  },
+  {
+   "alternativeFeatures": [
+    105
+   ],
+   "at": 163925,
+   "axialLineError": 0.0,
+   "axisError": 0.0,
+   "end": 163973,
+   "feature": 198,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 223
+  },
+  {
+   "alternativeFeatures": [
+    198
+   ],
+   "at": 77649,
+   "axialLineError": 3.469446951953614e-18,
+   "axisError": 0.0,
+   "end": 77697,
+   "feature": 105,
+   "mouthError": 3.469446951953614e-18,
+   "opposite": 0,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 228
+  },
+  {
+   "alternativeFeatures": [],
+   "at": 87104,
+   "axialLineError": 0.0,
+   "axisError": 0.0,
+   "end": 87152,
+   "feature": 114,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 228
+  },
+  {
+   "alternativeFeatures": [
+    189
+   ],
+   "at": 97780,
+   "axialLineError": 0.0,
+   "axisError": 1.1102230246251565e-16,
+   "end": 97828,
+   "feature": 135,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 228
+  },
+  {
+   "alternativeFeatures": [],
+   "at": 105986,
+   "axialLineError": 0.0,
+   "axisError": 1.1102230246251565e-16,
+   "end": 106034,
+   "feature": 144,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 228
+  },
+  {
+   "alternativeFeatures": [
+    135
+   ],
+   "at": 155068,
+   "axialLineError": 0.0,
+   "axisError": 1.1102230246251565e-16,
+   "end": 155116,
+   "feature": 189,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 228
+  },
+  {
+   "alternativeFeatures": [
+    105
+   ],
+   "at": 163859,
+   "axialLineError": 0.0,
+   "axisError": 0.0,
+   "end": 163907,
+   "feature": 198,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 228
+  },
+  {
+   "alternativeFeatures": [
+    198
+   ],
+   "at": 77666,
+   "axialLineError": 0.02874456470360965,
+   "axisError": 0.0,
+   "end": 77714,
+   "feature": 105,
+   "mouthError": 0.04191061917939178,
+   "opposite": 0,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 233
+  },
+  {
+   "alternativeFeatures": [],
+   "at": 87133,
+   "axialLineError": 0.0,
+   "axisError": 0.0,
+   "end": 87181,
+   "feature": 114,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 233
+  },
+  {
+   "alternativeFeatures": [],
+   "at": 97821,
+   "axialLineError": 0.0,
+   "axisError": 0.0,
+   "end": 97869,
+   "feature": 135,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 233
+  },
+  {
+   "alternativeFeatures": [],
+   "at": 106039,
+   "axialLineError": 0.0,
+   "axisError": 0.0,
+   "end": 106087,
+   "feature": 144,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 233
+  },
+  {
+   "alternativeFeatures": [],
+   "at": 155133,
+   "axialLineError": 0.0,
+   "axisError": 1.1102230246251565e-16,
+   "end": 155181,
+   "feature": 189,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 233
+  },
+  {
+   "alternativeFeatures": [],
+   "at": 163924,
+   "axialLineError": 0.0,
+   "axisError": 0.0,
+   "end": 163972,
+   "feature": 198,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 233
+  },
+  {
+   "alternativeFeatures": [
+    198
+   ],
+   "at": 77505,
+   "axialLineError": 3.469446951953614e-18,
+   "axisError": 0.0,
+   "end": 77553,
+   "feature": 105,
+   "mouthError": 3.469446951953614e-18,
+   "opposite": 0,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 238
+  },
+  {
+   "alternativeFeatures": [],
+   "at": 86972,
+   "axialLineError": 0.0,
+   "axisError": 0.0,
+   "end": 87020,
+   "feature": 114,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 238
+  },
+  {
+   "alternativeFeatures": [
+    189
+   ],
+   "at": 97660,
+   "axialLineError": 0.0,
+   "axisError": 1.1102230246251565e-16,
+   "end": 97708,
+   "feature": 135,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 238
+  },
+  {
+   "alternativeFeatures": [],
+   "at": 105878,
+   "axialLineError": 0.0,
+   "axisError": 1.1102230246251565e-16,
+   "end": 105926,
+   "feature": 144,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 238
+  },
+  {
+   "alternativeFeatures": [
+    135
+   ],
+   "at": 150098,
+   "axialLineError": 0.0,
+   "axisError": 1.1102230246251565e-16,
+   "end": 150146,
+   "feature": 189,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 238
+  },
+  {
+   "alternativeFeatures": [
+    105
+   ],
+   "at": 158889,
+   "axialLineError": 0.0,
+   "axisError": 0.0,
+   "end": 158937,
+   "feature": 198,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 238
+  },
+  {
+   "alternativeFeatures": [
+    198
+   ],
+   "at": 77817,
+   "axialLineError": 0.008732124598286518,
+   "axisError": 2.3096517508959575e-15,
+   "end": 77865,
+   "feature": 105,
+   "mouthError": 0.011576268828944854,
+   "opposite": 0,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 243
+  },
+  {
+   "alternativeFeatures": [],
+   "at": 87284,
+   "axialLineError": 0.0,
+   "axisError": 0.0,
+   "end": 87332,
+   "feature": 114,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 243
+  },
+  {
+   "alternativeFeatures": [],
+   "at": 97972,
+   "axialLineError": 0.0,
+   "axisError": 0.0,
+   "end": 98020,
+   "feature": 135,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 243
+  },
+  {
+   "alternativeFeatures": [],
+   "at": 106190,
+   "axialLineError": 0.0,
+   "axisError": 0.0,
+   "end": 106238,
+   "feature": 144,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 243
+  },
+  {
+   "alternativeFeatures": [],
+   "at": 154270,
+   "axialLineError": 0.0,
+   "axisError": 0.0,
+   "end": 154318,
+   "feature": 189,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 243
+  },
+  {
+   "alternativeFeatures": [],
+   "at": 163061,
+   "axialLineError": 0.0,
+   "axisError": 0.0,
+   "end": 163109,
+   "feature": 198,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 243
+  },
+  {
+   "alternativeFeatures": [
+    198
+   ],
+   "at": 73983,
+   "axialLineError": 3.469446951953614e-18,
+   "axisError": 0.0,
+   "end": 74031,
+   "feature": 105,
+   "mouthError": 3.469446951953614e-18,
+   "opposite": 0,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 248
+  },
+  {
+   "alternativeFeatures": [],
+   "at": 83438,
+   "axialLineError": 0.0,
+   "axisError": 0.0,
+   "end": 83486,
+   "feature": 114,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 248
+  },
+  {
+   "alternativeFeatures": [
+    189
+   ],
+   "at": 94114,
+   "axialLineError": 0.0,
+   "axisError": 1.1102230246251565e-16,
+   "end": 94162,
+   "feature": 135,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 248
+  },
+  {
+   "alternativeFeatures": [],
+   "at": 102320,
+   "axialLineError": 0.0,
+   "axisError": 1.1102230246251565e-16,
+   "end": 102368,
+   "feature": 144,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 248
+  },
+  {
+   "alternativeFeatures": [
+    135
+   ],
+   "at": 150843,
+   "axialLineError": 0.0,
+   "axisError": 1.1102230246251565e-16,
+   "end": 150891,
+   "feature": 189,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 248
+  },
+  {
+   "alternativeFeatures": [
+    105
+   ],
+   "at": 159646,
+   "axialLineError": 0.0,
+   "axisError": 0.0,
+   "end": 159694,
+   "feature": 198,
+   "mouthError": 0.0,
+   "opposite": 1,
+   "shifted": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ],
+   "stream": 248
+  }
+ ]
+}
