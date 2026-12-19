@@ -1,0 +1,602 @@
+{
+ "counts": {
+  "unexpectedSupport": 18,
+  "otherCapCount": 7
+ },
+ "rows": [
+  {
+   "file": "0524fb727549838d25423768054e1aafbff7ccafdf56d42417fb13674ac36ccd",
+   "code": 7000,
+   "stream": 24,
+   "plane": 2,
+   "poseOffset": 60206,
+   "endSpecOffset": 61208,
+   "faceCount": 202,
+   "vertexCount": 400,
+   "axisSide": 1,
+   "matches": [
+    [
+     61838,
+     4,
+     0
+    ]
+   ]
+  },
+  {
+   "file": "0927733d7440c7990ab514df5ecf4390c7a3163067fd35021b3ccbf59a8e6683",
+   "code": 6000,
+   "stream": 34,
+   "plane": 2,
+   "poseOffset": 8840,
+   "endSpecOffset": 9797,
+   "faceCount": 4,
+   "vertexCount": 0,
+   "axisSide": 1,
+   "matches": [
+    [
+     10378,
+     4,
+     0
+    ]
+   ]
+  },
+  {
+   "file": "0edfef83980dfbb5fc662250814e4eaa3ed96d197ef14aa47e08ee9ef64e7f24",
+   "code": 9000,
+   "stream": 7,
+   "plane": 2,
+   "poseOffset": 13541,
+   "endSpecOffset": 14547,
+   "faceCount": 10,
+   "vertexCount": 16,
+   "axisSide": 1,
+   "matches": [
+    [
+     15132,
+     4,
+     0
+    ]
+   ]
+  },
+  {
+   "file": "0f00c2cf5fd665eb2823c959d332c48903d4592f2163d62fab78fc8b33e6b303",
+   "code": 5000,
+   "stream": 23,
+   "plane": 2,
+   "poseOffset": 11473,
+   "endSpecOffset": 12791,
+   "faceCount": 13,
+   "vertexCount": 16,
+   "axisSide": 1,
+   "matches": [
+    [
+     13346,
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "file": "0fa7b0a8444350f8f291a690ed6129792aca43166a10e8a32314df09beadca2f",
+   "code": 5000,
+   "stream": 21,
+   "plane": 3,
+   "poseOffset": 8632,
+   "endSpecOffset": 9616,
+   "faceCount": 10,
+   "vertexCount": 0,
+   "axisSide": 1,
+   "matches": [
+    [
+     10197,
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "file": "24a37db10b43975a82ee1fd10b12da3fee3465fa49f829ea739ed8bc09d49ab5",
+   "code": 9000,
+   "stream": 7,
+   "plane": 2,
+   "poseOffset": 9735,
+   "endSpecOffset": 10678,
+   "faceCount": 4,
+   "vertexCount": 0,
+   "axisSide": 1,
+   "matches": [
+    [
+     11289,
+     4,
+     0
+    ]
+   ]
+  },
+  {
+   "file": "279705baccccda4256bb470f8128b8d2649529de0ebaef61756e0fb66fc55b4b",
+   "code": 9000,
+   "stream": 7,
+   "plane": 2,
+   "poseOffset": 4687,
+   "endSpecOffset": 5795,
+   "faceCount": 6,
+   "vertexCount": 8,
+   "axisSide": 1,
+   "matches": [
+    [
+     6378,
+     4,
+     0
+    ]
+   ]
+  },
+  {
+   "file": "2fe4934c1fb3d542616ba5e6b6cab293566e9b96b90170295876e62e0ac97326",
+   "code": 6000,
+   "stream": 24,
+   "plane": 3,
+   "poseOffset": 28805,
+   "endSpecOffset": 30007,
+   "faceCount": 11,
+   "vertexCount": 8,
+   "axisSide": 1,
+   "matches": [
+    [
+     30566,
+     4,
+     0
+    ]
+   ]
+  },
+  {
+   "file": "371576ce73a64a69c517a4ab6553fbe3cfe82f7ddbc09d58d7eb3cab9d3865bb",
+   "code": 9000,
+   "stream": 7,
+   "plane": 3,
+   "poseOffset": 12414,
+   "endSpecOffset": 13502,
+   "faceCount": 11,
+   "vertexCount": 18,
+   "axisSide": 1,
+   "matches": [
+    [
+     14087,
+     4,
+     0
+    ]
+   ]
+  },
+  {
+   "file": "3a00531ee3686b39dd5af4abd942dbada7aa181eeea4374cea706d4881dd4fbf",
+   "code": 7000,
+   "stream": 24,
+   "plane": 3,
+   "poseOffset": 10100,
+   "endSpecOffset": 11166,
+   "faceCount": 6,
+   "vertexCount": 8,
+   "axisSide": 1,
+   "matches": [
+    [
+     11747,
+     4,
+     0
+    ]
+   ]
+  },
+  {
+   "file": "3b1c42c1f5f7097d44552a60521d3defabc85f19b4dce745a1e51c95be2a98f4",
+   "code": 9000,
+   "stream": 7,
+   "plane": 2,
+   "poseOffset": 14467,
+   "endSpecOffset": 15953,
+   "faceCount": 9,
+   "vertexCount": 8,
+   "axisSide": 1,
+   "matches": [
+    [
+     16538,
+     4,
+     0
+    ]
+   ]
+  },
+  {
+   "file": "42822370c2a56ac393f2eb099f65d9268405f69e9cad7214f3e95f9e319f11b9",
+   "code": 9000,
+   "stream": 7,
+   "plane": 3,
+   "poseOffset": 10709,
+   "endSpecOffset": 11717,
+   "faceCount": 6,
+   "vertexCount": 8,
+   "axisSide": 1,
+   "matches": [
+    [
+     12302,
+     4,
+     0
+    ]
+   ]
+  },
+  {
+   "file": "442e71061c59b802cc7d430a142162677b3bf9e48e2a6244d48a5fb29954beae",
+   "code": 7000,
+   "stream": 26,
+   "plane": 4,
+   "poseOffset": 7256,
+   "endSpecOffset": 8105,
+   "faceCount": 6,
+   "vertexCount": 0,
+   "axisSide": 1,
+   "matches": [
+    [
+     8712,
+     4,
+     0
+    ]
+   ]
+  },
+  {
+   "file": "45181d1eb201116a088c20bb6f8db466e7896324c3f4a45191aea5ba11f77cf7",
+   "code": 9000,
+   "stream": 7,
+   "plane": 2,
+   "poseOffset": 7985,
+   "endSpecOffset": 13607,
+   "faceCount": 14,
+   "vertexCount": 24,
+   "axisSide": 1,
+   "matches": [
+    [
+     14192,
+     4,
+     0
+    ]
+   ]
+  },
+  {
+   "file": "473019aa20def4730a235702c7979b0941fd3d71acb0d6feb9a28b55505733f7",
+   "code": 8000,
+   "stream": 7,
+   "plane": 2,
+   "poseOffset": 8650,
+   "endSpecOffset": 9788,
+   "faceCount": 5,
+   "vertexCount": 6,
+   "axisSide": 1,
+   "matches": [
+    [
+     10399,
+     4,
+     0
+    ]
+   ]
+  },
+  {
+   "file": "4db6adb206d86922cdcbda814e3074720bb77ad5124c7944598302efb3e0ca32",
+   "code": 7000,
+   "stream": 22,
+   "plane": 2,
+   "poseOffset": 7251,
+   "endSpecOffset": 8119,
+   "faceCount": 3,
+   "vertexCount": 0,
+   "axisSide": 1,
+   "matches": [
+    [
+     8726,
+     4,
+     0
+    ]
+   ]
+  },
+  {
+   "file": "4e395687bf94ef8b06b88113672b563410d73913522c7eba6945ea6646a50a11",
+   "code": 6000,
+   "stream": 27,
+   "plane": 2,
+   "poseOffset": 9563,
+   "endSpecOffset": 10669,
+   "faceCount": 4,
+   "vertexCount": 0,
+   "axisSide": 1,
+   "matches": [
+    [
+     11254,
+     4,
+     0
+    ]
+   ]
+  },
+  {
+   "file": "52e3fc23854de88753bc7f294e6a2934cd31d8f805c187c8f5fe14202c52a073",
+   "code": 9000,
+   "stream": 7,
+   "plane": 2,
+   "poseOffset": 9762,
+   "endSpecOffset": 10692,
+   "faceCount": 6,
+   "vertexCount": 0,
+   "axisSide": 1,
+   "matches": [
+    [
+     11303,
+     4,
+     0
+    ]
+   ]
+  },
+  {
+   "file": "679dab2ff90e46d0c956e3cee334b29b4ee820cce1de39cc7768fb9e06d67027",
+   "code": 8000,
+   "stream": 6,
+   "plane": 2,
+   "poseOffset": 32117,
+   "endSpecOffset": 33147,
+   "faceCount": 51,
+   "vertexCount": 96,
+   "axisSide": 1,
+   "matches": [
+    [
+     33732,
+     4,
+     0
+    ]
+   ]
+  },
+  {
+   "file": "7df55bdcb67f8c535015047336b4904c66a806735595adaf2dddd8252db8a078",
+   "code": 9000,
+   "stream": 7,
+   "plane": 3,
+   "poseOffset": 9880,
+   "endSpecOffset": 10744,
+   "faceCount": 4,
+   "vertexCount": 0,
+   "axisSide": 1,
+   "matches": [
+    [
+     11329,
+     4,
+     0
+    ]
+   ]
+  },
+  {
+   "file": "81c8502ac74678b43b8646f02bea93385a8f425030c41bbf6f93f61c463a4645",
+   "code": 9000,
+   "stream": 7,
+   "plane": 3,
+   "poseOffset": 18935,
+   "endSpecOffset": 20247,
+   "faceCount": 7,
+   "vertexCount": 0,
+   "axisSide": 1,
+   "matches": [
+    [
+     20832,
+     4,
+     0
+    ]
+   ]
+  },
+  {
+   "file": "9f10155269e21f3ebcb18d71b248fc64bc175ba45150568c3dc05c16ae95a2d0",
+   "code": 5000,
+   "stream": 37,
+   "plane": 2,
+   "poseOffset": 6612,
+   "endSpecOffset": 7654,
+   "faceCount": 5,
+   "vertexCount": 0,
+   "axisSide": 1,
+   "matches": [
+    [
+     8235,
+     0,
+     1.3877787807814457e-17
+    ]
+   ]
+  },
+  {
+   "file": "a31b36256985f19fa50f219bb3c6d9c37cc250aa1d062188e5ac5b9a44c5e65f",
+   "code": 6000,
+   "stream": 26,
+   "plane": 3,
+   "poseOffset": 17895,
+   "endSpecOffset": 21876,
+   "faceCount": 43,
+   "vertexCount": 72,
+   "axisSide": 1,
+   "matches": [
+    [
+     22484,
+     4,
+     0
+    ]
+   ]
+  },
+  {
+   "file": "b07ce63ab6df18737e18ef611a48d151f8531c294fd1a2e5072ab3c58c9602b2",
+   "code": 9000,
+   "stream": 7,
+   "plane": 2,
+   "poseOffset": 10697,
+   "endSpecOffset": 11977,
+   "faceCount": 10,
+   "vertexCount": 16,
+   "axisSide": 1,
+   "matches": [
+    [
+     12562,
+     4,
+     0
+    ]
+   ]
+  },
+  {
+   "file": "bcf56d569b02c39e95a69606f5b6e5d45cd7f8b03f4a11bf328f62d593eaa4c1",
+   "code": 9000,
+   "stream": 7,
+   "plane": 2,
+   "poseOffset": 10557,
+   "endSpecOffset": 11821,
+   "faceCount": 10,
+   "vertexCount": 16,
+   "axisSide": 1,
+   "matches": [
+    [
+     12402,
+     4,
+     0
+    ]
+   ]
+  },
+  {
+   "file": "c879a57e59064bf28e4f4951a6a83defbc572dd1a224b6999540ecbf33dc27f7",
+   "code": 5000,
+   "stream": 23,
+   "plane": 2,
+   "poseOffset": 8443,
+   "endSpecOffset": 9617,
+   "faceCount": 10,
+   "vertexCount": 12,
+   "axisSide": 1,
+   "matches": [
+    [
+     10172,
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "file": "c9da5ebd1969d5a50b6b452f51d72a95800b328588d93da019aa2f0272880a3f",
+   "code": 7000,
+   "stream": 25,
+   "plane": 3,
+   "poseOffset": 9176,
+   "endSpecOffset": 10242,
+   "faceCount": 7,
+   "vertexCount": 10,
+   "axisSide": 1,
+   "matches": [
+    [
+     10823,
+     4,
+     0
+    ]
+   ]
+  },
+  {
+   "file": "cb8f4c0574fb96eeb60b2d70f54d4d55f00719f83c2df34c7402cc7addbe9c3f",
+   "code": 9000,
+   "stream": 7,
+   "plane": 2,
+   "poseOffset": 4894,
+   "endSpecOffset": 5342,
+   "faceCount": 18,
+   "vertexCount": 32,
+   "axisSide": 1,
+   "matches": [
+    [
+     5923,
+     4,
+     0
+    ]
+   ]
+  },
+  {
+   "file": "d0b0fbb3b41e7ea4c214e917374aa22d7e1a20429eff5b5b9c9e289e10bfc9d4",
+   "code": 7000,
+   "stream": 24,
+   "plane": 2,
+   "poseOffset": 46630,
+   "endSpecOffset": 47632,
+   "faceCount": 142,
+   "vertexCount": 280,
+   "axisSide": 1,
+   "matches": [
+    [
+     48262,
+     4,
+     0
+    ]
+   ]
+  },
+  {
+   "file": "d67a24833b45d0ac1bf78511a1ca516abe43d57675901addf35c91e6af771101",
+   "code": 9000,
+   "stream": 7,
+   "plane": 2,
+   "poseOffset": 10868,
+   "endSpecOffset": 12212,
+   "faceCount": 16,
+   "vertexCount": 16,
+   "axisSide": 1,
+   "matches": [
+    [
+     12797,
+     4,
+     0
+    ]
+   ]
+  },
+  {
+   "file": "de1a064daa5a5e5044432243f089221594a47d6bd5d5bf616a90784f51f60cc9",
+   "code": 9000,
+   "stream": 7,
+   "plane": 2,
+   "poseOffset": 9457,
+   "endSpecOffset": 10571,
+   "faceCount": 8,
+   "vertexCount": 0,
+   "axisSide": 1,
+   "matches": [
+    [
+     11182,
+     4,
+     0
+    ]
+   ]
+  },
+  {
+   "file": "ec2034200ad5771be36ce6d773630bec5806decd02e47a77731faffdef2fb2d6",
+   "code": 9000,
+   "stream": 7,
+   "plane": 2,
+   "poseOffset": 10559,
+   "endSpecOffset": 11602,
+   "faceCount": 9,
+   "vertexCount": 12,
+   "axisSide": 1,
+   "matches": [
+    [
+     12187,
+     4,
+     0
+    ]
+   ]
+  },
+  {
+   "file": "f3ad5887a314ce85aa595996a692bee6791cdd1b277956fed75b16933eb894e3",
+   "code": 9000,
+   "stream": 7,
+   "plane": 2,
+   "poseOffset": 157306,
+   "endSpecOffset": 158312,
+   "faceCount": 454,
+   "vertexCount": 824,
+   "axisSide": 1,
+   "matches": [
+    [
+     158923,
+     4,
+     0
+    ]
+   ]
+  }
+ ]
+}
