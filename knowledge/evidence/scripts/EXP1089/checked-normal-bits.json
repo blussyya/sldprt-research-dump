@@ -1,0 +1,131 @@
+{
+  "issues": {
+    "unmatchedFaces": 0
+  },
+  "summary": {
+    "all": {
+      "faces": 5390,
+      "vertices": 274854,
+      "counts": {
+        "radial": 86313,
+        "canonicalZero": 244379,
+        "fraction": 244399,
+        "exactCardinals": 225842,
+        "wrapLowerAtEnd": 249987,
+        "wrapUpperAtEnd": 243383,
+        "unwrapped": 243017,
+        "signedUnwrapped": 246217
+      },
+      "complete": {
+        "radial": 24,
+        "canonicalZero": 315,
+        "fraction": 325,
+        "exactCardinals": 84,
+        "wrapLowerAtEnd": 8,
+        "wrapUpperAtEnd": 8,
+        "unwrapped": 8,
+        "signedUnwrapped": 8
+      },
+      "checks": {
+        "mismatchNotNearZero": 0,
+        "maxComponentError": 7.517574955010105e-15,
+        "maxVectorDistance": 4.054253102358629e-8,
+        "seamPairs": 10780,
+        "differentSeams": 1,
+        "trueSignZeroDifferences": 48,
+        "sourceZeroSavedNonzero": 15706,
+        "sourceNonzeroSavedZero": 2677,
+        "bothNonzero": 13247
+      },
+      "seams": [
+        {
+          "file": "8cd79ff5",
+          "face": 994,
+          "code": 12000,
+          "sectors": 32,
+          "pairs": 1
+        }
+      ]
+    },
+    "original": {
+      "faces": 912,
+      "vertices": 47246,
+      "counts": {
+        "radial": 16841,
+        "canonicalZero": 42684,
+        "fraction": 42698,
+        "exactCardinals": 39232,
+        "wrapLowerAtEnd": 43920,
+        "wrapUpperAtEnd": 42493,
+        "unwrapped": 43611,
+        "signedUnwrapped": 43782
+      },
+      "complete": {
+        "radial": 2,
+        "canonicalZero": 50,
+        "fraction": 57,
+        "exactCardinals": 16,
+        "wrapLowerAtEnd": 8,
+        "wrapUpperAtEnd": 8,
+        "unwrapped": 8,
+        "signedUnwrapped": 8
+      },
+      "checks": {
+        "mismatchNotNearZero": 0,
+        "maxComponentError": 6.134388111889292e-15,
+        "maxVectorDistance": 4.054253102358629e-8,
+        "seamPairs": 1824,
+        "differentSeams": 1,
+        "trueSignZeroDifferences": 22,
+        "sourceZeroSavedNonzero": 2964,
+        "sourceNonzeroSavedZero": 131,
+        "bothNonzero": 1803
+      },
+      "seams": [
+        {
+          "file": "8cd79ff5",
+          "face": 994,
+          "code": 12000,
+          "sectors": 32,
+          "pairs": 1
+        }
+      ]
+    },
+    "net": {
+      "faces": 4478,
+      "vertices": 227608,
+      "counts": {
+        "radial": 69472,
+        "canonicalZero": 201695,
+        "fraction": 201701,
+        "exactCardinals": 186610,
+        "wrapLowerAtEnd": 206067,
+        "wrapUpperAtEnd": 200890,
+        "unwrapped": 199406,
+        "signedUnwrapped": 202435
+      },
+      "complete": {
+        "radial": 22,
+        "canonicalZero": 265,
+        "fraction": 268,
+        "exactCardinals": 68,
+        "wrapLowerAtEnd": 0,
+        "wrapUpperAtEnd": 0,
+        "unwrapped": 0,
+        "signedUnwrapped": 0
+      },
+      "checks": {
+        "mismatchNotNearZero": 0,
+        "maxComponentError": 7.517574955010105e-15,
+        "maxVectorDistance": 4.054253102358629e-8,
+        "seamPairs": 8956,
+        "differentSeams": 0,
+        "trueSignZeroDifferences": 26,
+        "sourceZeroSavedNonzero": 12742,
+        "sourceNonzeroSavedZero": 2546,
+        "bothNonzero": 11444
+      },
+      "seams": []
+    }
+  }
+}
