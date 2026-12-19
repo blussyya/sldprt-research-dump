@@ -1,0 +1,3418 @@
+{
+ "baseline": {
+  "net": {
+   "baselineCountMatches": 37,
+   "regular": 40
+  },
+  "original": {
+   "baselineCountMatches": 137,
+   "regular": 138
+  }
+ },
+ "certificates": [
+  {
+   "angle": "circularEnd0",
+   "count": 25,
+   "hasSolution": false,
+   "lower": 4.263256414560601e-14,
+   "lowerWitness": [
+    "1b6e96e8",
+    11000,
+    474,
+    6,
+    6.000000000000043
+   ],
+   "scope": "11000",
+   "step": "fixed15degrees",
+   "upperExclusive": -1.0,
+   "upperWitness": [
+    "686f3394",
+    11000,
+    822,
+    8,
+    6.0
+   ]
+  },
+  {
+   "angle": "circularEnd0",
+   "count": 25,
+   "hasSolution": true,
+   "lower": 4.263256414560601e-14,
+   "lowerWitness": [
+    "1b6e96e8",
+    11000,
+    474,
+    6,
+    6.000000000000043
+   ],
+   "scope": "11000",
+   "step": "storedChord",
+   "upperExclusive": 6.217248937900877e-14,
+   "upperWitness": [
+    "38aa303f",
+    11000,
+    3185,
+    7,
+    6.000000000000062
+   ]
+  },
+  {
+   "angle": "circularEnd1",
+   "count": 25,
+   "hasSolution": false,
+   "lower": 4.263256414560601e-14,
+   "lowerWitness": [
+    "1b6e96e8",
+    11000,
+    474,
+    6,
+    6.000000000000043
+   ],
+   "scope": "11000",
+   "step": "fixed15degrees",
+   "upperExclusive": -1.0,
+   "upperWitness": [
+    "686f3394",
+    11000,
+    822,
+    8,
+    6.0
+   ]
+  },
+  {
+   "angle": "circularEnd1",
+   "count": 25,
+   "hasSolution": true,
+   "lower": 4.263256414560601e-14,
+   "lowerWitness": [
+    "1b6e96e8",
+    11000,
+    474,
+    6,
+    6.000000000000043
+   ],
+   "scope": "11000",
+   "step": "storedChord",
+   "upperExclusive": 6.217248937900877e-14,
+   "upperWitness": [
+    "38aa303f",
+    11000,
+    3185,
+    7,
+    6.000000000000062
+   ]
+  },
+  {
+   "angle": "earlierAcos",
+   "count": 25,
+   "hasSolution": false,
+   "lower": 1.509903313490213e-14,
+   "lowerWitness": [
+    "a56debbf",
+    11000,
+    829,
+    6,
+    6.000000000000015
+   ],
+   "scope": "11000",
+   "step": "fixed15degrees",
+   "upperExclusive": -1.0,
+   "upperWitness": [
+    "686f3394",
+    11000,
+    822,
+    8,
+    6.0
+   ]
+  },
+  {
+   "angle": "earlierAcos",
+   "count": 25,
+   "hasSolution": true,
+   "lower": 1.509903313490213e-14,
+   "lowerWitness": [
+    "a56debbf",
+    11000,
+    829,
+    6,
+    6.000000000000015
+   ],
+   "scope": "11000",
+   "step": "storedChord",
+   "upperExclusive": 6.217248937900877e-14,
+   "upperWitness": [
+    "38aa303f",
+    11000,
+    3185,
+    7,
+    6.000000000000062
+   ]
+  },
+  {
+   "angle": "earlierAtan2",
+   "count": 25,
+   "hasSolution": false,
+   "lower": 1.509903313490213e-14,
+   "lowerWitness": [
+    "a56debbf",
+    11000,
+    829,
+    6,
+    6.000000000000015
+   ],
+   "scope": "11000",
+   "step": "fixed15degrees",
+   "upperExclusive": -1.0,
+   "upperWitness": [
+    "686f3394",
+    11000,
+    822,
+    8,
+    6.0
+   ]
+  },
+  {
+   "angle": "earlierAtan2",
+   "count": 25,
+   "hasSolution": true,
+   "lower": 1.509903313490213e-14,
+   "lowerWitness": [
+    "a56debbf",
+    11000,
+    829,
+    6,
+    6.000000000000015
+   ],
+   "scope": "11000",
+   "step": "storedChord",
+   "upperExclusive": 6.217248937900877e-14,
+   "upperWitness": [
+    "38aa303f",
+    11000,
+    3185,
+    7,
+    6.000000000000062
+   ]
+  },
+  {
+   "angle": "eitherEndMaximum",
+   "count": 25,
+   "hasSolution": false,
+   "lower": 4.263256414560601e-14,
+   "lowerWitness": [
+    "1b6e96e8",
+    11000,
+    474,
+    6,
+    6.000000000000043
+   ],
+   "scope": "11000",
+   "step": "fixed15degrees",
+   "upperExclusive": -1.0,
+   "upperWitness": [
+    "686f3394",
+    11000,
+    822,
+    8,
+    6.0
+   ]
+  },
+  {
+   "angle": "eitherEndMaximum",
+   "count": 25,
+   "hasSolution": true,
+   "lower": 4.263256414560601e-14,
+   "lowerWitness": [
+    "1b6e96e8",
+    11000,
+    474,
+    6,
+    6.000000000000043
+   ],
+   "scope": "11000",
+   "step": "storedChord",
+   "upperExclusive": 6.217248937900877e-14,
+   "upperWitness": [
+    "38aa303f",
+    11000,
+    3185,
+    7,
+    6.000000000000062
+   ]
+  },
+  {
+   "angle": "eitherEndMinimum",
+   "count": 25,
+   "hasSolution": false,
+   "lower": 4.263256414560601e-14,
+   "lowerWitness": [
+    "1b6e96e8",
+    11000,
+    474,
+    6,
+    6.000000000000043
+   ],
+   "scope": "11000",
+   "step": "fixed15degrees",
+   "upperExclusive": -1.0,
+   "upperWitness": [
+    "686f3394",
+    11000,
+    822,
+    8,
+    6.0
+   ]
+  },
+  {
+   "angle": "eitherEndMinimum",
+   "count": 25,
+   "hasSolution": true,
+   "lower": 4.263256414560601e-14,
+   "lowerWitness": [
+    "1b6e96e8",
+    11000,
+    474,
+    6,
+    6.000000000000043
+   ],
+   "scope": "11000",
+   "step": "storedChord",
+   "upperExclusive": 6.217248937900877e-14,
+   "upperWitness": [
+    "38aa303f",
+    11000,
+    3185,
+    7,
+    6.000000000000062
+   ]
+  },
+  {
+   "angle": "nativeFrameDifference",
+   "count": 25,
+   "hasSolution": false,
+   "lower": 1.4210854715202004e-14,
+   "lowerWitness": [
+    "a56debbf",
+    11000,
+    829,
+    6,
+    6.000000000000014
+   ],
+   "scope": "11000",
+   "step": "fixed15degrees",
+   "upperExclusive": -1.0,
+   "upperWitness": [
+    "686f3394",
+    11000,
+    822,
+    8,
+    6.0
+   ]
+  },
+  {
+   "angle": "nativeFrameDifference",
+   "count": 25,
+   "hasSolution": true,
+   "lower": 1.4210854715202004e-14,
+   "lowerWitness": [
+    "a56debbf",
+    11000,
+    829,
+    6,
+    6.000000000000014
+   ],
+   "scope": "11000",
+   "step": "storedChord",
+   "upperExclusive": 6.128431095930864e-14,
+   "upperWitness": [
+    "38aa303f",
+    11000,
+    3185,
+    7,
+    6.000000000000061
+   ]
+  },
+  {
+   "angle": "circularEnd0",
+   "count": 14,
+   "hasSolution": true,
+   "lower": 0,
+   "lowerWitness": [
+    "28398415",
+    12000,
+    448,
+    6,
+    6.0
+   ],
+   "scope": "12000",
+   "step": "fixed15degrees",
+   "upperExclusive": 0.9999999999999964,
+   "upperWitness": [
+    "fb449daa",
+    12000,
+    469,
+    6,
+    5.9999999999999964
+   ]
+  },
+  {
+   "angle": "circularEnd0",
+   "count": 14,
+   "hasSolution": true,
+   "lower": 0,
+   "lowerWitness": [
+    "28398415",
+    12000,
+    448,
+    6,
+    6.0
+   ],
+   "scope": "12000",
+   "step": "storedChord",
+   "upperExclusive": 0.9999999999999964,
+   "upperWitness": [
+    "fb449daa",
+    12000,
+    469,
+    6,
+    5.9999999999999964
+   ]
+  },
+  {
+   "angle": "circularEnd1",
+   "count": 14,
+   "hasSolution": true,
+   "lower": 0,
+   "lowerWitness": [
+    "28398415",
+    12000,
+    448,
+    6,
+    6.0
+   ],
+   "scope": "12000",
+   "step": "fixed15degrees",
+   "upperExclusive": 0.9999999999999964,
+   "upperWitness": [
+    "fb449daa",
+    12000,
+    469,
+    6,
+    5.9999999999999964
+   ]
+  },
+  {
+   "angle": "circularEnd1",
+   "count": 14,
+   "hasSolution": true,
+   "lower": 0,
+   "lowerWitness": [
+    "28398415",
+    12000,
+    448,
+    6,
+    6.0
+   ],
+   "scope": "12000",
+   "step": "storedChord",
+   "upperExclusive": 0.9999999999999964,
+   "upperWitness": [
+    "fb449daa",
+    12000,
+    469,
+    6,
+    5.9999999999999964
+   ]
+  },
+  {
+   "angle": "earlierAcos",
+   "count": 14,
+   "hasSolution": true,
+   "lower": 0,
+   "lowerWitness": [
+    "28398415",
+    12000,
+    448,
+    6,
+    6.0
+   ],
+   "scope": "12000",
+   "step": "fixed15degrees",
+   "upperExclusive": 1.0,
+   "upperWitness": [
+    "28398415",
+    12000,
+    448,
+    6,
+    6.0
+   ]
+  },
+  {
+   "angle": "earlierAcos",
+   "count": 14,
+   "hasSolution": true,
+   "lower": 0,
+   "lowerWitness": [
+    "28398415",
+    12000,
+    448,
+    6,
+    6.0
+   ],
+   "scope": "12000",
+   "step": "storedChord",
+   "upperExclusive": 1.0,
+   "upperWitness": [
+    "28398415",
+    12000,
+    448,
+    6,
+    6.0
+   ]
+  },
+  {
+   "angle": "earlierAtan2",
+   "count": 14,
+   "hasSolution": true,
+   "lower": 0,
+   "lowerWitness": [
+    "28398415",
+    12000,
+    448,
+    6,
+    6.0
+   ],
+   "scope": "12000",
+   "step": "fixed15degrees",
+   "upperExclusive": 1.0,
+   "upperWitness": [
+    "28398415",
+    12000,
+    448,
+    6,
+    6.0
+   ]
+  },
+  {
+   "angle": "earlierAtan2",
+   "count": 14,
+   "hasSolution": true,
+   "lower": 0,
+   "lowerWitness": [
+    "28398415",
+    12000,
+    448,
+    6,
+    6.0
+   ],
+   "scope": "12000",
+   "step": "storedChord",
+   "upperExclusive": 1.0,
+   "upperWitness": [
+    "28398415",
+    12000,
+    448,
+    6,
+    6.0
+   ]
+  },
+  {
+   "angle": "eitherEndMaximum",
+   "count": 14,
+   "hasSolution": true,
+   "lower": 0,
+   "lowerWitness": [
+    "28398415",
+    12000,
+    448,
+    6,
+    6.0
+   ],
+   "scope": "12000",
+   "step": "fixed15degrees",
+   "upperExclusive": 0.9999999999999964,
+   "upperWitness": [
+    "fb449daa",
+    12000,
+    469,
+    6,
+    5.9999999999999964
+   ]
+  },
+  {
+   "angle": "eitherEndMaximum",
+   "count": 14,
+   "hasSolution": true,
+   "lower": 0,
+   "lowerWitness": [
+    "28398415",
+    12000,
+    448,
+    6,
+    6.0
+   ],
+   "scope": "12000",
+   "step": "storedChord",
+   "upperExclusive": 0.9999999999999964,
+   "upperWitness": [
+    "fb449daa",
+    12000,
+    469,
+    6,
+    5.9999999999999964
+   ]
+  },
+  {
+   "angle": "eitherEndMinimum",
+   "count": 14,
+   "hasSolution": true,
+   "lower": 0,
+   "lowerWitness": [
+    "28398415",
+    12000,
+    448,
+    6,
+    6.0
+   ],
+   "scope": "12000",
+   "step": "fixed15degrees",
+   "upperExclusive": 0.9999999999999964,
+   "upperWitness": [
+    "fb449daa",
+    12000,
+    469,
+    6,
+    5.9999999999999964
+   ]
+  },
+  {
+   "angle": "eitherEndMinimum",
+   "count": 14,
+   "hasSolution": true,
+   "lower": 0,
+   "lowerWitness": [
+    "28398415",
+    12000,
+    448,
+    6,
+    6.0
+   ],
+   "scope": "12000",
+   "step": "storedChord",
+   "upperExclusive": 0.9999999999999964,
+   "upperWitness": [
+    "fb449daa",
+    12000,
+    469,
+    6,
+    5.9999999999999964
+   ]
+  },
+  {
+   "angle": "nativeFrameDifference",
+   "count": 14,
+   "hasSolution": true,
+   "lower": 0,
+   "lowerWitness": [
+    "28398415",
+    12000,
+    448,
+    6,
+    6.0
+   ],
+   "scope": "12000",
+   "step": "fixed15degrees",
+   "upperExclusive": 1.0,
+   "upperWitness": [
+    "28398415",
+    12000,
+    448,
+    6,
+    6.0
+   ]
+  },
+  {
+   "angle": "nativeFrameDifference",
+   "count": 14,
+   "hasSolution": true,
+   "lower": 0,
+   "lowerWitness": [
+    "28398415",
+    12000,
+    448,
+    6,
+    6.0
+   ],
+   "scope": "12000",
+   "step": "storedChord",
+   "upperExclusive": 1.0,
+   "upperWitness": [
+    "28398415",
+    12000,
+    448,
+    6,
+    6.0
+   ]
+  },
+  {
+   "angle": "circularEnd0",
+   "count": 21,
+   "hasSolution": false,
+   "lower": 2.042810365310288e-14,
+   "lowerWitness": [
+    "14f9214b",
+    13000,
+    2454,
+    6,
+    6.00000000000002
+   ],
+   "scope": "13000",
+   "step": "fixed15degrees",
+   "upperExclusive": 0.0,
+   "upperWitness": [
+    "0c95c13a",
+    13000,
+    453,
+    7,
+    6.0
+   ]
+  },
+  {
+   "angle": "circularEnd0",
+   "count": 21,
+   "hasSolution": false,
+   "lower": 2.042810365310288e-14,
+   "lowerWitness": [
+    "14f9214b",
+    13000,
+    2454,
+    6,
+    6.00000000000002
+   ],
+   "scope": "13000",
+   "step": "storedChord",
+   "upperExclusive": 6.217248937900877e-15,
+   "upperWitness": [
+    "7e45bc30",
+    13000,
+    371,
+    3,
+    2.000000000000006
+   ]
+  },
+  {
+   "angle": "circularEnd1",
+   "count": 21,
+   "hasSolution": false,
+   "lower": 2.042810365310288e-14,
+   "lowerWitness": [
+    "14f9214b",
+    13000,
+    2454,
+    6,
+    6.00000000000002
+   ],
+   "scope": "13000",
+   "step": "fixed15degrees",
+   "upperExclusive": 0.0,
+   "upperWitness": [
+    "0c95c13a",
+    13000,
+    453,
+    7,
+    6.0
+   ]
+  },
+  {
+   "angle": "circularEnd1",
+   "count": 21,
+   "hasSolution": false,
+   "lower": 2.042810365310288e-14,
+   "lowerWitness": [
+    "14f9214b",
+    13000,
+    2454,
+    6,
+    6.00000000000002
+   ],
+   "scope": "13000",
+   "step": "storedChord",
+   "upperExclusive": 6.217248937900877e-15,
+   "upperWitness": [
+    "7e45bc30",
+    13000,
+    371,
+    3,
+    2.000000000000006
+   ]
+  },
+  {
+   "angle": "earlierAcos",
+   "count": 21,
+   "hasSolution": false,
+   "lower": 1.7763568394002505e-15,
+   "lowerWitness": [
+    "b2928e16",
+    13000,
+    432,
+    6,
+    6.000000000000002
+   ],
+   "scope": "13000",
+   "step": "fixed15degrees",
+   "upperExclusive": 0.0,
+   "upperWitness": [
+    "0c95c13a",
+    13000,
+    474,
+    7,
+    6.0
+   ]
+  },
+  {
+   "angle": "earlierAcos",
+   "count": 21,
+   "hasSolution": true,
+   "lower": 1.7763568394002505e-15,
+   "lowerWitness": [
+    "b2928e16",
+    13000,
+    432,
+    6,
+    6.000000000000002
+   ],
+   "scope": "13000",
+   "step": "storedChord",
+   "upperExclusive": 3.9968028886505635e-15,
+   "upperWitness": [
+    "7e45bc30",
+    13000,
+    371,
+    3,
+    2.000000000000004
+   ]
+  },
+  {
+   "angle": "earlierAtan2",
+   "count": 21,
+   "hasSolution": false,
+   "lower": 1.7763568394002505e-15,
+   "lowerWitness": [
+    "b2928e16",
+    13000,
+    432,
+    6,
+    6.000000000000002
+   ],
+   "scope": "13000",
+   "step": "fixed15degrees",
+   "upperExclusive": 0.0,
+   "upperWitness": [
+    "0c95c13a",
+    13000,
+    474,
+    7,
+    6.0
+   ]
+  },
+  {
+   "angle": "earlierAtan2",
+   "count": 21,
+   "hasSolution": true,
+   "lower": 1.7763568394002505e-15,
+   "lowerWitness": [
+    "b2928e16",
+    13000,
+    432,
+    6,
+    6.000000000000002
+   ],
+   "scope": "13000",
+   "step": "storedChord",
+   "upperExclusive": 4.884981308350689e-15,
+   "upperWitness": [
+    "7e45bc30",
+    13000,
+    371,
+    3,
+    2.000000000000005
+   ]
+  },
+  {
+   "angle": "eitherEndMaximum",
+   "count": 21,
+   "hasSolution": false,
+   "lower": 2.042810365310288e-14,
+   "lowerWitness": [
+    "14f9214b",
+    13000,
+    2454,
+    6,
+    6.00000000000002
+   ],
+   "scope": "13000",
+   "step": "fixed15degrees",
+   "upperExclusive": 0.0,
+   "upperWitness": [
+    "0c95c13a",
+    13000,
+    453,
+    7,
+    6.0
+   ]
+  },
+  {
+   "angle": "eitherEndMaximum",
+   "count": 21,
+   "hasSolution": false,
+   "lower": 2.042810365310288e-14,
+   "lowerWitness": [
+    "14f9214b",
+    13000,
+    2454,
+    6,
+    6.00000000000002
+   ],
+   "scope": "13000",
+   "step": "storedChord",
+   "upperExclusive": 6.217248937900877e-15,
+   "upperWitness": [
+    "7e45bc30",
+    13000,
+    371,
+    3,
+    2.000000000000006
+   ]
+  },
+  {
+   "angle": "eitherEndMinimum",
+   "count": 21,
+   "hasSolution": false,
+   "lower": 2.042810365310288e-14,
+   "lowerWitness": [
+    "14f9214b",
+    13000,
+    2454,
+    6,
+    6.00000000000002
+   ],
+   "scope": "13000",
+   "step": "fixed15degrees",
+   "upperExclusive": 0.0,
+   "upperWitness": [
+    "0c95c13a",
+    13000,
+    453,
+    7,
+    6.0
+   ]
+  },
+  {
+   "angle": "eitherEndMinimum",
+   "count": 21,
+   "hasSolution": false,
+   "lower": 2.042810365310288e-14,
+   "lowerWitness": [
+    "14f9214b",
+    13000,
+    2454,
+    6,
+    6.00000000000002
+   ],
+   "scope": "13000",
+   "step": "storedChord",
+   "upperExclusive": 6.217248937900877e-15,
+   "upperWitness": [
+    "7e45bc30",
+    13000,
+    371,
+    3,
+    2.000000000000006
+   ]
+  },
+  {
+   "angle": "nativeFrameDifference",
+   "count": 21,
+   "hasSolution": false,
+   "lower": 1.7763568394002505e-15,
+   "lowerWitness": [
+    "573dad7a",
+    13000,
+    817,
+    6,
+    6.000000000000002
+   ],
+   "scope": "13000",
+   "step": "fixed15degrees",
+   "upperExclusive": 0.0,
+   "upperWitness": [
+    "0c95c13a",
+    13000,
+    453,
+    7,
+    6.0
+   ]
+  },
+  {
+   "angle": "nativeFrameDifference",
+   "count": 21,
+   "hasSolution": true,
+   "lower": 1.7763568394002505e-15,
+   "lowerWitness": [
+    "573dad7a",
+    13000,
+    817,
+    6,
+    6.000000000000002
+   ],
+   "scope": "13000",
+   "step": "storedChord",
+   "upperExclusive": 4.884981308350689e-15,
+   "upperWitness": [
+    "7e45bc30",
+    13000,
+    371,
+    3,
+    2.000000000000005
+   ]
+  },
+  {
+   "angle": "circularEnd0",
+   "count": 4,
+   "hasSolution": true,
+   "lower": 0,
+   "lowerWitness": [
+    "66d39285",
+    15000,
+    176,
+    6,
+    6.0
+   ],
+   "scope": "15000",
+   "step": "fixed15degrees",
+   "upperExclusive": 1.0,
+   "upperWitness": [
+    "66d39285",
+    15000,
+    176,
+    6,
+    6.0
+   ]
+  },
+  {
+   "angle": "circularEnd0",
+   "count": 4,
+   "hasSolution": true,
+   "lower": 0,
+   "lowerWitness": [
+    "66d39285",
+    15000,
+    176,
+    6,
+    6.0
+   ],
+   "scope": "15000",
+   "step": "storedChord",
+   "upperExclusive": 1.0,
+   "upperWitness": [
+    "66d39285",
+    15000,
+    176,
+    6,
+    6.0
+   ]
+  },
+  {
+   "angle": "circularEnd1",
+   "count": 4,
+   "hasSolution": true,
+   "lower": 0,
+   "lowerWitness": [
+    "66d39285",
+    15000,
+    176,
+    6,
+    6.0
+   ],
+   "scope": "15000",
+   "step": "fixed15degrees",
+   "upperExclusive": 1.0,
+   "upperWitness": [
+    "66d39285",
+    15000,
+    176,
+    6,
+    6.0
+   ]
+  },
+  {
+   "angle": "circularEnd1",
+   "count": 4,
+   "hasSolution": true,
+   "lower": 0,
+   "lowerWitness": [
+    "66d39285",
+    15000,
+    176,
+    6,
+    6.0
+   ],
+   "scope": "15000",
+   "step": "storedChord",
+   "upperExclusive": 1.0,
+   "upperWitness": [
+    "66d39285",
+    15000,
+    176,
+    6,
+    6.0
+   ]
+  },
+  {
+   "angle": "earlierAcos",
+   "count": 4,
+   "hasSolution": true,
+   "lower": 0,
+   "lowerWitness": [
+    "66d39285",
+    15000,
+    176,
+    6,
+    6.0
+   ],
+   "scope": "15000",
+   "step": "fixed15degrees",
+   "upperExclusive": 1.0,
+   "upperWitness": [
+    "66d39285",
+    15000,
+    176,
+    6,
+    6.0
+   ]
+  },
+  {
+   "angle": "earlierAcos",
+   "count": 4,
+   "hasSolution": true,
+   "lower": 0,
+   "lowerWitness": [
+    "66d39285",
+    15000,
+    176,
+    6,
+    6.0
+   ],
+   "scope": "15000",
+   "step": "storedChord",
+   "upperExclusive": 1.0,
+   "upperWitness": [
+    "66d39285",
+    15000,
+    176,
+    6,
+    6.0
+   ]
+  },
+  {
+   "angle": "earlierAtan2",
+   "count": 4,
+   "hasSolution": true,
+   "lower": 0,
+   "lowerWitness": [
+    "66d39285",
+    15000,
+    176,
+    6,
+    6.0
+   ],
+   "scope": "15000",
+   "step": "fixed15degrees",
+   "upperExclusive": 1.0,
+   "upperWitness": [
+    "66d39285",
+    15000,
+    176,
+    6,
+    6.0
+   ]
+  },
+  {
+   "angle": "earlierAtan2",
+   "count": 4,
+   "hasSolution": true,
+   "lower": 0,
+   "lowerWitness": [
+    "66d39285",
+    15000,
+    176,
+    6,
+    6.0
+   ],
+   "scope": "15000",
+   "step": "storedChord",
+   "upperExclusive": 1.0,
+   "upperWitness": [
+    "66d39285",
+    15000,
+    176,
+    6,
+    6.0
+   ]
+  },
+  {
+   "angle": "eitherEndMaximum",
+   "count": 4,
+   "hasSolution": true,
+   "lower": 0,
+   "lowerWitness": [
+    "66d39285",
+    15000,
+    176,
+    6,
+    6.0
+   ],
+   "scope": "15000",
+   "step": "fixed15degrees",
+   "upperExclusive": 1.0,
+   "upperWitness": [
+    "66d39285",
+    15000,
+    176,
+    6,
+    6.0
+   ]
+  },
+  {
+   "angle": "eitherEndMaximum",
+   "count": 4,
+   "hasSolution": true,
+   "lower": 0,
+   "lowerWitness": [
+    "66d39285",
+    15000,
+    176,
+    6,
+    6.0
+   ],
+   "scope": "15000",
+   "step": "storedChord",
+   "upperExclusive": 1.0,
+   "upperWitness": [
+    "66d39285",
+    15000,
+    176,
+    6,
+    6.0
+   ]
+  },
+  {
+   "angle": "eitherEndMinimum",
+   "count": 4,
+   "hasSolution": true,
+   "lower": 0,
+   "lowerWitness": [
+    "66d39285",
+    15000,
+    176,
+    6,
+    6.0
+   ],
+   "scope": "15000",
+   "step": "fixed15degrees",
+   "upperExclusive": 1.0,
+   "upperWitness": [
+    "66d39285",
+    15000,
+    176,
+    6,
+    6.0
+   ]
+  },
+  {
+   "angle": "eitherEndMinimum",
+   "count": 4,
+   "hasSolution": true,
+   "lower": 0,
+   "lowerWitness": [
+    "66d39285",
+    15000,
+    176,
+    6,
+    6.0
+   ],
+   "scope": "15000",
+   "step": "storedChord",
+   "upperExclusive": 1.0,
+   "upperWitness": [
+    "66d39285",
+    15000,
+    176,
+    6,
+    6.0
+   ]
+  },
+  {
+   "angle": "nativeFrameDifference",
+   "count": 4,
+   "hasSolution": true,
+   "lower": 0,
+   "lowerWitness": [
+    "66d39285",
+    15000,
+    176,
+    6,
+    6.0
+   ],
+   "scope": "15000",
+   "step": "fixed15degrees",
+   "upperExclusive": 1.0,
+   "upperWitness": [
+    "66d39285",
+    15000,
+    176,
+    6,
+    6.0
+   ]
+  },
+  {
+   "angle": "nativeFrameDifference",
+   "count": 4,
+   "hasSolution": true,
+   "lower": 0,
+   "lowerWitness": [
+    "66d39285",
+    15000,
+    176,
+    6,
+    6.0
+   ],
+   "scope": "15000",
+   "step": "storedChord",
+   "upperExclusive": 1.0,
+   "upperWitness": [
+    "66d39285",
+    15000,
+    176,
+    6,
+    6.0
+   ]
+  },
+  {
+   "angle": "circularEnd0",
+   "count": 3,
+   "hasSolution": false,
+   "lower": 0,
+   "lowerWitness": [
+    "41b71219",
+    16000,
+    2537,
+    6,
+    6.0
+   ],
+   "scope": "16000",
+   "step": "fixed15degrees",
+   "upperExclusive": -2.7537975883827865,
+   "upperWitness": [
+    "1759e569",
+    16000,
+    1103,
+    8,
+    4.2462024116172135
+   ]
+  },
+  {
+   "angle": "circularEnd0",
+   "count": 3,
+   "hasSolution": true,
+   "lower": 0,
+   "lowerWitness": [
+    "41b71219",
+    16000,
+    2537,
+    6,
+    6.0
+   ],
+   "scope": "16000",
+   "step": "storedChord",
+   "upperExclusive": 1.7763568394002505e-14,
+   "upperWitness": [
+    "41b71219",
+    16000,
+    2558,
+    7,
+    6.000000000000018
+   ]
+  },
+  {
+   "angle": "circularEnd1",
+   "count": 3,
+   "hasSolution": false,
+   "lower": 0,
+   "lowerWitness": [
+    "41b71219",
+    16000,
+    2537,
+    6,
+    6.0
+   ],
+   "scope": "16000",
+   "step": "fixed15degrees",
+   "upperExclusive": -2.7537975883827865,
+   "upperWitness": [
+    "1759e569",
+    16000,
+    1103,
+    8,
+    4.2462024116172135
+   ]
+  },
+  {
+   "angle": "circularEnd1",
+   "count": 3,
+   "hasSolution": true,
+   "lower": 0,
+   "lowerWitness": [
+    "41b71219",
+    16000,
+    2537,
+    6,
+    6.0
+   ],
+   "scope": "16000",
+   "step": "storedChord",
+   "upperExclusive": 1.7763568394002505e-14,
+   "upperWitness": [
+    "41b71219",
+    16000,
+    2558,
+    7,
+    6.000000000000018
+   ]
+  },
+  {
+   "angle": "earlierAcos",
+   "count": 3,
+   "hasSolution": false,
+   "lower": 0,
+   "lowerWitness": [
+    "41b71219",
+    16000,
+    2537,
+    6,
+    6.0
+   ],
+   "scope": "16000",
+   "step": "fixed15degrees",
+   "upperExclusive": -2.7537975883827857,
+   "upperWitness": [
+    "1759e569",
+    16000,
+    1103,
+    8,
+    4.246202411617214
+   ]
+  },
+  {
+   "angle": "earlierAcos",
+   "count": 3,
+   "hasSolution": false,
+   "lower": 0,
+   "lowerWitness": [
+    "41b71219",
+    16000,
+    2537,
+    6,
+    6.0
+   ],
+   "scope": "16000",
+   "step": "storedChord",
+   "upperExclusive": 0.0,
+   "upperWitness": [
+    "41b71219",
+    16000,
+    2558,
+    7,
+    6.0
+   ]
+  },
+  {
+   "angle": "earlierAtan2",
+   "count": 3,
+   "hasSolution": false,
+   "lower": 0,
+   "lowerWitness": [
+    "41b71219",
+    16000,
+    2537,
+    6,
+    6.0
+   ],
+   "scope": "16000",
+   "step": "fixed15degrees",
+   "upperExclusive": -2.7537975883827857,
+   "upperWitness": [
+    "1759e569",
+    16000,
+    1103,
+    8,
+    4.246202411617214
+   ]
+  },
+  {
+   "angle": "earlierAtan2",
+   "count": 3,
+   "hasSolution": false,
+   "lower": 0,
+   "lowerWitness": [
+    "41b71219",
+    16000,
+    2537,
+    6,
+    6.0
+   ],
+   "scope": "16000",
+   "step": "storedChord",
+   "upperExclusive": 0.0,
+   "upperWitness": [
+    "41b71219",
+    16000,
+    2558,
+    7,
+    6.0
+   ]
+  },
+  {
+   "angle": "eitherEndMaximum",
+   "count": 3,
+   "hasSolution": false,
+   "lower": 0,
+   "lowerWitness": [
+    "41b71219",
+    16000,
+    2537,
+    6,
+    6.0
+   ],
+   "scope": "16000",
+   "step": "fixed15degrees",
+   "upperExclusive": -2.7537975883827865,
+   "upperWitness": [
+    "1759e569",
+    16000,
+    1103,
+    8,
+    4.2462024116172135
+   ]
+  },
+  {
+   "angle": "eitherEndMaximum",
+   "count": 3,
+   "hasSolution": true,
+   "lower": 0,
+   "lowerWitness": [
+    "41b71219",
+    16000,
+    2537,
+    6,
+    6.0
+   ],
+   "scope": "16000",
+   "step": "storedChord",
+   "upperExclusive": 1.7763568394002505e-14,
+   "upperWitness": [
+    "41b71219",
+    16000,
+    2558,
+    7,
+    6.000000000000018
+   ]
+  },
+  {
+   "angle": "eitherEndMinimum",
+   "count": 3,
+   "hasSolution": false,
+   "lower": 0,
+   "lowerWitness": [
+    "41b71219",
+    16000,
+    2537,
+    6,
+    6.0
+   ],
+   "scope": "16000",
+   "step": "fixed15degrees",
+   "upperExclusive": -2.7537975883827865,
+   "upperWitness": [
+    "1759e569",
+    16000,
+    1103,
+    8,
+    4.2462024116172135
+   ]
+  },
+  {
+   "angle": "eitherEndMinimum",
+   "count": 3,
+   "hasSolution": true,
+   "lower": 0,
+   "lowerWitness": [
+    "41b71219",
+    16000,
+    2537,
+    6,
+    6.0
+   ],
+   "scope": "16000",
+   "step": "storedChord",
+   "upperExclusive": 1.7763568394002505e-14,
+   "upperWitness": [
+    "41b71219",
+    16000,
+    2558,
+    7,
+    6.000000000000018
+   ]
+  },
+  {
+   "angle": "nativeFrameDifference",
+   "count": 3,
+   "hasSolution": false,
+   "lower": 0,
+   "lowerWitness": [
+    "41b71219",
+    16000,
+    2537,
+    6,
+    6.0
+   ],
+   "scope": "16000",
+   "step": "fixed15degrees",
+   "upperExclusive": -2.7537975883827857,
+   "upperWitness": [
+    "1759e569",
+    16000,
+    1103,
+    8,
+    4.246202411617214
+   ]
+  },
+  {
+   "angle": "nativeFrameDifference",
+   "count": 3,
+   "hasSolution": false,
+   "lower": 0,
+   "lowerWitness": [
+    "41b71219",
+    16000,
+    2537,
+    6,
+    6.0
+   ],
+   "scope": "16000",
+   "step": "storedChord",
+   "upperExclusive": 0.0,
+   "upperWitness": [
+    "41b71219",
+    16000,
+    2558,
+    7,
+    6.0
+   ]
+  },
+  {
+   "angle": "circularEnd0",
+   "count": 2,
+   "hasSolution": true,
+   "lower": 0,
+   "lowerWitness": [
+    "450d3e09",
+    17000,
+    856,
+    6,
+    6.0
+   ],
+   "scope": "17000",
+   "step": "fixed15degrees",
+   "upperExclusive": 1.0,
+   "upperWitness": [
+    "450d3e09",
+    17000,
+    856,
+    6,
+    6.0
+   ]
+  },
+  {
+   "angle": "circularEnd0",
+   "count": 2,
+   "hasSolution": true,
+   "lower": 0,
+   "lowerWitness": [
+    "450d3e09",
+    17000,
+    856,
+    6,
+    6.0
+   ],
+   "scope": "17000",
+   "step": "storedChord",
+   "upperExclusive": 1.0,
+   "upperWitness": [
+    "450d3e09",
+    17000,
+    856,
+    6,
+    6.0
+   ]
+  },
+  {
+   "angle": "circularEnd1",
+   "count": 2,
+   "hasSolution": true,
+   "lower": 0,
+   "lowerWitness": [
+    "450d3e09",
+    17000,
+    856,
+    6,
+    6.0
+   ],
+   "scope": "17000",
+   "step": "fixed15degrees",
+   "upperExclusive": 1.0,
+   "upperWitness": [
+    "450d3e09",
+    17000,
+    856,
+    6,
+    6.0
+   ]
+  },
+  {
+   "angle": "circularEnd1",
+   "count": 2,
+   "hasSolution": true,
+   "lower": 0,
+   "lowerWitness": [
+    "450d3e09",
+    17000,
+    856,
+    6,
+    6.0
+   ],
+   "scope": "17000",
+   "step": "storedChord",
+   "upperExclusive": 1.0,
+   "upperWitness": [
+    "450d3e09",
+    17000,
+    856,
+    6,
+    6.0
+   ]
+  },
+  {
+   "angle": "earlierAcos",
+   "count": 2,
+   "hasSolution": true,
+   "lower": 0,
+   "lowerWitness": [
+    "450d3e09",
+    17000,
+    856,
+    6,
+    6.0
+   ],
+   "scope": "17000",
+   "step": "fixed15degrees",
+   "upperExclusive": 1.0,
+   "upperWitness": [
+    "450d3e09",
+    17000,
+    856,
+    6,
+    6.0
+   ]
+  },
+  {
+   "angle": "earlierAcos",
+   "count": 2,
+   "hasSolution": true,
+   "lower": 0,
+   "lowerWitness": [
+    "450d3e09",
+    17000,
+    856,
+    6,
+    6.0
+   ],
+   "scope": "17000",
+   "step": "storedChord",
+   "upperExclusive": 1.0,
+   "upperWitness": [
+    "450d3e09",
+    17000,
+    856,
+    6,
+    6.0
+   ]
+  },
+  {
+   "angle": "earlierAtan2",
+   "count": 2,
+   "hasSolution": true,
+   "lower": 0,
+   "lowerWitness": [
+    "450d3e09",
+    17000,
+    856,
+    6,
+    6.0
+   ],
+   "scope": "17000",
+   "step": "fixed15degrees",
+   "upperExclusive": 1.0,
+   "upperWitness": [
+    "450d3e09",
+    17000,
+    856,
+    6,
+    6.0
+   ]
+  },
+  {
+   "angle": "earlierAtan2",
+   "count": 2,
+   "hasSolution": true,
+   "lower": 0,
+   "lowerWitness": [
+    "450d3e09",
+    17000,
+    856,
+    6,
+    6.0
+   ],
+   "scope": "17000",
+   "step": "storedChord",
+   "upperExclusive": 1.0,
+   "upperWitness": [
+    "450d3e09",
+    17000,
+    856,
+    6,
+    6.0
+   ]
+  },
+  {
+   "angle": "eitherEndMaximum",
+   "count": 2,
+   "hasSolution": true,
+   "lower": 0,
+   "lowerWitness": [
+    "450d3e09",
+    17000,
+    856,
+    6,
+    6.0
+   ],
+   "scope": "17000",
+   "step": "fixed15degrees",
+   "upperExclusive": 1.0,
+   "upperWitness": [
+    "450d3e09",
+    17000,
+    856,
+    6,
+    6.0
+   ]
+  },
+  {
+   "angle": "eitherEndMaximum",
+   "count": 2,
+   "hasSolution": true,
+   "lower": 0,
+   "lowerWitness": [
+    "450d3e09",
+    17000,
+    856,
+    6,
+    6.0
+   ],
+   "scope": "17000",
+   "step": "storedChord",
+   "upperExclusive": 1.0,
+   "upperWitness": [
+    "450d3e09",
+    17000,
+    856,
+    6,
+    6.0
+   ]
+  },
+  {
+   "angle": "eitherEndMinimum",
+   "count": 2,
+   "hasSolution": true,
+   "lower": 0,
+   "lowerWitness": [
+    "450d3e09",
+    17000,
+    856,
+    6,
+    6.0
+   ],
+   "scope": "17000",
+   "step": "fixed15degrees",
+   "upperExclusive": 1.0,
+   "upperWitness": [
+    "450d3e09",
+    17000,
+    856,
+    6,
+    6.0
+   ]
+  },
+  {
+   "angle": "eitherEndMinimum",
+   "count": 2,
+   "hasSolution": true,
+   "lower": 0,
+   "lowerWitness": [
+    "450d3e09",
+    17000,
+    856,
+    6,
+    6.0
+   ],
+   "scope": "17000",
+   "step": "storedChord",
+   "upperExclusive": 1.0,
+   "upperWitness": [
+    "450d3e09",
+    17000,
+    856,
+    6,
+    6.0
+   ]
+  },
+  {
+   "angle": "nativeFrameDifference",
+   "count": 2,
+   "hasSolution": true,
+   "lower": 0,
+   "lowerWitness": [
+    "450d3e09",
+    17000,
+    856,
+    6,
+    6.0
+   ],
+   "scope": "17000",
+   "step": "fixed15degrees",
+   "upperExclusive": 1.0,
+   "upperWitness": [
+    "450d3e09",
+    17000,
+    856,
+    6,
+    6.0
+   ]
+  },
+  {
+   "angle": "nativeFrameDifference",
+   "count": 2,
+   "hasSolution": true,
+   "lower": 0,
+   "lowerWitness": [
+    "450d3e09",
+    17000,
+    856,
+    6,
+    6.0
+   ],
+   "scope": "17000",
+   "step": "storedChord",
+   "upperExclusive": 1.0,
+   "upperWitness": [
+    "450d3e09",
+    17000,
+    856,
+    6,
+    6.0
+   ]
+  },
+  {
+   "angle": "circularEnd0",
+   "count": 109,
+   "hasSolution": true,
+   "lower": 3.552713678800501e-15,
+   "lowerWitness": [
+    "e8f16581",
+    18000,
+    349,
+    6,
+    6.0000000000000036
+   ],
+   "scope": "18000",
+   "step": "fixed15degrees",
+   "upperExclusive": 0.2008525002788888,
+   "upperWitness": [
+    "16f99cd7",
+    18000,
+    1531,
+    4,
+    3.200852500278889
+   ]
+  },
+  {
+   "angle": "circularEnd0",
+   "count": 109,
+   "hasSolution": true,
+   "lower": 3.552713678800501e-15,
+   "lowerWitness": [
+    "e8f16581",
+    18000,
+    349,
+    6,
+    6.0000000000000036
+   ],
+   "scope": "18000",
+   "step": "storedChord",
+   "upperExclusive": 0.2008525002788888,
+   "upperWitness": [
+    "16f99cd7",
+    18000,
+    1531,
+    4,
+    3.200852500278889
+   ]
+  },
+  {
+   "angle": "circularEnd1",
+   "count": 109,
+   "hasSolution": true,
+   "lower": 3.552713678800501e-15,
+   "lowerWitness": [
+    "16f99cd7",
+    18000,
+    1636,
+    6,
+    6.0000000000000036
+   ],
+   "scope": "18000",
+   "step": "fixed15degrees",
+   "upperExclusive": 0.2008525002788888,
+   "upperWitness": [
+    "16f99cd7",
+    18000,
+    1531,
+    4,
+    3.200852500278889
+   ]
+  },
+  {
+   "angle": "circularEnd1",
+   "count": 109,
+   "hasSolution": true,
+   "lower": 3.552713678800501e-15,
+   "lowerWitness": [
+    "16f99cd7",
+    18000,
+    1636,
+    6,
+    6.0000000000000036
+   ],
+   "scope": "18000",
+   "step": "storedChord",
+   "upperExclusive": 0.2008525002788888,
+   "upperWitness": [
+    "16f99cd7",
+    18000,
+    1531,
+    4,
+    3.200852500278889
+   ]
+  },
+  {
+   "angle": "earlierAcos",
+   "count": 109,
+   "hasSolution": true,
+   "lower": 4.440892098500626e-15,
+   "lowerWitness": [
+    "50af9019",
+    18000,
+    9456,
+    6,
+    6.000000000000004
+   ],
+   "scope": "18000",
+   "step": "fixed15degrees",
+   "upperExclusive": 0.20085250027888968,
+   "upperWitness": [
+    "16f99cd7",
+    18000,
+    1552,
+    4,
+    3.2008525002788897
+   ]
+  },
+  {
+   "angle": "earlierAcos",
+   "count": 109,
+   "hasSolution": true,
+   "lower": 4.440892098500626e-15,
+   "lowerWitness": [
+    "50af9019",
+    18000,
+    9456,
+    6,
+    6.000000000000004
+   ],
+   "scope": "18000",
+   "step": "storedChord",
+   "upperExclusive": 0.20085250027888968,
+   "upperWitness": [
+    "16f99cd7",
+    18000,
+    1552,
+    4,
+    3.2008525002788897
+   ]
+  },
+  {
+   "angle": "earlierAtan2",
+   "count": 109,
+   "hasSolution": true,
+   "lower": 4.440892098500626e-15,
+   "lowerWitness": [
+    "50af9019",
+    18000,
+    9456,
+    6,
+    6.000000000000004
+   ],
+   "scope": "18000",
+   "step": "fixed15degrees",
+   "upperExclusive": 0.20085250027888968,
+   "upperWitness": [
+    "16f99cd7",
+    18000,
+    1552,
+    4,
+    3.2008525002788897
+   ]
+  },
+  {
+   "angle": "earlierAtan2",
+   "count": 109,
+   "hasSolution": true,
+   "lower": 4.440892098500626e-15,
+   "lowerWitness": [
+    "50af9019",
+    18000,
+    9456,
+    6,
+    6.000000000000004
+   ],
+   "scope": "18000",
+   "step": "storedChord",
+   "upperExclusive": 0.20085250027888968,
+   "upperWitness": [
+    "16f99cd7",
+    18000,
+    1552,
+    4,
+    3.2008525002788897
+   ]
+  },
+  {
+   "angle": "eitherEndMaximum",
+   "count": 109,
+   "hasSolution": true,
+   "lower": 3.552713678800501e-15,
+   "lowerWitness": [
+    "16f99cd7",
+    18000,
+    1636,
+    6,
+    6.0000000000000036
+   ],
+   "scope": "18000",
+   "step": "fixed15degrees",
+   "upperExclusive": 0.2008525002788888,
+   "upperWitness": [
+    "16f99cd7",
+    18000,
+    1531,
+    4,
+    3.200852500278889
+   ]
+  },
+  {
+   "angle": "eitherEndMaximum",
+   "count": 109,
+   "hasSolution": true,
+   "lower": 3.552713678800501e-15,
+   "lowerWitness": [
+    "16f99cd7",
+    18000,
+    1636,
+    6,
+    6.0000000000000036
+   ],
+   "scope": "18000",
+   "step": "storedChord",
+   "upperExclusive": 0.2008525002788888,
+   "upperWitness": [
+    "16f99cd7",
+    18000,
+    1531,
+    4,
+    3.200852500278889
+   ]
+  },
+  {
+   "angle": "eitherEndMinimum",
+   "count": 109,
+   "hasSolution": true,
+   "lower": 3.552713678800501e-15,
+   "lowerWitness": [
+    "e8f16581",
+    18000,
+    349,
+    6,
+    6.0000000000000036
+   ],
+   "scope": "18000",
+   "step": "fixed15degrees",
+   "upperExclusive": 0.2008525002788888,
+   "upperWitness": [
+    "16f99cd7",
+    18000,
+    1531,
+    4,
+    3.200852500278889
+   ]
+  },
+  {
+   "angle": "eitherEndMinimum",
+   "count": 109,
+   "hasSolution": true,
+   "lower": 3.552713678800501e-15,
+   "lowerWitness": [
+    "e8f16581",
+    18000,
+    349,
+    6,
+    6.0000000000000036
+   ],
+   "scope": "18000",
+   "step": "storedChord",
+   "upperExclusive": 0.2008525002788888,
+   "upperWitness": [
+    "16f99cd7",
+    18000,
+    1531,
+    4,
+    3.200852500278889
+   ]
+  },
+  {
+   "angle": "nativeFrameDifference",
+   "count": 109,
+   "hasSolution": true,
+   "lower": 3.552713678800501e-15,
+   "lowerWitness": [
+    "50af9019",
+    18000,
+    9456,
+    6,
+    6.0000000000000036
+   ],
+   "scope": "18000",
+   "step": "fixed15degrees",
+   "upperExclusive": 0.20085250027888923,
+   "upperWitness": [
+    "16f99cd7",
+    18000,
+    1552,
+    4,
+    3.2008525002788892
+   ]
+  },
+  {
+   "angle": "nativeFrameDifference",
+   "count": 109,
+   "hasSolution": true,
+   "lower": 3.552713678800501e-15,
+   "lowerWitness": [
+    "50af9019",
+    18000,
+    9456,
+    6,
+    6.0000000000000036
+   ],
+   "scope": "18000",
+   "step": "storedChord",
+   "upperExclusive": 0.20085250027888923,
+   "upperWitness": [
+    "16f99cd7",
+    18000,
+    1552,
+    4,
+    3.2008525002788892
+   ]
+  },
+  {
+   "angle": "circularEnd0",
+   "count": 178,
+   "hasSolution": false,
+   "lower": 4.263256414560601e-14,
+   "lowerWitness": [
+    "1b6e96e8",
+    11000,
+    474,
+    6,
+    6.000000000000043
+   ],
+   "scope": "all",
+   "step": "fixed15degrees",
+   "upperExclusive": -2.7537975883827865,
+   "upperWitness": [
+    "1759e569",
+    16000,
+    1103,
+    8,
+    4.2462024116172135
+   ]
+  },
+  {
+   "angle": "circularEnd0",
+   "count": 178,
+   "hasSolution": false,
+   "lower": 4.263256414560601e-14,
+   "lowerWitness": [
+    "1b6e96e8",
+    11000,
+    474,
+    6,
+    6.000000000000043
+   ],
+   "scope": "all",
+   "step": "storedChord",
+   "upperExclusive": 6.217248937900877e-15,
+   "upperWitness": [
+    "7e45bc30",
+    13000,
+    371,
+    3,
+    2.000000000000006
+   ]
+  },
+  {
+   "angle": "circularEnd1",
+   "count": 178,
+   "hasSolution": false,
+   "lower": 4.263256414560601e-14,
+   "lowerWitness": [
+    "1b6e96e8",
+    11000,
+    474,
+    6,
+    6.000000000000043
+   ],
+   "scope": "all",
+   "step": "fixed15degrees",
+   "upperExclusive": -2.7537975883827865,
+   "upperWitness": [
+    "1759e569",
+    16000,
+    1103,
+    8,
+    4.2462024116172135
+   ]
+  },
+  {
+   "angle": "circularEnd1",
+   "count": 178,
+   "hasSolution": false,
+   "lower": 4.263256414560601e-14,
+   "lowerWitness": [
+    "1b6e96e8",
+    11000,
+    474,
+    6,
+    6.000000000000043
+   ],
+   "scope": "all",
+   "step": "storedChord",
+   "upperExclusive": 6.217248937900877e-15,
+   "upperWitness": [
+    "7e45bc30",
+    13000,
+    371,
+    3,
+    2.000000000000006
+   ]
+  },
+  {
+   "angle": "earlierAcos",
+   "count": 178,
+   "hasSolution": false,
+   "lower": 1.509903313490213e-14,
+   "lowerWitness": [
+    "a56debbf",
+    11000,
+    829,
+    6,
+    6.000000000000015
+   ],
+   "scope": "all",
+   "step": "fixed15degrees",
+   "upperExclusive": -2.7537975883827857,
+   "upperWitness": [
+    "1759e569",
+    16000,
+    1103,
+    8,
+    4.246202411617214
+   ]
+  },
+  {
+   "angle": "earlierAcos",
+   "count": 178,
+   "hasSolution": false,
+   "lower": 1.509903313490213e-14,
+   "lowerWitness": [
+    "a56debbf",
+    11000,
+    829,
+    6,
+    6.000000000000015
+   ],
+   "scope": "all",
+   "step": "storedChord",
+   "upperExclusive": 0.0,
+   "upperWitness": [
+    "41b71219",
+    16000,
+    2558,
+    7,
+    6.0
+   ]
+  },
+  {
+   "angle": "earlierAtan2",
+   "count": 178,
+   "hasSolution": false,
+   "lower": 1.509903313490213e-14,
+   "lowerWitness": [
+    "a56debbf",
+    11000,
+    829,
+    6,
+    6.000000000000015
+   ],
+   "scope": "all",
+   "step": "fixed15degrees",
+   "upperExclusive": -2.7537975883827857,
+   "upperWitness": [
+    "1759e569",
+    16000,
+    1103,
+    8,
+    4.246202411617214
+   ]
+  },
+  {
+   "angle": "earlierAtan2",
+   "count": 178,
+   "hasSolution": false,
+   "lower": 1.509903313490213e-14,
+   "lowerWitness": [
+    "a56debbf",
+    11000,
+    829,
+    6,
+    6.000000000000015
+   ],
+   "scope": "all",
+   "step": "storedChord",
+   "upperExclusive": 0.0,
+   "upperWitness": [
+    "41b71219",
+    16000,
+    2558,
+    7,
+    6.0
+   ]
+  },
+  {
+   "angle": "eitherEndMaximum",
+   "count": 178,
+   "hasSolution": false,
+   "lower": 4.263256414560601e-14,
+   "lowerWitness": [
+    "1b6e96e8",
+    11000,
+    474,
+    6,
+    6.000000000000043
+   ],
+   "scope": "all",
+   "step": "fixed15degrees",
+   "upperExclusive": -2.7537975883827865,
+   "upperWitness": [
+    "1759e569",
+    16000,
+    1103,
+    8,
+    4.2462024116172135
+   ]
+  },
+  {
+   "angle": "eitherEndMaximum",
+   "count": 178,
+   "hasSolution": false,
+   "lower": 4.263256414560601e-14,
+   "lowerWitness": [
+    "1b6e96e8",
+    11000,
+    474,
+    6,
+    6.000000000000043
+   ],
+   "scope": "all",
+   "step": "storedChord",
+   "upperExclusive": 6.217248937900877e-15,
+   "upperWitness": [
+    "7e45bc30",
+    13000,
+    371,
+    3,
+    2.000000000000006
+   ]
+  },
+  {
+   "angle": "eitherEndMinimum",
+   "count": 178,
+   "hasSolution": false,
+   "lower": 4.263256414560601e-14,
+   "lowerWitness": [
+    "1b6e96e8",
+    11000,
+    474,
+    6,
+    6.000000000000043
+   ],
+   "scope": "all",
+   "step": "fixed15degrees",
+   "upperExclusive": -2.7537975883827865,
+   "upperWitness": [
+    "1759e569",
+    16000,
+    1103,
+    8,
+    4.2462024116172135
+   ]
+  },
+  {
+   "angle": "eitherEndMinimum",
+   "count": 178,
+   "hasSolution": false,
+   "lower": 4.263256414560601e-14,
+   "lowerWitness": [
+    "1b6e96e8",
+    11000,
+    474,
+    6,
+    6.000000000000043
+   ],
+   "scope": "all",
+   "step": "storedChord",
+   "upperExclusive": 6.217248937900877e-15,
+   "upperWitness": [
+    "7e45bc30",
+    13000,
+    371,
+    3,
+    2.000000000000006
+   ]
+  },
+  {
+   "angle": "nativeFrameDifference",
+   "count": 178,
+   "hasSolution": false,
+   "lower": 1.4210854715202004e-14,
+   "lowerWitness": [
+    "a56debbf",
+    11000,
+    829,
+    6,
+    6.000000000000014
+   ],
+   "scope": "all",
+   "step": "fixed15degrees",
+   "upperExclusive": -2.7537975883827857,
+   "upperWitness": [
+    "1759e569",
+    16000,
+    1103,
+    8,
+    4.246202411617214
+   ]
+  },
+  {
+   "angle": "nativeFrameDifference",
+   "count": 178,
+   "hasSolution": false,
+   "lower": 1.4210854715202004e-14,
+   "lowerWitness": [
+    "a56debbf",
+    11000,
+    829,
+    6,
+    6.000000000000014
+   ],
+   "scope": "all",
+   "step": "storedChord",
+   "upperExclusive": 0.0,
+   "upperWitness": [
+    "41b71219",
+    16000,
+    2558,
+    7,
+    6.0
+   ]
+  },
+  {
+   "angle": "circularEnd0",
+   "count": 40,
+   "hasSolution": false,
+   "lower": 4.263256414560601e-14,
+   "lowerWitness": [
+    "1b6e96e8",
+    11000,
+    474,
+    6,
+    6.000000000000043
+   ],
+   "scope": "net",
+   "step": "fixed15degrees",
+   "upperExclusive": -1.0,
+   "upperWitness": [
+    "686f3394",
+    11000,
+    822,
+    8,
+    6.0
+   ]
+  },
+  {
+   "angle": "circularEnd0",
+   "count": 40,
+   "hasSolution": false,
+   "lower": 4.263256414560601e-14,
+   "lowerWitness": [
+    "1b6e96e8",
+    11000,
+    474,
+    6,
+    6.000000000000043
+   ],
+   "scope": "net",
+   "step": "storedChord",
+   "upperExclusive": 6.217248937900877e-15,
+   "upperWitness": [
+    "7e45bc30",
+    13000,
+    371,
+    3,
+    2.000000000000006
+   ]
+  },
+  {
+   "angle": "circularEnd1",
+   "count": 40,
+   "hasSolution": false,
+   "lower": 4.263256414560601e-14,
+   "lowerWitness": [
+    "1b6e96e8",
+    11000,
+    474,
+    6,
+    6.000000000000043
+   ],
+   "scope": "net",
+   "step": "fixed15degrees",
+   "upperExclusive": -1.0,
+   "upperWitness": [
+    "686f3394",
+    11000,
+    822,
+    8,
+    6.0
+   ]
+  },
+  {
+   "angle": "circularEnd1",
+   "count": 40,
+   "hasSolution": false,
+   "lower": 4.263256414560601e-14,
+   "lowerWitness": [
+    "1b6e96e8",
+    11000,
+    474,
+    6,
+    6.000000000000043
+   ],
+   "scope": "net",
+   "step": "storedChord",
+   "upperExclusive": 6.217248937900877e-15,
+   "upperWitness": [
+    "7e45bc30",
+    13000,
+    371,
+    3,
+    2.000000000000006
+   ]
+  },
+  {
+   "angle": "earlierAcos",
+   "count": 40,
+   "hasSolution": false,
+   "lower": 1.509903313490213e-14,
+   "lowerWitness": [
+    "a56debbf",
+    11000,
+    829,
+    6,
+    6.000000000000015
+   ],
+   "scope": "net",
+   "step": "fixed15degrees",
+   "upperExclusive": -1.0,
+   "upperWitness": [
+    "686f3394",
+    11000,
+    822,
+    8,
+    6.0
+   ]
+  },
+  {
+   "angle": "earlierAcos",
+   "count": 40,
+   "hasSolution": false,
+   "lower": 1.509903313490213e-14,
+   "lowerWitness": [
+    "a56debbf",
+    11000,
+    829,
+    6,
+    6.000000000000015
+   ],
+   "scope": "net",
+   "step": "storedChord",
+   "upperExclusive": 3.9968028886505635e-15,
+   "upperWitness": [
+    "7e45bc30",
+    13000,
+    371,
+    3,
+    2.000000000000004
+   ]
+  },
+  {
+   "angle": "earlierAtan2",
+   "count": 40,
+   "hasSolution": false,
+   "lower": 1.509903313490213e-14,
+   "lowerWitness": [
+    "a56debbf",
+    11000,
+    829,
+    6,
+    6.000000000000015
+   ],
+   "scope": "net",
+   "step": "fixed15degrees",
+   "upperExclusive": -1.0,
+   "upperWitness": [
+    "686f3394",
+    11000,
+    822,
+    8,
+    6.0
+   ]
+  },
+  {
+   "angle": "earlierAtan2",
+   "count": 40,
+   "hasSolution": false,
+   "lower": 1.509903313490213e-14,
+   "lowerWitness": [
+    "a56debbf",
+    11000,
+    829,
+    6,
+    6.000000000000015
+   ],
+   "scope": "net",
+   "step": "storedChord",
+   "upperExclusive": 4.884981308350689e-15,
+   "upperWitness": [
+    "7e45bc30",
+    13000,
+    371,
+    3,
+    2.000000000000005
+   ]
+  },
+  {
+   "angle": "eitherEndMaximum",
+   "count": 40,
+   "hasSolution": false,
+   "lower": 4.263256414560601e-14,
+   "lowerWitness": [
+    "1b6e96e8",
+    11000,
+    474,
+    6,
+    6.000000000000043
+   ],
+   "scope": "net",
+   "step": "fixed15degrees",
+   "upperExclusive": -1.0,
+   "upperWitness": [
+    "686f3394",
+    11000,
+    822,
+    8,
+    6.0
+   ]
+  },
+  {
+   "angle": "eitherEndMaximum",
+   "count": 40,
+   "hasSolution": false,
+   "lower": 4.263256414560601e-14,
+   "lowerWitness": [
+    "1b6e96e8",
+    11000,
+    474,
+    6,
+    6.000000000000043
+   ],
+   "scope": "net",
+   "step": "storedChord",
+   "upperExclusive": 6.217248937900877e-15,
+   "upperWitness": [
+    "7e45bc30",
+    13000,
+    371,
+    3,
+    2.000000000000006
+   ]
+  },
+  {
+   "angle": "eitherEndMinimum",
+   "count": 40,
+   "hasSolution": false,
+   "lower": 4.263256414560601e-14,
+   "lowerWitness": [
+    "1b6e96e8",
+    11000,
+    474,
+    6,
+    6.000000000000043
+   ],
+   "scope": "net",
+   "step": "fixed15degrees",
+   "upperExclusive": -1.0,
+   "upperWitness": [
+    "686f3394",
+    11000,
+    822,
+    8,
+    6.0
+   ]
+  },
+  {
+   "angle": "eitherEndMinimum",
+   "count": 40,
+   "hasSolution": false,
+   "lower": 4.263256414560601e-14,
+   "lowerWitness": [
+    "1b6e96e8",
+    11000,
+    474,
+    6,
+    6.000000000000043
+   ],
+   "scope": "net",
+   "step": "storedChord",
+   "upperExclusive": 6.217248937900877e-15,
+   "upperWitness": [
+    "7e45bc30",
+    13000,
+    371,
+    3,
+    2.000000000000006
+   ]
+  },
+  {
+   "angle": "nativeFrameDifference",
+   "count": 40,
+   "hasSolution": false,
+   "lower": 1.4210854715202004e-14,
+   "lowerWitness": [
+    "a56debbf",
+    11000,
+    829,
+    6,
+    6.000000000000014
+   ],
+   "scope": "net",
+   "step": "fixed15degrees",
+   "upperExclusive": -1.0,
+   "upperWitness": [
+    "686f3394",
+    11000,
+    822,
+    8,
+    6.0
+   ]
+  },
+  {
+   "angle": "nativeFrameDifference",
+   "count": 40,
+   "hasSolution": false,
+   "lower": 1.4210854715202004e-14,
+   "lowerWitness": [
+    "a56debbf",
+    11000,
+    829,
+    6,
+    6.000000000000014
+   ],
+   "scope": "net",
+   "step": "storedChord",
+   "upperExclusive": 4.884981308350689e-15,
+   "upperWitness": [
+    "7e45bc30",
+    13000,
+    371,
+    3,
+    2.000000000000005
+   ]
+  },
+  {
+   "angle": "circularEnd0",
+   "count": 138,
+   "hasSolution": false,
+   "lower": 2.042810365310288e-14,
+   "lowerWitness": [
+    "14f9214b",
+    13000,
+    2454,
+    6,
+    6.00000000000002
+   ],
+   "scope": "original",
+   "step": "fixed15degrees",
+   "upperExclusive": -2.7537975883827865,
+   "upperWitness": [
+    "1759e569",
+    16000,
+    1103,
+    8,
+    4.2462024116172135
+   ]
+  },
+  {
+   "angle": "circularEnd0",
+   "count": 138,
+   "hasSolution": false,
+   "lower": 2.042810365310288e-14,
+   "lowerWitness": [
+    "14f9214b",
+    13000,
+    2454,
+    6,
+    6.00000000000002
+   ],
+   "scope": "original",
+   "step": "storedChord",
+   "upperExclusive": 1.7763568394002505e-14,
+   "upperWitness": [
+    "41b71219",
+    16000,
+    2558,
+    7,
+    6.000000000000018
+   ]
+  },
+  {
+   "angle": "circularEnd1",
+   "count": 138,
+   "hasSolution": false,
+   "lower": 2.042810365310288e-14,
+   "lowerWitness": [
+    "14f9214b",
+    13000,
+    2454,
+    6,
+    6.00000000000002
+   ],
+   "scope": "original",
+   "step": "fixed15degrees",
+   "upperExclusive": -2.7537975883827865,
+   "upperWitness": [
+    "1759e569",
+    16000,
+    1103,
+    8,
+    4.2462024116172135
+   ]
+  },
+  {
+   "angle": "circularEnd1",
+   "count": 138,
+   "hasSolution": false,
+   "lower": 2.042810365310288e-14,
+   "lowerWitness": [
+    "14f9214b",
+    13000,
+    2454,
+    6,
+    6.00000000000002
+   ],
+   "scope": "original",
+   "step": "storedChord",
+   "upperExclusive": 1.7763568394002505e-14,
+   "upperWitness": [
+    "41b71219",
+    16000,
+    2558,
+    7,
+    6.000000000000018
+   ]
+  },
+  {
+   "angle": "earlierAcos",
+   "count": 138,
+   "hasSolution": false,
+   "lower": 4.440892098500626e-15,
+   "lowerWitness": [
+    "50af9019",
+    18000,
+    9456,
+    6,
+    6.000000000000004
+   ],
+   "scope": "original",
+   "step": "fixed15degrees",
+   "upperExclusive": -2.7537975883827857,
+   "upperWitness": [
+    "1759e569",
+    16000,
+    1103,
+    8,
+    4.246202411617214
+   ]
+  },
+  {
+   "angle": "earlierAcos",
+   "count": 138,
+   "hasSolution": false,
+   "lower": 4.440892098500626e-15,
+   "lowerWitness": [
+    "50af9019",
+    18000,
+    9456,
+    6,
+    6.000000000000004
+   ],
+   "scope": "original",
+   "step": "storedChord",
+   "upperExclusive": 0.0,
+   "upperWitness": [
+    "41b71219",
+    16000,
+    2558,
+    7,
+    6.0
+   ]
+  },
+  {
+   "angle": "earlierAtan2",
+   "count": 138,
+   "hasSolution": false,
+   "lower": 4.440892098500626e-15,
+   "lowerWitness": [
+    "50af9019",
+    18000,
+    9456,
+    6,
+    6.000000000000004
+   ],
+   "scope": "original",
+   "step": "fixed15degrees",
+   "upperExclusive": -2.7537975883827857,
+   "upperWitness": [
+    "1759e569",
+    16000,
+    1103,
+    8,
+    4.246202411617214
+   ]
+  },
+  {
+   "angle": "earlierAtan2",
+   "count": 138,
+   "hasSolution": false,
+   "lower": 4.440892098500626e-15,
+   "lowerWitness": [
+    "50af9019",
+    18000,
+    9456,
+    6,
+    6.000000000000004
+   ],
+   "scope": "original",
+   "step": "storedChord",
+   "upperExclusive": 0.0,
+   "upperWitness": [
+    "41b71219",
+    16000,
+    2558,
+    7,
+    6.0
+   ]
+  },
+  {
+   "angle": "eitherEndMaximum",
+   "count": 138,
+   "hasSolution": false,
+   "lower": 2.042810365310288e-14,
+   "lowerWitness": [
+    "14f9214b",
+    13000,
+    2454,
+    6,
+    6.00000000000002
+   ],
+   "scope": "original",
+   "step": "fixed15degrees",
+   "upperExclusive": -2.7537975883827865,
+   "upperWitness": [
+    "1759e569",
+    16000,
+    1103,
+    8,
+    4.2462024116172135
+   ]
+  },
+  {
+   "angle": "eitherEndMaximum",
+   "count": 138,
+   "hasSolution": false,
+   "lower": 2.042810365310288e-14,
+   "lowerWitness": [
+    "14f9214b",
+    13000,
+    2454,
+    6,
+    6.00000000000002
+   ],
+   "scope": "original",
+   "step": "storedChord",
+   "upperExclusive": 1.7763568394002505e-14,
+   "upperWitness": [
+    "41b71219",
+    16000,
+    2558,
+    7,
+    6.000000000000018
+   ]
+  },
+  {
+   "angle": "eitherEndMinimum",
+   "count": 138,
+   "hasSolution": false,
+   "lower": 2.042810365310288e-14,
+   "lowerWitness": [
+    "14f9214b",
+    13000,
+    2454,
+    6,
+    6.00000000000002
+   ],
+   "scope": "original",
+   "step": "fixed15degrees",
+   "upperExclusive": -2.7537975883827865,
+   "upperWitness": [
+    "1759e569",
+    16000,
+    1103,
+    8,
+    4.2462024116172135
+   ]
+  },
+  {
+   "angle": "eitherEndMinimum",
+   "count": 138,
+   "hasSolution": false,
+   "lower": 2.042810365310288e-14,
+   "lowerWitness": [
+    "14f9214b",
+    13000,
+    2454,
+    6,
+    6.00000000000002
+   ],
+   "scope": "original",
+   "step": "storedChord",
+   "upperExclusive": 1.7763568394002505e-14,
+   "upperWitness": [
+    "41b71219",
+    16000,
+    2558,
+    7,
+    6.000000000000018
+   ]
+  },
+  {
+   "angle": "nativeFrameDifference",
+   "count": 138,
+   "hasSolution": false,
+   "lower": 3.552713678800501e-15,
+   "lowerWitness": [
+    "50af9019",
+    18000,
+    9456,
+    6,
+    6.0000000000000036
+   ],
+   "scope": "original",
+   "step": "fixed15degrees",
+   "upperExclusive": -2.7537975883827857,
+   "upperWitness": [
+    "1759e569",
+    16000,
+    1103,
+    8,
+    4.246202411617214
+   ]
+  },
+  {
+   "angle": "nativeFrameDifference",
+   "count": 138,
+   "hasSolution": false,
+   "lower": 3.552713678800501e-15,
+   "lowerWitness": [
+    "50af9019",
+    18000,
+    9456,
+    6,
+    6.0000000000000036
+   ],
+   "scope": "original",
+   "step": "storedChord",
+   "upperExclusive": 0.0,
+   "upperWitness": [
+    "41b71219",
+    16000,
+    2558,
+    7,
+    6.0
+   ]
+  }
+ ],
+ "pair": [
+  {
+   "code": 16000,
+   "diagonalMetres": 0.15079787796915448,
+   "expected": 6,
+   "face": 2537,
+   "file": "41b71219",
+   "mode": "reverse",
+   "parent": 94376,
+   "phaseCounts": {
+    "circularEnd0": 6,
+    "circularEnd1": 6,
+    "nativeFrame": 6
+   },
+   "radiusMetres": 0.003,
+   "storedChordRatios": {
+    "circularEnd0": 6.0,
+    "circularEnd1": 6.0,
+    "earlierAcos": 6.0,
+    "earlierAtan2": 6.0,
+    "eitherEndMaximum": 6.0,
+    "eitherEndMinimum": 6.0,
+    "nativeFrameDifference": 6.0
+   }
+  },
+  {
+   "code": 16000,
+   "diagonalMetres": 0.15079787796915448,
+   "expected": 7,
+   "face": 2558,
+   "file": "41b71219",
+   "mode": "reverse",
+   "parent": 94376,
+   "phaseCounts": {
+    "circularEnd0": 6,
+    "circularEnd1": 6,
+    "nativeFrame": 6
+   },
+   "radiusMetres": 0.003,
+   "storedChordRatios": {
+    "circularEnd0": 6.000000000000018,
+    "circularEnd1": 6.000000000000018,
+    "earlierAcos": 6.0,
+    "earlierAtan2": 6.0,
+    "eitherEndMaximum": 6.000000000000018,
+    "eitherEndMinimum": 6.000000000000018,
+    "nativeFrameDifference": 6.0
+   }
+  }
+ ],
+ "phases": [
+  [
+   [
+    "net",
+    "circularEnd0",
+    "fixed15degrees"
+   ],
+   {
+    "checked": 40,
+    "correct": 32
+   }
+  ],
+  [
+   [
+    "net",
+    "circularEnd0",
+    "storedChord"
+   ],
+   {
+    "checked": 40,
+    "correct": 36
+   }
+  ],
+  [
+   [
+    "net",
+    "circularEnd1",
+    "fixed15degrees"
+   ],
+   {
+    "checked": 40,
+    "correct": 32
+   }
+  ],
+  [
+   [
+    "net",
+    "circularEnd1",
+    "storedChord"
+   ],
+   {
+    "checked": 40,
+    "correct": 36
+   }
+  ],
+  [
+   [
+    "net",
+    "nativeFrame",
+    "fixed15degrees"
+   ],
+   {
+    "checked": 40,
+    "correct": 32
+   }
+  ],
+  [
+   [
+    "net",
+    "nativeFrame",
+    "storedChord"
+   ],
+   {
+    "checked": 40,
+    "correct": 37
+   }
+  ],
+  [
+   [
+    "original",
+    "circularEnd0",
+    "fixed15degrees"
+   ],
+   {
+    "checked": 138,
+    "correct": 136
+   }
+  ],
+  [
+   [
+    "original",
+    "circularEnd0",
+    "storedChord"
+   ],
+   {
+    "checked": 138,
+    "correct": 137
+   }
+  ],
+  [
+   [
+    "original",
+    "circularEnd1",
+    "fixed15degrees"
+   ],
+   {
+    "checked": 138,
+    "correct": 136
+   }
+  ],
+  [
+   [
+    "original",
+    "circularEnd1",
+    "storedChord"
+   ],
+   {
+    "checked": 138,
+    "correct": 137
+   }
+  ],
+  [
+   [
+    "original",
+    "nativeFrame",
+    "fixed15degrees"
+   ],
+   {
+    "checked": 138,
+    "correct": 136
+   }
+  ],
+  [
+   [
+    "original",
+    "nativeFrame",
+    "storedChord"
+   ],
+   {
+    "checked": 138,
+    "correct": 136
+   }
+  ]
+ ]
+}

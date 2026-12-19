@@ -8,6 +8,8 @@ const codec={inflateRaw:z.inflateRawSync,inflate:z.inflateSync};
 const json=x=>JSON.parse(fs.readFileSync(x));
 const exportCharts=process.argv.includes('--emit-strip-charts');
 const exportNativeFrame=process.argv.includes('--emit-native-cylinder-frame');
+const exportNativeEnds=process.argv.includes('--emit-native-end-intervals');
+if(exportNativeEnds&&!(exportCharts&&exportNativeFrame))throw Error('native end intervals require both chart flags');
 const C=json(children),E=json(groups),N=json(witness), W=new Map(),scope=new Map();
 const ck=(file,stream,at)=>[file,stream,at].join(':');
 const radi=new Map(json(radii).rows.map(r=>[ck(r.file,r.stream,r.parent),r.value]));
@@ -252,8 +254,15 @@ function predict(t,q,A,B){
   }
   return {sweep,family:ellipse?'ellipse':'circle',typesAtPredictedEnds:close,arcs:hits};
  });
+ // Keep the selected circle's interval separate from the earlier FIN sweep.
+ const nativeEnds=exportNativeEnds?arcs.map(a=>{
+  if(a.arcs?.length!==1)return null;
+  const e=B.model.edges.get(a.arcs[0].edge),I=interval(e,B.model.vertices);
+  if(I?.c?.type!=='circle')return null;
+  return {c:{n:I.c.n},start:I.t0,end:I.t1};
+ }):null;
  const fixtureChart=exportCharts?{displayId:f.displayId,chart:{axis:t0,origin:c0,u:G.mul(n1,-polarity),
-  v:G.mul(n2,-polarity),radius:q.radius,cuts,...(exportNativeFrame?{native:{axis:S.a,x:S.x,origin:S.p,radius:S.r}}:{}),basis:{turn:turn>0?1:-1,
+  v:G.mul(n2,-polarity),radius:q.radius,cuts,...(exportNativeFrame?{native:{axis:S.a,x:S.x,origin:S.p,radius:S.r,...(exportNativeEnds?{ends:nativeEnds}:{})}}:{}),basis:{turn:turn>0?1:-1,
   finSenses:t.fins.map(id=>A.faces.get(id).sameSense)}}}:{};
  return {face:f.id,...fixtureChart,loopSizes:f.loops.map(l=>l.coedges.length),turn,cos,rails,arcs,radiusError:Math.abs(S.r-q.radius),
          axisError:distance(q.radius,polarity),parallel:G.norm(G.cross(S.a,t0)),
