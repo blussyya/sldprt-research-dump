@@ -1,0 +1,51 @@
+{
+ "affectedStreams": 121,
+ "byLabel": {
+  "parameterLeadIn.angleParameterClassTag": 92,
+  "parameterLeadIn.lengthParameterClassTag": 1762,
+  "parameterLeadIn.modeWordUnknown": 5032,
+  "parameterLeadIn.parameterClassTagUnknown": 662,
+  "parameterLeadIn.parentShortTagUnknown": 2516,
+  "parameterLeadIn.prefixWordsUnknown": 17612
+ },
+ "byStream": {
+  "Config-N-ResolvedFeatures": 27676
+ },
+ "conflicts": {
+  "1179": {
+   "angularShape.angleTag": 388,
+   "angularShape.handleBodyUnknown": 2716,
+   "angularShape.oneWord": 776,
+   "angularShape.parameterTag": 388,
+   "sheetRadiusCopy.dimensionTailUnknown": 88
+  }
+ },
+ "deltaSHA256": "89ca351246887d755a2dd84b4bf3cd839d64d869c19530a56f845b7d9bd52308",
+ "expandedExplicitUnknown": 179266,
+ "extractedExplicitUnknown": 14826694,
+ "newExtractedBytes": 27676,
+ "refinedByLabel": {},
+ "refinedExtractedBytes": 0,
+ "refinedPlacementBytes": 44,
+ "remainingBytes": {
+  "expanded": 13994,
+  "extracted": 9831488
+ },
+ "remainingCAMStream": 477508,
+ "remainingCMgr": 566859,
+ "remainingCnfgObjs": 37907,
+ "remainingConfigN": 1538334,
+ "remainingDisplayLists": 763357,
+ "remainingDownstreamIdData": 0,
+ "remainingExpanded": {
+  "DisplayLists__ZLB": 5338,
+  "DisplayLists__Zip": 410,
+  "VisualStates__ZLB": 8246
+ },
+ "remainingOleItems": 0,
+ "remainingResolvedFeatures": 5324652,
+ "remainingVisualStates": 341728,
+ "verifiedCompoundEdges": 231,
+ "verifiedCopiedShortNames": 7809,
+ "verifiedTerminalNames": 121
+}
