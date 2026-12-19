@@ -1,0 +1,325 @@
+{
+  "sha": "7339835a598b3ca806ebb31bff48c3ae82cb2fa566f438668ad7a557a0f824bf",
+  "schema": "SCH_2800174_28002_13006",
+  "partition": "Contents/Config-0-Partition",
+  "sourceGrid": [
+    39,
+    20
+  ],
+  "outcomes": {
+    "legacy": {
+      "seedCodeSHA256": "c0a24fefb70b172e1b7d586fe5e9d0c83c212c0334af542e3705db8a6e85a592",
+      "frozenSchedule": {
+        "status": "rejected",
+        "reason": "grid guard",
+        "actual": false,
+        "expected": true
+      },
+      "parityOnly": {
+        "status": "generated",
+        "seeds": 114
+      }
+    },
+    "modern": {
+      "seedCodeSHA256": "e577a68d7efeec62b20558280db45a9485dbc9f5062ec0bf1a83b45c7ce4fd65",
+      "frozenSchedule": {
+        "status": "rejected",
+        "reason": "grid guard",
+        "actual": false,
+        "expected": true
+      },
+      "parityOnly": {
+        "status": "rejected",
+        "reason": "seed-count assertion",
+        "actual": 145,
+        "expected": 146
+      },
+      "relaxedSeedCount": 145
+    }
+  },
+  "reference": {
+    "positions": 1664,
+    "distinctAddresses": 743,
+    "strips": 91,
+    "triangles": 1482,
+    "maxRadians": 4.5763294487244366e-8,
+    "risingDiagonals": 0,
+    "fallingDiagonals": 702,
+    "exactPositionsByMeasuredAddress": 1582,
+    "indicesSHA256": "bbcf42531e85d4d5b26dd620a53d113ef482158c8273eb5832b2ccf330dcb654",
+    "signedPositionsSHA256": "8494e4fbfabacdcccc8f61b0b3add97e9f60d5758868303f72608a849ad9bdc0"
+  },
+  "tests": {
+    "legacy parity guard only": {
+      "seedSlots": 114,
+      "strips": 98,
+      "chartCoverage": 1452,
+      "commonOrientedTriangles": 78,
+      "exactOrderedChartTriangles": 0,
+      "matchingIndexTriples": 10,
+      "exactRawIndexBuffer": false,
+      "exactOrderedSignedPositions": 3,
+      "firstChartDifference": {
+        "triangle": 0,
+        "predicted": [
+          [
+            2,
+            19
+          ],
+          [
+            1,
+            19
+          ],
+          [
+            1,
+            18
+          ]
+        ],
+        "saved": [
+          [
+            37,
+            1
+          ],
+          [
+            36,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ]
+      },
+      "firstIndexDifference": {
+        "triangle": 5,
+        "predicted": [
+          14,
+          13,
+          15
+        ],
+        "saved": [
+          15,
+          16,
+          17
+        ]
+      }
+    },
+    "legacy even seeds wrapped to odd grid": {
+      "seedSlots": 114,
+      "strips": 68,
+      "chartCoverage": 1210,
+      "commonOrientedTriangles": 63,
+      "exactOrderedChartTriangles": 0,
+      "matchingIndexTriples": 7,
+      "exactRawIndexBuffer": false,
+      "exactOrderedSignedPositions": 10,
+      "firstChartDifference": {
+        "triangle": 0,
+        "predicted": [
+          [
+            2,
+            19
+          ],
+          [
+            1,
+            19
+          ],
+          [
+            1,
+            18
+          ]
+        ],
+        "saved": [
+          [
+            37,
+            1
+          ],
+          [
+            36,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ]
+      },
+      "firstIndexDifference": {
+        "triangle": 5,
+        "predicted": [
+          14,
+          13,
+          15
+        ],
+        "saved": [
+          15,
+          16,
+          17
+        ]
+      }
+    },
+    "modern parity and seed-count guards only": {
+      "seedSlots": 145,
+      "strips": 139,
+      "chartCoverage": 1452,
+      "commonOrientedTriangles": 1452,
+      "exactOrderedChartTriangles": 0,
+      "matchingIndexTriples": 6,
+      "exactRawIndexBuffer": false,
+      "exactOrderedSignedPositions": 4,
+      "firstChartDifference": {
+        "triangle": 0,
+        "predicted": [
+          [
+            20,
+            1
+          ],
+          [
+            19,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "saved": [
+          [
+            37,
+            1
+          ],
+          [
+            36,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ]
+      },
+      "firstIndexDifference": {
+        "triangle": 6,
+        "predicted": [
+          18,
+          19,
+          20
+        ],
+        "saved": [
+          17,
+          16,
+          18
+        ]
+      }
+    },
+    "modern even seeds wrapped to odd grid": {
+      "seedSlots": 146,
+      "strips": 143,
+      "chartCoverage": 1482,
+      "commonOrientedTriangles": 1482,
+      "exactOrderedChartTriangles": 1,
+      "matchingIndexTriples": 6,
+      "exactRawIndexBuffer": false,
+      "exactOrderedSignedPositions": 8,
+      "firstChartDifference": {
+        "triangle": 0,
+        "predicted": [
+          [
+            20,
+            1
+          ],
+          [
+            19,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "saved": [
+          [
+            37,
+            1
+          ],
+          [
+            36,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ]
+      },
+      "firstIndexDifference": {
+        "triangle": 6,
+        "predicted": [
+          18,
+          19,
+          20
+        ],
+        "saved": [
+          17,
+          16,
+          18
+        ]
+      }
+    },
+    "straight meridians, falling": {
+      "seedSlots": 39,
+      "strips": 39,
+      "chartCoverage": 1482,
+      "commonOrientedTriangles": 1482,
+      "exactOrderedChartTriangles": 0,
+      "matchingIndexTriples": 1,
+      "exactRawIndexBuffer": false,
+      "exactOrderedSignedPositions": 1,
+      "firstChartDifference": {
+        "triangle": 0,
+        "predicted": [
+          [
+            -1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "saved": [
+          [
+            37,
+            1
+          ],
+          [
+            36,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ]
+      },
+      "firstIndexDifference": {
+        "triangle": 1,
+        "predicted": [
+          2,
+          1,
+          3
+        ],
+        "saved": [
+          3,
+          4,
+          5
+        ]
+      }
+    }
+  },
+  "normalParity": "not tested independently of exact strip order"
+}
