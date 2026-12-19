@@ -1,0 +1,36 @@
+{
+  "affectedStreams": 58,
+  "byLabel": {
+    "parameterRelease.emptyCString": 524,
+    "parameterRelease.flagU32Unknown": 1020,
+    "parameterRelease.interveningUnknown": 25582,
+    "parameterRelease.negativeOneF64Unknown": 1048,
+    "parameterRelease.oneF64Unknown": 2096,
+    "parameterRelease.preMarkerUnknown": 1572,
+    "parameterRelease.preOneF64Unknown": 1048,
+    "parameterRelease.preValueBytesUnknown": 11985,
+    "parameterRelease.savedRelease": 1020,
+    "parameterRelease.tailPairUnknown": 368,
+    "parameterRelease.threeF64Unknown": 3144,
+    "parameterRelease.zeroU32Unknown": 1020,
+    "parameterRelease.zeroWordsUnknown": 9180
+  },
+  "conflicts": {},
+  "deltaSHA256": "371a968f358a0a4536fd9ec2aa37813bc963ad96a01066badb9e3efcd10e147c",
+  "expandedExplicitUnknown": 179266,
+  "extractedExplicitUnknown": 15521655,
+  "newExplicitUnknownBytes": 58063,
+  "newExtractedBytes": 59607,
+  "remainingBytes": {
+    "expanded": 13994,
+    "extracted": 8995913
+  },
+  "remainingCAMStream": 477508,
+  "remainingCMgr": 566859,
+  "remainingCnfgObjs": 37907,
+  "remainingConfigN": 1355618,
+  "remainingDownstreamIdData": 0,
+  "remainingOleItems": 0,
+  "remainingResolvedFeatures": 4671793,
+  "remainingVisualStates": 341728
+}
