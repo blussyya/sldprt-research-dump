@@ -1,0 +1,108 @@
+{
+ "net-stored-box-triangles.json.xz": {
+  "counts": {
+   "addedWholeFace": 4,
+   "archivePatches": 134,
+   "archivePatchesWithBox": 116,
+   "lostWholeFace": 0,
+   "regularFaces": 40,
+   "regularTriangles": 490,
+   "usableDisplayWitnesses": 48
+  },
+  "fits": {
+   "archived21": {
+    "correctCount": 37,
+    "fullFace": 35,
+    "orderedTriangles": 438
+   },
+   "archived45": {
+    "correctCount": 37,
+    "fullFace": 35,
+    "orderedTriangles": 438
+   },
+   "archivedWord": {
+    "correctCount": 28,
+    "fullFace": 28,
+    "orderedTriangles": 336
+   },
+   "measured": {
+    "correctCount": 40,
+    "fullFace": 38,
+    "orderedTriangles": 472
+   },
+   "measuredWrongMode": {
+    "correctCount": 40,
+    "fullFace": 0,
+    "orderedTriangles": 0
+   },
+   "sameGridWrongMode": {
+    "correctCount": 32,
+    "fullFace": 0,
+    "orderedTriangles": 0
+   },
+   "source": {
+    "correctCount": 32,
+    "fullFace": 31,
+    "orderedTriangles": 382
+   },
+   "sourcePlusOne": {
+    "correctCount": 7,
+    "fullFace": 7,
+    "orderedTriangles": 90
+   }
+  }
+ },
+ "original-stored-box-triangles.json.xz": {
+  "counts": {
+   "addedWholeFace": 1,
+   "archivePatches": 177,
+   "archivePatchesWithBox": 175,
+   "lostWholeFace": 0,
+   "regularFaces": 138,
+   "regularTriangles": 1642,
+   "usableDisplayWitnesses": 150
+  },
+  "fits": {
+   "archived21": {
+    "correctCount": 137,
+    "fullFace": 137,
+    "orderedTriangles": 1628
+   },
+   "archived45": {
+    "correctCount": 137,
+    "fullFace": 137,
+    "orderedTriangles": 1628
+   },
+   "archivedWord": {
+    "correctCount": 124,
+    "fullFace": 124,
+    "orderedTriangles": 1468
+   },
+   "measured": {
+    "correctCount": 138,
+    "fullFace": 138,
+    "orderedTriangles": 1642
+   },
+   "measuredWrongMode": {
+    "correctCount": 138,
+    "fullFace": 0,
+    "orderedTriangles": 0
+   },
+   "sameGridWrongMode": {
+    "correctCount": 136,
+    "fullFace": 0,
+    "orderedTriangles": 0
+   },
+   "source": {
+    "correctCount": 136,
+    "fullFace": 136,
+    "orderedTriangles": 1612
+   },
+   "sourcePlusOne": {
+    "correctCount": 1,
+    "fullFace": 1,
+    "orderedTriangles": 14
+   }
+  }
+ }
+}
