@@ -1,0 +1,72 @@
+{
+ "net-rail-end-neighbours.json.xz": {
+  "byRule": {
+   "arcCorners": {
+    "additional": 11,
+    "exact": 19
+   },
+   "corners": {
+    "additional": 4,
+    "exact": 4
+   },
+   "probes": {
+    "additional": 6,
+    "exact": 536,
+    "miss": 4
+   },
+   "sharp": {
+    "additional": 0,
+    "exact": 15,
+    "miss": 18
+   }
+  },
+  "maxAcceptedResidualMetres": {
+   "arcCorners": 1.164152732546777e-10,
+   "corners": 6.938893903907228e-18,
+   "probes": 1.8046335907811712e-16,
+   "sharp": 3.056265732929336e-16
+  },
+  "totals": {
+   "additional": 21,
+   "checked": 596,
+   "facesWithBothFiniteRails": 136,
+   "finiteRails": 282,
+   "newExact": 574,
+   "regressed": 0,
+   "sharpExact": 553,
+   "unmodifiedCurveExactOnSharpMiss": 0,
+   "unmodifiedCurveTestedOnSharpMiss": 24
+  }
+ },
+ "original-rail-end-neighbours.json.xz": {
+  "byRule": {
+   "corners": {
+    "additional": 40,
+    "exact": 40,
+    "miss": 8
+   },
+   "probes": {
+    "additional": 24,
+    "exact": 700,
+    "miss": 4
+   },
+   "sharp": {
+    "additional": 0,
+    "miss": 12
+   }
+  },
+  "maxAcceptedResidualMetres": {
+   "corners": 0,
+   "probes": 4.163336342344337e-17
+  },
+  "totals": {
+   "additional": 64,
+   "checked": 764,
+   "facesWithBothFiniteRails": 177,
+   "finiteRails": 358,
+   "newExact": 740,
+   "regressed": 0,
+   "sharpExact": 676
+  }
+ }
+}
