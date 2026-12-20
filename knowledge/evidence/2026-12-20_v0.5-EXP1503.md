@@ -1,0 +1,17 @@
+## Offset/plane roots over exact native spline boxes, 2026-12-20
+
+Six native offset/plane records have a certified continuous root from one actual EDGE vertex parameter to the other. The endpoint positions on those roots differ from the unmodified stored vertices by at most 1.165e−15 m. The records are edges 373 and 468 in original parts 82981f2a (save 6000) and 316fc38a (19000), and edges 1524 and 10898 in f666f342 (6000). The first two parts repeat the same native inputs and do not count as independent geometry.
+
+Let S be the original nonrational tensor spline, d the signed stored offset after applying basis sense, and c the cross product of the exact spline derivatives. The plane numerator is planeNormal·(S−planeOrigin) + d planeNormal·c/||c||. Keep the plane normal unscaled; multiplying it by a positive constant would not change the root. The derivative control nets are exact rationals from the native knot and control words. Split each requested hull at knot values. Use exact de Boor evaluation and invert the exact Bernstein evaluation matrix at degree-plus-one nodes on each single polynomial span. This computes the Bernstein coefficients of the restricted polynomial, not an approximate fit. Convex hulls enclose the position, first derivatives and second derivatives needed by the normalized-cross derivative.
+
+Stored EDGE-to-FIN-to-VERTEX points supply the ordered endpoints. Numerical solves propose 64 small boxes per edge. Outward arithmetic checks that the surface normal is nonzero, that the two fixed-coordinate box faces have opposite residual signs throughout the free span, and that the fixed-coordinate derivative has the corresponding strict sign. At each of the 63 shared free-coordinate boundaries, repeat the opposite-sign check on the overlap of neighbouring brackets. That establishes one shared root rather than two unrelated local chains. Reject bases with unsupported closure, weights, or insufficient interior continuity. Only after certification, project withheld CHART positions at their observed free coordinates into the selected root windows: ten in-cell witnesses agree within 5.354e−16 m. A chart point outside the cells does not extend the edge.
+
+The two copies of edge 378 are refused after 29 accepted boxes. No tested bracket at that next box proves opposite face signs; this is not a claim the geometric branch ceases to exist. Negating the offset on edge 373 still produces a continuous root chain, but it puts the endpoints and the withheld witness about 4 mm from the corresponding native data. This is a wrong-branch control: a well-conditioned root need not be the saved edge. The correct 373 output is unchanged at 65 and 45 decimal digits.
+
+The proof retains the archived BODY resolution word corresponding to 1e−8 m. EDGE and VERTEX tolerance fields are absent in these records. Neither that resolution nor the measured endpoint bounds is a final export policy. The result is local to the occupied certified parameter boxes and does not claim global uniqueness, resulting face closure, weighted or closed bases, or tessellation.
+
+Replay with the public EXP-1448 membership, EXP-1460 loader and EXP-1477 redacted finite-proof input:
+
+    bash replay.sh "$READER" "$S" "$DUMP_ROOT" "$NET"
+
+The raw input is regenerated only in a temporary directory during replay and removed on exit. None of the proof rows contains source coordinate arrays or a display payload.
