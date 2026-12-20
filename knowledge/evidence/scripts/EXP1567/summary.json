@@ -1,0 +1,111 @@
+{
+ "scope": {
+  "adjacent FACE support differs": 34,
+  "closed chart or periodic basis excluded": 2,
+  "no linear root axis": 160,
+  "rational tensor excluded": 54,
+  "tested": 64,
+  "wrapped raw EDGE excluded": 130
+ },
+ "u-linear FACE3548": {
+  "admitted": 0,
+  "classes": {},
+  "endpointResults": {},
+  "exactParts": 0,
+  "freeSpans": 0,
+  "limitResults": {},
+  "orderedExactEdges": 0,
+  "orderedExactLimits": [],
+  "parts": 0,
+  "witnessedOutsideAtSomeFreeParameter": 0
+ },
+ "u-linear held-out": {
+  "admitted": 28,
+  "classes": {
+   "lower boundary": 6,
+   "strict interior": 12
+  },
+  "endpointResults": {
+   "excluded by exact elimination": 15,
+   "off plane": 21
+  },
+  "exactParts": 1,
+  "freeSpans": 72,
+  "limitResults": {
+   "exact unique anchor": 12,
+   "excluded by exact elimination": 18,
+   "off plane": 6
+  },
+  "orderedExactEdges": 0,
+  "orderedExactLimits": [
+   {
+    "edge": 2664,
+    "h": "a4ecc6f5568fac09de92f76b21216c2d47d6fe05fbd00704d283d937bf5c4660"
+   },
+   {
+    "edge": 3050,
+    "h": "a4ecc6f5568fac09de92f76b21216c2d47d6fe05fbd00704d283d937bf5c4660"
+   },
+   {
+    "edge": 3438,
+    "h": "a4ecc6f5568fac09de92f76b21216c2d47d6fe05fbd00704d283d937bf5c4660"
+   },
+   {
+    "edge": 3826,
+    "h": "a4ecc6f5568fac09de92f76b21216c2d47d6fe05fbd00704d283d937bf5c4660"
+   },
+   {
+    "edge": 4214,
+    "h": "a4ecc6f5568fac09de92f76b21216c2d47d6fe05fbd00704d283d937bf5c4660"
+   },
+   {
+    "edge": 8489,
+    "h": "a4ecc6f5568fac09de92f76b21216c2d47d6fe05fbd00704d283d937bf5c4660"
+   }
+  ],
+  "parts": 2,
+  "witnessedOutsideAtSomeFreeParameter": 10
+ },
+ "v-linear FACE3548": {
+  "admitted": 11,
+  "classes": {
+   "lower boundary": 7,
+   "upper boundary": 4
+  },
+  "endpointResults": {
+   "excluded by exact elimination": 19,
+   "off plane": 3
+  },
+  "exactParts": 1,
+  "freeSpans": 33,
+  "limitResults": {
+   "excluded by exact elimination": 19,
+   "off plane": 3
+  },
+  "orderedExactEdges": 0,
+  "orderedExactLimits": [],
+  "parts": 1,
+  "witnessedOutsideAtSomeFreeParameter": 0
+ },
+ "v-linear held-out": {
+  "admitted": 25,
+  "classes": {
+   "strict interior": 1,
+   "upper boundary": 7
+  },
+  "endpointResults": {
+   "excluded by exact elimination": 12,
+   "off plane": 4
+  },
+  "exactParts": 1,
+  "freeSpans": 26,
+  "limitResults": {
+   "excluded by exact elimination": 12,
+   "off plane": 4
+  },
+  "orderedExactEdges": 0,
+  "orderedExactLimits": [],
+  "parts": 1,
+  "witnessedOutsideAtSomeFreeParameter": 17
+ }
+}
