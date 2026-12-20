@@ -1,0 +1,239 @@
+{
+  "angle": [
+    15653,
+    0.78539816339745
+  ],
+  "chamfer": 26,
+  "chamferAt": 12819,
+  "config": 0,
+  "countAt": 13272,
+  "depth": [
+    11873,
+    0.009
+  ],
+  "endClass": 11395,
+  "extrude": 23,
+  "file": "dd95c2a7b9e22992303919006f1b4f328e9635826ed10754a55909b401b62669",
+  "near": [
+    14394,
+    0.0005
+  ],
+  "pose": [
+    10421,
+    10444,
+    3,
+    10463,
+    10502
+  ],
+  "profileBounds": [
+    6590,
+    7467
+  ],
+  "referenceClass": 13274,
+  "signedLevels": [
+    0,
+    0.009
+  ],
+  "sketch": 14,
+  "streams": {
+    "CMgr": "da4103c51f4fd31e9b939c0b1bddcaa1e0e5d9a4a260958d7ad1dbabb058047d",
+    "CMgrHdr2": "f66a2c1e56179c7c6252e9a8a8bd3cb86a5b6f7c33dd3bfe82a543571331c58a",
+    "Config-0": "ca70f04d92c4ee2cb9d54dd2ce3059480287399633e81ca4ec8e27c9338be4a6",
+    "Config-0-LWDATA": "61ea99bd1c1e043053f08a220e2e2f788b78e8011881f31a25d59e93a7718ff5",
+    "KeyWords__ZLB": "c06fb999dee249ed1440240bd23811330e55fdedc640976de7597590dd29500f",
+    "ModelStamps": "e6c20d7eb61a9eb72a090fe6083da898df72e36ef02f8aa41b982f50d89e22dc"
+  },
+  "profileArcCount": 2,
+  "referenceOffsets": [
+    [
+      13311,
+      [
+        13329,
+        13353,
+        13381,
+        13409
+      ],
+      [
+        24,
+        28,
+        28
+      ]
+    ],
+    [
+      13463,
+      [
+        13481,
+        13509,
+        13533,
+        13557
+      ],
+      [
+        28,
+        24,
+        24
+      ]
+    ],
+    [
+      13607,
+      [
+        13625,
+        13649,
+        13677,
+        13705
+      ],
+      [
+        24,
+        28,
+        28
+      ]
+    ],
+    [
+      13759,
+      [
+        13777,
+        13805,
+        13829,
+        13853
+      ],
+      [
+        28,
+        24,
+        24
+      ]
+    ]
+  ],
+  "partitionSHA256": "9daa9ba1d717f39367a76170fc05cb86f927f5302d66ffdca307a08406b21dd3",
+  "faceCount": 8,
+  "nativeEdges": 8,
+  "nativeVertices": 0,
+  "stages": [
+    156,
+    158
+  ],
+  "matched": [
+    {
+      "edge": 52,
+      "faces": [
+        55,
+        46
+      ],
+      "types": [
+        74,
+        40
+      ],
+      "sourceOffset": 13329,
+      "matched": {
+        "face": 153,
+        "angleErrorRadians": 0,
+        "rims": [
+          [
+            114,
+            8.673617379884035e-18
+          ],
+          [
+            102,
+            5.204170427930421e-18
+          ]
+        ]
+      },
+      "controls": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "edge": 4,
+      "faces": [
+        46,
+        25
+      ],
+      "types": [
+        40,
+        74
+      ],
+      "sourceOffset": 13481,
+      "matched": {
+        "face": 166,
+        "angleErrorRadians": 8.659739592076221e-15,
+        "rims": [
+          [
+            108,
+            3.469446951953614e-18
+          ],
+          [
+            126,
+            3.469446951953614e-18
+          ]
+        ]
+      },
+      "controls": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "edge": 18,
+      "faces": [
+        25,
+        40
+      ],
+      "types": [
+        74,
+        40
+      ],
+      "sourceOffset": 13625,
+      "matched": {
+        "face": 179,
+        "angleErrorRadians": 3.4416913763379853e-15,
+        "rims": [
+          [
+            138,
+            3.469446951953614e-18
+          ],
+          [
+            120,
+            5.637851296924623e-18
+          ]
+        ]
+      },
+      "controls": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "edge": 49,
+      "faces": [
+        40,
+        55
+      ],
+      "types": [
+        40,
+        74
+      ],
+      "sourceOffset": 13777,
+      "matched": {
+        "face": 192,
+        "angleErrorRadians": 5.218048215738236e-15,
+        "rims": [
+          [
+            132,
+            1.734723475976807e-18
+          ],
+          [
+            96,
+            4.336808689942018e-19
+          ]
+        ]
+      },
+      "controls": [
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}
