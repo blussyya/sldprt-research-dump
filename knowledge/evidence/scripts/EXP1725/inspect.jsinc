@@ -1,0 +1,82 @@
+const vertexRoles=[],vertexReject=[],vertexCounts={},vertexControls={};
+ const count=(k,n=1)=>bump(vertexCounts,k,n);
+ const validParent=new Map([
+  [133,['basis_curve']],[68,['profile']],[137,['b_curve','original']]
+ ]);
+ const candidateTypes=new Set([30,31,32,38,133,134,137]);
+ const geometrySlots=new Map(), byShared=new Map();
+ for(const m of g.nodes){
+  if(candidateTypes.has(m.type)){
+   const parsed=slot(m,'geometric_owner');
+   assert(!geometrySlots.has(parsed.start));geometrySlots.set(parsed.start,[m,parsed]);
+  }
+  if(m.type!==141)continue;
+  count('auxAll');
+  const s=slot(m,'shared_geometry'), a=byShared.get(s.value)??[];
+  a.push(m.index);byShared.set(s.value,a);
+ }
+ const accepted=new Set(), key0=key(r.h.slice(0,8),r.stream,r.frame);
+ const proven=ringHeads[key0]??[];
+ const withheld=new Set(priorWithheld[key0]??[]);
+ function assign(x,f,tag){
+  const s=slot(x,f);vertexRoles.push([s.start,s.end,'localGEOMETRIC_OWNER.'+f+'.'+tag]);
+ }
+ function controls(witness,field){
+  for(const sh of [-4,-2,2,4]){
+   bump(vertexControls,field+'Tests');
+   if(witness.every(s=>{const p=ptr(s.start+sh);return p?.[0]===s.value&&p[1]===s.end-s.start;}))
+    bump(vertexControls,field+'Matches');
+  }
+ }
+ for(const [at,end,label,source] of proven){
+  const [curve,cur]=geometrySlots.get(at)??[];
+  assert(cur&&cur.end===end&&cur.value&&label.startsWith('local'+curve.name+'.'));
+  count('includedHead.'+source);
+  const head=node(cur.value,141);
+  assert(head);
+  let p=head.index, prev=slot(head,'previous').value;
+  assert(prev);
+  const seen=new Set(),fields=[cur],members=[];
+  while(!seen.has(p)){
+   const m=node(p,141);
+   assert(m&&!accepted.has(p)&&slot(m,'previous').value===prev);
+   assert(slot(m,'shared_geometry').value===curve.index);
+   const target=node(slot(m,'owner').value);
+   const back=(validParent.get(target?.type)??[]).filter(f=>S.get(target.index)?.has(target.name+'.'+f)&&slot(target,f).value===curve.index);
+   assert.equal(back.length,1);
+   const next=slot(m,'next').value, n=node(next,141);
+   assert(n&&slot(n,'previous').value===p&&slot(n,'shared_geometry').value===curve.index);
+   seen.add(p);accepted.add(p);members.push(m);
+   count('auxParent.'+target.name+'.'+back[0]);
+   fields.push(slot(target,back[0]),...['owner','next','previous','shared_geometry'].map(f=>slot(m,f)));
+   prev=p;p=next;
+  }
+  assert(p===head.index&&prev===slot(head,'previous').value);
+  assert.deepEqual([...seen].sort((a,b)=>a-b),(byShared.get(curve.index)??[]).slice().sort((a,b)=>a-b));
+  for(const m of members){
+   for(const f of ['owner','next','previous','shared_geometry']){
+    const s=slot(m,f);assert(s.value);
+    assign(m,f,f==='owner'?'typedParentBacklink':f==='shared_geometry'?'sameCurve':'reciprocalRingMember');
+    count('width.'+(s.end-s.start));
+   }
+  }
+  count('ringSize.'+members.length);count('auxVerified',members.length);
+  controls(fields,'completeRing');
+ }
+ for(const [id, rows] of byShared){
+  for(const idx of rows)if(!accepted.has(idx)){
+   const o=node(idx,141),target=node(id),parent=node(slot(o,'owner').value);
+   count('unassignedShared.'+(target?.name??(id?'unresolved':'null')));
+   count('unassignedParent.'+(parent?.name??'unresolved'));
+   for(const f of ['owner','next','previous','shared_geometry'])if(!slot(o,f).value)count('unassignedNull.'+f);
+   if(target&&withheld.has(target.index)){
+    assert(candidateTypes.has(target.type)&&slot(target,'geometric_owner').value===idx&&
+      slot(o,'next').value===idx&&slot(o,'previous').value===idx&&[56,67].includes(parent?.type));
+    withheld.delete(target.index);
+    count('withheldShape.'+target.name+'.'+parent.name);
+   }
+  }
+ }
+ assert.equal(withheld.size,0);
+ vertexRoles.sort((a,b)=>a[0]-b[0]);
+ assert(vertexRoles.every(([a,z],i)=>a<z&&(!i||vertexRoles[i-1][1]<=a)));
