@@ -1,0 +1,63 @@
+{
+  "affectedStreams": 2,
+  "byLabel": {
+    "loopFaceName.featureId": 8,
+    "loopFaceName.nativeWord5": 52,
+    "loopFaceName.nativeWord6": 12,
+    "loopFaceName.nativeWord7": 12,
+    "loopFaceName.savedSecond": 8
+  },
+  "countedSketchNameGapBytesOutside": 5568,
+  "deltaSHA256": "11176031b3edc9b333e0256d4504ac1d4ecca5465b9029660b9242fee3aa01ce",
+  "expandedExplicitUnknown": 188377,
+  "expandedExplicitUnknownChange": 0,
+  "extractedExplicitUnknown": 16944154,
+  "extractedExplicitUnknownChange": -76,
+  "labelConflicts": [],
+  "newBytesByFamily": {
+    "Config-N-ResolvedFeatures": 16
+  },
+  "newExpandedBytes": 0,
+  "newExpandedBytesByFamily": {},
+  "newExtractedBytes": 16,
+  "newExtractedBytesByFamily": {
+    "Config-N-ResolvedFeatures": 16
+  },
+  "oldConfigFeatureGapsOutside": 4036,
+  "preservedByPriorLabel": {},
+  "preservedBytes": 0,
+  "proposedExtractedBytes": 92,
+  "refinedByLabel": {
+    "copiedNamingFrame.leafWordUnknown": 40,
+    "directNameCopyFrame.precedingWordsUnknown": 24,
+    "preloadedSideName.word5Unknown": 4,
+    "preloadedSideName.word6Unknown": 4,
+    "preloadedSideName.word7Unknown": 4
+  },
+  "refinedBytesByFamily": {
+    "Config-N-ResolvedFeatures": 76
+  },
+  "refinedExtractedBytes": 76,
+  "remainingBytes": {
+    "expanded": 731,
+    "extracted": 6713570
+  },
+  "remainingCAMStream": 332068,
+  "remainingCMgr": 506955,
+  "remainingCnfgObjs": 23381,
+  "remainingConfigModelHeader": 53261,
+  "remainingConfigN": 827524,
+  "remainingDefinition": 97177,
+  "remainingDisplayLists": 638148,
+  "remainingDownstreamIdData": 0,
+  "remainingExpandedDisplayLists": 304,
+  "remainingExpandedVisualStates": 427,
+  "remainingHeader2": 63974,
+  "remainingMATERIALTREE": 0,
+  "remainingMBLinkData": 0,
+  "remainingOleItems": 0,
+  "remainingResolvedFeatures": 3735402,
+  "remainingSwiftSchema": 14761,
+  "remainingVisualStates": 273718,
+  "rotationSketchNameGapBytesOutside": 6000
+}
