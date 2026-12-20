@@ -1,0 +1,29 @@
+{
+  "bytesByNewLabel": {
+    "nativePrecision.BODY.res_linearBE64": 40,
+    "nativePrecision.BODY.res_sizeBE64": 40,
+    "nativePrecision.EDGE.toleranceNullBE64": 1904,
+    "nativePrecision.FACE.toleranceNullBE64": 792,
+    "nativePrecision.VERTEX.toleranceNullBE64": 1184
+  },
+  "bytesByPreservedLabel": {},
+  "deltaSHA256": "efc6f0736cda0b206adc705d9d49d11f18b161545bf3411f5556d7827aba7534",
+  "overallPlain": 20924460,
+  "refinedExpandedBytes": 3960,
+  "totals": {
+    "expandedBytes": 75183326,
+    "expandedCount": 1765,
+    "expandedExplicitUnknown": 188377,
+    "expandedGapCount": 50,
+    "expandedOutside": 731,
+    "expandedWithGaps": 9,
+    "extractedBytes": 178721829,
+    "extractedCount": 9087,
+    "extractedExplicitUnknown": 16951210,
+    "extractedGapCount": 132440,
+    "extractedOutside": 6695677,
+    "extractedWithGaps": 3113,
+    "physicalBytes": 81468633,
+    "physicalCount": 217
+  }
+}
