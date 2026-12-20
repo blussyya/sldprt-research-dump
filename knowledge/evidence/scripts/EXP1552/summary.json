@@ -1,0 +1,148 @@
+{
+ "net": {
+  "explicit stored trim": {
+   "TrimSupportPositiveIdentities": [],
+   "bothWithRationalBasis": 0,
+   "checkedPlaneCylinderIncidences": {},
+   "clippedSpanCount": 0,
+   "edges": 0,
+   "exactOrderedVertexPairEdges": 0,
+   "exactReversedVertexPairEdges": 0,
+   "exactWrapperPointPairs": 0,
+   "partialSupportOnly": 0,
+   "parts": 0,
+   "positiveSupportEdges": 0,
+   "spanCount": 0,
+   "supportButVertexMismatchMaxZm": 0,
+   "supportPlusExactOrderedVertexPair": 0
+  },
+  "status": {
+   "periodic basis refused": 10,
+   "whole basis domain only": 1416
+  },
+  "whole basis domain only": {
+   "bothWithRationalBasis": 0,
+   "checkedPlaneCylinderIncidences": {
+    "PLANE exact=False": 1248,
+    "PLANE exact=True": 168
+   },
+   "clippedSpanCount": 0,
+   "edges": 1416,
+   "exactOrderedVertexPairEdges": 1103,
+   "exactReversedVertexPairEdges": 0,
+   "partialSupportOnly": 152,
+   "parts": 9,
+   "positiveSupportEdges": 168,
+   "spanCount": 14956,
+   "supportButVertexMismatchMaxZm": 895,
+   "supportPlusExactOrderedVertexPair": 137
+  }
+ },
+ "original": {
+  "explicit stored trim": {
+   "TrimSupportPositiveIdentities": [
+    {
+     "basis": 11998,
+     "clippedSpanCount": 0,
+     "config": 0,
+     "edge": 2490,
+     "edgeVertexDistanceSquared": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "h": "c292e7e289e8c8b2f886c79c1e71da02ec1b996ea380d9ed94e8e57173fd052f",
+     "rational": true,
+     "spanCount": 16,
+     "wrapper": 11997,
+     "wrapperPointDistanceSquared": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "basis": 11742,
+     "clippedSpanCount": 0,
+     "config": 0,
+     "edge": 3168,
+     "edgeVertexDistanceSquared": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "h": "c292e7e289e8c8b2f886c79c1e71da02ec1b996ea380d9ed94e8e57173fd052f",
+     "rational": true,
+     "spanCount": 16,
+     "wrapper": 11741,
+     "wrapperPointDistanceSquared": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ]
+    }
+   ],
+   "bothWithRationalBasis": 2,
+   "checkedPlaneCylinderIncidences": {
+    "CYLINDER exact=False": 146,
+    "PLANE exact=False": 86,
+    "PLANE exact=True": 2
+   },
+   "clippedSpanCount": 123,
+   "edges": 329,
+   "exactOrderedVertexPairEdges": 71,
+   "exactReversedVertexPairEdges": 0,
+   "exactWrapperPointPairs": 165,
+   "partialSupportOnly": 0,
+   "parts": 13,
+   "positiveSupportEdges": 2,
+   "spanCount": 5237,
+   "supportButVertexMismatchMaxZm": 0,
+   "supportPlusExactOrderedVertexPair": 2
+  },
+  "status": {
+   "explicit stored trim": 329,
+   "periodic basis refused": 2,
+   "raw LOOP or face owner failure": 161,
+   "whole basis domain only": 1868
+  },
+  "whole basis domain only": {
+   "bothWithRationalBasis": 306,
+   "checkedPlaneCylinderIncidences": {
+    "CYLINDER exact=False": 117,
+    "PLANE exact=False": 1118,
+    "PLANE exact=True": 549
+   },
+   "clippedSpanCount": 0,
+   "edges": 1868,
+   "exactOrderedVertexPairEdges": 1012,
+   "exactReversedVertexPairEdges": 0,
+   "partialSupportOnly": 48,
+   "parts": 18,
+   "positiveSupportEdges": 549,
+   "spanCount": 11655,
+   "supportButVertexMismatchMaxZm": 1062499629442,
+   "supportPlusExactOrderedVertexPair": 366
+  }
+ }
+}
