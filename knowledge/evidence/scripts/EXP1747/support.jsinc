@@ -1,0 +1,63 @@
+ const nIndex=new Map(g.spans.filter(x=>x.label==='node_index').map(x=>[x.value,x]));
+ const surfaceKinds=new Set([50,51,52,53,54,56,59,60,67,68,124]);
+ function readPointer(n,f){
+  const s=SP.get(n.index+':'+n.name+'.'+f);
+  if(!s||s.kind!=='p'||Array.isArray(s.value))return null;
+  assert(s.start>=n.start&&s.end<=n.end);
+  const k=xt.readInt16BE(s.start),w=k>0?2:4;
+  assert(k&&s.end-s.start===w);
+  const i=k>0?k-1:xt.readInt16BE(s.start+2)*32767-k-1;
+  assert(i===s.value&&i===n.values[f]);
+  return {i,at:s.start,bytes:w};
+ }
+ function checkNode(n){
+  if(!n)return false;
+  const w=nIndex.get(n.index);
+  if(!w)return false;
+  assert(xt.readInt16BE(n.start)===n.type);
+  const p=xt.readInt16BE(w.start),b=p>0?2:4;
+  assert(w.end-w.start===b&&w.value===(p>0?p-1:xt.readInt16BE(w.start+2)*32767-p-1));
+  return true;
+ }
+ function shellBody(face,body){
+  const paths=[];
+  for(const k of ['shell','front_shell']){
+   const a=readPointer(face,k), s=N.get(a?.i);
+   if(s?.type!==13||!checkNode(s))continue;
+   const b=readPointer(s,'body'),r=readPointer(s,'region'),region=N.get(r?.i);
+   if(b?.i){
+    if(N.get(b.i)?.type!==12||!checkNode(N.get(b.i)))return null;
+    paths.push([k,'direct',b.i]);
+   }
+   if(r?.i){
+    if(region?.type!==19||!checkNode(region))return null;
+    const v=readPointer(region,'body');
+    if(N.get(v?.i)?.type!==12||!checkNode(N.get(v.i)))return null;
+    paths.push([k,'region',v.i]);
+   }
+  }
+  return paths.length&&paths.every(p=>p[2]===body)?paths:null;
+ }
+ function supportEvidence(face,body){
+  if(face===null)return {reason:'FIN has no FACE loop'};
+  const f=N.get(face), p=f&&readPointer(f,'surface'), s=N.get(p?.i);
+  if(f?.type!==14||!checkNode(f)||!s||!surfaceKinds.has(s.type)||!checkNode(s))return {face,target:s?.name??null,reason:'missing typed FACE surface'};
+  const paths=shellBody(f,body);
+  if(!paths)return {face,surface:s.index,type:s.name,reason:'no consistent FACE to BODY route'};
+  const owner=readPointer(s,'owner');
+  let relation=owner?.i===face?'direct owner backlink':null;
+  if(!relation)for(const [a,b] of [['next_on_surface','previous_on_surface'],['previous_on_surface','next_on_surface']]){
+   const v=readPointer(f,a),q=N.get(v?.i);
+   if(q?.type===14&&checkNode(q)&&readPointer(q,b)?.i===face&&readPointer(q,'surface')?.i===s.index&&shellBody(q,body)){
+    relation='reciprocal same-surface FACE peer';break;
+   }
+  }
+  if(!relation)return {face,surface:s.index,type:s.name,reason:'no direct or reciprocal same-surface owner witness'};
+  const spec={
+   50:{pvec:3,normal:3},51:{pvec:3,axis:3,radius:1},52:{pvec:3,axis:3,radius:1,sin_half_angle:1,cos_half_angle:1},
+   53:{centre:3,radius:1},54:{centre:3,axis:3,major_radius:1,minor_radius:1}
+  }[s.type];
+  if(!spec)return {face,surface:s.index,type:s.name,relation,paths,reason:'support law outside checked analytic types'};
+  const raw=Object.fromEntries(Object.entries(spec).map(([f,n])=>[f,words(s,f,n)]));
+  return {face,surface:s.index,type:s.name,relation,paths,raw,faceSurfaceOffset:p.at,surfaceOwnerOffset:owner?.at??null};
+ }
