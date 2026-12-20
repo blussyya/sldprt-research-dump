@@ -1,0 +1,138 @@
+const vertexRoles=[],vertexReject=[],vertexCounts={},vertexControls={};
+ const count=(k,n=1)=>bump(vertexCounts,k,n);
+ const widths=(n,f,k)=>{const s=slot(n,f);vertexRoles.push([s.start,s.end,'localLINE.'+f+'.'+k]);};
+ function shifted(spec,k){
+  for(const a of [-4,-2,2,4]){
+   bump(vertexControls,k+'Tests');
+   if(spec.every(s=>{const q=ptr(s.start+a);return q?.[0]===s.value&&q[1]===s.end-s.start;}))
+    bump(vertexControls,k+'Matches');
+  }
+ }
+ const chosen=new Map(), seenComponents=new Set(), lineNodes=g.nodes.filter(n=>n.type===30);
+ const geometryKinds=new Set([30,31,32,38,133,134,137,184]);
+ const lineOwners=new Map();
+ function typedGeometry(id){
+  const n=node(id);return n&&geometryKinds.has(n.type)&&
+    ['owner','next','previous'].every(x=>S.get(n.index)?.has(n.name+'.'+x))?n:null;
+ }
+ function curveOwner(n){
+  const o=node(slot(n,'owner').value);
+  if(!o)return null;
+  if(o.type===12) {
+   const head=['curve','boundary_curve'].find(f=>o.values[f]===n.index);
+   return [o,head?'bodyHead':'bodyLocal',[...(head?[slot(o,head)]:[])]];
+  }
+  if(o.type===16&&sets.has(o.index)&&o.values.curve===n.index)
+   return [sets.get(o.index),'primaryEdge',[slot(o,'curve'),slot(o,'owner')]];
+  if(o.type===17&&o.values.curve===n.index){
+   const ed=node(o.values.edge,16), f=ed&&node(ed.values.fin,17), peer=f&&node(f.values.other,17);
+   const b=ed&&sets.get(ed.index), should=bodyOfFin(o);
+   if(b&&f&&peer&&[f,peer].includes(o)&&peer!==f&&peer.values.other===f.index&&
+       f.values.edge===ed.index&&peer.values.edge===ed.index&&should.body===b.index)
+    return [b,'secondaryFin',[slot(o,'curve'),slot(o,'edge'),slot(ed,'fin'),slot(ed,'owner')]];
+  }
+  return null;
+ }
+ for(const seed of lineNodes){
+  if(seenComponents.has(seed.index))continue;
+  const group=new Map(),pending=[seed];let invalid=false;
+  while(pending.length){
+   const n=pending.pop();
+   if(group.has(n.index))continue;
+   group.set(n.index,n);seenComponents.add(n.index);
+   for(const [a,b] of [['next','previous'],['previous','next']]){
+    const v=slot(n,a).value;
+    if(!v)continue;
+    const t=typedGeometry(v);
+    if(!t||slot(t,b).value!==n.index){invalid=true;continue;}
+    pending.push(t);
+   }
+  }
+  const members=[...group.values()], ls=members.filter(n=>n.type===30);
+  const owners=members.map(curveOwner), own=owners.filter(Boolean);
+  const bodies=new Set(own.map(x=>x[0].index));
+  const head=members.filter(n=>!n.values.previous),tail=members.filter(n=>!n.values.next);
+  const circular=!head.length&&!tail.length;
+  const order=new Set();const start=circular?seed:head[0];
+  let n=start;
+  while(n&&!order.has(n.index)){order.add(n.index);n=group.get(n.values.next);}
+  const roster=!invalid&&(circular||(head.length===1&&tail.length===1))&&order.size===members.length&&(circular?n===start:!n);
+  const anchored=own.some(x=>x[1]!=='bodyLocal');
+  if(!roster||bodies.size!==1||own.length!==members.length||!anchored){
+   const why=!roster?'badRoster':bodies.size!==1?'bodyMultiplicity':own.length!==members.length?'unknownOwner':'noIndependentAnchor';
+   count('rosterRefused.'+why,ls.length);
+   if(vertexReject.length<24)vertexReject.push([seed.index,why,members.length,ls.length,bodies.size,own.length,anchored]);
+  } else {
+   count(circular?'cyclicCarrierRoster':'linearCarrierRoster');
+   count('carrierRosterMembers',members.length);count('lineRosterMembers',ls.length);
+   shifted(members.flatMap((n,j)=>[slot(n,'previous'),slot(n,'next'),slot(n,'owner'),...owners[j][2]]),'completeCarrierRoster');
+   for(const n of ls)chosen.set(n.index,{shape:circular?'sameBodyClosedRoster':'sameBodyLinearRoster',body:own[0][0]});
+  }
+  for(const [j,l] of members.entries())if(l.type===30)lineOwners.set(l.index,owners[j]);
+ }
+ const sharedUsers=new Map();
+ for(const n of g.nodes.filter(n=>n.type===141)){
+  const v=slot(n,'shared_geometry').value;
+  const a=sharedUsers.get(v)??[];a.push(n);sharedUsers.set(v,a);
+ }
+ for(const l of lineNodes){
+  count('lines');
+  const r=chosen.get(l.index), own=lineOwners.get(l.index);
+  const justified=own&&(own[1]!=='bodyLocal'||r?.body.index===own[0].index);
+  if(justified){
+   widths(l,'owner',own[1]);count('owner.'+own[1]);
+   shifted([slot(l,'owner'),...own[2],...(r?[slot(l,'next'),slot(l,'previous')]:[])],'curveOwner');
+  }else count('ownerRefused');
+  if(r)for(const f of ['next','previous']){
+   widths(l,f,l.values[f]?r.shape:'literalNull');if(!l.values[f])count('null.'+f);
+  }
+  const at=slot(l,'attributes_groups');
+  if(justified&&!at.value){
+   shifted([slot(l,'owner'),at,...own[2]],'nullAttributeHead');
+   widths(l,'attributes_groups','literalNull');count('nullAttributeHead');
+  }else count(at.value?'nonNullAttributeHeadRefused':'attributeHeadOwnerRefused');
+  const gp=slot(l,'geometric_owner');
+  const users=sharedUsers.get(l.index)??[];
+  if(!gp.value){
+   if(justified&&!users.length){
+    widths(l,'geometric_owner','literalNull');count('nullGeometricOwner');
+    shifted([slot(l,'owner'),gp,...own[2]],'nullGeometricOwner');
+   }else count('nullGeometricOwnerRefused');
+   continue;
+  }
+  if(!justified){count('geometricHeadOwnerRefused');continue;}
+  const group=[], seen=new Set(), ownerFields=[];
+  const head=node(gp.value,141);
+  const firstPrevious=head&&slot(head,'previous').value;
+  const closed=Boolean(firstPrevious);
+  let p=gp.value, prev=firstPrevious, why=null;
+  while(p&&(!closed||!seen.has(p))){
+   const n=node(p,141);
+   if(!n||seen.has(p)||slot(n,'previous').value!==prev||slot(n,'shared_geometry').value!==l.index){why='chain';break;}
+   const o=node(slot(n,'owner').value);
+   const fields=(o?.type===133?['basis_curve']:o?.type===68?['profile']:o?.type===137?['b_curve','original']:[])
+     .filter(f=>S.get(o.index)?.has(o.name+'.'+f)&&slot(o,f).value===l.index);
+   const gOwner=o&&[133,137].includes(o.type)?curveOwner(o):null;
+   if(fields.length!==1){why='missingTypedBacklink';break;}
+   if(gOwner&&gOwner[0].index!==own[0].index){why='foreignBody';break;}
+   group.push(n);seen.add(p);
+   ownerFields.push(slot(o,fields[0]),...(gOwner?.[2]??[]));
+   prev=p;p=slot(n,'next').value;
+  }
+  if(!why&&(closed?p!==gp.value||prev!==firstPrevious:p!==0))why='terminator';
+  if(why||seen.size!==users.length){
+   count('nonNullGeometricOwnerRefused.'+(why??'unlistedUser'));
+   if(head){
+    const t=node(slot(head,'owner').value);
+    count('refusedHeadTarget.'+(t?.name??'unresolved'));
+    count('refusedHeadShape.'+[String(slot(head,'shared_geometry').value===l.index),['previous','next'].map(f=>slot(head,f).value===head.index?'self':slot(head,f).value?'external':'null').join('.')].join('.'));
+   }
+   if(vertexReject.length<24)vertexReject.push([l.index,why??'unlistedUser',seen.size,users.length]);
+   continue;
+  }
+  widths(l,'geometric_owner',(closed?'checkedSharedGeometryRingHead':'checkedSharedGeometryListHead'));count('nonNullGeometricOwner');
+  count('sharedGeometryMembers',group.length);count('sharedGeometryShape.'+(closed?'closed':'linear')+'.'+group.length);
+  shifted([slot(l,'owner'),gp,...ownerFields,...group.flatMap(n=>['owner','previous','next','shared_geometry'].map(f=>slot(n,f)))],'sharedGeometryList');
+ }
+ vertexRoles.sort((a,b)=>a[0]-b[0]);
+ assert(vertexRoles.every(([a,z],i)=>a<z&&(!i||vertexRoles[i-1][1]<=a)));
