@@ -1,0 +1,132 @@
+const vertexRoles=[],vertexReject=[],vertexCounts={},vertexControls={};
+ const count=(k,n=1)=>bump(vertexCounts,k,n);
+ const scopeKey=key(r.h.slice(0,8),r.stream,r.frame);
+ const faces0=new Map(directFaceScopes[scopeKey]),aux0=new Map((surfaceAuxScopes[scopeKey]??[]).map(([a,z,f])=>[a,[z,f]]));
+ const surfaces=new Set([50,51,52,53,54,56,59,60,67,68,124]);
+ const planes=g.nodes.filter(n=>n.type===50), seenComponents=new Set(), known=new Map(), admission=new Map(), users=new Map();
+ for(const m of g.nodes.filter(n=>n.type===141)){
+  const q=slot(m,'shared_geometry').value,a=users.get(q)??[];a.push(m.index);users.set(q,a);
+ }
+ function rawField(n,f){return S.get(n.index)?.has(n.name+'.'+f);}
+ function bodyFromFace(f){
+  const n=new Set(),fields=[];
+  for(const field of ['shell','front_shell']){
+   if(!rawField(f,field)||!f.values[field])return null;
+   const sh=node(slot(f,field).value,13);if(!sh)return null;
+   fields.push(slot(f,field));
+   for(const k of ['body','region']){
+    if(!rawField(sh,k)||!sh.values[k])continue;
+    const b=k==='body'?node(slot(sh,k).value,12):node(slot(sh,k).value,19);
+    if(!b)return null;
+    fields.push(slot(sh,k));
+    if(k==='body')n.add(b.index);
+    else {
+     const p=node(slot(b,'body').value,12);if(!p)return null;
+     fields.push(slot(b,'body'));n.add(p.index);
+    }
+   }
+  }
+  return n.size===1?{body:[...n][0], fields}:null;
+ }
+ function owner(s){
+  const o=node(slot(s,'owner').value);
+  if(!o)return null;
+  if(o.type===12){
+   const f=['surface','boundary_surface'].find(f=>rawField(o,f)&&slot(o,f).value===s.index);
+   return {body:o.index,role:f?'checkedBodyHook':'sameBodyRoster',fields:f?[slot(o,f)]:[]};
+  }
+  if(o.type===14&&rawField(o,'surface')){
+   const x=slot(o,'surface'),body=bodyFromFace(o);
+   if(x.value===s.index&&faces0.get(x.start)===x.end&&body)return {body:body.body,role:'checkedFaceBacklink',fields:[x,...body.fields]};
+  }
+  return null;
+ }
+ function verifyShifts(xs,k){
+  for(const sh of [-4,-2,2,4]){
+   bump(vertexControls,k+'Tests');
+   if(xs.every(s=>{const v=ptr(s.start+sh);return v?.[0]===s.value&&v[1]===s.end-s.start;}))
+    bump(vertexControls,k+'Matches');
+  }
+ }
+ function assign(m,f,role){const x=slot(m,f);vertexRoles.push([x.start,x.end,'localPLANE.'+f+'.'+role]);}
+ for(const plane of planes){
+  if(seenComponents.has(plane.index))continue;
+  const todo=[plane], component=new Map();let failure=null;
+  while(todo.length){
+   const n=todo.pop();
+   if(component.has(n.index))continue;
+   component.set(n.index,n);seenComponents.add(n.index);
+   for(const [a,b] of [['next','previous'],['previous','next']]){
+    if(!rawField(n,a)){failure='missingField';continue;}
+    const x=slot(n,a).value, q=x&&node(x);
+    if(!x)continue;
+    if(!q||!surfaces.has(q.type)||!rawField(q,b)||slot(q,b).value!==n.index){failure='nonreciprocal';continue;}
+    todo.push(q);
+   }
+  }
+  const parts=[...component.values()],selected=parts.filter(n=>n.type===50), owners=parts.map(owner);
+  const bodies=new Set(owners.filter(Boolean).map(x=>x.body));
+  const head=parts.filter(n=>!n.values.previous),tail=parts.filter(n=>!n.values.next);
+  const closed=!head.length&&!tail.length,visited=new Set(),first=closed?plane:head[0];
+  let q=first;
+  while(q&&!visited.has(q.index)){visited.add(q.index);q=component.get(q.values.next);}
+  if(!failure&&(visited.size!==parts.length||!(closed?q===first:!q&&head.length===1&&tail.length===1)))failure='unprovedEnds';
+  if(!failure&&(bodies.size!==1||owners.some(x=>!x)||!owners.some(x=>x.role!=='sameBodyRoster')))failure='unprovedBodyOwners';
+  for(const n of selected)known.set(n.index,owners[parts.indexOf(n)]);
+  if(failure){
+   count('rejectedRoster.'+failure,selected.length);
+   if(vertexReject.length<48)vertexReject.push([plane.index,failure,parts.length,selected.length,bodies.size,owners.filter(Boolean).length]);
+   continue;
+  }
+  verifyShifts(parts.flatMap((n,j)=>[slot(n,'owner'),slot(n,'next'),slot(n,'previous'),...owners[j].fields]),'completeSurfaceRoster');
+  count('rosterShape.'+(closed?'closed':'linear'));count('rosterMembers',parts.length);
+  count('planeMembers',selected.length);
+  for(const n of selected)admission.set(n.index,closed?'sameBodyClosedRoster':'sameBodyLinearRoster');
+ }
+ for(const n of planes){
+  count('planeRecords');
+  const o=known.get(n.index),shape=admission.get(n.index);
+  const bound=!!o&&(o.role!=='sameBodyRoster'||!!shape);
+  if(!bound){count('ownerRefused');continue;}
+  assign(n,'owner',o.role);count('ownerRole.'+o.role);
+  verifyShifts([slot(n,'owner'),slot(n,'next'),slot(n,'previous'),...o.fields],'surfaceOwner');
+  if(shape)for(const f of ['next','previous']){
+   const p=slot(n,f);assign(n,f,p.value?shape:'literalNull');if(!p.value)count('literalNull.'+f);
+  }
+  const attributes=slot(n,'attributes_groups');
+  if(!attributes.value){
+   verifyShifts([slot(n,'owner'),attributes,...o.fields],'nullAttributeHead');
+   assign(n,'attributes_groups','literalNull');count('literalNull.attributes_groups');
+  }else count('nonNullAttributeUnassigned');
+  const gp=slot(n,'geometric_owner'), u=users.get(n.index)??[];
+  if(!gp.value&&!u.length){
+   verifyShifts([slot(n,'owner'),gp,...o.fields],'nullGeometryHead');
+   assign(n,'geometric_owner','literalNull');count('literalNull.geometric_owner');continue;
+  }
+  if(!gp.value){count('nullGeometryHasUnlistedUsers');continue;}
+  const seen=new Set();let i=gp.value,ok=true;
+  const witnesses=[slot(n,'owner'),gp,...o.fields];
+  while(!seen.has(i)){
+   const m=node(i,141);if(!m){ok=false;break;}
+   const f=slot(m,'next'), p=slot(m,'previous'), s=slot(m,'shared_geometry');
+   const next=node(f.value,141);
+   if(!next||slot(next,'previous').value!==i||s.value!==n.index){ok=false;break;}
+   for(const f of ['owner','next','previous','shared_geometry']){
+    const x=slot(m,f), a=aux0.get(x.start);
+    if(!a||a[0]!==x.end||a[1]!==f){ok=false;break;}
+    witnesses.push(x);
+   }
+   if(!ok)break;
+   seen.add(i);i=f.value;
+  }
+  if(!ok||i!==gp.value||seen.size!==u.length||u.some(j=>!seen.has(j))){
+   count('unprovenGeometryHead');
+   if(vertexReject.length<48)vertexReject.push([n.index,'unprovenGeometryHead',gp.start,seen.size,u.length]);
+   continue;
+  }
+  verifyShifts(witnesses,'surfaceGeometryHead');
+  assign(n,'geometric_owner','checkedSurfaceAuxiliaryRingRoot');
+  count('provenGeometryHead');count('provenGeometryAuxMembers',seen.size);
+ }
+ vertexRoles.sort((a,b)=>a[0]-b[0]);
+ assert(vertexRoles.every(([a,z],i)=>a<z&&(!i||vertexRoles[i-1][1]<=a)));
