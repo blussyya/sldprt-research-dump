@@ -1,0 +1,63 @@
+{
+  "affectedStreams": 4,
+  "byLabel": {
+    "earlyMaterial.classDeclaration": 72,
+    "earlyMaterial.densityParameterClassDeclaration": 104,
+    "earlyMaterial.densityParameterF64LE": 32,
+    "earlyMaterial.footerByteUnknown": 4,
+    "earlyMaterial.inlineNodeId": 16,
+    "earlyMaterial.legacyPartBodyUnknown": 48,
+    "earlyMaterial.legacyPartClassDeclaration": 42,
+    "earlyMaterial.nodeWordsUnknown": 32,
+    "earlyMaterial.nullNode": 8,
+    "earlyMaterial.parameterFlagsUnknown": 28,
+    "earlyMaterial.prePartWordBytesUnknown": 18
+  },
+  "countedSketchNameGapBytesOutside": 5568,
+  "deltaSHA256": "36ffd8a7afdbe55f7f42b3a294ae03f35850a8770c9b30ce8fef0a0495b334ee",
+  "expandedExplicitUnknown": 188377,
+  "expandedExplicitUnknownChange": 0,
+  "extractedExplicitUnknown": 16951210,
+  "extractedExplicitUnknownChange": 130,
+  "labelConflicts": [],
+  "newBytesByFamily": {
+    "Config-N": 331,
+    "Definition": 73
+  },
+  "newExpandedBytes": 0,
+  "newExpandedBytesByFamily": {},
+  "newExtractedBytes": 404,
+  "newExtractedBytesByFamily": {
+    "Config-N": 7864
+  },
+  "oldConfigFeatureGapsOutside": 4036,
+  "preservedByPriorLabel": {},
+  "preservedBytes": 0,
+  "proposedExtractedBytes": 404,
+  "refinedByLabel": {},
+  "refinedBytesByFamily": {},
+  "refinedExpandedBytes": 0,
+  "refinedExtractedBytes": 0,
+  "remainingBytes": {
+    "expanded": 731,
+    "extracted": 6695677
+  },
+  "remainingCAMStream": 332068,
+  "remainingCMgr": 506955,
+  "remainingCnfgObjs": 23381,
+  "remainingConfigModelHeader": 53261,
+  "remainingConfigN": 819329,
+  "remainingDefinition": 97031,
+  "remainingDisplayLists": 638148,
+  "remainingDownstreamIdData": 0,
+  "remainingExpandedDisplayLists": 304,
+  "remainingExpandedVisualStates": 427,
+  "remainingHeader2": 63974,
+  "remainingMATERIALTREE": 0,
+  "remainingMBLinkData": 0,
+  "remainingOleItems": 0,
+  "remainingResolvedFeatures": 3725850,
+  "remainingSwiftSchema": 14761,
+  "remainingVisualStates": 273718,
+  "rotationSketchNameGapBytesOutside": 6000
+}
