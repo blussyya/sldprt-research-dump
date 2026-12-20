@@ -1,0 +1,108 @@
+{
+ "net": {
+  "candidates": 839,
+  "faceRefusalReasons": {
+   "cone: circle centre not exactly coaxial": 19,
+   "cone: circle normal not exactly parallel": 11,
+   "cone: invalid exact circle frame": 11,
+   "cone: invalid exact cone frame or angle": 33,
+   "cone: literal cone equation disagrees": 650,
+   "cone: not a direct native circle": 9,
+   "cone: not a single full-ring FIN": 777,
+   "cone: not exactly two loops": 383,
+   "cylinder: circle centre not exactly coaxial": 216,
+   "cylinder: circle normal not exactly parallel": 134,
+   "cylinder: invalid exact circle frame": 18,
+   "cylinder: invalid exact cylinder frame": 114,
+   "cylinder: not a direct native circle": 82,
+   "cylinder: not a single full-ring FIN": 1299,
+   "cylinder: not exactly two loops": 4150,
+   "cylinder: radius word differs": 2045,
+   "cylinder: retains a native seam vertex": 2,
+   "cylinder: seam vertex not exactly on source circle": 25,
+   "plane: not one or two single-circle loops": 14125
+  },
+  "faceRefusals": 795,
+  "newExact": [
+   {
+    "code": 11000,
+    "config": 0,
+    "faces": 8,
+    "h": "1c3469642f455496e94488bc10c48f8925fd544716e69cc35caff0a9f35a1b50"
+   },
+   {
+    "code": 9000,
+    "config": 0,
+    "faces": 6,
+    "h": "20960ff5cf903b04b9ffa0f0a403ca6f68409ba55e6eedb155c4301464e2e228"
+   },
+   {
+    "code": 7000,
+    "config": 0,
+    "faces": 5,
+    "h": "5133a170a657c5d3c67b4c2d6c1320e27d85c376a240f809b51222f2b7c06116"
+   },
+   {
+    "code": 4700,
+    "config": 0,
+    "faces": 7,
+    "h": "6576e4162a3f09ccf7c697874b5c5de38b6336f832293579922fe6d0f18ae18e"
+   },
+   {
+    "code": 13000,
+    "config": 0,
+    "faces": 7,
+    "h": "831c5d8ac16b51fd88b62350905e89661e1b1d31fcceb9f31e45064be0d12fcb"
+   },
+   {
+    "code": 14000,
+    "config": 0,
+    "faces": 5,
+    "h": "9ca43be7612aa2e9a9592f09122a4d55c006748f83b0f09538cdf28d20cf4583"
+   },
+   {
+    "code": 11000,
+    "config": 0,
+    "faces": 5,
+    "h": "b4b8297b30abd84926b9cc87e68f58fd12f1b5b1994cbee86f37cdef1c9ac7f1"
+   }
+  ],
+  "previous": 34,
+  "shellRefusals": {
+   "not one selected raw solid BODY": 1,
+   "ring not exactly placed": 2
+  }
+ },
+ "original": {
+  "candidates": 103,
+  "faceRefusalReasons": {
+   "cone: circle centre not exactly coaxial": 6,
+   "cone: circle normal not exactly parallel": 2,
+   "cone: invalid exact cone frame or angle": 5,
+   "cone: literal cone equation disagrees": 28,
+   "cone: not a single full-ring FIN": 21,
+   "cone: not exactly two loops": 8,
+   "cylinder: circle centre not exactly coaxial": 33,
+   "cylinder: circle normal not exactly parallel": 62,
+   "cylinder: invalid exact circle frame": 2,
+   "cylinder: invalid exact cylinder frame": 6,
+   "cylinder: not a direct native circle": 9,
+   "cylinder: not a single full-ring FIN": 14,
+   "cylinder: not exactly two loops": 634,
+   "cylinder: opposite FIN owner not another face of body": 2,
+   "cylinder: radius word differs": 17,
+   "plane: not one or two single-circle loops": 1949
+  },
+  "faceRefusals": 98,
+  "newExact": [
+   {
+    "code": 13000,
+    "config": 0,
+    "faces": 12,
+    "h": "9494d95913f971c637c993274d74cc1208f9b735617e7b8dd52c960f488e06de"
+   }
+  ],
+  "previous": 4,
+  "shellRefusals": {}
+ }
+}
