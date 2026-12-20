@@ -1,0 +1,56 @@
+{
+  "net": {
+    "checked": 999,
+    "codes": [
+      9000,
+      10000,
+      11000,
+      12000,
+      13000,
+      14000
+    ],
+    "dispositions": {
+      "exact whole selected convex hull": 8,
+      "face exact loop refused": 35,
+      "multiple bodies in authority proof": 21,
+      "not a complete supporting facet": 2,
+      "not all single-loop plane faces": 921,
+      "not one solid region shell": 2,
+      "shell count or orientation disagreement": 10
+    },
+    "exactPredicates": {
+      "degenerateTriples": 0,
+      "hullTriples": 448,
+      "locationTests": 384,
+      "strictInteriorSideTests": 192
+    },
+    "passed": 8
+  },
+  "original": {
+    "checked": 215,
+    "codes": [
+      4700,
+      11000,
+      15000,
+      17000,
+      19000
+    ],
+    "dispositions": {
+      "exact whole selected convex hull": 16,
+      "face exact loop refused": 15,
+      "multiple bodies in authority proof": 24,
+      "not a complete supporting facet": 4,
+      "not all single-loop plane faces": 144,
+      "not direct two-end LINE edges": 1,
+      "not one solid region shell": 1,
+      "shell count or orientation disagreement": 10
+    },
+    "exactPredicates": {
+      "degenerateTriples": 0,
+      "hullTriples": 896,
+      "locationTests": 768,
+      "strictInteriorSideTests": 384
+    },
+    "passed": 16
+  }
+}
