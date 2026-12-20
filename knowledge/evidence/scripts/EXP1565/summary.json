@@ -1,0 +1,46 @@
+{
+ "LPoints": {
+  "constantGCDOnEverySpan": 22,
+  "offThePlane": 3
+ },
+ "boundaries": {
+  "0": 7,
+  "1": 4
+ },
+ "chart": {
+  "inDomain": 54,
+  "outside": 3,
+  "upperBoundMaxZm": 13880
+ },
+ "chartSteps": {
+  "None": 3,
+  "True": 44
+ },
+ "edgeDirectionChecks": {
+  "None": 3,
+  "True": 7
+ },
+ "edgeEndpoints": {
+  "constantGCDOnEverySpan": 22,
+  "offThePlane": 3
+ },
+ "edgeProxies": {
+  "inDomain": 17,
+  "outside": 3,
+  "upperBoundMaxZm": 9419292
+ },
+ "edges": 11,
+ "globallyMonotoneCoordinateEdges": 10,
+ "joins": 22,
+ "limitDirectionChecks": {
+  "None": 3,
+  "True": 7
+ },
+ "limitProxies": {
+  "inDomain": 17,
+  "outside": 3,
+  "upperBoundMaxZm": 13880
+ },
+ "pieces": 33,
+ "rawChartCount": 68
+}
