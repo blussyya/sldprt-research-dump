@@ -1,0 +1,227 @@
+function inspect(bytes,g,r){
+ const k=key(r.h,r.stream,r.frame);
+ const prior=[geometry.get(k),topology.get(k),syntax.get(k),attrs.get(k)];
+ assert(prior.every(Boolean));
+ geometry.delete(k);topology.delete(k);syntax.delete(k);attrs.delete(k);
+ const overlays=prior.flatMap((q,j)=>q.map(x=>[...x,j])).sort((a,b)=>a[0]-b[0]);
+ assert(overlays.every(([a,z],j)=>a<z&&(!j||overlays[j-1][1]<=a)));
+ const d=new DataView(bytes.buffer,bytes.byteOffset,bytes.length);
+ assert.equal(g.header.littleEndian,false);
+ const NONE=0, EDGE=16, FIN=17, BODY=12, LOOP=15, FACE=14, SHELL=13, REGION=19;
+ const curves=new Set([30,31,32,38,133,134,137,184]);
+ const N=new Map(g.nodes.map(v=>[v.index,v])),I=new Map(),S=new Map(),SENSE=new Map();
+ function ptr(p){
+  if(p<0||p+2>bytes.length)return null;
+  const n=d.getInt16(p,false);
+  if(n>0)return [n-1,2];
+  if(n>=0||p+4>bytes.length)return null;
+  const h=d.getInt16(p+2,false);
+  return h>0?[h*32767-n-1,4]:null;
+ }
+ for(const x of g.spans){
+  if(x.label==='node_index')I.set(x.value,x);
+  else if(x.label==='FIN.sense')SENSE.set(x.node,x);
+  else if(x.kind==='p'&&x.node!==undefined&&x.start<x.end&&typeof x.value==='number'){
+   const m=S.get(x.node)??new Map();
+   assert(!m.has(x.label));m.set(x.label,x);S.set(x.node,m);
+  }
+ }
+ function node(id,type){
+  const n=N.get(id);
+  if(!n||type!==undefined&&n.type!==type)return null;
+  const x=I.get(id),rv=ptr(x.start);
+  assert(rv&&rv[0]===id&&x.start+rv[1]===x.end);
+  assert(x.start>=n.start+2&&x.end<=n.end&&d.getInt16(n.start,false)===n.type);
+  return n;
+ }
+ function slot(n,f){
+  assert(node(n.index,n.type));
+  const s=S.get(n.index)?.get(n.name+'.'+f);
+  assert(s&&s.value===n.values[f]&&s.start>=n.start&&s.end<=n.end);
+  const x=ptr(s.start);
+  assert(x&&x[0]===s.value&&s.start+x[1]===s.end);
+  if(!s.value)assert(x[1]===2&&d.getInt16(s.start,false)===1);
+  return s;
+ }
+ const sets=new Map(),notes={};
+ const note=(n,d=1)=>{bump(notes,n,d);bump(outcomes,n,d);};
+ const spans=new Map(), refused=[];
+ const add=(n,f,role)=>{
+  const s=slot(n,f);
+  const t=[s.start,s.end,'localCarrier.'+role];
+  const old=spans.get(s.start);
+  if(old)assert.deepEqual(t,old);
+  else spans.set(s.start,t);
+ };
+ function shifts(group){
+  for(const j of [-4,-2,2,4]){
+   bump(controls,'completeWitnessShifts');
+   if(group.every(([m,f])=>{
+    const s=slot(m,f),q=ptr(s.start+j);
+    return q?.[0]===s.value&&s.start+q[1]===s.end;
+   }))bump(controls,'completeWitnessMatches');
+  }
+ }
+ function compare(n,f){
+  const s=slot(n,f);
+  if(!s.value)return;
+  for(const shift of [-4,-2,2,4]){
+   bump(controls,'individualNonNullShifts');
+   const w=ptr(s.start+shift);
+   if(w?.[0]===s.value&&s.start+w[1]===s.end)bump(controls,'individualNonNullMatches');
+  }
+ }
+ for(const b of g.nodes.filter(x=>x.type===BODY)){
+  if(!b.values.edge){note('body.nullEdgeHead');continue;}
+  const result=[],ids=new Set();
+  let p=b.values.edge,prev=NONE,fail=null;
+  while(p){
+   if(ids.has(p)){fail='cycle';break;}
+   const e=node(p,EDGE);
+   if(!e){fail='unreadableOrForeignType';break;}
+   if(e.values.owner!==b.index||e.values.previous!==prev){fail='foreignOwnerOrPreviousMismatch';break;}
+   ids.add(p);result.push(e);
+   prev=p;p=e.values.next;
+  }
+  if(fail){note('body.edgeChainRefused.'+fail);refused.push([b.index,'bodyChain',fail,result.length]);continue;}
+  note('body.edgeChains');note('body.edgeCount',result.length);
+  shifts([[b,'edge'],...result.flatMap(e=>[[e,'owner'],[e,'previous'],[e,'next']])]);
+  for(const e of result){
+   assert(!sets.has(e.index));sets.set(e.index,b);
+   add(e,'owner','EDGE.owner.sameBody');
+   for(const f of ['previous','next']){
+    add(e,f,'EDGE.'+f+(e.values[f]?'.sameBody':'.literalNull'));
+    compare(e,f);
+   }
+  }
+ }
+ function bodyOfFin(f){
+  if(!f.values.loop)return {status:'noLoop',chain:[]};
+  const l=node(f.values.loop,LOOP),fa=l&&node(l.values.face,FACE);
+  if(!fa)return {status:'brokenLoopFace',chain:[]};
+  const found=new Set();
+  const chain=[[f,'loop'],[l,'face']];
+  for(const field of ['shell','front_shell']){
+   if(!fa.values[field])continue;
+   const sh=node(fa.values[field],SHELL);
+   if(!sh)return {status:'invalidShell',chain:[]};
+   chain.push([fa,field]);
+   if(sh.values.body){
+    const b=node(sh.values.body,BODY);
+    if(!b)return {status:'wrongShellOwnerType',chain:[]};
+    chain.push([sh,'body']);found.add(b.index);
+   }
+   if(sh.values.region){
+    const r0=node(sh.values.region,REGION),b=r0&&node(r0.values.body,BODY);
+    if(!b)return {status:'invalidShellRegionOwner',chain:[]};
+    chain.push([sh,'region'],[r0,'body']);found.add(b.index);
+   }
+  }
+  return found.size===1?{status:'bound',body:[...found][0],chain}:{status:found.size?'divergentBody':'noBody',chain:[]};
+ }
+ const paired=new Set(), carrierUsers=new Map();
+ for(const n of g.nodes.filter(x=>x.type===EDGE||x.type===FIN)){
+  const id=n.values.curve;
+  if(id){
+   const a=carrierUsers.get(id)??[];a.push(n);carrierUsers.set(id,a);
+  }
+ }
+ function typedCurve(s,body,edge,mates){
+  if(!Number.isInteger(s.values.curve))return {why:'omittedCarrierSlot'};
+  if(!s.values.curve)return {role:'literalNull',test:[]};
+  const v=node(s.values.curve);
+  if(!v)return {why:'unresolvedTarget'};
+  if(!curves.has(v.type))return {why:'unsupportedTargetType'};
+  if(!Number.isInteger(v.values.owner))return {why:'targetOwnerSlotOmitted'};
+  if(!v.values.owner)return {why:'nullCurveOwner'};
+  const own=node(v.values.owner);
+  if(!own)return {why:'unresolvedCurveOwner'};
+  const ed=own.type===EDGE?own:own.type===FIN?node(own.values.edge,EDGE):null;
+  const oth=ed?sets.get(ed.index):own.type===BODY?own:null;
+  if(oth&&oth.index!==body.index)return {why:'foreignBody'};
+  const aliases=(carrierUsers.get(v.index)??[]).filter(n=>n.index!==s.index);
+  if(aliases.some(n=>{
+   const ed0=n.type===EDGE?n:node(n.values.edge,EDGE);
+   return !ed0||!sets.has(ed0.index)||(n.type===FIN&&![ed0.values.fin,node(ed0.values.fin,FIN)?.values.other].includes(n.index));
+  }))return {why:'unprovedAliasScope'};
+  if(aliases.some(n=>{
+   const ed0=n.type===EDGE?n:node(n.values.edge,EDGE);
+   return ed0&&sets.has(ed0.index)&&sets.get(ed0.index).index!==body.index;
+  }))return {why:'foreignBodyAlias'};
+  const test=[[v,'owner']];
+  if(own.index===s.index)return {role:'directOwned',test,alias:aliases.length};
+  if(s.type===FIN&&own.index===edge.index)return {role:'sameEdgeOwned',test,alias:aliases.length};
+  if(s.type===FIN&&mates.some(f=>f.index===own.index&&f.values.edge===edge.index))return {role:'peerFinOwned',test,alias:aliases.length};
+  if(own.type===BODY&&own.index===body.index)return {role:'sameBodyOwned',test,alias:aliases.length};
+  if(ed?.index===edge.index&&own.type===FIN&&mates.some(f=>f.index===own.index))return {role:'sameEdgeFinOwned',test,alias:aliases.length};
+  return {why:oth?'otherSameBodyOwner':'unrecognizedOwnerType'};
+ }
+ for(const e of g.nodes.filter(x=>x.type===EDGE)){
+  const body=sets.get(e.index);
+  if(!body){note('edge.notCheckedBodyChain');continue;}
+  const f=node(e.values.fin,FIN),peer=f&&node(f.values.other,FIN);
+  const pair=f&&peer&&peer.index!==f.index&&f.values.edge===e.index&&peer.values.edge===e.index&&
+    peer.values.other===f.index&&f.values.sense==='+'&&peer.values.sense==='-'?[f,peer]:null;
+  const carrier=typedCurve(e,body,e,pair??[]);
+  if(carrier.role){
+   add(e,'curve','EDGE.curve.'+carrier.role);
+   compare(e,'curve');
+   shifts([[e,'owner'],[e,'curve'],[e,'next'],[e,'previous'],...carrier.test]);
+   note('edge.curve.'+carrier.role);
+   if(carrier.alias)note('edge.curve.sameBodySharedTarget');
+  }else{
+   note('edge.curve.refused.'+carrier.why);
+   if(refused.length<20)refused.push([e.index,'edgeCurve',carrier.why,slot(e,'curve').start]);
+  }
+  if(!pair){note('edge.finPairRefused');continue;}
+  for(const m of pair){
+   const raw=SENSE.get(m.index);
+   assert(raw?.kind==='c'&&raw.start>=m.start&&raw.end<=m.end&&raw.end===raw.start+1);
+   assert.equal(String.fromCharCode(bytes[raw.start]),m.values.sense);
+  }
+  note('edge.checkedFinPair');
+  const tests=pair.map(bodyOfFin);
+  note(e.values.curve?'pair.primaryEdgeNonNull':'pair.primaryEdgeNull');
+  if(!e.values.curve&&pair.some(f=>f.values.curve))note('pair.primaryNullSecondaryNonNull');
+  if(pair[0].values.curve&&pair[0].values.curve===pair[1].values.curve)note('pair.sameNonNullSecondaryPointer');
+  for(const [j,f] of pair.entries()){
+   assert(!paired.has(f.index));paired.add(f.index);
+   const source=tests[j];
+   if(source.status!=='bound'||source.body!==body.index){
+    note('fin.curve.refused.'+(source.body&&source.body!==body.index?'foreignFaceBody':source.status));
+    note('fin.refusedSlot.'+(f.values.curve===0?'literalNull':Number.isInteger(f.values.curve)?'nonNull':'omitted'));
+    if(refused.length<20)refused.push([f.index,'finCurve',source.status,source.body??null,slot(f,'curve').start]);
+    continue;
+   }
+   const fc=typedCurve(f,body,e,pair);
+   if(fc.why){note('fin.curve.refused.'+fc.why);if(refused.length<20)refused.push([f.index,'finCurve',fc.why]);continue;}
+   add(f,'curve','FIN.curve.'+fc.role);compare(f,'curve');
+   shifts([[e,'owner'],[e,'fin'],...pair.flatMap(m=>[[m,'edge'],[m,'other']]),[f,'curve'],...source.chain,...fc.test]);
+   note('fin.curve.'+fc.role);
+   if(fc.alias)note('fin.curve.sharedTarget');
+  }
+ }
+ note('fin.noVerifiedEdgePair',g.nodes.filter(x=>x.type===FIN&&!paired.has(x.index)).length);
+ const checked=[...spans.values()].sort((a,b)=>a[0]-b[0]),edits=[],excluded={};
+ assert(checked.every(([a,z],i)=>a<z&&(!i||checked[i-1][1]<=a)));
+ let old=0,op=0,take=0,priorTotal=0;
+ for(const [a,z,role] of checked){
+  while(r.labels[old][1]<=a)old++;
+  const base=r.labels[old];
+  assert(base[0]<=a&&z<=base[1]);
+  while(op<overlays.length&&overlays[op][1]<=a)op++;
+  if(base[2]!=='plain'){bump(overlap.static,base[2],z-a);bump(excluded,'static',z-a);priorTotal+=z-a;continue;}
+  if(overlays[op]?.[0]<z){
+   const [x,y,role,index]=overlays[op];
+   assert(x===a&&y===z);
+   bump(overlap[index],role,z-a);bump(excluded,String(index),z-a);priorTotal+=z-a;continue;
+  }
+  edits.push([a,z,role]);bump(roles,role,z-a);take+=z-a;
+ }
+ let overlayBytes=0;
+ for(const [a,z,label,src] of overlays)overlayBytes+=z-a;
+ const line=JSON.stringify([r.h,r.stream,r.frame,edits]), assignmentDigest=sha(Buffer.from(line));
+ if(ranges)console.log(line);
+ assert(checked.reduce((n,[a,z])=>n+z-a,0)===take+priorTotal);
+ return {take,spans:edits.length,overlayBytes,assignmentDigest,notes,excluded,refused};
+}
