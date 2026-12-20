@@ -1,0 +1,196 @@
+{
+ "comparisons": {
+  "actual vertex to B_CURVE at wrapper parameter": {
+   "bodyResLinear": {
+    "below": 4
+   },
+   "edge": {
+    "null": 4
+   },
+   "oppositeFace": {
+    "null": 4
+   },
+   "ownerFace": {
+    "null": 4
+   },
+   "vertex": {
+    "below": 2,
+    "null": 2
+   }
+  },
+  "actual vertex to CIRCLE at wrapper parameter": {
+   "bodyResLinear": {
+    "above": 2
+   },
+   "edge": {
+    "null": 2
+   },
+   "oppositeFace": {
+    "null": 2
+   },
+   "ownerFace": {
+    "null": 2
+   },
+   "vertex": {
+    "below": 2
+   }
+  },
+  "actual vertex to LINE at wrapper parameter": {
+   "bodyResLinear": {
+    "above": 1,
+    "below": 3
+   },
+   "edge": {
+    "null": 4
+   },
+   "oppositeFace": {
+    "null": 4
+   },
+   "ownerFace": {
+    "null": 4
+   },
+   "vertex": {
+    "below": 2,
+    "null": 2
+   }
+  },
+  "actual vertex to unbounded CIRCLE": {
+   "bodyResLinear": {
+    "above": 2
+   },
+   "edge": {
+    "null": 2
+   },
+   "oppositeFace": {
+    "null": 2
+   },
+   "ownerFace": {
+    "null": 2
+   },
+   "vertex": {
+    "below": 2
+   }
+  },
+  "actual vertex to unbounded LINE": {
+   "bodyResLinear": {
+    "above": 1,
+    "below": 205
+   },
+   "edge": {
+    "null": 206
+   },
+   "oppositeFace": {
+    "null": 206
+   },
+   "ownerFace": {
+    "null": 206
+   },
+   "vertex": {
+    "below": 2,
+    "null": 204
+   }
+  },
+  "actual vertex to wrapper POINT": {
+   "bodyResLinear": {
+    "above": 3,
+    "below": 7
+   },
+   "edge": {
+    "null": 10
+   },
+   "oppositeFace": {
+    "null": 10
+   },
+   "ownerFace": {
+    "null": 10
+   },
+   "vertex": {
+    "below": 6,
+    "null": 4
+   }
+  },
+  "wrapper POINT to B_CURVE at wrapper parameter": {
+   "bodyResLinear": {
+    "below": 4
+   },
+   "edge": {
+    "null": 4
+   },
+   "oppositeFace": {
+    "null": 4
+   },
+   "ownerFace": {
+    "null": 4
+   }
+  },
+  "wrapper POINT to CIRCLE at wrapper parameter": {
+   "bodyResLinear": {
+    "below": 2
+   },
+   "edge": {
+    "null": 2
+   },
+   "oppositeFace": {
+    "null": 2
+   },
+   "ownerFace": {
+    "null": 2
+   }
+  },
+  "wrapper POINT to LINE at wrapper parameter": {
+   "bodyResLinear": {
+    "below": 4
+   },
+   "edge": {
+    "null": 4
+   },
+   "oppositeFace": {
+    "null": 4
+   },
+   "ownerFace": {
+    "null": 4
+   }
+  }
+ },
+ "lineBinVsBody": [
+  {
+   "bin": "inside-bin fixed-direction witness",
+   "body": "below",
+   "count": 16
+  },
+  {
+   "bin": "rounding bins incompatible",
+   "body": "above",
+   "count": 1
+  },
+  {
+   "bin": "rounding bins incompatible",
+   "body": "below",
+   "count": 189
+  }
+ ],
+ "positiveVertexMetres": {
+  "2491": 5e-07,
+  "2496": 5.025669960202849e-07,
+  "3169": 5e-07
+ },
+ "states": {
+  "body": {
+   "positive": 145
+  },
+  "edge": {
+   "null": 145
+  },
+  "face": {
+   "null": 145
+  },
+  "oppositeFace": {
+   "null": 145
+  },
+  "vertex": {
+   "null": 280,
+   "omitted": 4,
+   "positive": 6
+  }
+ }
+}
