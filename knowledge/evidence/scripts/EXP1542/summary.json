@@ -1,0 +1,80 @@
+{
+ "net": {
+  "descendingDistinctVertexParameters": 0,
+  "distinctVertexEdges": 13,
+  "distinctVertexExactFrameEdges": 13,
+  "exactCircularFrames": 13,
+  "exactParameterVerticesAtZero": 0,
+  "exactParameterWrapperPointsAtZero": 0,
+  "partsWithDirectBindings": 4,
+  "phaseCellChangesWithinDistinctVertexEdges": 1,
+  "rawVertexWrapperZm": {
+   "count": 26,
+   "maxUpper": 9625143021535,
+   "positiveLower": 18
+  },
+  "rings": 0,
+  "ringsAbovePeriod": 0,
+  "saveCodes": [
+   3400,
+   7000
+  ],
+  "status": {
+   "typed direct circle trim": 13
+  },
+  "vertexEvaluationZm": {
+   "count": 26,
+   "maxUpper": 9625143022094,
+   "positiveLower": 26
+  },
+  "wrapperEvaluationZm": {
+   "count": 26,
+   "maxUpper": 4773,
+   "positiveLower": 26
+  }
+ },
+ "original": {
+  "descendingDistinctVertexParameters": 313,
+  "distinctVertexEdges": 1177,
+  "distinctVertexExactFrameEdges": 929,
+  "exactCircularFrames": 961,
+  "exactParameterVerticesAtZero": 1,
+  "exactParameterWrapperPointsAtZero": 13,
+  "partsWithDirectBindings": 26,
+  "phaseCellChangesWithinDistinctVertexEdges": 146,
+  "rawVertexWrapperZm": {
+   "count": 1874,
+   "maxUpper": 397776383047616,
+   "positiveLower": 1509
+  },
+  "rings": 39,
+  "ringsAbovePeriod": 2,
+  "saveCodes": [
+   4700,
+   6000,
+   7000,
+   12000,
+   13000,
+   14000,
+   15000,
+   16000,
+   17000,
+   18000,
+   19000
+  ],
+  "status": {
+   "raw LOOP/face ownership": 6,
+   "typed direct circle trim": 1216
+  },
+  "vertexEvaluationZm": {
+   "count": 1874,
+   "maxUpper": 397776383040586,
+   "positiveLower": 1871
+  },
+  "wrapperEvaluationZm": {
+   "count": 1922,
+   "maxUpper": 953232543,
+   "positiveLower": 1904
+  }
+ }
+}
