@@ -1,0 +1,67 @@
+{
+  "net": {
+    "alreadyConvex": 8,
+    "dispositions": {
+      "exact finite plane loop refused": 38,
+      "exact whole linear prism": 10,
+      "no full exact cap translation": 1,
+      "not one solid and exterior shell pair": 2,
+      "outside direct plane and line family": 927
+    },
+    "matched": 10,
+    "new": 2,
+    "newShapeSummary": [
+      [
+        "56620762",
+        7000,
+        8,
+        12,
+        0
+      ],
+      [
+        "76c4ed40",
+        13000,
+        14,
+        24,
+        0
+      ]
+    ],
+    "testedSingleBody": 978
+  },
+  "original": {
+    "alreadyConvex": 16,
+    "dispositions": {
+      "exact finite plane loop refused": 18,
+      "exact whole linear prism": 19,
+      "no full exact cap translation": 2,
+      "not one solid and exterior shell pair": 1,
+      "outside direct plane and line family": 151
+    },
+    "matched": 19,
+    "new": 3,
+    "newShapeSummary": [
+      [
+        "27377fd2",
+        12000,
+        8,
+        12,
+        0
+      ],
+      [
+        "68faf799",
+        4700,
+        7,
+        10,
+        0
+      ],
+      [
+        "9fb2105a",
+        15000,
+        7,
+        10,
+        0
+      ]
+    ],
+    "testedSingleBody": 191
+  }
+}
