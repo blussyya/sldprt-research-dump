@@ -1,0 +1,71 @@
+{
+ "net": {
+  "counts": {
+   "arcFins": 61,
+   "half": 59,
+   "lines": 101,
+   "minor": 2,
+   "mixedFaces": 26,
+   "mixedLoops": 36,
+   "rings": 15
+  },
+  "exactPartCount": 14,
+  "exactSaveCodes": [
+   3800,
+   4400,
+   4700,
+   5000,
+   6000,
+   9000,
+   10000,
+   11000,
+   13000
+  ],
+  "geometryRefusals": {
+   "circle frame": 45,
+   "circle support off plane": 308,
+   "endpoint off circle": 880,
+   "endpoint off line": 735,
+   "endpoint off plane": 258,
+   "line support off plane": 197,
+   "plane frame": 46
+  },
+  "status": {
+   "exact finite supports": 26,
+   "exact geometry refusal": 918,
+   "missing or equal partial endpoints": 5,
+   "not direct LINE or CIRCLE": 28,
+   "repeated vertex in loop": 1
+  }
+ },
+ "original": {
+  "counts": {
+   "arcFins": 48,
+   "half": 48,
+   "lines": 0,
+   "mixedFaces": 0,
+   "mixedLoops": 0,
+   "rings": 0
+  },
+  "exactPartCount": 1,
+  "exactSaveCodes": [
+   14000
+  ],
+  "geometryRefusals": {
+   "circle frame": 31,
+   "circle support off plane": 135,
+   "endpoint off circle": 318,
+   "endpoint off line": 208,
+   "endpoint off plane": 141,
+   "line support off plane": 113,
+   "plane frame": 14
+  },
+  "status": {
+   "exact finite supports": 12,
+   "exact geometry refusal": 321,
+   "missing or equal partial endpoints": 2,
+   "not direct LINE or CIRCLE": 58,
+   "opposed FIN face ownership": 2
+  }
+ }
+}
