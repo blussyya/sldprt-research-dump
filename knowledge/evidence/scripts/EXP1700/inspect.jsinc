@@ -1,0 +1,111 @@
+ const onCurve=[], onReject=[];
+ const controlOnCurve={};const resultOnCurve={};
+ const bumps=(k,n=1)=>bump(resultOnCurve,k,n);
+ const uniqueOwners=new Set();
+ const cacheRosters=new Map();
+ function guardedRoster(curve,body){
+  const key=curve.index+':'+body.index;
+  if(cacheRosters.has(key))return cacheRosters.get(key);
+  const owner=node(curve.values.owner,EDGE);
+  const kept=(id)=>{
+   const x=node(id,EDGE);
+   return x&&sets.get(id)?.index===body.index&&x.values.curve===curve.index?x:null;
+  };
+  let refusal=null, head=owner, form=null, rows=[];
+  if(!owner||!kept(owner.index))refusal='missingDirectSameBodyOwner';
+  else{
+   const back=new Set();
+   for(;;){
+    if(back.has(head.index)){
+     if(head.index===owner.index){form='closedRoster';head=owner;}
+     else refusal='foreignBackwardLoop';
+     break;
+    }
+    back.add(head.index);
+    const p=head.values.previous_on_curve;
+    if(!Number.isInteger(p)){refusal='missingPreviousSlot';break;}
+    if(!p){form='nullEndedRoster';break;}
+    const other=kept(p);
+    if(!other||other.values.next_on_curve!==head.index){refusal='nonReciprocalBackward';break;}
+    head=other;
+   }
+   if(!refusal){
+    const seen=new Set();
+    let e=head;
+    for(;;){
+     if(seen.has(e.index)){refusal='loopOrWrongClosure';break;}
+     seen.add(e.index);rows.push(e);
+     const next=e.values.next_on_curve;
+     if(!Number.isInteger(next)){refusal='missingNextSlot';break;}
+     if(!next){if(form!=='nullEndedRoster')refusal='unexpectedNull';break;}
+     const after=kept(next);
+     if(!after||after.values.previous_on_curve!==e.index){refusal='nonReciprocalForward';break;}
+     if(after.index===head.index){if(form!=='closedRoster')refusal='unexpectedClosure';break;}
+     e=after;
+    }
+    const users=(carrierUsers.get(curve.index)??[]).filter(x=>x.type===EDGE);
+    if(!refusal&&(users.length!==rows.length||!users.every(x=>seen.has(x.index))||!seen.has(owner.index)))refusal='incompletePointerRoster';
+    if(!refusal){
+     const fields=[[curve,'owner'],[body,'edge'],...rows.flatMap(x=>[[x,'owner'],[x,'curve'],[x,'previous_on_curve'],[x,'next_on_curve']])];
+     const raw=fields.map(([x,f])=>slot(x,f));
+     bumps(form);bumps('rosterEntries',rows.length);bumps('rostersOfLength'+rows.length);
+     for(const shift of [-4,-2,2,4]){
+      bump(controlOnCurve,'rosterShiftComparisons');
+      if(raw.every(s=>{
+        const q=ptr(s.start+shift);return q?.[0]===s.value&&s.start+q[1]===s.end;
+      }))bump(controlOnCurve,'rosterShiftMatches');
+     }
+    }
+   }
+  }
+  const result={refusal,form,rows:new Set(rows.map(x=>x.index))};
+  cacheRosters.set(key,result);
+  return result;
+ }
+ for(const e of g.nodes.filter(x=>x.type===EDGE)){
+  const body=sets.get(e.index);
+  if(!body){bumps('edgeWithoutBodyWitness');continue;}
+  const x=e.values;
+  const c=x.curve?node(x.curve):null;
+  function no(why){
+   bumps('refused.'+why);
+   if(onReject.length<12)onReject.push([e.index,slot(e,'curve').start,why]);
+  }
+  if(!Number.isInteger(x.next_on_curve)||!Number.isInteger(x.previous_on_curve)){
+   no('editedLinkSlotAbsent');continue;
+  }
+  let role;
+  if(!x.curve){
+   slot(e,'curve');slot(e,'owner');
+   if(x.next_on_curve||x.previous_on_curve){no('nonnullLinkWithoutCurve');continue;}
+   role='nullWithoutPrimaryCarrier';
+   const raw=['owner','curve','next_on_curve','previous_on_curve','next','previous'].map(f=>slot(e,f));
+   for(const shift of [-4,-2,2,4]){
+    bump(controlOnCurve,'nullGroupShiftComparisons');
+    if(raw.every(s=>{
+     const q=ptr(s.start+shift);return q?.[0]===s.value&&s.start+q[1]===s.end;
+    }))bump(controlOnCurve,'nullGroupShiftMatches');
+   }
+  }else if(!c||!curves.has(c.type)){no('unrecognizedPrimaryCarrier');continue;}
+  else{
+   const group=guardedRoster(c,body);
+   if(group.refusal){no(group.refusal);continue;}
+   if(!group.rows.has(e.index)){no('notInDirectOwnerRoster');continue;}
+   role=group.form;
+  }
+  bumps('acceptedEdge.'+role);
+  for(const f of ['next_on_curve','previous_on_curve']){
+   const s=slot(e,f);
+   if(s.value===0)bumps('literalNull.'+role);
+   else{
+    for(const d0 of [-4,-2,2,4]){
+     bump(controlOnCurve,'singleNonNullShiftComparisons');
+     const q=ptr(s.start+d0);
+     if(q?.[0]===s.value&&s.start+q[1]===s.end)bump(controlOnCurve,'singleNonNullShiftMatches');
+    }
+   }
+   onCurve.push([s.start,s.end,'localOnCurve.EDGE.'+f+'.'+(s.value===0?'literalNull':role)]);
+  }
+ }
+ onCurve.sort((a,b)=>a[0]-b[0]);
+ assert(onCurve.every((x,j)=>!j||onCurve[j-1][1]<=x[0]));
