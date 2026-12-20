@@ -1,0 +1,43 @@
+{
+  "net": {
+    "checked": 265,
+    "codes": [
+      3400,
+      4400,
+      4700,
+      9000,
+      10000,
+      11000,
+      13000
+    ],
+    "dispositions": {
+      "exact EXP1522 cylinder side refused": 9,
+      "exact mixed straight-and-round profile extrusion": 7,
+      "exact plane loop refused": 89,
+      "invalid raw circle support": 1,
+      "no complete exact translated cap pair": 2,
+      "not direct LINE or vertexless full CIRCLE": 149,
+      "not one selected solid BODY": 6,
+      "not one solid and exterior shell pair": 2
+    },
+    "passed": 7,
+    "throughHoles": 18
+  },
+  "original": {
+    "checked": 49,
+    "codes": [
+      4700,
+      15000
+    ],
+    "dispositions": {
+      "exact EXP1522 cylinder side refused": 2,
+      "exact mixed straight-and-round profile extrusion": 19,
+      "exact plane loop refused": 2,
+      "no complete exact translated cap pair": 1,
+      "not direct LINE or vertexless full CIRCLE": 23,
+      "not one selected solid BODY": 2
+    },
+    "passed": 19,
+    "throughHoles": 25
+  }
+}
