@@ -1,0 +1,126 @@
+const vertexRoles=[],vertexReject=[],vertexCounts={},vertexControls={};
+ const count=(k,n=1)=>bump(vertexCounts,k,n);
+ const priorCurve=new Map((oldCurveRoles[key(r.h.slice(0,8),r.stream,r.frame)]??[]).map(([a,z,k])=>[a,[z,k]]));
+ const targetTypes=new Set([30,31,32,38,133,134,137,184]);
+ const backs=new Map(),incoming=new Map(),values=new Map();
+ const varLengths=new Map(g.spans.filter(x=>x.label==='variable_length').map(x=>[x.start,x]));
+ const schemas=new Map(g.edits.map(x=>[x.type,x.fields]));
+ const field=(n,f)=>S.get(n.index)?.has(n.name+'.'+f);
+ function reject(n,why,p){count(n.name+'.refused.'+why);if(vertexReject.length<40)vertexReject.push([n.index,why,p??null]);}
+ for(const x of g.spans)if(x.node!==undefined){
+  const m=values.get(x.node)??new Map();m.set(x.label,x);values.set(x.node,m);
+ }
+ for(const n of g.nodes){
+  if(n.type===141){
+   const o=slot(n,'owner').value,a=backs.get(o)??[];
+   a.push(n);backs.set(o,a);
+  }
+  for(const q of n.pointers){
+   const k=q.target,p=incoming.get(k)??[];
+   p.push([n.index,q.field]);incoming.set(k,p);
+  }
+ }
+ function mapped(s,role){
+  const p=priorCurve.get(s.start);
+  return p&&p[0]===s.end&&p[1].startsWith(role);
+ }
+ function basisShifts(group,k){
+  for(const sh of [-4,-2,2,4]){
+   bump(vertexControls,k+'Tests');
+   if(group.every(s=>{const v=ptr(s.start+sh);return v?.[0]===s.value&&v[1]===s.end-s.start;}))
+    bump(vertexControls,k+'Matches');
+  }
+ }
+ function stamp(n,f,role){const s=slot(n,f);vertexRoles.push([s.start,s.end,'local'+n.name+'.'+f+'.'+role]);}
+ function carrier(n){
+  if(!field(n,'owner'))return null;
+  const s=slot(n,'owner'), p=node(s.value);
+  const checked=priorCurve.get(s.start);
+  if(checked&&checked[0]===s.end&&checked[1].startsWith('local'+n.name+'.owner.')){
+   const tag=checked[1].split('.').at(-1);
+   if(tag==='bodyHead'||tag==='bodyLocal')return p?.type===12?{tag,fields:[s]}:null;
+   if(tag!=='primaryEdge'&&tag!=='secondaryFin')return null;
+  }
+  if(p?.type===16&&sets.has(p.index)&&slot(p,'curve').value===n.index)
+   return {tag:'primaryEdge',fields:[s,slot(p,'curve'),slot(p,'owner')]};
+  if(p?.type===17&&slot(p,'curve').value===n.index){
+   const e=node(slot(p,'edge').value,16), b=e&&sets.get(e.index);
+   const f=e&&node(slot(e,'fin').value,17), z=f&&node(slot(f,'other').value,17);
+   const path=bodyOfFin(p);
+   if(b&&f&&z&&f!==z&&[f,z].includes(p)&&z.values.other===f.index&&z.values.edge===e.index&&f.values.edge===e.index&&
+      f.values.sense==='+'&&z.values.sense==='-'&&path.body===b.index)
+    return {tag:'secondaryFin',fields:[s,slot(p,'curve'),slot(e,'owner'),slot(e,'fin'),slot(f,'other'),slot(z,'other'),...path.chain.map(([n,f])=>slot(n,f))]};
+  }
+  return null;
+ }
+ for(const n of g.nodes.filter(x=>x.type===133)){
+  count('trimRecords');
+  if(!field(n,'basis_curve')){reject(n,'absentDeclaration');continue;}
+  const b=slot(n,'basis_curve'), q=node(b.value);
+  if(!b.value||!q||!targetTypes.has(q.type)||q===n){reject(n,b.value?'wrongBasisTarget':'literalNullBasis',b.start);continue;}
+  const eligible=(backs.get(n.index)??[]).filter(m=>slot(m,'shared_geometry').value===q.index&&
+    ['owner','next','previous','shared_geometry'].every(f=>mapped(slot(m,f),'localGEOMETRIC_OWNER.'+f+'.')));
+  if(eligible.length!==1){reject(n,'noUniqueCheckedAuxiliaryBacklink',b.start);continue;}
+  const m=eligible[0], proof=carrier(n);
+  count('trimBasisTarget.'+q.name);
+  count('trimCarrier.'+(proof?.tag??'notIndependentlyBound'));
+  basisShifts([b,...['owner','next','previous','shared_geometry'].map(f=>slot(m,f)),...(proof?.fields??[])],'trimBasis');
+  stamp(n,'basis_curve','typedSharedBasisBacklink');
+ }
+ function rawScalar(n,f,kind){
+  const s=values.get(n.index)?.get(n.name+'.'+f);
+  if(!s||s.kind!==kind||s.start<n.start||s.end>n.end)return null;
+  const v=kind==='n'&&s.end===s.start+2?d.getInt16(s.start,false):
+    kind==='d'&&s.end===s.start+4?d.getInt32(s.start,false):null;
+  return v===n.values[f]?v:null;
+ }
+ function array(n,f,type,name,kind){
+  if(!field(n,f))return null;
+  const p=slot(n,f), a=node(p.value,type);
+  if(!a)return null;
+  const x=values.get(a.index)?.get(a.name+'.'+name);
+  const l=varLengths.get(I.get(a.index).start-4);
+  const declared=schemas.get(type)?.find(f=>f.name===name);
+  const len=a.length;
+  if(!l||l.end!==I.get(a.index).start||l.start<a.start||l.value!==len||d.getInt32(l.start,false)!==len||
+     declared?.count!=='*'||declared.kind!==kind||declared.transmit===false)return null;
+  if(!x||x.kind!==kind||x.start<a.start||x.end!==a.end||!Array.isArray(x.value)||x.value.length!==len)return null;
+  const w=kind==='n'?2:8;
+  if(x.end-x.start!==w*len)return null;
+  if(len){
+   const get=kind==='n'?i=>d.getInt16(x.start+i*w,false):i=>d.getFloat64(x.start+i*w,false);
+   for(const i of [0,len-1]){const raw=get(i),v=x.value[i];
+    if(!(Object.is(raw,v)||v===null&&raw===(kind==='n'?-32764:-3.14158e13)))return null;}
+  }
+  return {p,a,x,l};
+ }
+ for(const n of g.nodes.filter(x=>x.type===134)){
+  count('bcurveRecords');
+  if(!field(n,'nurbs')||!field(n,'data')){reject(n,'absentDeclaration');continue;}
+  const u=slot(n,'nurbs'),d0=slot(n,'data'), a=node(u.value,136), b=node(d0.value,135);
+  if(!a||!b){reject(n,!u.value||!d0.value?'literalNullChild':'wrongTypedChild',u.start);continue;}
+  const src=carrier(n);
+  count('bcurveCarrier.'+(src?.tag??'notIndependentlyBound'));
+  const cv=array(a,'bspline_vertices',45,'vertices','f'),mult=array(a,'knot_mult',127,'mult','n'),knots=array(a,'knots',128,'knots','f');
+  const verts=rawScalar(a,'n_vertices','d'), dim=rawScalar(a,'vertex_dim','n'), k=rawScalar(a,'n_knots','d');
+  if(!cv||!mult||!knots||!verts||!dim||!k||cv.a.length!==verts*dim||
+     mult.a.length!==knots.a.length||mult.a.length<k||
+     !mult.x.value.slice(k).every(x=>x===0)||!knots.x.value.slice(k).every(x=>x===0||x===null)){
+   reject(n,'unverifiedNurbsArrayExtent',u.start);continue;
+  }
+  if(!field(b,'analytic_form')){reject(n,'optionalAnalyticSlotAbsent',d0.start);continue;}
+  const ana=slot(b,'analytic_form'), target=ana.value&&node(ana.value);
+  if(ana.value&&!target){reject(n,'unresolvedAnalyticTarget',d0.start);continue;}
+  count('curveDataAnalytic.'+(target?.name??'literalNull'));
+  const inU=incoming.get(a.index),inD=incoming.get(b.index);
+  if(inU?.length!==1||inD?.length!==1||inU[0][0]!==n.index||inU[0][1]!=='nurbs'||inD[0][0]!==n.index||inD[0][1]!=='data'){
+   reject(n,'ambiguousChildUse',u.start);continue;
+  }
+  const w=[u,d0,cv.p,mult.p,knots.p,ana,...(src?.fields??[])];
+  basisShifts(w,'nurbsAndCurveData');
+  stamp(n,'nurbs','typedNurbsCurveWithCheckedArrayExtents');
+  stamp(n,'data','typedCurveData');
+  count('bcurvePairedChildren');
+ }
+ vertexRoles.sort((a,b)=>a[0]-b[0]);
+ assert(vertexRoles.every(([a,z],i)=>a<z&&(!i||vertexRoles[i-1][1]<=a)));
