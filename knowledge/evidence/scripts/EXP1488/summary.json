@@ -1,0 +1,176 @@
+{
+ "families": [
+  [
+   "net",
+   "cone/cylinder",
+   "closed_full_edge",
+   10
+  ],
+  [
+   "net",
+   "cone/cylinder",
+   "finite_1nm",
+   63
+  ],
+  [
+   "net",
+   "cone/plane",
+   "finite_1nm",
+   947
+  ],
+  [
+   "net",
+   "cylinder/cylinder",
+   "closed_full_edge",
+   173
+  ],
+  [
+   "net",
+   "cylinder/cylinder",
+   "finite_1nm",
+   493
+  ],
+  [
+   "net",
+   "cylinder/cylinder",
+   "finite_chart_order_refusal",
+   3
+  ],
+  [
+   "net",
+   "cylinder/swept",
+   "finite_1nm",
+   158
+  ],
+  [
+   "net",
+   "cylinder/torus",
+   "finite_1nm",
+   25
+  ],
+  [
+   "net",
+   "cylinder/torus",
+   "partial_prefix",
+   23
+  ],
+  [
+   "net",
+   "plane/torus",
+   "finite_1nm",
+   42
+  ],
+  [
+   "original",
+   "bspline/plane",
+   "finite_1nm",
+   351
+  ],
+  [
+   "original",
+   "bspline/plane",
+   "finite_vertex_over_1nm",
+   5
+  ],
+  [
+   "original",
+   "cone/cylinder",
+   "finite_1nm",
+   50
+  ],
+  [
+   "original",
+   "cone/plane",
+   "finite_1nm",
+   511
+  ],
+  [
+   "original",
+   "cone/plane",
+   "finite_vertex_over_1nm",
+   2
+  ],
+  [
+   "original",
+   "cylinder/cylinder",
+   "closed_full_edge",
+   20
+  ],
+  [
+   "original",
+   "cylinder/cylinder",
+   "finite_1nm",
+   197
+  ],
+  [
+   "original",
+   "cylinder/swept",
+   "finite_1nm",
+   3
+  ],
+  [
+   "original",
+   "cylinder/torus",
+   "finite_1nm",
+   122
+  ],
+  [
+   "original",
+   "plane/torus",
+   "finite_1nm",
+   72
+  ]
+ ],
+ "representation": {
+  "net": {
+   "edges": 84655,
+   "faces": 38342,
+   "flags": {
+    "edge_geometry_from_FIN_only": 27,
+    "face:explicit_analytic": 37534,
+    "face:explicit_parametric": 792,
+    "face:procedural_blend": 16,
+    "has_FIN_curve": 27,
+    "multi_loop_faces": 15682,
+    "representation:explicit_analytic": 80908,
+    "representation:explicit_parametric": 1453,
+    "representation:implicit_intersection": 2294,
+    "same_native_vertex_both_ends": 35,
+    "stored_EDGE_tolerance": 27,
+    "without_two_native_vertices": 16627,
+    "wrapped_trim": 522
+   },
+   "multiple_configs": 10,
+   "parts": 999
+  },
+  "original": {
+   "edges": 58052,
+   "faces": 23006,
+   "flags": {
+    "edge_geometry_from_FIN_only": 2152,
+    "face:explicit_analytic": 20352,
+    "face:explicit_parametric": 1970,
+    "face:procedural_blend": 614,
+    "face:procedural_offset": 70,
+    "has_FIN_curve": 2212,
+    "multi_loop_faces": 2420,
+    "representation:explicit_analytic": 50100,
+    "representation:explicit_parametric": 4603,
+    "representation:implicit_intersection": 3349,
+    "same_native_vertex_both_ends": 276,
+    "stored_EDGE_tolerance": 2212,
+    "without_two_native_vertices": 2279,
+    "wrapped_trim": 5912
+   },
+   "multiple_configs": 10,
+   "parts": 215
+  }
+ },
+ "status": {
+  "closed_full_edge": 203,
+  "finite_1nm": 3034,
+  "finite_chart_order_refusal": 3,
+  "finite_vertex_over_1nm": 7,
+  "partial_prefix": 23
+ }
+}
