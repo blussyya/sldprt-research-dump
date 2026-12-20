@@ -1,0 +1,51 @@
+{
+  "net": {
+    "certifiedParts": 4,
+    "certifiedSpans": 1206,
+    "certs": 137,
+    "checked": 137,
+    "endpointDepth": {
+      "0": 135
+    },
+    "evidence": [
+      5000,
+      7000,
+      9000,
+      13000
+    ],
+    "parts": 4,
+    "projectionDepth": {
+      "0": 135
+    },
+    "refused": [],
+    "samePositions": 0,
+    "strictProjection": 135,
+    "uniqueByCommonRoots": 2,
+    "uniqueByRange": 135
+  },
+  "original": {
+    "certifiedParts": 11,
+    "certifiedSpans": 1799,
+    "certs": 366,
+    "checked": 366,
+    "endpointDepth": {
+      "0": 366
+    },
+    "evidence": [
+      8000,
+      14000,
+      15000,
+      16000,
+      19000
+    ],
+    "parts": 11,
+    "projectionDepth": {
+      "0": 366
+    },
+    "refused": [],
+    "samePositions": 0,
+    "strictProjection": 366,
+    "uniqueByCommonRoots": 0,
+    "uniqueByRange": 366
+  }
+}
