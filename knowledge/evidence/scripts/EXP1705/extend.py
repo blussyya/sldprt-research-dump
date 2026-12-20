@@ -1,0 +1,71 @@
+"""Confirm three sparse overlays and two full indexes without altering the prior maps."""
+from hashlib import sha256
+from pathlib import Path
+import json
+import runpy
+import sys
+
+root=Path(sys.argv[1]).resolve()
+ranges=Path(sys.argv[2]).resolve()
+prior=Path(sys.argv[3]).resolve()
+aliases=Path(sys.argv[4]).resolve()
+links=Path(sys.argv[5]).resolve()
+fins=Path(sys.argv[6]).resolve()
+sys.path.insert(0,str(root/'EXP1693'))
+import union
+
+standard=union.Index
+
+class Index:
+    def __new__(cls,name,proof,offsets,base):
+        if name not in ('curveAlias','onCurve','finRoles'):
+            return standard(name,proof,offsets,base)
+        obj=super().__new__(cls)
+        obj.name=name
+        n,want,span_count,nframes={
+            'curveAlias':(1697,86,43,8),
+            'onCurve':(1700,132216,66108,289),
+            'finRoles':(1704,198330,132219,289),
+        }[name]
+        expected=(Path(proof)/'delta.sha256').read_text().strip()
+        b=Path(offsets).read_bytes()
+        assert sha256(b).hexdigest()==expected
+        short={(h[:8],i,j):(h,i,j) for h,i,j in base}
+        assert len(short)==len(base)==289
+        rows=json.loads(b); obj.spans={}
+        for h,i,j,v in rows:
+            k=short[h,i,j]
+            assert k not in obj.spans
+            assert all(len(row)==5 and row[-2:]==[n,'plain'] for row in v)
+            union.checks(v,base[k]['bytes'])
+            obj.spans[k]=v
+        assert len(rows)==len(obj.spans)
+        assert sum(bool(v) for v in obj.spans.values())==nframes
+        assert sum(map(len,obj.spans.values()))==span_count
+        assert sum(z-a for v in obj.spans.values() for a,z,*_ in v)==want
+        return obj
+
+    def frame(self,k):
+        return self.spans.get(k,[])
+
+union.Index=Index
+ix=[
+    ('attributes',1687,'attributes'),
+    ('precision',1690,'precision'),
+    ('carriers',1691,'carriers'),
+    ('genericAttributes',1694,'generic-attributes'),
+    ('storedIds',1698,'node-ids'),
+    ('values',1703,'values'),
+]
+opts=[]
+for name,n,stem in ix:
+    opts.extend(('--index', name,str(root/f'EXP{n}'/'proof.json.xz'),str(ranges/(stem+'.ndjson'))))
+opts.extend(('--chart',str(root/'EXP1689/proof.json.xz'),str(root/'EXP1689/overlay.json')))
+opts.extend(('--index','curveAlias',str(root/'EXP1697'),str(aliases)))
+opts.extend(('--index','onCurve',str(root/'EXP1700'),str(links)))
+opts.extend(('--index','finRoles',str(root/'EXP1704'),str(fins)))
+for n,stem in [(1698,'node-ids'),(1703,'values')]:
+    assert sha256((ranges/(stem+'.ndjson')).read_bytes()).hexdigest()==(root/f'EXP{n}'/'range-cache.sha256').read_text().strip()
+p=root/'EXP1696/project_residual.py'
+sys.argv=[str(p),str(root/'EXP1688/proof.json.xz'),str(prior),str(root/'EXP1670/proof.json.xz'),*opts]
+runpy.run_path(str(p),run_name='__main__')
