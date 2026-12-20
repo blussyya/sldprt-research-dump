@@ -1,0 +1,483 @@
+{
+  "seen": {
+    "net": 1000,
+    "original": 217
+  },
+  "legacy": [
+    {
+      "h": "3a1007ea37bc19bec8a2398b83db204bc36db0c1687fba264160e898335c1ab2",
+      "code": 1500,
+      "id": 0,
+      "flagOffset": 49,
+      "stringStart": 53,
+      "stringEnd": 61,
+      "nameWidth": 1,
+      "cmgrStringStart": 130,
+      "cmgrStringEnd": 138,
+      "postIdOpaqueBytes": 4,
+      "headerBytes": 69,
+      "ids": [
+        [
+          0,
+          "ordinary"
+        ]
+      ],
+      "nativeFaces": null,
+      "nativeKind": null,
+      "shifted": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "wrongWidth": false
+    },
+    {
+      "h": "77b81e1ca94b266e4c977bb3ec8fbb9cac294f394ff9d5a2b2b208fb401e0f1a",
+      "code": 1950,
+      "id": 0,
+      "flagOffset": 49,
+      "stringStart": 53,
+      "stringEnd": 71,
+      "nameWidth": 2,
+      "cmgrStringStart": 130,
+      "cmgrStringEnd": 148,
+      "postIdOpaqueBytes": 4,
+      "headerBytes": 79,
+      "ids": [
+        [
+          0,
+          "ordinary"
+        ],
+        [
+          0,
+          "Body"
+        ]
+      ],
+      "nativeFaces": 189,
+      "nativeKind": "body (PKWARE implode)",
+      "shifted": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "wrongWidth": false
+    }
+  ],
+  "controls": [
+    {
+      "h": "118a3cb020176df010d601ce87296bcb383ce4a672756d0b0c70b0a7a6f5c56d",
+      "code": 9000,
+      "header": false,
+      "header2": true,
+      "cmgr": true,
+      "modelStamps": true,
+      "ids": [
+        [
+          230,
+          "ordinary"
+        ],
+        [
+          230,
+          "Partition"
+        ],
+        [
+          268,
+          "ordinary"
+        ],
+        [
+          268,
+          "Partition"
+        ],
+        [
+          0,
+          "ordinary"
+        ],
+        [
+          0,
+          "Partition"
+        ],
+        [
+          1,
+          "ordinary"
+        ],
+        [
+          1,
+          "Partition"
+        ],
+        [
+          173,
+          "ordinary"
+        ],
+        [
+          173,
+          "Partition"
+        ],
+        [
+          174,
+          "ordinary"
+        ],
+        [
+          174,
+          "Partition"
+        ],
+        [
+          175,
+          "ordinary"
+        ],
+        [
+          175,
+          "Partition"
+        ],
+        [
+          176,
+          "ordinary"
+        ],
+        [
+          176,
+          "Partition"
+        ],
+        [
+          177,
+          "ordinary"
+        ],
+        [
+          177,
+          "Partition"
+        ],
+        [
+          180,
+          "ordinary"
+        ],
+        [
+          180,
+          "Partition"
+        ],
+        [
+          181,
+          "ordinary"
+        ],
+        [
+          181,
+          "Partition"
+        ],
+        [
+          185,
+          "ordinary"
+        ],
+        [
+          185,
+          "Partition"
+        ],
+        [
+          187,
+          "ordinary"
+        ],
+        [
+          187,
+          "Partition"
+        ],
+        [
+          2,
+          "ordinary"
+        ],
+        [
+          2,
+          "Partition"
+        ],
+        [
+          201,
+          "ordinary"
+        ],
+        [
+          201,
+          "Partition"
+        ],
+        [
+          202,
+          "ordinary"
+        ],
+        [
+          202,
+          "Partition"
+        ],
+        [
+          203,
+          "ordinary"
+        ],
+        [
+          203,
+          "Partition"
+        ],
+        [
+          207,
+          "ordinary"
+        ],
+        [
+          207,
+          "Partition"
+        ],
+        [
+          209,
+          "ordinary"
+        ],
+        [
+          209,
+          "Partition"
+        ],
+        [
+          211,
+          "ordinary"
+        ],
+        [
+          211,
+          "Partition"
+        ],
+        [
+          218,
+          "ordinary"
+        ],
+        [
+          218,
+          "Partition"
+        ],
+        [
+          222,
+          "ordinary"
+        ],
+        [
+          222,
+          "Partition"
+        ],
+        [
+          30,
+          "ordinary"
+        ],
+        [
+          30,
+          "Partition"
+        ],
+        [
+          4,
+          "ordinary"
+        ],
+        [
+          4,
+          "Partition"
+        ],
+        [
+          59,
+          "ordinary"
+        ],
+        [
+          59,
+          "Partition"
+        ]
+      ],
+      "rootLocalBodies": false
+    },
+    {
+      "h": "289756ce68eee6bca14e399105c6f8f4f94ecaea671ddc9867c8d8ade70a2b3a",
+      "code": 9000,
+      "header": false,
+      "header2": true,
+      "cmgr": true,
+      "modelStamps": true,
+      "ids": [
+        [
+          21,
+          "ordinary"
+        ],
+        [
+          21,
+          "Partition"
+        ],
+        [
+          1,
+          "ordinary"
+        ],
+        [
+          1,
+          "Partition"
+        ]
+      ],
+      "rootLocalBodies": false
+    },
+    {
+      "h": "3a1007ea37bc19bec8a2398b83db204bc36db0c1687fba264160e898335c1ab2",
+      "code": 1500,
+      "header": true,
+      "header2": false,
+      "cmgr": true,
+      "modelStamps": false,
+      "ids": [
+        [
+          0,
+          "ordinary"
+        ]
+      ],
+      "rootLocalBodies": false
+    },
+    {
+      "h": "48e3b554dba0a5215ca950a4ac6db1cbcc2ac317828a1a6117d69dae4d2e7ceb",
+      "code": 6000,
+      "header": false,
+      "header2": true,
+      "cmgr": true,
+      "modelStamps": true,
+      "ids": [
+        [
+          0,
+          "ordinary"
+        ],
+        [
+          0,
+          "Partition"
+        ],
+        [
+          1,
+          "ordinary"
+        ],
+        [
+          1,
+          "Partition"
+        ],
+        [
+          2,
+          "ordinary"
+        ],
+        [
+          2,
+          "Partition"
+        ],
+        [
+          3,
+          "ordinary"
+        ],
+        [
+          3,
+          "Partition"
+        ]
+      ],
+      "rootLocalBodies": false
+    },
+    {
+      "h": "4df87793ea6cdab26e3d6a06afcec2aa9a589474b5557ffa35a5b04fa09de23d",
+      "code": 10000,
+      "header": false,
+      "header2": false,
+      "cmgr": true,
+      "modelStamps": false,
+      "ids": [
+        [
+          0,
+          "ordinary"
+        ],
+        [
+          0,
+          "Partition"
+        ]
+      ],
+      "rootLocalBodies": false
+    },
+    {
+      "h": "5f8e9db311f3640d5101d475ed4e082e2c4d11c5befb44649970385c92958203",
+      "code": 15000,
+      "header": false,
+      "header2": false,
+      "cmgr": true,
+      "modelStamps": false,
+      "ids": [
+        [
+          0,
+          "ordinary"
+        ],
+        [
+          0,
+          "ModelHeader"
+        ],
+        [
+          0,
+          "Partition"
+        ]
+      ],
+      "rootLocalBodies": false
+    },
+    {
+      "h": "77b81e1ca94b266e4c977bb3ec8fbb9cac294f394ff9d5a2b2b208fb401e0f1a",
+      "code": 1950,
+      "header": true,
+      "header2": false,
+      "cmgr": true,
+      "modelStamps": false,
+      "ids": [
+        [
+          0,
+          "ordinary"
+        ],
+        [
+          0,
+          "Body"
+        ]
+      ],
+      "rootLocalBodies": false
+    },
+    {
+      "h": "ab35db15d337f808f9ce9ee8fc72cc243c2fb2d78d033cf8514ef96e0f65d399",
+      "code": 629,
+      "header": false,
+      "header2": false,
+      "cmgr": false,
+      "modelStamps": false,
+      "ids": [],
+      "rootLocalBodies": false
+    },
+    {
+      "h": "ceefa2a99c5aeb28c172ff720675ea4dbbb0b1e1a345032af8951bfded55e35b",
+      "code": 15000,
+      "header": false,
+      "header2": false,
+      "cmgr": true,
+      "modelStamps": false,
+      "ids": [
+        [
+          0,
+          "ordinary"
+        ],
+        [
+          0,
+          "ModelHeader"
+        ],
+        [
+          0,
+          "Partition"
+        ]
+      ],
+      "rootLocalBodies": false
+    },
+    {
+      "h": "f8c2df353f91f19b6201478c889ef921357b579294fdc0aecc1377d154751d80",
+      "code": 15000,
+      "header": false,
+      "header2": false,
+      "cmgr": true,
+      "modelStamps": false,
+      "ids": [
+        [
+          0,
+          "ordinary"
+        ],
+        [
+          0,
+          "ModelHeader"
+        ],
+        [
+          0,
+          "Partition"
+        ]
+      ],
+      "rootLocalBodies": false
+    }
+  ]
+}
