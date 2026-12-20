@@ -1,0 +1,171 @@
+ const bcRoles=[],bcCounts={},bcControls={};
+ const bcCount=(k,n=1)=>bump(bcCounts,k,n);
+ const oldBC=new Map((bcPrior[key(r.h.slice(0,8),r.stream,r.frame)]??[]).map(([a,z,role,n])=>[a,[z,role,n]]));
+ const byShared=new Map(),byChild=new Map();
+ const defBC=new Map(g.edits.map(n=>[n.type,n.fields]));
+ const bcFields=['geometric_owner','attributes_groups','next','owner','previous'];
+ const auxFields=['owner','next','previous','shared_geometry'];
+ function bcChecked(s,n,role){
+  const a=oldBC.get(s.start);
+  return a?.[0]===s.end&&a[2]===n&&a[1].startsWith(role);
+ }
+ const validParents=new Map([[133,['basis_curve']],[68,['profile']],[137,['b_curve']]]);
+ for(const m of g.nodes){
+  if(m.type===141){
+   const a=slot(m,'shared_geometry').value;
+   const arr=byShared.get(a)??[]; arr.push(m);byShared.set(a,arr);
+  }
+  if(m.type===137){
+   const s=slot(m,'b_curve');
+   if(bcChecked(s,1762,'localSP_CURVE.b_curve.typedBCurveWithCheckedNurbs')){
+    const arr=byChild.get(s.value)??[];arr.push(s);byChild.set(s.value,arr);
+   }
+  }
+ }
+ function bcShift(w,group){
+  for(const shift of [-4,-2,2,4]){
+   bump(bcControls,group+'Tests');
+   if(w.every(s=>{const a=ptr(s.start+shift);return a?.[0]===s.value&&a[1]===s.end-s.start;}))
+    bump(bcControls,group+'Matches');
+  }
+ }
+ function bcAdd(n,f,role){
+  const a=slot(n,f);
+  bcCount('added.'+f+'.'+(a.end-a.start));
+  bcRoles.push([a.start,a.end,'localB_CURVE.'+f+'.'+role]);
+ }
+ function bcRing(m,s){
+  const hd=node(s.value,141),all=byShared.get(m.index)??[];
+  if(!hd)return {why:'headNotLocalAuxiliary'};
+  const check=[s],seen=new Set(),parents=[];
+  let q=hd,previous=slot(hd,'previous').value;
+  while(q&&!seen.has(q.index)){
+   if(slot(q,'previous').value!==previous||slot(q,'shared_geometry').value!==m.index)return {why:'brokenReciprocity'};
+   seen.add(q.index);
+   const p=node(slot(q,'owner').value),fields=(validParents.get(p?.type)??[]).filter(f=>slot(p,f).value===m.index);
+   if(fields.length!==1)return {why:'noUniqueTypedOwnerBacklink.'+(p?.name??'unresolved')};
+   const f=fields[0],ref=slot(p,f);
+   if(p.type===137&&!bcChecked(ref,1762,'localSP_CURVE.b_curve.typedBCurveWithCheckedNurbs'))
+    return {why:'noPriorSPCurveChildProof'};
+   if(p.type===133&&!bcChecked(ref,1742,'localTRIMMED_CURVE.basis_curve.typedSharedBasisBacklink'))
+    return {why:'noPriorTrimBasisProof'};
+   if(p.type===68&&!auxFields.every(f=>bcChecked(slot(q,f),1725,'localGEOMETRIC_OWNER.'+f+'.')))
+    return {why:'noPriorSpunProfileProof'};
+   const nx=node(slot(q,'next').value,141);
+   if(!nx||slot(nx,'previous').value!==q.index)return {why:'brokenReciprocity'};
+   check.push(ref,...auxFields.map(f=>slot(q,f))); parents.push(p.name+'.'+f);
+   previous=q.index;q=nx;
+  }
+  if(q!==hd||seen.size!==all.length||!all.every(n=>seen.has(n.index)))return {why:'incompleteSharedGeometryRing'};
+  return {check,parents};
+ }
+ const rosterMap=new Map(),rosterSeen=new Set();
+ const carrierKinds=new Set([30,31,32,38,133,134,137,184]);
+ function rosterNode(id){
+  const q=node(id);
+  return q&&carrierKinds.has(q.type)&&['owner','next','previous'].every(f=>S.get(q.index)?.has(q.name+'.'+f))?q:null;
+ }
+ function rosterOwner(q){
+  const o=node(slot(q,'owner').value);
+  if(o?.type===12){
+   const h=['curve','boundary_curve'].filter(f=>S.get(o.index)?.has(o.name+'.'+f)&&slot(o,f).value===q.index);
+   return {body:o,fields:h.map(f=>slot(o,f)),role:h.length?'literalBodyHead':'sameBodyListOwner'};
+  }
+  if(o?.type===16&&sets.has(o.index)&&slot(o,'curve').value===q.index)
+   return {body:sets.get(o.index),fields:[slot(o,'curve'),slot(o,'owner')],role:'rawPrimaryEdgeBacklink'};
+  if(o?.type===17&&slot(o,'curve').value===q.index){
+   const e=node(slot(o,'edge').value,16), a=e&&node(slot(e,'fin').value,17), z=a&&node(slot(a,'other').value,17);
+   const b=e&&sets.get(e.index), local=bodyOfFin(o);
+   if(b&&a&&z&&a!==z&&[a,z].includes(o)&&slot(z,'other').value===a.index&&slot(a,'edge').value===e.index&&
+      slot(z,'edge').value===e.index&&a.values.sense==='+'&&z.values.sense==='-'&&local.body===b.index)
+    return {body:b,fields:[slot(o,'curve'),slot(o,'edge'),slot(e,'fin'),slot(e,'owner'),slot(a,'other'),slot(z,'other'),
+             ...local.chain.map(([a,f])=>slot(a,f))],role:'rawReciprocalSecondaryFIN'};
+  }
+  return null;
+ }
+ for(const seed of g.nodes.filter(q=>q.type===134)){
+  if(rosterSeen.has(seed.index)||!['owner','next','previous'].some(f=>slot(seed,f).value&&!bcChecked(slot(seed,f),1719,'localB_CURVE.')))continue;
+  const all=new Map(),todo=[seed];let invalid=false;
+  while(todo.length){
+   const m=todo.pop();
+   if(all.has(m.index))continue;
+   all.set(m.index,m);rosterSeen.add(m.index);
+   for(const [a,b] of [['next','previous'],['previous','next']]){
+    const id=slot(m,a).value;
+    if(!id)continue;
+    const n=rosterNode(id);
+    if(!n||slot(n,b).value!==m.index){invalid=true;continue;}
+    todo.push(n);
+   }
+  }
+  const ms=[...all.values()],rs=ms.map(rosterOwner);
+  const bodies=new Set(rs.filter(Boolean).map(s=>s.body.index));
+  const head=ms.filter(n=>!slot(n,'previous').value),tail=ms.filter(n=>!slot(n,'next').value);
+  const cyclic=!head.length&&!tail.length;
+  const ordered=new Set(),start=cyclic?seed:head[0];
+  let n=start;
+  while(n&&!ordered.has(n.index)){ordered.add(n.index);n=all.get(slot(n,'next').value);}
+  const shape=!invalid&&ordered.size===ms.length&&(cyclic?n===start:head.length===1&&tail.length===1&&!n);
+  const allOwners=rs.every(Boolean),anchored=rs.some(q=>q&&q.role!=='sameBodyListOwner');
+  if(!shape||bodies.size!==1||!allOwners||!anchored){
+   bcCount('listRefusal.'+(!shape?'incompleteReciprocalList':!allOwners?'unprovedOwner':bodies.size!==1?'mixedOwner':'noIndependentAnchor'));
+   continue;
+  }
+  bcCount(cyclic?'checkedCyclicRoster':'checkedLinearRoster');
+  bcCount('checkedRosterMembers',ms.length);
+  bcCount('checkedRosterSize.'+ms.length);
+  bcShift(ms.flatMap((n,i)=>['owner','next','previous'].map(f=>slot(n,f)).concat(rs[i].fields)),'nonnullCarrierRoster');
+  ms.forEach((n,i)=>rosterMap.set(n.index,{owner:rs[i].role,shape:cyclic?'sameBodyClosedRoster':'sameBodyLinearRoster'}));
+ }
+ for(const m of g.nodes.filter(q=>q.type===134)){
+  bcCount('records');
+  const ns=slot(m,'nurbs'),dt=slot(m,'data'),decl=defBC.get(m.type);
+  assert(node(ns.value,136)&&node(dt.value,135));
+  assert(bcChecked(ns,1742,'localB_CURVE.nurbs.typedNurbsCurveWithCheckedArrayExtents'));
+  assert(bcChecked(dt,1742,'localB_CURVE.data.typedCurveData'));
+  const an=node(ns.value,136),dd=node(dt.value,135);
+  const arr=[slot(an,'bspline_vertices'),slot(an,'knot_mult'),slot(an,'knots'),slot(dd,'analytic_form')];
+  assert(arr.every((s,i)=>bcChecked(s,1759,['localNurbsCurve.controlArrayPointer',
+   'localNurbsCurve.knotMultiplicityArrayPointer','localNurbsCurve.knotArrayPointer','localCurveData.literalNullAnalyticFormPointer'][i])));
+  const children=byChild.get(m.index)??[];
+  bcCount('allSPCurveUsers.'+children.length);
+  const fields=bcFields.map(f=>{
+   const ds=decl?.find(x=>x.name===f);
+   assert(ds?.kind==='p'&&ds.count===1&&ds.transmit!==false);
+   return slot(m,f);
+  });
+  const pending=fields.filter(s=>!bcChecked(s,1719,'localB_CURVE.'));
+  if(children.length&&slot(m,'owner').value===0)bcCount('checkedSPCurveChildWithNullOwner');
+  if(children.length&&slot(m,'owner').value!==0)bcCount('checkedSPCurveChildWithNonNullOwner');
+
+  bcCount('coarseSlotsPerCurve.'+pending.length);
+  if(!pending.length)continue;
+  const group=[ns,dt,...arr.slice(0,3),...fields,...children], positive=[];
+  for(const [i,s] of fields.entries()){
+   const f=bcFields[i];
+   if(!pending.includes(s)){bcCount('prior.'+f);continue;}
+   bcCount('coarse.'+f+'.'+(s.end-s.start));
+   if(!s.value){
+    bcAdd(m,f,'literalNull');
+    bcCount('null.'+f);
+    if(f==='geometric_owner'&&(byShared.get(m.index)??[]).length)bcCount('nullGeometricHeadDespiteInboundAux');
+    continue;
+   }
+   const target=node(s.value);
+   bcCount('nonnull.'+f+'.'+(target?.name??'unresolved'));
+   if(f==='geometric_owner'){
+    const rg=bcRing(m,s);
+    if(rg.check){
+     bcAdd(m,f,'checkedSharedGeometryRingHead');
+     positive.push(...rg.check);
+     for(const p of rg.parents)bcCount('ringParent.'+p);
+    }else bcCount('refused.'+f+'.'+rg.why);
+   }else if((f==='owner'||f==='next'||f==='previous')&&rosterMap.has(m.index)){
+    const verified=rosterMap.get(m.index),role=f==='owner'?verified.owner:verified.shape;
+    bcAdd(m,f,role);bcCount('linked.'+f+'.'+role);
+   }else bcCount('refused.'+f+'.notIndependentlyAnchored');
+  }
+  bcShift([...group,...positive],'fullTypedChildAndHeads');
+ }
+ bcRoles.sort((a,b)=>a[0]-b[0]);
+ assert(bcRoles.every(([a,z],i)=>a<z&&(!i||bcRoles[i-1][1]<=a)));
