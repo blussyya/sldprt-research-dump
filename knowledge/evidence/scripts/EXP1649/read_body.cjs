@@ -1,0 +1,21 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
+const {createHash}=require('node:crypto'),{inflateSync,inflateRawSync}=require('node:zlib');
+const [R,S,F,FILECFG]=process.argv.slice(2);
+const cfg=Number(FILECFG);
+const L=require(path.resolve(S,'EXP1284/native_selection.cjs')).library(path.resolve(R),path.resolve(S));
+const P=require(path.resolve(R,'src/parasolid/partition')),X=require(path.resolve(R,'src/parasolid/xt'));
+const raw=fs.readFileSync(F),hash=b=>createHash('sha256').update(b).digest('hex'),h=hash(raw),A=L.archive(raw);
+assert.equal(h,path.basename(F,'.sldprt'));
+const name=A.exact('Config-'+cfg+'-Partition')??(cfg===0?A.exact('Partition'):null);
+const part=P.sections(A.read(name),0,{inflate:inflateSync,inflateRaw:inflateRawSync});
+assert(!part.error);
+const section=part.out.findIndex(x=>x.kind==='partition');
+const b=Buffer.from(part.out[section].body),g=X.parse(b,true);
+assert(!g.error&&g.terminated&&g.consumed===g.total);
+const N=new Map(g.nodes.map(n=>[n.index,n])),body=L.bodies(g);
+const scopes=A.names.filter(n=>/^(?:Contents\/)?(?:Config-\d+-)?Partition$/i.test(n));
+const optional=A.names.filter(n=>/^(?:Contents\/)?Config-\d+-FeatureBodies\/LocalBodies$/i.test(n));
+const fetch=(type)=>g.nodes.filter(n=>n.name===type).map(({index,values})=>[index,values]);
+console.log(JSON.stringify({h,config:cfg,body,name,section,scope:scopes,optional,digest:hash(b),
+ data:Object.fromEntries(['BODY','REGION','SHELL','FACE','LOOP','FIN','EDGE','VERTEX','POINT','LINE','CIRCLE','PLANE','CYLINDER','B_CURVE','TRIMMED_CURVE','CONE','SWEPT_SURF','TORUS','SPUN_SURF','SPHERE'].map(k=>[k,fetch(k)]))}));
