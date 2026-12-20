@@ -1,0 +1,72 @@
+{
+ "net": {
+  "candidates": {
+   "cylinder": 9,
+   "tube": 27
+  },
+  "distinctDimensionTuples": 33,
+  "passes": {
+   "cylinder": 7,
+   "tube": 26
+  },
+  "refusals": [
+   {
+    "config": 0,
+    "face": 53,
+    "h": "05f2db1722dafa9ade700d63dc1046f98fcbb798451ffd068aec84353b7b92a0",
+    "status": "EXP1522 exact band refused"
+   },
+   {
+    "config": 0,
+    "face": 9,
+    "h": "8b546493713d676cfe499ca7cf884c985af40012e6ffbca0a5e550ca30591c95",
+    "status": "EXP1522 exact band refused"
+   },
+   {
+    "config": 0,
+    "face": 85,
+    "h": "d848ff41b1188aeaa94c854a3e96b7844c3cd295fe4a560ad13000bb525cd584",
+    "status": "EXP1522 exact band refused"
+   }
+  ],
+  "saveCodes": [
+   3800,
+   4100,
+   4400,
+   4700,
+   5000,
+   6000,
+   7000,
+   9000,
+   10000,
+   11000,
+   13000,
+   14000,
+   16000
+  ]
+ },
+ "original": {
+  "candidates": {
+   "cylinder": 1,
+   "tube": 4
+  },
+  "distinctDimensionTuples": 4,
+  "passes": {
+   "cylinder": 1,
+   "tube": 3
+  },
+  "refusals": [
+   {
+    "config": 0,
+    "face": null,
+    "h": "47b2b860af3fc46bbf8fa4e9cd8cc0d3fcf01c9fe0a8e2014d3eac910ce59d89",
+    "status": "not one selected raw solid BODY"
+   }
+  ],
+  "saveCodes": [
+   8000,
+   9000,
+   17000
+  ]
+ }
+}
