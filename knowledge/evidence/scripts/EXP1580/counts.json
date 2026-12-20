@@ -1,0 +1,60 @@
+{
+  "affectedStreams": 221,
+  "byLabel": {
+    "definitionDrafting.standardClassDeclaration": 2800,
+    "definitionMaterial.configZeroAppearanceCoefficientsCopyF64": 96,
+    "headerNativeBoundary.centerXYZMetresLE64": 168,
+    "headerNativeBoundary.halfDiagonalMetresLE64": 56,
+    "headerNativeBoundary.maximumXYZMetresLE64": 168,
+    "headerNativeBoundary.minimumXYZMetresLE64": 168,
+    "headerNativeBoundaryNearWitness.centerXYZMetresLE64": 24,
+    "headerNativeBoundaryNearWitness.halfDiagonalMetresLE64": 8,
+    "headerNativeBoundaryNearWitness.maximumXYZMetresLE64": 24,
+    "headerNativeBoundaryNearWitness.minimumXYZMetresLE64": 24
+  },
+  "countedSketchNameGapBytesOutside": 5568,
+  "deltaSHA256": "98db4eefb4cf3d03eeceb6ec912a5f193e952c25f0575cb39191d6e991ab6d2b",
+  "expandedExplicitUnknown": 188377,
+  "expandedExplicitUnknownChange": 10,
+  "extractedExplicitUnknown": 16953012,
+  "extractedExplicitUnknownChange": 0,
+  "labelConflicts": [],
+  "newBytesByFamily": {
+    "Config-N-ModelHeader": 240,
+    "Definition": 2896,
+    "Header2": 400
+  },
+  "newExpandedBytes": 18,
+  "newExpandedBytesByFamily": {
+    "VisualStates__ZLB": 18
+  },
+  "newExtractedBytes": 3536,
+  "oldConfigFeatureGapsOutside": 4036,
+  "preservedByPriorLabel": {},
+  "preservedBytes": 0,
+  "proposedExtractedBytes": 3536,
+  "refinedByLabel": {},
+  "refinedExtractedBytes": 0,
+  "remainingBytes": {
+    "expanded": 731,
+    "extracted": 6722000
+  },
+  "remainingCAMStream": 332068,
+  "remainingCMgr": 507155,
+  "remainingCnfgObjs": 23381,
+  "remainingConfigModelHeader": 56461,
+  "remainingConfigN": 830334,
+  "remainingDefinition": 97201,
+  "remainingDisplayLists": 638148,
+  "remainingDownstreamIdData": 0,
+  "remainingExpandedDisplayLists": 304,
+  "remainingExpandedVisualStates": 427,
+  "remainingHeader2": 63974,
+  "remainingMATERIALTREE": 0,
+  "remainingMBLinkData": 0,
+  "remainingOleItems": 0,
+  "remainingResolvedFeatures": 3737450,
+  "remainingSwiftSchema": 14761,
+  "remainingVisualStates": 273718,
+  "rotationSketchNameGapBytesOutside": 6000
+}
