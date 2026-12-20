@@ -1,0 +1,94 @@
+{
+  "ambient": [
+    {
+      "exclusions": 23,
+      "radiusMetres": "1/2000000000"
+    },
+    {
+      "exclusions": 14,
+      "radiusMetres": "1/1000000000"
+    },
+    {
+      "exclusions": 12,
+      "radiusMetres": "1/500000000"
+    },
+    {
+      "exclusions": 8,
+      "radiusMetres": "3/1000000000"
+    },
+    {
+      "exclusions": 8,
+      "radiusMetres": "7/2000000000"
+    },
+    {
+      "exclusions": 8,
+      "radiusMetres": "19/5000000000"
+    },
+    {
+      "exclusions": 5,
+      "radiusMetres": "1/250000000"
+    },
+    {
+      "exclusions": 4,
+      "radiusMetres": "81/20000000000"
+    },
+    {
+      "exclusions": 4,
+      "radiusMetres": "409/100000000000"
+    },
+    {
+      "exclusions": 3,
+      "radiusMetres": "41/10000000000"
+    },
+    {
+      "exclusions": 0,
+      "radiusMetres": "83/20000000000"
+    }
+  ],
+  "conditional": [
+    [
+      "net",
+      false,
+      2,
+      1,
+      3
+    ],
+    [
+      "net",
+      true,
+      0,
+      0,
+      16
+    ],
+    [
+      "net",
+      true,
+      4,
+      2,
+      19
+    ],
+    [
+      "original",
+      true,
+      0,
+      0,
+      8
+    ],
+    [
+      "original",
+      true,
+      2,
+      2,
+      24
+    ]
+  ],
+  "cylinderExact": 2,
+  "files": 4,
+  "limits": 70,
+  "sourceCodes": [
+    10000,
+    11000,
+    16000
+  ],
+  "torusExact": 0
+}
