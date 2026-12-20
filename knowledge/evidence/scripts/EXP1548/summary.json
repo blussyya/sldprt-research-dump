@@ -1,0 +1,46 @@
+{
+ "allStatus": {
+  "bounded polynomial carrier": 44,
+  "non-Bezier-aligned occupied span": 4
+ },
+ "direction agrees": {
+  "count": 40,
+  "parts": 3,
+  "positiveWitnessLowerMinZm": 12741979694658,
+  "vertexCompare": {
+   "edgeEndpoints": [
+    0,
+    33323
+   ],
+   "oppositeVertexOrder": [
+    4394643405622847897,
+    19083651905772779486
+   ],
+   "wrapperEndpoints": [
+    0,
+    1735
+   ]
+  },
+  "wholeDistanceUpperMaxZm": 780757983698554
+ },
+ "direction disagrees": {
+  "count": 4,
+  "parts": 1,
+  "positiveWitnessLowerMinZm": 105363345503201,
+  "vertexCompare": {
+   "edgeEndpoints": [
+    11313708498984792518,
+    11313708498984851397
+   ],
+   "oppositeVertexOrder": [
+    0,
+    13986
+   ],
+   "wrapperEndpoints": [
+    0,
+    1735
+   ]
+  },
+  "wholeDistanceUpperMaxZm": 1557598161189686
+ }
+}
