@@ -1,0 +1,49 @@
+{
+  "bytesByNewLabel": {
+    "nativeTopology.BODY.edge": 1074,
+    "nativeTopology.BODY.vertex": 958,
+    "nativeTopology.EDGE.next": 20584,
+    "nativeTopology.EDGE.owner": 20584,
+    "nativeTopology.EDGE.previous": 20584,
+    "nativeTopology.FACE.front_shell": 5980,
+    "nativeTopology.FACE.next": 5980,
+    "nativeTopology.FACE.next_front": 5980,
+    "nativeTopology.FACE.previous": 5980,
+    "nativeTopology.FACE.previous_front": 5980,
+    "nativeTopology.FACE.shell": 5980,
+    "nativeTopology.REGION.shell": 40,
+    "nativeTopology.SHELL.face": 1074,
+    "nativeTopology.SHELL.front_face": 1074,
+    "nativeTopology.SHELL.next": 40,
+    "nativeTopology.SHELL.nullDirectBody": 40,
+    "nativeTopology.SHELL.region": 40,
+    "nativeTopology.VERTEX.next": 14430,
+    "nativeTopology.VERTEX.owner": 14368,
+    "nativeTopology.VERTEX.previous": 14430
+  },
+  "bytesByPreservedLabel": {
+    "wireXT.BODY.vertex": 30,
+    "wireXT.VERTEX.owner": 62
+  },
+  "deltaSHA256": "4cbec4e3a86a7963597c58e296bb55e28db69dfcf0fd22e090fd3744f4623b5b",
+  "framesWithRefinements": 552,
+  "overallPlain": 20779260,
+  "priorOverallPlain": 20924460,
+  "refinedExpandedBytes": 145200,
+  "totals": {
+    "expandedBytes": 75183326,
+    "expandedCount": 1765,
+    "expandedExplicitUnknown": 188377,
+    "expandedGapCount": 50,
+    "expandedOutside": 731,
+    "expandedWithGaps": 9,
+    "extractedBytes": 178721829,
+    "extractedCount": 9087,
+    "extractedExplicitUnknown": 16951210,
+    "extractedGapCount": 132456,
+    "extractedOutside": 6695165,
+    "extractedWithGaps": 3113,
+    "physicalBytes": 81468633,
+    "physicalCount": 217
+  }
+}
