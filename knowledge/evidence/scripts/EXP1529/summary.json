@@ -1,0 +1,66 @@
+{
+ "net": {
+  "codes": [
+   5000,
+   6000,
+   7000,
+   8000,
+   9000,
+   11000,
+   12000,
+   13000,
+   14000,
+   15000
+  ],
+  "exact": {
+   "lower ring second": 22,
+   "rings at reference level": 39,
+   "rings with native vertex": 0
+  },
+  "failed": {
+   "1 rings fail": 813,
+   "2 rings fail": 15,
+   "failed band with sign disagreement": 9,
+   "failed ring at reference level": 6
+  },
+  "parts": 24,
+  "status": {
+   "circle centre not exactly coaxial": 37,
+   "circle normal not exactly parallel": 11,
+   "invalid exact circle frame": 11,
+   "invalid exact cone frame or angle": 38,
+   "literal cone equation disagrees": 828,
+   "not a direct native circle": 9,
+   "not a single full-ring FIN": 814,
+   "not exactly two loops": 529,
+   "strict exact conical band": 39
+  }
+ },
+ "original": {
+  "codes": [
+   17000
+  ],
+  "exact": {
+   "lower ring second": 0,
+   "rings at reference level": 1,
+   "rings with native vertex": 0
+  },
+  "failed": {
+   "1 rings fail": 89,
+   "2 rings fail": 3,
+   "failed band with sign disagreement": 3,
+   "failed ring at reference level": 0
+  },
+  "parts": 1,
+  "status": {
+   "circle centre not exactly coaxial": 17,
+   "circle normal not exactly parallel": 11,
+   "invalid exact cone frame or angle": 19,
+   "literal cone equation disagrees": 92,
+   "not a direct native circle": 8,
+   "not a single full-ring FIN": 45,
+   "not exactly two loops": 527,
+   "strict exact conical band": 1
+  }
+ }
+}
