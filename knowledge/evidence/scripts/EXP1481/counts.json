@@ -1,0 +1,44 @@
+{
+  "affectedStreams": 1,
+  "byLabel": {
+    "releaseBoxCopy.literalCentreMetresF64": 48,
+    "releaseBoxCopy.literalDiagonalMetresF64": 16
+  },
+  "countedSketchNameGapBytesOutside": 5568,
+  "deltaSHA256": "9f1628d3063e4b8e384efb53dd20cb0f5e7d043cf82428a78b23f4767c432664",
+  "expandedExplicitUnknown": 188367,
+  "extractedExplicitUnknown": 16921351,
+  "extractedExplicitUnknownChange": 0,
+  "labelConflicts": [],
+  "newBytesByFamily": {
+    "Config-N-ResolvedFeatures": 64
+  },
+  "newExtractedBytes": 64,
+  "oldConfigFeatureGapsOutside": 4036,
+  "preservedByPriorLabel": {},
+  "preservedBytes": 0,
+  "proposedExtractedBytes": 64,
+  "refinedByLabel": {},
+  "refinedExtractedBytes": 0,
+  "remainingBytes": {
+    "expanded": 749,
+    "extracted": 6809538
+  },
+  "remainingCAMStream": 332068,
+  "remainingCMgr": 554629,
+  "remainingCnfgObjs": 37907,
+  "remainingConfigModelHeader": 56701,
+  "remainingConfigN": 830376,
+  "remainingDefinition": 100097,
+  "remainingDisplayLists": 638148,
+  "remainingDownstreamIdData": 0,
+  "remainingExpandedDisplayLists": 304,
+  "remainingExpandedVisualStates": 445,
+  "remainingHeader2": 64374,
+  "remainingMATERIALTREE": 0,
+  "remainingMBLinkData": 0,
+  "remainingOleItems": 0,
+  "remainingResolvedFeatures": 3757008,
+  "remainingVisualStates": 273718,
+  "rotationSketchNameGapBytesOutside": 6000
+}
