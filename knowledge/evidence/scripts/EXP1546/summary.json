@@ -1,0 +1,142 @@
+{
+ "parts": 7,
+ "planes": {
+  "anchored": [
+   {
+    "edge": 1180,
+    "face": 2562,
+    "h": "f666f3426bc6d1b371ceacff018a4a7e56fa8a6e1d916afd2353ae8be6733665",
+    "vertexPlaneDistance": [
+     [
+      238453218653351251690699,
+      238453218653351251690700
+     ],
+     [
+      238453218653351251690699,
+      238453218653351251690700
+     ]
+    ],
+    "wrapperPlaneDistance": [
+     [
+      53200660011556456277798,
+      53200660011556456277799
+     ],
+     [
+      53200660011556456277798,
+      53200660011556456277799
+     ]
+    ]
+   },
+   {
+    "edge": 1182,
+    "face": 2562,
+    "h": "f666f3426bc6d1b371ceacff018a4a7e56fa8a6e1d916afd2353ae8be6733665",
+    "vertexPlaneDistance": [
+     [
+      339894253815190328358428,
+      339894253815190328358429
+     ],
+     [
+      144758743747131313133012,
+      144758743747131313133013
+     ]
+    ],
+    "wrapperPlaneDistance": [
+     [
+      339894253815190328358428,
+      339894253815190328358429
+     ],
+     [
+      144758743747131313133012,
+      144758743747131313133013
+     ]
+    ]
+   },
+   {
+    "edge": 11627,
+    "face": 2562,
+    "h": "f666f3426bc6d1b371ceacff018a4a7e56fa8a6e1d916afd2353ae8be6733665",
+    "vertexPlaneDistance": [
+     [
+      339894253815190328358428,
+      339894253815190328358429
+     ],
+     [
+      144758743747131313133012,
+      144758743747131313133013
+     ]
+    ],
+    "wrapperPlaneDistance": [
+     [
+      339894253815190328358428,
+      339894253815190328358429
+     ],
+     [
+      144758743747131313133012,
+      144758743747131313133013
+     ]
+    ]
+   }
+  ],
+  "incidences": 37,
+  "parallelRawAxis": 9,
+  "parallelRetainedXNormal": 0
+ },
+ "saveCodes": [
+  6000,
+  12000,
+  14000,
+  16000,
+  17000,
+  19000
+ ],
+ "scope": 255,
+ "unit": "1e-42 m except the normal-change comparison",
+ "vertexClosest": {
+  "literal normalization": 46,
+  "retain source axis": 106,
+  "retain source x direction": 34,
+  "unresolved": 62,
+  "vertexless": 7
+ },
+ "vertexErrors": {
+  "literal normalization": {
+   "lower": 53880936313214882811539,
+   "points": 496,
+   "upper": 93928631615079909846821427691522104
+  },
+  "retain source axis": {
+   "lower": 56461671515557696045394,
+   "points": 496,
+   "upper": 93928631615079909846821428989618172
+  },
+  "retain source x direction": {
+   "lower": 53880936313214881538921,
+   "points": 496,
+   "upper": 93928631615079909846821427691522104
+  }
+ },
+ "wrapperClosest": {
+  "literal normalization": 52,
+  "retain source axis": 98,
+  "retain source x direction": 48,
+  "unresolved": 57
+ },
+ "wrapperErrors": {
+  "literal normalization": {
+   "lower": 1948245312,
+   "points": 510,
+   "upper": 216389311423061159938214384
+  },
+  "retain source axis": {
+   "lower": 17108578330759239568248,
+   "points": 510,
+   "upper": 199074236497111405842743035
+  },
+  "retain source x direction": {
+   "lower": 1948245312,
+   "points": 510,
+   "upper": 216389311423061159938214384
+  }
+ }
+}
