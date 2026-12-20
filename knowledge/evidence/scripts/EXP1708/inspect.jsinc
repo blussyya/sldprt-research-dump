@@ -1,0 +1,88 @@
+const vertexRoles=[],vertexReject=[],vertexCounts={},vertexControls={};
+ function count(k,n=1){bump(vertexCounts,k,n);}
+ function select(n,f,k){const w=slot(n,f);vertexRoles.push([w.start,w.end,'local'+n.name+'.'+f+'.'+k]);}
+ function shifted(spec,k){
+  for(const a of [-4,-2,2,4]){
+   bump(vertexControls,k+'Tests');
+   if(spec.every(s=>{const q=ptr(s.start+a);return q?.[0]===s.value&&q[1]===s.end-s.start;}))
+    bump(vertexControls,k+'Matches');
+  }
+ }
+ const bodyVertices=new Map();
+ for(const b of g.nodes.filter(x=>x.type===12)){
+  const roster=[],seen=new Set();let p=b.values.vertex,prev=0;
+  let why=null;
+  while(p){
+   const v=node(p,18);
+   if(!v||seen.has(p)||v.values.previous!==prev||v.values.owner!==b.index){
+    why=!v?'nonVertex':seen.has(p)?'cycle':v.values.previous!==prev?'previous':'owner';
+    break;
+   }
+   seen.add(p);roster.push(v);prev=p;p=v.values.next;
+  }
+  const competing=g.nodes.filter(n=>n.type===18&&n.values.owner===b.index&&!seen.has(n.index));
+  if(why||competing.length){count('bodyVertexRefused');vertexReject.push([b.index,why??'unlistedOwner',competing.length]);continue;}
+  if(!roster.length){count('bodyVertexEmpty');continue;}
+  count('bodyVertexRoster');count('bodyVertexMembers',roster.length);
+  shifted([slot(b,'vertex'),...roster.flatMap(v=>['owner','next','previous'].map(f=>slot(v,f)))],'bodyVertex');
+  for(const v of roster){
+   assert(!bodyVertices.has(v.index));bodyVertices.set(v.index,b);
+   select(v,'owner','sameBody');
+   for(const f of ['next','previous']) {select(v,f,v.values[f]?'sameBodyRoster':'literalNull');if(!v.values[f])count('vertexNull.'+f);}
+  }
+ }
+ const users=new Map();
+ for(const v of g.nodes.filter(n=>n.type===18&&n.values.point)){
+  const l=users.get(v.values.point)??[];l.push(v.index);users.set(v.values.point,l);
+ }
+ const rosterMembers=new Map();
+ for(const p of g.nodes.filter(n=>n.type===29)){
+  count('pointCount');
+  const v=node(p.values.owner,18), b=v&&bodyVertices.get(v.index);
+  const exact=!!b&&v.values.point===p.index&&users.get(p.index)?.length===1;
+  if(!exact){count('pointOwnerUnverified');if(vertexReject.length<30)vertexReject.push([p.index,'pointOwnerOrDuplicate',p.values.owner,users.get(p.index)?.length??0]);continue;}
+  count('pointVertexReciprocal');
+  const controls=[slot(v,'point'),slot(p,'owner'),slot(v,'owner')];
+  const m=rosterMembers.get(b.index)??new Map();
+  m.set(p.index,[p,v]);rosterMembers.set(b.index,m);
+  if(p.values.next===0&&p.values.previous===0)count('pointPairNull');
+  for(const f of ['next','previous']){
+   const u=node(p.values[f],29), x=u&&node(u.values.owner,18);
+   if(u&&x&&v.values[f]===x.index)count('pointLinkFollowsVertex.'+f);
+   else if(!p.values[f]&&!v.values[f])count('pointLinkNullMatchesVertex.'+f);
+   else count('pointLinkDiffersFromVertex.'+f);
+  }
+  if(!p.values.attributes_groups){
+   shifted([...controls,slot(p,'attributes_groups')],'pointNullAttribute');
+   select(p,'attributes_groups','literalNull');count('pointNullAttribute');
+  }else {count('pointNonNullAttributeRefused');if(vertexReject.length<30)vertexReject.push([p.index,'pointNonNullAttribute',p.values.attributes_groups]);}
+ }
+ for(const [b,m] of rosterMembers){
+  const empty=f=>[...m.values()].filter(([p])=>p.values[f]===0);
+  const heads=empty('previous'), tails=empty('next');
+  const circular=!heads.length&&!tails.length;
+  if(!circular&&(heads.length!==1||tails.length!==1)){
+   count('pointRosterRefusedEnds');vertexReject.push([b,'pointEnds',m.size,heads.length,tails.length]);continue;
+  }
+  const seed=circular?m.values().next().value[0]:heads[0][0];
+  const visited=new Set();let p=seed,valid=true;
+  while(p&&!visited.has(p.index)){
+   visited.add(p.index);
+   for(const [f,g] of [['next','previous'],['previous','next']]){
+    const t=m.get(p.values[f]);
+    if(p.values[f]&&(!t||t[0].values[g]!==p.index||t[0].index===p.index&&m.size!==1))valid=false;
+   }
+   p=m.get(p.values.next)?.[0]??null;
+  }
+  if(!valid||visited.size!==m.size||(circular?p!==seed:p!==null)){
+   count('pointRosterRefusedLinks');vertexReject.push([b,'pointLinks',m.size,visited.size]);continue;
+  }
+  count(circular?'pointCircularRoster':'pointLinearRoster');count('pointRosterMembers',m.size);
+  for(const [p,v] of m.values()){
+   shifted([slot(v,'point'),slot(p,'owner'),slot(v,'owner'),slot(p,'next'),slot(p,'previous')],'pointRosterMember');
+   for(const f of ['next','previous'])select(p,f,p.values[f]?(circular?'sameBodyClosedRoster':'sameBodyLinearRoster'):'literalNull');
+  }
+ }
+ count('vertexWithoutVerifiedBody',g.nodes.filter(n=>n.type===18).length-bodyVertices.size);
+ vertexRoles.sort((a,b)=>a[0]-b[0]);
+ assert(vertexRoles.every(([a,z],i)=>a<z&&(!i||vertexRoles[i-1][1]<=a)));
