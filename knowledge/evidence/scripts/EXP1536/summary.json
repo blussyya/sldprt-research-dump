@@ -1,0 +1,89 @@
+{
+ "groups": {
+  "net": {
+   "boundaryChart": {
+    "count": 15,
+    "maxUpper": 3700917,
+    "minLower": 2744
+   },
+   "boundaryLimits": {
+    "count": 4,
+    "maxUpper": 247978759834,
+    "minLower": 14787
+   },
+   "distinctPassingInputs": 2,
+   "reversedBranchVertices": {
+    "count": 4,
+    "maxUpper": 40060086298671912597,
+    "minLower": 247978783778
+   },
+   "spineChart": {
+    "count": 19,
+    "maxUpper": 1556332,
+    "minLower": 1868
+   },
+   "spineLimits": {
+    "count": 4,
+    "maxUpper": 247978756786,
+    "minLower": 3936
+   },
+   "status": {
+    "edge and LIMIT select different branches": 1,
+    "literal shifted radius disagrees": 4,
+    "not constant round range": 2,
+    "two separated global contact branches": 2,
+    "whole-azimuth separation unproved": 1
+   },
+   "strictlyWorseOppositeVertexDisplacement": 4,
+   "vertices": {
+    "count": 4,
+    "maxUpper": 247978759834,
+    "minLower": 14787
+   }
+  },
+  "original": {
+   "boundaryChart": {
+    "count": 22,
+    "maxUpper": 106665329,
+    "minLower": 1592
+   },
+   "boundaryLimits": {
+    "count": 12,
+    "maxUpper": 3300043325266,
+    "minLower": 2298
+   },
+   "distinctPassingInputs": 4,
+   "reversedBranchVertices": {
+    "count": 12,
+    "maxUpper": 21378036460289094341,
+    "minLower": 955396648107
+   },
+   "spineChart": {
+    "count": 36,
+    "maxUpper": 52804223,
+    "minLower": 1522
+   },
+   "spineLimits": {
+    "count": 12,
+    "maxUpper": 3300043345714,
+    "minLower": 3356
+   },
+   "status": {
+    "co-support is not opposite operand": 6,
+    "edge and LIMIT select different branches": 6,
+    "literal shifted radius disagrees": 12,
+    "no direct raw EDGE intersection": 22,
+    "not constant round range": 7,
+    "not two literal spine cylinders": 156,
+    "two separated global contact branches": 6
+   },
+   "strictlyWorseOppositeVertexDisplacement": 12,
+   "vertices": {
+    "count": 12,
+    "maxUpper": 3300040383012,
+    "minLower": 6766
+   }
+  }
+ },
+ "unit": "1e-21 m"
+}
