@@ -1,0 +1,95 @@
+{
+  "groups": {
+    "net": {
+      "decimalTaggedMatch": 1246744,
+      "fields": 589414,
+      "finite": 1246744,
+      "hexMatch": 1418822,
+      "negativeZero": 117508,
+      "nonfinite": 0,
+      "omittedFields": 0,
+      "parsedMatch": 1418822,
+      "plainJSONLoss": 117508,
+      "sentinel": 172078,
+      "words": 1418822
+    },
+    "original": {
+      "decimalTaggedMatch": 2325260,
+      "fields": 492361,
+      "finite": 2325260,
+      "hexMatch": 2456546,
+      "negativeZero": 35903,
+      "nonfinite": 0,
+      "omittedFields": 0,
+      "parsedMatch": 2456546,
+      "plainJSONLoss": 35903,
+      "sentinel": 131286,
+      "words": 2456546
+    }
+  },
+  "parts": {
+    "net": 999,
+    "original": 215
+  },
+  "sections": [
+    [
+      "net",
+      "primary",
+      "BE",
+      999
+    ],
+    [
+      "original",
+      "legacy",
+      "BE",
+      1
+    ],
+    [
+      "original",
+      "legacy",
+      "LE",
+      1
+    ],
+    [
+      "original",
+      "local",
+      "BE",
+      286
+    ],
+    [
+      "original",
+      "primary",
+      "BE",
+      213
+    ]
+  ],
+  "signedZeroLossByType": {
+    "BLENDED_EDGE": 0,
+    "BODY": 0,
+    "BSPLINE_VERTICES": 73,
+    "CHART": 0,
+    "CIRCLE": 46414,
+    "CONE": 4085,
+    "CYLINDER": 27178,
+    "EDGE": 0,
+    "ELLIPSE": 2625,
+    "FACE": 0,
+    "HELIX_CU_FORM": 42,
+    "HELIX_SU_FORM": 39,
+    "KNOT_SET": 0,
+    "LIMIT": 0,
+    "LINE": 48607,
+    "OFFSET_SURF": 0,
+    "PLANE": 20955,
+    "POINT": 82,
+    "SPHERE": 45,
+    "SPUN_SURF": 202,
+    "SP_CURVE": 0,
+    "SURFACE_DATA": 0,
+    "SWEPT_SURF": 2307,
+    "TORUS": 642,
+    "TRANSFORM": 0,
+    "TRIMMED_CURVE": 115,
+    "VERTEX": 0
+  }
+}
