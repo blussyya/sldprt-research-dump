@@ -1,0 +1,94 @@
+const spRoles=[],spReject=[],spCounts={},spControls={};
+ const count=(k,n=1)=>bump(spCounts,k,n);
+ const priorSp=new Map((oldSpDependencies[key(r.h.slice(0,8),r.stream,r.frame)]??[]).map(([a,z,k])=>[a,[z,k]]));
+ const def=new Map(g.edits.map(n=>[n.type,n.fields]));
+ const auxOwner=new Map(), auxShared=new Map();
+ const supports=new Set([50,51,52,53,54,56,59,60,67,68,124]);
+ for(const n of g.nodes.filter(n=>n.type===141)){
+  const own=slot(n,'owner').value,sh=slot(n,'shared_geometry').value;
+  const a=auxOwner.get(own)??[],b=auxShared.get(sh)??[];
+  a.push(n);b.push(n);auxOwner.set(own,a);auxShared.set(sh,b);
+ }
+ function has(n,f){return S.get(n.index)?.has(n.name+'.'+f);}
+ function checkedSp(s,p){
+  const k=priorSp.get(s.start);
+  return !!k&&k[0]===s.end&&k[1].startsWith(p);
+ }
+ function spCarrierRole(n){
+  const x=slot(n,'owner'),o=node(x.value),p=priorSp.get(x.start);
+  if(p?.[0]===x.end&&p[1].startsWith('local'+n.name+'.owner.')&&o?.type===12)
+   return {kind:'BODY-list structural role',fields:[x]};
+  if(o?.type===16&&sets.has(o.index)&&slot(o,'curve').value===n.index)
+   return {kind:'direct primary EDGE',fields:[x,slot(o,'curve'),slot(o,'owner')]};
+  if(o?.type===17&&slot(o,'curve').value===n.index){
+   const e=node(slot(o,'edge').value,16), f=e&&node(slot(e,'fin').value,17), peer=f&&node(slot(f,'other').value,17);
+   const b=e&&sets.get(e.index), trace=bodyOfFin(o);
+   if(b&&f&&peer&&f!==peer&&[f,peer].includes(o)&&slot(peer,'other').value===f.index&&
+      slot(peer,'edge').value===e.index&&slot(f,'edge').value===e.index&&f.values.sense==='+'&&peer.values.sense==='-'&&trace.body===b.index)
+    return {kind:'reciprocal secondary FIN',fields:[x,slot(o,'curve'),slot(o,'edge'),slot(e,'fin'),
+     slot(e,'owner'),slot(f,'other'),slot(peer,'other'),...trace.chain.map(([n,f])=>slot(n,f))]};
+  }
+  return null;
+ }
+ const auxSlots=['owner','next','previous','shared_geometry'];
+ function addSp(n,f,tag){
+  const s=slot(n,f);spRoles.push([s.start,s.end,'localSP_CURVE.'+f+'.'+tag]);count('slotWidth.'+f+'.'+(s.end-s.start));
+ }
+ function verifySp(w,k){
+  for(const a of [-4,-2,2,4]){
+   bump(spControls,k+'Tests');
+   if(w.every(s=>{const q=ptr(s.start+a);return q?.[0]===s.value&&q[1]===s.end-s.start;}))
+    bump(spControls,k+'Matches');
+  }
+ }
+ for(const n of g.nodes.filter(n=>n.type===137)){
+  count('spCurveRecords');
+  const fields=def.get(137);
+  for(const f of ['surface','b_curve','original']){
+   const d0=fields.find(d=>d.name===f);assert(d0?.kind==='p'&&d0.count===1&&d0.transmit!==false);
+   assert(has(n,f));
+  }
+  const surf=slot(n,'surface'), bc=slot(n,'b_curve'), old=slot(n,'original');
+  const sf=node(surf.value), cv=node(bc.value,134);
+  assert(sf&&supports.has(sf.type)&&cv);
+  const original=node(old.value);
+  assert(old.value===0&&!original);
+  count('supports.'+sf.name);
+  const hostUse=(auxOwner.get(n.index)??[]).filter(m=>slot(m,'shared_geometry').value===sf.index&&
+    auxSlots.every(f=>checkedSp(slot(m,f),'localGEOMETRIC_OWNER.'+f+'.')&&
+      priorSp.get(slot(m,f).start)[1]==={
+       owner:'localGEOMETRIC_OWNER.owner.typedSurfaceParentBacklink',
+       next:'localGEOMETRIC_OWNER.next.reciprocalSupportRingMember',
+       previous:'localGEOMETRIC_OWNER.previous.reciprocalSupportRingMember',
+       shared_geometry:'localGEOMETRIC_OWNER.shared_geometry.sameTypedSurface'
+      }[f]));
+  const host=hostUse.length===1?hostUse[0]:null;
+  if(host){count('hostReciprocal');addSp(n,'surface','typedSupportWithReciprocalAuxiliary');}
+  else {count('hostWithoutProvenBacklink');addSp(n,'surface','typedLocalSupportReference');}
+  const nurbs=slot(cv,'nurbs'), data=slot(cv,'data');
+  const B=node(nurbs.value,136), D=node(data.value,135);
+  const hasChildren=B&&D&&checkedSp(nurbs,'localB_CURVE.nurbs.typedNurbsCurveWithCheckedArrayExtents')&&
+    checkedSp(data,'localB_CURVE.data.typedCurveData');
+  assert(hasChildren);
+  count('bCurveWithCheckedNurbs');addSp(n,'b_curve','typedBCurveWithCheckedNurbs');
+  addSp(n,'original','literalNull');
+  count('originalLiteralNull');
+  const direct=spCarrierRole(n), wrapperRoles=new Set(), owned=[];
+  count('spOwnRole.'+(direct?.kind??'no independent carrier hook'));
+  for(const m of auxShared.get(n.index)??[]){
+   const t=node(slot(m,'owner').value,133);
+   if(!t||slot(t,'basis_curve').value!==n.index||
+       !checkedSp(slot(t,'basis_curve'),'localTRIMMED_CURVE.basis_curve.typedSharedBasisBacklink')||
+       !auxSlots.every(f=>checkedSp(slot(m,f),'localGEOMETRIC_OWNER.'+f+'.')))continue;
+   count('checkedWrapperLink');
+   const w=spCarrierRole(t);
+   if(!w){count('checkedWrapperNoCarrierHook');continue;}
+   wrapperRoles.add(w.kind);owned.push(slot(t,'basis_curve'),...w.fields);
+  }
+  const wrappers=[...wrapperRoles].sort();
+  count('wrapperRoles.'+(wrappers.join('+')||'none independently bound'));
+  verifySp([surf,bc,old,nurbs,data,...(host?auxSlots.map(f=>slot(host,f)):[]),...(direct?.fields??[]),...owned],'completeDependency');
+  if(!host&&spReject.length<32)spReject.push([n.index,'typed support without admitted backlink',surf.start]);
+ }
+ spRoles.sort((a,b)=>a[0]-b[0]);
+ assert(spRoles.every(([a,z],i)=>a<z&&(!i||spRoles[i-1][1]<=a)));
