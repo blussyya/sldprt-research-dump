@@ -1,0 +1,133 @@
+{
+  "file": "77b81e1ca94b266e4c977bb3ec8fbb9cac294f394ff9d5a2b2b208fb401e0f1a",
+  "config": [
+    10,
+    42205,
+    "cbf9e859bfde7b39ad7f0a95bf840c1bc683811e1f5020fd52ca0ea5d359a73b"
+  ],
+  "native": [
+    11,
+    93391,
+    "a89619f2391f87a7b2534019cfa142586f28a8e9fdb60d9f0fe8383bb67a6b23"
+  ],
+  "axisClass": 24609,
+  "axisData": 24769,
+  "axisId": 49,
+  "slots": [
+    [
+      24926,
+      4
+    ],
+    [
+      25049,
+      3
+    ]
+  ],
+  "planeRef": 24885,
+  "patternClass": 25147,
+  "patternId": 53,
+  "axisRef": 26946,
+  "axisWord": [
+    26988,
+    49
+  ],
+  "countAt": 25616,
+  "count": 15,
+  "angleAt": 26283,
+  "angle": 0.41887902047864,
+  "turn": 1.4210854715202004e-14,
+  "vertexOrbits": {
+    "15": 24
+  },
+  "edgeOrbits": {
+    "1": 6,
+    "15": 36
+  },
+  "faceOrbits": {
+    "1": 9,
+    "15": 12
+  },
+  "maxVertexErrorMetres": 1.3880563087875762e-15,
+  "vertexControls": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "intersectionCharts": 120,
+  "unequalChartLengths": 16,
+  "chartMatchesAtOneNm": 0,
+  "lowestChartMismatchMetres": 1.8638411627796134e-8,
+  "highestChartMismatchMetres": 7.26219016602454e-8,
+  "chartWitnesses": {
+    "residuals": {
+      "torus": {
+        "points": 496,
+        "minMetres": 0,
+        "maxMetres": 2.42861286636753e-17,
+        "withinOneNm": 496
+      },
+      "cylinder": {
+        "points": 496,
+        "minMetres": 0,
+        "maxMetres": 2.7755575615628914e-17,
+        "withinOneNm": 496
+      }
+    },
+    "chartPairs": 104,
+    "tangentComparisons": 416,
+    "deltaMetres": [
+      2.5782828404145976e-9,
+      7.26219016602454e-8
+    ],
+    "normalDeltaMetres": [
+      1.417797433650661e-16,
+      1.3542226276984408e-13
+    ],
+    "gradientCross": [
+      0.9495487721831424,
+      0.9987156651875003
+    ],
+    "normalExceedsOneNm": 0,
+    "controls": {
+      "torus": 0,
+      "cylinder": 0
+    },
+    "differentF32": {
+      "metres": 409,
+      "millimetres": 406
+    }
+  },
+  "chartPhase": {
+    "limits": {
+      "n": 120,
+      "withinNm": 120,
+      "min": 0,
+      "max": 0
+    },
+    "equalChord": {
+      "n": 120,
+      "withinNm": 0,
+      "min": 0.0009364428911541253,
+      "max": 0.0071327039718334755
+    },
+    "cylinderPhase": {
+      "n": 120,
+      "withinNm": 0,
+      "min": 0.0004169421736401971,
+      "max": 0.004861852381189535
+    },
+    "torusLongitude": {
+      "n": 120,
+      "withinNm": 0,
+      "min": 0.00044354515162451773,
+      "max": 0.0023207790204255027
+    },
+    "torusMinor": {
+      "n": 120,
+      "withinNm": 0,
+      "min": 0.0003782948166061363,
+      "max": 0.004710785474850422
+    }
+  }
+}
