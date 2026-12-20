@@ -1,0 +1,96 @@
+const trimRoles=[],trimReject=[],trimCounts={},trimControls={};
+ const count=(k,n=1)=>bump(trimCounts,k,n);
+ const frameKey=key(r.h.slice(0,8),r.stream,r.frame);
+ const earlier=trimEarlier[frameKey];
+ const alt=new Map();
+ if(earlier){
+  assert.deepEqual(earlier.slice(0,5),[sha(bytes),r.streamDigest,r.h,r.code,r.config]);
+  for(const o of earlier[5]){assert(!alt.has(o[1]));alt.set(o[1],o);}
+ }
+ const earlierSlots=new Map((trimPrior[frameKey]??[]).map(([a,z,name])=>[a,[z,name]]));
+ const spansByNode=new Map(), definitions=new Map(g.edits.map(n=>[n.type,n.fields]));
+ for(const s of g.spans)if(s.node!==undefined){
+  const m=spansByNode.get(s.node)??new Map();m.set(s.label,s);spansByNode.set(s.node,m);
+ }
+ function get(n,f){return spansByNode.get(n.index)?.get(n.name+'.'+f);}
+ function ch(n){
+  const s=get(n,'sense');
+  if(!s)return null;
+  assert(node(n.index,n.type)&&s.kind==='c'&&s.start>=n.start&&s.end===s.start+1&&s.end<=n.end&&s.value===n.values.sense);
+  assert(String.fromCharCode(bytes[s.start])===s.value);
+  return s;
+ }
+ function param(n,f){
+  const s=get(n,f);
+  if(!s)return null;
+  assert(s.kind==='f'&&s.end===s.start+8&&s.start>=n.start&&s.end<=n.end);
+  const x=d.getFloat64(s.start,false);
+  assert(Object.is(x===-3.14158e13?null:x,s.value)&&Object.is(s.value,n.values[f]));
+  return s;
+ }
+ function role(n){
+  const a=slot(n,'owner'),o=node(a.value);
+  const p=earlierSlots.get(a.start);
+  if(o?.type===12&&p?.[0]===a.end&&p[1].startsWith('localTRIMMED_CURVE.owner.body'))
+   return {name:'checked BODY roster',fields:[a]};
+  const direct=o?.type===16&&sets.has(o.index)&&slot(o,'curve').value===n.index;
+  const secondary=o?.type===17&&slot(o,'curve').value===n.index;
+  const e=direct?o:secondary&&node(slot(o,'edge').value,16),body=e&&sets.get(e.index);
+  if(!e||!body)return null;
+  const f=node(slot(e,'fin').value,17), peer=f&&node(slot(f,'other').value,17);
+  if(!f||!peer||f===peer||slot(f,'edge').value!==e.index||slot(peer,'edge').value!==e.index||
+     slot(peer,'other').value!==f.index||ch(f)?.value!=='+'||ch(peer)?.value!=='-')return null;
+  const pa=bodyOfFin(f),pb=bodyOfFin(peer);
+  if([pa,pb].some(v=>v.status!=='bound'&&v.status!=='noLoop')||
+     [pa,pb].some(v=>v.status==='bound'&&v.body!==body.index))return null;
+  if(secondary&&(![f,peer].includes(o)||bodyOfFin(o).body!==body.index))return null;
+  return {name:direct?'direct primary EDGE':'reciprocal secondary FIN',edge:e.index,body:body.index,
+    fins:[peer.index,f.index],fields:[a,slot(e,'fin'),slot(e,'owner'),slot(f,'other'),slot(peer,'other'),
+    ...(secondary?[slot(o,'curve'),slot(o,'edge')]:[slot(e,'curve')])]};
+ }
+ function shiftsTrim(field,ptrs){
+  for(const off of [-4,-2,2,4]){
+   bump(trimControls,'completeStorageShifts');
+   const shifted=ptrs.every(x=>{const q=ptr(x.start+off);return q?.[0]===x.value&&q[1]===x.end-x.start;});
+   if(bytes[field.start+off]===bytes[field.start])bump(trimControls,'isolatedOctetShiftMatches');
+   if(shifted&&bytes[field.start+off]===bytes[field.start])bump(trimControls,'completeStorageMatches');
+  }
+ }
+ for(const n of g.nodes.filter(n=>n.type===133)){
+  count('trimRecords');
+  const def=definitions.get(n.type)?.find(k=>k.name==='sense'), s=ch(n);
+  if(!s||def?.kind!=='c'||def.count!==1||def.transmit===false){count('senseAbsent');continue;}
+  if(!['+','-'].includes(s.value)){count('otherRawSense');continue;}
+  const basis=slot(n,'basis_curve'), b=node(basis.value), t0=param(n,'parm_1'), t1=param(n,'parm_2');
+  const r0=role(n), stored=earlierSlots.get(basis.start), established=stored?.[0]===basis.end&&stored[1]==='localTRIMMED_CURVE.basis_curve.typedSharedBasisBacklink';
+  if(established)count('basisWithPriorTypedBacklink');
+  count('rawSense.'+s.value); count('storageRole.'+(r0?.name??'no independently bound carrier'));
+  trimRoles.push([s.start,s.end,'localTRIMMED_CURVE.sense.'+(s.value==='+'?'literalPlusOctet':'literalMinusOctet')]);
+  shiftsTrim(s,[basis,slot(n,'owner'),...(r0?.fields??[])]);
+  const ds=b&&ch(b), fin=alt.get(n.index);
+  if(!b||!ds||!['+','-'].includes(ds.value)){count('basisWithoutCheckedSense.'+(b?.name??'untyped'));assert(!fin);continue;}
+  if(t0?.value==null||t1?.value==null||!Number.isFinite(t0.value)||!Number.isFinite(t1.value)){
+   count('parameterMissingOrNonfinite.'+b.name);assert(!fin);continue;
+  }
+  const order=t0.value<t1.value?1:t0.value>t1.value?-1:0, pred=s.value===ds.value?1:-1;
+  count('parameterOrder.'+b.name+'.'+order);
+  if(!order){count('zeroParameterSpan.'+b.name);assert(!fin);continue;}
+  count((order===pred?'productAgrees.':'negatedProductAgrees.')+b.name);
+  count('roleOrder.'+(r0?.name??'no independently bound carrier')+'.'+(order===pred?'agrees':'opposite'));
+  if(order===(s.value==='+'?1:-1))count('wrapperOnlyAgrees.'+b.name);
+  if(order===(ds.value==='+'?1:-1))count('basisOnlyAgrees.'+b.name);
+  if(order!==pred&&trimReject.length<30)trimReject.push([n.index,b.index,b.name,s.start,'opposite literal parameter order',r0?.name??null]);
+  if(!fin)continue;
+  const [n0,trim,b0,et,body,ts,bs,pair,exact,o,agrees,p0,p1]=fin;
+  assert(trim===n.index&&b.index===b0&&r0?.name==='direct primary EDGE'&&r0.edge===et&&r0.body===body);
+  assert.deepEqual(pair,r0.fins);
+  assert(ts===s.value&&bs===ds.value&&o===order&&agrees===(order===pred));
+  assert.deepEqual([t0.start,t0.end],p0);assert.deepEqual([t1.start,t1.end],p1);
+  count('earlierIdentityJoin.'+n0);
+  count('earlierEndpointResult.'+n0+'.'+(exact?'exact':'not certified'));
+  if(exact)assert(order===pred);
+  alt.delete(n.index);
+ }
+ assert.equal(alt.size,0);
+ trimRoles.sort((a,b)=>a[0]-b[0]);
+ assert(trimRoles.every(([a,z],i)=>a<z&&(!i||trimRoles[i-1][1]<=a)));
