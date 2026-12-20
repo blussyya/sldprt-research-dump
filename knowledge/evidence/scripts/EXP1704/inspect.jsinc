@@ -1,0 +1,121 @@
+ const finRoles=[], finReject=[];
+ const controlsFin={},countsFin={};
+ const bumpF=(k,v=1)=>bump(countsFin,k,v);
+ const family=(s,l)=>finRoles.push([s.start,s.end,'localFIN.'+l]);
+ const schema=g.edits.find(x=>x.type===FIN)?.fields??[];
+ const def=(field,kind)=>schema.some(s=>s.name===field&&s.kind===kind&&s.count===1);
+ assert(def('attributes_groups','p')&&def('sense','c'));
+ const rings=new Map(),senseMembers=new Set();
+ const lineCases=finiteLine[sha(bytes)]??[];
+ const linePair=new Map(lineCases.map(x=>[x[0],x.slice(1)]));
+ const checkedLine=[];
+ function ring(l){
+  if(rings.has(l.index))return rings.get(l.index);
+  const ids=new Map();
+  let cur=node(l.values.fin,FIN),result=null;
+  while(cur&&cur.values.loop===l.index){
+   if(ids.has(cur.index)){
+    if(cur.index===l.values.fin)result=ids;
+    break;
+   }
+   ids.set(cur.index,cur);
+   const next=node(cur.values.forward,FIN);
+   if(!next||next.values.backward!==cur.index)break;
+   slot(cur,'loop');slot(cur,'forward');slot(next,'backward');
+   cur=next;
+  }
+  slot(l,'fin');
+  rings.set(l.index,result);
+  return result;
+ }
+ const compareWitness=(raw,key)=>{
+  for(const d0 of [-4,-2,2,4]){
+   bump(controlsFin,key+'ShiftComparisons');
+   if(raw.every(s=>{
+    if(s.kind==='c')return bytes[s.start+d0]===s.value.charCodeAt(0);
+    const q=ptr(s.start+d0);return q?.[0]===s.value&&s.start+q[1]===s.end;
+   }))bump(controlsFin,key+'ShiftMatches');
+  }
+ };
+ function senseRaw(f){
+  const s=SENSE.get(f.index);
+  assert(s?.kind==='c'&&s.start>=f.start&&s.end<=f.end&&s.end===s.start+1);
+  assert.equal(String.fromCharCode(bytes[s.start]),f.values.sense);
+  return s;
+ }
+ for(const e of g.nodes.filter(x=>x.type===EDGE)){
+  const body=sets.get(e.index);
+  if(!body)continue;
+  const A=node(e.values.fin,FIN),B=A&&node(A.values.other,FIN);
+  if(!A||!B||A.index===B.index||B.values.other!==A.index||
+     A.values.edge!==e.index||B.values.edge!==e.index||A.values.sense!=='+'||B.values.sense!=='-'){
+   bumpF('unconfirmedStoredEdgePair');continue;
+  }
+  const a=senseRaw(A),b=senseRaw(B);
+  compareWitness([slot(e,'fin'),slot(e,'owner'),a,b,...[A,B].flatMap(f=>['edge','other'].map(k=>slot(f,k)))],'edgePair');
+  family(a,'sense.edgeRootPlus'); family(b,'sense.oppositeMinus');
+  if(linePair.has(e.index)){
+   const [h,i,j,bodyIndex,finIds,vertexIds]=linePair.get(e.index);
+   linePair.delete(e.index);
+   assert(h===r.h&&i===r.stream&&j===r.frame&&bodyIndex===body.index);
+   assert.deepEqual([B.index,A.index],finIds);
+   assert.deepEqual([slot(B,'vertex').value,slot(A,'vertex').value],vertexIds);
+   checkedLine.push([e.index,B.index,A.index,b.start,a.start]);
+   bumpF('checkedExactLineOrder');
+  }
+  bumpF('edgePairs');
+  for(const [f,peer] of [[A,B],[B,A]]){
+   assert(!senseMembers.has(f.index));senseMembers.add(f.index);
+   if(!f.values.loop){bumpF('noLoopRoute');continue;}
+   const l=node(f.values.loop,LOOP),scope=bodyOfFin(f);
+   if(!l||scope.status!=='bound'||scope.body!==body.index||!ring(l)?.has(f.index)){
+    bumpF('loopMembershipRefused');continue;
+   }
+   const s1=node(f.values.forward,FIN),s2=node(f.values.backward,FIN);
+   assert(s1&&s2);
+   for(const n of [f,peer,s1,s2])slot(n,'vertex');
+   const from=node(f.values.vertex,18),to=node(peer.values.vertex,18);
+   const relevant=[f,peer,s1,s2].map(n=>n.values.vertex);
+   if(!from||!to||relevant.some(id=>!node(id,18))){bumpF('missingFiniteEndpointWitness');continue;}
+   if(relevant.some(id=>node(id,18).values.owner!==body.index)){bumpF('vertexOutsideBodyWitness');continue;}
+   for(const id of new Set(relevant))slot(node(id,18),'owner');
+   if(from.index===to.index){bumpF('coincidentVertexIndex');continue;}
+   const next=s1.values.vertex===to.index,prev=s2.values.vertex===to.index;
+   bumpF(next?(prev?'bothNeighborEndpointMatches':'forwardOnlyEndpointMatch'):
+              prev?'backwardOnlyEndpointMatch':'neitherNeighborEndpointMatches');
+   compareWitness([senseRaw(f),senseRaw(peer),slot(f,'vertex'),slot(peer,'vertex'),slot(s1,'vertex'),slot(s2,'vertex'),
+                   slot(f,'forward'),slot(f,'backward')],'loopEndpoint');
+  }
+ }
+ for(const f of g.nodes.filter(x=>x.type===FIN)){
+  assert(node(f.index,FIN));
+  const sr=senseRaw(f);
+  if(!senseMembers.has(f.index)){
+    bumpF('FINOutsideEdgePair');
+    if(finReject.length<20)finReject.push([f.index,'senseNotPaired',sr.start,sr.value]);
+  }
+  const root=slot(f,'attributes_groups');
+  if(root.value===0){
+   family(root,'attributes_groups.literalNull');bumpF('literalNullAttributeHead');
+   compareWitness([root,sr,slot(f,'edge'),slot(f,'other')],'attributeNull');
+   continue;
+  }
+  let id=root.value,prev=0,ok=true;
+  const seen=new Set(),fields=[];
+  while(id){
+   const m=node(id,81);
+   if(!m||seen.has(id)||m.values.owner!==f.index||m.values.previous!==prev){
+    ok=false;break;
+   }
+   seen.add(id);prev=id;id=m.values.next;
+   for(const q of ['owner','previous','next'])fields.push(slot(m,q));
+  }
+  if(!ok||!seen.size){
+   bumpF('attributeChainRefused');if(finReject.length<20)finReject.push([f.index,'attributesGroupsOwner',root.start,root.value]);continue;
+  }
+  compareWitness([sr,root,...fields],'attributeNonNull');
+  family(root,'attributes_groups.localOwnerHead');bumpF('nonNullAttributeHead');
+ }
+ assert.equal(linePair.size,0);
+ finRoles.sort((a,b)=>a[0]-b[0]);
+ assert(finRoles.every((s,j)=>!j||finRoles[j-1][1]<=s[0]));

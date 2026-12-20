@@ -1,0 +1,51 @@
+#!/usr/bin/env bash
+set -euo pipefail
+if [ "$#" -lt 3 ] || [ "$#" -gt 5 ]; then
+    echo 'usage: replay.sh READER EVIDENCE_SCRIPTS DUMP_FIXTURES [--ranges] [LATER_EVIDENCE_SCRIPTS]' >&2
+    exit 2
+fi
+e=$(cd "$(dirname "$0")" && pwd)
+r=$(realpath "$1"); s=$(realpath "$2"); o=$(realpath "$3")
+later=$(realpath "${5:-$s}")
+g="$later/EXP1670"; t="$later/EXP1681"; a="$later/EXP1684"; y="$later/EXP1685"; j="$later/EXP1687"; c="$later/EXP1689"; p="$later/EXP1690"; n="$later/EXP1691"; q="$later/EXP1694"
+tmp=$(mktemp -d)
+trap 'rm -rf "$tmp"' EXIT
+(cd "$later" && sha256sum -c "$y/prior-files.sha256" >/dev/null &&
+ sha256sum -c "$j/inputs.sha256" >/dev/null && sha256sum -c "$later/EXP1698/inputs.sha256" >/dev/null && sha256sum -c "$e/inputs.sha256" >/dev/null)
+xz -dc "$g/scope.json.xz" >"$tmp/base.json"
+xz -dc "$g/proof.json.xz" >"$tmp/geometry-proof.json"
+xz -dc "$t/proof.json.xz" >"$tmp/topology-proof.json"
+xz -dc "$y/proof.json.xz" >"$tmp/syntax-proof.json"
+xz -dc "$j/proof.json.xz" >"$tmp/attribute-proof.json"
+xz -dc "$p/proof.json.xz" >"$tmp/precision-proof.json"
+xz -dc "$n/proof.json.xz" >"$tmp/carrier-proof.json"
+xz -dc "$c/proof.json.xz" >"$tmp/chart-proof.json"
+xz -dc "$q/proof.json.xz" >"$tmp/generic-proof.json"
+python3 -B "$t/verify_atlas.py" "$tmp/base.json" "$later" | cmp - "$t/atlas-audit.json"
+python3 -B "$t/verify_atlas.py" "$tmp/base.json" "$later" scope >"$tmp/current.json"
+cmp "$tmp/current.json" <(xz -dc "$t/current-scope.json.xz")
+python3 -B "$y/verify_later.py" "$tmp/current.json" "$later" | cmp - "$y/static-audit.json"
+python3 -B "$later/EXP1698/verify_later.py" "$tmp/current.json" "$later" | cmp - "$later/EXP1698/later-audit.json"
+bash "$g/replay.sh" "$r" "$s" "$o" --ranges >"$tmp/geometry.ndjson"
+base=("$r" "$s" "$o" "$tmp/current.json" "$tmp/geometry-proof.json" "$tmp/geometry.ndjson")
+node "$t/check.cjs" "${base[@]}" --ranges >"$tmp/topology.ndjson"
+pass=("${base[@]}" "$tmp/topology-proof.json" "$tmp/topology.ndjson")
+node "$y/check.cjs" "${pass[@]}" --ranges >"$tmp/syntax.ndjson"
+python3 -B "$j/inject.py" "$y/check.cjs" "$a/check.cjs" "$tmp/attributes.cjs" "$tmp/checked.cjs"
+pass+=("$tmp/syntax-proof.json" "$tmp/syntax.ndjson")
+node "$tmp/checked.cjs" "${pass[@]}" "$tmp/attributes.cjs" --ranges >"$tmp/attribute.ndjson"
+pass+=("$tmp/attribute-proof.json" "$tmp/attribute.ndjson")
+node "$p/check.cjs" "${pass[@]}" --ranges >"$tmp/precision.ndjson"
+python3 -B "$n/inject.py" "$tmp/checked.cjs" "$n/inspect.jsinc" >"$tmp/carrier.cjs"
+node "$tmp/carrier.cjs" "${pass[@]}" --ranges >"$tmp/carrier.ndjson"
+pass+=("$tmp/precision-proof.json" "$tmp/precision.ndjson" "$tmp/carrier-proof.json" "$tmp/carrier.ndjson" "$tmp/chart-proof.json")
+node "$q/check.cjs" "${pass[@]}" --ranges >"$tmp/generic.ndjson"
+pass=("${pass[@]:0:${#pass[@]}-1}" "$tmp/generic-proof.json" "$tmp/generic.ndjson" "$tmp/chart-proof.json")
+xz -dc "$later/EXP1698/proof.json.xz" >"$tmp/id-proof.json"
+node "$later/EXP1698/check.cjs" "${pass[@]}" --ranges >"$tmp/ids.ndjson"
+pass+=("$tmp/id-proof.json" "$tmp/ids.ndjson")
+if [ "${4:-}" = --ranges ]; then
+    node "$e/check.cjs" "${pass[@]}" --ranges
+else
+    node "$e/check.cjs" "${pass[@]}" | cmp - <(xz -dc "$e/proof.json.xz")
+fi
