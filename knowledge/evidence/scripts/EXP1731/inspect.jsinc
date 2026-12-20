@@ -1,0 +1,83 @@
+const vertexRoles=[],vertexReject=[],vertexCounts={},vertexControls={};
+ const count=(k,n=1)=>bump(vertexCounts,k,n);
+ const surfaceKinds=new Set([50,51,52,53,54,56,59,60,67,68,124]);
+ const surfacePairs=new Map(), users=new Map(), accepted=new Set();
+ for(const x of g.spans){
+  if(x.label!=='INTERSECTION.surface')continue;
+  assert(x.kind==='p'&&Array.isArray(x.value)&&x.value.length===2&&!surfacePairs.has(x.node));
+  const n=node(x.node,38);
+  assert(n&&x.start>=n.start&&x.end<=n.end);
+  const a=ptr(x.start), b=a&&ptr(x.start+a[1]);
+  assert(a&&b&&x.start+a[1]+b[1]===x.end);
+  assert.deepEqual([a[0],b[0]],n.values.surface);
+  surfacePairs.set(x.node,[{start:x.start,end:x.start+a[1],value:a[0]},{start:x.start+a[1],end:x.end,value:b[0]}]);
+ }
+ for(const n of g.nodes.filter(n=>n.type===141)){
+  const s=slot(n,'shared_geometry'), a=users.get(s.value)??[];
+  a.push(n.index);users.set(s.value,a);count('allAuxiliary');
+ }
+ function backref(p,s){
+  if(p.type===137&&S.get(p.index)?.has('SP_CURVE.surface')){
+   const x=slot(p,'surface');
+   return x.value===s.index?{role:'SP_CURVE.surface', fields:[x]}:null;
+  }
+  if(p.type===38){
+   const pair=surfacePairs.get(p.index);
+   if(!pair||!pair.every(x=>x.value&&node(x.value)&&surfaceKinds.has(node(x.value).type)))return null;
+   const found=pair.map((x,i)=>x.value===s.index?i:-1).filter(i=>i>=0);
+   if(found.length!==1)return null;
+   return {role:'INTERSECTION.surface'+found[0], fields:pair};
+  }
+  return null;
+ }
+ function shifted(list){
+  for(const sh of [-4,-2,2,4]){
+   bump(vertexControls,'completeRingTests');
+   if(list.every(s=>{const x=ptr(s.start+sh);return x?.[0]===s.value&&x[1]===s.end-s.start;}))
+    bump(vertexControls,'completeRingMatches');
+  }
+ }
+ for(const [id,rows] of users){
+  const s=node(id);
+  if(!s||!surfaceKinds.has(s.type)){count('otherSharedType.'+(s?.name??'unreadable'),rows.length);continue;}
+  count('surfaceCandidate.'+s.name,rows.length);
+  if(!S.get(id)?.has(s.name+'.geometric_owner')){count('noSurfaceRoot.'+s.name,rows.length);continue;}
+  const root=slot(s,'geometric_owner'),first=node(root.value,141);
+  if(!first){count((root.value?'invalidSurfaceRoot.':'nullSurfaceRoot.')+s.name,rows.length);continue;}
+  const startPrev=slot(first,'previous').value;
+  let at=first.index, prev=startPrev, reason=null;
+  const seen=new Set(),ring=[], witness=[root];
+  const parentRoles=[];
+  while(!seen.has(at)){
+   const m=node(at,141);
+   if(!m){reason='notAuxiliary';break;}
+   const p=slot(m,'previous'), nxt=slot(m,'next'), shared=slot(m,'shared_geometry'), owner=slot(m,'owner');
+   if(p.value!==prev||shared.value!==id){reason='brokenReciprocalOrForeignSupport';break;}
+   const parent=node(owner.value);
+   const typed=parent&&backref(parent,s);
+   if(!typed){reason='unvalidatedSupportParent.'+(parent?.name??'missing');break;}
+   if(!nxt.value){reason='nullNext';break;}
+   seen.add(at);ring.push(m);parentRoles.push(typed.role);
+   witness.push(p,nxt,shared,owner,...typed.fields);
+   prev=at;at=nxt.value;
+  }
+  if(!reason&&(!startPrev||prev!==startPrev||at!==first.index))reason='notClosedAtRoot';
+  if(!reason&&!(seen.size===rows.length&&rows.every(x=>seen.has(x))))reason='unlistedSameSupportAuxiliary';
+  if(reason){
+   count('ringRejected.'+reason);count('surfaceRejected.'+s.name,rows.length);
+   if(vertexReject.length<48)vertexReject.push([id,root.start,s.name,reason,rows.length,seen.size]);
+   continue;
+  }
+  shifted(witness);count('ringSize.'+ring.length);count('surfaceAccepted.'+s.name,ring.length);
+  for(const role of parentRoles)count('typedParent.'+role);
+  for(const m of ring){
+   assert(!accepted.has(m.index));accepted.add(m.index);
+   for(const [f,role] of [['next','reciprocalSupportRingMember'],['previous','reciprocalSupportRingMember'],
+     ['shared_geometry','sameTypedSurface'],['owner','typedSurfaceParentBacklink']]){
+    const q=slot(m,f);assert(q.value);
+    vertexRoles.push([q.start,q.end,'localGEOMETRIC_OWNER.'+f+'.'+role]);
+   }
+  }
+ }
+ vertexRoles.sort((a,b)=>a[0]-b[0]);
+ assert(vertexRoles.every(([a,z],i)=>a<z&&(!i||vertexRoles[i-1][1]<=a)));
