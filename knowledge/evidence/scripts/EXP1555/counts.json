@@ -1,0 +1,55 @@
+{
+  "affectedStreams": 1,
+  "byLabel": {
+    "earlyOriginSketch.classDeclaration": 14,
+    "earlyOriginSketch.localPointXYMetres": 16,
+    "earlyOriginSketch.pointCentreUseCount": 2,
+    "earlyOriginSketch.pointCount": 2,
+    "earlyOriginSketch.pointForm": 2,
+    "earlyOriginSketch.pointMinusTwo": 4,
+    "earlyOriginSketch.pointUseCount": 2
+  },
+  "countedSketchNameGapBytesOutside": 5568,
+  "deltaSHA256": "a519ef043104a833b7b7fa9b888bcf5b1c5feb8de478de6218f8c512e17a1557",
+  "expandedExplicitUnknown": 188377,
+  "expandedExplicitUnknownChange": 10,
+  "extractedExplicitUnknown": 16951936,
+  "extractedExplicitUnknownChange": 0,
+  "labelConflicts": [],
+  "newBytesByFamily": {
+    "Config-N": 42
+  },
+  "newExpandedBytes": 18,
+  "newExpandedBytesByFamily": {
+    "VisualStates__ZLB": 18
+  },
+  "newExtractedBytes": 42,
+  "oldConfigFeatureGapsOutside": 4036,
+  "preservedByPriorLabel": {},
+  "preservedBytes": 0,
+  "proposedExtractedBytes": 42,
+  "refinedByLabel": {},
+  "refinedExtractedBytes": 0,
+  "remainingBytes": {
+    "expanded": 731,
+    "extracted": 6734194
+  },
+  "remainingCAMStream": 332068,
+  "remainingCMgr": 512191,
+  "remainingCnfgObjs": 23381,
+  "remainingConfigModelHeader": 56701,
+  "remainingConfigN": 830334,
+  "remainingDefinition": 100097,
+  "remainingDisplayLists": 638148,
+  "remainingDownstreamIdData": 0,
+  "remainingExpandedDisplayLists": 304,
+  "remainingExpandedVisualStates": 427,
+  "remainingHeader2": 64374,
+  "remainingMATERIALTREE": 0,
+  "remainingMBLinkData": 0,
+  "remainingOleItems": 0,
+  "remainingResolvedFeatures": 3741072,
+  "remainingSwiftSchema": 14761,
+  "remainingVisualStates": 273718,
+  "rotationSketchNameGapBytesOutside": 6000
+}
