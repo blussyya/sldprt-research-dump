@@ -1,0 +1,159 @@
+{
+ "net": {
+  "faces": {
+   "1": 548,
+   "2": 1427
+  },
+  "maxMetres": "17/144115188075855872",
+  "minMetres": "1/9223372036854775808",
+  "parts": 421,
+  "peers": {
+   "CONE": 397,
+   "PLANE": 2992,
+   "TORUS": 13
+  },
+  "rejected": {
+   "circle centre not exactly coaxial": 3,
+   "circle normal not exactly parallel": 79,
+   "invalid exact circle frame": 4,
+   "not a direct native circle": 28,
+   "not a single full-ring FIN": 69
+  },
+  "resolution": [
+   "3022314549036573/302231454903657293676544"
+  ],
+  "roles": {
+   "coaxial cone reference radius at same centre": 370,
+   "none": 3032
+  },
+  "sameBodyAlternatives": [
+   [
+    "05dc1742a364ad8b83e069c842388dfa70320c7bf807717d7d88b71f95a97de0",
+    0,
+    128,
+    115,
+    [
+     45
+    ]
+   ],
+   [
+    "24b91086aaa3580e8d29db426289f74d9bb5ef06980b8865aa0183321b6f4eab",
+    0,
+    106,
+    98,
+    [
+     86
+    ]
+   ],
+   [
+    "75e194b23f4fe480b707de05eac8f683b3d7644a022a77460074f459e6369a2f",
+    0,
+    172,
+    147,
+    [
+     156
+    ]
+   ],
+   [
+    "7645e30012e3765e1ba3b28b9f1a8864e1c48bfecb8b37ae483a4181cecd66aa",
+    3,
+    85,
+    82,
+    [
+     1595,
+     1599
+    ]
+   ],
+   [
+    "7a49871d90d0c841830858fba78d77d96995f507f3140dda0f83d6e7048778a0",
+    3,
+    212,
+    204,
+    [
+     252,
+     964
+    ]
+   ],
+   [
+    "93740db9b992c452a7c0c3a51fcaf03e1c0e14670ddb86b033c2ec74453dd268",
+    0,
+    259,
+    251,
+    [
+     194,
+     229
+    ]
+   ],
+   [
+    "f456740df680b27dd3bcc8c1aba5d2b00daceac4f76d958c7f7717cd3632cc0a",
+    0,
+    216,
+    208,
+    [
+     146
+    ]
+   ],
+   [
+    "f456740df680b27dd3bcc8c1aba5d2b00daceac4f76d958c7f7717cd3632cc0a",
+    0,
+    156,
+    148,
+    [
+     206
+    ]
+   ]
+  ],
+  "seams": [
+   [
+    "bbeabaf3d68743bb283066335cde08fae08420d9a038b1d78a8b425ac37f92f1",
+    0,
+    995,
+    [
+     1
+    ]
+   ],
+   [
+    "bbeabaf3d68743bb283066335cde08fae08420d9a038b1d78a8b425ac37f92f1",
+    0,
+    914,
+    [
+     1
+    ]
+   ]
+  ],
+  "signs": {
+   "-1": 1624,
+   "1": 1778
+  }
+ },
+ "original": {
+  "faces": {
+   "1": 37,
+   "2": 20
+  },
+  "maxMetres": "5/144115188075855872",
+  "minMetres": "1/4611686018427387904",
+  "parts": 21,
+  "peers": {
+   "CONE": 30,
+   "PLANE": 46,
+   "TORUS": 1
+  },
+  "rejected": {
+   "not a single full-ring FIN": 8
+  },
+  "resolution": [
+   "3022314549036573/302231454903657293676544"
+  ],
+  "roles": {
+   "coaxial cone reference radius at same centre": 7,
+   "none": 70
+  },
+  "sameBodyAlternatives": [],
+  "seams": [],
+  "signs": {
+   "-1": 30,
+   "1": 47
+  }
+ }
+}
