@@ -1,0 +1,53 @@
+const order=['46c25b07','069983f5'];
+const proof=JSON.parse(fs.readFileSync(MAN));
+const selected=proof.witness.filter(r=>order.some(id=>r[0].startsWith(id)));
+assert(selected.length===2);
+const inventory=JSON.parse(fs.readFileSync(S+'/EXP1876/inventory.json'));
+const admitted=new Set([...inventory.solids,...inventory.sheets].map(r=>r.fileSHA256));
+assert(proof.witness.every(r=>!admitted.has(r[0])));
+const K=new Map(selected.map(r=>[r[0],r])), reports=[];
+const bump=(o,k)=>o[k]=(o[k]??0)+1;
+for(const fn of fs.readdirSync(FIX,{recursive:true}).sort()){
+ if(!/\.sldprt$/i.test(fn))continue;
+ const raw=fs.readFileSync(path.join(FIX,fn)),h=hash(raw),q=K.get(h);
+ if(!q)continue;K.delete(h);
+ const A=L.archive(raw);
+ assert(A.code===q[2]);const cfg=q[1];
+ const names=A.names.filter(n=>new RegExp('^(?:Contents/)?'+(cfg===0?'(?:Config-0-)?':'Config-'+cfg+'-')+'Partition$','i').test(n));
+ assert.equal(names.length,1);
+ const input=A.read(names[0]),pp=P.sections(input,0,codec);
+ assert(!pp.error&&pp.out[0].kind==='partition'&&hash(input)===q[3]);
+ const x=Buffer.from(pp.out[0].body), g=X.parse(x,true);
+ assert(hash(x)===q[4]&&g.terminated&&!g.error&&g.consumed===g.total&&!g.header.littleEndian);
+ const N=new Map(g.nodes.map(n=>[n.index,n])), b=L.bodies(g);
+ assert(b.length===1&&b[0].type==='solid');
+ // WORLD transform fields are outside B-rep selection and are not applied here.
+ const w=N.get(q[5]);assert(w?.type===101&&w.values.body===b[0].ptr);
+ assert(N.get(b[0].ptr).values.ref_instance===0);
+ assert(g.nodes.filter(n=>n.type===19).every(n=>!n.values.frame));
+ const spans=new Map(g.spans.filter(s=>s.node).map(s=>[s.node+':'+s.label,s]));
+ const pointer=(node,key)=>{
+   const s=spans.get(node.index+':'+node.name+'.'+key);
+   if(!s||s.start===s.end)return 'omitted';
+   assert(s.kind==='p');
+   const lo=x.readInt16BE(s.start),target=lo>0?lo-1:x.readInt16BE(s.start+2)*32767-lo-1;
+   assert(lo!==0&&s.end-s.start===(lo>0?2:4)&&node.values[key]===target);
+   return target===0?'literalNull':target;
+ };
+ const bodyRefInstance=pointer(N.get(b[0].ptr),'ref_instance');
+ const regionFrames=g.nodes.filter(n=>n.type===19).map(n=>[n.index,pointer(n,'frame')]);
+ assert(bodyRefInstance==='literalNull'&&regionFrames.every(([,v])=>['omitted','literalNull'].includes(v)));
+ assert(pointer(w,'transform')===q[7][0]);
+ const top=topology(g,b[0],N),M=B.build(g),[F,E,V]=maps(g,N);
+ const surfaces={},curves={};
+ for(const f of g.nodes.filter(n=>n.type===14))bump(surfaces,N.get(f.values.surface)?.name??'unresolved');
+ for(const e of g.nodes.filter(n=>n.type===16))bump(curves,N.get(e.values.curve)?.name??'unresolved');
+ const audit=auditRaw(x,g,N,b[0]);
+ const ps=prismAndMixed.prism(M,g,N,F,E,V);
+ const mx=prismAndMixed.mixed(M,g,N,F,E,V,{rows:M.faces.filter(f=>f.surface.type==='cylinder').map(f=>bandCheck(f,M,N,F,E,V))});
+ const cx=certify(M,N,F,E,V,g);
+ const mer=M.faces.every(f=>['plane','cylinder','cone'].includes(f.surface.type))&&M.faces.some(f=>f.surface.type!=='plane')?meridianCheck(M,g,N,F,E):null;
+ reports.push({h,code:A.code,cfg,source:[q[3],q[4]],body:b[0].ptr,bodyRefInstance,regionFrames,surfaces,curves,top,audit,gates:{cx,ps,mx,mer}});
+}
+assert(K.size===0&&reports.length===2);
+console.log(JSON.stringify(reports.sort((a,b)=>a.h.localeCompare(b.h))));
