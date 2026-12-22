@@ -1,0 +1,53 @@
+{
+  "net": {
+    "compared": 5,
+    "comparedParts": 2,
+    "endpoints": {
+      "inside or boundary on all": 6,
+      "outside canonical,original,extended": 4
+    },
+    "finUses": 5,
+    "largestCanonicalMisses": [],
+    "parts": 2
+  },
+  "original": {
+    "compared": 965,
+    "comparedParts": 16,
+    "endpoints": {
+      "inside or boundary on all": 1849,
+      "outside canonical,original": 4,
+      "outside canonical,original,extended": 43,
+      "outside original": 34
+    },
+    "finUses": 1023,
+    "largestCanonicalMisses": [
+      [
+        "f666f3426bc6d1b371ceacff018a4a7e56fa8a6e1d916afd2353ae8be6733665",
+        3301,
+        28634,
+        7628,
+        "U",
+        1,
+        "above",
+        [
+          -18,
+          -17
+        ]
+      ],
+      [
+        "f666f3426bc6d1b371ceacff018a4a7e56fa8a6e1d916afd2353ae8be6733665",
+        20153,
+        1435,
+        6870,
+        "U",
+        2,
+        "above",
+        [
+          -18,
+          -17
+        ]
+      ]
+    ],
+    "parts": 19
+  }
+}
