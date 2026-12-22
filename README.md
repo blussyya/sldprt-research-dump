@@ -22,6 +22,6 @@ The [research handoff](knowledge/RESEARCH_HANDOFF.md) gives the background. Chec
 
 ## Licenses and test files
 
-[CC BY-SA 4.0](LICENSE) covers the research notes, results and original images. It also covers the controlled models and their exports in `test files new/` and `test files original/controlled/`. The code uses [Apache 2.0](LICENSE-CODE). Earlier releases under MIT remain available under those terms.
+[CC BY-NC-SA 4.0](LICENSE) covers the research notes, results and original images. It also covers the controlled models and their exports in `test files new/` and `test files original/controlled/`. The code uses [Apache 2.0](LICENSE-CODE). Earlier releases under MIT or CC BY-SA 4.0 remain available under their original terms.
 
 Third-party parts have their own terms. Don’t copy, redistribute or reuse the other parts in `test files original/`, their exports or their renders. [NOTICE](NOTICE) identifies them. For parts in `test files online/`, check the [source and license list](test%20files%20online/SOURCES.tsv). Owners can open an issue to request removal.
