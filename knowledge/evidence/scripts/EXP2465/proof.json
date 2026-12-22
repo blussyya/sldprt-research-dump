@@ -1,0 +1,1598 @@
+[
+  {
+    "chart": "literal affine",
+    "chartEndpointsEqual": true,
+    "coordinateEquality": [
+      true,
+      true
+    ],
+    "derivativeCoordinateEquality": [
+      true,
+      false
+    ],
+    "directedWorld": {
+      "angle": "same ray",
+      "crossSquaredSign": 0,
+      "derivativeNormSquaredRatioFloorPowerOfTwo": 0,
+      "dotSign": 1,
+      "metricDigest": "231483b7e11c6781043d642232e4bd456382c7490acdafba3bea88aad6017eeb",
+      "sinBinPowersOfTwo": null
+    },
+    "edge": 848,
+    "exactResultDigest": "62f9d26bdd57644559a589e98d2d910932a6eae746c948a1573f7ac56b07df36",
+    "fin": 847,
+    "group": "original",
+    "h": "543861c928eabfda0949d4ae21430815e4e33ecc7d83fee20178b3505e73201a",
+    "host": 874,
+    "knotMultiplicities": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1
+    ],
+    "oppositeNonperiodic": {
+      "UVFirstDerivativeEquals": true,
+      "UVPositionEquals": false,
+      "digest": "0fba413cb13daa9c49afdb5f5d6d9d6153ed8d73b4ba0920f6f344aba60fadc2",
+      "fin": 839,
+      "host": 42,
+      "world": {
+        "againstSavedTrimSquaredMetres": [
+          [
+            null,
+            null
+          ],
+          [
+            null,
+            null
+          ]
+        ],
+        "axes": [
+          {
+            "closed": 0,
+            "degree": 2,
+            "nKnots": 2,
+            "nVerts": 3,
+            "periodic": 0
+          },
+          {
+            "closed": 1,
+            "degree": 3,
+            "nKnots": 17,
+            "nVerts": 34,
+            "periodic": 1
+          }
+        ],
+        "axisBounds": [
+          {
+            "canonicalPosition": [
+              "high",
+              "high"
+            ],
+            "expandedCount": 6,
+            "expectedCount": 6,
+            "extendedPosition": [
+              "high",
+              "high"
+            ],
+            "originalPosition": [
+              "high",
+              "high"
+            ],
+            "outsideOriginalAbsoluteBand": [
+              null,
+              null
+            ],
+            "physicalKnotCount": 2,
+            "physicalMultiplicityCount": 2
+          },
+          {
+            "canonicalPosition": [
+              "low",
+              "high"
+            ],
+            "expandedCount": 38,
+            "expectedCount": 38,
+            "extendedPosition": [
+              "low",
+              "high"
+            ],
+            "originalPosition": [
+              "low",
+              "high"
+            ],
+            "outsideOriginalAbsoluteBand": [
+              null,
+              null
+            ],
+            "physicalKnotCount": 17,
+            "physicalMultiplicityCount": 17
+          }
+        ],
+        "controlWordCount": 408,
+        "controls": 1587,
+        "data": 831,
+        "endpointDistanceSquaredBand": null,
+        "endpointsEqual": true,
+        "exactXYZDigest": "191bdf413491ca21761c75ca8021c8eb1a4c65d652ed77d3b4091ab924ed56d1",
+        "form": 2,
+        "id": 830,
+        "positiveRationalWeights": true,
+        "rational": 1,
+        "special": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "state": "literal inward tensor limits, v-fastest; independent of wrap",
+        "transposeAgainstSavedTrimSquaredMetres": [
+          [
+            [
+              -14,
+              -13
+            ],
+            [
+              -14,
+              -13
+            ]
+          ],
+          [
+            null,
+            null
+          ]
+        ],
+        "transposeAgrees": false,
+        "trimDistanceSquaredBand": null,
+        "vertices": [
+          0,
+          0
+        ]
+      }
+    },
+    "other": 839,
+    "perpendicular": true,
+    "sameDirectedTangentRay": true,
+    "type": "PLANE",
+    "unit": false,
+    "uvDerivativeEqual": false,
+    "uvEndsEqual": true,
+    "zeroDerivativeEnds": [
+      false,
+      false
+    ]
+  },
+  {
+    "chart": "unit cylinder, radians and axial metres",
+    "chartEndpointsEqual": true,
+    "coordinateEquality": [
+      true,
+      true
+    ],
+    "derivativeCoordinateEquality": [
+      false,
+      false
+    ],
+    "directedWorld": {
+      "angle": "acute",
+      "crossSquaredSign": 1,
+      "derivativeNormSquaredRatioFloorPowerOfTwo": -1,
+      "dotSign": 1,
+      "metricDigest": "359706f9ddaaaf20c965aedd882e97fac05c20792a8e7be2b10f95e0c4e0be86",
+      "sinBinPowersOfTwo": [
+        -48,
+        -47
+      ]
+    },
+    "edge": 542,
+    "exactResultDigest": "e62e96a06f7f09d8f95b37c7ec7b1a4521178d30ca83095915cde730d6521887",
+    "fin": 543,
+    "group": "net",
+    "h": "7920fd2d86e797d87c480ec6787a37693bef18e163bd9b6f5f3b313c7d75a0ff",
+    "host": 549,
+    "knotMultiplicities": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1
+    ],
+    "oppositeNonperiodic": {
+      "UVFirstDerivativeEquals": true,
+      "UVPositionEquals": false,
+      "digest": "d235763e043590957a07baceb75401b9f7f02a0d681c76d3e844ab06cf77865f",
+      "fin": 546,
+      "host": 661,
+      "world": {
+        "axes": [
+          {
+            "closed": 0,
+            "degree": 1,
+            "nKnots": 2,
+            "nVerts": 2,
+            "periodic": 0
+          },
+          {
+            "closed": 1,
+            "degree": 3,
+            "nKnots": 98,
+            "nVerts": 192,
+            "periodic": 1
+          }
+        ],
+        "axisBounds": [
+          {
+            "canonicalPosition": [
+              "below",
+              "below"
+            ],
+            "expandedCount": 4,
+            "expectedCount": 4,
+            "extendedPosition": [
+              "below",
+              "below"
+            ],
+            "originalPosition": [
+              "below",
+              "below"
+            ],
+            "outsideOriginalAbsoluteBand": [
+              [
+                -43,
+                -42
+              ],
+              [
+                -43,
+                -42
+              ]
+            ],
+            "physicalKnotCount": 2,
+            "physicalMultiplicityCount": 2
+          },
+          {
+            "canonicalPosition": [
+              "high",
+              "low"
+            ],
+            "expandedCount": 196,
+            "expectedCount": 196,
+            "extendedPosition": [
+              "high",
+              "low"
+            ],
+            "originalPosition": [
+              "high",
+              "low"
+            ],
+            "outsideOriginalAbsoluteBand": [
+              null,
+              null
+            ],
+            "physicalKnotCount": 98,
+            "physicalMultiplicityCount": 98
+          }
+        ],
+        "controlWordCount": 1152,
+        "controls": 1291,
+        "data": 1284,
+        "form": 9,
+        "id": 1283,
+        "positiveRationalWeights": null,
+        "rational": 0,
+        "special": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "state": "withheld outside literal canonical/original/extended domain",
+        "vertices": [
+          0,
+          0
+        ]
+      }
+    },
+    "other": 546,
+    "perpendicular": true,
+    "sameDirectedTangentRay": false,
+    "type": "CYLINDER",
+    "unit": true,
+    "uvDerivativeEqual": false,
+    "uvEndsEqual": true,
+    "zeroDerivativeEnds": [
+      false,
+      false
+    ]
+  },
+  {
+    "chart": "unit cylinder, radians and axial metres",
+    "chartEndpointsEqual": true,
+    "coordinateEquality": [
+      true,
+      true
+    ],
+    "derivativeCoordinateEquality": [
+      false,
+      false
+    ],
+    "directedWorld": {
+      "angle": "acute",
+      "crossSquaredSign": 1,
+      "derivativeNormSquaredRatioFloorPowerOfTwo": -1,
+      "dotSign": 1,
+      "metricDigest": "d39f6d1e08f0522d5672098dd85f0730dbd381225fd3bec34a73497ea2a4afc5",
+      "sinBinPowersOfTwo": [
+        -46,
+        -45
+      ]
+    },
+    "edge": 587,
+    "exactResultDigest": "cf7e5a5ce3c8fdaa985521ca4f289a526a83c914be1c86c098c11dac290a2d58",
+    "fin": 576,
+    "group": "net",
+    "h": "7920fd2d86e797d87c480ec6787a37693bef18e163bd9b6f5f3b313c7d75a0ff",
+    "host": 549,
+    "knotMultiplicities": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1
+    ],
+    "oppositeNonperiodic": {
+      "UVFirstDerivativeEquals": true,
+      "UVPositionEquals": false,
+      "digest": "068654c8b529db145b266c2f850819276347cdf882a60f3a16035933d9ec57f4",
+      "fin": 1046,
+      "host": 771,
+      "world": {
+        "axes": [
+          {
+            "closed": 0,
+            "degree": 1,
+            "nKnots": 2,
+            "nVerts": 2,
+            "periodic": 0
+          },
+          {
+            "closed": 1,
+            "degree": 3,
+            "nKnots": 98,
+            "nVerts": 192,
+            "periodic": 1
+          }
+        ],
+        "axisBounds": [
+          {
+            "canonicalPosition": [
+              "below",
+              "below"
+            ],
+            "expandedCount": 4,
+            "expectedCount": 4,
+            "extendedPosition": [
+              "below",
+              "below"
+            ],
+            "originalPosition": [
+              "below",
+              "below"
+            ],
+            "outsideOriginalAbsoluteBand": [
+              [
+                -43,
+                -42
+              ],
+              [
+                -43,
+                -42
+              ]
+            ],
+            "physicalKnotCount": 2,
+            "physicalMultiplicityCount": 2
+          },
+          {
+            "canonicalPosition": [
+              "high",
+              "low"
+            ],
+            "expandedCount": 196,
+            "expectedCount": 196,
+            "extendedPosition": [
+              "high",
+              "low"
+            ],
+            "originalPosition": [
+              "high",
+              "low"
+            ],
+            "outsideOriginalAbsoluteBand": [
+              null,
+              null
+            ],
+            "physicalKnotCount": 98,
+            "physicalMultiplicityCount": 98
+          }
+        ],
+        "controlWordCount": 1152,
+        "controls": 1038,
+        "data": 1035,
+        "form": 9,
+        "id": 1034,
+        "positiveRationalWeights": null,
+        "rational": 0,
+        "special": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "state": "withheld outside literal canonical/original/extended domain",
+        "vertices": [
+          0,
+          0
+        ]
+      }
+    },
+    "other": 1046,
+    "perpendicular": true,
+    "sameDirectedTangentRay": false,
+    "type": "CYLINDER",
+    "unit": true,
+    "uvDerivativeEqual": false,
+    "uvEndsEqual": true,
+    "zeroDerivativeEnds": [
+      false,
+      false
+    ]
+  },
+  {
+    "chart": "unit cylinder, radians and axial metres",
+    "chartEndpointsEqual": true,
+    "coordinateEquality": [
+      true,
+      true
+    ],
+    "derivativeCoordinateEquality": [
+      false,
+      false
+    ],
+    "directedWorld": {
+      "angle": "acute",
+      "crossSquaredSign": 1,
+      "derivativeNormSquaredRatioFloorPowerOfTwo": -1,
+      "dotSign": 1,
+      "metricDigest": "6752ca6bd81fe02c5729b294fc269a33115cb26ab078a5720f6604b6e7d834ee",
+      "sinBinPowersOfTwo": [
+        -45,
+        -44
+      ]
+    },
+    "edge": 68,
+    "exactResultDigest": "869560ee3621f3688a976edd14f84d053eb007b8c6c79dc7aee81556c0fe41f2",
+    "fin": 72,
+    "group": "original",
+    "h": "d8206ed07c8aae1abfb97b2c25d057f39127b201484f1879969bae5a9c4319cf",
+    "host": 103,
+    "knotMultiplicities": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1
+    ],
+    "oppositeNonperiodic": {
+      "UVFirstDerivativeEquals": true,
+      "UVPositionEquals": false,
+      "digest": "8e8d33f370a1a9c4372e7c8537bc1e45a03987bcdd2636d7f2891df5e572f352",
+      "fin": 75,
+      "host": 221,
+      "world": {
+        "againstSavedTrimSquaredMetres": [
+          [
+            [
+              -120,
+              -119
+            ],
+            [
+              -122,
+              -121
+            ]
+          ],
+          [
+            [
+              -119,
+              -118
+            ],
+            [
+              -122,
+              -121
+            ]
+          ]
+        ],
+        "axes": [
+          {
+            "closed": 0,
+            "degree": 1,
+            "nKnots": 2,
+            "nVerts": 2,
+            "periodic": 0
+          },
+          {
+            "closed": 1,
+            "degree": 3,
+            "nKnots": 105,
+            "nVerts": 206,
+            "periodic": 1
+          }
+        ],
+        "axisBounds": [
+          {
+            "canonicalPosition": [
+              "low",
+              "low"
+            ],
+            "expandedCount": 4,
+            "expectedCount": 4,
+            "extendedPosition": [
+              "low",
+              "low"
+            ],
+            "originalPosition": [
+              "low",
+              "low"
+            ],
+            "outsideOriginalAbsoluteBand": [
+              null,
+              null
+            ],
+            "physicalKnotCount": 2,
+            "physicalMultiplicityCount": 2
+          },
+          {
+            "canonicalPosition": [
+              "high",
+              "low"
+            ],
+            "expandedCount": 210,
+            "expectedCount": 210,
+            "extendedPosition": [
+              "high",
+              "low"
+            ],
+            "originalPosition": [
+              "high",
+              "low"
+            ],
+            "outsideOriginalAbsoluteBand": [
+              null,
+              null
+            ],
+            "physicalKnotCount": 105,
+            "physicalMultiplicityCount": 105
+          }
+        ],
+        "controlWordCount": 1236,
+        "controls": 338,
+        "data": 330,
+        "endpointDistanceSquaredBand": [
+          -125,
+          -124
+        ],
+        "endpointsEqual": false,
+        "exactXYZDigest": "2a67448417e9ccccd223a31f71f479cab8c11d6af6c93789182decbb0799ebdb",
+        "form": 9,
+        "id": 329,
+        "positiveRationalWeights": null,
+        "rational": 0,
+        "special": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "state": "literal inward tensor limits, v-fastest; independent of wrap",
+        "transposeAgainstSavedTrimSquaredMetres": [
+          [
+            [
+              -20,
+              -19
+            ],
+            [
+              -20,
+              -19
+            ]
+          ],
+          [
+            [
+              -32,
+              -31
+            ],
+            [
+              -32,
+              -31
+            ]
+          ]
+        ],
+        "transposeAgrees": false,
+        "trimDistanceSquaredBand": [
+          -118,
+          -117
+        ],
+        "vertices": [
+          0,
+          0
+        ]
+      }
+    },
+    "other": 75,
+    "perpendicular": true,
+    "sameDirectedTangentRay": false,
+    "type": "CYLINDER",
+    "unit": true,
+    "uvDerivativeEqual": false,
+    "uvEndsEqual": true,
+    "zeroDerivativeEnds": [
+      false,
+      false
+    ]
+  },
+  {
+    "chart": "unit cylinder, radians and axial metres",
+    "chartEndpointsEqual": true,
+    "coordinateEquality": [
+      true,
+      true
+    ],
+    "derivativeCoordinateEquality": [
+      false,
+      false
+    ],
+    "directedWorld": {
+      "angle": "acute",
+      "crossSquaredSign": 1,
+      "derivativeNormSquaredRatioFloorPowerOfTwo": -1,
+      "dotSign": 1,
+      "metricDigest": "5e40e991d68e41081167535b6785ea00061dbf5b776b17b86c7cf7a7aa8451e3",
+      "sinBinPowersOfTwo": [
+        -46,
+        -45
+      ]
+    },
+    "edge": 73,
+    "exactResultDigest": "8eae57971b1d346af197bbd0e1c8ee19c6e4ad66d5047ae1be4c404c6628390a",
+    "fin": 77,
+    "group": "original",
+    "h": "d8206ed07c8aae1abfb97b2c25d057f39127b201484f1879969bae5a9c4319cf",
+    "host": 103,
+    "knotMultiplicities": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1
+    ],
+    "oppositeNonperiodic": {
+      "UVFirstDerivativeEquals": true,
+      "UVPositionEquals": false,
+      "digest": "0b2b1dc72f1083aa0dd0843e013b8834218762c7c67f178cb86f145c61ef66f6",
+      "fin": 80,
+      "host": 327,
+      "world": {
+        "againstSavedTrimSquaredMetres": [
+          [
+            [
+              -119,
+              -118
+            ],
+            [
+              -119,
+              -118
+            ]
+          ],
+          [
+            [
+              -119,
+              -118
+            ],
+            [
+              -119,
+              -118
+            ]
+          ]
+        ],
+        "axes": [
+          {
+            "closed": 0,
+            "degree": 1,
+            "nKnots": 2,
+            "nVerts": 2,
+            "periodic": 0
+          },
+          {
+            "closed": 1,
+            "degree": 3,
+            "nKnots": 105,
+            "nVerts": 206,
+            "periodic": 1
+          }
+        ],
+        "axisBounds": [
+          {
+            "canonicalPosition": [
+              "low",
+              "low"
+            ],
+            "expandedCount": 4,
+            "expectedCount": 4,
+            "extendedPosition": [
+              "low",
+              "low"
+            ],
+            "originalPosition": [
+              "low",
+              "low"
+            ],
+            "outsideOriginalAbsoluteBand": [
+              null,
+              null
+            ],
+            "physicalKnotCount": 2,
+            "physicalMultiplicityCount": 2
+          },
+          {
+            "canonicalPosition": [
+              "high",
+              "low"
+            ],
+            "expandedCount": 210,
+            "expectedCount": 210,
+            "extendedPosition": [
+              "high",
+              "low"
+            ],
+            "originalPosition": [
+              "high",
+              "low"
+            ],
+            "outsideOriginalAbsoluteBand": [
+              null,
+              null
+            ],
+            "physicalKnotCount": 105,
+            "physicalMultiplicityCount": 105
+          }
+        ],
+        "controlWordCount": 1236,
+        "controls": 844,
+        "data": 336,
+        "endpointDistanceSquaredBand": [
+          -127,
+          -126
+        ],
+        "endpointsEqual": false,
+        "exactXYZDigest": "d5b7e4fff26f3ca73aa7159e6d4a00c77e1fe3895bbbf2e43173bd282fb044fa",
+        "form": 9,
+        "id": 335,
+        "positiveRationalWeights": null,
+        "rational": 0,
+        "special": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "state": "literal inward tensor limits, v-fastest; independent of wrap",
+        "transposeAgainstSavedTrimSquaredMetres": [
+          [
+            [
+              -20,
+              -19
+            ],
+            [
+              -20,
+              -19
+            ]
+          ],
+          [
+            [
+              -32,
+              -31
+            ],
+            [
+              -32,
+              -31
+            ]
+          ]
+        ],
+        "transposeAgrees": false,
+        "trimDistanceSquaredBand": [
+          -118,
+          -117
+        ],
+        "vertices": [
+          0,
+          0
+        ]
+      }
+    },
+    "other": 80,
+    "perpendicular": true,
+    "sameDirectedTangentRay": false,
+    "type": "CYLINDER",
+    "unit": true,
+    "uvDerivativeEqual": false,
+    "uvEndsEqual": true,
+    "zeroDerivativeEnds": [
+      false,
+      false
+    ]
+  },
+  {
+    "chart": "unit cylinder, radians and axial metres",
+    "chartEndpointsEqual": true,
+    "coordinateEquality": [
+      true,
+      true
+    ],
+    "derivativeCoordinateEquality": [
+      false,
+      false
+    ],
+    "directedWorld": {
+      "angle": "acute",
+      "crossSquaredSign": 1,
+      "derivativeNormSquaredRatioFloorPowerOfTwo": -1,
+      "dotSign": 1,
+      "metricDigest": "56772bf92c9806a4d5c564ba332f342d3b955c144db1e8bf2d786266e4922225",
+      "sinBinPowersOfTwo": [
+        -50,
+        -49
+      ]
+    },
+    "edge": 78,
+    "exactResultDigest": "7b5d5fd7d28e21a2546682fd16b04c54d3b926dd8f2443cc202a74ff14abd1d6",
+    "fin": 82,
+    "group": "original",
+    "h": "d8206ed07c8aae1abfb97b2c25d057f39127b201484f1879969bae5a9c4319cf",
+    "host": 103,
+    "knotMultiplicities": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1
+    ],
+    "oppositeNonperiodic": {
+      "UVFirstDerivativeEquals": true,
+      "UVPositionEquals": false,
+      "digest": "895ce6f5efbc52234692504670e3374455cd73721a192abd785de2f5dfc30bff",
+      "fin": 85,
+      "host": 44,
+      "world": {
+        "againstSavedTrimSquaredMetres": [
+          [
+            [
+              -120,
+              -119
+            ],
+            [
+              -120,
+              -119
+            ]
+          ],
+          [
+            [
+              -120,
+              -119
+            ],
+            [
+              -120,
+              -119
+            ]
+          ]
+        ],
+        "axes": [
+          {
+            "closed": 0,
+            "degree": 1,
+            "nKnots": 2,
+            "nVerts": 2,
+            "periodic": 0
+          },
+          {
+            "closed": 1,
+            "degree": 3,
+            "nKnots": 105,
+            "nVerts": 206,
+            "periodic": 1
+          }
+        ],
+        "axisBounds": [
+          {
+            "canonicalPosition": [
+              "low",
+              "low"
+            ],
+            "expandedCount": 4,
+            "expectedCount": 4,
+            "extendedPosition": [
+              "low",
+              "low"
+            ],
+            "originalPosition": [
+              "low",
+              "low"
+            ],
+            "outsideOriginalAbsoluteBand": [
+              null,
+              null
+            ],
+            "physicalKnotCount": 2,
+            "physicalMultiplicityCount": 2
+          },
+          {
+            "canonicalPosition": [
+              "high",
+              "low"
+            ],
+            "expandedCount": 210,
+            "expectedCount": 210,
+            "extendedPosition": [
+              "high",
+              "low"
+            ],
+            "originalPosition": [
+              "high",
+              "low"
+            ],
+            "outsideOriginalAbsoluteBand": [
+              null,
+              null
+            ],
+            "physicalKnotCount": 105,
+            "physicalMultiplicityCount": 105
+          }
+        ],
+        "controlWordCount": 1236,
+        "controls": 396,
+        "data": 385,
+        "endpointDistanceSquaredBand": [
+          -126,
+          -125
+        ],
+        "endpointsEqual": false,
+        "exactXYZDigest": "8c2221f1374af07885dacee49faf90c60709dd1b08ecc0407bc9328f230aad14",
+        "form": 9,
+        "id": 384,
+        "positiveRationalWeights": null,
+        "rational": 0,
+        "special": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "state": "literal inward tensor limits, v-fastest; independent of wrap",
+        "transposeAgainstSavedTrimSquaredMetres": [
+          [
+            [
+              -20,
+              -19
+            ],
+            [
+              -20,
+              -19
+            ]
+          ],
+          [
+            [
+              -32,
+              -31
+            ],
+            [
+              -32,
+              -31
+            ]
+          ]
+        ],
+        "transposeAgrees": false,
+        "trimDistanceSquaredBand": [
+          -122,
+          -121
+        ],
+        "vertices": [
+          0,
+          0
+        ]
+      }
+    },
+    "other": 85,
+    "perpendicular": true,
+    "sameDirectedTangentRay": false,
+    "type": "CYLINDER",
+    "unit": true,
+    "uvDerivativeEqual": false,
+    "uvEndsEqual": true,
+    "zeroDerivativeEnds": [
+      false,
+      false
+    ]
+  },
+  {
+    "chart": "unit cylinder, radians and axial metres",
+    "chartEndpointsEqual": true,
+    "coordinateEquality": [
+      true,
+      true
+    ],
+    "derivativeCoordinateEquality": [
+      false,
+      false
+    ],
+    "directedWorld": {
+      "angle": "acute",
+      "crossSquaredSign": 1,
+      "derivativeNormSquaredRatioFloorPowerOfTwo": -1,
+      "dotSign": 1,
+      "metricDigest": "52ca80ba86ca5fe0b243027ba4d29c2d4c597fe167ceb341dd2366e906b13f63",
+      "sinBinPowersOfTwo": [
+        -45,
+        -44
+      ]
+    },
+    "edge": 83,
+    "exactResultDigest": "ef8c41cf2d85b1fcda42b889876766234c35663cf4a8b0d1b133c8468e38ec6c",
+    "fin": 87,
+    "group": "original",
+    "h": "d8206ed07c8aae1abfb97b2c25d057f39127b201484f1879969bae5a9c4319cf",
+    "host": 103,
+    "knotMultiplicities": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1
+    ],
+    "oppositeNonperiodic": {
+      "UVFirstDerivativeEquals": true,
+      "UVPositionEquals": false,
+      "digest": "db19c49ef377cbe8557d6201765af8b292fefc9c4339604145bfab8844f21a0a",
+      "fin": 90,
+      "host": 7,
+      "world": {
+        "againstSavedTrimSquaredMetres": [
+          [
+            [
+              -119,
+              -118
+            ],
+            [
+              -118,
+              -117
+            ]
+          ],
+          [
+            [
+              -119,
+              -118
+            ],
+            [
+              -118,
+              -117
+            ]
+          ]
+        ],
+        "axes": [
+          {
+            "closed": 0,
+            "degree": 1,
+            "nKnots": 2,
+            "nVerts": 2,
+            "periodic": 0
+          },
+          {
+            "closed": 1,
+            "degree": 3,
+            "nKnots": 105,
+            "nVerts": 206,
+            "periodic": 1
+          }
+        ],
+        "axisBounds": [
+          {
+            "canonicalPosition": [
+              "low",
+              "low"
+            ],
+            "expandedCount": 4,
+            "expectedCount": 4,
+            "extendedPosition": [
+              "low",
+              "low"
+            ],
+            "originalPosition": [
+              "low",
+              "low"
+            ],
+            "outsideOriginalAbsoluteBand": [
+              null,
+              null
+            ],
+            "physicalKnotCount": 2,
+            "physicalMultiplicityCount": 2
+          },
+          {
+            "canonicalPosition": [
+              "high",
+              "low"
+            ],
+            "expandedCount": 210,
+            "expectedCount": 210,
+            "extendedPosition": [
+              "high",
+              "low"
+            ],
+            "originalPosition": [
+              "high",
+              "low"
+            ],
+            "outsideOriginalAbsoluteBand": [
+              null,
+              null
+            ],
+            "physicalKnotCount": 105,
+            "physicalMultiplicityCount": 105
+          }
+        ],
+        "controlWordCount": 1236,
+        "controls": 855,
+        "data": 47,
+        "endpointDistanceSquaredBand": [
+          -128,
+          -127
+        ],
+        "endpointsEqual": false,
+        "exactXYZDigest": "f9197464a5e2d8439df2b430727a7d853a6a00d920bee6891586dd5715ec3aaf",
+        "form": 9,
+        "id": 46,
+        "positiveRationalWeights": null,
+        "rational": 0,
+        "special": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "state": "literal inward tensor limits, v-fastest; independent of wrap",
+        "transposeAgainstSavedTrimSquaredMetres": [
+          [
+            [
+              -20,
+              -19
+            ],
+            [
+              -20,
+              -19
+            ]
+          ],
+          [
+            [
+              -32,
+              -31
+            ],
+            [
+              -32,
+              -31
+            ]
+          ]
+        ],
+        "transposeAgrees": false,
+        "trimDistanceSquaredBand": [
+          -116,
+          -115
+        ],
+        "vertices": [
+          0,
+          0
+        ]
+      }
+    },
+    "other": 90,
+    "perpendicular": true,
+    "sameDirectedTangentRay": false,
+    "type": "CYLINDER",
+    "unit": true,
+    "uvDerivativeEqual": false,
+    "uvEndsEqual": true,
+    "zeroDerivativeEnds": [
+      false,
+      false
+    ]
+  }
+]

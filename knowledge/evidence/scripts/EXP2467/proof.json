@@ -1,0 +1,150 @@
+[
+  {
+    "edge": 587,
+    "exclusion": {
+      "condition": "only in the perturbed counted knot domain; no extrapolation",
+      "fixedGapMaximum": [
+        -43,
+        -42
+      ],
+      "fixedGapMinimum": [
+        -43,
+        -42
+      ],
+      "fullControlBoxGapBands": [
+        [
+          [
+            -43,
+            -42
+          ],
+          [
+            -43,
+            -42
+          ]
+        ],
+        [
+          [
+            -43,
+            -42
+          ],
+          [
+            -43,
+            -42
+          ]
+        ],
+        [
+          [
+            -43,
+            -42
+          ],
+          [
+            -43,
+            -42
+          ]
+        ]
+      ],
+      "occupiedSpans": 1,
+      "totalControls": 2,
+      "trimContainmentUniversal": false,
+      "trimEqualsCanonical": true,
+      "trimLowerRelativeToBasisLowerBand": [
+        [
+          -1074,
+          -1073
+        ],
+        [
+          -1074,
+          -1073
+        ]
+      ],
+      "trimUpperRelativeToBasisUpperBand": [
+        [
+          -53,
+          -52
+        ],
+        [
+          -53,
+          -52
+        ]
+      ],
+      "usedControls": 2
+    },
+    "fin": 1046,
+    "h": "7920fd2d86e797d87c480ec6787a37693bef18e163bd9b6f5f3b313c7d75a0ff",
+    "host": 771
+  },
+  {
+    "edge": 542,
+    "exclusion": {
+      "condition": "only in the perturbed counted knot domain; no extrapolation",
+      "fixedGapMaximum": [
+        -43,
+        -42
+      ],
+      "fixedGapMinimum": [
+        -43,
+        -42
+      ],
+      "fullControlBoxGapBands": [
+        [
+          [
+            -43,
+            -42
+          ],
+          [
+            -43,
+            -42
+          ]
+        ],
+        [
+          [
+            -43,
+            -42
+          ],
+          [
+            -43,
+            -42
+          ]
+        ],
+        [
+          [
+            -43,
+            -42
+          ],
+          [
+            -43,
+            -42
+          ]
+        ]
+      ],
+      "occupiedSpans": 1,
+      "totalControls": 2,
+      "trimContainmentUniversal": false,
+      "trimEqualsCanonical": true,
+      "trimLowerRelativeToBasisLowerBand": [
+        [
+          -1074,
+          -1073
+        ],
+        [
+          -1074,
+          -1073
+        ]
+      ],
+      "trimUpperRelativeToBasisUpperBand": [
+        [
+          -53,
+          -52
+        ],
+        [
+          -53,
+          -52
+        ]
+      ],
+      "usedControls": 2
+    },
+    "fin": 546,
+    "h": "7920fd2d86e797d87c480ec6787a37693bef18e163bd9b6f5f3b313c7d75a0ff",
+    "host": 661
+  }
+]
