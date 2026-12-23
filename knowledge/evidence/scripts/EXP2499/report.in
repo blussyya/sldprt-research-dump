@@ -1,0 +1,221 @@
+from collections import Counter
+from fractions import Fraction as F
+from hashlib import sha256
+from math import comb,isqrt
+from pathlib import Path
+from struct import unpack
+import json,lzma,subprocess,sys
+
+S=Path(sys.argv[1]);G=2**int(sys.argv[2])
+scope=/* priorProof */
+assert sha256(scope).hexdigest()=='3e606850cb3b9f73fb7fa598d8af070e5fd0a3255ff7c000ccb9346c281319a5'
+prior={(tuple(r[k] for k in ('h','stream','frame','edge','fin'))):r for r in json.loads(lzma.decompress(scope))['rows']}
+ /* exactSpline */
+def digest(x):return sha256(json.dumps(x,sort_keys=True,separators=(',',':')).encode()).hexdigest()
+def stored(v):return tuple(word(x[1]) for x in v)
+def sq(v):return dot(v,v)
+def cross(a,b):return tuple(a[(i+1)%3]*b[(i+2)%3]-a[(i+2)%3]*b[(i+1)%3] for i in range(3))
+def cross2(a,b):return a[0]*b[1]-a[1]*b[0]
+def sgn(v):return (v>0)-(v<0)
+def fl(x):return x.numerator//x.denominator
+def ce(x):return -fl(-x)
+class I:
+    def __init__(self,a,b=None):
+        self.a,self.b=F(a),F(a if b is None else b)
+        assert self.a<=self.b
+    def __add__(self,q):
+        q=asI(q);return I(self.a+q.a,self.b+q.b)
+    __radd__=__add__
+    def __neg__(self):return I(-self.b,-self.a)
+    def __sub__(self,q):return self+-asI(q)
+    def __rsub__(self,q):return asI(q)+-self
+    def __mul__(self,q):
+        q=asI(q);x=[a*b for a in (self.a,self.b) for b in (q.a,q.b)];return I(min(x),max(x))
+    __rmul__=__mul__
+    def __truediv__(self,q):
+        q=asI(q);assert q.a>0
+        return self*I(1/q.b,1/q.a)
+    def square(self):
+        v=[self.a**2,self.b**2];return I(0 if self.a<=0<=self.b else min(v),max(v))
+    def absup(self):return max(abs(self.a),abs(self.b))
+    def sqrt(self):
+        assert self.a>=0
+        a=isqrt(self.a.numerator*G*G//self.a.denominator)
+        b=isqrt(self.b.numerator*G*G//self.b.denominator)
+        return I(F(a,G),F(b+(F(b,G)**2!=self.b),G))
+    def out(self):return I(F(fl(self.a*G),G),F(ce(self.b*G),G))
+def asI(q):return q if isinstance(q,I) else I(q)
+def norm(v):return sum((asI(x).square() for x in v),I(0)).sqrt()
+def trig(x,sine):
+    assert abs(x)<=16
+    q=x if sine else F(1);y=q
+    for j in range(1,96):
+        n=2*j+(1 if sine else 0)
+        q *= -x*x/F(n*(n-1));y+=q
+    n=192+(1 if sine else 0)
+    q *= -x*x/F(n*(n-1))
+    assert abs(x*x/F(n*(n-1)))<1
+    return I(min(y,y+q),max(y,y+q)).out()
+def atan(x):
+    assert 0<x<1
+    y=sum(((-1)**j*x**(2*j+1)/F(2*j+1) for j in range(96)),F(0))
+    q=x**193/F(193)
+    return I(y,y+q).out()
+PI2=(32*atan(F(1,5))-8*atan(F(1,239))).out()
+def pp(a,b,op):
+    m,n=len(a)-1,len(b)-1
+    return [sum(F(comb(m,i)*comb(n,k-i),comb(m+n,k))*op(a[i],b[k-i]) for i in range(max(0,k-n),min(m,k)+1)) for k in range(m+n+1)]
+def halves(B):
+    a,b,c=B;ab=mul(F(1,2),add(a,b));bc=mul(F(1,2),add(b,c));m=mul(F(1,2),add(ab,bc))
+    return (a,ab,m),(m,bc,c)
+def locate(K,p,n,t,side):
+    return next(i for i in range(p,n) if (K[i]<=t<K[i+1] if side==1 else K[i]<t<=K[i+1]))
+def phases(B,A,X):
+    Y=cross(A,X);Q=[tuple((dot(v,X),dot(v,Y)) for v in b) for b in B]
+    assert all(a[-1]==b[0] for a,b in zip(Q,Q[1:]+Q[:1]))
+    k=[]
+    for q in Q:
+        d=[mul(2,sub(q[1],q[0])),mul(2,sub(q[2],q[1]))]
+        v=[sgn(x) for x in pp(q,d,cross2)]
+        if not v[0] or len(set(v))!=1:return None
+        if not all(dot(x,q[0])>0 for x in q):return None
+        k.append(v[0])
+    if len(set(k))!=1:return None
+    orientation=k[0];knots=[q[0] for q in Q]
+    ray=None
+    for n in (0,1,-1,2,-2,3,-3,4,-4,5,-5):
+        v=F(1),F(n)
+        if all(cross2(v,q) for q in knots):ray=v;break
+    if ray is None:return None
+    crosses=sum(sgn(cross2(ray,a))==-orientation and sgn(cross2(ray,b))==orientation for a,b in zip(knots,knots[1:]+knots[:1]))
+    return orientation,crosses
+def rec_bound(B,A,z,rho,phase,word,depth=0):
+    D=[dot(v,A) for v in B]
+    R=[sub(v,mul(a,A)) for v,a in zip(B,D,strict=True)]
+    radius2=pp(R,R,dot);zdist=(I(min(D),max(D))-z).absup()
+    if min(radius2)<0:
+        if depth==8:return None,depth,1
+        l,r=halves(B);a,b,n1=rec_bound(l,A,z,rho,phase,word,depth+1);c,d,n2=rec_bound(r,A,z,rho,phase,word,depth+1)
+        return (max(a,c) if a is not None and c is not None else None),max(b,d),n1+n2
+    radius=I(min(radius2),max(radius2)).sqrt()
+    rdist=(radius-rho).absup()
+    upper=I(zdist*zdist+rdist*rdist).sqrt().b+phase
+    if upper<word or depth==8:return upper,depth,1
+    # A sample-to-full-orbit lower bound can stop needless subdivision.
+    for q in (B[0],B[-1],mul(F(1,4),add(add(B[0],B[-1]),mul(2,B[1])))):
+        a=dot(q,A);rr=norm(sub(q,mul(a,A)));lb=((rr-rho).square()+(I(a)-z).square()).sqrt().a
+        if lb>word:return upper,depth,1
+    l,r=halves(B);a,b,n1=rec_bound(l,A,z,rho,phase,word,depth+1);c,d,n2=rec_bound(r,A,z,rho,phase,word,depth+1)
+    return (max(a,c) if a is not None and c is not None else None),max(b,d),n1+n2
+C0=Counter();out=[]
+for f in json.load(sys.stdin):
+    for e in f['edges']:
+        for t in e['terms']:
+            D=t.get('periodicInput')
+            if not D or 'peerSpun' not in D:continue
+            key=tuple(f[k] for k in ('h','stream','frame'))+(e['edge'],t['fin'])
+            old=prior.pop(key);assert old['expandedDigest']==f['expandedDigest'] and old['peerHost']==D['peerHost']['node'] and old['rawAxisProfileDigest']==digest(D['peerSpun'])
+            cur='outside' if old['intervalModel'].startswith('explicit') else 'inside'
+            row={k:old[k] for k in ('h','stream','frame','code','config','expandedDigest','edge','fin','other','host','peerHost','spunProfile','parameters','domain','intervalModel')}
+            row['edgeWord']=e['edgeWord'];out.append(row)
+            if old['state']!='exact geometric support comparison':
+                row['state']='peer meridian profile frame withheld';C0[cur+' '+row['state']]+=1;continue
+            sp=D['peerSpun'];q=sp['profile'];op,=[x for x in e['terms'] if x['fin']==t['other']]
+            pi=op['interval'];U=D['peerUV']
+            assert pi['actualHostIdentity'] and pi['degree']==1 and pi['controls']==2 and pi['periodic']==0 and pi['rational']==0 and pi['dimension']==2 and pi['tailSlots']==0
+            assert U['closed']==0 and U['mult']==[2,2] and U['trim']==op['trim'] and q['sense'][1]=='+'
+            R0=list(map(word,U['controls']));u,v0,u1,v1=R0
+            assert u==u1
+            w0,w1=map(word,U['knots']);a,b=[word(v['word']) for v in pi['parameters']]
+            assert sorted([a,b])==[w0,w1] and a!=b
+            V=[(u,v0),(u,v1)];K=[w0,w0,w1,w1]
+            assert at(V,K,1,1,a)[0]==V[0 if a==w0 else 1] and at(V,K,1,1,b)[0]==V[0 if b==w0 else 1]
+            angles=[v0,v1] if a<b else [v1,v0]
+            assert v0!=v1
+            row['peerTrim']=op['trim'];row['peerUVParameterWords']=pi['parameters'];row['profilePhase']=str(u)
+            row['peerCurveNodes']=[U[k] for k in ('trim','sp','bCurve','nurbs')];row['peerCurveArrayDigest']=digest(U)
+            row['actualSpinAngles']=[str(x) for x in angles]
+            length=abs(v1-v0);gap=(PI2-length).absup()
+            row['orbitWidthRelation']='short' if PI2.a>length else 'long' if PI2.b<length else 'inconclusive'
+            C0[cur+' orbit '+row['orbitWidthRelation']]+=1
+            if t['vertex']['state']!='literal null' or op['vertex']['state']!='literal null':
+                row['state']='vertexful orbit not admitted';C0[cur+' '+row['state']]+=1;continue
+            A,B,spinX=map(stored,(sp['axis'],sp['base'],sp['x_axis']))
+            O,N,X,radius=map(stored,(q['centre'],q['normal'],q['x_axis'],q['radius']));r,=radius
+            if sq(spinX)==0 or dot(A,spinX)!=0:
+                row['state']='spin reference not a usable auxiliary proof basis';C0[cur+' '+row['state']]+=1;continue
+            row['strictSpinReference']=sq(spinX)==1
+            c=add(O,mul(r,add(mul(trig(u,False),X),mul(trig(u,True),cross(N,X)))))
+            s=sub(c,B);z=dot(s,A);R=sub(s,mul(z,A));rho=norm(R);assert rho.a>0
+            def peer_point(v):return add(B,add(mul(z,A),add(mul(trig(v,False),R),mul(trig(v,True),cross(A,R)))))
+            row['peerEndpointVsSavedXYZAttoMetresUpper']=[ce(norm(sub(peer_point(v),stored(x))).b*10**18) for v,x in zip(angles,op['trimXYZ'],strict=True)]
+            row['peerSavedXYZSameBits']=[w[1] for w in op['trimXYZ'][0]]==[w[1] for w in op['trimXYZ'][1]]
+            w=t['interval'];p,n=w['degree'],w['controls']
+            K=[word(v) for v,m in zip(D['knots'],D['mult'],strict=True) for _ in range(m)]
+            X=list(map(word,D['controls']));P=list(zip(X[::2],X[1::2],strict=True))
+            a,b=[word(k['word']) for k in w['parameters']]
+            if cur=='outside':assert [a,b]==[F(0),F(-1)];a,b=a+1,b+1
+            lo,hi=sorted([a,b]);assert K[p]<=lo<hi<=K[n]
+            H=D['chart'];O,N,X=map(stored,(H['O'],H['N'],H['X']));Y=cross(N,X);assert sq(Y)>0
+            def world(uv):
+                u,v=uv;return sub(add(O,add(mul(u,X),mul(v,Y))),B)
+            pieces=[];ranges=[]
+            for i in range(p,n):
+                l,h=max(lo,K[i]),min(hi,K[i+1])
+                if l>=h:continue
+                z0,z1,z2=[world(at(P,K,p,i,t)[0]) for t in (l,(l+h)/2,h)]
+                c1=sub(mul(2,z1),mul(F(1,2),add(z0,z2)))
+                assert world(at(P,K,p,i,l+(h-l)*F(1,3))[0])==tuple((x*4+y*4+zz)/9 for x,y,zz in zip(z0,c1,z2,strict=True))
+                pieces.append((z0,c1,z2));ranges.append((i,l,h))
+            assert pieces
+            row['ownPlaneExact']=all(dot(sub(add(v,B),O),N)==0 for q in pieces for v in q)
+            if a>b:
+                pieces=[p[::-1] for p in pieces[::-1]];ranges=[(i,h,l) for i,l,h in ranges[::-1]]
+            if any(x[-1]!=y[0] for x,y in zip(pieces,pieces[1:]+pieces[:1])):
+                row['state']='literal plane seam or piece boundary not closed';C0[cur+' '+row['state']]+=1;continue
+            phase=phases(pieces,A,spinX)
+            if not phase or phase[1]!=1:
+                row['state']='one strictly monotone winding not certified';C0[cur+' '+row['state']]+=1;continue
+            orient,crossings=phase
+            row['orientation']=orient;row['rayCrossings']=crossings
+            vstart,vend=angles;reverse=sgn(vend-vstart)!=orient
+            if reverse:vstart,vend=vend,vstart
+            row['peerReversedForComparison']=reverse
+            r0=sub(pieces[0][0],mul(dot(pieces[0][0],A),A));nr0=norm(r0);assert nr0.a>0
+            initial=add(mul(trig(vstart,False),R),mul(trig(vstart,True),cross(A,R)))
+            unit0=tuple(I(v)/nr0 for v in r0);unit1=tuple(v/rho for v in initial)
+            startChord=norm(sub(unit0,unit1)).b
+            phaseBound=rho.b*(startChord+gap)
+            edgeword=word(e['edgeWord'][1]);assert edgeword>0
+            row['orbitAngleDeficitOrExcessAttoRadiansUpper']=ce(gap*10**18)
+            row['seamPhaseChordAttoMetresUpper']=ce(rho.b*startChord*10**18)
+            row['phaseBoundAttoMetresUpper']=ce(phaseBound*10**18)
+            if phaseBound>=edgeword:
+                row['state']='phase bound alone not below saved EDGE word';C0[cur+' '+row['state']]+=1;continue
+            lower=[]
+            for q,(i,l,h) in zip(pieces,ranges,strict=True):
+                for t in (F(0),F(1,4),F(1,2),F(3,4),F(1)):
+                    v=tuple((1-t)**2*x+2*t*(1-t)*y+t*t*zz for x,y,zz in zip(*q,strict=True))
+                    az=dot(v,A);rr=norm(sub(v,mul(az,A)))
+                    lb=((rr-rho).square()+(I(az)-z).square()).sqrt().a
+                    if lb>edgeword:lower.append((lb,i,l+(h-l)*t,v))
+            if lower:
+                lb,i,at0,v=max(lower,key=lambda x:x[0]);assert v==world(at(P,K,p,i,at0)[0])
+                row['separationLowerWitness']={'knotSpan':i,'candidateParameter':str(at0),'wholeOrbitDistanceAttoMetresFloor':fl(lb*10**18),'edgeWordAttoMetresCeil':ce(edgeword*10**18)}
+                C0[cur+' point exceeds own word against entire peer orbit']+=1
+            values=[rec_bound(p,A,z,rho,phaseBound,edgeword) for p in pieces]
+            if any(x[0] is None for x in values):
+                row['state']='radial enclosure withheld';C0[cur+' '+row['state']]+=1;continue
+            mx=max(x[0] for x in values)
+            row['wholeCorrespondenceAttoMetresUpper']=ce(mx*10**18)
+            row['subpieces']=sum(x[2] for x in values);row['maxDepth']=max(x[1] for x in values)
+            row['strictBelowEDGEWord']=mx<edgeword
+            if lower:assert mx>=edgeword
+            row['state']='complete monotone bound below own EDGE word' if mx<edgeword else 'tested bound not below word, no tolerance refusal'
+            row['strictFramesAndOwnPlaneAndBound']=row['strictSpinReference'] and row['ownPlaneExact'] and mx<edgeword
+            row['edgeWordAttoMetresFloor']=fl(edgeword*10**18)
+            row['candidatePlanePieces']=len(pieces)
+            C0[cur+' '+row['state']]+=1
+            C0[cur+' strict frame and own plane '+str(row['strictFramesAndOwnPlaneAndBound'])]+=1
+assert not prior and len(out)==25
+print(json.dumps({'counts':dict(C0),'rows':out},sort_keys=True,separators=(',',':')))
