@@ -1,0 +1,161 @@
+from collections import Counter,defaultdict
+from fractions import Fraction as F
+from hashlib import sha256
+from math import comb
+from functools import cache
+from pathlib import Path
+from struct import pack,unpack
+import json,lzma,subprocess,sys
+
+S=Path(sys.argv[1]);PIN='835cf19ee19a7769f9dcc3c0b4b315e6a83a21fa'
+compressed=subprocess.check_output(['git','-C',str(S),'show',PIN+':knowledge/evidence/scripts/EXP2496/proof.json.xz'])
+assert sha256(compressed).hexdigest()=='1e06603eed565f69a813fa83b0a037ee2ac2eb655ae13f534cbf63a913f886b5'
+prior=json.loads(lzma.decompress(compressed))
+frames={tuple(x[k] for k in ('h','stream','frame')):x for x in prior['frames']}
+outside={(x['file'],x['stream'],x['frame'],x['edge'],x['fin']):x for x in prior['outside']}
+rows=json.load(sys.stdin)
+assert len(rows)==len(frames)==289 and len(outside)==14
+# Match raw curve words, not a zeroed coordinate or a sampled mesh.
+/* exactSpline */
+/* bernstein */
+def stable(x):
+    return json.dumps(x,sort_keys=True,separators=(',',':')).encode()
+def cross(a,b):
+    return tuple(a[(i+1)%3]*b[(i+2)%3]-a[(i+2)%3]*b[(i+1)%3] for i in range(3))
+def sq(v): return dot(v,v)
+def sgn(x):return (x>0)-(x<0)
+def stored(a):return tuple(word(v[1]) for v in a)
+def direction(x,y):return x[0]*y[1]==x[1]*y[0] and dot(x,y)>0
+def powbin(x):
+    assert x>0
+    k=x.numerator.bit_length()-x.denominator.bit_length()
+    return k-int(x<F(2)**k)
+def locate(K,p,n,t,side):
+    choose=(lambda i:K[i]<=t<K[i+1]) if side==1 else (lambda i:K[i]<t<=K[i+1])
+    return next(i for i in range(p,n) if choose(i))
+def span_checks(K,C,p,i,c,d,world,spec):
+    def eval_at(t):
+        w=world(at(C,K,p,i,t)[0])
+        O=stored(spec['O'])
+        if spec['type']=='PLANE':return dot(sub(w,O),stored(spec['N']))
+        assert spec['type']=='CYLINDER'
+        A=stored(spec['A']);R=stored(spec['R'])[0];v=sub(w,O);return sq(v)-dot(v,A)**2/sq(A)-R*R
+    m=p if spec['type']=='PLANE' else 2*p
+    samples=[eval_at(c+(d-c)*F(j,m)) for j in range(m+1)]
+    coeff=bernstein(m,samples)
+    def polynomial(t):return sum(x*comb(m,j)*t**j*(1-t)**(m-j) for j,x in enumerate(coeff))
+    a=F(1,2*m+1);assert polynomial(a)==eval_at(c+(d-c)*a)
+    rec={'knotSpan':i,'parameters':[str(c),str(d)],'coefficientSigns':[sgn(min(coeff)),sgn(max(coeff))]}
+    if not any(coeff):return rec|{'state':'identically zero'}
+    for j in range(1,m+2):
+        a=F(j,m+2);r=polynomial(a)
+        if r:
+            t=c+(d-c)*a;assert eval_at(t)==r
+            return rec|{'state':'nonzero polynomial','interiorWitness':str(t),'sign':sgn(r),'residualMagnitudeBin':powbin(abs(r))}
+    raise AssertionError('polynomial degree bound violated')
+def endpoint_check(p,target,vertex=None):
+    words=stored(target)
+    rec={'exact':p==words,'roundsToAllWords':all(pack('>d',float(x)).hex()==w[1] for x,w in zip(p,target,strict=True))}
+    if vertex and vertex['state']=='bound':
+        q=stored(vertex['pointXYZ']);v=vertex['word'];res=sq(sub(p,q))
+        assert v and v[1]!='c2bc928f996e0000'
+        t=word(v[1]); assert t>0
+        rec['vertex']=vertex['vertex'];rec['vertexExact']=res==0
+        rec['vertexWordComparison']='below' if res<t*t else 'equal' if res==t*t else 'above'
+    else:rec['vertex']=None
+    # Hash exact results without exporting the model coordinates.
+    rec['worldPointDigest']=sha256(repr(p).encode()).hexdigest()
+    return rec
+results=[];C0=Counter()
+for f in rows:
+    k=tuple(f[a] for a in ('h','stream','frame'));r=frames.pop(k)
+    assert all(f[a]==r[a] for a in ('config','code','expandedDigest','streamDigest','body'))
+    assert f['member']==r['membership']
+    for a in ['literal null EDGE.curve','nonzero EDGE.curve']:
+        assert f['counts'].get(a,0)==r['counts'].get(a,0)
+    count=Counter()
+    for e in f['edges']:
+        for t in e['terms']:
+            D=t.get('periodicInput')
+            if not D:continue
+            ir=t['interval'];assert ir['periodic']==1 and ir['rational']==0 and ir['dimension']==2 and ir['tailSlots']==0
+            count[ir['state']]+=1
+            op,=[x for x in e['terms'] if x['fin']==t['other']]
+            assert op['other']==t['fin'] and t['scope']=='actual BODY LOOP FACE' and ir['actualHostIdentity']
+            p,n=ir['degree'],ir['controls'];assert p==2
+            K=[word(k) for k,m in zip(D['knots'],D['mult'],strict=True) for _ in range(m)]
+            X=list(map(word,D['controls']));P=list(zip(X[::2],X[1::2],strict=True))
+            assert len(K)==n+p+1 and len(P)==n
+            a,b=K[p],K[n];width=b-a;assert width>0
+            assert [a,b]==[word(ir['domain'][k]) for k in ('low','high')]
+            q=n-p
+            spanShift=[K[j+q]-K[j]==width for j in range(len(K)-q)]
+            controlShift=[P[j+q]==P[j] for j in range(len(P)-q)]
+            assert len(controlShift)==p and len(spanShift)==2*p+1
+            ends=[at(P,K,p,locate(K,p,n,a,1),a),at(P,K,p,locate(K,p,n,b,-1),b)]
+            seam={'uvEqual':ends[0][0]==ends[1][0],'derivativeEqual':ends[0][1]==ends[1][1],
+                  'sameTangentRay':direction(ends[0][1],ends[1][1]),
+                  'nonzeroDerivatives':[any(x[1]) for x in ends],'knotShiftEqual':spanShift,
+                  'controlShiftEqual':controlShift,'seamResultDigest':sha256(repr(ends).encode()).hexdigest()}
+            T=[word(x['word']) for x in ir['parameters']]
+            record={a:f[a] for a in ('h','stream','frame','code','config','expandedDigest','streamDigest')}|{'edge':e['edge'],'fin':t['fin'],'other':t['other'],
+                   'trim':t['trim'],'host':t['host'],'hostType':t['hostType'],'peerFace':D['peerFace'],'peerHost':D['peerHost']['node'],'peerType':D['peerHost']['type'],
+                   'peerScope':D['peerScope'],'peerStoredHost':D['peerStoredHost'],'domain':ir['domain'],'parameters':ir['parameters'],'seam':seam}
+            results.append(record)
+            if ir['state'].startswith('outside'):
+                witness=outside.pop((*k,e['edge'],t['fin']))
+                assert witness['parameters']==ir['parameters'] and witness['domain']==ir['domain'] and witness['digest']==f['expandedDigest']
+                assert T==[a,a-width] and [a,b]==[F(0),F(1)]
+                trial=[v+width for v in T]
+                record['intervalModel']='explicit one-width translation, no source selection'
+                record['translatedParameters']=[str(x) for x in trial]
+            else:
+                assert all(a<=v<=b for v in T) and T[0]!=T[1]
+                trial=T
+                record['intervalModel']='literal in-domain control'
+            cls='outside' if ir['state'].startswith('outside') else 'inside'
+            C0[cls+' terms']+=1
+            for field in ['uvEqual','derivativeEqual','sameTangentRay']:
+                if seam[field]:C0[cls+' '+field]+=1
+            if all(spanShift):C0[cls+' all knot shifts equal']+=1
+            if all(controlShift):C0[cls+' all control shifts equal']+=1
+            H=D['chart'];peer=D['peerHost']
+            if H['type']!='PLANE':
+                record['carrierCheck']='nonplanar own chart not evaluated';C0[cls+' nonplanar own withheld']+=1;continue
+            O,N,R=map(stored,(H['O'],H['N'],H['X']));Y=cross(N,R)
+            assert sq(N)>0 and sq(R)>0 and sq(Y)>0
+            def world(uv):
+                u,v=uv
+                return tuple(o+u*x+v*y for o,x,y in zip(O,R,Y,strict=True))
+            record['rawPlaneFrame']={'unitNormal':sq(N)==1,'unitReference':sq(R)==1,'perpendicular':dot(N,R)==0}
+            side=1 if trial[1]>trial[0] else -1
+            candidate=[world(at(P,K,p,locate(K,p,n,x,ss),x)[0]) for x,ss in zip(trial,[side,-side],strict=True)]
+            z=t['trimXYZ'];assert len(z)==2
+            record['endpointChecks']=[endpoint_check(x,y,v) for x,y,v in zip(candidate,z,[op['vertex'],t['vertex']],strict=True)]
+            for x in record['endpointChecks']:
+                C0[cls+' own plane evaluated endpoints']+=1
+                if x['exact']:C0[cls+' literal trim equality']+=1
+                if x['roundsToAllWords']:C0[cls+' literal trim word rounding']+=1
+                if x['vertex'] is None:C0[cls+' vertex absent']+=1
+                else:
+                    C0[cls+' vertex word '+x['vertexWordComparison']]+=1
+                    if x['vertexExact']:C0[cls+' vertex exact']+=1
+            lo,hi=sorted(trial)
+            clips=[(i,max(lo,K[i]),min(hi,K[i+1])) for i in range(p,n) if max(lo,K[i])<min(hi,K[i+1])]
+            assert clips and clips[0][1]==lo and clips[-1][2]==hi and all(l[2]==r[1] for l,r in zip(clips,clips[1:]))
+            record['ownPlanePieces']=[span_checks(K,P,p,i,c,d,world,H) for i,c,d in clips]
+            for q in record['ownPlanePieces']:C0[cls+' own plane '+q['state']]+=1
+            if D['peerScope']!='actual BODY LOOP FACE' or peer['type'] not in ('PLANE','CYLINDER'):
+                record['peerCarrierCheck']='no separately admitted plane or cylinder peer';C0[cls+' peer withheld']+=1;continue
+            if peer['type']=='PLANE':
+                assert sq(stored(peer['N']))>0
+            else:
+                assert sq(stored(peer['A']))>0 and stored(peer['R'])[0]>0
+            record['peerCarrierPieces']=[span_checks(K,P,p,i,c,d,world,peer) for i,c,d in clips]
+            for q in record['peerCarrierPieces']:C0[cls+' peer '+peer['type']+' '+q['state']]+=1
+            if all(q['state']=='identically zero' for q in record['peerCarrierPieces']):C0[cls+' peer entire identity']+=1
+            if all(q['state']=='nonzero polynomial' for q in record['peerCarrierPieces']):C0[cls+' peer every piece nonidentity']+=1
+    for key in ('interval periodic saved endpoints inside canonical interval, no wrap applied','interval outside literal periodic canonical interval, no wrap applied'):
+        assert count[key[len('interval '):]]==r['counts'].get(key,0)
+assert not frames and not outside and len(results)==31
+print(json.dumps({'scope':{'frames':len(rows),'terms':len(results)},'counts':dict(C0),'rows':results},sort_keys=True,separators=(',',':')))
