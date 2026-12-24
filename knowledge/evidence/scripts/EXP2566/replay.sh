@@ -1,0 +1,6 @@
+#!/bin/bash
+set -euo pipefail
+D=$(cd "$(dirname "$0")" && pwd)
+S=$(dirname "$D")
+if [ "$3" != original ] && [ "$3" != net ]; then exit 2; fi
+cmp <(python3 -B "$D/check.py" "$S" "$1" "$2" "$3" | python3 -B -c 'import sys;sys.stdout.buffer.write(sys.stdin.buffer.read().rstrip(b"\n"))') <(xz -dc "$D/$3.json.xz")
