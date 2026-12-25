@@ -1,0 +1,45 @@
+"""Check the short non-XML nested payload family without interpreting its application data."""
+import sys,json,lzma,base64,subprocess,struct,collections
+from pathlib import Path
+from hashlib import sha256
+from datetime import datetime
+S=Path(sys.argv[1]).resolve();sys.path.insert(0,str(S/'EXP191'));from manager import string
+P=base64.b64decode(sys.argv[4]) if len(sys.argv)>4 else (S/'EXP2546/net.json.xz').read_bytes()
+assert sha256(P).hexdigest()=='8bac1db8a9b13c100b11822e8d8c1f2bc7ef24216ebaaaa38f9431189ae95dfa'
+W={(h,i):(c,n,xml,hs,chunks)for h,c,i,n,xml,hs,chunks in json.loads(lzma.decompress(P))['rows']}
+assert len(W)==17 and all(n==10 and not xml for c,n,xml,hs,chunks in W.values())
+node="'use strict';\nconst fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');\nconst {createHash}=require('node:crypto'),{inflateRawSync}=require('node:zlib');\nconst [R,ROOT,ATLAS]=process.argv.slice(1).map(x=>path.resolve(x));\nconst Z=require(R+'/src/container/modern'),O=require(R+'/src/container/ole'),H=require(R+'/src/container/history');\nconst appropriate=/^(?:(?:ThirdPtyStore\\/)?(?:ThirdPtySTGStore)|(?:_MO_VERSION_\\d+\\/)?History)$/i;\nconst ole=O,digest=b=>createHash('sha256').update(b).digest('hex');\nconst u32=(b,p)=>b.readUInt32LE(p),u16=(b,p)=>b.readUInt16LE(p),FREE=0xffffffff,END=0xfffffffe;\nfunction chain(head, table, max=table.length) {\n  const used = new Set();\n  for (let p=head; p!==END; p=table[p]) {\n    assert(p >= 0 && p < max && p < table.length && !used.has(p));\n    used.add(p);\n  }\n  return [...used];\n}\n\nfunction inner(wrapped) {\n  const b = wrapped.subarray(4);\n  assert.equal(u32(wrapped, 0), b.length);\n  const file = ole.read(b);\n  const unit = 2**u16(b, 30);\n  assert.equal(b.length%unit, 0);\n  const at = x => (x+1)*unit;\n  const words = (p, n) => Array.from({length:n}, (_, i) => u32(b, p+4*i));\n  const spans = [[0, 4, 'length'], [4, 4+unit, 'header']];\n  function put(a, n, kind) {\n    if (n) spans.push([a+4, a+n+4, kind]);\n  }\n  const fatIds = words(76,109);\n  const difat = new Set();\n  for (let j=0, p=u32(b,68); j<u32(b,72); j++) {\n    assert(!difat.has(p));\n    difat.add(p);\n    put(at(p), unit, 'difat');\n    fatIds.push(...words(at(p), unit/4-1));\n    p = u32(b, at(p)+unit-4);\n  }\n  const fat = fatIds.filter(p => p!==FREE).flatMap(p => {\n    put(at(p), unit, 'fat');\n    return words(at(p), unit/4);\n  });\n  const slots = b.length/unit-1;\n  for (const p of chain(u32(b,48), fat, slots)) put(at(p), unit, 'directory');\n  const minifat = u32(b,64) ? chain(u32(b,60), fat, slots).flatMap(p => {\n    put(at(p), unit, 'miniFat');\n    return words(at(p), unit/4);\n  }) : [];\n  const root = file.entries.find(e => e.type===5);\n  const mini = root.size ? chain(root.start, fat, slots) : [];\n  const used = new Set();\n  const payloads = [];\n  for (const ent of file.entries.filter(e => e.type===2)) {\n    const raw = Buffer.from(file.stream(ent));\n    const small = ent.size < 4096;\n    const step = small ? 64 : unit;\n    const xml = raw.subarray(0,5).equals(Buffer.from('<?xml'));\n    const payload = { length:raw.length, xml, sha:digest(raw), chunks:[], xmlBytes:xml ? raw.toString('base64') : null,smallOpaque:(!xml&&raw.length===10)?raw.toString('base64'):null,nameDigest:digest(Buffer.from(ent.name,'utf8')) };\n    payloads.push(payload);\n    let n = 0;\n    for (const p of raw.length ? chain(ent.start, small ? minifat : fat,\n                                       small ? Math.ceil(root.size/64) : slots) : []) {\n      if (small) {\n        assert(!used.has(p));\n        used.add(p);\n      }\n      const a = small ? at(mini[Math.floor(p*64/unit)])+(p*64)%unit : at(p);\n      const w = Math.min(step, raw.length-n);\n      assert(w>0 && b.subarray(a,a+w).equals(raw.subarray(n,n+w)));\n      put(a, w, small ? 'miniStream' : 'stream');\n      put(a+w, step-w, 'streamTail');\n      payload.chunks.push([n,n+w,a+4,a+w+4]);\n      n += w;\n    }\n    assert.equal(n, raw.length);\n  }\n  for (let p=0; p<slots; p++) if (fat[p]===FREE) put(at(p), unit, 'freeSector');\n  for (let j=0; j<mini.length; j++) {\n    const a = at(mini[j]);\n    for (let k=0; k<unit; k+=64) {\n      const id = (j*unit+k)/64;\n      if (used.has(id)) continue;\n      if (id*64>=root.size) put(a+k,64,'miniRootTail');\n      else if (minifat[id]===FREE) put(a+k,64,'freeMini');\n    }\n  }\n  spans.sort((x,y)=>x[0]-y[0]);\n  assert.equal(spans[0][0],0);\n  assert.equal(spans.at(-1)[1],wrapped.length);\n  assert(spans.every((row,i)=>row[0]<row[1] && (!i || row[0]===spans[i-1][1])));\n  payloads.sort((x,y)=>x.length-y.length || x.sha.localeCompare(y.sha));\n  return [spans,payloads];\n}\n\n\nconst net=false;\nconst wanted=new Set(JSON.parse(process.argv[3]).rows.map(r=>r[0]));\nconst seen=new Set();\n(async()=>{\nfor(const f of fs.readdirSync(ROOT,{recursive:true}).sort()){\n if(!/\\.sldprt$/i.test(f)||f.split(path.sep).some(x=>x==='not-a-part'||x==='.git'))continue;\n const raw=fs.readFileSync(path.join(ROOT,f)),h=createHash('sha256').update(raw).digest('hex');\n if((!net&&!wanted.has(h))||seen.has(h))continue;seen.add(h);\n const o=Z.isOLE2(raw)?O.read(raw):null,all=o?o.entries.filter(x=>x.type===2):Z.readDirectory(raw);\n if(!all)continue;\n const mgr=all.find(x=>/^(?:ThirdPtyStore\\/)?ThirdPtySTGStore$/i.test(x.name));\n if(!mgr)continue;\n const saved=all.filter(x=>appropriate.test(x.name));\n const named=new Map(saved.map(x=>[x.name,x]));\n function read(e){\n  assert(e&&appropriate.test(e.name));\n  if(o)return Buffer.from(o.stream(e));\n  const b=inflateRawSync(raw.subarray(e.dataStart,e.dataStart+e.compSize),{maxOutputLength:Math.max(1,e.size)});\n  assert.equal(b.length,e.size);assert.equal(Z.crc32(b),e.crc);return b;\n }\n const b=read(mgr);\n const v=H.saved(all.map(x=>x.name),n=>read(named.get(n))),code=v.version??v.history.at(-1)?.version;\n if(!code)continue;\n let innerResult;try{innerResult=inner(b)}catch(e){innerResult=null};const rows=[[all.indexOf(mgr),mgr.name,b.length,innerResult]];\n if(!process.stdout.write(JSON.stringify([h,code,rows,v.history.map(x=>[x.version,x.time,x.created,x.date?x.date.year*1000+x.date.day:null])])+'\\n'))await new Promise(r=>process.stdout.once('drain',r));\n}\n})().catch(e=>{console.error(e);process.exitCode=1;});\n"
+
+proc=subprocess.Popen(['node','-e',node,sys.argv[2],sys.argv[3],json.dumps(dict(rows=[[h]for h,i in W])),'net'],stdout=subprocess.PIPE)
+C=collections.Counter();by=collections.Counter();rows=[];vals=[];names=set();digests=collections.Counter();shapes=collections.Counter();timeMatches=collections.Counter();records=[];prefixValues=set();shift=collections.Counter()
+def printable(b,encoding):
+ try:s=b.decode(encoding)
+ except UnicodeError:return False
+ return bool(s)and all(x.isprintable() for x in s)
+for line in proc.stdout:
+ h,c,rr,H=json.loads(line);i,n,size,r=rr[0]
+ assert r is not None
+ sp,pay=r;assert len(pay)==1
+ v=pay[0];c0,n0,xml,hs,chunks=W.pop((h,i))
+ assert c0==c and n0==10 and v['length']==10 and v['xml']==xml==False and v['sha']==hs and v['chunks']==chunks
+ b=base64.b64decode(v['smallOpaque']);assert sha256(b).hexdigest()==hs
+ C['checkedPayloads']+=1;C['bytes']+=len(b);by[c]+=1;vals.append(b);names.add(v['nameDigest']);digests[hs]+=1;prefixValues.add(b[:2]);records.append([h,c,i,hs,v['nameDigest'],chunks])
+ try:end,t=string(b,0)
+ except (AssertionError,IndexError,UnicodeError,struct.error,ValueError):end=-1;t=''
+ shape=dict(completeCString=end==len(b),printableCString=end==len(b)and bool(t)and t.isprintable(),
+            completeUTF8=printable(b,'utf-8'),completeUTF16LE=printable(b,'utf-16le'),
+            u8LengthBytes=b[0]==9,u16LengthBytes=int.from_bytes(b[:2],'little')==8,u32LengthBytes=int.from_bytes(b[:4],'little')==6,
+            wideShortCountUTF16=b[:3]==bytes.fromhex('fffeff')and 2*b[3]==6,u16LengthUTF16=2*int.from_bytes(b[:2],'little')==8,u32LengthUTF16=2*int.from_bytes(b[:4],'little')==6)
+ for k,x in shape.items():shapes[k]+=bool(x)
+ history={'release':{v for v,t,created,d in H if v},'day':{d for v,t,created,d in H if d},'time':{int(datetime.fromisoformat(t.replace('Z','+00:00')).timestamp())for v,t,created,d in H if t}}
+ assert b[2:4]==bytes(2) and b[5:10]==bytes(5) and b[4]!=0
+ for dx in(-4,-2,2,4):
+  if 0<=2+dx and 10+dx<=len(b):
+   C['pairShiftTests']+=1;shift[dx]+=b[2+dx:4+dx]==bytes(2)and b[5+dx:10+dx]==bytes(5)
+ for x in range(7):
+  word=struct.unpack_from('<I',b,x)[0];C['historyWordTests']+=1
+  for k,ss in history.items():
+   if word and word in ss:timeMatches[k]+=1;rows.append([h,i,c,x,x+4,k])
+assert proc.wait()==0 and not W
+C['distinctPayloads']=len(digests);C['distinctNestedNameDigests']=len(names);C['distinctTwoBytePrefixes']=len(prefixValues);C['constantSuffixes']=len({b[2:]for b in vals})
+print(json.dumps(dict(counts=C,byCode=by,shape=shapes,timeMatches=timeMatches,zeroCounts=[sum(b[k]==0 for b in vals)for k in range(10)],distinctByteCounts=[len({b[k]for b in vals})for k in range(10)],digestMultiplicity=sorted(digests.values()),rows=sorted(rows),records=sorted(records),shifted=shift),sort_keys=True,separators=(',',':')))
