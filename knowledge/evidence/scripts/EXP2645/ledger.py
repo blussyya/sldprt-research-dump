@@ -1,0 +1,88 @@
+"""Audit zero masks before first longer Header2 document pair."""
+import sys,json,lzma,base64,collections,subprocess
+from pathlib import Path
+from hashlib import sha256
+S=Path(sys.argv[1]).resolve()
+def digest(b):return sha256(b).hexdigest()
+def enc(x):return json.dumps(x,separators=(',',':')).encode()
+if sys.argv[2]=='--stdin':
+    raw=[]
+    for l in sys.stdin:
+        if l.strip()=='END':break
+        raw.append(l.strip())
+    d=json.loads(''.join(raw));prior=base64.b64decode(d['prior'])
+    P=[base64.b64decode(v)for v in d['proofs']]
+    scope=base64.b64decode(d['scope'])
+else:
+    D=Path(sys.argv[2]).resolve();prior=(S/'EXP2644/ledger.json').read_bytes()
+    P=[(D/f'{m}.json.xz').read_bytes()for m in ('original','net')]
+    scope=(D/'windows.json.xz').read_bytes()
+    source=(S/'EXP2112/rank.py').read_text();p0=S/'EXP2112/rank.py'
+    assert source.count("if name in ('Config-N-ResolvedFeatures','Config-N'):")==1
+    source=source.replace("if name in ('Config-N-ResolvedFeatures','Config-N'):","if name=='Header2':")
+    assert source.count("2093)\ndef new_delta")==1
+    source=source.replace("2093)\ndef new_delta","2093,2107,2110,2114,2115,2120,2122,2128,2133,2143,2144,2149,2150,2165)\ndef new_delta")
+    ctx={'__name__':'__main__'};argv=sys.argv;sys.argv=['rank',str(S),'scope']
+    try:exec(compile(source[:source.index("totals=Counter(")],str(p0),'exec'),ctx)
+    finally:sys.argv=argv
+    rank=ctx['raw'];assert digest(enc(rank))=='2d6ae2d925c4db6b0e8106f32bc1e1b9789f2f8f403dc950fec5e9e3eaa1bcca'
+    keys={(h,i)for h,i,*_ in rank};spent=collections.defaultdict(list);count=nb=0
+    def add(h,i,a,z,k):
+        global count,nb
+        count+=1;nb+=z-a
+        if(h,i)in keys:spent[h,i].append([a,z,k])
+    for n in (2186,2194,2198,2215,2236,2243,2250,2253,2262):
+        for h,i,a,z,k,*_ in json.loads((S/f'EXP{n}/proposal.json').read_bytes()):add(h,i,a,z,k)
+    previous=None
+    for n in (2283,2289,2297,2317,2329,2345,2351,2355,2361,2363,2371,2392,2395,2402,2408,2417,2431,2509,2512,2513,2517,2518,2519,2520,2521,2522,2523,2524,2525,2526,2527,2528,2529,2530,2531,2532,2533,*range(2534,2545),2546,*range(2547,2645)):
+        raw=(S/f'EXP{n}/ledger.json').read_bytes();d=json.loads(raw)
+        assert d['through']==n and(previous is None or d['priorLedgerSHA256']==previous);previous=digest(raw)
+        for h,i,j,rr in d['extractedDelta']:
+            assert j is None
+            for a,z,k,*_ in rr:add(h,i,a,z,k)
+    assert count==34204 and nb==304449 and previous==digest(prior)
+    remaining=[]
+    for h,i,c,a,z,l,r,n,k in rank:
+        cur=a;left=l
+        for x,y,k0 in sorted(q for q in spent[h,i]if a<=q[0]<z):
+            assert cur<=x<y<=z
+            if cur<x:remaining.append([h,i,c,cur,x,left,k0,n])
+            cur=y;left=k0
+        if cur<z:remaining.append([h,i,c,cur,z,left,r,n])
+    assert sum(q[4]-q[3]for q in remaining)==36602 and digest(enc(remaining))=='37bb95308b1d2232eea398883e18048609a4443972c78385f100668698808d5a'
+    J=collections.defaultdict(list)
+    for h,i,c,n,hs,s,z,w,d,fields,peers in json.loads(lzma.decompress(P[0]))['rows']:J[h,i].extend((s+a,s+b)for a,b in fields)
+    selected=[q for q in remaining if any(q[3]<v and u<q[4]for u,v in J[q[0],q[1]])]
+    assert enc(selected)==lzma.decompress(scope)
+assert digest(prior)=='93956a6b1f4d004ab76e3913fc01f8f57807ef35061cd963bdd779e81dd771a7'
+assert tuple(map(digest,P))==('7c29be811c4e3d82af495495ab32cde157403ec2666683c2fe53bb20a8023984','262c8a804108b55e370208dc43110453fab0fda2ae9dd17c5b15c8813c7cfc43')
+assert digest(scope)=='3ef8c00c84f0d60b3134163082e0e3059dbe59ed47d60da810f48439f45190f9'
+raw=lzma.decompress(scope);assert digest(raw)=='d5800198912146f1cc0949ab98d017f531ed7773b7dcdb0a1d3b14aafa4f78fd'
+R=json.loads(raw);assert len(R)==7
+W=collections.defaultdict(list)
+for h,i,c,a,z,l,r,n in R:W[h,i].append((a,z,c,n,l,r))
+p=json.loads(prior);assert p['through']==2644 and p['offsetNamespaces']['extracted']==6320248 and p['offsetNamespaces']['header2Outside']==36602
+assert sum(p['counts'].values())==156
+O,N=[json.loads(lzma.decompress(b))for b in P]
+assert O['counts']=={"bytes":108,"maskShiftTests":28,"sameWidthPeer":2,"shiftTests":28,"windows":7}
+assert N['counts']=={"bytes":324,"exactPeer":1,"maskShiftTests":104,"sameWidthPeer":10,"shiftTests":104,"windows":26}
+assert O['widths']=={'12':3,'16':2,'20':2}and N['widths']=={'12':23,'16':3}
+assert not any(r[-1]for r in O['shifted']+N['shifted'])
+assert sum(r[-1]for r in O['maskShifted'])==6 and not any(r[-1]for r in N['maskShifted'])
+assert len(O['rows'])==7 and len(N['rows'])==26 and not({r[0]for r in O['rows']}&{r[0]for r in N['rows']})
+counts=collections.Counter();delta=collections.defaultdict(list);proposal=[];used=set()
+k='headerLongString.firstDocumentBridgeZeroBandUnknown'
+for h,i,c,n,hs,s,z,w,d,fields,peers in O['rows']:
+    assert z-s==w and not peers
+    for a,b in fields:
+        a+=s;b+=s
+        covers=[r for r in W[h,i]if r[0]<b and a<r[1]]
+        assert len(covers)==1
+        u,v,cc,nn,l,r=covers[0];assert u<=a<b<=v and(cc,nn)==(c,n)
+        used.add((h,i,u,v));counts[k]+=b-a;delta[h,i].append([a,b,k,2645,'plain']);proposal.append([h,i,a,b,k,'outside',[s,z,hs,d]])
+assert len(used)==7 and len(proposal)==9 and counts=={k:27}
+left=dict(p['offsetNamespaces']);left['header2Outside']-=27;left['extracted']-=27
+priorBytes=dict(p['priorOverlayMappedBytes']);priorBytes['Header2']+=156
+ledger=dict(p,through=2645,priorLedgerSHA256=digest(prior),priorOverlaySpanCount=p['priorOverlaySpanCount']+45,priorOverlayMappedBytes=priorBytes,counts=dict(counts),extractedDelta=[[h,i,None,sorted(rr)]for(h,i),rr in sorted(delta.items())],offsetNamespaces=left)
+pins={'EXP2644/ledger.json':digest(prior),'windows.json.xz':digest(scope),'EXP2643/original.json.xz':'88cb258e50134f87aeecc40256143caa37feb91d11879059d5f3b1cf9fce6b3a','EXP2643/net.json.xz':'80fcd15c73e670f480d3443a0093d7e6e4a404fb7be4f38aff21aadc34ac76f3','EXP2644/original.json.xz':'192562b9175edefd09db933628c64c1f1bf30c66867571df7e4acbc1c8a75751','EXP2644/net.json.xz':'a9f5342327e0d91b8060ef89eb0708ceb5042830adb5bc5f63cb7fff27dae47a','Header2 remaining rank through EXP2644':'37bb95308b1d2232eea398883e18048609a4443972c78385f100668698808d5a'}
+print(json.dumps(dict(ledger=ledger,proposal=sorted(proposal),pins=pins),sort_keys=True,separators=(',',':')))
