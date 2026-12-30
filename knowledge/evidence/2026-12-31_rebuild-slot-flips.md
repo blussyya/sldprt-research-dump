@@ -19,9 +19,13 @@ In decompressed Contents/Config-0, count from zero to the first D in the UTF-16L
 
 Only bytes 288 and 292 change in the first inflated GhostPartition transmit. They belong to WORLD.highest_id and WORLD.current_id. Both increase together on each save.
 
+## 2026-12-31 · Reported sign control
+
+The person who supplied the four saves reports that the slot appeared to stop changing sides after they removed the leading minus from the D3 equation in SolidWorks. This implicates the sign in this part. We received no positive-equation saves or rebuild count for this control.
+
 ## Not checked yet
 
-The saves establish the resulting geometry. They cannot tell us whether SolidWorks reverses a dimension direction each time it applies the negative equation. On a copy, remove the leading minus, record the first solved position and repeat the same rebuild sequence. A second control should repeat saves without rebuilding. We have no live solver trace or test of conditional toggling.
+The solver mechanism remains open. Test the positive equation from each starting side and record the position immediately after editing and after each rebuild. If both sides persist, the positive equation can hold either state. If both converge to the same side, it resets the state. Restore the minus to check whether alternation resumes. We have no save-only control or test of conditional toggling.
 
 ## Reproduce
 
