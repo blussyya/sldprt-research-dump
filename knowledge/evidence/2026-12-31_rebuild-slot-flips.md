@@ -23,9 +23,17 @@ Only bytes 288 and 292 change in the first inflated GhostPartition transmit. The
 
 The person who supplied the four saves reports that the slot appeared to stop changing sides after they removed the leading minus from the D3 equation in SolidWorks. This implicates the sign in this part. We received no positive-equation saves or rebuild count for this control.
 
+## 2026-12-31 · Reported hold from both sides
+
+In a follow-up, the supplier reported that removing the minus preserved whichever direction the slot already faced. This supports HOLD from both starting sides. The earlier four saves establish TOGGLE with the negative equation. Together these observations fit a T flip-flop model for this part, with T = 0 for positive and T = 1 for negative. Only the negative sequence has file evidence.
+
 ## Not checked yet
 
-The solver mechanism remains open. Test the positive equation from each starting side and record the position immediately after editing and after each rebuild. If both sides persist, the positive equation can hold either state. If both converge to the same side, it resets the state. Restore the minus to check whether alternation resumes. We have no save-only control or test of conditional toggling.
+First test a single equation with an independent input that selects the sign. From A, apply hold, toggle, hold, toggle. Expect A, B, B, A. Record any motion when the input changes separately from motion on each explicit rebuild.
+
+To test coupling, measure the distance from a moving sketch point to a fixed reference on one side of the sketch. Verify that the two readings differ. D3 alone reports the same magnitude on both sides. Use the measured distance to choose the sign for a second sketch. Log both sides before and after each rebuild to determine whether the second sketch sees the old or new state of the first.
+
+The solver mechanism, save-only behavior and persistence across reopening remain untested.
 
 ## Reproduce
 
